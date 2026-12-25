@@ -1,25 +1,26 @@
 {
  "run": "wf_38cac3a2-96a",
- "saved_at_utc": "2026-12-25T22:48Z",
+ "script": "round-two/workflows/deepen-c.js",
+ "saved_at_utc": "2026-12-25T22:53Z",
  "state": {
   "quick what-was-that": "finished",
-  "hunt famous-graves": "failed or stopped",
+  "hunt famous-graves": "stopped by the thread (no result)",
   "quick does-this-match": "finished",
   "quick straight-answer": "finished",
-  "quick nine-seconds": "failed or stopped",
+  "quick nine-seconds": "stopped by the thread (no result)",
   "quick what-you-told-sam": "finished",
   "quick did-you-miss-it": "finished",
-  "hunt what-changed": "running or stopped",
+  "hunt what-changed": "finished",
   "hunt the-projects-own-list": "finished",
-  "quick five-minutes-away": "failed or stopped",
-  "quick it-was-fine": "failed or stopped",
-  "quick you-keep-saying-that": "failed or stopped",
+  "quick five-minutes-away": "stopped by the thread (no result)",
+  "quick it-was-fine": "stopped by the thread (no result)",
+  "quick you-keep-saying-that": "stopped by the thread (no result)",
   "deep does-this-match": "finished",
-  "deep what-was-that": "failed or stopped",
-  "deep straight-answer": "failed or stopped",
-  "deep did-you-miss-it": "failed or stopped",
-  "deep what-you-told-sam": "failed or stopped",
-  "deep nine-seconds": "failed or stopped"
+  "deep what-was-that": "stopped by the thread (no result)",
+  "deep straight-answer": "stopped by the thread (no result)",
+  "deep did-you-miss-it": "stopped by the thread (no result)",
+  "deep what-you-told-sam": "stopped by the thread (no result)",
+  "deep nine-seconds": "stopped by the thread (no result)"
  },
  "results": {
   "quick does-this-match": {
@@ -1705,6 +1706,119 @@
     "Not searched or thin: Chinese app stores and phone assistants, Google Play directly, Edge, Opera and Safari extension lists, Google's library of Chrome skills, Comet, Dia and Opera's own pages, corporate travel tools such as Navan and Concur"
    ],
    "sources_read": 58
+  },
+  "hunt what-changed": {
+   "notes_file": "/home/user/wheee/round-two/research/hunters/what-changed.md",
+   "candidates": [],
+   "rejected": [
+    {
+     "product_or_need": "Find it again: one search across everything you have seen (Greplin/Cue 2011-2013, Atlas Recall 2016-about 2018, Rewind 2022-Dec 2025), rescued by EU data portability (DMA Article 6(9), 2024)",
+     "why_rejected": "Closest call. Fails the trap check. The rule is real (verified) but Google's useful scopes are all 'Restricted' (security assessment, yearly re-verification) and work only in the EU, Switzerland and UK. Almost nobody used the door: 12 GitHub repositories mention the API, largest 29 stars; one app reads YouTube history by Google sign-in (Parallax, April 2026) and has 0 ratings. Eleven AI history-search Chrome extensions have 4 to 221 users each. Save-and-find apps have 0 to 4 ratings. Google ships the main part in Chrome and its assistant (reported, headlines only)."
+    },
+    {
+     "product_or_need": "Can I believe these reviews? (Fakespot 2016-1 July 2025, ReviewMeta 2016, add-on untouched since April 2024), rescued by fake-review bans and free on-device models",
+     "why_rejected": "Second closest. Fails conditions 3, 4 and 6. Mozilla's words (verified): 'While the idea resonated, it didn't fit a model we could sustain.' The US and UK bans give regulators fines and give an app no new signal. The copies exist and are unused: Chrome extensions Null Fake and Savinoo about 1,000 users each, Review Radar 145, Review Guardian 77, Vettr 8, BuyShield 3; Firefox Review Radar 55, Amazon Review Checker 19, FakeFind 17, ReviewSleuth 8; App Store SureVett, Proofly and ClearCart 0 ratings each. The abandoned ReviewMeta add-on (6,506 daily users) still has more Firefox users than all new ones together. An assistant that sees the page answers when asked (inference, not tested). Not settled: Fakespot's final user numbers; whether small counts mean poor tools or weak demand. Another hunter also looked at Fakespot."
+    },
+    {
+     "product_or_need": "Skip the advertisements in podcasts (Adblock Radio 2018; ReplayTV auto-skip 2001 and Dish AutoHop 2012, both cut down by lawsuits), rescued by free speech-to-text on the phone",
+     "why_rejected": "Tried because platforms that sell advertising have a reason not to ship it. Fails the trap check anyway. Fourteen small players do it, none above 53 ratings (drea 53, Skipper 47, Herd 30, Adblock Podcast 15, Lou 11, opencast 9, PodSkip 8, others 0 to 5). The established players now sell it: Podcast Addict 'Ad detection and skipping (Premium)' on 20 December 2026 (verified); Overcast 'Smart Skip' and Spotify 'skip ahead' for paying users (verified via Podnews). Podcast listeners are a large minority, not the vast majority (reported)."
+    },
+    {
+     "product_or_need": "Proof camera: a photo that proves when and where it was taken (Truepic consumer app, Serelay, ProofMode), rescued by signed photographs on phones",
+     "why_rejected": "Fails the trap check. App Store sweep: 32 matching apps, 26 with 0 to 5 ratings. Cameras that sign: VWFNDR+MBL 15 ratings, ProveIT Camera 2, Proofmode 1, two others 0. The one popular app (Timestamp Camera, 6,280 ratings) only stamps a visible date and signs nothing. The old way is good enough for people (inference)."
+    },
+    {
+     "product_or_need": "What did they just say? Instant replay of speech (Heard 2013, Kapture wristband 2013)",
+     "why_rejected": "Already searched by another hunter (the-projects-own-list.md, 3.3) and failed there. Apple built it (Live Rewind), tested it publicly and left it out of the public release on 14 December 2026 'to address customer feedback and add further refinements'; a state attorney general is looking at consent law (verified, MacRumors). My added sweep of 183 App Store descriptions found no phone app under my wordings; the other hunter found one with 0 ratings. A small maker meets the same consent law."
+    },
+    {
+     "product_or_need": "Remember what the doctor said (Medcorder 2018, Abridge consumer app)",
+     "why_rejected": "Not dead and not unused. Kin - Remember Doctor Visits has 1,618 ratings since 23 April 2026; Medcorder is still listed with 999 (verified). The rescue already happened and found users."
+    },
+    {
+     "product_or_need": "Recall checker: is anything I own recalled? (Recalls Plus 2012, WeMakeItSafer 2009)",
+     "why_rejected": "Exists with modest use: Food Recalls & Alerts 3,538 ratings, PawCheck 514, three more over 100; 40 of 53 matching apps have 0 to 5 ratings (verified). The EU rule of December 2024 makes the seller notify the buyer (reported). Needs a kept list of what you own, which the project rules out."
+    },
+    {
+     "product_or_need": "One messenger for every network (Meebo 2005-2012, Trillian, Beeper Mini 2023), rescued by DMA Article 7",
+     "why_rejected": "Exists and is tiny: Balsio links to WhatsApp in Europe, groups limited to 20, both sides must switch it on (verified). No use to one person alone."
+    },
+    {
+     "product_or_need": "All my health records in one place (Google Health 2008-2011, Microsoft HealthVault 2007-2019)",
+     "why_rejected": "A large company ships it: ChatGPT Health connects medical records and wellness apps (verified). Makers' words for Google Health could not be loaded (title and date only)."
+    },
+    {
+     "product_or_need": "Is this picture real? (TrueMedia.org 2024-January 2025, Deepware)",
+     "why_rejected": "Google ships it in Gemini, Search, Lens, Circle to Search and Chrome from 19 May 2026, and says the check was used 50 million times in Gemini (verified)."
+    },
+    {
+     "product_or_need": "Shrinkflation and unit-price checker",
+     "why_rejected": "Flood, unused: 24 matching apps, 20 with 0 to 5 ratings; Shrunk: Shrinkflation Scanner, UnitCart and UnitPriced each 0 ratings (verified). The change is only price. No dead predecessors old enough to count."
+    },
+    {
+     "product_or_need": "Is my price different from other people's? ($heriff 2014, InvisibleHand, PriceBlink)",
+     "why_rejected": "The only idea where nothing exists (43 descriptions, 0 matches). But fails conditions 1 and 2: I could not name two dead products with makers' reasons, and I have no evidence the need is wide. The best study I recall found personalised prices rare and small (reported, not opened). New York's law makes the seller display the notice itself."
+    },
+    {
+     "product_or_need": "Put the photographer into the group photo (Groopic 2013)",
+     "why_rejected": "Google ships it on Pixel as 'Add Me' (reported). One small iPhone app, Everyone In, has 0 ratings (verified)."
+    },
+    {
+     "product_or_need": "Home energy from the smart meter (Google PowerMeter 2009-2011, Microsoft Hohm 2009-2012)",
+     "why_rejected": "The suppliers' own apps do it and are used: ScottishPower 95,763 ratings, British Gas 17,186; independent Octo Aid 2,015 (verified). A tracker."
+    },
+    {
+     "product_or_need": "Hearing help in noise (Doppler Here One 2017, Nuheara, Bose Hearphones) and translating earbuds (Pilot 2016)",
+     "why_rejected": "The phone maker ships both. FDA authorised Apple's hearing aid software on 12 September 2024; live translation on the device came with iOS 26 (both verified)."
+    },
+    {
+     "product_or_need": "Wait on hold for me, call the business for me, concierge by text (LucyPhone 2010, FastCustomer 2011, Facebook M 2015-2018, Magic, Operator, GoButler, Google Duplex on the web)",
+     "why_rejected": "Apple, Google and OpenAI ship these (reported from recall and other hunters' logged sources). Not searched further."
+    },
+    {
+     "product_or_need": "Messages with no network, and tap-to-share (FireChat 2014, goTenna, Bullitt, Bump 2009-2014)",
+     "why_rejected": "Apple and the carriers ship satellite messages; Google ships AirDrop and Quick Share working together (reported). All need a second person."
+    },
+    {
+     "product_or_need": "One identity for every site (Mozilla Persona 2011-2016, CardSpace 2007-2011), rescued by EU identity wallets",
+     "why_rejected": "The states ship it, slowly: 3 of 27 ready in September 2026; Italy almost 8 million monthly users; Netherlands delayed to late 2027 after a 57-user pilot (verified). Nothing for a small maker."
+    },
+    {
+     "product_or_need": "Cancel for me, switch my supplier, refunds from my inbox, right phone plan (Trim, Look After My Bills, Flipper, weflip, Paribus, Earny, BillShrink)",
+     "why_rejected": "The US cancel rule was struck down and restarted in March 2026; the US open-banking rule is being rewritten (both verified). Rocket Money exists and is used (reported). The project had already dropped the switching and refund families."
+    },
+    {
+     "product_or_need": "Car data and connected-device data (Automatic 2013-2020, Dash, Zubie), rescued by the EU Data Act (12 September 2025, verified)",
+     "why_rejected": "Weak on an ordinary day and a tracker by nature. Not searched properly; I did not check whether anyone ships a consumer app on Data Act access."
+    },
+    {
+     "product_or_need": "Pay per article (Blendle 2014-2023, Scroll 2020-2021, Post.news 2022-May 2024)",
+     "why_rejected": "Needs every publisher to join, so one maker cannot build it, and Post.news died after the supposed change (reported)."
+    },
+    {
+     "product_or_need": "Other iPhone app stores in the EU (Setapp Mobile 2024-February 2026)",
+     "why_rejected": "The 'different now' version itself died (reported)."
+    },
+    {
+     "product_or_need": "Assistant-shaped revivals: Woebot (2017-June 2025), Yummly, Plant Jammer, Modsy, Decorist, Echo Look, Circa, Artifact, Nuzzel, Mailbox, Inbox, SoundGecko, Umano, Pocket (shut 8 July 2025, verified)",
+     "why_rejected": "A general assistant, or Apple Mail, Gmail, Safari and Chrome, already do each when asked (reported and inference). 'Language models make it cheaper' is the only change, which the brief says is not enough."
+    },
+    {
+     "product_or_need": "Media revivals: sort my photos (Everpix, Carousel), walk into a photo (Photosynth, Seene), make me a song (Songsmith, Ditty), text to film (Xtranormal), tell me what I am passing (Field Trip, Detour), try clothes on (Fits.me, Metail)",
+     "why_rejected": "Apple, Google, OpenAI or a widely used specialist (Suno, Scaniverse) ships each (reported). Not searched further."
+    },
+    {
+     "product_or_need": "Phone-ability revivals: find it in this shop (Aisle411, Lowe's Tango), phone as PC (Webtop, Ubuntu, Continuum), scroll with your eyes (Samsung Smart Scroll), wave at the screen (Flutter, Motion Sense), one card for all (Coin, Plastc), pay a person from your bank (Paym, Pingit)",
+     "why_rejected": "The phone maker, the big shops or the banks ship each, or it needs extra hardware or a second person. Android 17's indoor positioning needs equipment in the building (verified). The rest reported."
+    },
+    {
+     "product_or_need": "Flu and illness near me (Sickweather, Google Flu Trends), compare the whole grocery shop (mySupermarket, Basket), price history (Decide.com)",
+     "why_rejected": "Another hunter found the sewage-data version on sale two years with 9 ratings. Grocery comparison exists where data is open; Google and Keepa show price history (reported)."
+    }
+   ],
+   "summary": "No candidate from the \"what changed\" way in passes all six conditions, so I hand back none. That is fewer than three, as the task allows, and the project still has no passing \"tried but failed\" candidate from this hunter.\n\nWhat I did: verified about twenty changes since 2024 with dates (EU data portability and messaging rules, EU wallets, Data Act, US and UK fake-review bans, the struck-down cancel rule, Apple's iOS 27 free model for small developers, Android 17, hearing-aid and live-translation features, signed photographs, live model prices). Paired 74 lines of dead or unused products with the change that might rescue each. Searched ten properly and four by quick sweep, using the App Store search interface in five or more countries (over 2,100 descriptions read by script), Chrome Web Store listings, the Firefox add-ons interface, GitHub and Hacker News search. About 53 sources opened and logged.\n\nEvery pair failed, and all but one on the trap check. The pattern (my inference from the checks): (1) when the change is a phone ability, the phone maker ships the obvious use itself; (2) when it is a rule, either the regulated company or the state must provide the fix, or the data sits behind a compliance wall and the few who crossed it got no users; (3) when it is price, 5 to 40 tiny apps with 0 to 50 ratings appear within months. A change public enough to list is public enough for everyone to have acted on.\n\nClosest calls, both failed: \"find it again\" across everything you have seen (EU data portability is real, but the one app using it has 0 ratings and Google ships the main part), and a Fakespot revival (no new ability; copies have 3 to about 1,000 users; an abandoned 2016 add-on still out-draws them). I also tested one case where platforms have a reason not to ship, skipping podcast advertisements: fourteen tiny apps, and Podcast Addict, Overcast and Spotify now sell it. One idea had no apps at all (is my price different from other people's?), but I have no evidence the need is wide and could not name two dead attempts with reasons.\n\nLimits to know about: most dates and fates of the dead products in the wide list are from recall and marked reported; I read no study in full because no claim rests on one; Google Play, Google Patents and Product Hunt were not searched directly; rating counts are a proxy for use and a sweep can miss apps. Several pages would not open and are listed in the notes. Overlap: another hunter also covered instant replay of speech and looked at Fakespot. I used no memory tool, did not open build-requirements.md, did not commit or push. The only pre-existing file I changed is reading-log.md, through tools/readlog.py.",
+   "considered_count": 74,
+   "sources_read": 53
   }
  }
 }
