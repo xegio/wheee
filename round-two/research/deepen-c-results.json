@@ -1,0 +1,1710 @@
+{
+ "run": "wf_38cac3a2-96a",
+ "saved_at_utc": "2026-12-25T22:48Z",
+ "state": {
+  "quick what-was-that": "finished",
+  "hunt famous-graves": "failed or stopped",
+  "quick does-this-match": "finished",
+  "quick straight-answer": "finished",
+  "quick nine-seconds": "failed or stopped",
+  "quick what-you-told-sam": "finished",
+  "quick did-you-miss-it": "finished",
+  "hunt what-changed": "running or stopped",
+  "hunt the-projects-own-list": "finished",
+  "quick five-minutes-away": "failed or stopped",
+  "quick it-was-fine": "failed or stopped",
+  "quick you-keep-saying-that": "failed or stopped",
+  "deep does-this-match": "finished",
+  "deep what-was-that": "failed or stopped",
+  "deep straight-answer": "failed or stopped",
+  "deep did-you-miss-it": "failed or stopped",
+  "deep what-you-told-sam": "failed or stopped",
+  "deep nine-seconds": "failed or stopped"
+ },
+ "results": {
+  "quick does-this-match": {
+   "notes_file": "/home/user/wheee/round-two/research/quick-checks/does-this-match.md",
+   "verdict": "close things exist but none is the same",
+   "reason": "I found no product, add-on, open-source project, patent or prototype that waits at the pay button on any site, compares the page with the person's own messages, calendar or first search, and speaks only on a mismatch (verified that I looked; absence is not proven). But three findings narrow the claim. (1) A dead product did the calendar half at booking time: Hipmunk read your Google Calendar from October 2011, drew your events over the flight results and could hide flights that clashed; the whole site shut in January 2020 (verified, TechCrunch 2011 and 2020; no use figures for the feature). (2) Google shipped the unasked \"two of your own facts disagree\" check on 14 December 2026: the free Gemini agent stays quiet unless something matters, including \"catching a double-booking\" and flagging a Gmail appointment that clashes with Calendar (verified in two news reports quoting Google; Google's own December post not opened). It works after the booking, not on the page. Gemini in Chrome can already read Gmail and Calendar beside a booking page when asked, and saved skills fire by themselves since 10 December 2026 (verified), so Google holds every part. (3) The same comparison is being built for purchases made by AI agents (IntentGuard, AgentProof and similar repos with 0 to 1 stars; Chrome's and Mastercard's intent checks from the earlier search). Every small neighbour is almost unused: 2 to 11 users, 0 ratings. This is a prosecutor's quick pass, not a full search; no study was read in full and none was relied on.",
+   "matches": [
+    {
+     "name": "Hipmunk, Google Calendar integration",
+     "maker": "Hipmunk (bought by SAP Concur in 2016)",
+     "kind": "dead product",
+     "url": "https://techcrunch.com/2011/10/25/hipmunk-integrates-google-calendar-for-conflict-free-flying/",
+     "dates": "Feature launched 25 October 2011; site shut January 2020",
+     "what_it_does": "Flight and hotel search site that read your Google Calendar, drew your events as bars over the flight results, and had a 'sort by Conflict' button that hid flights overlapping your commitments. It also used meeting places to suggest hotels. TechCrunch: Hipmunk said it was the first travel site to look into your schedule to find conflicts before you book. [verified]",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "One travel site only, not any page. Calendar only, no messages or first search. A visual overlay while choosing, not a silent check that speaks at the pay button. No amount, address or party size.",
+     "use_evidence": "No use figures found for the feature. The whole product was shut down by SAP Concur in January 2020 (verified, TechCrunch 14 Jan 2020). Whether the calendar feature lasted until then was not checked.",
+     "tag": "tried and died"
+    },
+    {
+     "name": "Gemini agent (Agent tab, proactive updates)",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
+     "dates": "Rolling out from 14 December 2026",
+     "what_it_does": "Free agent in the Gemini app connected to Gmail, Calendar and Drive. Stays quiet unless something is worth a nudge; Google's quoted examples include 'catching a double-booking'. A morning summary can flag an appointment in Gmail that clashes with a Calendar event. Checks are read-only. [verified in Android Authority and WinBuzzer reports quoting Google; Google's own post not opened]",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Compares two of your own facts unasked, but after the booking exists in mail or calendar. It is not on the booking page and not before the button. No example covers amount, address or party size.",
+     "use_evidence": "Free for adults with personal accounts in the US, Canada, Australia and South Korea. No use figures. The Hacker News story on it had 621 points (verified on a summary page).",
+     "tag": "shipped by a large company, after the fact"
+    },
+    {
+     "name": "Gemini in Chrome: connected apps and auto-applied skills",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/",
+     "dates": "Connected apps January 2026; skills apply automatically from 10 December 2026",
+     "what_it_does": "Gemini in Chrome reads Gmail and Calendar while you look at a page. Google's example: when booking a flight for a conference it can dig up the old email with the event details and use it with Google Flights. Saved skills now apply by themselves when relevant to the page and task. A person can ask 'does this match my calendar?' today and can save that as a skill. [verified, Google post and TechCrunch]",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Does the comparison when asked. No unasked check at the pay button is described in either post. Desktop Chrome only. Whether a skill speaks before you open the Gemini panel is unclear.",
+     "use_evidence": "No figures for this use. Google could ship the unasked form with no new technology (inference).",
+     "tag": "when asked; nearest threat"
+    },
+    {
+     "name": "Superhuman Go and Grammarly knowledge checker",
+     "maker": "Superhuman (Grammarly)",
+     "kind": "feature of a large product",
+     "url": "https://support.grammarly.com/hc/en-us/articles/47729899197197-Knowledge-Checker-user-guide",
+     "dates": "October 2025 onward",
+     "what_it_does": "Underlines a wrong meeting time or figure in your writing when it conflicts with your connected calendar or sources. [verified in the earlier hard search; not re-opened today]",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Checks what you write, not a pay or booking page. Paid work plans.",
+     "use_evidence": "Company claims over 1 million active Go users (company claim, from the earlier search).",
+     "tag": "writing only"
+    },
+    {
+     "name": "Second Glance, booking check",
+     "maker": "One developer",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/ebnejhbabkffmlfjndpjakjbgdeadlcb",
+     "dates": "Updated 15 November 2026",
+     "what_it_does": "Warns on the final review or payment page of hotel and airline sites when total price or trip length breaks a limit you set by hand, and shows both dates. [verified]",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Rules set by hand. It knows nothing of what you told anyone or put in your calendar.",
+     "use_evidence": "7 users, 0 ratings (verified today).",
+     "tag": "exists, almost unused"
+    },
+    {
+     "name": "Checkout intent checks for AI agents (IntentGuard, AgentProof AI, IntentLock, Cascade)",
+     "maker": "Individual developers on GitHub",
+     "kind": "open source",
+     "url": "https://github.com/ShreeniG99/Intent-Guard",
+     "dates": "August to November 2026",
+     "what_it_does": "Hold an AI agent's proposed order against what the customer asked for (product, quantity, top price) before payment and block or warn on a mismatch. [verified for IntentGuard and AgentProof READMEs; the other two seen in search results only]",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Same comparison, but the buyer is an AI agent and the 'intent' is typed into the tool first. Not for a purchase made by the person's own hand, and no messages or calendar.",
+     "use_evidence": "0 to 1 stars each.",
+     "tag": "tiny projects, zero use"
+    },
+    {
+     "name": "Chrome 'Suggested by Gemini' autofill",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://9to5google.com/2026/10/28/chrome-autofill-gemini/",
+     "dates": "28 October 2026",
+     "what_it_does": "Fills web forms with facts pulled from your Gmail, such as order numbers and flight bookings. [verified]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "It fills from your own facts; it does not check what you typed or picked, and does not warn.",
+     "use_evidence": "US, Gemini in Chrome users with Personal Intelligence on. No figures.",
+     "tag": "prevents rather than checks"
+    },
+    {
+     "name": "Slotcheck",
+     "maker": "One developer",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/iddljaelilfdnpobjcjpjmbfphclnpdh",
+     "dates": "Updated 3 August 2026",
+     "what_it_does": "Shows your Google Calendar in Chrome's side panel beside Calendly, Cal.com and similar pages, on the day you picked. [verified]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Shows the calendar; the person does the comparing. Meeting schedulers only. No warning.",
+     "use_evidence": "2 users, 0 ratings.",
+     "tag": "exists, almost unused"
+    },
+    {
+     "name": "The Helper",
+     "maker": "thegirlyic.com",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/pblnjjoabhihmiljgljdjiceojjhcnbp",
+     "dates": "Updated 16 April 2026",
+     "what_it_does": "Opens by itself on booking pages for salons, clinics and restaurants and shows your free time blocks from Google Calendar. [verified]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Shows free time to pick from. Does not compare the chosen slot with anything or warn.",
+     "use_evidence": "2 users, 0 ratings.",
+     "tag": "exists, almost unused"
+    },
+    {
+     "name": "Hodor CalPeek and Timely",
+     "maker": "Hodor; one developer",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/jlanijogbndipgpcomjjmijanhbiinli",
+     "dates": "April 2026; October 2025",
+     "what_it_does": "CalPeek floats your week over booking pages to spot conflicts. Timely flags calendar clashes inline, 'like Grammarly for your calendar'. [verified]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Calendar only, meeting scheduling only, no pay or shop pages.",
+     "use_evidence": "No user count shown today, 0 ratings each. The earlier search recorded 7 users for Timely.",
+     "tag": "exists, almost unused"
+    },
+    {
+     "name": "Travel Sane",
+     "maker": "Travel Sane",
+     "kind": "product",
+     "url": "https://neura.market/ai-tools-directory/travel/travel-sane",
+     "dates": "Not found",
+     "what_it_does": "You upload or paste booking confirmations. It builds one timeline and flags missing hotel nights, tight transfers and arriving at one airport while leaving from another. [verified on a directory page only; its own site refused]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "After booking, by hand, bookings against each other. Not before the button and not against what you said.",
+     "use_evidence": "None found. Listed from 75 dollars a month.",
+     "tag": "after the fact"
+    },
+    {
+     "name": "Event conflict detection in a communication (US20170091715A1)",
+     "maker": "IBM",
+     "kind": "patent",
+     "url": "https://patents.google.com/patent/US20170091715A1/en",
+     "dates": "Priority September 2015; abandoned",
+     "what_it_does": "Finds a date and time in a message, works out whether you would take part, compares it with your calendar and shows a conflict automatically. [verified, abstract and claim 1]",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "About messages, not booking or pay pages. Calendar only.",
+     "use_evidence": "Application abandoned.",
+     "tag": "patent, abandoned"
+    },
+    {
+     "name": "SnapCal and TodayLine",
+     "maker": "Individual developers",
+     "kind": "product",
+     "url": "https://apps.apple.com/kr/app/id6848062598",
+     "dates": "December 2026 and October 2026",
+     "what_it_does": "Add an event from a photo, PDF or typed line; before saving, check your real calendar and show overlapping events. [verified, store text]",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Checks a new calendar entry, not a booking page before paying.",
+     "use_evidence": "0 ratings each. About ten similar Japanese scheduling apps from 2026 have 0 or 1 rating.",
+     "tag": "tiny apps, zero ratings"
+    },
+    {
+     "name": "FOMO, don't miss the game",
+     "maker": "One developer",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/bpiebjicgmlphbcjhoaohehmdmngeagd",
+     "dates": "Updated 20 June 2026",
+     "what_it_does": "Reads trip dates on Google Flights, Skyscanner, Kiwi and Kayak and shows a banner if a major sports final falls on a travel day. [verified]",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Compares with a public sports calendar, not with anything of yours.",
+     "use_evidence": "7 users, 1 rating.",
+     "tag": "exists, almost unused"
+    },
+    {
+     "name": "Veradate and Weekday Checker",
+     "maker": "Individual developers",
+     "kind": "browser extension",
+     "url": "https://chromewebstore.google.com/detail/piipbieghdbjmfblfencnjocndkaaaoe",
+     "dates": "February 2026",
+     "what_it_does": "Flag a date on a page or in a text box when the weekday named does not match the calendar date. [verified]",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Checks a date against the calendar itself, not against what you said.",
+     "use_evidence": "5 and 11 users, 0 ratings.",
+     "tag": "exists, almost unused"
+    }
+   ],
+   "assistants_checked": "Google: closest. The Gemini agent (from 14 Dec 2026, free in four countries) flags a double-booking and a Gmail appointment that clashes with Calendar, unasked (verified in Android Authority and WinBuzzer quoting Google; Google's own December post not opened). Gemini in Chrome reads Gmail and Calendar beside a page when asked (verified, Google post of January 2026), saved skills now apply by themselves (verified, TechCrunch 10 Dec 2026), and autofill pulls flight bookings from Gmail (verified, 9to5Google 28 Oct 2026). No post read shows an unasked check at the pay button. Apple: Siri AI in the 27.3 updates has onscreen awareness and personal context, but every example is 'just by asking'; for a calendar conflict the user asks Siri to propose a new time (verified, Apple Newsroom December 2026). Huawei: Xiaoyi's companion mode reads the screen in chat and school apps after a double tap and extracts to-dos; no mismatch check (verified, Huawei support page). Samsung Now Nudge, Microsoft Edge, Meta Muse and OpenAI dots: relied on the earlier hard search (incoming messages against calendar; price and cashback; inbox and refunds); my searches today found nothing newer on a booking-page check and I did not re-open their pages (reported). ChatGPT screen sharing: one search for an account of it catching a wrong date before payment found nothing. Honor, Xiaomi, Doubao, Alexa, Tencent, Alibaba, Baidu, Naver, Kakao, LINE: one Chinese and one Korean web search found nothing on point; not checked further.",
+   "limited_searches_run": [
+    "Apple App Store search service: about 75 calls in 11 countries (us, gb, de, fr, jp, kr, cn, in, br, es, ru); 37 returned results; 444 different apps; descriptions filtered for mismatch, conflict, double-check and 'before you pay or book' wording in each language. Wordings included: booking mistake checker, wrong date booking, check before you book calendar, double check before paying, booking mismatch, itinerary checker AI, trip conflict checker, catch booking mistakes, screenshot check calendar conflict, verify address before order, safari extension checkout check, does this match my calendar, booking sanity check, itinerary validator, booking guard, purchase check assistant; ダブルブッキング, 予約確認 AI, スクショ 予定 確認, 予約ミス 防止; 일정 충돌, 예약 확인 AI, 결제 전 확인; 行程冲突, 订错票, 下单前 核对; Terminkonflikt, Buchung prüfen; vérifier réservation; conferir reserva; comprobar reserva antes de pagar; проверить бронирование перед оплатой. All China searches returned 0 or failed.",
+    "Chrome Web Store by web search limited to chromewebstore.google.com: 6 wordings (checks booking dates against your calendar before you pay; before you book/pay mismatch calendar messages; side panel warns trip dates Google Calendar conflict; itinerary checker dates don't match overlap; checkout double-check sanity check quantity address date; AI checks page against your calendar/emails/messages mismatch). 21 listing pages opened, 4 of them empty.",
+    "Firefox add-ons by web search limited to addons.mozilla.org: 1 wording (booking checkout calendar conflict mismatch warn before purchase). Only Address Alert and a Ticketmaster helper came back.",
+    "GitHub: 18 queries to the repository search service (answered today), including booking calendar conflict extension; checkout double check extension; booking mistake; wrong date booking; calendar conflict chrome extension; itinerary validator; trip conflict detector; intent mismatch checkout; pre-purchase check llm; booking verification assistant calendar; booking page calendar overlay; flight search calendar conflict; order address check extension; agent checkout intent verification; Reisebuchung Kalender Konflikt. Plus 2 web searches limited to github.com. READMEs read through raw file addresses.",
+    "Hacker News search service: 10 wordings (booking wrong date extension; calendar conflict before booking; catch mistakes before checkout; double-check booking AI; booked wrong date built; extension calendar booking page; itinerary check gaps bookings; checks your calendar before you buy tickets; second pair of eyes checkout; proactive assistant notices mismatch). Nothing on point.",
+    "Product Hunt by web search limited to producthunt.com: 1 wording. Travel planners only; pages not opened.",
+    "Patents: 4 web searches (inconsistency between reservation details and prior messages or calendar; compare entered date with calendar or communications before submission; on-screen transaction details inconsistent with messages before user confirms; travel booking conflicts with calendar prior to purchase). 4 Google Patents pages read (IBM US20170091715A1, Hipmunk US10382568B2, Banjo US10212572B1, Rearden US20090030742A1); 4 pages refused.",
+    "Papers: 2 web searches and 6 arXiv abstracts (ProEvent, pi-Bench, Proactive Agent, WebSeek, State Your Intention, When Should Users Check). Abstracts only.",
+    "Ordinary web search, about 20 more, in English, Japanese, Korean and Chinese: assistants and phone makers, Hipmunk, travel-site self-checks, Chrome checkout features."
+   ],
+   "sharpest_uncovered_form": "A helper in the browser that reads the final review page of any booking or order made by the person's own hand, compares date, time, place, party size, amount and address with that person's recent messages, calendar and the search they started from, stays silent unless two disagree, and then shows both facts side by side. What is left uncovered is narrow: the moment before the button (the after-the-booking check is shipped in the Gemini agent), sources beyond the calendar such as a message to a person or the first search (the calendar-only half was done by Hipmunk and died), and purchases by a human rather than an agent (the agent version is being built by several parties). Google holds every part in desktop Chrome and a user's saved skill may already do it when asked.",
+   "worth_a_hard_search": true,
+   "could_not_check": [
+    "Google's own 14 December 2026 post on the Gemini agent; read two news reports that quote it",
+    "Travel Sane's own site; Toolify and AlternativeTo refused; read on one directory page only",
+    "Edge add-ons store, Opera add-ons, and Safari extensions as a separate list: not searched",
+    "Google Play: no search limited to play.google.com was run in this pass",
+    "Chinese app stores and phone assistants (Honor, Xiaomi, Doubao, vivo, OPPO) beyond one web search and one Huawei support page; Apple's China store returned 0 or failed for every wording",
+    "Whether Hipmunk's calendar feature was used, and whether it lasted until the 2020 shutdown",
+    "Whether Booking.com, Airbnb, Expedia, Ctrip or airlines warn about a clash with another booking held with them; two searches gave nothing clear",
+    "Google's library of Chrome skills, for a ready-made 'check against my calendar' skill, and whether an auto-applied skill speaks before the Gemini panel is opened",
+    "Samsung, Microsoft, Meta and OpenAI pages were not re-opened; relied on the earlier hard search",
+    "Product Hunt and Reddit pages; PhocusWire, Travel Weekly, uspto.report and Windows Report refused",
+    "Four Google Patents pages answered 'Sorry'; this was not a proper patent search",
+    "Four Chrome Web Store listings returned empty pages (ids bpahgklk..., kkfmoafl... 'No Stress Booking', joopnmod... 'Smart Checkout Guard', cgofldkj... 'Cart Reality Check')",
+    "IntentLock and Cascade READMEs not opened; seen in search results only",
+    "arXiv papers read as abstracts only; no study was read in full and none was relied on",
+    "The web search tool is US-only, so searches in Japanese, Korean and Chinese were thin; no search in Hindi"
+   ],
+   "languages": [
+    "English",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "German",
+    "French",
+    "Portuguese",
+    "Spanish",
+    "Russian"
+   ],
+   "sources_read": 48
+  },
+  "quick what-was-that": {
+   "notes_file": "/home/user/wheee/round-two/research/quick-checks/what-was-that.md",
+   "verdict": "close things exist but none is the same",
+   "reason": "The verdict is close to \"it exists\". Every single trigger is already taken by a product that starts from \"I just heard this\". Sirens: Dutch pager apps (Alarmering P2000 has 10,974 ratings; P2000.2 opens with \"Do you hear sirens and want to know what is going on?\"), the Japanese site Kaji Doko Sokuhou with an \"I heard a siren\" button (its own count: 144,068 reports from 115,063 people), and Citizen, PulsePoint and CrimeRadar in the United States. Helicopters: Citizen ties them to incidents; AirAssist, Rotorwatch and others say who is flying. Bangs: one maker runs WhatWasThatBang (US, Canada, Australia), HardeKnal (Netherlands) and LauterKnall (Switzerland, Germany, Austria), which ask the same question by name but answer from neighbours' reports, and are almost unused (0 US reports in 48 hours). The joined-up form also ships now: Sirene (Netherlands, released 10 December 2026, 3 ratings) has an \"I hear sirens\" action, merges pager calls into one incident, explains a circling police helicopter as a search, and attaches power and gas cuts, weather and news. LAIT911 does much the same for Los Angeles. What I did not find anywhere is one question covering every trigger (bang, shake, helicopter, siren, flicker) answered from records with ranked causes and a stated confidence. That part is open, but it is an increment on things an ordinary person in the Netherlands, Los Angeles or Japan would already call the same thing. All of this is verified from the products' own pages unless marked otherwise in the notes; the judgement that an ordinary person would call them the same is my inference.",
+   "matches": [
+    {
+     "name": "Sirene – P2000 Meldingen",
+     "maker": "Stephan Osseweijer (private developer, Netherlands)",
+     "kind": "product",
+     "url": "https://apps.apple.com/nl/app/sirene-p2000-meldingen/id6840686075",
+     "dates": "Released 10 December 2026; version 1.1 on 13 December 2026",
+     "what_it_does": "Listing opens \"Hoor je sirenes? Sirene laat meteen zien wat er aan de hand is.\" It has an \"Ik hoor sirenes\" action, also through Siri, that shows what is happening near you. It merges fire, ambulance, police, air-ambulance and sea-rescue pager calls into one incident with a timeline. It explains a circling police helicopter as a search. It attaches power and gas cuts, weather, NL-Alert, trains, ships, motorway signs and news to the incident, and says how it ended.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Netherlands only. Starts from sirens, not from a bang, a shake or flickering lights. No earthquake or lightning source named. Gives an incident story, not ranked causes with a confidence. Several of the joined features need the paid tier.",
+     "use_evidence": "3 ratings on the Dutch App Store on 25 December 2026 (verified). Two weeks old.",
+     "tag": "verified"
+    },
+    {
+     "name": "LAIT911 - Fire, Police, Safety",
+     "maker": "Southern California Wildfire Response",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/lait911-fire-police-safety/id1670777733",
+     "dates": "Released April 2023; updated November 2026",
+     "what_it_does": "Live fire, police, medical and traffic dispatch calls for Los Angeles, police, fire and media aircraft overhead, power and water cuts, alerts for where you are. Listing: \"When ... a helicopter starts circling your block ... you shouldn't have to wait for the news to find out why.\"",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "One city. A map and feed the person reads; no single answer, no confidence, no earthquake or lightning.",
+     "use_evidence": "67 US ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "Citizen",
+     "maker": "sp0n, Inc.",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/citizen-safety-live-video/id1039889567",
+     "dates": "2016 to now; helicopter feature about February 2021",
+     "what_it_does": "Staff and software turn 911 radio into incident notes. Listing: \"Find out why police helicopters or fire trucks are in your area.\" Mental Floss, citing The Verge, says it shows police helicopters and lists a \"related incident\" where it has one.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "United States cities only. Police and fire incidents only; no aircraft-wide, earthquake, lightning or outage reasoning. A feed and alerts, not one answer with a confidence.",
+     "use_evidence": "531,838 US ratings, 4.7 stars (verified, iTunes look-up 25 December 2026).",
+     "tag": "verified; the helicopter-to-incident link is reported"
+    },
+    {
+     "name": "Kaji Doko Sokuhou (火事どこ速報, kaji.news)",
+     "maker": "Named only as the site's operator",
+     "kind": "product",
+     "url": "https://kaji.news/",
+     "dates": "Live on 26 December 2026 Japan time; start date not found",
+     "what_it_does": "Nationwide Japanese fire information site. Buttons \"I heard a siren\", \"I smell burning or see smoke\", \"I see fire\": press one and it shows fires near your location, gathered from fire services, councils and the press. Each press is also counted as a report for others.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Fires only. No aircraft, earthquake, outage or lightning. Shows a list, not a likeliest cause with a confidence.",
+     "use_evidence": "Site's own figures: 144,068 siren reports from 115,063 people; 299 siren reports by 06:59 on the day read (verified on the site).",
+     "tag": "verified"
+    },
+    {
+     "name": "WhatWasThatBang / HardeKnal / LauterKnall",
+     "maker": "Sandro Courvoisier, Bern",
+     "kind": "product",
+     "url": "https://whatwasthatbang.com/us",
+     "dates": "App released 19 to 20 November 2026; site start date not found",
+     "what_it_does": "\"What was that bang? Live radar.\" Report a bang in two taps without an account and see at once whether others nearby heard it. Reports within twenty minutes in one town become one event. The app pushes \"the answer as soon as it is known\" and news about the event.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Same question, different method: the answer comes from other users and the press, later, not from public records at once. Bangs only. No confidence figure.",
+     "use_evidence": "App: 0 ratings. Dutch site: 78 reports in the period shown, 11.1 a day. US site: 0 reports in 48 hours (all verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "Dutch P2000 pager apps (Alarmering P2000, P2000.2, 112-Nederland and about 25 more)",
+     "maker": "Many small developers",
+     "kind": "product",
+     "url": "https://apps.apple.com/nl/app/p2000-2-112-meldingen-live/id1110672436",
+     "dates": "2010 to now; 12 new ones in 2026",
+     "what_it_does": "Show the public pager calls that send out fire, ambulance and police. P2000.2: \"Hoor je sirenes en wil je weten wat er aan de hand is?\"",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "One source, one country, raw calls in a list or on a map.",
+     "use_evidence": "Alarmering P2000 10,974 ratings; P2000.2 4,782; 112-Nederland 1,769; the 12 released in 2026 have 0 to 21 ratings (verified from the Dutch store search).",
+     "tag": "verified"
+    },
+    {
+     "name": "Rijksradar: Live Kaart NL",
+     "maker": "Thijs Bais / Mudaflow",
+     "kind": "product",
+     "url": "https://apps.apple.com/nl/app/rijksradar-live-kaart-nl/id6837621222",
+     "dates": "Released 23 November 2026",
+     "what_it_does": "13 live layers on one map of the Netherlands (pager calls, aircraft and helicopters, weather warnings, power grid, trains, ships, traffic) and an \"AI map assistant: ask questions about live situations\".",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "A general live map with a chat box, not built around \"what was that\". No stated confidence. Netherlands only.",
+     "use_evidence": "0 ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "mig_ili_potres",
+     "maker": "ivankisic (GitHub)",
+     "kind": "open source",
+     "url": "https://github.com/ivankisic/mig_ili_potres",
+     "dates": "Last push July 2017",
+     "what_it_does": "README: \"A Twitter bot that crawls recent air force exercises and recent earthquakes to determine if that explosion you just heard in Zagreb, Croatia was a quake or a sonic boom.\"",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Two causes, one city, a bot and not an app, long dead. But it is the same reasoning from public records.",
+     "use_evidence": "0 stars (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "CrimeRadar by TownTalk",
+     "maker": "TownTalk Labs LLC",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/crimeradar-by-towntalk/id6746114452",
+     "dates": "Released 27 May 2025",
+     "what_it_does": "A language model summarises police and fire radio and maps possible incidents near you, with the audio one tap away.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Radio only, United States only, a feed and alerts. Fire officials in three Colorado towns said it sent false fire and shooting alerts (Firehouse, 1 March 2026).",
+     "use_evidence": "56,484 US ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "PulsePoint Respond",
+     "maker": "PulsePoint Foundation",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/pulsepoint-respond/id500772134",
+     "dates": "2012 to now",
+     "what_it_does": "Live fire and medical dispatch for \"thousands of communities in North America\", with live radio.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Fire and medical calls only; a list, not an answer.",
+     "use_evidence": "281,741 US ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "Nextdoor Alerts",
+     "maker": "Nextdoor",
+     "kind": "feature of a large product",
+     "url": "https://blog.nextdoor.com/nextdoor-alerts-expands-with-usgs-earthquake-data-and-waze-traffic-integration",
+     "dates": "Launched July 2025; USGS earthquakes and Waze added 19 December 2025",
+     "what_it_does": "Puts weather, power cuts, fires, earthquakes and traffic for your neighbourhood at the top of the feed, and lets neighbours discuss each alert.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Pushed to people, not asked for. No aircraft or dispatch calls. United States.",
+     "use_evidence": "Nextdoor's own figures: 3.7 million alerts delivered by December 2025; 100 million verified neighbours (verified on its blog).",
+     "tag": "verified"
+    },
+    {
+     "name": "Danger Map: Live Crime & Alert (Responder.ai)",
+     "maker": "Extruder App Inc.",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/danger-map-live-crime-alert/id317435796",
+     "dates": "First released 2009; updated 24 December 2026",
+     "what_it_does": "One map and one feed: crime reports in 24 US cities, live police and fire dispatch in San Francisco and Seattle, weather warnings, USGS earthquakes.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "A map and feed. Live dispatch in two cities only. No aircraft or outages.",
+     "use_evidence": "3,951 US ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "AirAssist Radar",
+     "maker": "Ernst Mulders",
+     "kind": "product",
+     "url": "https://apps.apple.com/gb/app/airassist-radar/id1497325355",
+     "dates": "2020 to now",
+     "what_it_does": "\"Ever looked up and wondered why a police helicopter or air ambulance is circling above your neighbourhood?\" Shows police, air-ambulance and rescue aircraft live; in the Netherlands adds the air-ambulance pager calls.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Says which aircraft and where from, not why. One source.",
+     "use_evidence": "2,769 ratings in the Netherlands, 814 UK, 214 Germany, 6 US (verified). The inventor's notes gave only the US figure.",
+     "tag": "verified"
+    },
+    {
+     "name": "NYPD Copterbot",
+     "maker": "Quartz",
+     "kind": "research prototype",
+     "url": "https://github.com/Quartz/aistudio-copterbot",
+     "dates": "2018 to 2022",
+     "what_it_does": "Aimed to track NYPD helicopters, detect hovering, find the centre of the circle and work out what happened there.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Its README says only the first three steps were partly solved; the \"why\" step was not built.",
+     "use_evidence": "1 star (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "Rotorwatch: Helicopter Tracker",
+     "maker": "Marek Sokol",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/rotorwatch-helicopter-tracker/id6848376650",
+     "dates": "Released 18 December 2026",
+     "what_it_does": "\"A helicopter is circling over your street at night. Who flies it?\" Draws the orbit in red and names the operator type from the FAA registry.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Who, not why. Its own listing says some helicopters do not broadcast and may not appear.",
+     "use_evidence": "0 ratings (verified).",
+     "tag": "verified"
+    },
+    {
+     "name": "Ukraine air-raid apps (Повітряна тривога and about 20 map apps)",
+     "maker": "Ajax and many small developers",
+     "kind": "product",
+     "url": "https://apps.apple.com/ua/app/id1611955391",
+     "dates": "2022 to now; many new in 2026",
+     "what_it_does": "Say why the siren is sounding and, in the newer ones, what is flying and where.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "A wartime special case with one kind of cause.",
+     "use_evidence": "Повітряна тривога 365,392 ratings in the Ukrainian store; several 2026 map apps have 0 to 20 ratings (verified from the store search; first lines of listings only).",
+     "tag": "verified"
+    }
+   ],
+   "assistants_checked": "I found no announcement that ChatGPT, Gemini, Siri, Meta AI, Alexa, Copilot or Doubao answers \"what was that?\" from live aircraft, dispatch, outage or earthquake feeds, asked or unasked. This is a weak negative: three web searches in English, no product page read, and I did not put the question to any assistant. Two related facts, both verified from the sources' own pages. First, Nextdoor (a large product) has pushed weather, power-cut and fire alerts since July 2025 and added USGS earthquakes in December 2025, but it does not take the question. Second, Birgir, a Dutch pager app released 4 December 2026, says in its release notes that its \"AI assistant in Claude and ChatGPT\" answers with Birgir's own screens, and Rijksradar (23 November 2026) has an assistant that answers questions about live situations on its 13-layer map. So the route \"assistant plus live local feeds\" already exists for the Netherlands, in tiny apps with 0 ratings. Phone makers (Apple, Samsung, Xiaomi, Huawei) and the Chinese, Korean and Japanese platforms were not checked beyond store searches.",
+   "limited_searches_run": [
+    "Apple search interface, 12 country stores (us, gb, au, ca, de, fr, jp, kr, nl, ch, ua, cn), about 35 wordings in English, German, Dutch, Japanese, Korean, Chinese and Ukrainian, for example 'what was that boom', 'helicopter circling', 'why sirens near me', 'Knall gehört', 'Polizeihubschrauber', '112 meldingen', 'p2000', '今の音 何', 'サイレン 火事 どこ', '방금 쿵 소리', '刚才 巨响 原因', 'Повітряна тривога'. Found Sirene, Rijksradar, Birgir, Buurtsirene, the P2000 family, Lauterknall/HardeKnal, Rotorwatch, RadarCopter, AirAssist, Danger Map, LAIT911, CrimeRadar, PulsePoint. Japanese, Korean and Chinese searches returned nothing useful.",
+    "Apple look-up of full listings and rating counts for 17 apps in us, gb, de and nl.",
+    "Google Play: one web search with site:play.google.com (earthquake and scanner apps only) and three direct searches on play.google.com from the Netherlands store ('hardeknal', 'sirene p2000 ik hoor sirenes', 'why is there a helicopter'). Returned the P2000 family and games. No Play listing page opened.",
+    "GitHub: 17 repository searches through the GitHub search interface (for example 'what was that boom', 'whychopper', 'why is there a helicopter', 'helicopter circling', 'heard a boom', 'sonic boom detector adsb', 'sirens nearby dispatch why') and one web search with site:github.com. Found whychopper, NYPD Copterbot, mig_ili_potres, cbus-helicopter-watch.",
+    "Chrome Web Store and Firefox add-ons: one web search limited to both. Found Seattle 911 Dispatch Incidents Monitor (72 users), Incident Map & Police, Fire Scanner (2,000 users, last updated 2018) and WingPing (page refused).",
+    "Hacker News: 16 searches, 8 general and 8 limited to Show HN ('helicopter overhead', 'loud boom', 'sirens', 'dispatch map', 'what happened near me' and others). Found only a 2013 Toronto fire-calls map (1 point) and a 2015 Tulsa dispatch map (26 points); neither opened.",
+    "Product Hunt: one web search with site:producthunt.com. Nothing relevant; no Product Hunt page opened.",
+    "Patents: one web search and two direct Google Patents queries. One was refused. The other returned 5,512 loose matches; the first ten were about sound classification and emergency call handling, none about explaining a heard event from public feeds.",
+    "Ordinary web searches: English x 6, German x 1, Dutch x 1, Japanese x 1, Korean x 1, on assistants x 3, on research prototypes x 1."
+   ],
+   "sharpest_uncovered_form": "One question for every trigger, answered at once from records and not from neighbours, with the causes ranked and an honest \"I cannot tell\". In practice the only new part is the bang, the shake and the flickering lights, outside the Netherlands: matching the moment and place against earthquakes, lightning strikes, aircraft and power cuts and saying how sure it is. The siren and helicopter half is already built and, where a public dispatch feed exists, well used. Where no feed exists, the only products are the neighbour-report kind (WhatWasThatBang), and those are almost unused, which strengthens the inventor's own doubt about coverage.",
+   "worth_a_hard_search": false,
+   "could_not_check": [
+    "Whether any large assistant answers the question well today: I did not test one, and found no announcement in three searches.",
+    "Google Play install counts: no Play listing page was opened.",
+    "The start dates of HardeKnal, LauterKnall and WhatWasThatBang before the app release in November 2026: the Wayback Machine was blocked.",
+    "lauterknall.com and sireneapp.nl show almost no text without a browser; I relied on the App Store listings and on hardeknal.nl.",
+    "Single GitHub repository pages mostly refused; READMEs were read through the raw file address where that worked. cbus-helicopter-watch could not be read.",
+    "The Verge's 2021 article on Citizen's helicopter feature (read only as reported by Mental Floss) and the WingPing Firefox add-on page.",
+    "China (one store search, no web search in Chinese), Korea (one web search and two store searches, nothing found), and Russia, India, Brazil, France and Spain in their own languages.",
+    "Patents: a weak check only. Google Scholar, arXiv and ACM: one web search, nothing found.",
+    "Phone makers (Apple, Samsung, Xiaomi, Huawei) and Tencent, Alibaba, Baidu, ByteDance, Naver, Kakao and LINE were not checked beyond the store searches.",
+    "I installed no app, so every description of what a product does comes from its own listing or site."
+   ],
+   "languages": [
+    "English",
+    "German",
+    "Dutch",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Ukrainian"
+   ],
+   "sources_read": 38
+  },
+  "quick straight-answer": {
+   "notes_file": "/home/user/wheee/round-two/research/quick-checks/straight-answer.md",
+   "verdict": "close things exist but none is the same",
+   "reason": "I did not find a product an ordinary person can install that holds their own questions, listens to a talk in the room and says which one the other person did not answer. Every part exists separately. Filevine Depo CoPilot has done the same thing for lawyers since 2024: it listens live, marks each goal \"accomplished\" or \"at risk\" and detects evasive answers (verified). AI Doctor Notes Recorder puts your questions on screen during the visit, but you tick them by hand (verified, 4 ratings). AgendaPilot 2.0 on the Omi wearable tracks a list you send beforehand and nudges you live, but it tracks what you covered, not what they answered (verified, 17 installs). Hedy, VisitRecall and My Doctor Friend suggest new questions live in a doctor's visit (verified). The gap is one feature wide. Lesson 4 applies to the group it would join: consumer live coaches have 2 to 206 ratings, while the apps with real use only record and summarise afterwards (Kin 1,618, Medcorder 999). My confidence that no consumer product states this feature is about 6.5 in 10. It is about 4 in 10 that no general assistant does it when asked. I tested nothing by hand.",
+   "matches": [
+    {
+     "name": "Filevine Depo CoPilot",
+     "maker": "Filevine",
+     "kind": "feature of a large product",
+     "url": "https://www.filevine.com/depo-copilot/",
+     "dates": "launched 2024, still sold",
+     "what_it_does": "A lawyer sets goals for a deposition. The software listens live and every few minutes marks each goal accomplished or at risk, with the transcript lines as evidence. The press release says it can detect evasive answers. Verified on the product page, press release and LawNext review.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Same mechanism, different person. It is for a lawyer at a laptop in a deposition, bought by a law firm. A patient, tenant or car owner cannot install it.",
+     "use_evidence": "No figures found. Sold inside Filevine's legal software.",
+     "tag": "verified"
+    },
+    {
+     "name": "Hedy",
+     "maker": "Hedy AI LLC",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/hedy-ai-meeting-coach-notes/id6502325255",
+     "dates": "2024 to now; version 3.20.0 on 17 December 2026",
+     "what_it_does": "Live conversation coach with a medical session type. You can type your goals as session context. It shows suggested questions and blind spots during the talk.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Its listing, patient page and help pages never say it tracks whether your own questions were answered. Its example blind spot is about what you have not mentioned. With your questions typed into the context it may do this in practice; I could not test it (inference).",
+     "use_evidence": "206 US App Store ratings. Its listing claims 50,000+ users (its own claim).",
+     "tag": "verified"
+    },
+    {
+     "name": "AgendaPilot 2.0 (app for the Omi wearable)",
+     "maker": "Neel (independent developer)",
+     "kind": "product",
+     "url": "https://h.omi.me/apps/category/conversation-analysis",
+     "dates": "listed December 2026; release date not shown",
+     "what_it_does": "You send your agenda before a call. It tracks each item live, nudges you, and afterwards lists what was covered, missed and needs follow-up.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Tracks whether you raised each item, not whether the other person answered it. Needs an Omi pendant. Aimed at work calls.",
+     "use_evidence": "17 installs shown on the Omi marketplace.",
+     "tag": "verified"
+    },
+    {
+     "name": "AI Doctor Notes Recorder",
+     "maker": "Dreamlab Solutions LLC",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/ai-doctor-notes-recorder/id6760372415",
+     "dates": "released April 2026, updated 21 December 2026",
+     "what_it_does": "Shows your open questions on screen at the visit: \"Tick them off as the doctor answers.\" Also records and summarises the visit on the phone.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "You tick by hand. The app does not listen for the answer or tell you what was missed.",
+     "use_evidence": "4 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "VisitRecall",
+     "maker": "Upper Upland Ventures, Inc.",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/visitrecall/id6756154069",
+     "dates": "2026; Apple's lookup returned nothing for it in the US or UK, so it may be withdrawn",
+     "what_it_does": "\"As your doctor speaks, VisitRecall suggests the questions you should ask, right now, while you still can.\"",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Suggests new questions. Does not hold your own questions or judge whether they were answered.",
+     "use_evidence": "3 ratings (from a stored copy of the listing).",
+     "tag": "verified from a stored copy"
+    },
+    {
+     "name": "My Doctor Friend (Visit Companion)",
+     "maker": "My Doctor Companion, Inc.",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/my-doctor-friend/id6751862897",
+     "dates": "released January 2026",
+     "what_it_does": "Listens at the appointment and suggests questions to ask in real time, then gives a summary.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Suggests questions. No list of your own questions and no answered-or-not.",
+     "use_evidence": "39 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "Meeting Intelligence: AI Notes",
+     "maker": "Edgepoint Solutions LLC",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/meeting-intelligence-ai-notes/id6758681642",
+     "dates": "released February 2026",
+     "what_it_does": "While recording you can type a question. It shows the transcript lines if the matter came up and says so if it did not. It also puts a question worth asking on the lock screen.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "You must ask each time. It is built for work meetings, not a visit to a doctor or garage.",
+     "use_evidence": "4 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "Convinco and other live sales copilots",
+     "maker": "Convinco; an unnamed macOS sales coach on Hacker News",
+     "kind": "product",
+     "url": "https://dev.to/anatolii_lavryk_463472d03/how-convinco-helps-you-hit-every-meddpicc-qualifying-question-live-3jkm",
+     "dates": "2025 to 2026",
+     "what_it_does": "Listens to a sales call and prompts the seller with the qualifying question not yet covered. The Hacker News coach keeps unanswered questions in its call memory.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Built for the seller, on a computer, during a sales call. The buyer has no equivalent.",
+     "use_evidence": "Not found.",
+     "tag": "verified from the makers' own posts"
+    },
+    {
+     "name": "Hearo Care",
+     "maker": "Hearo (Denmark)",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=dk.hearo.app",
+     "dates": "2026",
+     "what_it_does": "Records a talk with a doctor, hospital or council. The summary names what is not settled yet and gives short check questions to ask before you leave.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Works from its own summary, not from your questions. Not clearly live.",
+     "use_evidence": "Google Play shows \"0+\" downloads.",
+     "tag": "verified"
+    },
+    {
+     "name": "TalkPilot AI",
+     "maker": "Allign Inc.",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/id6763953639",
+     "dates": "released May 2026, version 2.12 on 21 December 2026",
+     "what_it_does": "Listens to both people and shows one short line when the other person stops: what to say or ask next.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "No list of your questions and no answered-or-not. Still true in the newest version.",
+     "use_evidence": "3 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "Microsoft Copilot in Teams meetings",
+     "maker": "Microsoft",
+     "kind": "feature of a large product",
+     "url": "https://support.microsoft.com/en-us/office/use-copilot-in-microsoft-teams-meetings-0bf9dd3c-96f7-44e2-8bb8-790bedf066b1",
+     "dates": "2023 to now",
+     "what_it_does": "Answers typed questions about the meeting while it is going on, for example how a participant responded to a proposal.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Online work meetings inside one organisation, and only when you ask.",
+     "use_evidence": "Large, no figure checked.",
+     "tag": "verified"
+    },
+    {
+     "name": "Unanswered Question Finder",
+     "maker": "unknown",
+     "kind": "browser extension",
+     "url": "https://addons.mozilla.org/api/v5/addons/search/?q=unanswered%20questions",
+     "dates": "listed December 2026",
+     "what_it_does": "Finds questions on a web page that are never answered and marks them.",
+     "closeness_1_to_10": 2,
+     "how_it_differs": "Written text on a page, not a live talk.",
+     "use_evidence": "0 users.",
+     "tag": "verified from the store's search answer only"
+    },
+    {
+     "name": "\"did-they-answer\" projects on GitHub (five)",
+     "maker": "several individuals",
+     "kind": "open source",
+     "url": "https://api.github.com/search/repositories?q=did+they+answer",
+     "dates": "August to December 2026",
+     "what_it_does": "Judge whether written replies by ministers and governments answer the question asked.",
+     "closeness_1_to_10": 2,
+     "how_it_differs": "Written public replies, after the fact. Nothing live and nothing personal.",
+     "use_evidence": "0 stars each.",
+     "tag": "verified from GitHub's search answer; repositories not opened"
+    }
+   ],
+   "assistants_checked": "ChatGPT: since July 2026 its voice mode can be told to stay quiet and listen (verified in Android Authority). So a person could give it three questions and ask what was left unanswered (inference). I found no page describing this use, and I did not test it. Gemini Live: Google's announcement of its biggest upgrade covers doing tasks in your apps while you talk; nothing about listening to a talk with another person (verified on Google's blog). Microsoft Copilot in Teams answers questions about a work meeting live, on request (verified). Siri, Meta AI, Alexa, Doubao, Samsung, Xiaomi and Huawei: one English and one Chinese web search found no such feature; Pixel and Galaxy results were about the assistant making phone calls for you (reported, titles only). Even Realities glasses show prompts from uploaded notes during a talk (verified in T3; the maker's page refused). This check is thin and nothing was tried by hand.",
+   "limited_searches_run": [
+    "Apple search interface: about 55 searches in 10 countries (us 27, gb 3, de 4, fr 3, jp 4, kr 3, cn 5, in 2, br 2, es 2), in English, German, French, Japanese, Korean, Chinese, Portuguese and Spanish; 4 failed, 9 returned nothing; 930 different app descriptions scanned by keyword; about 35 listings read",
+    "Google Play: 1 web search limited to play.google.com; 4 listings opened (PrimeMe, Rootwise, AiCopal, Hearo Care)",
+    "GitHub: 16 searches through GitHub's own search interface with different wordings, and 1 web search limited to github.com",
+    "Chrome Web Store and Firefox add-ons: 2 web searches limited to both stores; 6 searches through the Firefox add-on store's own interface; 1 Chrome listing opened (Asq); Firefox listing pages refused",
+    "Hacker News: 16 searches (8 over everything, 8 over stories since July 2024) and 1 comment read",
+    "Product Hunt: 1 web search limited to producthunt.com; no pages opened",
+    "Patents: 1 search on Google Patents (no results, then blocked), 2 web searches for patents, 1 patent opened (US 7,818,179, not relevant)",
+    "Ordinary web searches: about 30, in English, German, French and Spanish, Japanese, Korean and Chinese"
+   ],
+   "sharpest_uncovered_form": "A phone app for one ordinary person, used in the room with a doctor, garage, landlord or bank. You say two or three questions beforehand. The app judges by itself whether the other person's reply answered each one, and shows privately, while you are still there, \"not answered: the total price\". No product I found states this. Already covered: the manual tick (AI Doctor Notes Recorder), the automatic judgement for lawyers (Filevine Depo CoPilot), agenda tracking on a wearable (AgendaPilot on Omi) and live suggested questions (Hedy, VisitRecall, My Doctor Friend).",
+   "worth_a_hard_search": true,
+   "could_not_check": [
+    "Whether ChatGPT, Gemini or Hedy already does this when you simply tell it your questions first. Nothing was tested by hand. This is the largest gap.",
+    "A proper patent search: Google Patents blocked me after one search. US 12,295,696 and US 10,714,079 appeared in results and would not open.",
+    "Product Hunt, Reddit and Firefox add-on listing pages, Even Realities' own page and Filevine's support article all refused to load.",
+    "Chinese mini-programs, Doubao's own features, and Japanese and Korean stores beyond Apple's search. The non-English Apple searches returned few results, so they are weak evidence.",
+    "Google Play has no search interface I could call, so Android is covered by one web search and four listings.",
+    "Research prototypes (LlamaPIE, Jarvis, a survey of overhearing agents, an MIT wearable for critical thinking) were seen in search results only and not opened.",
+    "Whether VisitRecall is still on sale, and how many people use Filevine Depo CoPilot.",
+    "Recruiting tools that detect interview questions live (Evidenced and others) were seen in results only."
+   ],
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Japanese",
+    "Korean",
+    "Chinese"
+   ],
+   "sources_read": 41
+  },
+  "quick did-you-miss-it": {
+   "notes_file": "/home/user/wheee/round-two/research/quick-checks/did-you-miss-it.md",
+   "verdict": "close things exist but none is the same",
+   "reason": "After about 75 searches and 35 sources opened, I found nothing that does the three things together: holds notifications back without saying which, as a test; measures whether the person went looking; then reports the count and asks whether the rest should stay gone. (inference from the searches)\n\nEverything around that kernel is taken. Apple (iOS 12, 2018), Android (9, 2018), Chrome (October 2025) and YouTube (test since 2025) already judge by what you did and then ask or act. They learn from notifications you were shown and ignored. This idea learns from notifications you were not shown and did not seek. An ordinary person would call the result similar but not the method. Filters that hold things back and show a summary are common. FilterBox has 100K+ downloads and Nap 10K+. The tiny language-model pattern holds here too: NotiBrain 10+ downloads, NotifAI 100+, Smart Notifications Organizer 10+, Karui 5 ratings.\n\nOne correction to the inventor: \"Android only\" is out of date in part. Makers' App Store descriptions say iOS 27 added a Notification automation to Shortcuts. Six iPhone apps since September 2026 use it to read notification text, and Karui filters with it. Whether an iPhone app can see a later app-open, I did not check.\n\nI am about 7 in 10 sure that no product does the kernel. The gaps are Google Patents (refused), Chinese app stores, and Google Play, which I could only search through the web.",
+   "matches": [
+    {
+     "name": "Chrome: automatic removal of notification permission",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://blog.google/chromium/automatic-notification-permission/",
+     "dates": "Announced 10 Oct 2025, Chrome on Android and desktop",
+     "what_it_does": "Removes a site's notification permission by itself when the person has not engaged and the site sends many. Tells the person. Can be undone or switched off.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Judges by ignoring notifications that were shown, not by a hidden test. Websites only, not apps. No daily count of what you went looking for.",
+     "use_evidence": "All Chrome users. Google says under 1% of notifications get any interaction, and its test showed only a minimal change in total notification clicks.",
+     "tag": "verified"
+    },
+    {
+     "name": "PrefMiner",
+     "maker": "University College London (Mehrotra, Hendley, Musolesi)",
+     "kind": "research prototype",
+     "url": "https://discovery.ucl.ac.uk/id/eprint/10051130/1/Mehrotra_PrefMiner_GetMobile.pdf",
+     "dates": "2016",
+     "what_it_does": "Learns rules from which notifications a person dismisses, then asks the person to accept each rule.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Asks openly, rule by rule. Never hides anything as a test and never measures whether you sought it.",
+     "use_evidence": "Never a product. In its field study 179 rules were suggested and 56.98% accepted (figures seen in the authors' 2017 survey, arXiv 1711.10171, not in the original paper).",
+     "tag": "reported"
+    },
+    {
+     "name": "iOS 12 prompt to keep or stop notifications you do not interact with",
+     "maker": "Apple",
+     "kind": "feature of a large product",
+     "url": "https://www.macrumors.com/guide/ios-12-notification-changes/",
+     "dates": "2018 onward",
+     "what_it_does": "The iPhone asks whether you want to go on receiving notifications from an app if you have been getting a lot and have not been interacting with them.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Shows everything. Asks per app. No hidden test and no count.",
+     "use_evidence": "Built into every iPhone since 2018.",
+     "tag": "verified from MacRumors' guide, not from Apple's own page"
+    },
+    {
+     "name": "Android 9 'Stop notifications' suggestion",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://slate.com/technology/2018/09/google-android-phone-push-notifications.html",
+     "dates": "2018 onward",
+     "what_it_does": "If you keep dismissing an app's notifications, Android may offer 'Stop notifications' under one of them.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Judges by dismissing what was shown. No hidden test, no nightly report.",
+     "use_evidence": "Built into Android since 2018.",
+     "tag": "verified from Slate"
+    },
+    {
+     "name": "FilterBox Notification Manager",
+     "maker": "Ruoxin He (catchingnow)",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=com.catchingnow.np",
+     "dates": "Alive, updated 12 Dec 2026",
+     "what_it_does": "An offline AI that watches your behaviour on the phone, learns from your usage, blocks notifications in real time and keeps a full history.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Blocks openly, and everything is visible in the history. No test of whether you went looking. No nightly verdict.",
+     "use_evidence": "100K+ downloads on Google Play.",
+     "tag": "verified"
+    },
+    {
+     "name": "Smart Notifications Organizer",
+     "maker": "fareagle",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=com.fareagle.apps.notificationorganizer",
+     "dates": "Updated 28 Nov 2025",
+     "what_it_does": "Uses usage-stats access to learn your habits, holds low-priority notifications back and shows a batch summary.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "No hidden test. Does not report what you sought out.",
+     "use_evidence": "10+ downloads.",
+     "tag": "verified"
+    },
+    {
+     "name": "Karui Notifications",
+     "maker": "Justin Henry Garcia",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/karui-notifications/id6814134614",
+     "dates": "First released 28 Sep 2026, updated 23 Dec 2026",
+     "what_it_does": "On iPhone, with a Shortcut and a Focus, judges each notification, keeps promotions quiet, lets friends through, and gives a daily summary of what it kept quiet.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "An AI decides by content. It does not hide as a test and does not measure whether you went looking. It does show that part of the idea can be built on iPhone.",
+     "use_evidence": "5 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "YouTube push notification test",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://www.androidcentral.com/apps-software/youtube/youtubes-latest-experiment-means-the-bell-icon-might-not-actually-do-anything",
+     "dates": "Test since early 2025",
+     "what_it_does": "Stops pushing alerts from channels you rarely engage with, even if you chose 'All'.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Holds back silently, but never tells you and never asks. One app only. Run for the company's benefit.",
+     "use_evidence": "A small group of users, per Android Central.",
+     "tag": "verified from Android Central"
+    },
+    {
+     "name": "Pixel Notification Organizer and Android 17 'Notification Intelligence'",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://support.google.com/pixelphone/answer/16691280?hl=en",
+     "dates": "Organizer late 2025; grouped as Notification Intelligence 28 Aug 2026",
+     "what_it_does": "Sorts promotions, news, social and suggested content into silent bundles. On by default on Pixel 9 and later in six countries.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Sorts by type of content. Nothing is hidden as a test and nothing is measured.",
+     "use_evidence": "Pixel 9 and later.",
+     "tag": "verified"
+    },
+    {
+     "name": "Apple Reduce Interruptions and priority notifications",
+     "maker": "Apple",
+     "kind": "feature of a large product",
+     "url": "https://www.courier.com/blog/ios-27-notifications-marketers",
+     "dates": "iOS 18.1 (2024) to iOS 27 (2026)",
+     "what_it_does": "Silences notifications the model judges less important and moves important ones to the top.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Judged by content. No test of what you seek and no report.",
+     "use_evidence": "Apple Intelligence iPhones (15 Pro and later).",
+     "tag": "verified from a secondary guide that quotes Apple Support"
+    },
+    {
+     "name": "Xiaomi Unimportant Notifications",
+     "maker": "Xiaomi",
+     "kind": "feature of a large product",
+     "url": "https://ximitime.com/unimportant-notifications-starts-working-in-hyperos-2-0-on-xiaomi-devices-17658/",
+     "dates": "In MIUI, removed in HyperOS 1.0, back in HyperOS 2.0 (Oct 2024)",
+     "what_it_does": "Files low-priority notifications into one folded section by itself.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Folds them where you can see them. No test.",
+     "use_evidence": "Xiaomi phones. How it decides was not stated in the source.",
+     "tag": "verified from XimiTimes"
+    },
+    {
+     "name": "Nap: notification manager",
+     "maker": "Joao Martins Costa",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=io.leao.nap",
+     "dates": "Last updated 30 Oct 2025",
+     "what_it_does": "Dismisses notifications of apps you choose during a 'nap' and gives a summary at the end.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "You choose the apps and the times. Nothing is secret and nothing is measured.",
+     "use_evidence": "10K+ downloads.",
+     "tag": "verified"
+    },
+    {
+     "name": "Echo Notification Lockscreen",
+     "maker": "The team behind Prim (Xuwen Cao, Yin Yin Wu)",
+     "kind": "dead product",
+     "url": "https://techcrunch.com/2014/07/17/with-echo-the-team-behind-laundry-startup-prim-fights-push-notification-overload/",
+     "dates": "Launched 2014; I did not check when it died",
+     "what_it_does": "Sorted notifications by itself into work, social, media, priority and spam. The phone woke only for priority.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Sorting, not testing.",
+     "use_evidence": "Makers claimed 25% of first users opened it daily.",
+     "tag": "verified from TechCrunch"
+    },
+    {
+     "name": "OffHours",
+     "maker": "OffHours",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=com.offhours.app",
+     "dates": "Updated 23 Dec 2026",
+     "what_it_does": "Holds Gmail and work-app notifications on a schedule and keeps held counts inside the app.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "A schedule you set yourself. No test.",
+     "use_evidence": "5K+ downloads.",
+     "tag": "verified"
+    },
+    {
+     "name": "NotifAI, NotiBrain, Aura Filter, NotifyFlow",
+     "maker": "Four small makers",
+     "kind": "product",
+     "url": "https://play.google.com/store/apps/details?id=com.notibrain",
+     "dates": "2025 to 2026",
+     "what_it_does": "AI summaries, AI sorting and rules for Android notifications.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "None runs a hidden test or reports what you sought.",
+     "use_evidence": "NotifAI 100+ downloads; NotiBrain 10+; Aura Filter 2 upvotes on Product Hunt; NotifyFlow 1K+.",
+     "tag": "verified"
+    },
+    {
+     "name": "Notification Digest Manager",
+     "maker": "Unknown",
+     "kind": "browser extension",
+     "url": "https://addons.mozilla.org/addon/notification-digest-manager/",
+     "dates": "Jan 2026",
+     "what_it_does": "Queues website notifications into two daily digests in Firefox.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Open batching. No test.",
+     "use_evidence": "0 daily users.",
+     "tag": "verified"
+    },
+    {
+     "name": "US patent 10,832,160, Predicting user attentiveness to electronic notifications",
+     "maker": "IBM",
+     "kind": "patent",
+     "url": "https://patents.google.com/patent/US10832160B2/en",
+     "dates": "Priority 27 Apr 2016, granted 10 Nov 2020",
+     "what_it_does": "Picks a delivery time from the user's past responses, and classes each response as attended, deferred or ignored.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Every notification is still delivered. No claim covers holding one back to see whether the user seeks it.",
+     "use_evidence": "Not applicable.",
+     "tag": "verified through a summarising fetch of a stored copy; claim text not read word for word"
+    },
+    {
+     "name": "Samsung Device Care ad-notification blocking",
+     "maker": "Samsung",
+     "kind": "feature of a large product",
+     "url": "https://m.gsmarena.com/samsung_is_now_blocking_apps_that_spam_your_notifications_with_ads-news-72773.php",
+     "dates": "May 2026, One UI 8.5",
+     "what_it_does": "Detects apps that send frequent ad notifications and puts them into deep sleep.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Judges the app's content, not your behaviour.",
+     "use_evidence": "Samsung phones on One UI 8.5.",
+     "tag": "verified from GSMArena"
+    }
+   ],
+   "assistants_checked": "Google: has the nearest things, and none hides notifications as a test. Android 9 offers 'Stop notifications' after repeated dismissals (verified, Slate). The Pixel Notification Organizer is on by default on Pixel 9 and later (verified, Google help page). Android 17 QPR2 Beta 4 grouped summaries, organizer and cooldown under 'Notification Intelligence' on 28 Aug 2026 (verified, Droid Life). User-written 'Notification rules' were seen in Android 17 Beta 3 (verified, Android Authority). Chrome removes unused sites' permission by itself and tells you (verified, Google blog). YouTube is testing silent withholding of pushes from channels you ignore (verified, Android Central).\n\nApple: the iOS 12 prompt, Reduce Interruptions, priority notifications and summaries, with new models in iOS 27 (verified from MacRumors and Courier, not from Apple's own pages). A patent application published 6 Aug 2026 covers deciding whether to interrupt, and a summary of what was missed (verified, MacRumors). No hidden test. iOS 27 also added a Notification automation in Shortcuts that small apps now build on (verified from six App Store descriptions).\n\nSamsung: ad-notification blocking in Device Care, May 2026 (verified, GSMArena). One UI 9 priority notifications seen only as a search result.\n\nXiaomi: Unimportant Notifications, back in HyperOS 2.0 (verified, XimiTimes).\n\nChatGPT, Meta AI, Copilot, Alexa, Doubao, Huawei and Honor: one English and one Chinese web search found no notification-holding feature. I opened no page for any of them, so this is 'not found in a light search', not 'does not exist'.",
+   "limited_searches_run": [
+    "Apple search interface: about 40 queries in 9 countries (us, gb, jp, kr, cn, de, fr, br, in) in 7 languages; 361 app descriptions scanned by keyword. Found Karui and six iOS 27 notification-history apps. Nothing does the kernel. A few queries failed or returned nothing.",
+    "Google Play by web search limited to play.google.com: 4 wordings (held back or withheld with a daily report; learns which you never open; experiment or trial with 'see if you miss'; audit of which you never tap). 11 listings opened. Nothing does the kernel.",
+    "GitHub repository search interface: 14 queries, among them 'notification holdout android', 'notification experiment suppress android usage stats', 'notification scream test', 'withhold notifications', 'notification detox android', plus Chinese and Japanese wordings. Narrow ones returned 0 to 2 repositories, none relevant.",
+    "GitHub by web search limited to github.com: 2 wordings. Found Bundel, the Digital Wellbeing Experiments toolkit and a notification logger. Nothing relevant.",
+    "F-Droid notification category read in full: 38 apps. Filters, loggers, readers, forwarders. Nothing does the kernel.",
+    "Chrome Web Store and Firefox add-ons by web search limited to each site: 2 wordings. One Firefox add-on found (Notification Digest Manager, 0 users). Chrome returned only a do-not-disturb extension.",
+    "Hacker News Algolia interface: 13 queries, among them 'notification scream test', 'withhold notifications experiment', 'notification holdout personal', 'held back notifications', 'which notifications do I actually need'. Scanned by keyword all 169 comments on 'Show HN: DoNotNotify' (347 points) and 46 on its follow-up. People asked for a digest and for AI sorting. Nobody mentioned a hidden test.",
+    "Product Hunt by web search limited to producthunt.com: 1 wording. Titles seen: Daywise, DoNotNotify, Aura Filter, NotifyFlow, NotiKeep, NotiLens, Faraday. Pages refused; Aura Filter read through a copy on hunted.space.",
+    "Patents: 4 web searches with claim-like wordings (withholding a subset and determining whether the user launches the application; a test period; a report of suppressed notifications). Google Patents refused direct reading. US 10,832,160 read through a stored copy. Four other titles returned but not read.",
+    "Research: 5 OpenAlex queries and 3 web searches. Read the related work of an August 2026 paper on wanted features of intelligent notification systems, and keyword-scanned the 2017 survey by the PrefMiner authors. Neither describes an unannounced holdout.",
+    "Ordinary web searches in Chinese, Japanese, Korean, German, Russian, and Spanish with Portuguese: only settings guides and write-ups of BuzzKill, DoNotNotify and Daywise."
+   ],
+   "sharpest_uncovered_form": "The unannounced holdout with a behavioural readout. The phone picks, at random and without saying which, a share of today's notifications from sources it has no reason to protect. It never holds calls, codes, alarms or named people. For each held item it records one fact: did you open that app or conversation before the reveal? At night it gives the count, lists what you sought and what you did not, and offers one tap to keep the unsought sources quiet.\n\nThe measure is the new part. Everything found learns from 'shown and ignored'. This learns from 'hidden and not sought', and shows the person their own number. Nothing found does either.",
+   "worth_a_hard_search": true,
+   "could_not_check": [
+    "Google Patents refused direct reading. US 10,832,160 was read only through a summarising fetch of a stored copy dated 21 Oct 2026; I did not see the claim text word for word.",
+    "Four patents were returned by title only and are scanned images at the patent office: 'Adaptive notifications' (EP 2698016, US 8,655,321), US 9,306,888 (filtering notifications by a user's action), US 10,462,281 (notification suppression), US 11,237,885 (notifications and app-launching behaviour). Their claims should be read.",
+    "Google Play has no search I could use directly. Web searches limited to the site miss small apps.",
+    "Product Hunt, Indie Hackers, AlternativeTo and one Android Authority page (Pixel priority notifications) refused me. I did not try Reddit.",
+    "Chinese app stores and mini-programs.",
+    "ChatGPT, Meta AI, Copilot, Alexa, Doubao, Huawei, Honor and Samsung One UI 9: search results only, no page opened.",
+    "Apple's own pages on the iOS 27 Shortcuts notification automation. I saw it only in app makers' descriptions. I did not check whether an iPhone app can see a later app-open or hold back single notifications.",
+    "I tried no app by hand. All descriptions are the makers' own words.",
+    "The Hacker News threads, the 2017 survey and the 2026 paper were scanned by keyword or read in part, not in full.",
+    "Whether Daywise is still alive and when Echo died.",
+    "The studies behind the need (Fitz 2019, Dekker 2025, Pielot and Rello 2017) were not read; that was outside this task."
+   ],
+   "languages": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Russian",
+    "Spanish",
+    "Portuguese"
+   ],
+   "sources_read": 35
+  },
+  "quick what-you-told-sam": {
+   "notes_file": "/home/user/wheee/round-two/research/quick-checks/what-you-told-sam.md",
+   "verdict": "close things exist but none is the same",
+   "reason": "I found no product, add-on, open-source project, patent or research prototype built to hand a person their own past advice to friends, word for word, when they describe a trouble (inference from about 40 web searches and about 85 searches inside the App Store in 9 countries, Google Play, GitHub and Hacker News; 424 App Store and 82 Play descriptions read). What exists falls in three groups. (1) Large assistants that now read your messages and would probably do it if you thought to ask: ChatGPT's Apple Messages plugin on Mac (August 2026), Siri AI (iOS 27.3), Gemini's Google Messages connector (22 Dec 2026). None offers it, none shows only your own words, and I found nobody who reports doing it. (2) Small apps and open-source tools that answer questions from your exported chats (Chatrix, Chat Explorer, knowledge-base, EgoVault, LifeOS): general archives with 0 to 1 ratings or 0 stars. (3) \"Talk to your past self\" tools (Pratibmb, Gecmisteki Ben, MiniiMe) that write new sentences in your voice or answer from a diary, with 0 to 1 ratings. The sister idea \"It Was Fine\" is nearer to taken: five tiny apps do the typed-in version with 0 to 2 ratings, and one (Level Mind) uses almost the same sentence, but none reads old messages. How sure I am that the framed idea is not built: about 7 or 8 in 10. Weak spots: patents (Google Patents refused me), extension-store pages (refused), Chinese mini-programs, and I could not try the assistants by hand.",
+   "matches": [
+    {
+     "name": "ChatGPT Apple Messages plugin",
+     "maker": "OpenAI",
+     "kind": "feature of a large product",
+     "url": "https://proton.me/blog/chatgpt-apple-messages",
+     "dates": "Launched August 2026 (as described by Proton; OpenAI's own page not opened)",
+     "what_it_does": "Lets ChatGPT read, search and summarise iMessage, SMS and RCS history on an Apple silicon Mac, when asked. In ChatGPT Work and Codex in the desktop app.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "It does this only if the person thinks to ask for their own advice, which is the thing they have forgotten. The machine writes the answer and by default adds its own advice. Mac only. That it would return your own advice word for word is my inference; I could not try it.",
+     "use_evidence": "Not known. I found no account of anyone using it this way.",
+     "tag": "verified that it exists; inference that it could do the task"
+    },
+    {
+     "name": "Siri AI personal context (iOS 27.3)",
+     "maker": "Apple",
+     "kind": "feature of a large product",
+     "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+     "dates": "iOS 27.3, 14 December 2026, beta",
+     "what_it_does": "Answers questions using your messages, mail, photographs and voicemails.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Answers one question when asked. None of Apple's ten examples is about advice. Not offered on iPhone in the EU. Does not match a present trouble to a friend's past trouble unasked.",
+     "use_evidence": "Not known for this use.",
+     "tag": "verified"
+    },
+    {
+     "name": "Gemini Google Messages connector",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "url": "https://9to5google.com/2026/12/22/gemini-integration-google-mes",
+     "dates": "Beta from 22 December 2026, US English, flagship Android 17 phones",
+     "what_it_does": "Searches and summarises your text conversations and combines them with Gmail, Photos and Calendar.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Only when asked. Google's examples are a door code, party food, a vet appointment. Covers SMS and RCS only, not WhatsApp.",
+     "use_evidence": "Three days old, beta.",
+     "tag": "verified"
+    },
+    {
+     "name": "Chatrix",
+     "maker": "Cheng-Yu Chen",
+     "kind": "product",
+     "url": "https://apps.apple.com/jp/app/id6829440512",
+     "dates": "Released 16 November 2026",
+     "what_it_does": "Imports chat exports from LINE, WhatsApp, Telegram, KakaoTalk, Discord and others into one library. 'Ask Chatrix' answers questions about your chat history with links to the original messages.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "A general archive and question box. Nothing about advice, trouble or friends. You must know what to ask.",
+     "use_evidence": "0 ratings in the Japan store.",
+     "tag": "verified"
+    },
+    {
+     "name": "Chat Explorer",
+     "maker": "not noted",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/id6746960239",
+     "dates": "Released 15 May 2026, updated 19 December 2026",
+     "what_it_does": "Imports WhatsApp and Telegram exports, reads iMessage on Mac, and searches by meaning 'even when you've forgotten the original wording'.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Its examples are a restaurant, a promise, a joke. You must know what to look for. No matching of a present trouble to a past one.",
+     "use_evidence": "1 rating in the US store.",
+     "tag": "verified"
+    },
+    {
+     "name": "knowledge-base",
+     "maker": "gabrielkagan (GitHub)",
+     "kind": "open source",
+     "url": "https://github.com/gabrielkagan/knowledge-base",
+     "dates": "Created 3 May 2026",
+     "what_it_does": "Command-line tool over your own iMessage, WhatsApp and mail. Example in the README: kb ask \"what did I say about quitting my job in 2023\".",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "For programmers. A model writes the answer and cites dates and people. Not framed as your advice to friends.",
+     "use_evidence": "0 stars (from the search result).",
+     "tag": "verified"
+    },
+    {
+     "name": "Level Mind (for the sister idea 'It Was Fine')",
+     "maker": "not noted",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/id6757826473",
+     "dates": "Released 17 January 2026",
+     "what_it_does": "You log each spiral of fear by hand and what really happened. It then tells you: 'You've spiraled about texts 20 times. It was fine 19 times.'",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Closeness is for 'It Was Fine', not for 'What You Told Sam' (2). The worry must be typed in first. It does not read old messages. Four more apps do the same typed-in version: DidntHappen (0 ratings), Worrycast (0), Pragma (2), Aftersky (0).",
+     "use_evidence": "0 ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "Pratibmb",
+     "maker": "Tapas Kar",
+     "kind": "open source",
+     "url": "https://dev.to/tapas_kar/i-built-an-app-that-lets-you-chat-with-your-past-self-using-your-real-messages-4bfl",
+     "dates": "2026",
+     "what_it_does": "Imports eight kinds of chat history, finds messages by meaning, and lets you chat with 'yourself' in a chosen year.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "A model writes new sentences in your voice. It is for looking back, not for a moment of need, and does not show your real words.",
+     "use_evidence": "Not known.",
+     "tag": "verified"
+    },
+    {
+     "name": "Gecmisteki Ben ('Past Me'): voice chat",
+     "maker": "Dogu Sahin",
+     "kind": "product",
+     "url": "https://apps.apple.com/br/app/id6840213821",
+     "dates": "Released 24 December 2026",
+     "what_it_does": "iPhone app that rebuilds your past self from exported WhatsApp chats and answers in your cloned voice.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "New machine sentences in your style, not your real words. About nostalgia, not advice.",
+     "use_evidence": "0 ratings (one day old).",
+     "tag": "verified"
+    },
+    {
+     "name": "MiniiMe: Talk to Past You",
+     "maker": "Colin Boykin",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/miniime-talk-to-past-you/id6751153315",
+     "dates": "Released 20 August 2025",
+     "what_it_does": "A pixel journal. 'Chat with your MiniiMe from any year. Replies come only from what you actually wrote back then, in your own voice.'",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Shares the rule 'only your own words', but works on what you wrote in the app, not on messages to friends, and not on advice.",
+     "use_evidence": "1 rating in the US store.",
+     "tag": "verified"
+    },
+    {
+     "name": "Message Diary - ReMind",
+     "maker": "not noted",
+     "kind": "product",
+     "url": "https://apps.apple.com/app/id6769179581",
+     "dates": "Released 27 May 2026",
+     "what_it_does": "You save by hand the messages that helped you, and a widget shows one each day.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "By hand, and mostly other people's words to you, not your advice to them.",
+     "use_evidence": "4 ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "VR self-conversation (body swap with Freud)",
+     "maker": "Slater and others, University of Barcelona",
+     "kind": "research prototype",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6662659",
+     "dates": "Scientific Reports, 2019",
+     "what_it_does": "A person explains their trouble, swaps into another virtual body, hears themselves, gives advice, swaps back and hears their own advice played back.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "The advice is made in the session, not taken from old messages to friends. Needs a VR lab. 58 people; the outcome was what they said about change and help one week later, not what they did. I read the abstract and parts of methods and results, not the whole paper.",
+     "use_evidence": "A study, not a product.",
+     "tag": "verified in part"
+    },
+    {
+     "name": "Solodox",
+     "maker": "eamonwatson (GitHub)",
+     "kind": "open source",
+     "url": "https://github.com/eamonwatson/solodox",
+     "dates": "Created 18 October 2026",
+     "what_it_does": "The whole README is 'Reverse Solomon's Paradox yourself.'",
+     "closeness_1_to_10": 2,
+     "how_it_differs": "Unknown. I could not see the code, so I cannot say what it does. The closeness figure is a guess.",
+     "use_evidence": "0 stars.",
+     "tag": "verified README only"
+    },
+    {
+     "name": "MindTailor",
+     "maker": "academic authors (arXiv 2606.21930)",
+     "kind": "research prototype",
+     "url": "https://arxiv.org/abs/2606.21930",
+     "dates": "June 2026",
+     "what_it_does": "Writes emotional support for a person using their own earlier Reddit posts.",
+     "closeness_1_to_10": 2,
+     "how_it_differs": "Machine-written advice, the opposite of this idea. Abstract only read.",
+     "use_evidence": "A data set of 798 posts.",
+     "tag": "verified, abstract only"
+    },
+    {
+     "name": "WeChat assistant Xiaowei and the 'forward to WorkBuddy' door",
+     "maker": "Tencent",
+     "kind": "feature of a large product",
+     "url": "https://m.cls.cn/detail/2483522",
+     "dates": "Small test, September to October 2026",
+     "what_it_does": "Summarises recent chat when asked in a conversation. WeChat also lets you pass up to 100 messages at a time to Tencent's WorkBuddy.",
+     "closeness_1_to_10": 2,
+     "how_it_differs": "Reads recent messages only and keeps nothing. No search over years of chat.",
+     "use_evidence": "Small test.",
+     "tag": "verified"
+    }
+   ],
+   "assistants_checked": "ChatGPT: verified through Proton's article that OpenAI launched an Apple Messages plugin in August 2026 that reads, searches and summarises iMessage, SMS and RCS on a Mac when asked. Siri AI: verified on Apple's newsroom page of 14 December 2026 that it draws on messages, mail and photographs; none of the ten examples is about advice. Gemini: verified on 9to5Google (22 December 2026) that a beta connector searches and summarises Google Messages for US English users on flagship Android 17 phones. Meta AI: verified on WABetaInfo that WhatsApp's Side Chat answers about the one conversation you are in, for a very small number of users; it is not a search across all chats. WeChat: verified on Cailianshe that the assistant Xiaowei reads only recent messages when asked, in a small test. None of these offers \"your own advice to a friend\" as something it does, asked or unasked. That the first three would do it if given the right sentence is my inference; I could not try any of them. Samsung, Xiaomi, Huawei, Doubao, Alexa and Copilot: one web search, nothing relevant came up, no pages opened.",
+   "limited_searches_run": [
+    "Apple search interface, 42 searches in 9 countries (US, GB, DE, FR, JP, KR, CN, BR, IN), 424 listings, descriptions searched for 'advice you gave', 'your own advice', 'you told a friend', 'your own messages' and the same in Japanese, Chinese, Korean, German and French: no match",
+    "US App Store wordings: your own advice; advice you gave friends; what would you tell a friend; chat with past self messages; search my old messages AI; my own words advice; past self advice; reread old messages; chat history search semantic; advice from your past self; your texts wisdom; chat export AI memories advice; whatsapp chat AI search memories; imessage AI search; talk to your past self; ask your chats AI whatsapp telegram import; own words back",
+    "Other stores: GB (2), DE (4: eigener Rat Freund Nachrichten; Chatverlauf durchsuchen KI; was würdest du einem Freund raten; WhatsApp Chat Analyse KI Erinnerungen), FR (3), JP (4: 過去の自分 アドバイス; トーク履歴 検索 AI; 友達に言った言葉 自分; LINE トーク 分析 思い出), KR (4), CN (3: 聊天记录 分析 AI; 过去的自己 建议; 微信聊天记录 搜索 回忆), BR (2), IN (3)",
+    "Google Play: 8 searches on the store's own search page with 82 listings read, plus 2 web searches with site:play.google.com: chat statistics apps, export viewers and AI friends only",
+    "GitHub: 19 searches through the search interface (including the phrases 'advice you gave', 'your own advice', 'advice I gave' inside READMEs, 'solomon paradox', 'past self chat whatsapp', 'imessage RAG personal', 'whatsapp export RAG') plus 1 web search with site:github.com: found Solodox, knowledge-base, WhatsApp-Chat-RAG, EgoVault, LifeOS, Selfie, MiMessage, TelegramRAG, Fanad",
+    "Hacker News: 16 searches (9 over all posts, 7 over Show HN since January 2025): nothing close",
+    "Chrome Web Store and Firefox add-ons: 2 web searches limited to the two stores: only add-ons that search ChatGPT, Claude and Gemini history; listing pages would not open",
+    "Product Hunt: 2 web searches with site:producthunt.com: MiniiMe, dear past me, StillMe, Me.bot, Unsaid, Chat Insights; pages not opened",
+    "Patents: 5 web searches: only patents on suggested replies and mood assessment; Google Patents refused a direct request",
+    "Research: 3 web searches (arXiv and CHI wording, Solomon's paradox with chatbot, VR self-counselling): 2019 VR self-conversation study, CyberSelf, MindTailor, InnerPond",
+    "Ordinary web searches in Japanese, Chinese (2), Korean, German, Russian and Spanish: couple-chat analysers, mood diaries, news about assistants reading chats",
+    "Large assistants: 7 web searches and 5 pages read (Apple, 9to5Google, Proton, WABetaInfo, Cailianshe)"
+   ],
+   "sharpest_uncovered_form": "An app that, when you describe a trouble in your own words, finds by meaning the times a friend was in the same trouble and shows only what you yourself wrote to them, dated and word for word, with no machine advice added and without your having to know the advice exists. The three marks that nothing I found has together: (a) it answers a question the person does not know to ask; (b) it matches a present trouble to a friend's past one across different wording; (c) it adds no words of its own. The wall is thin: since August 2026 a Mac user with ChatGPT can probably get close with one sentence, and every neighbour that asks people to bring in old chats has 0 to 4 ratings. For \"It Was Fine\", the uncovered form is only the version that reads old messages and pairs each \"I'm sure it will go badly\" with what you wrote afterwards; the typed-in version exists at least five times with no users.",
+   "worth_a_hard_search": true,
+   "sources_read": 45,
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Japanese",
+    "Korean",
+    "Chinese",
+    "Portuguese",
+    "Spanish",
+    "Russian",
+    "Hindi (one App Store search, romanised)"
+   ],
+   "could_not_check": [
+    "I could not try ChatGPT, Siri AI or Gemini by hand, so 'it would work if you asked' is inference",
+    "Google Patents refused my direct request; one patent hit (US 11,768,879 'Advice presentation system') is a scanned PDF I could not read. Patents are the weakest part of this check",
+    "Chrome Web Store and Firefox add-on listing pages would not open (Chatfossil, Dabir); I saw search results only",
+    "Product Hunt pages not opened; Reddit not tried",
+    "GitHub refused individual repository pages, so star counts come only from search results; Solodox's code not seen; the PyPI page for chatself refused",
+    "Boing Boing, Devpost ('Past Me'), 36Kr and Springer refused or failed",
+    "Chinese mini-programs and anything inside WeChat cannot be searched from outside",
+    "Samsung, Xiaomi, Huawei, Doubao, Alexa and Copilot: one search, nothing relevant, no pages opened",
+    "OpenAI's own page on the Apple Messages plugin not opened; I rely on Proton's description",
+    "Slater and others 2019 was read in part only (abstract, parts of methods and results); the next researcher should read it in full, since it is the nearest test of hearing your own advice back and the inventor reported finding no such study",
+    "One German App Store search ('vergangenes Ich Chat') failed and was not retried"
+   ]
+  },
+  "hunt the-projects-own-list": {
+   "notes_file": "/home/user/wheee/round-two/research/hunters/the-projects-own-list.md",
+   "candidates": [],
+   "rejected": [
+    {
+     "product_or_need": "N196 Know whether the reviews in front of you can be believed (Fakespot 2016 to 1 July 2025; ReviewMeta, reported permanently down). NEAREST MISS.",
+     "why_rejected": "Fails the trap check. Tests 1 to 3 pass: Mozilla's own words were 'While the idea resonated, it didn't fit a model we could sustain' (verified), and a model built into the browser can now read reviews on the person's own computer at no cost. But that version is already on sale at least 15 times and almost nobody uses it. Verified on 25 Dec 2026: Null Fake about 1,000 Chrome users, Savinoo about 1,000, RateBud 730 daily Firefox users, Amazon No Fake 501, Review Radar 145, LegitScore 136, Review Guardian 77 ('On-device AI, no account'), ClearCart 56, TrueStarReview 10 ('100% local'), Review X-Ray 2, and five iPhone apps from 2026 with 0 ratings. Also: shopping assistants summarise reviews when asked (reported, not re-checked), and reviews written by a language model cannot be told from real ones by wording. My view (inference): this is the one case where 'exists, little use' may reflect lack of reach and trust and not lack of demand, but the rule has no exception for that. Fakespot's own user count could not be found."
+    },
+    {
+     "product_or_need": "N129 / N139 'What did they just say?' and N164 picking up the thread of a group conversation (Heard 2013, Kapture 2013, Apple Live Rewind and Siri Recap 2026)",
+     "why_rejected": "Fails the trap check: a large company is shipping it. Apple's statement (verified, 9to5Mac 14 Dec 2026): 'We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them ... we look forward to bringing them to more users soon.' So it is delayed, not dropped. A tiny app already does the phone version: Meeting Rewind (Feb 2026, keeps the last 15 seconds to 3 minutes, on-device transcript) has 0 ratings. N164 is not 'never done': Hearing Buddy (Sept 2025, free, 289 ratings) gives recaps of group conversations and taps the watch at your name or a question. The reason Apple held back (people nearby did not agree to be transcribed; a US state is looking at consent law; verified, Guardian 16 Dec 2026) applies to any maker."
+    },
+    {
+     "product_or_need": "N142 After losing something away from home, ask once and have every place asked (DoNotPay page 2021; registries Bounty 2018, Foundify 2022)",
+     "why_rejected": "Fails the trap check, and the need comes only a few times a year. In Japan it is not a failure: the company find has run a cross-venue search since 12 Dec 2025 with 20 operators and about 84,000 such enquiries in April 2026, found rate 19.3% against 14.5% (verified, company's own figures). Elsewhere the parts are on sale and tiny: Pine AI (calls for you, 148 ratings), OpenCall (7), Leximo (0), FoundIt (1 rating), and registries in Germany, France, Korea and Taiwan with 0 to 3 ratings. A GitHub project 'backtrack' describes exactly this idea (reported; page would not open). I did not find one product that takes the day's places from the phone and asks them all, but my search was too small to call it never done."
+    },
+    {
+     "product_or_need": "N198 Know what illness is going around where you live (Google Flu Trends, Sickweather, FluStar by IQVIA 2019 to 2022)",
+     "why_rejected": "Fails the trap check. The 'different now' version (sewage data shown as a local report) has been on sale for two years: Wastewater Trends (9 Dec 2024) has 9 ratings; Airborne (Dec 2026) 0; a Japanese map app (July 2026) 0; at least eight GitHub projects (reported). FluStar by IQVIA is one more dead attempt (28 ratings, 1.6 stars). I also found no measure of how many people want this. Kinsa's status could not be confirmed."
+    },
+    {
+     "product_or_need": "N194 Find out your blood pressure is high from the phone you already own (Instant Blood Pressure 2014 to 2015; Aktiia/Hilo camera app approved Oct 2024)",
+     "why_rejected": "Fails the trap check, and nothing shows the science has changed. Aktiia's fingertip-on-camera app got a European approval in Oct 2024 with no study data shared, was due in 2025, and has still not launched; the maker sells a band plus a cuff instead (verified). Phone-only apps appeared after the US rule change: iaso (27 Nov 2026) 0 ratings; Facilysis 73. A 2026 review says clinically acceptable accuracy remains a challenge (abstract only read; not read in full). A wrong 'you are fine' does harm."
+    },
+    {
+     "product_or_need": "'What are they building there?' (a slice of EveryBlock 2008 to 2018; UK PlanningAlerts 2006; DA Finder 2014)",
+     "why_rejected": "Fails the trap check and the need is not shown to be wide. UK PlanningAlerts closed 'due to the amount of time needed to maintain the many scrapers' (verified). The version that reads every council's register already exists: PlanWatch (378 UK authorities, 4.99 pounds a month), Planning Signal ('We read 2.7 million planning applications', free), and Australia's PlanningAlerts is 'still flourishing'. No use figures found. Strong for the few whose neighbour is building; idle curiosity for everyone else."
+    },
+    {
+     "product_or_need": "N125 Have something watched or listened for while you do something else",
+     "why_rejected": "Fails tests 4 and 6. The project's own finding stands: ChatGPT has watched live video and spoken first since 18 Dec 2026, and tiny described-event apps exist with no users. The listening half exists too (Hearing Buddy; Apple's sound recognition). One fresh App Store search found only ordinary security-camera apps."
+    },
+    {
+     "product_or_need": "N200 Be told the story of the place you are standing in (Google/Niantic Field Trip 2012 to 2019; Detour)",
+     "why_rejected": "Fails the trap check. The Field Trip idea is on sale exactly: Summer AI (May 2023, 'put your phone in your pocket, and Summer tells you about the places around you') has 19 ratings in two and a half years. Routes 615, Dex 137, Wrinkles 30. Hand-made tours have steady modest use (VoiceMap 3,476). Only the cost of content changed, which the rules say is not enough, and an assistant answers when asked."
+    },
+    {
+     "product_or_need": "N201 Find out what is on near you tonight (Plancast, Sosh, YPlan, Facebook Local)",
+     "why_rejected": "Fails the trap check twice. A large company has announced it: Meta's IRL app is listed in Apple's US store, expected 27 April 2027 (verified, IBTimes UK). And the need is served and used: Eventbrite 1,863,662 ratings, Posh 63,373, AllEvents 7,414."
+    },
+    {
+     "product_or_need": "N145 Decide what to watch tonight (Netflix Play Something, Max, Jinni)",
+     "why_rejected": "A large company ships it and a general assistant does it. Google put Gemini on Google TV in Sept 2025; its own example is 'Find me something to watch with my wife. I like dramas, but she likes lighthearted comedies' (verified). Not fully useful to one person alone either."
+    },
+    {
+     "product_or_need": "N195 At 2 a.m., tell whether a child's earache needs a doctor (University of Washington ear app 2019)",
+     "why_rejected": "Exists and is unused; not a need of the vast majority. The project note 'no app for parents found' is wrong: WavelyDx (2 Oct 2023), from the same team's company, has 13 ratings in three years, needs a paper funnel bought separately and a subscription."
+    },
+    {
+     "product_or_need": "N154 Know which teeth you missed (Oral-B and Philips coaching, Truthbrush)",
+     "why_rejected": "Large companies ship it and it is used: the Oral-B app has 204,542 ratings and Philips Sonicare 59,915 (verified). The note 'people still do not use it' is not supported. It needs the maker's own brush. I did not find an ordinary-brush-only coverage app in three searches, which is too little to call it absent."
+    },
+    {
+     "product_or_need": "N147 The yearly re-shop done for you (Look After My Bills, Flipper, Labrador)",
+     "why_rejected": "Does not help the same day, and bill-negotiating agents are already on sale (Pine AI). Not re-verified: the pages on Look After My Bills and Ofcom's one-step switching refused me (403)."
+    },
+    {
+     "product_or_need": "Coach that watches your hands, check before the pay button, lit route home, feedback on how you come across, refunds from email, blind taste test, lapsed friends",
+     "why_rejected": "Already dropped by the project. Not handed back, as instructed."
+    },
+    {
+     "product_or_need": "Group 1 of the wide cast: products nobody wanted enough (Netflix Play Something, Plancast, Lexigogo, Circa, Quibi-style picks)",
+     "why_rejected": "The need itself was weak. Nothing has changed that."
+    },
+    {
+     "product_or_need": "Group 2: products whose science did not hold (Spritz speed reading, baby-cry translators, Instant Blood Pressure, Google Flu Trends)",
+     "why_rejected": "A candidate only if the science changed. I found no case where it has, apart from sewage data for illness, which fails the trap check above."
+    },
+    {
+     "product_or_need": "Group 3: products that needed special hardware (HAPIfork, Google Clips, OrCam, Kapture, Oral-B mirror mount, N153 eating pace, N158 heat warning)",
+     "why_rejected": "A device people already own still cannot do the job (a phone cannot measure the body's heat; eating pace needs earbuds worn at the table), or the phone version exists and is unused."
+    },
+    {
+     "product_or_need": "Group 5: products someone stopped (driving-test slot finders N146, Doubao phone agent N126, SketchFactor, Abridge consumer app, N165 who is in front of you, N167 weak voice made clear, N187 prepaid data, N189 and N162 informal transport and market prices)",
+     "why_rejected": "The objection still holds (slot watchers banned in the UK since May 2026; app makers refuse agents; Meta owns face naming; the voice maker now sells to phone makers; prepaid data depends on the operator), or the need is not one of the vast majority."
+    },
+    {
+     "product_or_need": "Rows 51 to 58 of the wide cast: Service, Remedy, Yohana, Manilla/Zumbox/Outbox/doxo, FileThis/Onedox, Settld, Lantern, Moves/Saga/Clockwise",
+     "why_rejected": "Records, planners, digital post boxes and trackers, which the brief rules out, or they need keeping a record before they help."
+    }
+   ],
+   "summary": "I hand back no candidates. From the project's own list, nothing honestly passes all six tests, so fewer than three pass: none do.\n\nWhat I did. I listed 60 dead, withdrawn or unused products from the long list, the strand notes, the candidate notes and the inventors' notes (section 1 of the notes file). I then made fresh checks on 14 needs: the seven the task named (N196, N164, N125, N198, N200, N201, N145) and seven more that looked open (N194, N195, N154, N142, N147, N129/N139, and one slice of EveryBlock). Six were searched properly. About 80 searches and page reads; about 49 sources opened and logged.\n\nWhat I found. Every need failed the trap check, in one of three ways: a small app already does the 'different now' version and almost nobody uses it; a large company ships it or has said it will; or it works and is used, but somebody with reach did it. The round's earlier lesson (many tiny apps with no users) held for on-device review checkers, sewage-based illness reports, phone-only blood pressure, the audio rewind, the walk-anywhere audio guide, lost-property registries and planning alerts.\n\nThe three nearest misses, in order:\n1. Reviews you can believe (after Fakespot). The best proof of demand on the list, in Mozilla's own words. But at least 15 successors exist, three run on the device at no cost, and the largest has about 1,000 users. This is the one case where low use may show lack of reach and trust and not lack of demand. That is my inference, and the rule as written still fails it.\n2. 'What did they just say?' The best-measured need. But Apple has built it and says it will release it 'soon', and bystander consent stopped it eleven days ago.\n3. Ask once for a lost thing. Used in Japan from the venue's side (about 84,000 enquiries in April 2026); tiny everywhere else; an occasional need.\n\nEight corrections to the project's notes (section 5), all verified: the ear app did ship to parents (WavelyDx, 13 ratings); Oral-B and Philips coaching apps are heavily used (204,542 and 59,915 ratings); N164 is not 'never done' (Hearing Buddy); Apple's rewind features are delayed, not dropped; some audio guides are used (VoiceMap 3,476, Routes 615); N142 is no longer 'unknown'; FluStar and Wastewater Trends should be added under N198; two review checkers have died, not one, and successors' user counts are now known.\n\nLimits. I read no study in full today; one review was read as an abstract only because the page then blocked me, and no verdict rests on it. I ran no proper patent search and did not open Product Hunt or Reddit. GitHub pages, and pages from Ofcom, Mozilla support and a few others, would not open. I tested no app by hand. Fakespot's user count and Kinsa's status were not found. Rating counts are a rough sign of use, not a count of users. Nothing was committed or pushed. I did not use memory, so nothing in this report comes from it.",
+   "considered_count": 60,
+   "sources_read": 49
+  },
+  "deep does-this-match": {
+   "notes_file": "round-two/research/candidates/does-this-match.md",
+   "verdict": "never done",
+   "verdict_reason": "I found no product, add-on, app, open-source project, patent or research prototype that waits on the review page of any site, compares it with the person's own earlier words (messages, calendar, first search), and speaks only on a mismatch. This holds for the idea as first described and for the sharpest form. It is a narrow \"never\". Every part exists somewhere. Google's free Gemini agent (14 Dec 2026) is \"quiet unless something is worth the nudge\" and catches a double-booking, but from the inbox after the booking, not on the page. Siri AI and Gemini in Chrome can do the check when asked. Banks, a fast-food group and scheduling pages build the same mismatch pop-up with facts they hold. The comparison itself exists in research (PACE) and in 0-star prototypes, so \"done only in research or demos\" is arguable. I am about 6 in 10 sure nothing does exactly this today. The search was thin in patents (Google Patents refused every request), Google Play and China.",
+   "closest_things": [
+    {
+     "name": "Gemini agent",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "dates": "14 December 2026",
+     "what_it_does": "Free Agent tab in Gemini. Morning rundown with schedule clashes. Through the day it stays quiet unless something is worth the nudge, for example catching a double-booking. Reads Gmail, Calendar and Drive; Google Messages texts soon, opt-in, on Android.",
+     "how_it_differs": "Works from the inbox and calendar after the booking. Not on the page before the button. Only calendar clashes are shown in the post.",
+     "use_evidence": "No figures. Rolling out in the US, Canada, Australia and South Korea.",
+     "status": "rolling out",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+     "tag": "verified"
+    },
+    {
+     "name": "Gemini in Chrome with saved skills",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "dates": "skills April 2026; applied automatically from 10 December 2026",
+     "what_it_does": "Reads the page, Gmail and Calendar. A saved skill is applied when it is relevant to the page and the task.",
+     "how_it_differs": "Google's examples all start with the person asking. Nothing says it speaks on a page with the panel shut (my reading).",
+     "use_evidence": "No figures.",
+     "status": "live on desktop Chrome",
+     "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+     "tag": "verified"
+    },
+    {
+     "name": "Siri AI (onscreen awareness and personal context)",
+     "maker": "Apple",
+     "kind": "feature of a large product",
+     "dates": "27.3 updates, 14 December 2026",
+     "what_it_does": "Sees the screen, reads the whole page in Safari, draws on messages and mail.",
+     "how_it_differs": "Every example is 'just by asking'. No unasked check. Not offered in the EU.",
+     "use_evidence": "No figures.",
+     "status": "live",
+     "url": "https://www.apple.com/newsroom/2026/12/things-to-try-with-siri-ai/",
+     "tag": "verified"
+    },
+    {
+     "name": "Magic Cue / Proactive Assistance",
+     "maker": "Google",
+     "kind": "feature of a large product",
+     "dates": "August 2025 on; Pixel 10 and 11",
+     "what_it_does": "Speaks unasked inside other apps, shopping apps included, using the screen, messages, mail and calendar.",
+     "how_it_differs": "It supplies a fact. No example compares what you are about to do with a fact, and none warns.",
+     "use_evidence": "Pixel only, seven countries. No figures.",
+     "status": "live",
+     "url": "https://support.google.com/pixelphone/answer/17579905?hl=en",
+     "tag": "verified"
+    },
+    {
+     "name": "ChatGPT dots",
+     "maker": "OpenAI",
+     "kind": "feature of a large product",
+     "dates": "Plus worldwide from 2 December 2026",
+     "what_it_does": "Unasked help from inbox and calendar. One example: spot a scheduling conflict at an event you are organising.",
+     "how_it_differs": "Not on the page you are on. Paid plan. OpenAI's own browser, Atlas, shut on 9 August 2026.",
+     "use_evidence": "No figures for dots.",
+     "status": "live",
+     "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+     "tag": "verified"
+    },
+    {
+     "name": "Customer is far away pop-up",
+     "maker": "Restaurant Brands International (Burger King, Popeyes, Tim Hortons apps)",
+     "kind": "feature of a large product",
+     "dates": "date not on the page",
+     "what_it_does": "At checkout, a pop-up if the delivery address or store is 1 km or more from where you are, or differs from your last good order. Buttons: Yes, Deliver Here or No, Change Address.",
+     "how_it_differs": "Built by the seller with facts the seller holds, in its own app. One pair of facts only.",
+     "use_evidence": "No figures on the page.",
+     "status": "live",
+     "url": "https://rbictg.atlassian.net/wiki/x/AQBNMwE",
+     "tag": "verified"
+    },
+    {
+     "name": "Confirmation of Payee",
+     "maker": "UK banks and Pay.UK, by regulator's direction",
+     "kind": "feature of a large product",
+     "dates": "2020 on",
+     "what_it_does": "Compares the name you typed with the name on the account and speaks on a no-match or close match.",
+     "how_it_differs": "The bank holds the true fact. Payments only. Not the person's own earlier words.",
+     "use_evidence": "Over 2 million checks a day, over 320 providers; 59% fewer wrong-account claims (Pay.UK figure quoted by the regulator, no method given).",
+     "status": "live",
+     "url": "https://www.psr.org.uk/media/ugtogbad/cp26-2-extending-specific-direction-17-july-2026.pdf",
+     "tag": "verified"
+    },
+    {
+     "name": "Calendar Overlay (YouCanBookMe) and Mutual availability (Calendly)",
+     "maker": "YouCanBookMe, Calendly",
+     "kind": "feature of a large product",
+     "dates": "dates not on the pages",
+     "what_it_does": "The person booking connects their own calendar. Clashing meeting slots are marked. YouCanBookMe's also works on Calendly pages.",
+     "how_it_differs": "Meeting slots only. Must be switched on. Shows all the time, not only on a clash.",
+     "use_evidence": "No figures.",
+     "status": "live",
+     "url": "https://ycbm.capacity.com/article/619193/overlay-your-availability-to-see-common-free-times",
+     "tag": "verified"
+    },
+    {
+     "name": "Hipmunk calendar overlay",
+     "maker": "Hipmunk",
+     "kind": "dead product",
+     "dates": "2011 to 23 January 2020",
+     "what_it_does": "Drew your Google Calendar over flight results and sorted by conflict.",
+     "how_it_differs": "Calendar only, at the search step, on one site.",
+     "use_evidence": "No figures. Neither obituary I read mentions the feature.",
+     "status": "dead",
+     "url": "https://techcrunch.com/2020/01/14/hipmunks-co-founders-tried-to-buy-it-back-before-the-shutdown/",
+     "tag": "reported"
+    },
+    {
+     "name": "PACE",
+     "maker": "Kim, Jang, Kim (EMNLP 2026)",
+     "kind": "research prototype",
+     "dates": "September 2026",
+     "what_it_does": "A test set of requests to an assistant that look fine but clash with the user's own records. First example: booking a restaurant against an existing commitment.",
+     "how_it_differs": "Requests made to an agent, synthetic people, no page and no product.",
+     "use_evidence": "Research only.",
+     "status": "paper",
+     "url": "https://arxiv.org/abs/2609.03293",
+     "tag": "verified"
+    },
+    {
+     "name": "PayAble AI Guardian",
+     "maker": "one developer",
+     "kind": "open source",
+     "dates": "November 2026",
+     "what_it_does": "For blind users. You say what you mean to pay. It compares merchant, amount and currency with the order and blocks a mismatch.",
+     "how_it_differs": "The intent is spoken to the tool for that purpose, not drawn from earlier messages or calendar. Sandbox only.",
+     "use_evidence": "0 stars.",
+     "status": "prototype",
+     "url": "https://github.com/miraclinejovita-svg/payable-ai-guardian",
+     "tag": "verified"
+    },
+    {
+     "name": "Second Glance booking check",
+     "maker": "small developer",
+     "kind": "product",
+     "dates": "updated November 2026",
+     "what_it_does": "Warns on the final booking page when price or trip length breaks a limit you set by hand. Shows both dates.",
+     "how_it_differs": "Knows nothing about what you said elsewhere.",
+     "use_evidence": "7 users, 0 ratings (from the quick check, not re-opened).",
+     "status": "live",
+     "tag": "reported"
+    },
+    {
+     "name": "Agent checkout checks (IntentGuard, AgentProof and others)",
+     "maker": "small developers",
+     "kind": "open source",
+     "dates": "August to November 2026",
+     "what_it_does": "Hold an AI agent's order against what the customer asked for and block on a mismatch.",
+     "how_it_differs": "The buyer is an agent, not the person.",
+     "use_evidence": "0 to 1 stars each (from the quick check).",
+     "status": "prototypes",
+     "tag": "reported"
+    },
+    {
+     "name": "US 9,141,940 B2, Checking electronic messages for compliance with user intent",
+     "maker": "Google",
+     "kind": "patent",
+     "dates": "filed 2008 and 2010, granted 22 September 2015",
+     "what_it_does": "Compares a message about to be sent with intention data drawn from the user's earlier messages and alerts on a discrepancy.",
+     "how_it_differs": "Email only. No product traced to it beyond the attachment prompt (my reading).",
+     "use_evidence": "None known.",
+     "status": "granted",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9141940",
+     "tag": "verified"
+    },
+    {
+     "name": "US 12,154,115 B2, discrepancy between preset data and input data",
+     "maker": "JPMorgan Chase",
+     "kind": "patent",
+     "dates": "filed 2022, granted 26 November 2024",
+     "what_it_does": "Alerts when a tip on a card payment is more than the tip the user preset in the app.",
+     "how_it_differs": "One field, inside the bank's own app.",
+     "use_evidence": "None known.",
+     "status": "granted",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12154115",
+     "tag": "verified"
+    },
+    {
+     "name": "Travel Scan: Flight Itinerary",
+     "maker": "small developer",
+     "kind": "product",
+     "dates": "2023",
+     "what_it_does": "Marks each flight on an itinerary Confirmed, Doesn't match or Not found against real flight data.",
+     "how_it_differs": "Checks against the airline's facts, not yours, and after booking.",
+     "use_evidence": "4 ratings.",
+     "status": "live",
+     "tag": "verified"
+    },
+    {
+     "name": "Tiny apps and extensions near the idea (ProofBefore, debunqed, 송금전톡, CartKey, Slotcheck, The Helper, CalPeek)",
+     "maker": "small developers",
+     "kind": "product",
+     "dates": "2026",
+     "what_it_does": "Scam second-look apps before paying, a pause at checkout, or your calendar shown beside a booking page.",
+     "how_it_differs": "None compares the page with what you said. You do the comparing, or the check is about scams.",
+     "use_evidence": "0 ratings each for the apps; 2 users each for the calendar extensions where a count is shown.",
+     "status": "live, almost unused",
+     "tag": "verified"
+    }
+   ],
+   "why_not_done_or_why_failed": "My reasoning from the findings. (1) No third party holds both halves. The page is in the browser; the words you said are in mail, chat and calendar. Until 2025 only the person joined them. Now Google and Apple do, inside their own assistants. (2) The slip is rare for any one person, so nobody looks for a guard. Every small neighbour has 2 to 61 users or 0 to 4 ratings. (3) Those who carry the cost build a narrow check or an undo themselves: banks, a fast-food group, China's railway (a free 30-minute refund for mistaken tickets since January 2026). They hold the true fact and need no install. (4) Sellers gain nothing from stopping a sale. (5) Two facts often differ for a good reason, so false alarms. (6) Phones are closed to this kind of helper. Who tried: Hipmunk did the calendar half at the search step from 2011 and died in 2020; its obituaries do not mention the feature. Second Glance does the review page against hand-set limits and has 7 users. Google patented the email half (2008 to 2015) and shipped only the attachment prompt, as far as I can see.",
+   "what_is_different_now": "Assistants got permissioned access to mail, calendar, the screen and (soon) texts in 2025 and 2026. A language model can read a messy review page where rules could not. Google has just shipped \"quiet unless two of your facts clash\" to the public, free, which shows the pattern is wanted by a product team and also that the ground is being taken. Bookings by AI agents have made \"does the order match what was asked\" a legal question, and the same check is being built for agents.",
+   "need_evidence": [
+    {
+     "claim": "33% of Canadians say they have made a costly booking error online; 10% incorrect travel dates, 13% flights booked too close together, 7% wrong accommodation, 2% wrong destination.",
+     "tag": "verified",
+     "source": "Travel Market Report on a Flight Centre Canada and YouGov poll",
+     "url": "https://www.travelmarketreport.com/canada/articles/travel-fails-1-in-3-canadians-make-booking-errors-when-planning-trips-online",
+     "measured": "prediction, attitude or self-report",
+     "read_in_full": true,
+     "note": "Article read, not the poll itself. Sample size not given. Paid for by a travel agency. 'Ever', not per year."
+    },
+    {
+     "claim": "Booking the wrong flight date or time was the top booking mistake (55% of those who had made one); 54% worry about booking a hotel for the wrong dates; 34% spend over 15 minutes re-checking.",
+     "tag": "verified",
+     "source": "Travel Weekly on a Skyscanner Australia poll, 2018",
+     "url": "https://www.travelweekly.com.au/article/skyscanner-reveals-the-top-booking-mistakes-made-by-aussie-travellers/",
+     "measured": "prediction, attitude or self-report",
+     "read_in_full": true,
+     "note": "Article read. Sample not given. Company poll."
+    },
+    {
+     "claim": "In a Japanese survey of 300 home travellers, 76% had some travel failure; the top ones were forgotten items (44.0%), an over-packed schedule (31.7%) and overspending (24.3%). A wrong booking date is not among the top answers reported.",
+     "tag": "verified",
+     "source": "Business Insider Japan, 2 October 2026",
+     "url": "https://www.businessinsider.jp/article/2610-travel-failure-pre-departure-causes/",
+     "measured": "prediction, attitude or self-report",
+     "read_in_full": true,
+     "note": "Cuts against the need for bookings."
+    },
+    {
+     "claim": "China's railway built a free 30-minute refund for tickets bought by mistake (from 19 January 2026). It gave no count of use.",
+     "tag": "verified",
+     "source": "Science and Technology Daily, 18 January 2026",
+     "url": "https://www.stdaily.com/web/gdxw/2026-01/18/content_463193.html",
+     "measured": "other",
+     "read_in_full": true,
+     "note": "Shows a large seller judged the slip common enough to act, and chose an undo, not a warning."
+    },
+    {
+     "claim": "11,214 data breaches from email sent to the wrong recipient were reported to the UK regulator since 2020; 1,519 in 2020 and 2,459 in 2025.",
+     "tag": "verified",
+     "source": "Intelligent CIO, 14 October 2026, a security firm's reading of the regulator's data",
+     "url": "https://www.intelligentcio.com/blog/2026/10/14/uk-organisations-report-over-26000-data-breaches-caused-by-staff-mistakes-since-2020/",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "Reported incidents by organisations, not personal mail."
+    },
+    {
+     "claim": "Monzo customers undid 1.6 million bank transfers in under a year with a 15-second undo, about 6,389 a day.",
+     "tag": "reported",
+     "source": "FStech, company figures, from the earlier hard search in this repository",
+     "url": "https://fstech.co.uk/fst/Monzo_Undo_Payments_Tool_323m_Accidental_Payments.php",
+     "measured": "outcome or behaviour",
+     "read_in_full": false,
+     "note": "Not re-opened by me. Payments, not bookings."
+    },
+    {
+     "claim": "M-Pesa had 12,000 reversal requests a day before its name pop-up.",
+     "tag": "verified",
+     "source": "TechCabal, 4 March 2025, company figures",
+     "url": "https://techcabal.com/?p=152951",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "No independent study found."
+    },
+    {
+     "claim": "No count of wrong-date, wrong-place or wrong-party bookings from any airline, railway, hotel group or ticket seller was found, and no parcel-carrier figure on old addresses. The booking half of the need rests on company polls.",
+     "tag": "inference",
+     "measured": "other",
+     "note": "A gap, stated plainly. I looked in English, Chinese and Japanese."
+    },
+    {
+     "claim": "A keen traveller pasted his trip into a chatbot before booking and got 12 warnings; the blog offers the prompt to others.",
+     "tag": "verified",
+     "source": "Points Path, 24 July 2026",
+     "url": "https://pointspath.com/blog/ai-stress-test-trip-prompt",
+     "measured": "other",
+     "read_in_full": true,
+     "note": "One person. Shows a want and also that the asked-for free way works."
+    }
+   ],
+   "remedy_evidence": [
+    {
+     "claim": "After UK banks began checking the typed name against the account name, customers' claims for payments sent to the wrong account fell from early 2020 and levelled off by the end of 2020. The slips the check can catch were about 25% of misdirected payments; some customers went ahead after a no-match; banks reported message and click fatigue.",
+     "tag": "verified",
+     "source": "Payment Systems Regulator, CP21/6, May 2021",
+     "url": "https://www.psr.org.uk/media/ehfnk4qh/cp21-6-confirmation-of-payee-call-for-views.pdf",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "Chapter 3 and the messaging section read in full, the rest skimmed. Six banking groups, Q3 2019 to Q4 2020, about 85% of Faster Payments. Before and after, no comparison group. No percentage in the text."
+    },
+    {
+     "claim": "Pay.UK reports a 59% reduction in claims for payments to the wrong account since the name check began; over 2 million checks a day.",
+     "tag": "verified",
+     "source": "Payment Systems Regulator, CP26/2, July 2026",
+     "url": "https://www.psr.org.uk/media/ugtogbad/cp26-2-extending-specific-direction-17-july-2026.pdf",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "Main text read in full. No method given for the 59%. Pay.UK's own page would not open."
+    },
+    {
+     "claim": "M-Pesa's Yes or No name pop-up cut reversal requests from 12,000 to 4,000 a day. An earlier design (name shown, 15 seconds to cancel by dialling) did not work.",
+     "tag": "verified",
+     "source": "TechCabal, 4 March 2025",
+     "url": "https://techcabal.com/?p=152951",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "Company figures, before and after. No independent study found."
+    },
+    {
+     "claim": "People miss changes on a review screen. 50% noticed (95% interval 40 to 60%); 36% with one change; 64% when voting from a written list against 44% with their own choices.",
+     "tag": "verified",
+     "source": "Campbell and Byrne, 2009",
+     "url": "https://www.usenix.org/legacy/event/evtwote09/tech/full_papers/campbell.pdf",
+     "measured": "prediction, attitude or self-report",
+     "read_in_full": true,
+     "note": "108 adults, mock voting machine. Noticing was measured by asking afterwards; time on the screen was recorded. Voting, not shopping."
+    },
+    {
+     "claim": "Clinicians override 46.2% to 96.2% of medication alerts; 29.4% to 100% of overrides were judged appropriate. Commonest reasons: will monitor, patient has tolerated before.",
+     "tag": "verified",
+     "source": "Poly and others, 2020 (according to PubMed)",
+     "url": "https://doi.org/10.2196/15653",
+     "measured": "outcome or behaviour",
+     "read_in_full": true,
+     "note": "Review of 23 studies, system logs. Shows what happens to a checker that fires when the person already knows. Clinicians, not shoppers."
+    },
+    {
+     "claim": "Given a user's whole record, three small models handled 30.8%, 55.7% and 71.9% of requests that clash with the record correctly, and gave a wrong outcome on 5.2%, 3.8% and 18.0% of harmless requests.",
+     "tag": "verified",
+     "source": "PACE, EMNLP 2026",
+     "url": "https://arxiv.org/abs/2609.03293",
+     "measured": "other",
+     "read_in_full": false,
+     "note": "Introduction, method and both main result tables read; appendices not. Synthetic personas, a model test, no real users."
+    },
+    {
+     "claim": "8% of UK adults said they had pressed on without more checks after a non-exact name match; 24% would read 'no match' as a sign of a scam.",
+     "tag": "verified",
+     "source": "LBC / PA on a Lloyds Bank survey of 2,000 adults, 2022",
+     "url": "https://lbc.co.uk/business/78cdd992af7b442dbf1b755bd630b1ad",
+     "measured": "prediction, attitude or self-report",
+     "read_in_full": true,
+     "note": "Press report read, not the survey."
+    },
+    {
+     "claim": "Over a 15-day field test, adherence to unchanging warnings ended at 55%, against 76% for warnings that changed appearance.",
+     "tag": "reported",
+     "source": "BYU News on Vance and others, 2018",
+     "url": "https://news.byu.edu/news/study-android-users-how-get-people-pay-attention-mobile-security-notifications",
+     "measured": "outcome or behaviour",
+     "read_in_full": false,
+     "note": "University news and abstract only. The paper would not open."
+    },
+    {
+     "claim": "When people held a written list and were told to check, 73% to 86% caught a changed ballot; unprompted, 6.6% reported it.",
+     "tag": "reported",
+     "source": "Bernhard and others, 2020, as read by the earlier hard search in this repository",
+     "url": "https://jhalderm.com/pub/papers/bmd-verifiability-sp20.pdf",
+     "measured": "outcome or behaviour",
+     "read_in_full": false,
+     "note": "Not re-opened by me."
+    },
+    {
+     "claim": "No study was found that measures a mismatch notice on a booking or shop page, or whether the forgotten-attachment prompt changes what people do.",
+     "tag": "inference",
+     "measured": "other",
+     "note": "In the two cases where the pattern worked at scale, the true fact came from the provider, not from the person's own earlier words."
+    }
+   ],
+   "best_argument_against": "It is a guard against a rare slip, and nobody shops for one. For bookings the need rests on company polls of \"have you ever\"; the measured need is in payments, and banks have met it. Every small neighbour has 2 to 61 users. The free old ways are good enough and getting better: read the review page, read the confirmation email, use the free 24-hour cancellation on US flights or the railway's 30-minute refund, and since 14 December 2026 Google's free agent tells you about a double-booking by itself. A general assistant already does the check when asked: Siri AI and Gemini in Chrome read the page, the calendar and the mail, and a saved skill makes it one click. Only \"unasked\" is left, and Google already has an unasked helper inside shopping apps and a \"quiet unless\" agent; joining them needs no new technology. Does the person already know the answer? In the true slip, no, and that is the idea's one strong point. But in most disagreements the person does know and has a reason, and alerts of that kind are waved away 46% to 96% of the time, after which the real one is waved away too. It cannot be present on phones, where most bookings happen. Its most distinctive source, what you told a person, sits in iMessage and WhatsApp, closed to outsiders. Without it, what is left is the calendar and the first search, and the calendar half died with Hipmunk. Nobody has shown that a clash with your own earlier words changes what you do on a booking page.",
+   "confidence_new_1_to_10": 5,
+   "confidence_people_would_use_1_to_10": 3,
+   "confidence_can_be_built_1_to_10": 5,
+   "summary": "Not found in its exact form, but only just. No product waits on the review page of any site, compares it with what the person already said (messages, calendar, first search) and speaks only on a mismatch. Google's free Gemini agent, eleven days old, does the unasked \"two of your facts clash\" nudge after the booking. Siri AI and Gemini in Chrome do the check when asked. Banks, a fast-food group and scheduling pages build the same pop-up with facts they hold. Small neighbours have almost no users. The remedy has real support where the provider holds the true fact (UK name check: 59% fewer wrong-account claims; M-Pesa: reversal requests down from 12,000 to 4,000 a day), and people do miss half of the changes on a review screen. But there is no count of wrong-date bookings from any seller, no study of a mismatch notice on a booking page, often-wrong alerts are overridden 46% to 96% of the time, the helper can live only in desktop browsers, and the messages source is closed to outsiders. Scores: new 5, would use 3, can be built 5. It is the same candidate as \"eyes before the button\", not a second one.",
+   "sharper_version": "Trips only (flights, trains, hotels, tickets), in a desktop browser. Compare the final review page with two things only: the search the person typed at the start on that site, and their calendar. Run on the device. Stay silent unless a date, a place or a head-count flatly disagrees, then show both. Drop messages (closed to outsiders) and payments (banks do it). The narrowest piece, \"this page no longer matches the search you started with\", needs no account access and I found nothing that does it. I also found no number that says how often that slip happens.",
+   "one_candidate_or_two": "One. This is the best-defined check inside \"A second pair of eyes at the moment of pressing send, pay or book\" (eyes-before-the-button.md). It should not be carried as a separate candidate.",
+   "ordinary_day": "On an ordinary day it does nothing, by design. Most people reach a pay or book page a few times a week and nearly all match, so the helper is silent and the person cannot see it working. A true catch might come a few times a year at most: dinner told to a friend as Friday and booked for Thursday because the date picker opened on today; a hotel that ends the day before the return flight; a parcel going to the old flat. A false flag would come more often than a true catch unless the checks are kept very narrow, for example \"you told Sam 7 pm, this says 6:30\" when the plan was changed by phone. People value such a save afterwards. They rarely install anything for it beforehand. (This is my reasoning; no source measures it.)",
+   "how_it_could_be_built": "A desktop extension for Chrome, Edge or Firefox. It spots a review page (a pay, book or confirm button next to a date, a count, an amount or an address). A small model on the device pulls out those few fields. It compares them with the first search it saw on that site and with calendar entries on those days, read with the person's consent. It speaks only on a hard conflict of the same kind of fact and shows both. Nothing leaves the device. Gmail could be added, but it is a restricted scope: Google requires verification, and a yearly security assessment if the data passes through a server, so an on-device design avoids only the yearly assessment. On iPhone it could live only inside Safari. On Android phones Chrome takes no extensions, and Google Play's rules say assistants are not accessibility tools.",
+   "blockers": [
+    "Phones: no extensions in Chrome on Android phones; only Safari on iPhone; Google Play's accessibility rules exclude assistants. Most bookings are likely made on phones.",
+    "Messages to a person (iMessage, WhatsApp, texts) cannot be read by a third party. Apple and Google can read them.",
+    "False alarms: two facts often differ for a good reason, and small models gave a wrong outcome on 4% to 18% of harmless cases in the one test found.",
+    "Reading review pages reliably across thousands of sites, with date formats, time zones and overnight arrivals.",
+    "Trust and store review: it must read every page plus calendar or mail.",
+    "Getting installed at all: every small neighbour has almost no users.",
+    "Google or Apple can add the compare step to helpers that already sit on the screen.",
+    "No evidence of how often the booking slip happens, so no way to show the value before building."
+   ],
+   "languages_searched": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Portuguese",
+    "Spanish",
+    "Russian",
+    "Hindi (India store only, thin)"
+   ],
+   "where_looked": [
+    "GitHub repository search service: about 40 wordings that answered",
+    "Hacker News search service: 10 wordings",
+    "Apple App Store search service: 65 calls in 11 countries, 478 apps, keyword filter in several languages",
+    "Chrome Web Store: about 6 site-limited searches, 6 listings read, 4 came back empty",
+    "Firefox, Edge and Opera add-ons and Safari: 2 site-limited searches (thin)",
+    "Google Play: 2 site-limited searches (thin)",
+    "Product Hunt: 1 site-limited search, pages refused",
+    "Patents: 3 web searches and 3 patents read from the patent office's own copies; Google Patents refused everything",
+    "Papers: arXiv, PubMed and web search, about 8 searches",
+    "Ordinary web search: about 50 searches in English, Chinese, Japanese, Korean, German and French",
+    "Makers' own pages: Google, Apple, Samsung, OpenAI, Honor, Calendly, YouCanBookMe, Airbnb, Restaurant Brands International",
+    "The UK payments regulator's two papers on the name check",
+    "The quick check and the earlier hard search in this repository, for what they had already covered"
+   ],
+   "could_not_find_or_open": [
+    "No count of wrong-date, wrong-place or wrong-party bookings from any airline, railway, hotel group or ticket seller",
+    "No count of use of 12306's mistaken-purchase refund",
+    "No parcel-carrier figure on parcels sent to an old address (not searched well)",
+    "No figure for how many US passengers use the 24-hour free cancellation",
+    "No study measuring behaviour after a forgotten-attachment prompt",
+    "No independent study of M-Pesa's name display",
+    "The method behind Pay.UK's 59%; Pay.UK's page would not open",
+    "No measurement of how often a booking differs from a calendar or message for a good reason",
+    "No study of a mismatch notice on a booking or shop page",
+    "No guest-side overlap warning found on Booking.com, Expedia or Airbnb",
+    "Google Patents: every page and query refused; Justia blocked. The patent search is thin.",
+    "Full papers of Vance and others 2018 and Dredze and others 2006 (abstracts or news only)",
+    "Finextra, the Austrian central bank's paper, NZ Herald, Android Authority, Android Headlines, SamMobile, Product Hunt pages",
+    "Four Chrome Web Store listings came back empty, three with names close to this idea (Safe Checkouts, No Stress Booking, Smart Checkout Guard)",
+    "Huawei support pages showed menus only",
+    "Not searched or thin: Chinese app stores and phone assistants, Google Play directly, Edge, Opera and Safari extension lists, Google's library of Chrome skills, Comet, Dia and Opera's own pages, corporate travel tools such as Navan and Concur"
+   ],
+   "sources_read": 58
+  }
+ }
+}
