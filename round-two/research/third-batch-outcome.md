@@ -1,6 +1,6 @@
 # Round two: outcome of the third batch
 
-Written on 25 December 2026 at 15:55 MST (22:55 UTC), after run `wf_38cac3a2-96a` of `round-two/workflows/deepen-c.js`.
+Written on 25 December 2026 at 15:52 MST (22:52 UTC), after run `wf_38cac3a2-96a` of `round-two/workflows/deepen-c.js`.
 
 The verdicts below are the agents'. I have not yet re-opened their sources myself. The decisions are mine. The structured results are in `deepen-c-results.json`. The agents' own notes are in `quick-checks/`, `candidates/does-this-match.md` and `hunters/`.
 
@@ -76,7 +76,7 @@ The first hunter also corrected eight statements in the project's notes (section
 
 ## Cost
 
-On the thread's model at the highest effort settings, one agent used about 0.3 points of the five-hour session figure per minute, so a 35-minute hard search cost about 10 points, against about 2.5 points for the earlier agents on the other model. The batch took the session figure from 8% to about 86% and the weekly figure for this model from 50% to about 74%. That is why ten agents were stopped. A decision card in the thread asks Beast how the remaining agents should run.
+On the thread's model at the highest effort settings, one agent used about 0.3 points of the five-hour session figure per minute, so a 35-minute hard search cost about 10 points, against about 2.5 points for the earlier agents on the other model. The batch took the session figure from 8% to 85% and the weekly figure for this model from 50% to 74%. That is why ten agents were stopped. A decision card in the thread asks Beast how the remaining agents should run.
 
 ## Next
 
