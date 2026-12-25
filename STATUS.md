@@ -6,7 +6,8 @@ Kept current by Claude during the run. Read this first when resuming.
 
 - **Round two began on 2026-12-25 at 03:19 MST (10:19 UTC)** on Beast's new brief, `round-two/00-brief.md`. It adds to `model-prompt.md` and wins where the two differ. My plan is `round-two/01-plan.md`.
 - **Aim of round two:** ten candidates, five "never done" and five "tried but failed", in `round-two/03-candidates_round-two.md`. Then stop and wait for Beast to choose. No concept, design, review packet, Opus review or code before that, and `build-requirements.md` stays closed.
-- **Where round two is:** step 1 of the plan is done (`round-two/research/re-screening.md`). The run paused for session usage from 03:30 to 06:02 MST on 2026-12-25 and resumed by itself. **Step 2, the nine research strands, has been running since 06:03 MST (13:03 UTC)** from `round-two/workflows/widen.js`. Each researcher writes its notes to `round-two/research/<strand>.md`. If this session is lost, the run can be found under the workflow run id `wf_19f11057-fb8`; finished strands leave their notes in that folder.
+- **Where round two is (07:10 MST, 14:10 UTC, 2026-12-25):** steps 1 and 2 of the plan are done. The nine research strands brought 79 new needs, N123 to N201, listed in `round-two/02-long-list_round-two.md` (titles of all 201 needs: `round-two/research/long-list-titles.md`; raw results: `round-two/research/strand-results.json`). Step 3, the screening, is written up in `round-two/research/screening_round-two.md`. **Step 4 is running since 07:02 MST (14:02 UTC)** from `round-two/workflows/deepen-a.js`, workflow run id `wf_47bf29c3-303`: five deep searches (notes go to `round-two/research/candidates/`) and four "inventors" who look only for things never done (notes go to `round-two/research/inventors/`). A second batch of deep searches follows, then the fresh agents who try to prove each "never done" candidate exists, then the report.
+- **The run paused once for session usage**, from 03:30 to 06:02 MST on 2026-12-25, and resumed by itself. The current session window resets at 11:00 MST (18:00 UTC).
 - **Round one ended at Stage 7.** Candidate 1 (working name Hindsight, packet 00) failed its review by a fresh agent on Opus 5.6 at the highest effort setting. The verdict was "do not build it" and I accepted it in `08-review-response_00.md`. Beast then dropped Hindsight.
 - **Packets:** packet 00 is the only one. The next would be `YYYYMMDD_01_review_packet.md`, and none is to be written until Beast chooses a candidate.
 
@@ -25,12 +26,13 @@ Kept current by Claude during the run. Read this first when resuming.
 
 Round two, in the order of `round-two/01-plan.md`:
 
-1. Go back over all 122 needs of round one, most of all the 74 set aside and the 18 marked as crowded.
-2. Widen the research where round one was thin: nine strands, each with notes in `round-two/research/`. New needs are numbered from N123.
-3. Screen the whole long list against the new bar and shortlist about eighteen.
-4. Search each shortlisted candidate in depth, in several languages.
-5. Have a fresh agent try to prove that each "never done" candidate exists.
-6. Write `round-two/03-candidates_round-two.md`, push it, post the one-page summary in the thread, and stop.
+1. Done: go back over all 122 needs of round one.
+2. Done: nine strands of new research; 79 new needs.
+3. Done for the first five candidates: screening (`round-two/research/screening_round-two.md`). The second batch is chosen when the inventors report.
+4. Running: search each shortlisted candidate in depth, in several languages.
+5. Have a fresh agent, on a different model from the searcher, try to prove that each "never done" candidate exists.
+6. Read in full, myself, any study a final candidate rests on.
+7. Write `round-two/03-candidates_round-two.md`, push it, post the one-page summary in the thread, and stop.
 
 ## Still uncertain
 

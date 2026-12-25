@@ -1,0 +1,212 @@
+# Every need on the long list, by title
+
+Written by Claude, 2026-12-25, as a short index for the researchers of round two. The full entries are in [02-human-research.md](../../02-human-research.md) (N001 to N122, round one) and [02-long-list_round-two.md](../02-long-list_round-two.md) (N123 to N201, round two).
+
+## Round one: people need to…
+
+- **N001** have water, a toilet and cooking fuel at home, without hours of carrying *(Households without water on the premises, with women and girls doing the carrying.)*
+- **N002** get enough food and afford the basics, with some certainty about prices *(Nearly everyone; most acute in low-income countries.)*
+- **N003** be safe from crime, and from violence at home *(Everyone; women and girls especially.)*
+- **N004** have a home that is warm, quiet and in repair *(Tenants and home owners.)*
+- **N005** prove who they are and what they own, register births and deaths, and lay hands on a core document when asked *(People in low-income countries, more women than men, rural poor, the young)*
+- **N006** have a phone of their own that they can afford to keep working, and still be able to do essential things without going online *(Women, rural people, the poorest fifth and refugees in low- and middle-income countries.)*
+- **N007** have paid work with enough hours, and know in advance when they will work and what they will earn *(Shift, on-call, zero-hours and casual workers; platform drivers and couriers; day labourer)*
+- **N008** earn enough to live on, be paid fairly, in full and on time, and get a fair price for what they sell *(Low-paid wage workers, casual labourers, own-account and platform workers, mostly in low- )*
+- **N009** earn a living without hours that damage their health, and be able to stop thinking about work when it is over *(Workers on 48 to 55+ hours a week, more often men, informal workers, workers in Asia)*
+- **N010** find work without long unpaid searching: know which jobs exist, show what they can do, and get from school into a first steady job *(Unemployed and discouraged people, young people, employees looking to move.)*
+- **N011** get through the working day unharmed and unharassed, in a secure place, recognised as a worker *(Farm, construction, fishing, forestry, factory and transport workers; anyone working outdo)*
+- **N012** keep an income when sick, injured, out of work or too old to work *(Informal workers, the self-employed, platform and domestic workers; most workers in low-in)*
+- **N013** do work that uses what they can do, feels worth doing, and in which they have a say *(Employees everywhere; over-qualified young workers.)*
+- **N014** stay on one task long enough to finish it, and pick up safely where they left off after an interruption *(Office workers, managers, nurses and other health workers.)*
+- **N015** spend working time on the core of the job and not on the record-keeping around it *(Doctors, nurses, teachers.)*
+- **N016** pass work on, and receive instructions, without details being lost *(Hospital staff changing shifts; construction designers and builders; sub-contracted and pl)*
+- **N017** find the information or the person they need at work quickly *(Office and professional workers.)*
+- **N018** get support in work that is emotionally draining, when supervising others, and when lonely at work *(Service, sales, health and education workers.)*
+- **N019** keep their health, sense of worth, routine and company when out of work or after retiring *(Unemployed adults, more so men, manual workers and people in countries with weak protectio)*
+- **N020** absorb a sudden expense, build a small buffer, and make uneven income stretch across bills with fixed dates *(Low- and middle-income households everywhere; single parents most of all)*
+- **N021** see at any moment what they owe, to whom, and when it is due *(Anyone juggling several bills and debts)*
+- **N022** understand what borrowing will really cost, and find a way out of debt they cannot repay *(Borrowers everywhere, especially users of cards, short-term and informal loans)*
+- **N023** tell a genuine message, caller or offer from a fake one, and know what to do when cheated *(Every adult with a phone or bank account; young adults lose money most often)*
+- **N024** send money to family far away, and collect money they are owed, without losing a large slice to fees and journeys *(Migrant workers and the households they support)*
+- **N025** keep track of, find and claim accounts, savings and pensions opened long ago or by someone else *(Young adults with childhood accounts, job-changers, heirs)*
+- **N026** pay for schooling, a wedding or a funeral without going into debt *(Parents in low- and middle-income countries and in systems with heavy private tutoring)*
+- **N027** handle their own money and accounts without relying on someone who may cheat them *(Unbanked and newly banked adults, women more than men)*
+- **N028** find out what they are entitled to and which rules apply to them, without already knowing what to ask *(Low-income households, pensioners, new parents, the newly unemployed or ill)*
+- **N029** get all the way through an application, and keep what they qualify for when renewal comes *(Applicants for unemployment, food, housing, disability and health programmes)*
+- **N030** keep track of the scattered deadlines, renewals, papers and proofs that institutions demand, and be warned before a small lapse becomes a penalty *(Everyone; hardest for the stressed, ill and old)*
+- **N031** file taxes correctly and on time without losing a working day *(Everyone who must file, especially self-employed)*
+- **N032** understand a bill, form or official letter: what it says, whether it is right and what to do next, at a reading level and in a language they can manage *(Patients, taxpayers, claimants, the bereaved, people with low literacy)*
+- **N033** finish a piece of official business quickly, in one go, and be treated with respect *(Everyone; hardest on people with low income; also low literacy or no transport (inferred))*
+- **N034** reach a person who can actually resolve their problem *(Callers to tax, benefit and pension offices, banks, insurers, utilities)*
+- **N035** get mistakes made by companies and offices put right, challenge a wrong bill or decision, and correct wrong records, without hours of chasing *(Nearly all consumers; worse for younger adults, people short of money and people with limi)*
+- **N036** know that what they sent was received and that the matter is really finished *(Anyone who has filed, applied, appealed or notified)*
+- **N037** tell a fact once (a death, a move, a medical history) and not repeat it to one organisation after another *(The bereaved, movers, newly married or divorced)*
+- **N038** deal with health-care paperwork while unwell, without it delaying care *(Patients, especially disabled people and the women who do this for families)*
+- **N039** have a trusted person help with reading, forms and offices, do this for someone else, and have someone notice when a relative can no longer manage *(Adults with low literacy, older people, people offline, immigrants with limited language.)*
+- **N040** feel less dread about money and official post, so that they open the letter and make the call *(People in arrears, the bereaved, benefit claimants)*
+- **N041** get the daily cooking, cleaning, laundry, shopping and errands done in less of the day *(Nearly every adult; heaviest for women, above all in India, Kenya, Japan, China and Latin )*
+- **N042** have the planning and remembering behind a household seen and shared, and agree a split that both partners find fair *(Mainly mothers living with a partner)*
+- **N043** use the food they buy before it spoils, and eat regular meals with other people *(Households in rich and poor countries alike)*
+- **N044** find things they have put down: keys, phone, glasses, papers *(Everyone.)*
+- **N045** leave home with the unusual things they need that day *(Students and workers, especially young adults.)*
+- **N046** find affordable, trustworthy paid help at home *(Households that hire help; 75.6 million domestic workers)*
+- **N047** manage every household task alone when living alone, have company, and be noticed quickly if something goes wrong *(One-person households)*
+- **N048** share space, money and childcare across generations without strain *(Multigenerational households)*
+- **N049** have safe, affordable care for young children, hands-on help in the first years, and a fallback for the day the usual care fails *(Parents of under-sixes worldwide, poorest most)*
+- **N050** keep track of each child's schedule, schoolwork, appointments and vaccinations *(Parents of school-age children, mostly mothers)*
+- **N051** give small children enough play, talk and gentle care, without depending on a screen *(Children under 5 and their caregivers)*
+- **N052** get rest and support as a parent, and worry less about their children *(Parents, mothers more; stronger in individualistic cultures)*
+- **N053** have an honest picture of how their child is doing at school, and be able to help *(Parents of schoolchildren)*
+- **N054** be prompted and helped to start, remember and finish things, as children and as people with marked attention difficulties *(About 5% of children and 2.6-6.8% of adults worldwide.)*
+- **N055** have a place in a school that works, be taught in a language they understand, and learn to read and do everyday arithmetic *(Primary-age children, above all in low- and middle-income countries)*
+- **N056** have a childhood free of heavy work, heavy caring and early marriage, with their parents present *(Children in child labour; girls aged 5-14 in poor households)*
+- **N057** cope with pressure over grades and exams, have part of the day that is not study, and have an adult to talk to *(Teenagers, girls more than boys)*
+- **N058** get enough sleep on school nights *(Adolescents)*
+- **N059** concentrate without being pulled away by phones, and have things to do away from screens *(Pupils, teachers and parents)*
+- **N060** feel safe and included at school, and keep friends and confidence through a change of school or home *(Schoolchildren everywhere)*
+- **N061** find a way back into learning when school has become unbearable or pointless *(Pupils who stop attending or lose interest)*
+- **N062** find out what jobs exist and what each requires before choosing a course *(Teenagers, most of all from poorer homes)*
+- **N063** keep enjoying reading, sport and play, and learn practical skills such as swimming *(Children and teenagers, boys more than girls)*
+- **N064** get a real second chance at basic skills, at finishing their education, or at the language of the country they live in *(Adults who dropped out of school or college)*
+- **N065** have the time, money, reason and confidence to learn as an adult, including late in life *(Working-age adults, especially women, carers and low earners)*
+- **N066** keep, or be able to refresh, what they once learned *(Students, professionals, anyone returning to a skill.)*
+- **N067** get enough restful sleep at regular hours, and know why they are tired *(Adults everywhere, teenagers, older people, women in menopause)*
+- **N068** reach a clinician when ill: near enough, soon enough, affordable, and without losing half a day *(Rural and poor people in poorer countries; people facing waits in rich ones)*
+- **N069** find out that they have a silent condition before it harms them *(Adults from about 30, most of all in low- and middle-income countries)*
+- **N070** take long-term treatment as prescribed for years: remember each dose, not run out, keep the routine going *(Anyone on long-term treatment)*
+- **N071** manage several conditions, medicines and appointments at once without it taking over their lives *(Adults with two or more conditions, most over-60s, and their family carers)*
+- **N072** understand exactly how to take or use a treatment, and when it is safe to treat themselves *(Everyone given treatment; parents; people with little schooling)*
+- **N073** keep the appointments they make, or change them when life gets in the way *(Younger adults, the very old, poorer people, those far from clinics, people with mental he)*
+- **N074** say what is worrying them in a short visit, and be listened to *(Patients everywhere, most acutely where visits are very short)*
+- **N075** understand what a clinician said, realise when they have not understood, and remember it after they leave *(All patients; more so older, poorer, less educated people)*
+- **N076** get relief from daily stress and worry, stop unfinished things following them into the night, and get help for depression and anxiety *(Adults everywhere)*
+- **N077** get relief from lasting pain and ordinary bodily troubles: backs, heads, teeth, periods, menopause, fertility *(Adults, more often women, older, poorer and rural people)*
+- **N078** see, hear and get about well enough for daily life, with the aids and access that requires *(Almost everyone from middle age; children with uncorrected sight or hearing; mostly unmet )*
+- **N079** change a habit for good and fit physical activity into an ordinary day *(Adults everywhere)*
+- **N080** feel at ease about their weight and appearance *(Adults, in the one study that asked.)*
+- **N081** care for a frail, ill or disabled relative without losing their job, money, health or rest *(Carers, especially those giving 40 to 50+ hours a week)*
+- **N082** learn the nursing and medical tasks they are handed when a relative becomes ill *(Family carers)*
+- **N083** know whether forgetfulness is ordinary ageing, have dementia recognised, and get help with the watching and remembering it demands *(People over 50 and their families)*
+- **N084** get reliable, kind help in old age with daily tasks *(People aged 60 and over, especially women, the widowed and those living alone.)*
+- **N085** remember to do a one-off thing at the moment it can be done *(All adults, most of all people in their twenties.)*
+- **N086** turn their own intentions into action, and start and finish what they are putting off before the deadline arrives *(Most adults.)*
+- **N087** know that a commitment is safely set down with a plan, and be free of the sense of too many things to carry *(Anyone with many open obligations.)*
+- **N088** recover what they were about to do, and be sure whether they already did it *(Everyone; the first mostly young adults.)*
+- **N089** bring names and words to mind when needed *(All ages; young and old more than the middle-aged.)*
+- **N090** be seen as reliable by the people around them *(Everyone with family, friends, colleagues or official obligations.)*
+- **N091** stay informed by sources they can trust without being worn down by the news *(Adults in 48 countries; young people more often find news hard to follow.)*
+- **N092** choose among many complex options, and keep judgement steady through a long run of decisions *(Anyone facing an unfamiliar, hard-to-compare choice.)*
+- **N093** see where their own time actually goes *(Adults in general; smallholder farmers)*
+- **N094** act on the big choices in education, work and love while they still can, and live with regrets that cannot be fixed *(Adults in every culture studied; education, career, romance and parenting lead.)*
+- **N095** have at least one person to count on and confide in, and a way back into contact after withdrawing *(Everyone; most acute for young adults, people on low incomes, the unemployed and people li)*
+- **N096** spend regular, unhurried time in person with family and friends *(Adults of all ages, especially under-25s and people working long hours.)*
+- **N097** keep friendships alive through life changes, and feel able to get back in touch after drifting *(Adults at any transition.)*
+- **N098** make new friends as adults and know their neighbours *(Movers, migrants, students, the newly retired or widowed.)*
+- **N099** get through tensions and arguments at home, at work and with neighbours, and repair a family rift *(Everyone; most frequent among adults under 30.)*
+- **N100** meet a suitable partner safely *(Single adults who are looking.)*
+- **N101** have time and energy for themselves, for hobbies and rest, and come away from free time feeling better *(Working adults, women most of all.)*
+- **N102** keep time for worship, community and helping others *(Everyone; most pressing where religious belonging is falling.)*
+- **N103** have their bond with a pet treated as a family bond *(Pet owners, more so women, people on lower incomes and people without a partner or childre)*
+- **N104** get to work, school, market and clinic without losing hours on the way *(Commuters in large cities; people who walk because they have no other means)*
+- **N105** get emotional and practical support after a separation or divorce *(Separating adults and lone parents.)*
+- **N106** have company and help in the months after a death, and keep their home and standing when widowed *(Bereaved people.)*
+- **N107** settle the affairs of someone who has died without months of repeated paperwork: know what has to be done and in what order, and find the papers *(Widows, widowers, adult children, executors)*
+- **N108** put their own affairs in order before they die, tell their family, and know that what they said was heard *(All adults, most pressing for older and seriously ill people)*
+- **N109** say what matters before it is too late, and pass on stories, language and knowledge to the next generation *(Dying people and their families)*
+- **N110** die without avoidable pain, where they would choose, with those close to them ready *(About 57 million people a year who need palliative care, and their families)*
+- **N111** have a realistic idea of when they will actually be finished, and an honest record of how long a thing took last time *(Anyone with a task and a finish date: students, taxpayers, people with jobs around the hom)*
+- **N112** be brought back up to speed on a procedure they last did months or a year ago, and know whether they can still do it *(Yearly tax filers (over 12 million in the UK), people with seasonal jobs on a farm or in a)*
+- **N113** have the whole route through a once-in-a-lifetime task laid out (the steps, their order, the papers, how long each takes), and recognise that a procedure exists at all *(People settling a dead relative's affairs, first-time claimants, people with housing, debt)*
+- **N114** pick up something left half-done weeks or months ago (a claim, a course, a job around the home), or decide to drop it *(Benefit claimants, applicants, learners)*
+- **N115** notice which part of their own routine actually matters *(Farmers and others whose results come once a season)*
+- **N116** be able to take over the running of a household at short notice when the person who handled it dies, leaves or declines: know what exists (accounts, policies, pensions, debts, regular bills), where it is and how the home works *(Surviving and divorcing partners, more often women in older couples)*
+- **N117** get what they know out of their head a little at a time, on an ordinary occasion, without feeling retired or declared incapable, and with a reason to keep it current *(Ageing household managers, farmers, founders)*
+- **N118** be told the truth about the household's money by a partner *(Spouses in rich and poor countries)*
+- **N119** understand correctly what the law lets a spouse or child do when someone loses capacity, and arrange it in time *(Older adults and their families)*
+- **N120** have their photographs, messages and email stay reachable by family after they die or lose capacity *(Anyone with online accounts, and their relatives)*
+- **N121** have a standing answer to who looks after the person they care for if something happens to them, known to someone else, with the daily routine known to whoever steps in *(Family carers, especially of a spouse with dementia or a disabled child or adult)*
+- **N122** have a small firm, shop or farm able to carry on without its owner for a while, with its state written somewhere other than the owner's memory, and settle who takes over while the older generation is fit *(Sole owners and founders, most sharply in low- and middle-income countries)*
+
+## Round two
+
+The word in brackets is the researcher's guess, not a finding.
+
+- **N123** Hear how your own voice sounds while it is happening *(tried but failed; strand: newly-possible)*
+- **N124** Be stopped before the mistake, while your hands are busy *(never done; strand: newly-possible)*
+- **N125** Have something watched or listened for while you do something else *(tried but failed; strand: newly-possible)*
+- **N126** Have things done in apps for you when you cannot work the apps yourself *(tried but failed; strand: newly-possible)*
+- **N127** A second pair of eyes at the moment of pressing send, pay or book *(never done; strand: newly-possible)*
+- **N128** Ask a question by voice on any phone, with no internet and no reading *(tried but failed; strand: newly-possible)*
+- **N129** "What did they just say?" (status: now Apple's, leave alone) *(probably exists; strand: newly-possible)*
+- **N130** Glasses that remember where you put things, and who someone is (status of N044 and N089) *(unknown; strand: newly-possible)*
+- **N131** The honest mirror: find out how you actually come across *(tried but failed; strand: stopped-noticing)*
+- **N132** The kick under the table: a private signal the moment you start *(tried but failed; strand: stopped-noticing)*
+- **N133** A voice that stays on the line on the way home *(tried but failed; strand: stopped-noticing)*
+- **N134** The steward: pay, bills and receipts checked without checking yourself *(tried but failed; strand: stopped-noticing)*
+- **N135** What was agreed out loud, in writing before you part *(tried but failed; strand: stopped-noticing)*
+- **N136** Noticed quickly when living alone (new evidence on N047) *(probably exists; strand: stopped-noticing)*
+- **N137** Who is this, and what did we last talk about (new evidence on N089) *(probably exists; strand: stopped-noticing)*
+- **N138** Someone else to do the bargaining *(probably exists; strand: stopped-noticing)*
+- **N139** Catching what was just said without asking again *(probably exists; strand: stopped-noticing)*
+- **N140** Be told where a thing is without ever having said where it was put (new facts about N044) *(never done; strand: lost-time)*
+- **N141** Be told before walking away that something is being left behind *(never done; strand: lost-time)*
+- **N142** After losing something away from home, ask once, not at every place one has been *(unknown; strand: lost-time)*
+- **N143** Be handed the word, the name or the fact while still speaking (new facts about N089) *(tried but failed; strand: lost-time)*
+- **N144** Not have to tell the whole story again on the next call *(unknown; strand: lost-time)*
+- **N145** Decide what to watch tonight without the quarter of an hour *(tried but failed; strand: lost-time)*
+- **N146** Have something keep checking for an opening, so the person does not have to *(tried but failed; strand: lost-time)*
+- **N147** Have the yearly re-shop of insurance, phone and broadband done for you *(tried but failed; strand: lost-time)*
+- **N148** Hand over a screen chore after doing it once *(probably exists; strand: lost-time)*
+- **N149** A how-to that keeps pace with my hands and speaks up when I go wrong *(never done; strand: body-senses-making)*
+- **N150** Being shown, while I do it, whether I am doing a care task on a relative correctly *(never done; strand: body-senses-making)*
+- **N151** Seeing myself do it right *(never done; strand: body-senses-making)*
+- **N152** Hearing how I sound to others at the moment I say it *(tried but failed; strand: body-senses-making)*
+- **N153** Being told during the meal that I am eating too fast *(tried but failed; strand: body-senses-making)*
+- **N154** Knowing which teeth I missed, with the brush I already own *(tried but failed; strand: body-senses-making)*
+- **N155** Seeing my own movement from outside, with a coach's comment *(tried but failed; strand: body-senses-making)*
+- **N156** Knowing whether the baby is latched properly *(unknown; strand: body-senses-making)*
+- **N157** Experienced eyes on the work before it is covered up *(tried but failed; strand: hand-work)*
+- **N158** Know when the heat has gone too far, because your own feeling does not tell you *(tried but failed; strand: hand-work)*
+- **N159** Be told about the danger you did not know to look for *(probably exists; strand: hand-work)*
+- **N160** Learn the knack the old hand cannot put into words *(unknown; strand: hand-work)*
+- **N161** Get the mix and the dose right from the container in your hand *(unknown; strand: hand-work)*
+- **N162** Know today's fair price before you sell or say yes (new information on N008) *(tried but failed; strand: hand-work)*
+- **N163** A voice for company through long hours of solitary or monotonous work *(probably exists; strand: hand-work)*
+- **N164** Pick up the thread of a group conversation after losing it *(never done; strand: young-and-very-old)*
+- **N165** Know who is in front of you *(tried but failed; strand: young-and-very-old)*
+- **N166** Hear speech at your own pace *(probably exists; strand: young-and-very-old)*
+- **N167** Be understood when your voice has grown weak, hoarse or slurred *(tried but failed; strand: young-and-very-old)*
+- **N168** Get a calm, true answer to the question you keep asking *(probably exists; strand: young-and-very-old)*
+- **N169** Go out knowing there is a seat and a toilet on the way *(unknown; strand: young-and-very-old)*
+- **N170** Get through a frightening night as a child *(unknown; strand: young-and-very-old)*
+- **N171** Arrange to see a friend without an adult doing it for you *(probably exists; strand: young-and-very-old)*
+- **N172** Make a telephone call you dread *(unknown; strand: young-and-very-old)*
+- **N173** New about N039: be talked through a machine or a screen *(probably exists; strand: young-and-very-old)*
+- **N174** Have a hard thing said for me to someone in my own life *(never done; strand: asia-own-languages)*
+- **N175** Make and take telephone calls without dread *(probably exists; strand: asia-own-languages)*
+- **N176** Get through an unfamiliar machine or screen while standing in front of it *(unknown; strand: asia-own-languages)*
+- **N177** Get back money a friend, relative or colleague owes me without spoiling things *(probably exists; strand: asia-own-languages)*
+- **N178** Find the way inside a large building, and find the parked car *(tried but failed; strand: asia-own-languages)*
+- **N179** Decide what to eat or cook today *(probably exists; strand: asia-own-languages)*
+- **N180** Be noticed quickly if something happens when I live alone (new facts on N047) *(tried but failed; strand: asia-own-languages)*
+- **N181** Read what the doctor wrote on a handwritten prescription (new facts on N072 and N032) *(tried but failed; strand: asia-own-languages)*
+- **N182** Round-one needs that Asia already meets (N107, N116, N028, N030, N023, N068) *(probably exists; strand: asia-own-languages)*
+- **N183** Be talked through the first minutes of an injury, by voice, in your own language *(unknown; strand: africa-latam-mideast)*
+- **N184** Have someone ask around for you: who nearby has it today, and is the trip worth making *(probably exists; strand: africa-latam-mideast)*
+- **N185** A reader and a scribe for people who do not read, in the mixed language they actually speak *(tried but failed; strand: africa-latam-mideast)*
+- **N186** Take a private question of conscience or a worry to someone trusted and get an answer within a minute *(probably exists; strand: africa-latam-mideast)*
+- **N187** See what is draining a prepaid balance, and stop it *(tried but failed; strand: africa-latam-mideast)*
+- **N188** Get your digital life back after losing the phone or the number *(unknown; strand: africa-latam-mideast)*
+- **N189** Be guided through transport that has no map, timetable or fixed fare *(tried but failed; strand: africa-latam-mideast)*
+- **N190** Know the going rate before agreeing a price, where nothing has a price tag *(probably exists; strand: africa-latam-mideast)*
+- **N191** Keep small savings out of reach of requests from relatives, and of yourself *(probably exists; strand: africa-latam-mideast)*
+- **N192** When the phone is snatched, lock the handset, the line and the bank apps in one step *(probably exists; strand: africa-latam-mideast)*
+- **N193** Walk somewhere after dark by the route a careful local would choose *(tried but failed; strand: graveyard)*
+- **N194** Find out that your blood pressure is high from the phone you already own (new evidence on N069) *(tried but failed; strand: graveyard)*
+- **N195** At two in the morning, tell whether a child's earache needs a doctor *(tried but failed; strand: graveyard)*
+- **N196** Know whether the reviews in front of you can be believed, at the moment of buying *(tried but failed; strand: graveyard)*
+- **N197** Get back money you are owed without having to file the claim *(tried but failed; strand: graveyard)*
+- **N198** Know what illness is going around where you live this week *(tried but failed; strand: graveyard)*
+- **N199** Know what you are agreeing to before you click 'I agree' *(tried but failed; strand: graveyard)*
+- **N200** Be told the story of the place you are standing in *(tried but failed; strand: graveyard)*
+- **N201** Find out what is on near you tonight that you would enjoy *(probably exists; strand: graveyard)*
