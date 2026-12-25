@@ -6,7 +6,15 @@ Prepared by [Beast], 2026
 
 Verify that you can write to this repository. Create `hello_world.txt` in the root, containing the words "Hello, world". Commit it and push it to the main branch.
 
-Then send me a link to the raw text of the file on GitHub and **pause**. Start nothing else, not even the planning. If you could not push to main, tell me what stopped you.
+Then set up the progress tracker, which feeds my live page. If my start message gives a `LIVE_URL` and a `LIVE_KEY`, run this with the two values:
+
+```
+python3 tools/progress.py setup "<LIVE_URL>" "<LIVE_KEY>"
+```
+
+If it does not, run `python3 tools/progress.py check` instead. Either one sends a test update and prints the result. Never commit the two values, write them in a file or repeat them. The tracker keeps them outside the repository's files. Do not edit the script.
+
+Send me a link to the raw text of `hello_world.txt` on GitHub, say in one line whether the live service answered, and **pause**. Start nothing else, not even the planning. If you could not push to main, tell me what stopped you. If the live service or the tracker did not work, just say so. The run goes ahead without it.
 
 Wait for my message telling you to continue. That is the only time you wait for me. Everything below starts after it.
 
@@ -36,6 +44,14 @@ The finished software should save people time and be comfortable to use, with th
 - `build-requirements.md` is also in the root of this repository. Do not open it until Stage 8. Seeing it early would narrow what you look for.
 - Everything goes in this repository: all of the code, the documents and the tests. Do not create or use another repository.
 - Save your work to files at the end of every stage, and during long ones, so an interrupted run can resume. Keep a `STATUS.md` that says what is done, what is next and what is still uncertain. If files already exist, read them and carry on from there. Commit and push after every stage, all on the main branch, so every stage can see the files from the stages before it.
+- Keep my live page current with `tools/progress.py`. Each command is one line and returns right away. The first one starts a background watcher that counts the code and publishes everything by itself, so there is nothing to commit for it and nothing to keep running.
+  - `python3 tools/progress.py stage 1 "What you are doing" --candidate 1` at the start of every stage, and again when you return to an earlier stage or move to another candidate. Leave out `--candidate` until you have chosen one.
+  - `python3 tools/progress.py now "What you are doing"` whenever the work changes, in one plain sentence.
+  - `python3 tools/progress.py read "Title" "https://address"` for each source, as you read it. This also raises the count of documents read. Tell every agent you start to do the same for what it reads.
+  - `python3 tools/progress.py decide "What you picked, dropped or changed, and why"` for each real decision. It adds one line to `DECISIONS.md`, which you commit with your other work. Keep it to a sentence or two, and never paste transcripts or long reasoning there.
+  - `python3 tools/progress.py done "One line on the result"` when everything is finished.
+- The tracker must never slow or stop the work. If it fails, carry on without it.
+- This repository is public. Never put a password, a key or anything private in it, or in what you send to the tracker.
 - Finish each stage properly. If the run may end early, a complete earlier stage is worth more than a rushed ending.
 
 ## Stage 1: Plan
