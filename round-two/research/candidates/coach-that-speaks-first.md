@@ -27,7 +27,7 @@ The candidate: "You prop your phone where its camera can see your hands and tell
 - **Languages searched:** English, Chinese, Japanese, Korean, German, French, Spanish, Portuguese, Turkish, Russian, Hindi. Russian, Hindi, Portuguese and Turkish got only one or two searches each.
 - **App Store lookups:** US, UK, Japan, China, Germany, Korea, Brazil, Turkey, with rating counts. Google Play pages for named apps.
 - **Other places:** company blogs, launch news, Hacker News, Product Hunt and launch lists, Devpost hackathon entries, arXiv, ACL and UIST papers, PubMed, Google Patents, Kickstarter trackers, The Spoon (kitchen trade press), Chinese forums for blind users, Chinese review sites.
-- **Size of the search:** roughly 145 pages and papers opened, about 60 web searches. The opened sources are in `reading-log.md`.
+- **Size of the search:** about 150 pages and papers opened and logged, 77 web searches. The opened sources are in `reading-log.md`.
 
 ## 3. What exists
 
@@ -37,7 +37,7 @@ The candidate: "You prop your phone where its camera can see your hands and tell
 |---|---|---|---|
 | **Doubao** (ByteDance, model SeedRealtime) | Video call with the assistant on an ordinary phone. | Yes. Coffee-machine demo corrects a wrong step unasked. | Live and free in China since 5 Aug 2026. **verified** ([blog](https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction)) |
 | **ChatGPT** (OpenAI, model GPT-Live-1.2) | Live video inside a voice chat on iPhone and Android. | Yes. | Live since 18 Dec 2026 for Plus, Pro, Business, Enterprise. Not Free or Go. Rolling out in Europe. **verified** ([OpenAI](https://openai.com/index/introducing-gpt-live-1-2/), [Le Café du Geek](https://lecafedugeek.fr/chatgpt-peut-desormais-vous-regarder-bricoler-et-corriger-vos-erreurs-en-direct/)) |
-| **Google Gemini Live Duplex 1 and Gemini 4 Live** | Models for developers with "proactive video". | Yes, for developers. | Released 2 and 16 Dec 2026. The Gemini app itself still answers when asked. **verified** in launch coverage; I read no Google statement about when the app will get it. |
+| **Google Gemini Live Duplex 1 and Gemini 4 Live** | Models for developers with "proactive video". | Yes, for developers. | Released 2 and 16 Dec 2026. The Gemini app itself still answers when asked. **reported** by several launch articles; I read no Google statement about when the app will get it. |
 | **Robam AI cooking glasses** | Glasses that tell you when to salt or flip. | Claimed. | Shown March 2026. Needs Robam appliances. No sales figures found. **verified** ([Sohu](https://m.sohu.com/a/1003524708_549351), [Xinhua](https://www.news.cn/tech/20260313/3344c83279484eab9c32fc218fce109e/c.html)) |
 | **Meta glasses with NYT Cooking** | Reads recipe steps aloud and shows cards. | No sign that it checks what you do. | Announced September 2026 for autumn. **reported** ([Remio](https://www.remio.ai/es/post/nyt-cooking-on-meta-glasses-turns-a-failed-demo-into-a-real-kitchen-test-es)) |
 | **Apple Siri AI** | Camera mode answers questions about what is in front of you. | No. | Live September 2026. **verified** ([Apple](https://www.apple.com/uk/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/)) |
@@ -112,10 +112,10 @@ The idea is at least 18 years old.
 
 It was tried in laboratories from 2008 onwards and in kitchen hardware from about 2015. It did not work well enough, and the hardware was dear.
 
-What is different now, exactly (**verified** facts, dates as given):
+What is different now, exactly (**verified** unless marked):
 
 - Models that take in sound and picture all the time and decide for themselves when to speak. Before 2026 they waited for the user to finish. ByteDance released one on 5 August 2026, OpenAI and Google in December 2026. As late as May 2026 Thinking Machines wrote that it knew of no commercial service that could speak because of something it saw. ([Interaction models](https://thinkingmachines.ai/blog/interaction-models/))
-- Any developer can rent three of them. Price: OpenAI $0.07 a minute with video plus the cost of the reasoning model behind it. Google about $0.105 a minute with one picture a second.
+- Any developer can rent three of them. Price: OpenAI $0.07 a minute with video plus the cost of the reasoning model behind it (**verified**). Google about $0.105 a minute with one picture a second (**reported**).
 - They run on the phone people own. No pan, no headset, no hood camera.
 
 What is **not** different: whether the machine really notices the mistake. See the next section.
@@ -127,7 +127,7 @@ I read these papers in full or in all the parts that bear on this question. This
 | Study | What it measured | Result |
 |---|---|---|
 | **LiveCPR**, 7 Dec 2026 ([arXiv 2612.10144](https://arxiv.org/abs/2612.10144)) | 380 recordings, 18.1 hours, 871 real mistakes. 22 systems. A reminder counts only while the mistake is visible and can still be fixed. | Twelve general models: at most **4.9 percent** of their reminders were right. Random reminders scored 4.3 percent. Ten "speak by themselves" models caught at most **11 percent** of mistakes. With a rule-checker built on the written standard, the share of right reminders rose to 9.8 to 15.4 percent. Seven in ten critical mistakes were still missed. |
-| **Speak When You See It**, 23 Nov 2026 ([arXiv 2611.30895](https://arxiv.org/abs/2611.30895)) | Two cooking tests, twelve general models. | A **timer that never looks at the video** beat every published result at flagging mistakes (0.373 against at most 0.27, where 1 is perfect). The strongest general model lost 53 percent of correct steps to false alarms. |
+| **Speak When You See It**, 23 Nov 2026 ([arXiv 2611.30895](https://arxiv.org/abs/2611.30895)) | Two cooking tests, twelve general models on one of them. | On Ego-MC-Bench, a **timer that never looks at the video** beat every published result at flagging mistakes (0.373 against at most 0.27, where 1 is perfect). Qwen3.8-Max, a large general model, lost 53 percent of correct steps to false alarms. The authors' own trained model does use what it sees and beats the timers overall, but still catches only 18 percent of mistakes. |
 | **Streaming Interventions (Ego-MC-Bench)**, 2026 ([arXiv 2606.09547](https://arxiv.org/abs/2606.09547)) | 40 cooking sessions, 7 people, 395 corrections by a human coach. About half could be given before the mistake. Mistakes were partly coached. | Google's Gemini 3 Flash: 19 percent of its warnings were right, and it caught 30 percent of mistakes. In a whole recipe: 5 percent right. |
 | **Qualcomm Interactive Cooking**, NeurIPS 2025 ([arXiv 2511.21998](https://arxiv.org/abs/2511.21998)) | Cooking videos with mistakes. | The authors' own trained model: 17 percent of warnings right, 10 percent of mistakes caught. |
 | **PROVIA**, Sept 2026 ([arXiv 2609.20638](https://arxiv.org/abs/2609.20638)) | Four test sets, at a limit of one false alarm in ten minutes. | Caught 15 percent of cooking mistakes, 3 percent on general tasks. |
@@ -138,11 +138,12 @@ Points to hold on to:
 - **None of these papers tested Doubao's or ChatGPT's new models.** OpenAI's own figure is 52.3 out of 100 on a general "speak at the right moment" test. That test is not about mistakes. **verified**, company's own number.
 - Models see **which step** you are on fairly well. They see **how well** you do it hardly better than chance (LiveCPR). **verified**.
 - Most of these tests use a camera on the head. A propped phone sees less (inference).
-- In the Vid2Coach study, steps that are over quickly, such as adding a cup of flour, were the hardest to see. **verified**.
+- The Vid2Coach authors say that quick acts, such as adding a cup of flour, "may be missed" because the system looks only at some frames. **verified** that they say so.
+- LiveCPR is about CPR training. Carrying its result over to cooking or repair is **inference**. The cooking tests point the same way, with somewhat better numbers.
 
 **Older prototypes:**
 
-- **PrISM-Observer** (Carnegie Mellon, 2024, [arXiv 2407.16785](https://arxiv.org/abs/2407.16785)). A watch, not a camera. Ten people cooked an egg and a sausage. 22 of 25 "did you forget?" decisions were right. **But people were told which steps to skip.** The study measured timing and opinions. It did not measure whether the food or the task came out better. **verified**, read in full except appendices.
+- **PrISM-Observer** (Carnegie Mellon, 2024, [arXiv 2407.16785](https://arxiv.org/abs/2407.16785)). A watch, not a camera. Ten people cooked an egg and a sausage. 22 of 25 "did you forget?" decisions were right. **But people were asked to skip some steps on purpose.** The study measured timing and opinions. It did not measure whether the food or the task came out better. **verified**, read in full except appendices.
 - **Watch, Talk and Guide** (2023, [arXiv 2311.00738](https://arxiv.org/abs/2311.00738)). Models could follow steps but "struggled with mistake detection" and talked more than human teachers. **verified**, results read.
 - **HoloAssist** (2023, [arXiv 2309.17024](https://arxiv.org/abs/2309.17024)). 166 hours, 350 pairs of teacher and learner. Human teachers often step in before the mistake. Models found mistakes with about 10 to 13 percent precision. **verified**, results read.
 - **ProAssist** (Meta and Michigan, 2025, [arXiv 2506.05904](https://arxiv.org/abs/2506.05904)). Its best score for saying the right thing at the right time was about 36 out of 100. **verified**, results read.
@@ -181,7 +182,7 @@ The medical facts in sections 6 and 7 come from articles found through PubMed.
 
 I found **no study that watched ordinary people follow a recipe at home and counted mistakes.** The large recipe data sets are staged: people were asked to make errors.
 
-The Pew 2018 figure of 87 percent is about how important people say how-to videos are. It says nothing about failure.
+The project's earlier notes quote a Pew 2018 figure of 87 percent. It is about how important YouTube users say how-to videos are. It says nothing about failure. (**reported**; I did not open it in this search.)
 
 ## 8. An ordinary day with it
 
@@ -192,7 +193,7 @@ That is a real pleasure when it works. But most people cook the same few dishes,
 ## 9. How it could be built now
 
 - **Parts.** A web page or a phone app opens a live link to one of three services: OpenAI GPT-Live-1.2, Google Gemini 4 Live or Live Duplex 1, or ByteDance SeedRealtime 1.0. OpenAI's works inside a web page. A first version is weeks of work, as hackathon teams have shown (inference).
-- **What makes a better one.** Load the recipe or manual first. Mark the few steps that cannot be undone. Give each its own check, written down. Let the model look, and let fixed rules decide when to speak. That is what tripled the hit rate in LiveCPR.
+- **What makes a better one.** Load the recipe or manual first. Mark the few steps that cannot be undone. Give each its own check, written down. Let the model look, and let fixed rules decide when to speak. In LiveCPR that tripled the share of warnings that were right (from 4.1 to 12.1 percent in the middle case). It was still low.
 - **Cost.** 45 minutes of cooking: about $3.15 with OpenAI and $4.70 with Google, before the reasoning model. Once a day that is $95 to $140 a month. BuildMog sells 100 minutes for $9.99, which leaves almost nothing (sums are mine, from listed prices).
 - **Limits.** Google looks at one picture a second. OpenAI samples and shrinks the pictures and does not keep them in its long memory. Google's free tier allows one session at a time. Google's terms, as reported, say it is not for always-on use.
 - **The phone.** It must be propped, lit and pointed. Hands hide the work. Steam and grease settle on the lens. An hour of live video uses a lot of battery and heats the phone. I found no measured figure.
@@ -203,9 +204,9 @@ That is a real pleasure when it works. But most people cook the same few dishes,
 
 It has been done, by the companies that own the app people already have. Doubao does it free for a user base of hundreds of millions. ChatGPT does it for its paying users, from last week. A small maker pays those same companies by the minute to compete with them. The dedicated apps that got there first have between 0 and 4 ratings.
 
-And the promise is the weakest part. In the newest strict test, fewer than one in twenty warnings from general models were right. In cooking, a timer that never looked did better at flagging mistakes than every published system. The maker of the leading product says it may tell you a step is done when you skipped it. A coach that says nothing leaves you careful. A coach that says "all good" when it is not makes you careless.
+And the promise is the weakest part. In the newest strict test, on CPR training, fewer than one in twenty warnings from general models were right. In one cooking test, a timer that never looked at the video did better at flagging mistakes than every published result. The newest phone models were in neither test, so they may do better. Nobody has shown that they do. The maker of the leading product says it may tell you a step is done when you skipped it. A coach that says nothing leaves you careful. A coach that says "all good" when it is not makes you careless.
 
-Then there is want. Most people do not care about following a recipe exactly. They get a TV stand together with about half an error. In the one large trial with a true outcome, being corrected live changed how trained crews worked but saved no more lives, and one crew in seven turned the voice off.
+Then there is want. Most people do not care about following a recipe exactly. They get a TV stand together with about half an error. In the one large trial with a true outcome, being corrected live changed how trained crews worked but saved no more lives. The voice was muted in one case in seven.
 
 ## 11. Is there a sharper version?
 
@@ -235,6 +236,7 @@ Cooking, repair and care are different products with different risks. The genera
 - No measured battery or heat figures for long live-video sessions.
 - No observed study of mistakes by ordinary home cooks.
 - The full text of Sanchis 2016, Wang 2020 and the 2026 smart inhaler trial. I read the abstracts.
+- Tests of the newest phone models on LiveCPR or Ego-MC-Bench. None found.
 - Two 2026 papers in the Journal of Medical Internet Research that looked relevant (e109180, e113397) came back empty.
 - Pages that blocked me: Devpost and Product Hunt (partly), Justia, uspto.report, theresanaiforthat, Angi's "Oops report", ConsumerAffairs, Food Network, some zhihu pages.
 - GitHub's search gave no results, so open-source projects were not properly checked.
