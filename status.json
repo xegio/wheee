@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "updated_at": 1798179181,
+ "stage": {
+  "v": null,
+  "at": 0
+ },
+ "now": {
+  "v": null,
+  "at": 0
+ },
+ "candidate": {
+  "v": null,
+  "at": 0
+ },
+ "finished": {
+  "v": null,
+  "at": 0
+ },
+ "started_at": null,
+ "docs_by": {
+  "bd7d4c3f": 0
+ },
+ "docs": 0,
+ "reads": [],
+ "loc_by": {
+  "bd7d4c3f": [
+   0,
+   1798179181
+  ]
+ },
+ "loc": 0,
+ "samples": [
+  [
+   1798179158,
+   0,
+   0
+  ]
+ ],
+ "change": null,
+ "decisions_total": 0,
+ "decisions": [],
+ "activity_at": 1798179180
+}
