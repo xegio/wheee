@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hindsight: mockup of six screens</title>
+<style>
+:root{--paper:#FBF8F1;--page:#EEE9DE;--ink:#23211D;--muted:#666156;--rule:#E4DDCF;--card:#FFFFFF;--accent:#1D5C63;--on-accent:#FFFFFF;--accent-soft:#E0ECEC;--amber:#7A4F00;--amber-soft:#FAEBCB;--ok:#27603A;--ok-soft:#E2EFE2}
+@media (prefers-color-scheme:dark){:root{--paper:#1F1D1A;--page:#141311;--ink:#EFEAE0;--muted:#ABA498;--rule:#38342E;--card:#292621;--accent:#84C9CE;--on-accent:#0F2021;--accent-soft:#213435;--amber:#F1C56E;--amber-soft:#3B3018;--ok:#9FD6AA;--ok-soft:#1F3325}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header.intro{max-width:1180px;margin:0 auto;padding:36px 24px 8px}
+h1,h2,.serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600}
+h1{font-size:34px;margin:0 0 6px}
+.intro p{margin:0;color:var(--muted);max-width:60ch}
+main{max-width:1180px;margin:0 auto;padding:24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:36px 28px;justify-items:center}
+figure{margin:0}
+figcaption{margin:12px 6px 0;font-size:14px;color:var(--muted);max-width:340px}
+figcaption b{color:var(--ink)}
+.phone{width:340px;height:700px;background:var(--paper);border:1px solid var(--rule);border-radius:30px;box-shadow:0 14px 40px rgba(40,30,10,.13);display:flex;flex-direction:column;overflow:hidden}
+.top{padding:26px 20px 6px}
+.top .day{font-size:13px;color:var(--muted);letter-spacing:.02em}
+.top h2{margin:2px 0 0;font-size:25px}
+.body{flex:1;overflow:auto;padding:0 20px 12px}
+.nav{display:flex;border-top:1px solid var(--rule);background:var(--paper)}
+.nav span{flex:1;text-align:center;padding:14px 0 16px;font-size:12.5px;color:var(--muted);white-space:nowrap}
+.nav .here{color:var(--accent);font-weight:650;box-shadow:inset 0 2px 0 var(--accent)}
+.truth{margin:8px 0 4px;padding:10px 13px;border-radius:13px;font-size:14.5px}
+.truth.over{background:var(--amber-soft);color:var(--amber)}
+.truth.fits{background:var(--ok-soft);color:var(--ok)}
+.truth u{text-underline-offset:3px;font-weight:600;cursor:pointer}
+.item{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--rule)}
+.tick{flex:none;width:26px;height:26px;margin-top:1px;border:1.6px solid var(--muted);border-radius:8px;background:transparent;color:transparent;font-size:16px;line-height:1;cursor:pointer;padding:0}
+.tick:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.done .tick{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.name{font-size:16px}
+.done .name{text-decoration:line-through;color:var(--muted)}
+.meta{font-size:13px;color:var(--muted);margin-top:1px}
+.meta b{font-weight:600;color:var(--ink)}
+.strip{margin:8px 0 10px 38px;padding:11px 12px 12px;background:var(--accent-soft);border-radius:13px;font-size:14px}
+.strip p{margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 11px;font:inherit;font-size:13.5px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.link{display:inline-block;margin-top:9px;color:var(--accent);font-size:13.5px;text-decoration:underline;text-underline-offset:3px}
+.add{display:flex;align-items:center;gap:12px;padding:12px 0;color:var(--muted)}
+.add i{flex:none;width:26px;height:26px;border:1.6px dashed var(--rule);border-radius:8px}
+.typing{border-bottom:2px solid var(--accent);padding:12px 0 9px;font-size:16px}
+.typing:after{content:"";display:inline-block;width:2px;height:18px;background:var(--accent);vertical-align:-3px;margin-left:1px}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:15px;padding:13px 15px;margin:12px 0;font-size:14.5px}
+.card h3{margin:0 0 6px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.card p{margin:0 0 8px}
+.card p:last-child{margin:0}
+.quote{border-left:3px solid var(--rule);padding-left:10px;color:var(--muted)}
+.big{font-size:22px;margin:70px 0 14px}
+.field{border:1.6px solid var(--accent);border-radius:13px;padding:13px 14px;color:var(--muted);background:var(--card)}
+.btn{display:block;width:100%;margin-top:10px;padding:11px;border-radius:12px;border:1px solid var(--rule);background:var(--card);color:var(--accent);font:inherit;font-size:14.5px;text-align:center}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--on-accent);font-weight:600}
+.row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.row span:last-child{color:var(--muted);text-align:right}
+.small{font-size:13px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header class="intro">
+  <h1>Hindsight</h1>
+  <p>A list for today that remembers how long things really took and how they went last time. Six screens of the design. On screen 2 the boxes can be ticked.</p>
+</header>
+<main>
+
+<figure>
+  <div class="phone" aria-label="First run">
+    <div class="top"><div class="day">Tuesday 12 January</div><h2>Today</h2></div>
+    <div class="body">
+      <p class="serif big">What do you mean to do today?</p>
+      <div class="field">Write the first thing…</div>
+      <p class="small" style="margin-top:14px">No account. Nothing leaves this phone.</p>
+      <span class="link">Show me with an example week</span>
+    </div>
+    <div class="nav"><span class="here">Today</span><span>Coming round</span><span>Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>1. First run.</b> An empty list and one question. No sign-up and no set-up.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone" id="today" aria-label="Today">
+    <div class="top"><div class="day">Tuesday 12 January · 1:50 pm</div><h2>Today</h2></div>
+    <div class="body">
+      <div class="truth over" id="truth" role="status"></div>
+      <div class="item done" data-min="10"><button class="tick" aria-label="Reply to Sam about Saturday, done">✓</button><div><div class="name">Reply to Sam about Saturday</div><div class="meta">took 10 min</div></div></div>
+      <div class="item" data-min="55"><button class="tick" aria-label="Tick Weekly report">✓</button><div><div class="name">Weekly report</div><div class="meta">usually 55 min</div></div></div>
+      <div class="item" data-min="25"><button class="tick" aria-label="Tick Book the boiler service">✓</button><div><div class="name">Book the boiler service</div><div class="meta">last time 25 min · a year ago</div></div></div>
+      <div class="item" data-min="120"><button class="tick" aria-label="Tick Tax return">✓</button><div><div class="name">Tax return</div><div class="meta">2 sittings, 2 h 15 so far · about 2 h today</div></div></div>
+      <div class="item" data-min="70"><button class="tick" aria-label="Tick Food shop">✓</button><div><div class="name">Food shop</div><div class="meta">usually 1 h 10</div></div></div>
+      <div class="item" data-min="15"><button class="tick" aria-label="Tick Call the bank about the card">✓</button><div><div class="name">Call the bank about the card</div><div class="meta">your guess 15 min</div></div></div>
+      <div class="add"><i></i>Add something…</div>
+    </div>
+    <div class="nav"><span class="here">Today</span><span>Coming round</span><span>Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>2. Today.</b> Each line carries what it usually takes, from the person's own history. The line at the top says whether the day fits.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone" aria-label="After a tick">
+    <div class="top"><div class="day">Tuesday 12 January · 2:48 pm</div><h2>Today</h2></div>
+    <div class="body">
+      <div class="truth fits">About 3 h 50 of doing. Fits, with 20 min to spare.</div>
+      <div class="item done"><button class="tick" aria-label="Reply to Sam about Saturday, done">✓</button><div><div class="name">Reply to Sam about Saturday</div><div class="meta">took 10 min</div></div></div>
+      <div class="item done" style="border-bottom:0"><button class="tick" aria-label="Weekly report, done">✓</button><div><div class="name">Weekly report</div><div class="meta">done just now · <span style="text-decoration:underline">Undo</span></div></div></div>
+      <div class="strip">
+        <p><b>About how long did it take?</b></p>
+        <div class="chips"><button class="chip">5</button><button class="chip">15</button><button class="chip">30</button><button class="chip">45</button><button class="chip on" aria-pressed="true">1 h</button><button class="chip">1½ h</button><button class="chip">2 h</button><button class="chip">3 h+</button></div>
+        <span class="link">Add a line for next time</span>
+      </div>
+      <div class="item"><button class="tick" aria-label="Tick Book the boiler service">✓</button><div><div class="name">Book the boiler service</div><div class="meta">last time 25 min · a year ago</div></div></div>
+      <div class="item"><button class="tick" aria-label="Tick Tax return">✓</button><div><div class="name">Tax return</div><div class="meta">2 sittings, 2 h 15 so far · about 2 h today</div></div></div>
+    </div>
+    <div class="nav"><span class="here">Today</span><span>Coming round</span><span>Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>3. Ticking something off.</b> One question, one tap, and the likeliest answer is already chosen. Leaving it alone is allowed.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone" aria-label="Last time">
+    <div class="top"><div class="day">Monday 11 January</div><h2>Today</h2></div>
+    <div class="body">
+      <div class="item"><button class="tick" aria-label="Tick Food shop">✓</button><div><div class="name">Food shop</div><div class="meta">usually 1 h 10</div></div></div>
+      <div class="typing">Tax ret</div>
+      <div class="card">
+        <h3>Last time</h3>
+        <p><b>Tax return</b> · January last year</p>
+        <p>Took <b>6 h 30</b>, in 4 sittings over 9 days. You had allowed “an afternoon”.</p>
+        <p class="quote">“Needed the pay summary and the bank interest figures. The sign-in code goes to the old phone number, change that first.”</p>
+        <p>To finish by <b>31 January</b> with a day in hand, start by <b>21 January</b>.</p>
+      </div>
+      <p class="small">Press Enter to add it with these.</p>
+    </div>
+    <div class="nav"><span class="here">Today</span><span>Coming round</span><span>Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>4. Writing something again.</b> The person's own past appears while they plan, without being asked for.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone" aria-label="One thing">
+    <div class="top"><div class="day">Everything</div><h2>Tax return</h2></div>
+    <div class="body">
+      <div class="card">
+        <h3>Comes round every year</h3>
+        <p>Due <b>31 January</b>. Start by <b>21 January</b>.</p>
+        <p>Usually 6 to 7 hours, in 4 or 5 sittings.</p>
+      </div>
+      <div class="row"><span><b>2026</b> · 6 h 30 · 4 sittings</span><span>done a day early</span></div>
+      <div class="row"><span><b>2025</b> · 7 h 10 · 5 sittings</span><span>done on the day</span></div>
+      <div class="row"><span><b>2024</b> · about 5 h · a guess</span><span>two days late</span></div>
+      <div class="card">
+        <h3>For next time</h3>
+        <p class="quote">Change the phone number for the sign-in code first.</p>
+        <p class="quote">Pay summary is in the work portal under Documents.</p>
+      </div>
+      <button class="btn">Print the steps for someone else</button>
+      <button class="btn">Not the same thing? Separate</button>
+    </div>
+    <div class="nav"><span>Today</span><span>Coming round</span><span class="here">Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>5. One thing and its history.</b> How long it took each time, what to remember, and the day to start by.</figcaption>
+</figure>
+
+<figure>
+  <div class="phone" aria-label="Weekly look-back">
+    <div class="top"><div class="day">Sunday 17 January</div><h2>Today</h2></div>
+    <div class="body">
+      <div class="card">
+        <h3>What I learned this week</h3>
+        <p><b>Takes longer than you allow.</b> Weekly report: allowed 30 min, took about 55, three weeks running. I will allow 55 from now on.</p>
+        <p><b>Takes less.</b> Laundry: allowed 1 h, takes about 25 min of doing.</p>
+        <p><b>The week.</b> Your lists held about 31 h of doing and you did about 22 h. Monday's list was the one that did not fit.</p>
+        <span class="link">Close</span>
+      </div>
+      <div class="item"><button class="tick" aria-label="Tick Call Mum">✓</button><div><div class="name">Call Mum</div><div class="meta">usually 40 min</div></div></div>
+      <div class="item"><button class="tick" aria-label="Tick Plan the week's meals">✓</button><div><div class="name">Plan the week's meals</div><div class="meta">usually 20 min</div></div></div>
+      <div class="add"><i></i>Add something…</div>
+    </div>
+    <div class="nav"><span class="here">Today</span><span>Coming round</span><span>Everything</span><span>Yours</span></div>
+  </div>
+  <figcaption><b>6. The weekly look-back.</b> A few plain sentences. The list changes what it allows. It does not score the person.</figcaption>
+</figure>
+
+</main>
+<script>
+// Screen 2 only: ticking opens the strip, a chip answers it, and the top line is worked out again.
+(function () {
+  var screen = document.getElementById('today'), truth = document.getElementById('truth');
+  var LEFT = 250, SIZES = [[5, '5'], [15, '15'], [30, '30'], [45, '45'], [60, '1 h'], [90, '1½ h'], [120, '2 h'], [180, '3 h+']];
+  function say(m) { var h = Math.floor(m / 60), r = m % 60; return h ? h + ' h' + (r ? ' ' + r : '') : r + ' min'; }
+  function total() {
+    var sum = 0;
+    screen.querySelectorAll('.item:not(.done)').forEach(function (i) { sum += +i.dataset.min; });
+    var over = sum > LEFT;
+    truth.className = 'truth ' + (over ? 'over' : 'fits');
+    truth.innerHTML = sum === 0 ? 'Everything on today\u2019s list is done.' :
+      over ? 'About ' + say(sum) + ' of doing. You have ' + say(LEFT) + ' before 6 pm. <u>Move something?</u>'
+           : 'About ' + say(sum) + ' of doing. Fits, with ' + say(LEFT - sum) + ' to spare.';
+  }
+  function closeStrip() { var s = screen.querySelector('.strip'); if (s) s.remove(); }
+  screen.querySelectorAll('.tick').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var item = btn.closest('.item'), meta = item.querySelector('.meta');
+      closeStrip();
+      if (item.classList.contains('done')) { item.classList.remove('done'); meta.textContent = item.dataset.was || meta.textContent; total(); return; }
+      item.dataset.was = meta.textContent; item.classList.add('done');
+      var min = +item.dataset.min, best = SIZES.reduce(function (a, b) { return Math.abs(b[0] - min) < Math.abs(a[0] - min) ? b : a; });
+      meta.textContent = 'done just now';
+      var strip = document.createElement('div'); strip.className = 'strip';
+      strip.innerHTML = '<p><b>About how long did it take?</b></p><div class="chips"></div><span class="link">Add a line for next time</span>';
+      SIZES.forEach(function (s) {
+        var c = document.createElement('button'); c.className = 'chip' + (s === best ? ' on' : ''); c.textContent = s[1];
+        c.addEventListener('click', function () { meta.textContent = 'took ' + (s[0] < 60 ? s[0] + ' min' : s[1]); closeStrip(); });
+        strip.querySelector('.chips').appendChild(c);
+      });
+      item.after(strip); total();
+    });
+  });
+  total();
+})();
+</script>
+</body>
+</html>
