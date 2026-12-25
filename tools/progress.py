@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Progress tracker for the live page. Standard library only.
+"""Progress tracker for the private dashboard. Standard library only.
 
     python3 tools/progress.py setup LIVE_URL LIVE_KEY
     python3 tools/progress.py check
@@ -10,14 +10,13 @@
     python3 tools/progress.py done "One line on the result"
 
 Each command only writes a small file under .git and returns. A background
-watcher, started by the same commands, counts lines of code every 3 seconds and
-publishes status.json to the "status" branch, which holds that one file in one
-commit. If "setup" was given a live service, it also sends the same status there
-every 3 seconds. The address and key stay under .git, which can't be committed,
-and are never printed. It never touches the working tree or the index, except that "decide"
-adds a line to DECISIONS.md. Every failure is quiet and the exit code is always 0.
+watcher, started by the same commands, counts lines of code and sends the status
+to the dashboard every 3 seconds. The address and key stay under .git, which
+can't be committed, and are never printed. Nothing is committed or pushed, and
+nothing in the working tree changes, except that "decide" adds a line to
+DECISIONS.md. Every failure is quiet and the exit code is always 0.
 """
-import difflib, json, os, random, re, ssl, subprocess, sys, threading, time, urllib.error, urllib.request, uuid
+import difflib, json, os, re, ssl, subprocess, sys, threading, time, urllib.error, urllib.request, uuid
 from datetime import datetime, timedelta, timezone
 
 try:
@@ -25,13 +24,9 @@ try:
 except ImportError:
     fcntl = None
 
-TICK = 3            # seconds between samples
-PACE = 60           # seconds between pushes to the status branch
-MAIN_PACE = 900     # seconds between pushes when only main accepts them
-WINDOW = 360        # seconds of samples kept for the page
+TICK = 3            # seconds between updates
 ACTIVE = 900        # a count from another copy stays valid this long
 GIVE_UP = 12 * 3600 # the watcher stops after this long with no activity
-BRANCH = "status"
 
 CODE = set("""py js jsx ts tsx mjs cjs html htm css scss sass less vue svelte astro java kt kts swift m mm h hpp
 hh c cc cpp cxx cs go rs rb php dart scala clj ex exs erl hs ml fs lua pl r jl sh bash zsh ps1 bat sql graphql
@@ -40,16 +35,14 @@ SKIP = set("""node_modules vendor dist build out target .git .next .nuxt .svelte
 Pods DerivedData .gradle .dart_tool .expo coverage site-packages third_party bower_components .cache""".split())
 SECRET = re.compile(r"(api|secret|access|private|auth|signing)[_-]?key|secret|token|passw|pwd|credential|bearer|"
                     r"authorization|-----BEGIN|[A-Za-z0-9+/_=-]{32,}|[\w.+-]+@[\w-]+\.\w+|://[^/\s]+:[^/\s]+@", re.I)
-ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_OPTIONAL_LOCKS="0", GIT_ASKPASS="true", LC_ALL="C",
-           GIT_AUTHOR_NAME="Claude", GIT_AUTHOR_EMAIL="noreply@anthropic.com",
-           GIT_COMMITTER_NAME="Claude", GIT_COMMITTER_EMAIL="noreply@anthropic.com")
+ENV = dict(os.environ, GIT_TERMINAL_PROMPT="0", GIT_OPTIONAL_LOCKS="0", LC_ALL="C")
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
-def git(*args, data=None, cwd=None, timeout=25):
+def git(*args, cwd=None, timeout=25):
     """Return (ok, stdout, stderr). Never raises."""
     try:
-        p = subprocess.run(["git", "-c", "gc.auto=0", "-c", "maintenance.auto=false", *args], input=data,
+        p = subprocess.run(["git", *args], stdin=subprocess.DEVNULL,
                            capture_output=True, text=True, encoding="utf-8", errors="replace",
                            env=ENV, cwd=cwd or HERE, timeout=timeout)
         return p.returncode == 0, p.stdout.strip(), p.stderr.strip()
@@ -239,148 +232,26 @@ class Counter:
                        "snippet": show, "more": max(0, len(body) - len(show)) if show else 0}
 
 
-# ---------- Merging and publishing ----------
+# ---------- Building and sending the status ----------
 
-def newest(a, b):
-    a, b = a or {"v": None, "at": 0}, b or {"v": None, "at": 0}
-    return b if b["at"] >= a["at"] else a
+def build(d, counter, loc):
+    """The whole status of this copy. The dashboard combines copies by itself."""
+    c, now = load(os.path.join(d, "calls.json"), {}), int(time.time())
+    kept = load(os.path.join(d, "last.json"), {})       # survives a restart of the watcher
+    if loc is None:
+        loc = kept.get("loc", 0)
+    change = counter.change or kept.get("change")
+    if [loc, change] != [kept.get("loc"), kept.get("change")]:
+        save(os.path.join(d, "last.json"), {"loc": loc, "change": change})
+    me = c.get("writer", "unknown")
+    total, rows = decisions(HERE)
+    return me, {"v": 2, "updated_at": now, "started_at": c.get("started_at"),
+                "stage": c.get("stage"), "now": c.get("now"), "candidate": c.get("candidate"),
+                "finished": c.get("finished"), "docs": c.get("docs", 0), "docs_by": {me: c.get("docs", 0)},
+                "reads": c.get("reads", []), "loc": loc, "loc_by": {me: [loc, now]}, "change": change,
+                "decisions_total": total, "decisions": rows,
+                "activity_at": max(c.get("call_at") or 0, counter.touched) or None}
 
-
-def merge(remote, c, live):
-    """Combine what is published with what this copy knows. Safe to repeat."""
-    r, now, me = remote or {}, int(time.time()), c.get("writer", "unknown")
-    out = {"v": 1, "updated_at": now}
-    for k in ("stage", "now", "candidate", "finished"):
-        out[k] = newest(r.get(k), c.get(k))
-    starts = [x for x in (r.get("started_at"), c.get("started_at")) if x]
-    out["started_at"] = min(starts) if starts else None
-    by = dict(r.get("docs_by") or {})
-    by[me] = max(by.get(me, 0), c.get("docs", 0))
-    out["docs_by"], out["docs"] = by, sum(by.values())
-    seen, reads = set(), []
-    for x in sorted((r.get("reads") or []) + c.get("reads", []), key=lambda x: -x["at"]):
-        key = x.get("url") or x["title"]
-        if key not in seen:
-            seen.add(key)
-            reads.append(x)
-    out["reads"] = reads[:10]
-    loc = dict(r.get("loc_by") or {})
-    if live.get("loc") is not None:
-        loc[me] = [live["loc"], now]
-    top = max([x[1] for x in loc.values()] or [0])
-    loc = {k: x for k, x in loc.items() if x[1] >= top - ACTIVE}
-    out["loc_by"], out["loc"] = loc, max([x[0] for x in loc.values()] or [0])
-    # Samples from this copy count its own files. Lift them to the totals across copies.
-    others_loc = max([x[0] for k, x in loc.items() if k != me] or [0])
-    others_docs = out["docs"] - by[me]
-    s = {x[0]: x for x in r.get("samples") or []}
-    s.update({t: [t, max(l, others_loc), n + others_docs] for t, l, n in live.get("samples", [])})
-    s = [s[t] for t in sorted(s)]
-    cut = now - WINDOW
-    s = [x for i, x in enumerate(s) if x[0] >= cut or i + 1 == len(s) or s[i + 1][0] >= cut]
-    out["samples"] = [x for i, x in enumerate(s) if i == 0 or x[1:] != s[i - 1][1:]]
-    out["change"] = max([x for x in (r.get("change"), live.get("change")) if x], key=lambda x: x["at"], default=None)
-    n, rows = live.get("decisions") or (0, [])
-    if n >= r.get("decisions_total", 0):
-        out["decisions_total"], out["decisions"] = n, rows
-    else:
-        out["decisions_total"], out["decisions"] = r["decisions_total"], r.get("decisions", [])
-    out["activity_at"] = max(r.get("activity_at") or 0, c.get("call_at") or 0, live.get("touched") or 0) or None
-    return out
-
-
-RACE = re.compile(r"stale info|fetch first|non-fast-forward|cannot lock ref|already exists|failed to update ref", re.I)
-REFUSED = re.compile(r"\b40[13]\b|denied|declined|protected|not permitted|not allowed|forbidden|rejected", re.I)
-
-
-class Publisher:
-    def __init__(self, d):
-        ok, out, _ = git("remote")
-        names = out.split() if ok else []
-        self.remote = "origin" if "origin" in names or not names else names[0]
-        self.d, self.known, self.route, self.refusals, self.error = d, None, BRANCH, 0, ""
-
-    def look(self, branch):
-        """Read the published file. Returns (sha or '', state), or None if the remote can't be reached."""
-        ok, out, err = git("ls-remote", self.remote, "refs/heads/" + branch)
-        if not ok:
-            self.error = err
-            return None
-        if not out:
-            return "", {}
-        sha = out.split()[0]
-        ok, _, err = git("fetch", "-q", "--no-tags", "--no-write-fetch-head", self.remote,
-                         "+refs/heads/%s:refs/progress/%s" % (branch, branch))
-        if not ok:
-            self.error = err
-            return None
-        ok, sha, _ = git("rev-parse", "refs/progress/" + branch)
-        ok, text, _ = git("show", sha + ":status.json")
-        try:
-            state = json.loads(text) if ok else {}
-        except ValueError:
-            state = {}
-        return sha, state if isinstance(state, dict) else {}
-
-    def commit(self, state, parent=None):
-        ok, blob, _ = git("hash-object", "-w", "--stdin", data=json.dumps(state, ensure_ascii=False, indent=1) + "\n")
-        tree = "100644 blob %s\tstatus.json\n" % blob
-        if parent and self.route == "main":
-            _, listing, _ = git("ls-tree", parent)
-            tree = "".join(l + "\n" for l in listing.splitlines() if not l.endswith("\tstatus.json")) + tree
-        ok, tree, _ = git("mktree", data=tree)
-        args = ["commit-tree", tree, "-m", "Progress update [skip ci]"] + (["-p", parent] if parent else [])
-        ok, sha, err = git(*args)
-        return sha if ok else ""
-
-    def push(self, sha, old, force):
-        args = ["push", "-q", "--no-verify"]
-        if force:
-            args.append("--force-with-lease=refs/heads/%s:%s" % (self.route, old))
-        ok, _, err = git(*args, self.remote, "%s:refs/heads/%s" % (sha, self.route))
-        self.error = "" if ok else err
-        return ok
-
-    def publish(self, build, fresh=False):
-        """build(remote_state) gives the new state. True if it was published."""
-        for attempt in range(5):
-            if self.known is None or self.route == "main":
-                self.known = self.look(self.route)
-                if self.known is None:
-                    return False
-            old, remote = self.known
-            state = build({} if fresh else remote)
-            if self.route == "main":
-                if not old:
-                    return False
-                sha = self.commit(state, old)
-                ok = bool(sha) and self.push(sha, old, False)
-            else:
-                sha = self.commit(state)
-                ok = bool(sha) and self.push(sha, old, True)
-                if not ok and old and REFUSED.search(self.error) and not RACE.search(self.error):
-                    sha = self.commit(state, old)          # rewriting refused: add a commit instead
-                    ok = bool(sha) and self.push(sha, old, True)
-            if ok:
-                self.known, self.refusals = (sha, state), 0
-                return True
-            self.known = None
-            if RACE.search(self.error):
-                time.sleep(random.uniform(0.2, 1.5) * (attempt + 1))
-                continue
-            if self.route == BRANCH and REFUSED.search(self.error):
-                self.refusals += 1
-                if self.refusals >= 2:
-                    self.route = "main"
-                continue
-            return False
-        return False
-
-    def pace(self):
-        return MAIN_PACE if self.route == "main" else PACE
-
-
-# ---------- The live service ----------
 
 class NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a):
@@ -406,52 +277,34 @@ def opener():
     return urllib.request.build_opener(NoRedirect, urllib.request.HTTPSHandler(context=ctx))
 
 
-def send_live(conf, state, me, timeout=4, op=None):
-    """Return '' if the service took it, else a reason that never holds the address or the key."""
+def send(conf, me, state, timeout=4):
+    """Return '' if the dashboard took it, else a reason that never holds the address or the key."""
     try:
-        state = dict(state)
-        body = lambda: json.dumps({"source": "wheee-" + me, "state": state}).encode()
-        while len(body()) > 64000 and state.get("samples"):
-            state["samples"] = state["samples"][len(state["samples"]) // 2 + 1:]
-        req = urllib.request.Request(conf[0] + "/update", data=body(), method="POST", headers={
+        body = json.dumps({"source": "wheee-" + me, "state": state}).encode()
+        if len(body) > 64000:
+            body = json.dumps({"source": "wheee-" + me, "state": dict(state, change=None, decisions=[])}).encode()
+        req = urllib.request.Request(conf[0] + "/update", data=body, method="POST", headers={
             "Content-Type": "application/json", "X-Key": conf[1], "User-Agent": "progress-tracker"})
-        with (op or opener()).open(req, timeout=timeout) as f:
+        with opener().open(req, timeout=timeout) as f:
             f.read(1000)
         return ""
     except urllib.error.HTTPError as e:
         return "it answered with error %d" % e.code
     except Exception as e:
+        if "unnel connection failed" in str(e):
+            return "this environment's network settings block it"
         return "no answer (%s)" % type(getattr(e, "reason", e)).__name__
 
 
-def live_loop(d, box):
-    """Runs beside the watcher so a slow service never delays the GitHub copy, or the other way round."""
-    op, fails = None, 0
-    while not box.get("stop"):
-        try:
-            conf = live_config(d)
-            if conf and box.get("state"):
-                op = op or opener()
-                state = box["state"]()
-                fails = fails + 1 if send_live(conf, state, box["me"], op=op) else 0
-        except Exception:
-            fails += 1
-        time.sleep(min(60, TICK * 2 ** min(fails, 5)))
-
-
-def snapshot(counter):
-    loc, d = counter.scan(), state_dir()
-    docs = (load(os.path.join(d, "calls.json"), {}) or {}).get("docs", 0)
-    return {"loc": loc, "change": counter.change, "touched": counter.touched, "decisions": decisions(HERE),
-            "samples": [[int(time.time()), loc, docs]] if loc is not None else []}
-
-
-def publish_once(d, fresh=False):
-    pub, live = Publisher(d), snapshot(Counter())
-    ok = pub.publish(lambda r: merge(r, load(os.path.join(d, "calls.json"), {}), live), fresh)
-    if ok:
-        save(os.path.join(d, "beat.json"), {"at": int(time.time()), "route": pub.route})
-    return ok, pub
+def send_once(d, timeout=4):
+    conf = live_config(d)
+    if not conf:
+        return "not set up"
+    counter = Counter()
+    why = send(conf, *build(d, counter, counter.scan()), timeout=timeout)
+    if not why:
+        save(os.path.join(d, "beat.json"), {"at": int(time.time())})
+    return why
 
 
 # ---------- The watcher ----------
@@ -460,42 +313,27 @@ def watch(d):
     with Lock(os.path.join(d, "watch.lock"), 0) as lk:
         if not lk.ok:
             return
-        calls, counter, pub = os.path.join(d, "calls.json"), Counter(), Publisher(d)
-        samples, loc, last_push, fails, wait_until = [], None, 0, 0, 0
-        box = {}
-        threading.Thread(target=live_loop, args=(d, box), daemon=True).start()
+        counter, fails, wait_until, code = Counter(), 0, 0, os.path.getmtime(__file__)
         while os.path.isdir(d):
             begin = time.time()
             try:
-                n = counter.scan()
-                loc = loc if n is None else n
-                c = load(calls, {}) or {}
-                t = int(time.time())
-                if loc is not None and (not samples or samples[-1][1:] != [loc, c.get("docs", 0)]):
-                    samples.append([t, loc, c.get("docs", 0)])
-                while len(samples) > 1 and samples[1][0] < t - WINDOW:
-                    samples.pop(0)
-                finished = (c.get("finished") or {}).get("v")
-                live = {"loc": loc, "samples": samples, "change": counter.change, "touched": counter.touched,
-                        "decisions": decisions(HERE)}
-                box["me"] = c.get("writer", "unknown")
-                box["state"] = lambda c=c, live=live: merge((pub.known or ("", {}))[1], c, live)
-                if t >= wait_until and t - last_push >= (0 if finished else pub.pace()):
-                    if pub.publish(lambda r: merge(r, c, live)):
-                        last_push, fails = t, 0
-                        save(os.path.join(d, "beat.json"), {"at": t, "route": pub.route})
-                        if finished:
-                            time.sleep(TICK * 3)    # let the live service hear it too
-                            return
-                    else:
+                me, state = build(d, counter, counter.scan())
+                conf = live_config(d)
+                if conf and time.time() >= wait_until:
+                    if send(conf, me, state):
                         fails += 1
-                        wait_until = time.time() + min(300, 15 * 2 ** min(fails, 5))
-                if t - max(c.get("call_at") or 0, counter.touched) > GIVE_UP:
+                        wait_until = time.time() + min(15, TICK * fails)
+                    else:
+                        fails = 0
+                        save(os.path.join(d, "beat.json"), {"at": int(time.time())})
+                        if (state["finished"] or {}).get("v"):
+                            return
+                if time.time() - (state["activity_at"] or 0) > GIVE_UP or os.path.getmtime(__file__) != code:
                     return
             except Exception as e:
                 try:
                     with open(os.path.join(d, "error.txt"), "w") as f:
-                        f.write(repr(e))
+                        f.write(type(e).__name__)
                 except Exception:
                     pass
             spent = time.time() - begin
@@ -503,7 +341,7 @@ def watch(d):
 
 
 def ensure_watch(d):
-    """Start the watcher if it is not running. If it can't live here, publish now and then instead."""
+    """Start the watcher if it is not running. If it can't live here, send now and then instead."""
     with Lock(os.path.join(d, "watch.lock"), 0) as lk:
         running = not lk.ok
     if not running:
@@ -513,15 +351,9 @@ def ensure_watch(d):
         s = load(p, {"n": 0})
         beat = load(os.path.join(d, "beat.json"), {"at": 0})["at"]
         save(p, {"n": s["n"] + 1, "at": int(time.time())})
-        if s["n"] >= 2 and time.time() - max(beat, s.get("inline", 0)) > 180:
+        if s["n"] >= 2 and time.time() - max(beat, s.get("inline", 0)) > 60:
             save(p, {"n": s["n"] + 1, "at": int(time.time()), "inline": int(time.time())})
-            publish_once(d)
-
-
-def page_url():
-    _, url, _ = git("remote", "get-url", Publisher("").remote)
-    m = re.search(r"([\w.-]+)/([\w.-]+?)(?:\.git)?/?$", url)
-    return "https://%s.github.io/%s/" % (m.group(1).lower(), m.group(2)) if m else ""
+            send_once(d)
 
 
 def main(argv):
@@ -545,21 +377,15 @@ def main(argv):
         cmd = "check"
     if cmd == "check":
         record(d, lambda c, t: c.update(call_at=t))
-        conf = live_config(d)
-        if conf:
-            c = load(os.path.join(d, "calls.json"), {})
-            why = send_live(conf, merge({}, c, snapshot(Counter())), c.get("writer", "unknown"), 10)
-            print("Live service: " + (why + ". It will keep trying, and GitHub carries on." if why else "answered."))
+        why = send_once(d, 10)
+        if not why:
+            print("The dashboard answered. The tracker is working.")
+        elif why == "not set up":
+            print("The tracker has no https address and key for the dashboard. Carry on without it.")
         else:
-            print("Live service: not set up. Using GitHub only.")
-        ok, pub = publish_once(d)
-        if ok:
-            print("Tracker OK. Published status.json to the %s branch." % pub.route)
-            if pub.route == "main":
-                print("Only main accepts pushes here, so it updates every 15 minutes. Pull before you push.")
-        else:
-            print("Tracker could not publish: %s\nCarry on without it." % clean(re.sub(r"://[^/\s]*@", "://", pub.error), 300))
-        print("Live page: " + page_url())
+            print("The dashboard did not take the update: %s. The tracker will keep trying quietly. Carry on." % why)
+        if why != "not set up":
+            ensure_watch(d)
         return
     if cmd == "stage" and words and num(words[0]) and 1 <= num(words[0]) <= 8:
         text = opts.get("now") or " ".join(words[1:])
@@ -579,11 +405,9 @@ def main(argv):
             c["finished"] = {"v": t, "at": t}
         record(d, fin)
     elif cmd == "reset":
-        for f in ("calls.json", "beat.json", "spawn.json"):
+        for f in ("calls.json", "last.json", "beat.json", "spawn.json"):
             if os.path.exists(os.path.join(d, f)):
                 os.remove(os.path.join(d, f))
-        record(d, lambda c, t: None)
-        print("Reset." if publish_once(d, True)[0] else "Reset here, but not published.")
         return
     else:
         print(__doc__)
@@ -595,6 +419,6 @@ if __name__ == "__main__":
     try:
         main(sys.argv[1:])
     except BaseException as e:
-        if len(sys.argv) > 1 and sys.argv[1] == "check":
-            print("Tracker could not run: %r. Carry on without it." % e)
+        if len(sys.argv) > 1 and sys.argv[1] in ("check", "setup"):
+            print("Tracker could not run: %s. Carry on without it." % type(e).__name__)
     sys.exit(0)
