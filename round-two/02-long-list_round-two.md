@@ -531,10 +531,6 @@ I listed the roles one person plays for another (the nomenclator who whispers na
 - Not searched in Spanish, Portuguese, Arabic, Hindi or Korean
 - Indoor wayfinding, hearing in noise, regretted messages and machine-noise diagnosis were searched once each and not read in depth
 
-## The graveyard: real needs, failed products
-
-*This strand has not handed back its result yet.*
-
 ## Time and effort that leaks away unmeasured
 
 *Notes:* [research/lost-time.md](research/lost-time.md). *Sources read:* 50. *Languages searched:* English, Japanese, German (one search), Spanish (one search), Chinese (one search).
@@ -2165,4 +2161,292 @@ I searched in Spanish, Portuguese, Arabic, French, Swahili, Turkish, Hausa, Pers
 - No usage figures found for the Egyptian Drug Authority medicine-finding service or the IFRC first aid app
 - Full text not read: NBER w18093 (Lima taxis) and the APSR Ghana taxi experiment (abstracts only); IDB 'El fin del trámite eterno' (press release only)
 - Hausa search returned only how-to blogs and a paid e-book title, nothing citable as evidence
+
+## The graveyard: real needs, failed products
+
+*Notes:* [research/graveyard.md](research/graveyard.md). *Sources read:* 44. *Languages searched:* English.
+
+I went through about 150 dead products, withdrawn features, failed crowdfunded devices and unshipped research prototypes, set aside the ones the other strands already cover (Halo Tone, name recall, lost things, hold-waiting, calls made for you, Facebook M), and searched the rest in depth. The main finding is uncomfortable: wherever a product died because content was too dear to make by hand or because every website had to adopt a standard, five to twenty tiny language-model apps now do the same thing, mostly released in 2026 and mostly with zero ratings (audio tour guides, outfit raters, readers of terms and conditions, fake-review checkers). So "the reason it failed has gone away" is not enough on its own. The clusters I would still stand behind are those where something else is missing: a large company held back on purpose, the data needs sensing a small app cannot simply call, or the product must act for the person across many companies. Strongest is a walking route after dark chosen for light and overlooked streets: Microsoft patented it in 2012 and never built it, SketchFactor was shouted down in 2014, Google had a "Lighting" layer in test code in 2019 and I found no launch, while 82% of British women feel unsafe in open spaces after dark and the best current app has about 1,000 users. Second is finding silent high blood pressure from the phone alone: the Apple Watch feature cleared in September 2025 notifies 41.2% of undiagnosed cases (I read the validation paper in full), the FDA loosened its wellness rules on 6 January 2026, and a camera-only app approved in Europe in October 2024 has still not reached people. Others I hand back with honest doubts: trust in reviews at the moment of buying (Fakespot closed in July 2025 for lack of a business model), refunds owed but never claimed (Paribus and Earny faded), what illness is going around locally (Flu Trends, Sickweather), knowing what you agree to (P3P), a child's ear at night (a 2019 research app that never shipped), the story of a place (Detour, Field Trip), and tonight's events, which Meta's IRL app is due to fill in April 2027. I left out outfit checks (Alta Daily has 24,333 ratings), street-level local digests (Patch's machine-written newsletters have nearly a million subscribers), proactive assistants and candid cameras as met or being refilled. All searching was in English, several sites refused automated reading, and some histories are from my own recollection and are marked as such in the notes. I used no memory tool and looked up nothing about the people running the project.
+
+### N193. Walk somewhere after dark by the route a careful local would choose
+
+**The need.** Map apps give the quickest way on foot. After dark most women and many men want the lit, overlooked, busy way, and in a place they do not know they cannot tell which that is.
+
+**Who has it.** Anyone on foot after dark, women most of all. Great Britain: 82% of women and 42% of men feel unsafe walking alone in parks or open spaces after dark (ONS 2022); 63% of women and 34% of men avoid travelling alone in the dark; nearly three quarters of girls and young women aged 14 to 21 sometimes take a longer way home. Round one's N003 records the same direction in 22 countries.
+
+**What people do today.** Take the longer way they know, phone a friend while walking, share their location, or do not go.
+
+**Evidence.**
+
+- [reported] 82% of women and 42% of men feel unsafe walking alone in parks or open spaces after dark (ONS 2022); 63% of women avoid travelling alone in the dark; nearly three quarters of girls and young women 14 to 21 sometimes take a longer route ([UCL News article citing ONS, the National Travel Attitudes Study and Plan International UK; I did not open the surveys](https://www.ucl.ac.uk/news/2025/dec/comment-whats-safest-way-walk-home-night-weve-created-ai-powered-app-shows-you))
+- [verified] Google Maps test code in December 2019 contained a 'Lighting' layer to highlight well-lit streets; how lighting data would be collected was not revealed ([LEDinside, 10 December 2019, reporting XDA Developers](https://www.ledinside.com/news/2026/07/googleamaps_streetlighting))
+- [verified] SketchFactor met an outcry over racist and classist tones before its release in August 2014 ([Next City, 12 August 2014](https://nextcity.org/urbanist-news/sketch-factor-app-racism))
+- [verified] Google Maps and Apple Maps 'do not incorporate nighttime lighting conditions'; unmodified phones can map pavement light levels; lighting data changed route choice in a 13-person study ([Breda et al., NightLight, CHI 2025 (abstract and introduction read)](https://makeabilitylab.cs.washington.edu/media/publications/Breda_NightlightPassivelyMappingNighttimeSidewalkLightDataForImprovedPedestrianRouting_CHI2025.pdf))
+- [verified] Safest Way has about 1,000 users in beta and its makers say 'Our model is designed to support decision-making not guarantee safety' ([UCL News, December 2025](https://www.ucl.ac.uk/news/2025/dec/comment-whats-safest-way-walk-home-night-weve-created-ai-powered-app-shows-you))
+- [verified] WalkSafe+ has 687 ratings, Safest Way 8, Walkable 2 ([Apple App Store lookup, 25 December 2026](https://itunes.apple.com/search?term=walksafe&country=gb&entity=software&limit=5))
+- [inference] The reason the 2012 and 2014 attempts were attacked is largely removed when the score comes from light and street appearance, though any score will still be accused of marking places down
+
+**What exists or was tried.**
+
+- [Microsoft patent for pedestrian route production (granted January 2012)](https://www.npr.org/2012/01/25/145337346/this-app-was-made-for-walking-but-is-it-racist): Walking directions that could steer around areas above a crime threshold *How it fared:* Nicknamed the 'avoid ghetto' app and attacked as redlining; never built (reported from headlines; NPR refused my request)
+- [SketchFactor (August 2014)](https://nextcity.org/urbanist-news/sketch-factor-app-racism): Let users mark places as 'sketchy' on a map *How it fared:* Met an outcry over 'racist and classist tones' before release; early entries were 'thinly veiled, racialized complaints'. Withdrawn within about a year (closing date from recollection)
+- [Google Maps 'Lighting' layer (found in test code, December 2019)](https://www.ledinside.com/news/2026/07/googleamaps_streetlighting): Would draw brightly lit streets in yellow, with India as the likely first country *How it fared:* I found no launch in seven years. The report named the obstacle: how Google would collect and keep lighting data was 'not revealed'
+- [WalkSafe+ (UK, 2022)](https://itunes.apple.com/search?term=walksafe&country=gb&entity=software&limit=5): Crime map and safer walking routes *How it fared:* 687 ratings in the British App Store on 25 December 2026
+- [Safest Way (UCL team, 2025)](https://www.ucl.ac.uk/news/2025/dec/comment-whats-safest-way-walk-home-night-weve-created-ai-powered-app-shows-you): Scores each street from street-light and CCTV locations, land use and street photographs judged by a vision-language model, and routes by the score *How it fared:* Beta, about 1,000 users, 8 App Store ratings; London and Derry fully mapped
+- [Walkable: Safe Route Planner (April 2026)](https://apps.apple.com/app/id6762026493): Safe route planner *How it fared:* 2 ratings
+
+**Why it is unmet.** The earlier attempts used other people's fear or crime counts as data, and both turn into a map of poor and minority neighbourhoods, so they were shouted down. Nobody had a measurement of what makes a street feel safe at night: light, open shops, other people, windows. The one company with the reach to do it has had the idea in its code since 2019 and has not shipped it.
+
+**What changed recently.** Street photographs can now be scored for how safe a place looks: in the UCL team's 2025 study of 500 street photographs a vision-language model's ratings correlated highly with people's. A CHI 2025 paper (NightLight) showed that the light sensor already in every phone can map how bright each pavement is as people walk, and that a map with that data changed the routes 13 participants chose. So the missing data can be measured from the street itself, not from who lives there.
+
+**The best argument against.** The need is to be safe, and a route chosen for how it looks may not be safer; the makers say so themselves. A wrong 'safe' label could send someone the wrong way. Google has had this in its code since 2019 and not shipped it, which suggests a legal or reputational reason I could not see. Citymapper is reported to offer a 'main roads' option already.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N194. Find out that your blood pressure is high from the phone you already own (new evidence on N069)
+
+**The need.** High blood pressure cannot be felt, and hundreds of millions of people who have it do not know. They need to be told without owning a cuff or a watch and without going anywhere.
+
+**Who has it.** About 1.3 billion people have hypertension; round one found 600 million adults with it are unaware, most in low- and middle-income countries, where people own a phone and not a watch.
+
+**What people do today.** Nothing until a clinic or pharmacy visit happens to include a reading. Owners of a recent Apple Watch now get a passive notification.
+
+**Evidence.**
+
+- [verified] Apple's study enrolled 2,229 adults without a hypertension diagnosis; 1,863 had usable data; reference was twice-daily home cuff readings averaged over 30 days; sensitivity 41.2% overall and 53.7% for stage 2; specificity 92.3% overall and 95.3% for normal pressure; sensitivity lower under age 60. The feature does not measure blood pressure ([Apple, Hypertension Notification Feature validation paper, September 2025, read in full](https://www.apple.com/sg/health/pdf/Hypertension_Notifications_Validation_Paper_September_2025.pdf))
+- [verified] For adults under 30 an alert raises the chance of having hypertension from 14% to 47% and no alert lowers it to 10%; for those 60 and over an alert raises it from 45% to 81% and no alert lowers it only to 34%; about 59% of undiagnosed cases get no alert ([University of Utah Health news release, 9 February 2026, on a JAMA paper I did not open](https://healthcare.utah.edu/newsroom/news/2026/02/new-study-reveals-gaps-smartwatchs-ability-detect-undiagnosed-high-blood))
+- [verified] On 6 January 2026 the FDA said non-invasive products estimating blood pressure for wellness uses can qualify as general wellness products, departing from its mid-2025 warning letter; products that screen, alert or reference a disease stay outside ([Covington & Burling alert, 8 January 2026; IEEE Spectrum, 12 February 2026](https://www.cov.com/news-and-insights/insights/2026/01/fda-issues-revised-guidance-on-general-wellness-products))
+- [verified] Aktiia received a CE mark in October 2024 for a camera-only blood pressure app needing no cuff or calibration ([TechCrunch, 11 October 2024](https://techcrunch.com/2024/10/11/aktiia-trained-ai-on-11-billion-data-points-of-blood-pressure-and-now-a-clinically-certified-app-is-coming))
+- [verified] Hilo's July 2026 US launch combined a wrist device, an app and a cuff, marketed as a wellness product ([HLTH, 23 July 2026](https://hlth.com/insights/news/hilo-launches-blood-pressure-monitoring-system-in-the-u-s))
+- [inference] The people who are unaware mostly own a phone and not a watch, and nothing reaches them yet
+
+**What exists or was tried.**
+
+- [Instant Blood Pressure (Aura Labs, 2014 to 2015)](https://ftc.gov/news-events/press-releases/2016/12/marketers-blood-pressure-app-settle-ftc-charges-regarding): Paid iPhone app claiming to read blood pressure from a finger on the camera *How it fared:* The FTC settled charges over its accuracy claims in December 2016 (reported from the press-release title; the page would not open)
+- [Senosis Health (bought by Google, August 2017)](https://www.mobihealthnews.com/news/alphabet-acquires-senosis-stealthy-health-app-serial-entrepreneur-shwetak-patel): Phone-only tests for lung function, jaundice and anaemia from a University of Washington laboratory *How it fared:* I found none released to the public under those names (reported from headlines)
+- [Aktiia, now Hilo: camera-only app](https://techcrunch.com/2024/10/11/aktiia-trained-ai-on-11-billion-data-points-of-blood-pressure-and-now-a-clinically-certified-app-is-coming): Reads blood pressure from a fingertip on the phone camera in 90 seconds, no cuff, no calibration; European CE mark October 2024, 'likely to come to market in 2025' *How it fared:* In July 2026 the company's US launch was a wristband plus app plus cuff, sold as a wellness product; I found no public phone-only release
+- [Apple Watch Hypertension Notifications (cleared September 2025)](https://www.apple.com/sg/health/pdf/Hypertension_Notifications_Validation_Paper_September_2025.pdf): Watches the optical pulse signal for 30 days and sends one notification if it shows signs of hypertension; gives no reading *How it fared:* Shipping. In Apple's own study it notified 41.2% of people with hypertension and stayed silent for 92.3% of those without
+
+**Why it is unmet.** The technology was not ready: a camera on a finger does not see pressure, and the first app to claim it was false. The regulator also treated any blood-pressure number as a medical device, which kept small makers out.
+
+**What changed recently.** A passive optical method was validated and cleared in September 2025. On 6 January 2026 the FDA reversed its mid-2025 position and said non-invasive products that estimate blood pressure for wellness uses can be general wellness products, while still excluding screening, alerts and disease claims. A camera-only method has held a European approval since October 2024 but has not reached people.
+
+**The best argument against.** Missing about six in ten cases gives false comfort. A phone-only reading may never be accurate enough; the 2014 app is the warning. A cuff is cheap and a pharmacy check is often free, so the real gap may be getting checked at all, not the instrument. The watch method takes 30 days, so the help is not the same day.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** no.
+
+### N195. At two in the morning, tell whether a child's earache needs a doctor
+
+**The need.** A parent with a crying child at night needs to know whether there is fluid behind the eardrum, using only what is in the house.
+
+**Who has it.** Parents of young children. Ear infections are the most common reason parents bring children to a paediatrician, according to the US National Institutes of Health as quoted by the University of Washington.
+
+**What people do today.** Guess, give a painkiller and wait, or go to an out-of-hours clinic.
+
+**Evidence.**
+
+- [verified] The app needs no hardware beyond a piece of paper, detected middle-ear fluid with 85% probability, and was presented as a way for parents to decide whether to take a child to the doctor ([University of Washington news release, 15 May 2019; I did not open the paper](https://www.washington.edu/news/2019/05/15/smartphone-app-can-hear-ear-infections/))
+- [reported] Ear infections are the most common reason parents bring children to a paediatrician ([Same release, citing the National Institutes of Health](https://www.washington.edu/news/2019/05/15/smartphone-app-can-hear-ear-infections/))
+- [inference] No consumer version shipped in seven years (I found none in searches; not confirmed with the authors)
+
+**What exists or was tried.**
+
+- [University of Washington phone app with a paper funnel (2019)](https://www.washington.edu/news/2019/05/15/smartphone-app-can-hear-ear-infections/): Plays soft chirps into the ear through a folded paper funnel and listens to the echo with the phone's microphone; detected fluid with 85% probability, 'on par with current methods used by specialists' *How it fared:* Published in Science Translational Medicine; the university page is now archived; I found no app for parents and could not confirm the fate of the spin-out
+
+**Why it is unmet.** It is a diagnostic aid for children, so it needs medical-device clearance, which a university team cannot pay for. The technology worked in the study.
+
+**What changed recently.** Less than for the other needs. Phone makers now obtain clearance for screening features (hearing test, sleep apnoea, hypertension), and Google publishes a general model of health sounds. The January 2026 FDA guidance does not open this door because it excludes screening.
+
+**The best argument against.** Many ear infections clear up alone and guidelines often advise waiting, so the test changes less than it seems. A missed case in a small child is a serious error. The reason for failure, regulation, has mostly not gone away.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N196. Know whether the reviews in front of you can be believed, at the moment of buying
+
+**The need.** Nearly every online purchase leans on reviews, and a large share of them are fake. A buyer needs to know, on that page, how far to trust them.
+
+**Who has it.** Nearly every online shopper. In a January 2026 US survey 84% said they trust online product reviews; separate 2026 research found 82% of consumers met fake reviews at least once in a year and put about 30% of online reviews as fake or ungenuine.
+
+**What people do today.** Read the worst reviews, look for patterns by eye, or ask a chat assistant, which may be run by the shop itself.
+
+**Evidence.**
+
+- [verified] Fakespot raised $7 million, was bought by Mozilla in 2023, was built into Firefox, and closed in July 2025 for lack of a sustainable business model despite its popularity; a study using it found about 43% of best-selling Amazon products had unreliable reviews ([Michael Tsai's blog, 2 July 2025, quoting a longer history](https://mjtsai.com/blog/2025/07/02/fakespot-shuts-down))
+- [reported] 84% of Americans say they trust online product reviews and 33% trust them more than two years ago (Omnisend with Cint, January 2026, over 1,000 respondents); 82% met fake reviews in a year and about 30% of reviews are fake or ungenuine (Capital One research, March 2026) ([Digital Commerce 360, 8 April 2026; I did not open either survey](https://www.digitalcommerce360.com/2026/04/08/omnisend-report-ai-slop-fake-trust-online-reviews/))
+- [verified] Users were disappointed by the closure ('I used it a lot') ([Reader comments on the same blog post](https://mjtsai.com/blog/2025/07/02/fakespot-shuts-down))
+- [inference] A checker that cannot tell a machine-written fake from a real review would sell false confidence
+
+**What exists or was tried.**
+
+- [Fakespot (2016 to 1 July 2025; owned by Mozilla from 2023)](https://mjtsai.com/blog/2025/07/02/fakespot-shuts-down): Graded the reliability of reviews on a product page; built into Firefox as Review Checker *How it fared:* Closed because 'Mozilla couldn't find a sustainable business model for Fakespot despite its popularity'
+- [FakeFind, ReviewShield and other successors (2025 to 2026)](https://chromewebstore.google.com/detail/dnmbjnfogodihbkgigcbdldkmdghpfkg): Review checkers using language models *How it fared:* Small; I could not read their user counts
+
+**Why it is unmet.** Money, not demand. Nobody pays for it, and the shops that could pay are the ones being checked.
+
+**What changed recently.** Analysing a page of reviews costs far less than in 2023. But machine-written fakes no longer read unnaturally, which was the signal Fakespot used, so the task has also become harder.
+
+**The best argument against.** It may no longer be possible to do honestly, because machine-written fakes look real. And 84% say they trust reviews, so most people do not feel the need. Shopping assistants in the large chat products already summarise reviews.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N197. Get back money you are owed without having to file the claim
+
+**The need.** Shops and airlines refund a price drop, a delay or a fault only if asked, through a different form at each company. Most people never ask, so the money stays with the company.
+
+**Who has it.** Anyone who shops online or flies. A 2019 FTC study is reported to have found that about 9% of people entitled to money from a class-action settlement claim it. I found no figure for price-drop refunds.
+
+**What people do today.** Nothing, in most cases. A few keep receipts and check prices by hand.
+
+**Evidence.**
+
+- [verified] Paribus was founded in 2014, monitored purchase receipts for price-adjustment claims, and was acquired by Capital One in October 2016 ([Wikipedia](https://en.wikipedia.org/wiki/Paribus))
+- [reported] The early services launched with a strong demo, ran into 'the long tail of retailer-specific integration work' and stopped filing claims; before language models the only way was hand-coded integrations per retailer ([ClaimIt's own blog, 2026: an interested party](https://claimitai.vercel.app/blog/what-happened-to-paribus))
+- [reported] About 9% of people entitled to class-action settlement money claim it ([Title of a Top Class Actions article of 12 September 2019 on an FTC study; neither would open](https://topclassactions.com/lawsuit-settlements/lawsuit-news/ftc-study-finds-settlement-claims-rate-9/))
+- [inference] This differs from having bills checked for mistakes: here the money is owed under the company's own published policy
+
+**What exists or was tried.**
+
+- [Paribus (2014; bought by Capital One in October 2016)](https://en.wikipedia.org/wiki/Paribus): Read purchase receipts in the person's email and claimed the refund when a price dropped *How it fared:* Folded into Capital One's shopping tools; by a competitor's account the automatic claim filing 'quietly receded'
+- [Earny (about 2015; raised $9 million in 2017)](https://techcrunch.com/2017/12/05/earny-raises-9m-to-refund-your-purchases-when-prices-drop/): The same *How it fared:* Went through 'similar transitions' by the same competitor's account; not independently confirmed
+- [ClaimIt (launched 1 June 2026)](https://claimitai.vercel.app/blog/what-happened-to-paribus): 'The AI agent that watches every purchase and files price-protection claims for you', across 26 companies *How it fared:* Very new and very small; its site sits on a free developer address
+
+**Why it is unmet.** Each company's claim process is different and keeps changing, so each needed hand-built code and staff: 'There are no clean APIs. The work scales linearly with the number of retailers.' The services cut the costly companies one by one until no claim filing was left.
+
+**What changed recently.** An agent that can read a form and fill it in makes the cost per company small. The 2026 assistants that phone and message companies for a person could do this, but I found none that watches a person's purchases without being asked.
+
+**The best argument against.** The amount per person may be small. Companies can end the policies, block agents or make claims harder, as they did before. It needs access to all of a person's email, which many will refuse. The money arrives days later, not the same day.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** no.
+
+### N198. Know what illness is going around where you live this week
+
+**The need.** People deciding whether a child's fever is 'the thing that is going round', whether to visit a frail relative or whether to keep a child home have no plain local answer.
+
+**Who has it.** Parents, carers of old or ill relatives, and anyone unwell. I found no measure of how many people want this.
+
+**What people do today.** Ask other parents, watch local television's 'what's going around' segments, or guess.
+
+**Evidence.**
+
+- [verified] Google Flu Trends stopped publishing on 9 August 2015 after consistently overestimating flu; a 2022 study found it did worse than assuming this week equals last week ([Wikipedia](https://en.wikipedia.org/wiki/Google_Flu_Trends))
+- [verified] Sickweather filed for Chapter 7 bankruptcy with liabilities of $438,482; 2021 revenue was $173,250 ([Technical.ly, 16 December 2022](https://technical.ly/startups/sickweather-bankruptcy/))
+- [verified] A Google model best matched observed flu hospital admissions among 39 models in the CDC's 2025-26 season evaluation ([Google blog, 30 September 2026](https://blog.google/innovation-and-ai/models-and-research/google-research/google-science-ai-flu-forecasts/))
+- [reported] Public wastewater dashboards exist but are described as hard for consumers to interpret ([One person's idea write-up of 6 April 2026, not a study](https://bullwinkle.js.org/HustleIdeas/research/2026-04-06-0800/))
+- [verified] The two current consumer apps have 12 and 0 ratings ([Apple App Store lookup, 25 December 2026](https://itunes.apple.com/lookup?id=6532594294,6760133442&country=us))
+
+**What exists or was tried.**
+
+- [Google Flu Trends (2008 to August 2015)](https://en.wikipedia.org/wiki/Google_Flu_Trends): Estimated flu activity from search queries in 29 countries *How it fared:* Missed the 2009 pandemic, overestimated flu from 2011 to 2013 (twice the recorded doctor visits at one point), and stopped publishing
+- [Sickweather (about 2012 to 2022)](https://technical.ly/startups/sickweather-bankruptcy/): Mapped illness from social-media posts; worked with the Weather Channel *How it fared:* Chapter 7 bankruptcy in December 2022 with debts of $438,482 after raising about $2 million
+- [Kinsa HealthWeather](https://talk.tidbits.com/t/kinsa-s-healthweather-us-defunct/26120): Illness map from connected thermometers *How it fared:* A forum thread asks whether it is defunct; not confirmed
+- [bub - Health Risks Forecast (December 2024) and InfectRisk (March 2026)](https://itunes.apple.com/lookup?id=6532594294,6760133442&country=us): Local health-risk forecasts *How it fared:* 12 ratings and 0 ratings in the US App Store
+
+**Why it is unmet.** The technology was not ready. The signal was what people typed or posted, which follows news and fear more than illness.
+
+**What changed recently.** Sewage testing for flu, RSV, COVID and other infections has been routine since 2020 to 2022 and measures the illness itself with no input from anyone. Forecasting improved: a Google model was the best of 39 in the US disease agency's 2025-26 flu forecasting challenge.
+
+**The best argument against.** I found no evidence of how many people want it; it may be parents and the anxious only. The best data is American, depends on government funding and covers a sewage catchment, not a school. Two tiny apps with almost no ratings is a sign of weak demand, though both are young.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N199. Know what you are agreeing to before you click 'I agree'
+
+**The need.** People accept terms, policies and contracts many times a week without reading them. They need the two or three clauses that would surprise them pointed out at that moment.
+
+**Who has it.** Everyone online. In the best-known experiment 74% of 543 US undergraduates skipped the privacy policy of an invented service, and those who opened the terms spent 51 seconds on a 16-minute text.
+
+**What people do today.** Click agree. A few paste the text into a chat assistant.
+
+**Evidence.**
+
+- [reported] 543 undergraduates; 74% skipped the privacy policy; readers spent 73 seconds on a 30-minute policy and 51 seconds on 16-minute terms; those who reached a clause giving up their first-born child signed anyway ([PCWorld, 13 July 2016, on Obar and Oeldorf-Hirsch, 'The Biggest Lie on the Internet'; I did not open the paper](https://www.pcworld.com/article/415643/goodbye-firstborn-children-this-study-shows-how-wordy-terms-of-service-hurt-users.html))
+- [verified] P3P was recommended in 2002, had very few implementations, and was made obsolete on 30 August 2018; it failed 'due to the difficulty and lack of value' ([Wikipedia](https://en.wikipedia.org/wiki/P3P))
+- [verified] At least six add-ons that read terms with a language model were listed in 2025 to 2026 ([Search results from the Chrome Web Store, Firefox add-ons and Product Hunt; listings seen, user counts not readable](https://www.producthunt.com/products/agreeguard-ai-terms-privacy-analyzer))
+- [inference] The need is strongest where there is a real choice and real money: a tenancy, a loan, an insurance policy, a subscription that renews
+
+**What exists or was tried.**
+
+- [P3P (W3C standard, 2002) and the Privacy Bird add-on](https://en.wikipedia.org/wiki/P3P): Sites would publish their privacy practices in a machine-readable form so a browser could warn the user *How it fared:* 'Very few implementations'; only Internet Explorer supported it; declared obsolete in 2018
+- Terms of Service; Didn't Read (2012): Volunteers grade the terms of well-known services *How it fared:* Still running and small (from recollection, not checked today)
+- [AgreeGuard, TermAlert, Terms Ninja, Fine Print, Consentify, Policy Guard (2025 to 2026)](https://chromewebstore.google.com/detail/termalert/iijcgppmmeimkfcpgckdajlnhldjohff): Browser add-ons that read terms with a language model *How it fared:* Listed in the stores; I could not read their user counts
+
+**Why it is unmet.** P3P needed every site to describe itself honestly in a new format, and they did not. Volunteers cannot keep up with millions of sites.
+
+**What changed recently.** A language model reads the ordinary text, so no site has to cooperate. From 10 December 2026 Chrome can apply a saved instruction by itself when relevant (from the 'newly possible' strand's notes), so a browser could do this without being asked. I could not confirm any browser does it as a built-in feature.
+
+**The best argument against.** The experiment shows people sign even when they have read the clause, because there is no alternative to the service. Knowing does not give a choice. Any chat assistant will already summarise a pasted contract.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N200. Be told the story of the place you are standing in
+
+**The need.** People walk past buildings, streets and landscapes whose history they would enjoy and never learn, at home and when travelling.
+
+**Who has it.** Travellers and curious locals. I found no measure of the size of the need.
+
+**What people do today.** Read a plaque, search on the phone, join a guided tour, or ask a phone or glasses assistant 'what is that building?'
+
+**Evidence.**
+
+- [verified] Detour had about 120 tours, never gained a sizable following, and closed on 31 May 2018 after its content was sold to Bose ([TechCrunch, 24 April 2018](https://techcrunch.com/2018/04/24/bose-acquires-andrew-masons-walking-tour-startup-detour))
+- [verified] Field Trip launched in September 2012 and was shut down in 2019 ([Wikipedia and Engadget, 13 July 2019](https://en.wikipedia.org/wiki/Field_Trip_(application)))
+- [verified] Of ten AI audio tour apps looked up, eight had zero ratings ([Apple App Store lookup, 25 December 2026](https://itunes.apple.com/lookup?id=6804512978,6763531734,6828185235,6778813799,6758920965,6479697130,6754854930,6756260682,6717595950,6751321190,6757325508&country=us))
+- [inference] Ten new apps with no users suggests the cost of content was not the only obstacle
+
+**What exists or was tried.**
+
+- [Field Trip (Niantic inside Google, 2012 to 2019)](https://www.engadget.com/2019-07-13-niantic-to-shut-down-field-trip.html): Ran in the background and showed a card when the person came near something interesting *How it fared:* Last updated 2015; shut down in 2019 so the company could prioritise augmented-reality games
+- [Detour (Andrew Mason, 2014 to May 2018)](https://techcrunch.com/2018/04/24/bose-acquires-andrew-masons-walking-tour-startup-detour): Professionally produced audio walks that followed the walker's position *How it fared:* About 120 tours; 'never able to gain a sizable following'; ranked in the 400s to 700s among travel apps; sold to Bose and closed
+- [Ten AI audio guide apps (2024 to 2026): Storia Tours, AIGuide Tours, MyGuide, Guidude, Wexplo, Narrando, Guide Wizard, Herodot AI and others](https://itunes.apple.com/lookup?id=6804512978,6763531734,6828185235,6778813799,6758920965,6479697130,6754854930,6756260682,6717595950,6751321190,6757325508&country=us): Generate narration for any place *How it fared:* Eight had no ratings, one had 1, one had 9
+
+**Why it is unmet.** Each Detour tour was a small radio documentary, so there were 120 for the whole world. Field Trip was dropped for a more profitable product.
+
+**What changed recently.** Narration for any spot can be generated at no cost, and earbuds and camera glasses are common. The result so far is many apps and almost no users.
+
+**The best argument against.** The need is occasional, mostly on holiday. Generated history can be wrong and nobody on the spot can check it. Phone and glasses assistants already answer when asked. I rank this below the others.
+
+**The researcher's guess:** tried but failed. **Help the same day without keeping a record:** yes.
+
+### N201. Find out what is on near you tonight that you would enjoy
+
+**The need.** Local events are scattered over posters, venue pages and social posts, so people learn about them afterwards.
+
+**Who has it.** City dwellers with free evenings. The founder of one failed product concluded that many people do not look at all.
+
+**What people do today.** Scroll social media, ask friends, or stay in.
+
+**Evidence.**
+
+- [verified] 'People also don't proactively seek out events to attend as you might suppose'; those with little free time see more options as 'mentally taxing impositions'; most people resist committing in advance ([Plancast founder's post-mortem, TechCrunch, 22 January 2012, read in full](https://techcrunch.com/2012/01/22/post-mortem-for-plancast/))
+- [verified] YPlan sold for £1.6 million after raising about £31 million ([TechCrunch, 21 October 2016](https://techcrunch.com/2016/10/21/time-out-for-yplan))
+- [verified] Meta's IRL events app is listed with an expected release of 27 April 2027; Facebook Local was discontinued in 2021 ([IBTimes UK, December 2026](https://www.ibtimes.co.uk/meta-irl-standalone-event-discovery-app-1836291))
+- [verified] Fever became a connected app in Gemini for US users on 13 August 2026 ([Fever newsroom](https://newsroom.feverup.com/en-US/269240-fever-joins-gemini-live-experiences-now-just-a-conversation-away/))
+
+**What exists or was tried.**
+
+- [Plancast (2009 to 2012)](https://techcrunch.com/2012/01/22/post-mortem-for-plancast/): Let people share their plans so friends could discover events *How it fared:* Never grew past early adopters; the founder wrote a detailed post-mortem
+- [YPlan (2012 to 2016)](https://techcrunch.com/2016/10/21/time-out-for-yplan): A curated list of things to do tonight, with booking *How it fared:* Raised about £31 million; sold to Time Out for £1.6 million in shares after a £6.2 million yearly loss
+- [Facebook Events app, later Facebook Local (2016 to 2021)](https://www.ibtimes.co.uk/meta-irl-standalone-event-discovery-app-1836291): Stand-alone local events app *How it fared:* Discontinued in 2021
+- [Fever inside Google Gemini (13 August 2026, United States)](https://newsroom.feverup.com/en-US/269240-fever-joins-gemini-live-experiences-now-just-a-conversation-away/): Ask the assistant for something to do tonight and get Fever's listings *How it fared:* Live; limited to what Fever sells
+- [Meta IRL (listed December 2026)](https://www.ibtimes.co.uk/meta-irl-standalone-event-discovery-app-1836291): 'Things to do, in real life': maps, personal recommendations, filters by date and free entry *How it fared:* App Store shows a planned release of 27 April 2027
+
+**Why it is unmet.** Gathering the long tail of events by hand cost more than ticket commissions earned, and people open such an app rarely.
+
+**What changed recently.** A model can read posters, venue pages and social posts, and the company that holds most of those posts has listed an events app for April 2027.
+
+**The best argument against.** The founder who tried hardest said most people do not look for events. Meta is a few months from launch with the data nobody else has. I include this so it can be struck off with a reason.
+
+**The researcher's guess:** probably exists. **Help the same day without keeping a record:** yes.
+
+**What this strand could not find or open.**
+
+- NPR, the FTC's own press release and class-action report, Top Class Actions, Fast Company, Springer (Scientific Reports), MobiHealthNews, Wareable, eMarketer and Android Headlines refused automated reading; facts resting on them are marked reported from search-result titles
+- User counts in the Chrome Web Store for the AI readers of terms and the fake-review checkers
+- What became of the University of Washington ear-infection app, of the Senosis phone tests inside Google, and whether Kinsa's illness map still runs
+- The original papers behind the 'biggest lie on the internet' experiment, the JAMA analysis of the Apple Watch hypertension feature, and the ear-infection study in Science Translational Medicine (I read press accounts only)
+- Any figure for how much money goes unclaimed in price-drop refunds, and any survey of how many people want to know what illness is going around
+- Whether Google Maps or Apple Maps added a lit-streets walking option in any country in 2026: I found no report of one, which is not proof
+- The 2026 field of news apps that tell you only what changed (Circa's successors): not surveyed
+- Dead products in China, Japan, Korea and India: all searching was in English
+- Several histories are from my own recollection and were not checked today: SketchFactor's closing date, Bose ending its audio-glasses programme, Terms of Service; Didn't Read, Privacy Bird, Google Schemer, Sosh, Upcoming, and shops withdrawing price-match policies
 
