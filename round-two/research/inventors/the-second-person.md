@@ -24,7 +24,7 @@ A person at your side does things nobody asked for. I listed those acts, then as
 **Needs.** N094 (act on big choices in time), N097 (friendships after drifting), N101 (time for oneself), N095.
 
 **Evidence of need**
-- **verified (press article, not the survey)** 69% of UK adults give up passions as the years go by, and 78% say they want to return to old hobbies. Said, not done. Paid for by a ski holiday company. The article gives no sample size. (Express, 7 Feb 2026)
+- **verified (press article, not the survey)** 69% of UK adults give up passions as the years go by, and 78% say they want to return to old hobbies. Said, not done. Paid for by a ski holiday company. The article gives no sample size. (Express, February 2026)
 - **verified** The same article gives the barriers: fear (84%), nobody to go with (38%), family life (28%), feeling rusty (22%). **None is "I had forgotten".** This is the best evidence against the idea.
 - **verified (article)** Verasight, 1,057 US adults, September 2026: 83% do some hobby or craft, and only 10% often regret that time, among the lowest of 15 activities. Self-report. (GCN)
 - **verified (abstract only)** Zhang and others, Psychological Science 2014, four studies: people underestimate how curious and interested they will be on rediscovering ordinary past days. According to PubMed, [DOI](https://doi.org/10.1177/0956797614542274). It compares predictions with later ratings of interest. It does not measure whether anybody acted. I could not get the full text. One of the authors, Francesca Gino, has had other papers retracted over data concerns (**reported**, from background knowledge, not checked today), so do not rest the idea on this study.
@@ -67,7 +67,7 @@ A person at your side does things nobody asked for. I listed those acts, then as
 **What exists**
 - **Chat analysers: many, small.** ChatRecap AI (230 ratings), ChatScope (271), The Cringe (140, UK), Lトーーク (302, Japan), Chat Analyzer (1), Obsera (3), and at least ten more in the search lists. They take one conversation and judge the relationship: who texts more, red flags. None described taking only your side across all your chats. **verified** for the listings I opened.
 - **know-yourself** (GitHub, September 2026, **0 stars**): a set of instructions for Claude. "Find your real patterns in your own data — chat exports, AI transcripts, app history — then change one thing." **The closest.** It is general, needs a technical person, and its page does not describe finding the same complaint told to different people. **verified**
-- **China:** developers' posts explain how to pull out one's WeChat history and ask "is there anything about me that I may not know?" (March 2026, 1,860 views). ChatDistill (October 2026, 1 star) sorts to-dos and replies. **verified**
+- **China:** developers' posts explain how to pull out one's WeChat history and ask "is there anything about me that I may not know?" (March 2026, 1,860 views). ChatDistill (October 2026, 0 stars) sorts to-dos and replies. **verified**
 - **Pratibmb** (April 2026): talk to your past self, rebuilt from eight message archives. **verified** It shows the reading of the archives works on one machine.
 - **Am I a Bad Friend?** (May 2026): one engineer spent months on 1.2 million messages. **verified** The Atlantic ran a piece in November 2026 on feeding 32,245 texts from one friendship to ChatGPT. **reported** (via Kottke)
 - **arXiv 2512.11079**: an iMessage analyser that studies topic avoidance and reply times. **verified** (abstract)
@@ -155,7 +155,7 @@ A person at your side does things nobody asked for. I listed those acts, then as
 
 **The act.** The other person in the bed says "It's only the boiler. Go back to sleep."
 
-**Needs.** N003 (feel safe at home), N047, N067 (sleep), N139.
+**Needs.** N003 (feel safe at home), N047, N067 (sleep), N076.
 
 **Evidence of need**
 - **verified (press article)** OnePoll for Arlo, 2,000 Americans, April 2021: the average person hears an unexplained bump at night three times a week and is spooked two times in three; 53% get out of bed to look though they know it is likely nothing; 23% poke their partner to go. Self-report. **Paid for by a maker of security cameras.** It is the best number I found for any idea here.
@@ -190,7 +190,7 @@ A person at your side does things nobody asked for. I listed those acts, then as
 - **WakeGuard** (1), **Sleepless** (0), **Drowsy Driving Alert** (2020, 73): cameras that sound an alarm and do not talk. **verified**
 
 **Does talking work?**
-- **verified, main text read** Zhang and others, Applied Ergonomics 2025. 29 men in a night-time simulator after 16 hours awake, five visits each. **It measured driving.** While answering or repeating lines aloud, they held the lane more steadily than when they only listened; sleepiness ratings fell from about 8 to about 5. Listening alone did little. Limits: a simulator, men only, 3.5 minutes at a time, a hidden human ran the "assistant".
+- **verified, main text read** Zhang and others, Applied Ergonomics 2025. 29 men in a night-time simulator after 16 hours awake, five visits each. **It measured driving.** While repeating lines aloud, they held the lane more steadily than with nothing or with listening. While answering, more steadily than with meaningless listening only. Their own sleepiness ratings were 5.3 after answering and 6.3 after repeating, against 8.0 with nothing. Listening alone did little. Limits: a simulator, men only, 3.5 minutes at a time, a hidden human ran the "assistant".
 - **verified, read in large part** Cockram and others, CHI 2026. 40 people in a real self-driving car on a closed track, by day. A two-minute talk with an AI cut self-rated sleepiness from 4.5 to 3.4, while it rose in the control group. Self-report. Some "emphatically rejected" having it in their own car.
 - **reported** (sentence in the abstract, [DOI](https://doi.org/10.1080/15389588.2015.1104415), according to PubMed) Accident statistics generally suggest that a passenger lowers adult drivers' risk.
 
