@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src https:">
+<title>wheee, live</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='6' fill='%230b7a75'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#f5f6f4;--card:#fff;--ink:#18211f;--dim:#5a6663;--line:#dfe4e1;--go:#0b7a75;--go-soft:#e0f0ee;--warn:#8f5200;--warn-soft:#fbeed9;--add:#1b6b38;--cut:#a3312a}
+@media(prefers-color-scheme:dark){:root{--bg:#111615;--card:#1a211f;--ink:#e8eeec;--dim:#9aa8a4;--line:#2c3633;--go:#5cc9c1;--go-soft:#17332f;--warn:#f0b35c;--warn-soft:#382a13;--add:#7fd39b;--cut:#f09a92}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:1000px;margin:0 auto;padding:max(16px,env(safe-area-inset-top)) 16px 40px;display:grid;gap:12px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+h1{font-size:20px;margin:0}
+h2{font-size:14px;font-weight:600;color:var(--dim);margin:0 0 10px}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.pill{font-size:14px;font-weight:600;padding:4px 12px;border-radius:99px;background:var(--go-soft);color:var(--go);white-space:nowrap}
+.pill.warn{background:var(--warn-soft);color:var(--warn)}
+#stage{font-size:22px;font-weight:650;line-height:1.25}
+#now{margin-top:6px;overflow-wrap:anywhere}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.nums .wide{grid-column:1/-1}
+.num{font-size:38px;font-weight:650;line-height:1.1;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.nums h2{margin-bottom:4px}
+ol,ul{list-style:none;margin:0;padding:0}
+#stages li{display:flex;gap:10px;align-items:center;padding:5px 0;color:var(--dim)}
+#stages i{flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font:600 13px/1 system-ui,sans-serif}
+#stages .past i{background:var(--go-soft);border-color:transparent;color:var(--go)}
+#stages .past{color:var(--ink)}
+#stages .cur{color:var(--ink);font-weight:650}
+#stages .cur i{background:var(--go);border-color:var(--go);color:var(--card)}
+.rows li{padding:9px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.rows li:first-child{border:0;padding-top:0}
+.rows small,.meta{color:var(--dim);font-size:14px;display:block}
+a{color:var(--go)}
+#file{font-weight:600;overflow-wrap:anywhere}
+.plus{color:var(--add)}.minus{color:var(--cut)}
+pre{margin:10px 0 0;padding:10px;background:var(--bg);border-radius:8px;overflow-x:auto;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre span{display:block;white-space:pre}
+footer{color:var(--dim);font-size:14px}
+[hidden]{display:none!important}
+@media(min-width:760px){main{grid-template-columns:1fr 1fr;align-items:start}header,#top,.nums,footer{grid-column:1/-1}.nums{grid-template-columns:repeat(3,1fr)}.nums .wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>wheee</h1><span class="pill warn" id="pill" role="status">Connecting</span></header>
+<section id="top"><div id="stage">Looking for the run</div><div id="now"></div><div class="meta" id="heard" style="margin-top:8px"></div></section>
+<div class="nums">
+<section class="wide"><h2>Time elapsed</h2><div class="num" id="clock">0:00:00</div></section>
+<section><h2>Lines of code</h2><div class="num" id="loc">0</div></section>
+<section><h2>Documents read</h2><div class="num" id="docs">0</div></section>
+</div>
+<section><h2 id="cand">Stages</h2><ol id="stages"></ol></section>
+<section><h2>Latest code change</h2><div id="nochange" class="meta">No code yet.</div><div id="change" hidden><div id="file"></div><div class="meta"><span class="plus" id="plus"></span> <span class="minus" id="minus"></span> <span id="when"></span></div><pre id="diff"></pre></div></section>
+<section><h2>Last 10 things it read</h2><ul class="rows" id="reads"></ul></section>
+<section><h2>Recent decisions</h2><ul class="rows" id="decisions"></ul></section>
+<footer><span id="source"></span> <a href="https://github.com/xegio/wheee">Repository</a></footer>
+</main>
+<script>
+"use strict";
+const REPO="xegio/wheee",FILE="status.json",POLL=70,BEHIND=110,KEY="wheee-live-1";
+const STAGES=["Plan","Understand people","Filter and check the gap","Choose the concept","Design the product","Prepare for peer review","Peer review","Build"];
+const $=id=>document.getElementById(id),now=()=>Date.now()/1000;
+const n=(x,d=0)=>Number.isFinite(x)?x:d,fmt=x=>Math.round(x).toLocaleString();
+let S=null,cursor=0,cursorAt=0,branch="status",limitedUntil=0,problem="",lastPoll=0,busy=false,shown={};
+function el(tag,text,cls){const e=document.createElement(tag);if(text!=null)e.textContent=String(text);if(cls)e.className=cls;return e}
+function put(id,text){if(shown[id]!==text){shown[id]=text;$(id).textContent=text}}
+function ago(s){s=Math.max(0,Math.round(s));return s<60?s+" sec":s<3600?Math.floor(s/60)+" min":Math.floor(s/3600)+" hr "+Math.floor(s%3600/60)+" min"}
+function at(t){return new Date(t*1000).toLocaleTimeString([], {hour:"numeric",minute:"2-digit"})}
+function dur(s){s=Math.max(0,Math.floor(s));const p=x=>String(x).padStart(2,"0");return Math.floor(s/3600)+":"+p(Math.floor(s/60)%60)+":"+p(s%60)}
+STAGES.forEach((s,i)=>{const li=el("li");li.append(el("i",i+1),el("span",s));$("stages").append(li)});
+
+async function get(ref){
+  // The API is fresh but allows 60 calls an hour. The raw file has no such limit but can be 5 minutes old.
+  if(now()>limitedUntil){
+    const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${FILE}?ref=${ref}`,{headers:{Accept:"application/vnd.github.raw+json"},cache:"no-store",signal:AbortSignal.timeout(15000)}).catch(()=>null);
+    if(r&&r.ok)return r.json();
+    if(r&&r.status===404)return null;
+    if(r&&(r.status===403||r.status===429))limitedUntil=Math.min(Math.max(n(+r.headers.get("x-ratelimit-reset")),now()+300),now()+3700);
+  }
+  const r=await fetch(`https://raw.githubusercontent.com/${REPO}/${ref}/${FILE}`,{cache:"no-store",signal:AbortSignal.timeout(15000)});
+  if(r.status===404)return null;
+  if(!r.ok)throw Error(r.status);
+  return r.json();
+}
+async function poll(){
+  if(busy)return;busy=true;lastPoll=now();
+  try{
+    const d=await get(branch);
+    problem="";
+    if(d&&typeof d==="object"&&n(d.updated_at)){if(!S||d.updated_at>=S.updated_at)take(d);if(now()-d.updated_at>900)other()}
+    else{if(!S)problem="none";other()}
+  }catch(e){problem="offline"}
+  busy=false;store();
+}
+// The live lane. The address comes from the link, stays in this browser and is never in the page.
+let live="",liveBusy=false,liveSeen=0,liveNext=0,liveFails=0;
+function setLive(v){try{const u=new URL(/^[a-z]+:/i.test(v)?v:"https://"+v);if(u.protocol==="https:"&&!u.username&&!u.password)return u.origin+u.pathname.replace(/\/+$/,"")}catch(e){}return""}
+(()=>{let h=location.hash;const m=/[#&]live=([^&]*)/.exec(h);
+  if(m){let v=m[1];try{v=decodeURIComponent(v)}catch(e){}live=setLive(v);try{live?localStorage.setItem(KEY+"-address",live):localStorage.removeItem(KEY+"-address")}catch(e){}history.replaceState(null,"",location.pathname+location.search)}
+  else try{live=setLive(localStorage.getItem(KEY+"-address")||"")}catch(e){}})();
+const secs=t=>typeof t==="number"?(t>1e11?t/1000:t):Date.parse(t)/1000;
+const isLive=()=>now()-liveSeen<20;
+function merge(list){
+  const a=list.filter(s=>s&&typeof s==="object"&&n(s.updated_at)),o={updated_at:Math.max(...a.map(s=>s.updated_at))};
+  const pick=k=>a.map(s=>s[k]).filter(x=>x&&typeof x==="object").reduce((p,x)=>!p||n(x.at)>=n(p.at)?x:p,null);
+  for(const k of["stage","now","candidate","finished","change"])o[k]=pick(k);
+  const st=a.map(s=>n(s.started_at)).filter(Boolean);o.started_at=st.length?Math.min(...st):null;
+  o.activity_at=Math.max(...a.map(s=>n(s.activity_at)));
+  const docs=new Map,loc=new Map;
+  for(const s of a){for(const[k,v]of Object.entries(s.docs_by||{}))docs.set(k,Math.max(n(docs.get(k)),n(v)));
+    for(const[k,v]of Object.entries(s.loc_by||{}))if(Array.isArray(v)&&!(loc.has(k)&&loc.get(k)[1]>v[1]))loc.set(k,v)}
+  o.docs=[...docs.values()].reduce((x,y)=>x+y,0);
+  const top=Math.max(0,...[...loc.values()].map(v=>n(v[1])));
+  o.loc=Math.max(0,...[...loc.values()].filter(v=>n(v[1])>=top-900).map(v=>n(v[0])));
+  const seen=new Set;o.reads=a.flatMap(s=>Array.isArray(s.reads)?s.reads:[]).sort((x,y)=>n(y.at)-n(x.at)).filter(r=>{const k=r.url||r.title;return!seen.has(k)&&seen.add(k)}).slice(0,10);
+  const d=a.reduce((p,s)=>n(s.decisions_total)>=n(p.decisions_total)?s:p);o.decisions=d.decisions;
+  o.samples=a.reduce((p,s)=>s.updated_at>=p.updated_at?s:p).samples;
+  return o}
+async function pollLive(){
+  if(!live||liveBusy||now()<liveNext)return;liveBusy=true;
+  try{const r=await fetch(live+"/state",{cache:"no-store",signal:AbortSignal.timeout(6000)});if(!r.ok)throw 0;
+    const d=await r.json(),t=secs(d.server_time),src=Object.values(d.sources||{}).filter(x=>x&&x.state&&n(x.state.updated_at));
+    const newest=Math.max(0,...src.map(x=>n(secs(x.received_at))));liveFails=0;
+    // A service that answers but has not heard from the tracker lately is no better than GitHub.
+    if(src.length&&n(t)-newest<60){liveSeen=now();problem="";take(merge(src.filter(x=>n(secs(x.received_at))>newest-900).map(x=>x.state)));store()}
+  }catch(e){liveFails++}
+  liveNext=now()+Math.min(30,3*2**Math.min(liveFails,4))-.5;liveBusy=false}
+function other(){branch=branch==="status"?"main":"status"}
+function store(){try{localStorage.setItem(KEY,JSON.stringify({S,lastPoll,branch,limitedUntil,problem}))}catch(e){}}
+function take(d){
+  S=d;const t=n(d.updated_at),c=cursor+(now()-cursorAt);
+  if(!cursor||t-c>300||c-t>600){cursor=t-BEHIND;cursorAt=now()}
+  draw();
+}
+function list(id,items,empty,make){const u=$(id);u.replaceChildren(...(items.length?items.map(make):[el("li",empty,"meta")]))}
+function draw(){
+  const st=n(S.stage&&S.stage.v),c=n(S.candidate&&S.candidate.v);
+  [...$("stages").children].forEach((li,i)=>{li.className=i+1<st||done()?"past":i+1===st?"cur":"";if(i+1===st&&!done())li.setAttribute("aria-current","step");else li.removeAttribute("aria-current")});
+  put("cand",c?"Stages, candidate "+c:"Stages");
+  const ch=S.change;$("change").hidden=!ch;$("nochange").hidden=!!ch;
+  if(ch){put("file",ch.file);put("plus","+"+fmt(n(ch.added)));put("minus","\u2212"+fmt(n(ch.removed)));put("when","lines at "+at(n(ch.at)));
+    const sn=Array.isArray(ch.snippet)?ch.snippet.slice(0,10):[];$("diff").hidden=!sn.length;
+    $("diff").replaceChildren(...sn.map(l=>el("span",l,String(l)[0]==="+"?"plus":"minus")),...(n(ch.more)?[el("span","and "+ch.more+" more","meta")]:[]))}
+  list("reads",(Array.isArray(S.reads)?S.reads:[]).slice(0,10),"Nothing read yet.",r=>{
+    const li=el("li");let a;
+    if(/^https:\/\/[^\s@]+$/.test(r.url||"")){a=el("a",r.title);a.href=r.url;a.target="_blank";a.rel="noopener noreferrer nofollow"}else a=el("span",r.title);
+    li.append(a,el("small",[r.site,at(n(r.at))].filter(Boolean).join(", ")));return li});
+  list("decisions",(Array.isArray(S.decisions)?S.decisions:[]).slice(0,8),"None yet.",t=>{
+    const li=el("li"),m=/^(\d{4}-\d\d-\d\d \d\d:\d\d[^:]*):\s*(.*)$/s.exec(t);
+    if(m)li.append(el("span",m[2]),el("small",m[1]));else li.append(el("span",t));return li});
+}
+const done=()=>!!(S&&S.finished&&S.finished.v);
+function tick(){
+  const t=now();
+  put("source",isLive()?"Showing the live service, updated every 3 seconds.":(live?"The live service isn't answering, so this is the GitHub copy.":"Showing the GitHub copy.")+" Its numbers are real readings taken every 3 seconds, played back about two minutes behind. The rest refreshes about once a minute.");
+  if(!S){
+    put("pill",problem==="offline"?"No connection":problem?"Waiting":"Connecting");
+    put("stage",problem==="offline"?"Can't reach GitHub":problem?"Waiting for the first report":"Looking for the run");
+    put("now",problem==="offline"?"Trying again in about a minute.":problem?"Nothing to read yet. The repository has to be public, and the tracker has to run once.":"");
+    return}
+  const started=n(S.started_at),end=done()?S.finished.v:t,heard=t-n(S.updated_at),act=t-n(S.activity_at,t),st=n(S.stage&&S.stage.v);
+  put("clock",dur(started?end-started:0));
+  let pill="Working",warn=false,line="Last heard from "+ago(heard)+" ago.";
+  if(done())pill="Finished",line="Finished at "+at(S.finished.v)+".";
+  else if(!started)pill="Waiting",line="The tracker last reported "+ago(heard)+" ago.";
+  else if(heard>420)pill="Not reporting",warn=true,line+=" The run may have stopped or lost its connection.";
+  else if(act>1800)pill="Quiet",warn=true,line+=" The tracker is up, but nothing has changed for "+ago(act)+".";
+  if(problem==="offline")line+=" This page can't reach GitHub right now.";
+  put("pill",pill);$("pill").classList.toggle("warn",warn||!started);put("heard",line);
+  put("stage",!started?"Ready, waiting to start":done()?"Finished":st?`Stage ${st} of 8: ${STAGES[st-1]||""}`:"Under way");
+  put("now",!started?"The tracker works and this page can read it. The clock starts when the run does.":(S.now&&S.now.v)||"");
+  // Playback: show the last real reading at or before the cursor. Never a made-up number in between.
+  const p=done()&&t-S.finished.v>300?Infinity:cursor+(t-cursorAt),a=Array.isArray(S.samples)?S.samples:[];
+  let cur=a[0]||[0,n(S.loc),n(S.docs)];for(const x of a)if(x[0]<=p)cur=x;
+  if(isLive())cur=[0,n(S.loc),n(S.docs)];
+  put("loc",fmt(n(cur[1])));put("docs",fmt(n(cur[2])));
+}
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o){branch=o.branch==="main"?"main":"status";limitedUntil=n(o.limitedUntil);lastPoll=Math.min(n(o.lastPoll),now());problem=o.problem||"";if(o.S)take(o.S)}}catch(e){}
+function loop(){tick();if(document.hidden)return;pollLive().then(tick);if(!isLive()&&now()-lastPoll>=POLL&&(!live||S&&now()-booted>8||liveFails))poll().then(tick)}
+const booted=now();loop();setInterval(loop,1000);document.addEventListener("visibilitychange",loop);
+</script>
+</body>
+</html>
