@@ -5,7 +5,7 @@ Kept current by Claude during the run. Read this first when resuming.
 ## Where the run is
 
 - **Started:** 2026-12-25 00:14 MST (07:14 UTC), after the "continue" message.
-- **Current stage:** 7 is next: the outside review of packet 00.
+- **Current stage:** 7, the outside review of packet 00. The reviewer started at 02:23 MST (09:23 UTC) on 2026-12-25.
 - **Candidate and packet number:** candidate 1, "learning from one's own past doing", working name Hindsight. Packet 00 is `20261225_00_review_packet.md`. It has not been reviewed yet.
 
 ## Done
@@ -20,9 +20,8 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Next
 
-- Stage 7: review by a fresh Opus 5.6 agent at the highest effort, given only the packet and the reviewer instructions from `model-prompt.md`. Save it as `07-peer-review_00.md` and answer it in `08-review-response_00.md`.
-- Stage 8: open `build-requirements.md` only then.
-- If the reviewer says do not build, the next candidate is "official post and messages, from arriving to dealt with".
+- Stage 7: save the review exactly as it comes back as `07-peer-review_00.md` and answer every point in `08-review-response_00.md`.
+- **Then stop and wait for Beast.** Beast said on 2026-12-25 at 02:29 MST: finish the review and the answer to it, then stop; do not start Stage 8 or write any code until Beast says go; if the review kills the idea, stop there too. So the run does not open `build-requirements.md`, does not build, and does not move to the next candidate until Beast says so.
 
 ## Still uncertain
 
@@ -32,7 +31,7 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Needs from Beast
 
-- Nothing so far.
+- A go, or another decision, after the review and my answer to it are in. Nothing else.
 
 ## Notes for a resumed run
 
