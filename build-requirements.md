@@ -14,7 +14,7 @@ Design the technical architecture for the validated concept, then build it. The 
 - On each platform it feels like it belongs there. It should not be a web page in a wrapper.
 - It does the same things everywhere, though the layout can differ.
 - A person's data is available on all their devices, without a third-party cloud drive, without a server that I have to run, and without exporting and importing files by hand.
-- The source code is publicly available. Outside contributions are not a goal.
+- The source code will be publicly available later. Keep this repository private for now, and do not publish the code anywhere else. I will make it public myself. Outside contributions are not a goal.
 
 ## The beta phase
 
