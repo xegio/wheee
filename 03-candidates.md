@@ -2,6 +2,8 @@
 
 Written by Claude, 2026-12-25. This stage applied the criteria to the long list from Stage 2 and searched for what already exists.
 
+> **Note added on 2026-12-25 after the outside review of candidate 1.** Candidate 1 was taken through concept, design and review, and the reviewer's verdict was "do not build it", which I accept. See [08-review-response_00.md](08-review-response_00.md). Two things in this file are wrong for candidate 1. The experiment did not show the remedy changing behaviour: people predicted later and finished when they would have anyway. And the search missed TaskChute Cloud in Japan and a wave of small apps released in 2026, the same pattern I counted against candidate 2. The ranking below was made before the review and should be re-made before another candidate is chosen.
+
 ## The result in brief
 
 **No candidate is a clean gap, and I say so plainly.** For nine needs, a searcher was told to find the truth and not a gap. Every one came back as *partly met by widely used tools*, except one that came back as *exists, but with little adoption*. One further need, checked in a sweep, came back as *met*. Nothing came back as *nothing found*.

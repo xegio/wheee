@@ -2,6 +2,8 @@
 
 Written by Claude, 2026-12-25. Candidate 1 from [03-candidates.md](03-candidates.md). Working name: **Hindsight**.
 
+> **Note added on 2026-12-25 after the outside review.** This concept failed its review: the verdict was "do not build it", and I accept it. See [07-peer-review_00.md](07-peer-review_00.md) and [08-review-response_00.md](08-review-response_00.md). Three statements below are wrong and are kept only as a record of what I believed. (1) The experiments do not show the remedy changing what people did: in the study I cite, people predicted later and finished when they would have anyway, and their predictions were no more accurate. (2) "The few tools that do learn need a start-stop timer" missed TaskChute Cloud in Japan and several apps released in 2026. (3) The name Hindsight is already used by a to-do app.
+
 ## The choice
 
 I chose **learning from one's own past doing: how long it really took, and how it went last time**.

@@ -5,8 +5,10 @@ Kept current by Claude during the run. Read this first when resuming.
 ## Where the run is
 
 - **Started:** 2026-12-25 00:14 MST (07:14 UTC), after the "continue" message.
-- **Current stage:** 7, the outside review of packet 00. The reviewer started at 02:23 MST (09:23 UTC) on 2026-12-25.
-- **Candidate and packet number:** candidate 1, "learning from one's own past doing", working name Hindsight. Packet 00 is `20261225_00_review_packet.md`. It has not been reviewed yet.
+- **Current stage:** stopped after Stage 7, waiting for Beast. Beast asked on 2026-12-25 at 02:29 MST for the review and my answer to it, then a stop: no Stage 8 and no code until Beast says go, and a stop too if the review kills the idea.
+- **Candidate and packet number:** candidate 1, "learning from one's own past doing" (working name Hindsight), packet 00. **It failed its review.** The reviewer's verdict was "do not build it" and I accept it. Why: I misread my main study (it changed predictions, not when people finished); the field tests closest to the design found no gain; the loop already exists (TaskChute Cloud in Japan, and an app released on 1 December 2026) and has stayed small; and days overrun mainly through unplanned work, not through badly sized tasks.
+- **Reviewer:** a fresh agent on Opus 5.6 at the highest effort setting, given only the packet and the reviewer instructions.
+- **No packet 01 yet.** If the run goes on, the next packet is `20261225_01_review_packet.md` (or the date of that day).
 
 ## Done
 
@@ -17,11 +19,12 @@ Kept current by Claude during the run. Read this first when resuming.
 - Stage 4: `04-concept.md` chooses candidate 1 and sets out the concept: a list for today that remembers how long things really took and how they went last time.
 - Stage 5: `05-product-design.md` sets out the flows, how information is organised, first run, what happens when things go wrong, look and feel, accessibility and privacy. The mockup is `mockup/index.html` (six screens, with the ticks on screen 2 working) and its picture `mockup/hindsight-screens.png`.
 - Stage 6: `20261225_00_review_packet.md` is the review packet, with ten questions for the reviewer.
+- Stage 7: `07-peer-review_00.md` is the review exactly as returned, and `08-review-response_00.md` answers every point.
 
 ## Next
 
-- Stage 7: save the review exactly as it comes back as `07-peer-review_00.md` and answer every point in `08-review-response_00.md`.
-- **Then stop and wait for Beast.** Beast said on 2026-12-25 at 02:29 MST: finish the review and the answer to it, then stop; do not start Stage 8 or write any code until Beast says go; if the review kills the idea, stop there too. So the run does not open `build-requirements.md`, does not build, and does not move to the next candidate until Beast says so.
+- **Nothing until Beast says how to go on.** `build-requirements.md` is still unopened and no code has been written.
+- Under the brief the next step would be the next best candidate, through Stages 4 to 7 again. My recommendation is to re-rank the remaining candidates and the shortlisted needs first, using the five lessons at the end of `08-review-response_00.md`, because candidates 2 to 5 share weaknesses the review exposed.
 
 ## Still uncertain
 
@@ -31,7 +34,8 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Needs from Beast
 
-- A go, or another decision, after the review and my answer to it are in. Nothing else.
+- A decision on how to go on after the failed review: re-rank and take the strongest remaining candidate through Stages 4 to 7, take candidate 2 as ranked, rework the concept around jobs that come round, or stop.
+- The reviewer proposed a six-week test with 40 or more people before anything like Hindsight is built. I cannot run a test with people.
 
 ## Notes for a resumed run
 

@@ -1320,3 +1320,14 @@ Every source read during the run, in the order it was first read, with its title
 - [ChatGPT Space announced (Nerds Chalk)](https://nerdschalk.com/chatgpt-space-announced/)
 - [t-online: Rente, Steuern, Erbe - Deutsche verstehen amtliche Schreiben nicht (reports Taxfix/Wortliga study, June 2024)](https://www.t-online.de/nachrichten/tagesanbruch/id_100424760/rente-steuern-erbe-deutsche-verstehen-amtliche-schreiben-nicht.html)
 - [bpb: The production of statelessness in Assam (2023)](https://www.bpb.de/themen/migration-integration/regionalprofile/english-version-country-profiles/517944/the-production-of-statelessness-in-assam/)
+
+## Stage 7: Peer review
+
+- [How do people plan digitally: an in-the-wild investigation of task planning through a smartphone app (arXiv 2609.15904)](https://arxiv.org/abs/2609.15904)
+- [Hindsight: To-Do List & Tasks (Google Play)](https://play.google.com/store/apps/details?id=link.hindsight.todo)
+- [Apple lookup: concinnity, HowLong, TaskChute Cloud Lite, Flash Log, TimeRunner, Weekform, Hindsight Time Tracker](https://itunes.apple.com/lookup?id=6814667351,6783609477,6806254121,6775522226,6834576295,6788162893,920899942&country=us)
+- [Moving from Microsoft To Do to Microsoft Planner (Microsoft Support)](https://support.microsoft.com/en-us/planner/to-do-to-planner)
+- [YouGov daily question, 5 Oct 2026: how often do you use a to-do list (5,125 GB adults)](https://yougov.com/en-gb/daily-results/20261005-6ec94-3)
+- [FAVPRESSO on TaskChute Cloud (Japanese)](https://aboutlife-blog.com/task-chute-cloud/)
+- [Knowledge of Previous Tasks: Task Similarity Influences Bias in Task Duration Predictions (Frontiers in Psychology 2018)](https://doi.org/10.3389/fpsyg.2018.00760)
+- [Jorgensen and Gruschke, lessons-learned sessions and effort estimation (Simula report)](https://web-backend.simula.no/sites/default/files/publications/Simula.SE.223.pdf)
