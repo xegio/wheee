@@ -5,8 +5,8 @@ Kept current by Claude during the run. Read this first when resuming.
 ## Where the run is
 
 - **Started:** 2026-12-25 00:14 MST (07:14 UTC), after the "continue" message.
-- **Current stage:** 6 is next: the review packet.
-- **Candidate and packet number:** candidate 1, "learning from one's own past doing", working name Hindsight. No review packet written yet; the first will be `20261225_00_review_packet.md`.
+- **Current stage:** 7 is next: the outside review of packet 00.
+- **Candidate and packet number:** candidate 1, "learning from one's own past doing", working name Hindsight. Packet 00 is `20261225_00_review_packet.md`. It has not been reviewed yet.
 
 ## Done
 
@@ -16,10 +16,10 @@ Kept current by Claude during the run. Read this first when resuming.
 - Stage 3: `03-candidates.md` ranks five candidates. All 122 needs are screened in `research/stage3/screening-of-all-needs.md`. Twelve search reports are in `research/stage3/`.
 - Stage 4: `04-concept.md` chooses candidate 1 and sets out the concept: a list for today that remembers how long things really took and how they went last time.
 - Stage 5: `05-product-design.md` sets out the flows, how information is organised, first run, what happens when things go wrong, look and feel, accessibility and privacy. The mockup is `mockup/index.html` (six screens, with the ticks on screen 2 working) and its picture `mockup/hindsight-screens.png`.
+- Stage 6: `20261225_00_review_packet.md` is the review packet, with ten questions for the reviewer.
 
 ## Next
 
-- Stage 6: write the review packet `20261225_00_review_packet.md` and push it at once.
 - Stage 7: review by a fresh Opus 5.6 agent at the highest effort, given only the packet and the reviewer instructions from `model-prompt.md`. Save it as `07-peer-review_00.md` and answer it in `08-review-response_00.md`.
 - Stage 8: open `build-requirements.md` only then.
 - If the reviewer says do not build, the next candidate is "official post and messages, from arriving to dealt with".

@@ -42,6 +42,8 @@ At the top is the **truth line**. It adds up the allowances of what is not yet t
 - "About 3 h 20 of doing. Fits, with 50 min to spare."
 - "About 5 h 40 of doing. You have 4 h 10 before 6 pm. Move something?"
 
+The time a person has is not the time on the clock. A line written with an hour, such as "2 pm dentist", is taken out of the time left. After about two weeks the truth line also uses what the person really gets through: "On a day like this you usually get through about 3 h 30 of your list." It then says both things, what the clock allows and what usually happens.
+
 "Move something?" opens the same list with one button per line, **tomorrow**, the longest things first. Moving is one tap, and nothing is lost.
 
 ### 2. Ticking something off
