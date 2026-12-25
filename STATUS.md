@@ -5,8 +5,8 @@ Kept current by Claude during the run. Read this first when resuming.
 ## Where the run is
 
 - **Started:** 2026-12-25 00:14 MST (07:14 UTC), after the "continue" message.
-- **Current stage:** 4 is next: choose one candidate and develop the concept.
-- **Candidate and packet number:** none chosen yet. No review packet written yet.
+- **Current stage:** 5 is next: product design and mockup for the chosen concept.
+- **Candidate and packet number:** candidate 1, "learning from one's own past doing", working name Hindsight. No review packet written yet; the first will be `20261225_00_review_packet.md`.
 
 ## Done
 
@@ -14,11 +14,13 @@ Kept current by Claude during the run. Read this first when resuming.
 - Stage 1: plan saved in `01-plan.md`.
 - Stage 2: `02-human-research.md` holds 21 themes, 123 patterns with their sources, and a long list of 122 merged needs. Eleven strand notes are in `research/stage2/`.
 - Stage 3: `03-candidates.md` ranks five candidates. All 122 needs are screened in `research/stage3/screening-of-all-needs.md`. Twelve search reports are in `research/stage3/`.
+- Stage 4: `04-concept.md` chooses candidate 1 and sets out the concept: a list for today that remembers how long things really took and how they went last time.
 
 ## Next
 
-- Stage 4: choose the candidate I believe in most and write `04-concept.md`. The ranking in `03-candidates.md` puts "learning from one's own past doing" first and "official post, from arriving to dealt with" second.
-- Then Stage 5 (design and mockup), Stage 6 (packet `20261225_00_review_packet.md`), Stage 7 (review by a fresh Opus 5.6 agent at the highest effort), Stage 8 (open `build-requirements.md` only then).
+- Stage 5: `05-product-design.md` and a mockup (flows, how information is organised, look and feel, first run, what happens when things go wrong, accessibility, privacy). No technical architecture yet.
+- Then Stage 6 (packet `20261225_00_review_packet.md`), Stage 7 (review by a fresh Opus 5.6 agent at the highest effort, given only the packet and the reviewer instructions from `model-prompt.md`), Stage 8 (open `build-requirements.md` only then).
+- If the reviewer says do not build, the next candidate is "official post and messages, from arriving to dealt with".
 
 ## Still uncertain
 
