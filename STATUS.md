@@ -4,11 +4,11 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Where the run is
 
-- **Started:** 2026-12-25 00:14 MST (07:14 UTC), after the "continue" message.
-- **Current stage:** stopped after Stage 7, waiting for Beast. Beast asked on 2026-12-25 at 02:29 MST for the review and my answer to it, then a stop: no Stage 8 and no code until Beast says go, and a stop too if the review kills the idea.
-- **Candidate and packet number:** candidate 1, "learning from one's own past doing" (working name Hindsight), packet 00. **It failed its review.** The reviewer's verdict was "do not build it" and I accept it. Why: I misread my main study (it changed predictions, not when people finished); the field tests closest to the design found no gain; the loop already exists (TaskChute Cloud in Japan, and an app released on 1 December 2026) and has stayed small; and days overrun mainly through unplanned work, not through badly sized tasks.
-- **Reviewer:** a fresh agent on Opus 5.6 at the highest effort setting, given only the packet and the reviewer instructions.
-- **No packet 01 yet.** If the run goes on, the next packet is `20261225_01_review_packet.md` (or the date of that day).
+- **Round two began on 2026-12-25 at 03:19 MST (10:19 UTC)** on Beast's new brief, `round-two/00-brief.md`. It adds to `model-prompt.md` and wins where the two differ. My plan is `round-two/01-plan.md`.
+- **Aim of round two:** ten candidates, five "never done" and five "tried but failed", in `round-two/03-candidates_round-two.md`. Then stop and wait for Beast to choose. No concept, design, review packet, Opus review or code before that, and `build-requirements.md` stays closed.
+- **Where round two is:** set up. The research has not started. It starts by itself after session usage resets at 06:00 MST (13:00 UTC) on 2026-12-25.
+- **Round one ended at Stage 7.** Candidate 1 (working name Hindsight, packet 00) failed its review by a fresh agent on Opus 5.6 at the highest effort setting. The verdict was "do not build it" and I accepted it in `08-review-response_00.md`. Beast then dropped Hindsight.
+- **Packets:** packet 00 is the only one. The next would be `YYYYMMDD_01_review_packet.md`, and none is to be written until Beast chooses a candidate.
 
 ## Done
 
@@ -23,8 +23,14 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Next
 
-- **Nothing until Beast says how to go on.** `build-requirements.md` is still unopened and no code has been written.
-- Under the brief the next step would be the next best candidate, through Stages 4 to 7 again. My recommendation is to re-rank the remaining candidates and the shortlisted needs first, using the five lessons at the end of `08-review-response_00.md`, because candidates 2 to 5 share weaknesses the review exposed.
+Round two, in the order of `round-two/01-plan.md`:
+
+1. Go back over all 122 needs of round one, most of all the 74 set aside and the 18 marked as crowded.
+2. Widen the research where round one was thin: nine strands, each with notes in `round-two/research/`. New needs are numbered from N123.
+3. Screen the whole long list against the new bar and shortlist about eighteen.
+4. Search each shortlisted candidate in depth, in several languages.
+5. Have a fresh agent try to prove that each "never done" candidate exists.
+6. Write `round-two/03-candidates_round-two.md`, push it, post the one-page summary in the thread, and stop.
 
 ## Still uncertain
 
@@ -34,8 +40,7 @@ Kept current by Claude during the run. Read this first when resuming.
 
 ## Needs from Beast
 
-- A decision on how to go on after the failed review: re-rank and take the strongest remaining candidate through Stages 4 to 7, take candidate 2 as ranked, rework the concept around jobs that come round, or stop.
-- The reviewer proposed a six-week test with 40 or more people before anything like Hindsight is built. I cannot run a test with people.
+- Nothing now. When the round two report is in, Beast chooses a candidate.
 
 ## Notes for a resumed run
 
@@ -44,3 +49,4 @@ Kept current by Claude during the run. Read this first when resuming.
 - Work is committed and pushed to `main` after every stage.
 - Beast asked during Stage 2 for `reading-log.md`: the title and link of every source read, committed after each stage. Log each source with `python3 tools/readlog.py "Title" "https://address"`. It writes the line and also tells the dashboard, so it replaces `tools/progress.py read`. Tell every agent to use it.
 - Beast asked during Stage 2 for a usage rule: pause gracefully if session, weekly or Fable usage passes 95%, say so in the thread, and resume without being asked only when the pause was for session usage and it has reset. The run checks the figures before and after each batch of agents and about every 20 minutes.
+- **Round two rules (Beast, 2026-12-25):** all round two notes, research and the report go in `round-two/`. `STATUS.md`, `DECISIONS.md` and `reading-log.md` stay in the root and cover both rounds. Commit and push notes as they arrive. Choose only from the research and use nothing known about Beast: do not open Beast's saved memory, past chats or other projects, and say in the report what could be seen. The usage rule still stands.
