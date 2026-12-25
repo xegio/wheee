@@ -6,7 +6,7 @@ Kept current by Claude during the run. Read this first when resuming.
 
 - **Round two began on 2026-12-25 at 03:19 MST (10:19 UTC)** on Beast's new brief, `round-two/00-brief.md`. It adds to `model-prompt.md` and wins where the two differ. My plan is `round-two/01-plan.md`.
 - **Aim of round two:** ten candidates, five "never done" and five "tried but failed", in `round-two/03-candidates_round-two.md`. Then stop and wait for Beast to choose. No concept, design, review packet, Opus review or code before that, and `build-requirements.md` stays closed.
-- **Where round two is:** set up. The research has not started. It starts by itself after session usage resets at 06:00 MST (13:00 UTC) on 2026-12-25.
+- **Where round two is:** step 1 of the plan is done (`round-two/research/re-screening.md`). **Paused for session usage at 03:30 MST (10:30 UTC) on 2026-12-25, at about 93%.** Step 2, the nine research strands, starts by itself after session usage resets at 06:00 MST (13:00 UTC). Its script is `round-two/workflows/widen.js`.
 - **Round one ended at Stage 7.** Candidate 1 (working name Hindsight, packet 00) failed its review by a fresh agent on Opus 5.6 at the highest effort setting. The verdict was "do not build it" and I accepted it in `08-review-response_00.md`. Beast then dropped Hindsight.
 - **Packets:** packet 00 is the only one. The next would be `YYYYMMDD_01_review_packet.md`, and none is to be written until Beast chooses a candidate.
 
