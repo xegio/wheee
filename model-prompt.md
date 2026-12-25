@@ -34,7 +34,8 @@ The finished software should save people time and be comfortable to use, with th
 - The goal of this run is working code by the time I wake up. Once I have told you to continue, do not stop to ask for approval, post a question or wait for a reply at any stage. I will be asleep and nobody will answer. Make the call, write down why, and continue.
 - Going back to another candidate is part of the work, not a reason to pause. Keep going until you are building. If something truly needs me, such as an account or a payment, write down exactly what and why in `STATUS.md`, and carry on with everything that does not depend on it.
 - `build-requirements.md` is also in the root of this repository. Do not open it until Stage 8. Seeing it early would narrow what you look for.
-- Save your work to files at the end of every stage, and during long ones, so an interrupted run can resume. Keep a `STATUS.md` that says what is done, what is next and what is still uncertain. If files already exist, read them and carry on from there. If you are working in a repository, commit and push after every stage, all on the main branch, so every stage can see the files from the stages before it. If not, also put each finished document in your reply, so nothing is lost when the session ends.
+- Everything goes in this repository: all of the code, the documents and the tests. Do not create or use another repository.
+- Save your work to files at the end of every stage, and during long ones, so an interrupted run can resume. Keep a `STATUS.md` that says what is done, what is next and what is still uncertain. If files already exist, read them and carry on from there. Commit and push after every stage, all on the main branch, so every stage can see the files from the stages before it.
 - Finish each stage properly. If the run may end early, a complete earlier stage is worth more than a rushed ending.
 
 ## Stage 1: Plan
@@ -114,7 +115,7 @@ Save the review exactly as it came back. Then answer every point: accept it and 
 
 Now open the build requirements file and follow it. Save the technical specification before you start coding, with your reasons for the key decisions, and do not wait for me to approve it. Test what you build, and commit and push working versions as you go.
 
-**Save:** `09-technical-spec.md` and the code
+**Save:** `09-technical-spec.md` and all of the code, in this repository
 
 When you finish, give me a one-page summary: what you chose, why, what the reviewer said and what you changed, what works, what does not yet, how to try it, and what you need from me.
 
