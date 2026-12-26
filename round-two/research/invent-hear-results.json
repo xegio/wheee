@@ -1,0 +1,818 @@
+{
+ "run": "wf_d9575322-d7b",
+ "script": "round-two/workflows/invent.js",
+ "saved_at_utc": "2026-12-26 12:53",
+ "state": "complete",
+ "results": {
+  "invent live-facts": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/live-facts.md",
+   "ideas_written_down": 22,
+   "searches_used": 25,
+   "seed_findings": "Live feeds are plentiful but uneven. By their own claims, single apps now hold 40,000 to 55,000 road cameras and 50,000 radio stations, and Great Britain publishes railway signalling data down to freight trains. Almost every 'what is that above me?' idea already exists as a swarm of 2026 apps with 0 to 31 US ratings; the best I found, from 2015, has 640. The strongest live need is on a stopped train: in a British survey of 1,049 rail users, 72% wanted word within five minutes, and 55% of those delayed under five minutes got no reason. Raw feeds are public in only some countries, though, and Waze has told drivers how long they will be stuck since 2015. What survived is live facts used for pleasure, not alerts. All three ideas are moderate, and none is a sure thing.",
+   "ideas": [
+    {
+     "name": "Always morning",
+     "group": "tried but failed",
+     "device": "home speaker, car screen or earphones",
+     "what_it_is": "Press one button and hear live breakfast radio from wherever on Earth the sun is coming up right now, moving west all day and all night. The presenter's talk is put quietly into your own language, so you understand the town you have landed in.",
+     "wanting": "People already roam the world's radio by hand. Radio Garden has 2,347 US ratings on Apple's store, and a February 2021 headline said it brought stations 'to millions in lockdown' (I saw the headline only, not the article). The 2014 site that did this was written up by Smithsonian, Vice, Gizmodo, the AV Club, the New Statesman and Open Culture. It suits people who eat alone, work alone or lie awake, though I found no figure for that.",
+     "exists_or_tried": "Global Breakfast Radio (May 2014, website) did the radio half. One search on whether it still runs gave no answer, and I could not open its site, so its death or lack of use is NOT proven. Apple's store and GitHub showed big station directories, and none describes following the sunrise. One GitHub project, Bayit+ (October 2026, 0 stars), describes translated live radio for Israelis abroad. All my searches for this idea were in English.",
+     "why_now_or_why_never": "In 2014 it was a web page, and most of what you heard was in languages you did not know (my inference). Three things are different now: live speech translation is cheap and common in apps, open directories list about 50,000 stations, and speakers and car screens can play it hands free. Why the old one faded is not documented in anything I could open.",
+     "ordinary_day": "You say 'play the morning' while making coffee, or at 3 a.m. when you cannot sleep. A small town in another country is waking up: weather, a school closure, a local joke, then a song. You would hear of it from an article or a friend, as in 2014. You would come back because it is somewhere else each time and asks nothing of you.",
+     "argument_against": "It may be lovely only once. Breakfast radio is traffic, adverts and the same pop songs nearly everywhere, and the 2014 site seems to have been a novelty despite huge press. Putting a station's live talk into another language may need its permission. Anyone can already spin Radio Garden by hand.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://www.smithsonianmag.com/smart-news/radio-station-broadcasts-all-over-world-only-breakfast-time-180951352/",
+      "https://openculture.com/2014/05/global-breakfast-radio.html",
+      "https://newstatesman.com/culture/2014/06/chasing-sun-radio-station-where-it-s-always-breakfast",
+      "https://www.inkl.com/news/listen-to-the-world-radio-garden-app-brings-stations-to-millions-in-lockdown",
+      "https://apps.apple.com/us/app/radios-world-stations/id6803922137"
+     ]
+    },
+    {
+     "name": "Where this air has been",
+     "group": "never done",
+     "device": "watch face or phone widget",
+     "what_it_is": "A line on your watch says where the air you are breathing came from: 'left Labrador six days ago, crossed 3,000 km of sea'. Tap it to see the path drawn on the globe, and why today smells, feels or looks the way it does.",
+     "wanting": "The evidence is mild. Two threads on the forum of Windy, a large weather site, ask for exactly this; the one I read, from February 2021, had 2.9 thousand views and 5 posts. News and weather sites in several countries explain Saharan dust to the public when it arrives. I found no sign that anyone pays for it.",
+     "exists_or_tried": "I found no everyday product in searches in English, German and French, on GitHub, or among the air and wind apps Apple's store returned. Experts have HYSPLIT from the US weather service. Universities run regional tools such as Air Tracker and the Vermont trajectory page, and meteoblue sells trajectories to pilots. Windy's own add-on was said on its forum to show only where air goes, not where it came from. Google Play was not searched directly.",
+     "why_now_or_why_never": "The missing piece is mostly the idea: the sums have been public for decades, but only as an expert's form. Weather firms sell forecasts, and this is about the past. Global wind data is now free and the sums are light (my inference), and watch faces and widgets give it a place to live without opening an app.",
+     "ordinary_day": "You step outside, it is oddly warm and the sky is milky, and your wrist says 'Sahara, four days'. You would find it on a day of dust, smoke or sudden cold, when everyone is talking about the air. You would look again because the answer changes with the wind and costs only a glance.",
+     "argument_against": "Nobody can act on it. In many places it will say 'the ocean' for a week, and the wonder may wear off. Paths several days back can be wrong by hundreds of kilometres, and in still air they mean little. A weather app could add it in a month.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://community.windy.com/topic/15375/wind-provenance-where-does-it-come-from",
+      "https://community.windy.com/topic/13135/age-of-wind",
+      "https://arl.noaa.gov/?p=8898",
+      "https://science.utah.edu/?p=37873",
+      "https://www.uvm.edu/~vtstclim/trajectory.html",
+      "https://content.meteoblue.com/en/private-customers/website-help/aviation/trajectories/"
+     ]
+    },
+    {
+     "name": "The driver's window",
+     "group": "never done",
+     "device": "phone or tablet, on a train",
+     "what_it_is": "You sit in any seat on a train and your phone shows the track ahead as the driver sees it, slowing and stopping with you. It uses films that people have already shot from the cab of that line, held to your real position.",
+     "wanting": "People watch these films at home for hours with no train under them. One Norwegian cab-view channel, RailCowGirl, has about 525,000 subscribers and 98.7 million views. The Rhaetian Railway in Switzerland has a press release titled, in German, 'Thanks to front cameras, right at the front' (I saw the title only).",
+     "exists_or_tried": "Four searches (two in English, one in German, one in Japanese), a fifth on front cameras for passengers, and GitHub found no product that ties a cab film to the train you are riding. The nearest things are operators' own front cameras and the films on YouTube. An earlier test in this project found no product for driving a simulated version of your own train, which is a neighbour of this idea.",
+     "why_now_or_why_never": "I found no one who has joined the two. The films were a hobby genre, and their makers and the passengers were not thought of together. There are now long high-quality films of many lines, and software can place each frame on the map by its stations and curves, so nobody has to do it by hand (my inference).",
+     "ordinary_day": "On a dull or dark journey you open it and see the bridge, tunnel or bend before you feel it; at night you see the line by day. A child would want it on every trip. You would find it by searching for your line's cab film, or from a poster on the train. You would open it again on each new line.",
+     "argument_against": "It is only for people on trains, and only on lines somebody has filmed, so it is not for the vast majority. Mobile signal drops in the best places, and YouTube films cannot be saved for offline use without permission. The season and weather will be wrong. The real side window is free, and a railway can simply fit a live front camera.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 6,
+     "sources": [
+      "https://vidanalyze.com/channel/railcowgirl",
+      "https://yutura.net/channel/93762/",
+      "https://www.rhb.ch/pl/media/media-releases/details/dank-frontkameras-zuvorderst-mit-dabei"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Why have we stopped? (train or car stops; the phone says what is in front and when you will move)",
+     "why": "Best of the dropped, with a strong need. Waze has shown jam time since 2015. The rail half needs open signalling data, Realtime Trains shows the raw answer, and Trayn (September 2026) claims to make disruptions easier to understand."
+    },
+    {
+     "name": "The front of the jam (nearest road camera to the head of your jam)",
+     "why": "Camera apps are plentiful and claim up to 55,000 cameras. Only the automatic choice of camera is new, and drivers should not look."
+    },
+    {
+     "name": "Worth going to the window (speaks only when something is visible from your own window)",
+     "why": "Many sky alert apps exist, most from 2026 with 0 to 31 US ratings; rainbow, plane and satellite versions are all there."
+    },
+    {
+     "name": "Let it go (a pretend balloon on the real wind)",
+     "why": "SkyDrift, June 2026, does it from where you stand; 32 US ratings. Balloon.Earth did a version in 2017."
+    },
+    {
+     "name": "The glass wall (television shows what is really beyond the wall now)",
+     "why": "The best television dream, but not searched. The 3D map data is costly and most homes face an ordinary street."
+    },
+    {
+     "name": "The queue clock (phone feels each shuffle and tells time left)",
+     "why": "Queue Alert has existed since 2016 with 3 US ratings, and the answer changes nothing you do."
+    },
+    {
+     "name": "When will it stop? (fireworks, helicopter, roadworks)",
+     "why": "End times are rarely in public data (inference); not searched."
+    },
+    {
+     "name": "What does this smell come from?",
+     "why": "Works only where a town has complaint and sensor data (inference); not searched."
+    },
+    {
+     "name": "Night train by daylight",
+     "why": "Folded into the driver's window."
+    },
+    {
+     "name": "What is that light in the sky?",
+     "why": "Star, plane and satellite apps already point and name; joining them is a small step."
+    }
+   ],
+   "could_not_open": [
+    "https://www.rhb.ch/pl/media/media-releases/details/dank-frontkameras-zuvorderst-mit-dabei (shared page allowance spent; its line in reading-log.md was written before the refusal and should be removed, because the page was not read)",
+    "http://globalbreakfastradio.com (allowance spent, so whether the site still runs is unknown)",
+    "https://newstatesman.com/culture/2014/06/chasing-sun-radio-station-where-it-s-always-breakfast (allowance spent)",
+    "https://www.adambowie.com/blog/?p=8370 (allowance spent)",
+    "https://www.inkl.com/news/listen-to-the-world-radio-garden-app-brings-stations-to-millions-in-lockdown (allowance spent, headline only)",
+    "https://www.smithsonianmag.com and https://openculture.com articles on Global Breakfast Radio (seen in search results only, not tried)",
+    "Apple's App Store search (refused many of the calls; looking up apps by number worked)"
+   ]
+  },
+  "invent hear-dad-usedto": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/hear-dad-usedto.md",
+   "searches_used": 20,
+   "ideas_written_down": 2,
+   "seed_findings": "The kill of \"Nine Seconds of Dad\" is a 40-day-old Korean project with 1 star. Its web service was down again today, both by plain request and in the installed browser (Cloudflare error 1033), and it still needs hand-picked files or a command line. No phone app was found that finds a chosen adult's voice in the phone's own videos, though two computer tools do much of it. What mourners describe is often a voice off camera (\"he's talking to our son in the background\"), which face search cannot find. The kill of \"You used to\" was not the tiny recap app, which covers people only and one year only. It was KISEKI, an open-source tool with 0 stars that already lists both places and interests that lapsed and suggests a step. That kill holds, and nobody was found asking to be told what they had stopped doing.",
+   "ideas": [
+    {
+     "name": "The voice behind the camera (was Nine Seconds of Dad)",
+     "group": "never done",
+     "device": "phone, heard in earphones",
+     "glasses_only": false,
+     "what_it_is": "You play one clip and tap the person who is speaking; overnight the phone listens through every video and Live Photo it already holds and finds that person's voice, above all in the videos where they are not in the picture. In the morning you can listen to them, year by year, in your earphones, with a tap back to each video.",
+     "ordinary_day": "The first morning you hear your father calling from the kitchen in a video you had filed as the children's birthday. A person would come across it after a death, on a parent's birthday, or by searching for how to find someone's voice in old videos. It also works for a living grandmother or for your own children when they were four. They would open it again a few times a year and for the next person; one paying user of a voicemail saver says she listens 'two or three times a year'.",
+     "wanting": "A man of 40 described searching his phone at 3am for videos of his dead father and finding only two (AOL UK, 2021, verified). In a widowers' thread, 7 of 12 comments mention videos or voice notes, and the post itself is about a voice 'in the background' (verified on a mirror). VoicemailSaver has sold at $3.99 since 2016; of 14 reviews read, 6 are about a parent's voice and 4 of those parents had died. It has only 83 US ratings, so the paid market looks small. In a YouGov survey of 6,090 US adults, 47% regret not recording a conversation with someone who died (earlier notes, self-report).",
+     "exists_or_tried": "Voice Excavation (Korea, open source, 16 November 2026, 1 star) finds one person's voice and prints the seconds by year, but from files you supply. Its web service has now failed on four tries and it is untested on real family recordings over years. MediaFind on a computer follows a named voice through your files, with no sign of use. On the phone, Babbly finds children's voices in general (0 ratings), Pasketti finds clips by a child's face (0 ratings), and Visora searches a voice only in files you import (1 US rating, 4 in China). Google's Ask Photos help says nothing about sound. I scanned 828 more apps from 34 wordings in 9 stores, and searched the web in English, Japanese, Chinese, Korean and German. Google Play was reached by one web search only, and several non-English store searches came back empty for no clear reason.",
+     "why_now_or_why_never": "Telling voices apart on a phone's own chip only became free and good enough recently, and the first small tools all date from 2026. Photo apps are built around faces, so nobody asked for the people who are only heard. The big makers prefer happy films to grief. It could work now because the matching can run overnight on the phone with nothing uploaded.",
+     "argument_against": "The function already exists on computers twice, so 'never done' is true only of the hands-off phone version, and any of three tiny apps could add it in one update. It is one strong evening, then a few times a year, and some mourners cannot bear to listen. Many people will be told there is almost nothing. Off-camera voices are often a word or two, where matching is weakest: the best real-recording figure is 62% of speech found, from one maker's own test on meetings. Videos kept in the cloud must be fetched first, and chat voice notes on an iPhone are probably out of reach unless exported.",
+     "score_new": 4,
+     "score_use": 5,
+     "score_build": 6,
+     "sources": [
+      "https://raw.githubusercontent.com/Im-HyeonBin/voice-memoir/main/README.md",
+      "https://voice.lab-it.net",
+      "https://www.aol.co.uk/entertainment/dad-died-desperate-hear-voice-102818352.html",
+      "https://lr.vern.cc/r/widowers/comments/1chwbh4/nearly_4_months_and_i_already_cant_remember_his/",
+      "https://apps.apple.com/us/app/voicemailsaver/id1117861690",
+      "https://support.google.com/photos/answer/15318661"
+     ]
+    },
+    {
+     "name": "You used to (activities and places), in its best form 'Forgotten favourites'",
+     "group": "falls",
+     "device": "phone",
+     "glasses_only": false,
+     "what_it_is": "On a free afternoon you open it and it offers five things or places you plainly loved and no longer visit or do, each with its best picture from your own library. It does for your life what a music service does with songs you once played daily.",
+     "ordinary_day": "On an empty Saturday you open it, see the lake and the pottery class, and perhaps go. After one or two looks the list is used up, so there is little reason to return.",
+     "wanting": "Weak. Articles on taking up old hobbies are common (AARP, Psychology Today, CTV; titles only), but they tell people it is good for them. Neither the earlier researchers nor I found people asking to be told what they had stopped doing; they mostly know, and name time, money or tiredness.",
+     "exists_or_tried": "Dropped earlier because of KISEKI (open source, 9 August 2026) and Magnets (China, 16 December 2026). Rechecked today: KISEKI has 0 stars and still runs by typed commands on a computer, but its README shows 'go back: every ~25d, 627 days since' and a list of interests that went dormant, so it covers both halves and the step. Magnets has 0 ratings in seven countries and does places only. 2025 Wrapped (29 US ratings) does people only and one year only, so it was never the real killer. Foursquare showed places you had not been back to in 2012, from check-ins. One new English web search found nothing closer.",
+     "why_now_or_why_never": "It cannot move to 'tried but failed': the copies are 10 and 139 days old and nothing has changed since they appeared. What is left is only better packaging of an idea already built.",
+     "argument_against": "It tells you something you already know, sometimes painfully, and offers a button that does not fix the reason you stopped. When it is news it is often wrong, because you only stopped taking pictures of it. A photo assistant that can see the library could probably be asked the same thing in one sentence (my reasoning, not tried by hand), and no place, sensor or sound here gives an app an edge.",
+     "score_new": 3,
+     "score_use": 4,
+     "score_build": 7,
+     "sources": [
+      "https://raw.githubusercontent.com/Nananananana/kiseki/main/README.md",
+      "https://chumu.app/magnets/",
+      "https://apps.apple.com/us/app/2025-wrapped-year-recap/id6756099706",
+      "https://techcrunch.com/2012/11/05/foursquares-adds-some-magic-to-its-explore-functionality-in-ios-and-its-a-completely-fresh-approach/"
+     ]
+    }
+   ],
+   "dropped": [],
+   "could_not_open": [
+    "https://voice.lab-it.net (Cloudflare tunnel error 1033, down)",
+    "https://www.au.com/omoidekeitai/ (page budget used up; numbers for the Japanese events where dead phones are restarted)",
+    "https://cdn.kyodonewsprwire.jp/prwfile/release/M106695/202602164176/_prw_PR1fl_961DY6v4.pdf (page budget used up)",
+    "https://www.census.gov/library/stories/2023/03/losing-our-parents.html (page budget used up; only the title's 44.2% was seen)",
+    "https://www.androidauthority.com/pixel-audio-memory-3680024/ (page budget used up; should be opened, it may bear on the first idea)",
+    "https://github.com/Im-HyeonBin/voice-memoir and https://github.com/Nananananana/kiseki (403; the READMEs and star counts were read elsewhere, the issue texts were not)"
+   ]
+  },
+  "invent glasses": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/glasses.md",
+   "seed_findings": "Outside developers could not publish on Meta's glasses until 10 December 2026. Version 1.0 of the toolkit (from 30 September 2026) gives a phone app the camera (up to 720x1280, 2 to 30 frames a second), speakers, an 8 kHz microphone tuned to the wearer's voice, head movement, and start by voice. My inference is that the camera can run for a sitting (a chapter, a drawing, a walk) but not all day, that the microphone is too poor for birdsong or instruments, and that sound delay rules out anything instant. Over 3 million such glasses shipped in the third quarter of 2026, about 82% of them Meta's (reported), so well under 1% of people own a pair (inference). An index of 693 code projects for the display model is nearly all assistants, video players, ports of old games and dashboards; hardly any use what the glasses alone can do, which is see what your eyes see while your hands are busy. For two of my three ideas the weaker phone form already exists and is almost unused.",
+   "ideas": [
+    {
+     "name": "Eye and paper",
+     "group": "never done",
+     "device": "Camera glasses with speakers (no display needed), with a phone",
+     "glasses_only": true,
+     "what_it_is": "You draw what is really in front of you, a cup, a sleeping cat, a street, on ordinary paper. The glasses see both the thing and your page as you look from one to the other, and now and then say the one thing that is off: 'the handle starts lower than you drew it'.",
+     "ordinary_day": "With twenty minutes and a pencil, you sit down in front of anything and say 'start drawing'. It stays quiet, then gives one correction at a time, measured from your own viewpoint. You would come across it through drawing lessons or the glasses' app list. You would come back because there is always something new to draw and the next drawing is visibly better.",
+     "wanting": "Simply Draw, pencil lessons on real paper, has 879,129 US ratings since November 2022, and Sketchar has 10,018 (verified, App Store). People already hold a pencil at arm's length, use grids and tracing apps, and pay for classes to get this correction. That is evidence for wanting to learn to draw, not for wanting live correction.",
+     "exists_or_tried": "Not found on glasses in English or German web searches, on GitHub, in the US App Store, or among about 440 descriptions in an index of 693 display-glasses projects. Nearest on glasses: Simply shows a 'Simply Draw Prototype for AI Glasses', which records a time-lapse; no feedback is described. Nearest on phones: Sketchwise (June 2026, 0 ratings in Japan) corrects paper drawings made from a photo, Graphite (November 2026, 0 ratings) and Grifoli (January 2026, 3 US ratings) mark uploaded photos. None watches a live subject. Google Play was not searched.",
+     "why_now_or_why_never": "The technology was not ready: a phone cannot see the subject from your eye and your page in turn while both hands are busy. Glasses with an open camera for outside apps became stable in September 2026 and publishable on 10 December 2026. An assistant asked once with a photo can comment, but it does not watch you look back and forth. Whether general models judge small errors of proportion well enough is untested, so the app would probably have to do the measuring itself.",
+     "argument_against": "A photo sent to an assistant gives most of the lesson, and Simply already has the audience and a prototype on the glasses, so it could add this in a season. Many people draw to be calm and do not want correcting. Weaker form: a phone on a stand works from a photo, not from life; earphones alone cannot do it.",
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 5,
+     "sources": [
+      "https://hellosimply.com/ai-glasses-from-meta",
+      "https://developers.meta.com/blog/meta-connect-recap-ai-glasses/",
+      "https://github.com/Javamomma/awesome-meta-ray-ban-display-apps",
+      "https://apps.apple.com/us/app/learn-to-draw-with-grifoli/id6755967882",
+      "https://vr.org/articles/meta-ai-glasses-app-submissions-developer-verification-camera-2026"
+     ]
+    },
+    {
+     "name": "You are standing in a painting",
+     "group": "never done",
+     "device": "Camera glasses with speakers; better with a display",
+     "glasses_only": true,
+     "what_it_is": "On a walk, a voice says without being asked: 'Stop. This is nearly a Hopper.' It has matched the light and shape of the view in front of you to a real painting from the open museum collections, and it shows or sends you the picture to compare.",
+     "ordinary_day": "You switch it on for a walk, a commute or a holiday stroll. Most walks it says nothing; once in a while it stops you in front of something you would have passed. You would come across it through the side-by-side pictures people post. You would open it again because the light, the season and the street differ each time.",
+     "wanting": "Google's match of your selfie to a museum portrait was a craze in January 2018 (reported, headlines only). Pages and online communities collect real scenes that look like paintings (Accidental Renaissance) or like Wes Anderson films, and one led to an exhibition in London (reported, headlines only). I have no figure for people wanting it unasked on a walk.",
+     "exists_or_tried": "On request it exists: ArtLens AI: Share Your View (Cleveland Museum of Art, September 2020) matches any uploaded photo to about 30,000 open works; no user figure is given. Unasked, while walking, on glasses: nothing found in English, French or Japanese web searches, on GitHub, or in the US store. The Japanese and French store searches returned errors.",
+     "why_now_or_why_never": "Mostly a missing idea: museums built the match as something you upload to. It also needed a camera at eye level that an outside app may use, which came in 2026. An assistant does it if you ask and show it a picture; the value lies in being told at the moment, when you would not have thought to ask.",
+     "argument_against": "It is a trick that may delight five times. Loose matches ('a tree, so Constable') would kill it, and good ones are rare on an ordinary street. Weaker form: a phone run once over the photos you already have ('which of my pictures is nearly a painting?'), which loses the moment but needs no glasses and may be the better product.",
+     "score_new": 6,
+     "score_use": 4,
+     "score_build": 7,
+     "sources": [
+      "https://www.clevelandart.org/articles/artlens-ai-share-your-view",
+      "https://www.npr.org/sections/thetwo-way/2018/01/15/578151195/google-app-goes-viral-making-an-art-out-of-matching-faces-to-paintings",
+      "https://mymodernmet.com/accidental-renaissance-photos/",
+      "https://www.smithsonianmag.com/smart-news/an-accidental-wes-anderson-exhibition-has-popped-up-in-london-180983618/"
+     ]
+    },
+    {
+     "name": "The paper book with a score",
+     "group": "tried but failed",
+     "device": "Camera glasses with open-ear speakers",
+     "glasses_only": true,
+     "what_it_is": "You read any paper book you own, and quiet music and sound follow the very page you are on: rain when it rains, tension when it tightens, silence where silence is right. The glasses see the page, so there is nothing to tap and you can read as fast or slowly as you like.",
+     "ordinary_day": "You sit down with a novel in the evening, put the glasses on and read. You would come across it where people share reading playlists. You would open it again because the same book continues tomorrow and each book sounds different.",
+     "wanting": "Novel Effect, which adds sound when a children's book is read aloud and follows the exact word, has 10,018 US ratings since 2016 (verified). In one German study, readers liked a story more and felt deeper in it when the music fitted its mood (PLOS ONE, doi 10.1371/journal.pone.0280019, read through PubMed). Against that, 33 readers in that study said they rather do not like music while reading and only 7 were used to it.",
+     "exists_or_tried": "Booktrack (New Zealand, 2011, Peter Thiel among the investors) guessed your place in an e-book from reading speed and now sells audiobooks with music. The National Library Board of Singapore and Snap showed it on glasses with printed books in May 2025 as a beta; I found no release or numbers. Radioposter (February 2026) follows its own two printed titles by phone or glasses. At least six phone apps from 2026 play music for a book without seeing the page: BookScape 24 US ratings, Moodreads 7, Bibliobeats 5, Aufera 2, BookSoul 1, and Novelody 0 in Germany (26 December 2026). Searched in English, German and Japanese.",
+     "why_now_or_why_never": "My reading of the failures: the e-book form guessed your place, was tied to its own shop and needed music made for each title; the phone apps change only when you tap or at a guessed pace; the Singapore form ran on glasses few people own. What is different: glasses that sold 7 million in 2025 (reported) opened their camera to outside apps in 2026, page text can be read by software, and fitting music can be chosen or made for any book.",
+     "argument_against": "Most readers in the one study I read prefer quiet, a playlist is free, and a camera on your face is a lot of machinery for a novel. A US patent on matching sound to printed pages (12,561,111) could block it; I could not open it. Weaker form: a phone on the table and a tap for each chapter, which is what the six unused apps are.",
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 6,
+     "sources": [
+      "https://www.trendwatching.com/innovations/national-library-of-singapore-pilots-enhanced-reading-with-snaps-spectacles",
+      "https://www.thisiscolossal.com/2026/03/radioposter-paper-fi-analog-books-synchronized-soundtracks/",
+      "https://en.wikipedia.org/wiki/Booktrack",
+      "https://apps.apple.com/us/app/novel-effect-read-aloud-books/id1057374139",
+      "https://doi.org/10.1371/journal.pone.0280019",
+      "https://apps.apple.com/us/app/bookscape/id6756797107"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "A fourth at the table (glasses play the missing players of your own board game)",
+     "why": "Chess is done many times on glasses; for other games the rules are the hard part, and 'the missing player' was already judged to fall."
+    },
+    {
+     "name": "The walk that asks you names (trees, birds, buildings you met before)",
+     "why": "BloomEDU (3 US ratings) and Lingo Specs (0) do the learning part; glasses only save taking the phone out."
+    },
+    {
+     "name": "Turn round (one word when a rainbow, moonrise or space station is behind you)",
+     "why": "Needs no camera, so it belongs to earphones or a phone; sky pointers already exist on glasses. Worth passing to the earphones researcher."
+    },
+    {
+     "name": "Riddles of your own street, solved by looking at the answer",
+     "why": "Needs days of watching your street first, or a photo check that a phone does as well."
+    },
+    {
+     "name": "The film of your walk (music that follows what you see)",
+     "why": "Too close to music made by your own movement, already closed with 0 to 5 ratings each."
+    },
+    {
+     "name": "Paintings you can hear",
+     "why": "A phone does it as well and it needs a museum; not searched."
+    },
+    {
+     "name": "Did I already? (did I salt it, lock it)",
+     "why": "Needs the camera on all day, which I judge outside apps cannot have; the makers of the glasses are after it themselves."
+    },
+    {
+     "name": "Table piano",
+     "why": "The delay of sound over Bluetooth would ruin it (my inference)."
+    },
+    {
+     "name": "Counting hands (rows and dropped stitches in knitting)",
+     "why": "Only for people who knit; not searched."
+    },
+    {
+     "name": "Slow looking (ten minutes with one thing, led by a voice)",
+     "why": "A recorded voice does nearly the same; knowing where the head points adds little."
+    }
+   ],
+   "could_not_open": [
+    "https://www.nlb.gov.sg/main/about-us/press-room-and-publications/media-releases/2025/Spectacles (shared page budget exhausted)",
+    "https://ipsnews.net/business/2026/02/12/paper-fights-back-against-screentime-as-radioposter-launches-books-with-soundtracks/?amp=1 (budget exhausted)",
+    "https://patents.justia.com/patent/12561111 (budget exhausted; matters for the book idea)",
+    "https://arxiv.org/html/2501.16240v2 (budget exhausted)",
+    "https://blog.youtube/culture-and-trends/ambient-music/ (budget exhausted)",
+    "https://www.goodreads.com/poll/show/65493 (budget exhausted; a poll on music while reading)",
+    "https://fable.co/blog/2026-state-of-reading-report (budget exhausted)",
+    "App Store searches in Japan and France for the painting idea (returned errors)"
+   ],
+   "ideas_written_down": 19,
+   "searches_used": 25
+  },
+  "invent hear-unchecked": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/hear-unchecked.md",
+   "searches_used": 24,
+   "ideas_written_down": 4,
+   "seed_findings": "Neither idea was ever killed: both checks were stopped to save usage, and today's search found no product that does either one. The most important find is Textlore (Mac, version 1.1, October 2026, one maker in Chennai, 29 dollars). Its page says it reads iMessage and WhatsApp on the machine, counts things across many friends, and lists promises with how late each is, so both ideas look buildable and one maker is one feature away. The wider form of the first idea (how long this really took last time) falls: Arc Timeline has compared each visit with your average since 2016 (425 US ratings), and one-off jobs are rare and probably answerable by an assistant with your mailbox. The real weakness of both ideas is wanting, not newness: every hand-made neighbour has 0 ratings, although chat-recap apps that people feed with exported chats do draw users (The Cringe has 1,177 US ratings since May 2026). No assistant was asked, Google Play was not searched, half of Apple's searches were refused, and three patents and the Siri reviews could not be opened.",
+   "ideas": [
+    {
+     "name": "What Tom means (from Five Minutes Away)",
+     "group": "never done",
+     "device": "phone",
+     "what_it_is": "You share one chat with a friend and get his private phrase book, measured against what happened next: 'five minutes' means 19, 'just leaving' means 41, 'I'll ring you tomorrow' came true 3 times out of 11. Every line opens the messages behind it, and you can have one made about yourself.",
+     "wanting": "Reported by a magazine from a drinks brand's survey (October 2026, sample size not given): 49% of Britons have a friend who is always late, 26% call 'five minutes away' the most common untruth, 32% give that friend an earlier time. Verified: thousands of people already use chat recaps for fun (The Cringe 1,177 US ratings since May 2026, NARYA 283). Verified: makers in Japan, Korea and elsewhere built the same complaint by hand in 2026 (Late Meter, MEETPING, a 'now leaving' timer), but all have 0 ratings, so the demand for lateness tools alone looks weak.",
+     "ordinary_day": "Someone sees a friend's funny card in a group chat, shares their own chat with Tom, laughs and sends it to him. Later, at the station in the cold, 'just leaving' arrives, they look at the card and go in for a coffee. They would open it again for the next friend, for themselves, and when the same words arrive again; after about four friends the use fades.",
+     "exists_or_tried": "The old check was stopped for cost, so there was no kill to test. Searched the web in English, Japanese, Korean, Chinese and German, Apple's stores in seven countries (about half the queries refused) and GitHub in 17 phrasings. Nothing found learns from old messages. Nearest: Late Meter (29 Nov 2026, 0 ratings, a joke meter started by hand with an 'Almost here' surcharge), the Japanese 'now leaving' lateness timer (Aug 2026, 0), MEETPING (Korea, Jan 2026, 0, everyone must join), and Textlore's Promises (Mac, Oct 2026), which lists what you said you would do and how late it is, not what phrases like 'on my way' really mean. Twist (2012, 6 million dollars raised) learned your own travel times between places, not from messages. The wider form, how long this took last time, falls to Arc Timeline and similar for places.",
+     "why_now_or_why_never": "A missing idea (inference): chat analysers count messages and reply times because that is easy, and they sell romance. Matching 'be there soon' with 'outside' in ordinary, misspelt language needed language models cheap enough to run over years of chat. Nothing forbids it.",
+     "argument_against": "You already know Tom is late. Many arrivals leave no message, so lines will rest on three cases; live location answers the real question; and an assistant given the exported chat could probably do it if anyone thought to ask (not tested). It is a joke for one evening, and on a partner it becomes a charge sheet.",
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://textlore.app/",
+      "https://apps.apple.com/us/app/id6839536895",
+      "https://apps.apple.com/jp/app/id6803209467",
+      "https://apps.apple.com/kr/app/id6757975232",
+      "https://techcrunch.com/2012/07/18/twist",
+      "https://sustainhealth.fit/lifestyle/how-long-brits-wait-late-friend/"
+     ]
+    },
+    {
+     "name": "What you haven't told her (from You keep saying that, turned round)",
+     "group": "never done",
+     "device": "computer",
+     "what_it_is": "Before you ring or meet someone, it shows the news of your own life that others have heard from you and she has not: the new flat, the bicycle crash, the exam. It also warns that she has already had the dentist story twice.",
+     "wanting": "Going blank when asked 'what have you been up to?' is common enough to have its own advice page, which says 'it's just how memory works' (verified); that page also calls it a minor matter. According to PubMed, Gopie, Craik and Hasher 2010 (https://doi.org/10.1037/a0019703, abstract only) found that remembering whom you told is a separate and weak skill, and that older adults were more confident they had not told someone when they had. That was a laboratory task with pictures of famous people. Several apps sell notes about friends before you meet them, but no user numbers were found.",
+     "ordinary_day": "On Sunday evening before the weekly call to a parent, or before a dinner with an old friend, you glance at five lines of your own news. It comes back by itself before each call or dinner in the calendar, which is the reason for a second opening that the first form lacked.",
+     "exists_or_tried": "Not found in 5 web searches (English and Japanese), 7 GitHub phrasings and a few App Store queries, a thinner search than for the first idea. Raeo (waiting list, beta) and Kept Journal (phone, subscription) brief you on their lives, from notes you give by hand. Hanashitane and Recall (Japan, 2026, 0 ratings) are hand-kept notes of what you told whom. Textlore (Mac, Oct 2026) reads all your chats and counts what friends recommended to you, but its page shows nothing about your own news.",
+     "why_now_or_why_never": "A missing idea and late technology (inference): friend-keeping apps grew out of sales contact books, so they store facts about the other person. Subtracting what one person heard from what everyone heard needs a model that reads years of messages privately, which on-device models on a Mac now appear to do.",
+     "argument_against": "It cannot hear what you said aloud, so it is wrong most often about the people you talk to most. Some things were kept from her on purpose and it will offer them. An iPhone app cannot read messages (background knowledge), so it starts as a computer program.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 5,
+     "glasses_only": false,
+     "sources": [
+      "https://doi.org/10.1037/a0019703",
+      "https://www.raeo.app/",
+      "https://www.keptjournal.com/",
+      "https://www.succeedsocially.com/recalldetails",
+      "https://textlore.app/"
+     ]
+    },
+    {
+     "name": "You keep saying that (as first written)",
+     "group": "never done",
+     "device": "computer",
+     "what_it_is": "It reads only what you wrote, across your chats and sent mail, and tells you what you keep saying to different people. 'You have mentioned the headaches to five people since May; each of them heard it once.'",
+     "wanting": "Weak. No evidence was found that people do this by hand, pay for it or ask for it. The earlier notes cite a study of loyalty-card records in which purchases showed indigestion that women with ovarian cancer did not report, but that is shopping, not messages. Public interest in reading one's own archive shows up mainly as hobby projects with 0 or 1 stars.",
+     "ordinary_day": "One evening on a laptop you let it read, and it shows three or four sentences you have said to many people. Some are striking and some you knew. There is little reason to open it again before months have passed.",
+     "exists_or_tried": "The old check was stopped for cost, so there was no kill to test. Nearest: know-yourself (GitHub, Sept 2026, 0 stars), instructions for an assistant with file access that look for habits, not for one thing told to many people; AI Psychologist's Notebook (July 2026, 0 stars, mostly a plan); corpus-crm (Sept 2026, 0 stars), which joins the archives of six services. Textlore already counts one thing across many friends, but for their tips to you. Searched in English, Chinese, German and Japanese, plus Apple's stores and GitHub.",
+     "why_now_or_why_never": "Reading everything a person wrote was costly and frightening until models ran on the machine itself, and large companies avoid volunteering health remarks (reported in the earlier notes). There is also a good reason not to: false patterns are easy to make and hard to doubt.",
+     "argument_against": "It is a mirror looked into once. The nearest maker saw a 93% pattern fall to 0% when the matching rule was tightened, and warns that a wrong finding 'feels like insight'. Played down or invented, a symptom does harm. You usually know that you want to leave your job.",
+     "score_new": 6,
+     "score_use": 3,
+     "score_build": 5,
+     "glasses_only": false,
+     "sources": [
+      "https://github.com/man-chong/know-yourself",
+      "https://github.com/jlgao2/corpus-crm",
+      "https://github.com/Anannya-Vyas/know-yourself-through-your-chats-",
+      "https://textlore.app/"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "How long this really took you last time, for places and trips",
+     "why": "Falls: Arc Timeline has given average visit durations and compared each visit with them since 2016 (425 US ratings); Where was I? charts stay lengths from an imported Google Timeline."
+    },
+    {
+     "name": "How long the last passport, wardrobe or repair took, from old mail and photos",
+     "why": "No product found, but it is a few times a year and an assistant with the mailbox can probably answer it as a single question (not tested)."
+    }
+   ],
+   "could_not_open": [
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11144886 (page allowance used up)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10801850 (not opened)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9672270 (not opened)",
+    "https://www.macstories.net/stories/ios-and-ipados-27-review/6/ (page allowance used up)",
+    "https://tidbits.com/2026/09/17/siri-ai-hits-and-misses/ (page allowance used up)",
+    "https://businessmodelanalyst.com/siri-ai-app-intents-read-access-agents/ (page allowance used up)",
+    "https://www.dearmodel.ai/the-reflex-to-check-whether-youve-already-told-someone-this-story/ (page allowance used up)",
+    "https://yougov.com/en-gb/articles/3290-waiting-someone (not opened)",
+    "Textlore's download counter on GitHub (access not enabled)",
+    "About half of the App Store search queries (403)"
+   ]
+  },
+  "invent hear-music-noise": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/hear-music-noise.md",
+   "searches_used": 25,
+   "ideas_written_down": 3,
+   "seed_findings": "Walk towards your own music was killed by Ord 2.0. Today Ord still has 1 US rating and 0 in six other countries, is 39 days old, and needs iOS 27 plus AirPods with head tracking, so the kill does not hold; the idea moves to 'tried but failed', but wanting on foot is weak. The complaint that the voice cuts the music is better evidenced in the car (a Japanese motoring article, a 2020 iPhone add-on, Waze's 'Less Chatty' mode of July 2026), and a car already faces the way it is going, so plain left and right is enough. I found no product that does this in the car, but one patent application with a very relevant title could not be opened and must be read first. What Was That? was never fully searched. I found no copy, but it falls on usefulness: of the 12 latest bangs on the Dutch site HardeKnal only 4 had a news story attached, 3 of those shared the same story, so about 2 of 12 were really explained, hours later. The part of that idea still open is the part where nobody knows the answer.",
+   "ideas": [
+    {
+     "name": "Lean: in the car, your own song slides to the side of your next turn (the stronger form of 'Walk towards your own music')",
+     "group": "never done",
+     "device": "phone playing through the car's speakers (also motorcycle helmet speakers)",
+     "what_it_is": "You drive with the map on and the voice off, and as a turn comes near, the song you are already playing slides over to the left or right speakers. When you have turned it slides back to the middle, and nobody has talked over your music.",
+     "wanting": "Drivers complain that the voice cuts in at the best moment: Kuruma News (Japan, 7 October 2023) ran the headline 'But it's the chorus now...', without survey figures. Waze launched a 'Less Chatty' mode, reported 13 July 2026, so people can focus on their music, though turns are still spoken. SilentMaps13 (2020, jailbroken iPhones) replaced the Apple Maps voice with one sound for left and one for right. Requests for a chime or beep in place of the voice turned up on Tesla, Kurviger and Waze forums, but only their titles were seen. I found no figure for how many drivers mute the voice; that is the biggest hole.",
+     "exists_or_tried": "No product found, past or present. Looked in English, Japanese, Chinese and Korean web searches, Google Play through web search, Apple's US store (about a third of calls refused), GitHub, in-car systems, motorcycle intercoms and patents. Nearest: Ord 2.0, which does it on foot (1 US rating). Qualcomm filed 'Navigational soundscaping' in 2011 with a car in one figure. US patent application 2007/0219718, 'Method for presenting a navigation route', came up for exactly this wording and could not be opened; it may describe this idea. Earlier notes report a lapsed Google patent and a live Apple one on steering your own media by direction.",
+     "why_now_or_why_never": "Mostly a missing idea, plus closed doors: earlier work aimed at walkers and blind people, map makers and music makers are different companies, and on the iPhone no app could touch another app's sound until iOS 27 (September 2026). On Android it has looked possible since 2018, by reading Google Maps' turn notices and setting left and right levels on the music player, and I found nobody who did it.",
+     "ordinary_day": "You drive to a friend's new flat with your playlist on. Before the exit the guitar slides to the right-hand door, you move over, and it slides back. You would meet it as a five-second video or as a passenger, and open it again on the next guided drive because the voice now feels like the annoying way.",
+     "argument_against": "It can say 'right' but not 'second exit, middle lane', and complicated junctions are exactly where people need help. Drivers sit nearer one speaker, songs have quiet parts, and a missed exit costs ten minutes. Muting the voice and glancing at the map is free, Waze has already softened the complaint, and no figure shows how many people care. CarPlay is untested and Apple's patent may reach it.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://kuruma-news.jp/post/670284",
+      "https://www.digitaltrends.com/phones/you-can-now-tell-waze-to-stop-interrupting-your-playlist-and-i-cant-believe-it-took-this-long/",
+      "https://www.idownloadblog.com/2020/10/16/silentmaps13/",
+      "https://github.com/3v1n0/GMapsParser",
+      "https://developer.apple.com/documentation/mediadevice.md",
+      "https://patents.justia.com/patent/20070219718"
+     ]
+    },
+    {
+     "name": "Walk towards your own music (on foot, as first stated)",
+     "group": "tried but failed",
+     "device": "earphones with a phone",
+     "what_it_is": "Whatever you are listening to seems to come from the direction you should walk, and falls behind you when you go wrong. You leave the phone in your pocket and look at the city.",
+     "wanting": "Thin. Earlier notes report over 500,000 trips with Microsoft Soundscape by blind and partly sighted people, and that walkers liked music guides in small studies. A 2020 field test with 22 people found music on a par with a spoken voice, not better. Most walks are on known routes.",
+     "exists_or_tried": "Old kill: Ord 2.0 (17 November 2026, free). Re-opened today: the description is the idea in full, with 1 US rating and 0 in Britain, Canada, Australia, Germany, Japan and France; it needs iOS 27 and AirPods with head tracking. I did not run it. Almost nobody uses it and it is 39 days old, so the kill does not hold and the idea moves to 'tried but failed'. Earlier tries, from the project's notes: AudioGPS, gpsTunes and ONTRACK (2002 to about 2008), Bose AR (2018 to 2020), Soundscape (2018 to January 2023), byEar in Japan (2020, 4 ratings).",
+     "why_now_or_why_never": "It failed because the owners stopped it or tied it to special hardware, and an outside iPhone app could not touch another app's sound. Apple's Media Device framework in iOS 27 (September 2026) removed that second cause. It is only part of the cause: byEar let you choose your own sound in 2020 and still found nobody.",
+     "ordinary_day": "In a strange city you pick a cafe, put the phone away and follow the song round corners. You would hear of it from a video or a friend, and open it again on the next trip, which for most people is weeks away.",
+     "argument_against": "A capable maker has already built it well, free, and nothing followed. New routes on foot are rare, a glance at the map is cheap, and Apple wrote the new door for makers of speakers, so any such app lives on Apple's tolerance.",
+     "score_new": 5,
+     "score_use": 3,
+     "score_build": 8,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/us/app/ord-spatial-navigation/id6673886082",
+      "https://developer.apple.com/documentation/mediadevice.md"
+     ]
+    },
+    {
+     "name": "What Was That? (one question for a noise, a light, a smell or a symbol)",
+     "group": "falls",
+     "device": "phone",
+     "what_it_is": "Something bangs, flashes or smells odd and you ask one question. It answers with the likeliest causes in order and says how sure it is.",
+     "wanting": "The wish is real: Citizen has over 531,000 US ratings and Japan's Kaji Doko Sokuhou counts 144,068 siren reports (both from earlier notes), and Enigma, for lights in the sky, has 6,339 US ratings. But they are used for one trigger each, where records exist.",
+     "exists_or_tried": "The old kill was neighbours (Sirene, Kaji Doko Sokuhou, Citizen), not a copy, and the hard search had never been run. I found no product that takes every trigger through one question with ranked causes (English and German now; Dutch, Japanese, Korean, Chinese and Ukrainian in the quick check). My test: I opened all 12 latest bangs on HardeKnal.nl. Only 4 had a news story attached; 3 of those were different bangs carrying the same story, so about 2 of 12 were really explained, hours later. Its US sister site had 0 reports in 48 hours. I tried two public assistants in the browser; both asked for proof of being human, so whether an assistant does it is untested.",
+     "why_now_or_why_never": "There is a good reason nobody has done it. Where live records exist (sirens, sky, large quakes) used products exist; where they do not (smells, house noises, flickers, most bangs) there is nothing to look up, and general advice is what a chat window gives.",
+     "ordinary_day": "A bang wakes you, you ask, and most often it must say 'I cannot tell'. Few people would ask a second time.",
+     "argument_against": "Widening the question makes it worse. The unclaimed part is the part without an answer, and a comforting wrong answer about a gas smell or an explosion could hurt someone. Gathering better evidence needs a crowd of phones, which the brief rules out.",
+     "score_new": 4,
+     "score_use": 3,
+     "score_build": 4,
+     "glasses_only": false,
+     "sources": [
+      "https://www.hardeknal.nl/nl/statistieken",
+      "https://whatwasthatbang.com",
+      "https://apps.apple.com/us/app/enigma-whats-that-in-the-sky/id1548371173",
+      "https://apps.apple.com/us/app/local-matters-where-you-live/id6756904989"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Lean for motorcyclists only",
+     "why": "Same idea with the clearest left and right (helmet speakers), but too few people; folded into the car form."
+    },
+    {
+     "name": "What Was That? for bangs only, from live records",
+     "why": "About 2 of 12 recent Dutch bangs had a findable cause, hours later."
+    },
+    {
+     "name": "What Was That? for symbols and warning lights",
+     "why": "A photograph and a question to an assistant; three dashboard-light apps have 0 ratings."
+    },
+    {
+     "name": "What Was That? for lights in the sky",
+     "why": "Enigma's live identify view and the star apps do it and are used."
+    }
+   ],
+   "could_not_open": [
+    "https://patents.justia.com/patent/20070219718 and https://uspto.report/patent/app/20070219718 (page reader's shared budget; decisive for the car form's newness)",
+    "https://www.notateslaapp.com/tesla-feature-requests/355/add-navigation-chime-option-instead-of-voice-guidance/ (budget)",
+    "https://forum.kurviger.com/t/short-beep-instead-of-spoken-instructions/10256 (budget)",
+    "https://support.apple.com/en-us/148354 (budget)",
+    "https://core.ac.uk/download/11435191.pdf (budget; study on altering the radio as a warning to drivers)",
+    "Google's and Perplexity's public assistants (asked for proof of being human; stopped)"
+   ]
+  },
+  "invent hear-where-loud": {
+   "notes_file": "round-two/research/invent/hear-where-loud.md",
+   "seed_findings": "The \"needs glasses\" kill of N140 and N141 does not hold: an old phone or home camera pointed at the place where things land is enough. But N140 is not \"never done\" either. Last Seen (GitHub, 23 December 2026, 1 star) answers \"where are my glasses?\" from a camera, on your own Mac or iPhone, and Narwal's Flow 2 vacuum logs keys and wallets it passes on the floor. Standing an old phone up as a camera is a proven habit: AlfredCamera claims over 90 million downloads and has 112,555 US ratings, and since 21 December 2026 its cameras can show their latest snapshot to a chat assistant. N141 (told before you leave) was not found in any product, though only English and Japanese were searched and the likeliest hiding places (SwitchBot AI Hub, Google Home camera automations) could not be opened. The loudness idea was killed for the wrong reason, since Larkin, the named killer, is about words and not loudness, but it falls anyway: private live versions exist and are almost unused, all-day listening is still blocked on phones and watches, and nothing has changed.",
+   "ideas": [
+    {
+     "name": "The shelf that remembers (N140, told where a thing is without having said)",
+     "group": "tried but failed",
+     "device": "An old phone stood on a shelf, or an indoor home camera already owned",
+     "what_it_is": "An old phone stands over the spot where your things land, and quietly keeps a small picture each time something appears or goes. Ask \"where are my glasses?\" and it shows the last picture with them in it, without your ever having told it anything.",
+     "wanting": "Losing things is universal and people already buy tags for it. The only counts are tag sellers' surveys, such as 145 hours a year claimed for Japanese adults (from the earlier notes). People do reuse an old phone as a camera: AlfredCamera claims over 90 million downloads and has 112,555 US ratings. Against it, the tag-free finder apps of 2026 have 0 to 2 US ratings each.",
+     "exists_or_tried": "The old kill was \"never done, but needs glasses\", with no product named; both halves are wrong. Last Seen (GitHub, 23 December 2026, 1 star) does nearly the whole thing. Its own README says to point it at a table or shelf and not a whole room, and that home cameras are not yet tested. Narwal Flow 2 logs keys and wallets on floors. Findlet, AI Finder and There! box a lost thing when you hold the phone up (2, 1 and 0 US ratings). ObjectRelay and WhereIs need a photo of the item or shelf first (0 ratings each). Student and lab versions exist (Berkeley, Carnegie Mellon, MIT) but were seen only as titles. Looked in Apple's store look-up (US, JP, GB, DE, KR), GitHub, and web searches in English, Japanese and Chinese.",
+     "why_now_or_why_never": "Earlier tries needed the person to photograph or say where things were, or stayed in the laboratory. Now an ordinary phone or home computer can describe pictures by itself, as Last Seen and Findlet both do, and spare phones are plentiful. Keeping a picture of each change, without naming the object, should avoid the weakest point: in one 2026 study small things were recognised 53% of the time at 1.5 m and 7% at 3 m. That design is untested.",
+     "ordinary_day": "You stand last year's phone on the hall shelf or kitchen counter and plug it in. When the glasses are gone, you ask, or flick through the twenty things put down today. A second use comes with the next lost thing, usually within days.",
+     "argument_against": "A thing on its usual shelf is not lost. Things get lost in pockets, under cushions and in the other room, where this camera sees nothing. For a shelf in view, the present picture is enough, and an assistant linked to the camera already gives that when asked. The household must also accept a lens indoors.",
+     "score_new": 3,
+     "score_use": 4,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://github.com/vindyachal/last-seen",
+      "https://www.techradar.com/home/robot-vacuums/this-is-the-perfect-robovac-for-klutzes-itll-help-you-figure-out-where-you-dropped-your-wallet",
+      "https://apps.apple.com/app/id966460837",
+      "https://apps.apple.com/app/id6822232428",
+      "https://arxiv.org/pdf/2610.38629",
+      "https://doi.org/10.1159/000551522"
+     ]
+    },
+    {
+     "name": "The hall that speaks before the door shuts (N141, told before walking away)",
+     "group": "never done",
+     "device": "An old phone stood in the hall by the front door",
+     "what_it_is": "An old phone by the front door saw your wallet land on the shelf last night. When it sees you at the door with your coat on and the wallet still there, it says so before you leave, with no tag, list or setup of items.",
+     "wanting": "People pat their pockets at the door every day, and buy tags with left-behind alerts for a few things. Tokyo police took in 4.85 million found objects in 2025 (earlier notes), though those are losses outside the home. Checklist apps tied to leaving a place exist but are almost unused: Reembr has 0 US ratings and LookOnce has 1.",
+     "exists_or_tried": "No product found that warns about an untagged thing it has seen. The screening dropped it \"as N140\" after one English search. Tags need a tag, Reembr and LookOnce are checklists, and Last Seen answers only when asked. Searched the web in English, plus one Japanese App Store search. SwitchBot AI Hub and Google Home camera automations could not be opened; a handy owner may be able to build something like it there.",
+     "why_now_or_why_never": "Camera firms sell alarms about strangers and tag firms sell tags, so nobody joined the two. Describing pictures cheaply on an old phone is new. The value is that it speaks first, at the door, which a chat window cannot do.",
+     "ordinary_day": "You leave for work and it says \"Wallet's still here.\" Most days it says nothing. The first time it is right is the reason to leave it plugged in.",
+     "argument_against": "It covers one door, not the café, train or hotel where many losses happen; for those, nothing people already own sees the thing, so that half falls. Other people leaving, or things left on purpose, will set it off, which is why two judges dropped \"the phone that shouts when you go out without it\". It is also close to a reminder, which the brief leaves out.",
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 5,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/app/id6777085237",
+      "https://apps.apple.com/app/id6768650367",
+      "https://github.com/vindyachal/last-seen",
+      "https://apps.apple.com/app/id966460837"
+     ]
+    },
+    {
+     "name": "How loud you were against your own usual level (the honest mirror cut to one fact)",
+     "group": "falls",
+     "device": "Watch or phone for the all-day form, computer with headset for the live form",
+     "what_it_is": "A device learns how loudly you normally speak and tells you only when you went well above it. It keeps no words and sends nothing.",
+     "wanting": "Some people are told they shout, mostly in headphones or in rows at home. In the nurse study in the earlier notes (Van Stan 2017), people warned about passing their own level spoke lower. That shows it works, not that people want it. Every product found has almost no users.",
+     "exists_or_tried": "The old kill named Larkin (0 ratings in eight countries), but Larkin sells notes about words, and its page does not mention loudness. Private live versions exist: Gaming Voice Guardian for computers (since July 2022, 45 stars), Lodab (created 25 December 2026, 2 stars, can start with Windows), QuietCue in the browser (67 users), and I'm Not Yelling, You're Yelling on the phone (3 US ratings, 0 in seven other countries). The computer and browser ones use a limit set by hand, and the phone one a threshold you choose. Looked in Apple's store, GitHub and the Chrome store, with web searches in English, Japanese and German.",
+     "why_now_or_why_never": "Nothing real is different. Phones and watches still do not let an ordinary app listen all day by itself. Apple's saved noise levels are open to other apps but cannot say who was loud. Learning your level instead of moving a slider is a small improvement, not a new product.",
+     "ordinary_day": "At a desk in noise-cancelling headphones it plays a soft note when you start to shout. For a whole ordinary day, most evenings it would have nothing to say.",
+     "argument_against": "The free private version has been there for four years and almost nobody took it. Those who need it will not install it.",
+     "score_new": 2,
+     "score_use": 3,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://github.com/Novecento99/gaming-voice-guardian",
+      "https://github.com/adrielfig/Lodab",
+      "https://chromewebstore.google.com/detail/quietcue-%E2%80%94-mic-volume-ale/gaakbpcggbmefdmjcdiholaldpegjahh",
+      "https://apps.apple.com/app/id6760736529",
+      "https://apps.apple.com/app/id6814566995"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Hold the phone up and it boxes your lost keys",
+     "why": "Findlet, AI Finder and There! do it (0 to 2 US ratings), and an assistant with a live camera should do it when asked"
+    },
+    {
+     "name": "The watch that hears or feels keys being put down",
+     "why": "Ordinary watch apps may not listen all day; no product found and it is doubtful it can be built"
+    },
+    {
+     "name": "The robot vacuum's daily find",
+     "why": "Narwal announced it in January 2026"
+    },
+    {
+     "name": "The last photograph in which this thing appears",
+     "why": "Last Seen reads your photos, and photo assistants should do it when asked"
+    },
+    {
+     "name": "Film the hotel room before leaving and see what is yours",
+     "why": "A few times a year, and an assistant with a camera should do it when asked"
+    },
+    {
+     "name": "A tap to look back when you rise from a café or train seat",
+     "why": "A reminder that knows nothing, so it would soon be ignored"
+    },
+    {
+     "name": "The day's laughter, one kind fact instead of loudness",
+     "why": "Same block on all-day listening; laboratory laughter trackers exist, and Laughify covers videos you already hold"
+    },
+    {
+     "name": "Your own loudness after each phone call",
+     "why": "Phones do not hand call sound to ordinary apps"
+    }
+   ],
+   "could_not_open": [
+    "SwitchBot AI Hub product page and review (likeliest place for a shipped N140 or N141)",
+    "Google Home Live Search and camera automation articles",
+    "MemPal study, arXiv 2502.01801",
+    "Berkeley Searchable Home summary and Carnegie Mellon Forget-Me-Not report",
+    "Safehome.org 2026 camera ownership report",
+    "MetaFilter threads on people who speak too loudly",
+    "Narwal Flow 2 hands-on review",
+    "GitHub issue lists of Last Seen and Gaming Voice Guardian",
+    "About half of my Apple App Store searches (refused, error 403)",
+    "Nothing was tried in a browser, because no killer is a public website"
+   ],
+   "ideas_written_down": 11,
+   "searches_used": 24
+  },
+  "invent from-success": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/from-success.md",
+   "ideas_written_down": 18,
+   "searches_used": 25,
+   "seed_findings": "I read Apple's top 100 paid apps in ten countries on 26 December 2026. The small makers' hits that sold in several countries were mostly toys, instruments and cameras, and hardly any of them saved time. Four wants stood out: a pretend object answered by sound (Air Basketball 4,387 ratings and BiuBiuBiu 8,189 ratings, both in China), a small creature beside what you already do (Finch 788,759 US ratings), the outside world let in (Flightradar24 387,489 British ratings; a frame that draws the birds it hears, 2,391 points on Hacker News), and moods made from limits (film-roll cameras, cassette players). Sound without a picture was the least crowded place I found. A single charming effect gets copied within weeks: at least six purring-cat apps have appeared since November 2026, all with 0 ratings. A high paid rank alone proves little: one app released on 22 December 2026, with 1 US rating, was in all ten charts four days later.",
+   "ideas": [
+    {
+     "name": "The dog that is only a sound",
+     "group": "never done",
+     "device": "earphones (with the phone in the pocket)",
+     "glasses_only": false,
+     "what_it_is": "Put in your earphones for a walk you were taking anyway and a dog comes along: paws and collar at your knee, a run ahead, a stop to sniff, back when you whistle. It reacts to the real place, leaping into leaves at the park and shaking itself by the river, and it lies down with a sigh when you sit.",
+     "ordinary_day": "On the way to work or on an evening walk you start it and pocket the phone; it runs under your music or podcast. People would meet it through a short clip of someone whistling at nothing and laughing, or from a friend handing over an earphone. They would open it again because another street is another walk and it remembers where you like to stop. It never sulks if you stay at home.",
+     "wanting": "Pretend things answered only by sound already sell to single people: Air Basketball 4,387 ratings and BiuBiuBiu 8,189 ratings in China. Creatures tied to steps or care are loved: Finch 788,759 and Pikmin Bloom 72,840 US ratings. BorrowMyDoggy says people without dogs join for love of dogs and for time with one without owning it (no member count found). In an English survey of 385 homes, dog owners had four times the odds of reaching the advised activity (odds ratio 4.10, Westgarth 2019, abstract via PubMed, https://doi.org/10.1038/s41598-019-41254-6); that was a comparison, not a trial, and with real dogs.",
+     "exists_or_tried": "No product found. The nearest is Blindfold Doggy (2018, 47 US ratings), a dog cared for by ear, but it is walked by swiping the screen. Step pets are drawn on a screen: VirtuPet (4 US ratings), StepPup (5), Pikmin Bloom, WalkPet. My AR Puppy (105 US ratings) needs the phone held up. A 2019 study of walking with a virtual dog used augmented reality (title only). I looked in English, Chinese, Japanese, French and Spanish web searches, Google Play, GitHub and Apple's store in several countries; Apple's search refused many of the calls. A 2019 MIT course on sound for Bose glasses could not be opened and may hold a student version.",
+     "why_now_or_why_never": "Mostly a missing idea (my inference): makers of creatures think in pictures, so their pets need a screen or a raised phone, which is in the way on a walk. People who worked with placed sound made games, tours and meditations, and Bose closed its audio programme in June 2020 (reported). Earphones that let the street in and report how the head turns are now ordinary.",
+     "argument_against": "It may be ten lovely minutes and then nothing. Ordinary earphones place sounds poorly in front and behind, so the dog may seem to sit inside the head. With nothing to stroke or look at, the bond may never form. Air Basketball has only 73 US ratings since 2022, and the 2026 step pets have 4 and 5, so neither half of the idea is a proven magnet outside China. It must also never mask traffic.",
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://apps.apple.com/cn/app/id1625289361",
+      "https://apps.apple.com/cn/app/id6448477521",
+      "https://apps.apple.com/us/app/id1435160109",
+      "https://apps.apple.com/us/app/id6757349837",
+      "https://borrowmydoggy.com/about",
+      "https://doi.org/10.1038/s41598-019-41254-6"
+     ]
+    },
+    {
+     "name": "What crosses this window",
+     "group": "never done",
+     "device": "phone, set up once at your own window",
+     "glasses_only": false,
+     "what_it_is": "Sweep the phone once along the edges of what you can see from your window, and it knows which piece of the world that pane shows. After that it speaks up only when something worth a look will really cross it: the full moon rising between two towers, the space station, a red sunset, the big plane from Seoul.",
+     "ordinary_day": "You are at the sink or the desk; the phone says 'moon, left edge, four minutes' and you look up. People would come across it through a picture of a moonrise someone caught from their kitchen. They would return because it asks nothing and each good sight is a small surprise in a place they already sit.",
+     "wanting": "People already look up and want to know what they see: Flightradar24 387,489 and MarineTraffic 33,513 British ratings, Planes Live 92,978 US ratings. Skylight, a hobby program that throws passing aircraft and the sky onto a ceiling, has 3,514 GitHub stars since June 2026 although it needs an aerial and a projector. A frame that hears and draws the birds outside had 2,391 Hacker News points in 2026. Against this, Space Arc, which says what is worth stepping outside for, has 3 US ratings.",
+     "exists_or_tried": "One part exists: SkyWindow by Dung Le (22 May 2026, 4.99 dollars, 0 US ratings) plans astronomy for a balcony or window with a limited view, for people with telescopes. Home-automation users announce the space station overhead (reported). SkyBro, a plane watcher, could not be opened. Nothing found joins planes, moon, light and ships to one window. The search was thin: two web searches in English, GitHub, and an Apple store search that mostly refused these questions.",
+     "why_now_or_why_never": "A missing idea (my inference): every sky app asks where you are, which suits people who go outdoors, and none asks what a person indoors can see. The parts are old and free, so nothing technical stood in the way.",
+     "argument_against": "It is a notification, and people switch those off. Many windows face a wall, cloud spoils half the promises, and most evenings nothing crosses while planes cross all day, so it is either silent or a nuisance. The one serious app that tried a part of it has no ratings, and a fresh search could well find the rest.",
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://apps.apple.com/us/app/id6761222663",
+      "https://github.com/cpaczek/skylight",
+      "https://apps.apple.com/us/app/id6759466047",
+      "https://apps.apple.com/gb/app/id382233851"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Snow underfoot (your real steps sound like snow or leaves)",
+     "why": "Koforawalk (June 2025) sounds each real step, 0 US ratings; nothing is different now, so it fails the 'tried but failed' rule."
+    },
+    {
+     "name": "The cat on your chest (phone purrs and breathes with you)",
+     "why": "At least six purring-cat apps since November 2026, all 0 ratings; PurrCalm already says to lay the phone on the chest."
+    },
+    {
+     "name": "The grown-ups are still up (an occupied house heard from the next room)",
+     "why": "A sound file does the job; Home Soundz (2022) has 0 US ratings."
+    },
+    {
+     "name": "Invisible ball (catch or table tennis by ear)",
+     "why": "Air Basketball, Imaginary Ping Pong, Watch Games and Swingo already cover it."
+    },
+    {
+     "name": "The walk beside yourself (last week's steps ahead of you)",
+     "why": "Mainly for runners, and another researcher holds the same idea as 'the ghost'."
+    },
+    {
+     "name": "Hidden phone theatre",
+     "why": "Christmas-bell apps prove it sells, but only to homes with small children a few evenings a year."
+    },
+    {
+     "name": "Conduct your own records with the watch hand",
+     "why": "Too close to 'music made by your own movement', already judged: four apps with 0 to 5 ratings."
+    },
+    {
+     "name": "One record tonight",
+     "why": "Ripple Player already sells the restraint; choosing for you is one more button."
+    },
+    {
+     "name": "The old machine you had, with your own data",
+     "why": "Tiny Computers already gives the pleasure (256 US ratings), and copying real phone systems meets their owners' rights."
+    },
+    {
+     "name": "The table is the button (knock to skip or snooze)",
+     "why": "Slap2Actions, seen in a Product Hunt search result, already turns slaps on a laptop into shortcuts; not opened."
+    }
+   ],
+   "could_not_open": [
+    "https://dl.gi.de/items/e6fd5271-e683-480f-ba8e-1b41e2fe428a/full (EnvironZen, footstep sounds)",
+    "https://web.stanford.edu/class/cs147/projects/DesignforOfflineExperiences/Along/materials/a11-5633b379cc5e/ALONG_Final_Design_Report.pdf",
+    "https://vhil.stanford.edu/publications/augmented-reality/walking-your-virtual-dog-analysis-awareness-and-proxemics-simulated",
+    "https://ocw.mit.edu/courses/cms-s63-playful-augmented-reality-audio-design-exploration-fall-2019/01db9ad03b12a13b00f3e5f5076e3ab4_f_0NSQj0Dyk.pdf",
+    "https://apps.umbrel.com/app/skybro",
+    "Apple's store search refused many script queries (most of the window questions, several of the audio and dog ones), so silence there is not a 'not found'"
+   ]
+  },
+  "invent hear-adverts-eye": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/hear-adverts-eye.md",
+   "searches_used": 22,
+   "ideas_written_down": 2,
+   "seed_findings": "Adverts: the old kill (AdHush, 5 stars, sideloaded) still holds for the television form, but the wider form, \"any app's sound\", was only ever a side note. Since iOS 27 (September 2026) an iPhone app can sit in the sound path of most other apps. EffectDeck and Sound Relay Equalizer do this in the App Store for sound effects, and I found nobody using it for adverts. The audit leaned on Mutify's million installs, but one tracker estimates only about 26,000 people active each month. Eye: the old kill is partly unfair, because the living killers cover wildlife, paintings or one subject each, and the one any-subject product died as classroom software. \"Any subject you name\" is still not honest, because no store of checked pictures exists for it, so the idea survives only as a small hand-picked set each evening.",
+   "ideas": [
+    {
+     "name": "The adverts turn to rain (any app's sound, on the phone)",
+     "group": "tried but failed",
+     "device": "Phone with earphones or a speaker (iPhone on iOS 27)",
+     "what_it_is": "You keep using the radio, podcast or music app you already have, and choose this as the place the sound goes. When an advert starts it fades into rain, birdsong or silence, and the show fades back in when the advert ends.",
+     "wanting": "Mutify, which mutes Spotify adverts on Android, has about 1.1 million installs since 2020, 8,500 ratings and about 2,000 new installs a week (reported, AppGoblin). The same page estimates only about 26,000 people active in a month, so many wanted it and few still use it. Adblock Radio had 1,483 stars and 471 points on Hacker News (earlier notes, verified there). In one survey 32% of 1,000 US adults said they stay and mute television adverts. At least twelve podcast players that skip adverts were found in one sweep, most from 2026, with 0 to 47 US ratings.",
+     "ordinary_day": "On the walk to work you play the same station or podcast as always. The insurance advert becomes ten seconds of rain, then the presenter is back, and you never touched the phone. People would find it by searching for a way to mute adverts on an iPhone, or from a friend. They open it again because it stays chosen until the phone restarts, and each advert break shows it working.",
+     "exists_or_tried": "Television form: AdHush (Android, August 2026, 5 stars) is the same product, not shown to work end to end. Radio form: faidr (Auddia, US, since 2021) replaces adverts with music on its own player for US stations: 752 US ratings at 4.65, single figures in Britain, Canada, Germany and Australia; its owner dropped the subscription in 2025. Adblock Radio (France, 2018) is archived. AdSilence and Mutify on Android read notification text, not sound, so by inference they miss adverts inside a radio or podcast stream. In the iPhone's sound path I found nobody doing adverts: two extended web searches in English and five wordings in the US, Japanese and British App Stores, with four store calls failed. The route is only three months old, so 'not found' proves little.",
+     "why_now_or_why_never": "Earlier versions needed their own player, a model for each station, or a microphone in a noisy room. Since iOS 27 an app can receive other apps' sound directly, and two sound-effect apps already do so in the App Store. The sound is clean, and because there is no picture the app can hold it back a few seconds and catch the first word of an advert. Adblock Radio already decided on one-second pieces with four pieces of look-ahead on a 2018 laptop. That a hold-back would work well enough here is inference; nobody was found who has measured it.",
+     "argument_against": "Paying for a subscription removes most of the need. It works only on iPhones with iOS 27, must be picked by hand after each restart, and Spotify with looping videos on and much of YouTube refuse the route. Adverts read by the presenter are hard to tell from the show, and one wrongly silenced sentence loses the user. Apple must grant a special permission, and Apple, Spotify and broadcasters all have reasons to stop it. faidr did the radio form well and stayed small.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://github.com/satomasahiro2005/EffectDeck",
+      "https://github.com/satomasahiro2005/ios27-media-device-passthrough",
+      "https://developer.apple.com/documentation/mediadevice.md",
+      "https://appgoblin.info/apps/live.teekamsuthar.mutify",
+      "https://apps.apple.com/us/app/faidr/id1567629951",
+      "https://github.com/adblockradio/adblockradio"
+     ]
+    },
+    {
+     "name": "By the end you just see it (an evening's eye, one pair a day)",
+     "group": "tried but failed",
+     "device": "Phone or any browser",
+     "what_it_is": "Each evening brings two things people mix up, such as Monet and Sisley, hornbeam and beech, or a viola and a violin by ear. You answer about sixty real examples in eight minutes, told only right or wrong, and then see your first ten answers beside your last ten.",
+     "wanting": "eBird's bird quiz drew over 40,000 people and 17.9 million answers by October 2024, and over 10% of players gave more than 1,000 answers (verified in the earlier notes). Dialed, tiny games that test your sense of colour, sound, time and shape, reached 26 million completed plays by June 2026 with no paid marketing (reported; plays, not people, and no return figures). That shows people like being tested; it does not show they stay to be trained.",
+     "ordinary_day": "After dinner you open today's pair and guess at random. Eight minutes later you are nearly always right and cannot say how. People would meet it through a friend's before-and-after score, as with Dialed. They return because tomorrow's pair is from another corner of the world, and because they now notice hornbeams on the way to work.",
+     "exists_or_tried": "The method for any subject was built about 2013 as Visual Learning, classroom software from Metis LLC in which the maker supplied every picture; it is gone. Living versions are narrow. Second Nature (wildlife, November 2026, 1 star) has a daily set of ten lookalike photographs; I opened it today, but the start button did not respond to my script, so I answered no question. Who's it by? covers painters, with 3 ratings in Italy. PlayWith.Art has five daily art games, none of which teaches telling painters apart. ChatGPT's quizzes look text-only in a reporter's test, and Gemini Notebook puts pictures on flashcards only from files you upload; I tried neither assistant by hand. Web searches in English, German and Japanese, a sweep of the US, Japanese and German App Stores (four calls failed), and GitHub found nothing that takes a new subject each day.",
+     "why_now_or_why_never": "The old version needed someone to supply hundreds of checked pictures per subject, stayed in classrooms, and the method was patented; why it died is my inference, not a stated reason. Now the two main patents are shown as expired and large labelled picture collections are open. One pair a day needs about 365 small hand-checked sets, not a store of everything. 'Any subject you name' is still not possible honestly.",
+     "argument_against": "The phone names the tree in a second, so few people need the skill. Almost every one-subject version from 2026 has between 0 and about 50 ratings, and Second Nature already offers the daily lookalikes for wildlife with almost no users. The studies that show large gains mostly used 30 to 90 minutes, so eight minutes per pair is untested. It may be a charming thing people play for a week.",
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 8,
+     "glasses_only": false,
+     "sources": [
+      "https://dmarquand1.github.io/second-nature/",
+      "https://github.com/dmarquand1/second-nature",
+      "https://completeaitraining.com/news/father-and-son-build-ai-game-suite-dialed-with-26-million/",
+      "https://doi.org/10.1187/cbe.13-11-0224",
+      "https://arxiv.org/abs/2511.08512",
+      "https://playwith.art/"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The television goes quiet for adverts (phone on the sofa)",
+     "why": "AdHush is the same product. Listening across a room is the weakest signal, and nothing new changes the old verdict."
+    },
+    {
+     "name": "An evening's eye for any subject you name",
+     "why": "No store of checked pictures exists outside wildlife and museums. Commons labels were numerous but mixed, for example misty mornings listed under a cloud type."
+    },
+    {
+     "name": "A podcast player that skips adverts",
+     "why": "At least twelve exist, most from 2026, with 0 to 47 US ratings each."
+    },
+    {
+     "name": "A radio player with adverts replaced by music",
+     "why": "faidr has done it since 2021 for US stations and stayed small."
+    },
+    {
+     "name": "Mute the adverts in phone games",
+     "why": "People ask for it on Apple's forums, but App Volume already offers a 'Silent Game Ads' mode by app, with 6 ratings, and adverts inside the game share the game's sound."
+    }
+   ],
+   "could_not_open": [
+    "Spotify third-quarter 2026 report (page allowance used up)",
+    "Adblock Radio's design article, at gwern.net and Gigazine (page allowance used up)",
+    "Fast Company on Dialed (not opened)",
+    "GeoGuessr player numbers on Wikipedia (no usable answer)",
+    "More Wikimedia Commons counts (site refused after a few requests; one slower retry also refused)",
+    "Several Apple App Store searches (refused for asking too often)"
+   ]
+  }
+ }
+}
