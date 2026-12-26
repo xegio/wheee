@@ -1,315 +1,324 @@
-# Round two: the candidates
+# Round two: the candidates (second report, after the exhaustive search)
 
-Written on the night of 25 December 2026 (MST). This is the report the round two brief asks for, before any review. Nothing has been designed or built. The brief is in `round-two/00-brief.md`.
+Written by Claude on 26 December 2026, 09:45 MST (16:45 UTC). This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
 
-Words used for evidence: **verified** means the source was opened and the fact is in it. **Reported** means it comes from a summary, an abstract or a third party. **Inference** means it is reasoning, mine or a researcher's.
+Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. Nothing here has been tried on real people.
 
 ## One-page summary
 
-**I did not find ten. I found two, and neither is strong.** The brief says not to pad, and to say so if fewer than five honestly pass.
+**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you four and three.** One of the seven is clearly the strongest. Six independent judges, three before the tests and three after, all put it first.
 
-- **Never done: two candidates**, each only in a narrow form. A third idea survived its first test and mostly fell at its second. I show it and do not count it.
-- **Tried but failed: none.** About 450 dead or unused products were gone through. Not one passes the brief's own test: "say what is different now. If nothing is different, it does not make the list."
+**My pick: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Four researchers in turn tried to prove that it exists, and none found it. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
 
-**Never done, ranked.** The numbers are my confidence, from 1 to 10.
+**Never done (ranked)**
 
-| | Candidate | In one line | New | Would be used | Can be built |
-|---|---|---|---|---|---|
-| 1 | **Since when?** | You notice something on your face and ask your phone how long it has been there. It shows that one spot across your own old photos, with dates, and says honestly where it cannot tell. | 5 | 3 | 5 |
-| 2 | **What You Told Sam** | When you are stuck, it finds what you once wrote to a friend in the same trouble, word for word, and what the friend wrote back later. | 5 | 3 | 5 |
-| 3 | Walk me back (not counted) | A calm voice leads you back into a half-forgotten moment, the way a trained police interviewer leads a witness. | 3 | 3 | 7 |
+| # | Name | What it is | New | Use | Build |
+|---|------|------------|-----|-----|-------|
+| 1 | Talk that melts | The show you fall asleep to keeps its voices and slowly loses its words. | 7 | 4 | 7 |
+| 2 | Since when? | You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates. | 5 | 3 | 5 |
+| 3 | The room that dings | A phone on the shelf watches you tidy. Each thing you put away flashes clean with a note, and the hour ends as a ten-second film. | 6 | 3 | 5 |
+| 4 | The walk you know by heart | In bed, a slow quiet voice walks you along a real route you know by heart, corner by corner, with longer and longer silences. | 7 | 3 | 7 |
 
-**Tried but failed: the eight nearest misses, closest first.**
+No fifth passes. The nearest is "the dog that is only a sound".
 
-| | Idea | Why it is not on the list |
-|---|---|---|
-| 1 | Walk towards your own music | The one new thing, an iPhone ability from September 2026, was used within two months by a free app that has 1 rating. |
-| 2 | The television goes quiet for adverts | The phone version exists since August 2026, with about 25 small copies, all unused. |
-| 3 | Ask once for a lost thing | The new part is free in Google's assistant since November 2026. A rare bad day, not exciting. |
-| 4 | Reviews you can believe | What killed Fakespot and ReviewMeta has not changed. |
-| 5 | What did they just say? | Most people can simply ask again. |
-| 6 | Is my price different? | The check still nearly always finds no difference. |
-| 7 | Is there a hidden camera in this room? | A proven let-down, but nothing new on a phone removes the cause. |
-| 8 | Choose what you dream about tonight | The effect is too weak, and three 2026 apps have no ratings. |
+**Tried but failed (ranked)**
 
-**The one I would pick: Since when?**, for the face only. It is the only one that gives a person something they do not have and cannot get by thinking harder: a dated answer to "how long has it been like that?". Two small studies that I read in full show that ordinary old photos hold that answer for faces and eyes. But I am only 3 out of 10 that people would use it. The question comes up a few times in a life, and Apple or Google could add it to the photo library. I would not start building any of the three on this evidence.
+| # | Name | What it is | Who tried | Different now | Use | Build |
+|---|------|------------|-----------|---------------|-----|-------|
+| 1 | Get back the pictures you are not in | The family's photographer is hardly in any picture. It finds the days you were surely there and writes one ordinary message to the people who were with you. | Facebook Moments, 2015 to 2019. PicSee, 2025 to 2026. | 6 | 4 | 6 |
+| 2 | A radio station of real voices, made for one listener | You press play and it talks, cut from real podcasts and broadcasts. You choose nothing. | Nine attempts since 2013, among them NPR One and Spotify's Daily Drive. | 4 | 4 | 5 |
+| 3 | The adverts turn to rain | On live radio, in the app you already use on an iPhone, the advert break fades to rain and the show comes back. | Adblock Radio, 2015 to 2019. faidr, 2021 to now. | 5 | 4 | 4 |
 
-**What round two found instead.** A hard search of 50 to 95 sources would find nothing. Then a fresh researcher, told to prove that the idea exists, found it within the hour, as a small project from the last five months with no users. My reading, which is an inference: in 2026 one person can build a small app in a few days, so almost every simple idea for one person alone has been built by somebody, and almost none has found users. "Has nobody built this?" is no longer the hard question. "Would anybody use it?" is.
+No fourth or fifth passes. The nearest are "your own page" and "Called It".
 
-**How hard I looked.** 48 research reports, about 3,350 sources, up to twelve languages, app stores in up to 23 countries, GitHub, add-on stores, patents and papers. No app was actually run.
+**What you should know before choosing**
 
-**About you.** I chose from the research alone and opened none of your saved memory, past chats or other projects. A few things were visible without my looking, and one of the three ideas touches one of them. Part 8 says so in general terms, because this repository is public. The detail is in the thread.
+- **"Use" is low everywhere, 3 or 4 out of 10.** For none of the seven did anyone find people asking for it. That is the common weakness of the whole list.
+- **Only one idea passes cleanly.** The strictest of the three final judges passes two "never done" ideas (Talk that melts, Since when?) and one "tried but failed" (the pictures you are not in). The other two pass four, and three or four. I side with them, with the reservations written under each idea.
+- **Camera glasses:** only three of the 88 new ideas need them, and none came near the top.
+- **The first step, if you choose Talk that melts,** is a listening test before any building: twenty people who already fall asleep to talk, the melt against a plain fade on alternating nights, then a free choice. All three final judges named this test.
+
+**How the search was done.** A census of 35,886 dead products and wishes, 88 newly invented ideas, and about 150 researchers and judges in all: 66 of them tried to prove that the best ideas already exist, or read their history and their studies. None knew anything about you. The details are in Part 5 and in the files listed at the end.
 
 ---
 
 ## Part 1. Never done
 
-For each idea: a hard search by the problem and by the solution, in several languages, including dead products, patents, research prototypes, open source, features inside large products and apps from the last six months. Then a fresh researcher, who had not seen the first search, was told to prove that the thing exists.
+### 1. Talk that melts
 
-### 1. Since when? (your face, from the photos you already have)
+**1. What it is.** You put on the show you always fall asleep to. After a while the same people go on talking in the same voices, but their words slowly come apart until there is nothing left to follow, and one press brings the words back from where they began to go.
 
-**1. What it is.** You notice something about your own face, such as a mark by the ear, an eyelid that sits lower or a thinner hairline, and you ask your phone "since when?". It goes through the photographs already on the phone, finds the clear ones of you, lines the face up the same way each time, and shows that one feature as a strip of dated pictures, each marked "there", "in view but not there" or "cannot tell". It never says whether anything is fine.
+**2. Who needs it, and the evidence.** People who fall asleep to talk.
 
-**2. Who needs it, and the evidence.** Anyone who is asked "how long has it been like that?" and cannot say. It answers needs N069 (find out about a silent condition before it harms you) and N075 (understand and answer the clinician) from the long list.
+- The habit is large. Half of 2,005 American adults said they watch television when they cannot fall asleep (American Academy of Sleep Medicine survey, March 2023; read by the researcher). In Belgium 31% of 844 adults use television as a sleep aid, and in Hungary 52% of 455 watch it when they have trouble falling asleep (both from abstracts). One uneventful sleep podcast, Nothing Much Happens, has about 200 million downloads (reported).
+- The best study of the habit is a Swedish survey of 1,136 adults who already listen to audiobooks at bedtime (according to PubMed, Berglund and others 2026, [DOI](https://doi.org/10.2196/95064); read in full by the researcher and by me). 53% listen every night. 89% say it helps them fall asleep, 83% find it harder to fall asleep without, and 70% usually replay the same book. **Its limit, in the authors' own words: these figures come from a self-selected sample and are not figures for the public.** People were recruited mainly through a Facebook group for audiobook lovers and through book media, and 90% were women.
+- The same study shows who the melt would suit. The main reason for listening was to quiet worry or racing thoughts (47%), then to fall asleep (31%), then as a lullaby or comforting background (17%). The last group is the one that plainly fits: it is 22% of listeners without trouble falling asleep and 7% of those with serious trouble. For the first group the words may be the part that works.
+- No survey was found that gives the share of all adults who fall asleep to podcasts, audiobooks or radio.
+- **For the melt itself there is no evidence of wanting.** No request, no home-made version and no payment was found in any language.
+- The studies offered as the reason do not show that it works. The researcher read them in full (I did not). A 2012 thesis with Philips Research played speech as heard through a wall to 14 nappers: they took 13.2 minutes to fall asleep against 9.8 in silence, a difference that was not significant, and speech that was understood less was rated less disturbing. Two brain studies (Legendre 2019, Koroma 2020) show that a sleeping brain follows real speech a little more than nonsense, in light sleep only. A fourth (Ameen 2022, 17 people) found that unfamiliar voices cause more brief arousals than a familiar one, which speaks for keeping the same voices. None measured falling asleep to melted speech, and no study compares a fade, a muffle and meaningless speech.
 
-- Old photographs do hold the answer for faces and eyes. In one study, parents' ordinary photos dated the start of a child's cataract in 9 of 11 children, and in 5 of those 9 the sign showed 0.5 to 22 months before it was diagnosed. Only 43 of the 93 photos (46%) could be used (according to PubMed, Sawhney, Hutchinson and Lambert 2009, [DOI](https://doi.org/10.1016/j.jaapos.2009.08.007); verified, read in full by me). It measured what was in the pictures, not what happened to the children afterwards.
-- One published case shows the question being answered by hand. A woman of 56 and her husband could not say whether her face had changed, and her driving licence photo was not clear enough. Eight of her Facebook profile pictures showed that a drooping eyelid was new, and that pointed the doctors to a torn artery in the neck (according to PubMed, Mittal, Sloan and Rabinstein 2012, [DOI](https://doi.org/10.1136/bcr-2012-006426); verified, one patient, read in full by me). The paper notes that neurologists have long used a driving licence or old photographs for this.
-- Across 52,982 childhood photos, a white pupil showed before diagnosis in 16 of 20 sick children, on average 484 days earlier. At age two or under, the same method also flagged 80% of healthy children (Munson and others 2019; main text read by the researcher, not by me).
-- Uneven pupils are found in about 20% to 24% of people, and old photos help show that they are long-standing and harmless (American Family Physician 2019; the researcher read the passage).
-- People are poor at judging change from memory: in a test with altered pictures, 93 people were poor at noticing a change in a skin spot after 29 to 60 days (Hanrahan 1997; reported, abstract only).
-- **How wide the need is.** Everyone has a face and almost everyone now has years of photos. But the question comes rarely. The researcher found no count of how often people ask it, and judged it "a need of a few people a few times in a life". That is an inference, and I share it.
+**3. An ordinary day.** In bed you start tonight's episode as always and put the phone down. For the first quarter of an hour nothing is different, except that a loud advert does not jump out at you. Around the time you usually drift, the words begin to slip. The two hosts are still there, same voices, same rhythm, but you can no longer follow them, and you stop trying. If you are still awake and want the story, one press brings the words back. In the morning the app shows where the words left, so you can pick the episode up. (A made-up example, not an observed use.)
 
-**3. An ordinary day.** On an ordinary day you would not open it. On the day it matters: you wash your face and see a brown mark by your ear. You ask "since when?". A minute later you see March 2024, in view and not there; August 2025, your sister's wedding, there and faint; last month, darker. You show the strip to the doctor, who asks exactly that question. (This is a made-up example, not an observed use.)
+**4. What exists or was tried, and where we looked.** Four researchers in turn tried to prove that it exists. None found it.
 
-**4. What exists or was tried, and where I looked.** The hard search found no app, gallery feature, patent or research prototype that traces one feature back through a person's own photos.
+- *The nearest things.*
+  - Earphones that replace the talk with noise once you sleep: Kokoon (2021, 142 ratings in the United States) and Ozlo Sleepbuds (2024, 3,091). They need their own earphones, and the voices go.
+  - Since iOS 26, AirPods can pause playback when you fall asleep. A pause, not a change of sound.
+  - Small sleep players that fade the volume or lay rain over a podcast: Sleepcast! (5 US ratings), Mixle (2), Podream (0, October 2026, evens the loudness of voices), Lull Player (9.99 dollars), Fade Sleep Timer on Android (100+ installs).
+  - Muffling, as if from the next room: a Chrome add-on called Next Room and an open-source one called sleepytube (21 November 2026, one star). The settings are fixed and the words stay words.
+  - Ready-made meaningless talk: a podcast called Bore Me To Sleep: Unintelligible Lecture (86 episodes), Sleepy Time Mumbles (65), an app called Nonsense Podcast (November 2026). The maker's programme, not yours.
+  - Older: Babble (2005), an office device that made babble from a person's own voice for privacy (reported), and an IBM patent that pauses or rewinds by sleep state.
+- *What is missing everywhere:* taking your own programme, keeping the same voices, dissolving the words by degrees, and one press to return.
+- *Where the researchers looked, in their own words:*
+  - *First researcher (large products):* Apple's store in the US, UK, Germany, Japan, Korea and Brazil (counts by app number in all six; word searches partly refused); Google Play through web search only; Spotify's newsroom, press on iOS 26 and 27, Samsung, Google and Amazon by web search; patents by web search with one read; PubMed; GitHub, Hacker News, Product Hunt and Hugging Face by one web search. Languages: English, German, Japanese, Korean, Portuguese.
+  - *Second researcher (small and far):* 37 web searches in English, German, Chinese, Japanese, Korean and Spanish; Apple store searches by wording in the US, Germany, Japan, Korea, China and Spain (5 of 17 refused), with rating counts from up to five countries; about 20 GitHub repository wordings; 6 Hacker News wordings; 4 patent wordings in English, Chinese and Japanese; PubMed. Chrome and Firefox add-ons and Product Hunt came up only through web search, and Google Play was not searched directly. The shared page budget ran out early, so only seven web pages were opened successfully before or between refusals. Moderately sure, not certain.
+  - *Third researcher (the unopened leads):* Google Play directly: 16 searches in English, Japanese, Korean, Chinese (Taiwan), German and Spanish, about 35 listings read by script. GitHub: about 25 repository searches in English, Japanese, Chinese and Korean, plus readmes. Apple: counts by number for US, UK and Japan; only 2 of 12 word searches answered. Web: 27 searches in English, Japanese, Chinese and Korean, covering apps, extensions, patents, research, forums and video sites. PubMed: 3 searches. Page tool: 4 pages opened, then its shared budget ran out. Not reached: Chinese Android stores, Chrome Web Store pages, forums.
+- *Not opened, and still a risk:* the site dozr.co.uk ("Fall asleep to your podcast"; its store listing describes a volume timer), the site of Nonsense Podcast, the store pages of three Chrome add-ons, two patents seen by title only, Chinese Android stores and most forums. The shared tool for opening pages ran dry in every round.
+- *How sure I am that it is new:* 7 out of 10. The parts arrived in the last months of 2026, so a copy could appear any week.
 
-- *Nearest things found by the hard search.* Three small apps line up one person's face across the library and make a film of it (Life Reel, September 2026, 0 ratings; Lapse: Face Timelapse, August 2026, 3 ratings; Facelapse, open source for Mac). The CRADLE White Eye Detector (2014) scans a parent's photos for one sign in a child's eye; its authors count about 100,000 devices. Siri in iOS 27 answers "find the first time I captured a picture of" a kind of thing, and gave the wrong date in a June 2026 test. Google's Ask Photos answers questions about a library; no page describes following one spot.
-- *Where the hard search looked.* Apple's App Store in 11 countries (113 phrases, 2,191 app descriptions read by script), Google Play, about 76 web searches in ten languages, Hacker News, patents, arXiv, OpenAlex and PubMed, and the help pages of Apple, Google, Samsung, Honor, Huawei and Ente. 95 sources in all.
-- *The fresh test.* A second researcher read 54 more sources. Verdict: **it stands only in a narrower form.** Much of the flow already exists. Apple's Photos app will show only your face, cut out of every photo of you, and can sort the pictures by date (People & Pets, the person, View Options, Faces). An open-source tool with 846 stars on GitHub lines faces up by the eyes and drops the poor ones. Face Chronicle (Korea, October 2026, 10+ downloads) and FaceFlip (11 US ratings) make a film of one face. Two IBM patents, granted in 2020 and since lapsed (US10755414 and US10755415), describe choosing a feature, cropping to it and putting the crops in date order, and warning the person of slow change. What was not found anywhere: one feature that you point at, shown alone and dated, with an honest "in view but not there" and "cannot tell".
-- *Not checked.* Nobody could try Siri, Ask Photos or Gemini by hand on a small mark. GitHub issue pages, Reddit and Product Hunt would not open.
-- *How sure I am that it is new:* 5 out of 10. The parts exist. The question-shaped use, with its honest "cannot tell", is what I could not find.
+**Why nobody has done it.** A missing idea, by my judgment and the researchers'. Nothing in it needed new technology: muffled speech was made with ordinary tools in 2012. Makers of sleep products chose silence, noise or a fade. There may also be a good reason not to, which nobody has tested: half-understood speech may make a listener strain to follow.
 
-**Why nobody has done it.** Mostly for a good reason, and partly a missed idea. Outside the face, a mark is too small in ordinary photos: by the researcher's own sums on 56,478 public photos, a 5 mm mark is wide enough to see in about 8% of face photos and in 0% to 2% of photos of other body parts. Anyone who tries it by hand on a mole finds nothing usable, so the idea looks dead. Phones could not index a whole library until about 2022. Health companies prefer a fresh record, which brings people back and is safer in law. (The last two points are the researcher's inference.)
+**5. Why it could work now.** Two things changed in 2026, and neither is the heart of it. Since iOS 27 an iPhone app can be chosen as the place where another app's sound goes, and can change that sound on the way. Five sound-effect apps in the American store already work like this (6 to 39 ratings each; verified by the researcher from the store). So "in the app you already use" is possible in practice. Apple wrote that route for makers of speakers and could refuse this use. Without it the idea lives inside its own player, which covers open podcast feeds and your own files but not television, YouTube or books locked to one shop. And speech tools on the phone can now find where words and syllables begin, which should let the melt keep the voice (inference, untested).
 
-**5. Why it could work now.** A phone can index about 2,000 photos a minute, line up faces, and take a question in plain words. Most people now hold many years of photos of their own face, which is the one part of the body that is photographed often and large.
+**6. The best argument against it.** Nobody asked for it. Nearly half of bedtime listeners use the story to hold worry away, and when the words go the worry has room again. A volume fade is free and everywhere. The melt may keep people awake, and the best part happens when the listener is already asleep. Every small sleep player found has a handful of ratings, so the question you asked about "Since when?" applies here too: who goes looking for it? It would have to spread by a thirty-second clip that people play to each other.
 
-**6. The best argument against it.** It will often answer "I cannot tell", and a first try that fails is the last try. The need is rare, so people may like it and never open it. A wrong "it was already there" about a mark could delay a visit to a doctor; that risk cannot be designed away completely, only reduced by never giving a verdict. In Europe, software that gives information towards a diagnosis is regulated as a medical device. Apple and Google hold the library, the full-size pictures and the assistant, and could add this as one more question. Apple's own face view is already halfway there.
+**7. My confidence.** New 7. People would use it 4. Can be built 7. The three final judges gave 7 for new, 4 to 5 for use and 6 to 7 for build.
 
-**7. My confidence, from 1 to 10.** That it is new: 5. That people would use it: 3. That it can be built: 5 for the face (the researcher gave 4 for the whole idea and about 6 for the face alone).
+### 2. Since when?
 
-### 2. What You Told Sam (your own advice, from your own messages)
+This is the leading idea of the first report. Nothing in the new search changed the facts about it. Its full section, with the studies I read in full, is in `03-candidates_round-two_first-report.md`. In short:
 
-**1. What it is.** When you are stuck on something, such as a sister who has gone quiet or a job you cannot decide about, you say so in a sentence. It looks through your own old chat with a friend, finds the time you helped that friend through the same kind of trouble, and shows you your own message, word for word, with the date and what your friend wrote back later. It never writes new advice.
+**1. What it is.** You notice something on your face, such as a mark by the ear or an eyelid that sits lower, and ask your phone "since when?". It shows that one spot across your own old photos, with dates, each marked "there", "in view but not there" or "cannot tell".
 
-**2. Who needs it, and the evidence.** Anyone who gives good advice to friends and cannot take it. The evidence for the need is real but thin, and the evidence that this remedy helps does not exist.
+**2. Who needs it, and the evidence.** Anyone who is asked "how long has it been like that?" and cannot say. In one study, parents' ordinary photos dated the start of a child's cataract in 9 of 11 children (Sawhney and others 2009, [DOI](https://doi.org/10.1016/j.jaapos.2009.08.007); read in full by me). In one published case, eight profile pictures showed that a woman's drooping eyelid was new, which pointed her doctors to a torn artery (Mittal and others 2012, [DOI](https://doi.org/10.1136/bcr-2012-006426); read in full by me). The need is real and rare: a few times in a life.
 
-- People say, by more than 2 to 1, that they give more advice than they receive (60 Minutes and Vanity Fair poll, United States, 2016; verified by the researcher; what people said).
-- People reason better about a friend's trouble than about their own. The study behind this claim ran three experiments with 693 people (Grossmann and Kross 2014; verified, main text read in full by me). The cases were imagined, not real: your partner, or your best friend's partner, has been unfaithful. The measure was answers on a scale of 1 to 7, not anything people did. The gap shrank as the samples grew and became more ordinary. And it closed, or nearly closed, when people simply thought of themselves by name, with no tool at all. A 2023 review of 20 samples puts the gap at about 0.21 of a standard deviation in working adults and 0.43 in students (Lin, Zheng and Wang; read in full by the researcher, not by me).
-- **No study tests the actual claim**, that rereading advice you really gave helps you. The nearest experiment gave 180 people a chatbot that copied how they had just supported an invented friend (Shirvani and others 2025; verified, main text read in full by me). With everyone counted, there was no significant difference from a plain counsellor chatbot. A gain appeared only among the 53% who found the copy believable, and that group was picked out afterwards. The study measured what people said on engagement scales. Nobody's own words were handed back, the friend was invented, and nothing measured whether anyone felt or did better.
-- The second fresh test found two studies in which people recalled help they had given. In one, 168 students did so eight times in four days, with no overall effect, and those who seldom seek help scored lower than their comparison group (Hermanto and Zuroff). In the other, small gains showed minutes later in groups of 58 and 32 students (Breines and Chen). Both are reported by the tester; I have not read them.
-- **Old chats hold little real help.** By the researcher's own count in a public collection of 55,835 texts, honest written help is about 1 to 3 messages in a thousand, and many of those are one kind line (inference from one reader's sorting of an old collection, mostly from Singapore). In one man's archive of 1.2 million messages over about 20 years, supportive or mentoring days were about 2 in every 100 (reported by the second tester).
-- The researcher found nobody asking for this tool, and nobody who wrote about going back to old messages for their own advice.
+**3. An ordinary day.** You would not open it on an ordinary day. On the day it matters you see a brown mark, ask, and a minute later hold a strip of dated pictures to show the doctor.
 
-**3. An ordinary day.** On most days you do not open it, because real troubles come a few times a month. On a bad evening your sister has not answered for a week, and you say so. It shows one card from March 2024: what you wrote to Sam about his sister, and what Sam wrote nine days later: "she called." You read it twice and close it. On many bad days it says: nothing here. (This is an invented example, not an observed use.)
+**4. What exists, and where we looked.** Two researchers and 149 sources: stores in 11 countries, patents, research and the large photo services. Apple's Photos can show your face cut out of every picture, by date. Small apps make a film of one face. Two lapsed IBM patents describe cropping to a feature in date order. Not found: one feature that you point at, shown alone and dated, with an honest "cannot tell". **Why nobody did it:** mostly a good reason. Outside the face a mark is too small in ordinary photos, so anyone who tried it on a mole found nothing.
 
-**4. What exists or was tried, and where I looked.** Nothing found does the whole thing. Each part exists.
+**5. Why now.** A phone can index a whole library and line faces up, and people now hold many years of pictures of their own face.
 
-- *Your own old words, handed back.* Take Your Own Advice (open source, 2022, 0 stars) returns advice you typed into it. Echo: Ask Your Past Self (China, August 2026; US, October 2026; 0 US ratings) and Offscript (September 2026, 1 US rating) are diaries that show you a line you wrote before when a trouble returns. Dear Alex (open source, autumn 2026, 0 stars) has you coach an invented friend and sends your sentences back as a letter.
-- *Your real chats, read by a machine.* Pratibmb (open source, April 2026, 3 stars) and Past Me (Turkey, 24 December 2026, 0 ratings) let you talk to a machine-written "past you" built from exported chats. WhatsApp Ask (open source, September 2026, 0 stars), Chat Inspector (1,000+ installs), Staty (6 ratings in Germany) and Lembic (Mac) answer any question from one exported chat and show the original messages.
-- *Large companies.* ChatGPT can search iMessages on a Mac since 20 August 2026. Gemini reads Google Messages in a US test since mid December 2026. LINE showed a prototype on 28 August 2026 that looks through a chat for "how you supported each other" and makes a keepsake film. None offers you your own advice.
-- *Where the hard search looked.* About 85 web searches in twelve languages, Apple's App Store in 13 countries (971 app descriptions), GitHub (about 34 searches), Hacker News, Product Hunt, Google Play, the Chrome and Firefox stores, Google Patents, PubMed, arXiv and OpenAlex. 87 sources.
-- *Two fresh tests.* The first was cut short by a search limit (25 sources). The second read 72 sources. Both verdicts: **it stands only in a narrower form.** In the second tester's words, only the join of three parts looks new: the words come from help you really gave a real friend, the app picks out those moments and matches them to today's trouble, and it shows what the friend wrote back later.
-- *Not checked.* Nobody tried asking ChatGPT, Gemini or Siri for this on real messages. The second tester thinks "one typed question would probably get most of the way". Reddit and X were blocked, and that is where stories of doing this by hand would be. Many patent searches failed.
-- *How sure I am that it is new:* 5 out of 10.
+**6. The best argument against it.** It is needed rarely and will often answer "I cannot tell". Apple and Google hold the library and could add it as one more question. You told me after the first report that you see it as a feature for a large photo service more than as an app. I think that is right, and the judges, who did not know your view, ranked it second all the same.
 
-**Why nobody has done it.** A missing idea, and technology that was not ready until 2026 (the researcher's inference). Messages were locked away. The companies that hold them think of errands: door codes, flights, dinners. People who build for feelings build a machine that talks, and a tool that only hands back one old line looks too small to sell.
+**7. My confidence.** New 5. Use 3. Build 5, for the face only. The final judges gave 6, 4 and 5.
 
-**5. Why it could work now.** Old chats became readable by a machine in 2026: on a Mac in August, through WhatsApp links for assistants in October, on some US Android phones in December. The first tester reports that an iPhone shortcut can now hand one conversation to an app; the hard search still found no direct way for an iPhone app to read iMessages. Small models that run on the person's own device can do the matching. The same change lets the large assistants do this as soon as they care to.
+### 3. The room that dings
 
-**6. The best argument against it.** You already know what you would say. The free old way is to ask yourself "what would I tell a friend?", or to think of yourself by name, which closed most of the gap in the 2014 study. It needs no app and it answers today's trouble, not one from two years ago. The nearest experiments found no gain. The app would often find nothing, or one line such as "don't worry so much, it will be fine". The chat has to be exported before the bad day. The friend's private trouble is in the same chat, and the friend never agreed. And the new part is small: Offscript would need only a chat import to come very close.
+**1. What it is.** You prop your phone on a shelf facing the messy room and press start. Each time you put one thing away, that spot on the screen flashes clean with a small note and the count climbs, and at the end you get the whole hour as a ten-second film.
 
-**7. My confidence, from 1 to 10.** That it is new: 5. That people would use it: 3. That it can be built: 5.
+**2. Who needs it, and the evidence.** Everyone tidies, and the mess returns daily. The evidence that people want this is thin.
 
-### 3. Walk me back (shown, not counted)
+- Tidying is one of the better-liked chores: 40% of Britons like it and about a quarter dislike it, and 47% of 2,230 Americans like or love it (YouGov, October 2025; verified by the researcher). The chores people hate are bathrooms, dusting and ironing, which a camera on a shelf sees badly.
+- People do buy cleaning as play and as company: PowerWash Simulator has 21,558 US ratings on the iPhone, chore planners have 11,000 to 24,000 each, and one writer who filmed a time-lapse of cleaning her bedroom wrote that "the real power came from the process of recording".
+- Studies, read in full by the researcher (not by me), are about other tasks and are mixed. A picture that turns clean as children brush their teeth did no better than ordinary teaching (42 children). A brushing game doubled brushing time for two weeks and left no gain a year later (34 children, no comparison group). Older people held out longer when their movement made the music (249 against 183 seconds, 16 people, one session). No study of instant feedback on housework was found.
+- Nobody was found asking for it.
 
-I show this one because it stood after its first test. After the second, I no longer call it "never done".
+**3. An ordinary day.** After dinner you prop the phone on the shelf and tap the dozen things that are out of place. You start. You carry the plates out, and when you step aside there is a note and the table lights up. Twenty minutes later it says 100 per cent and plays the room coming clean in ten seconds, which you send to your sister. (A made-up example.)
 
-**1. What it is.** You have half forgotten something: where you put the passport, what the doctor said, who that man was. A calm voice in your ear leads you back into that moment the way a trained police interviewer leads a witness. It asks only open questions and never guesses for you, and more of it comes back.
+**4. What exists or was tried, and where we looked.** Three researchers. None found the whole thing.
 
-**2. Who needs it, and the evidence.**
+- *Nearest:* a laboratory prototype at Tokyo Metropolitan University (February 2024) that marked where three toys belonged and played a note when each was put away, tested once on 11 adults, with no follow-up found. A toy box that plays a film (Ochanomizu University, 2020). A Panasonic patent on praise for tidying toys, with no product. A 2016 app that compares the live view with a photo of the tidy room (2 ratings in Japan after ten years). Photo-and-tidy apps (the largest has 737 US ratings). Vacuuming games for headsets and a Dyson vacuum that shows where you have been.
+- *Where the researchers looked, in their own words:*
+  - *First researcher:* 32 web searches in English, Japanese, Korean, Chinese and Spanish, plus one mixed German and English. Apple's catalogue looked up by number in the US, UK, Germany and Japan, and searched in the US, UK, Japan, Korea, Brazil, Spain and China, with about half refused. GitHub by name and description, 14 searches in five languages. Devpost, Product Hunt, Meta Quest and Vision Pro apps, US patents, Japanese student papers, a university licence offer, and Google and Apple developer pages. Sureness that nothing with real use exists: 9 of 10. That no tiny recent project exists: 6 to 7 of 10, because Google Play could not be searched as a sto…
+  - *Second researcher:* Apple's store by its public search and lookup: US, Spain, Japan, Korea and China partly (11 of 35 searches answered, 285 apps seen); listings checked in US, GB, DE, JP and KR. GitHub search in English, Japanese, Korean, Chinese, German, French and Spanish. 32 web searches in English, Japanese, Korean, Chinese and German covering apps, Google Play pages, headset stores, hackathon sites, research papers and patents. Not covered: Google Play's own search, browser add-on stores, and Chinese, Japanese and Korean video sites directly.
+- *How sure I am that it is new:* 6 out of 10. Google Play and several Asian stores were covered poorly.
 
-- Forgetting is common and small. In 2,018 US adults asked every evening for eight days, something was forgotten on 40.9% of days and where a thing was put on 15.0% of days; 84% had at least one lapse. For a misplaced thing, people rated the irritation at 3.28 and the interference with their day at 2.04 out of 10 (according to PubMed, Mogle and others 2023, [DOI](https://doi.org/10.1186/s12877-023-04363-6); verified, read in full by me; what people said). It does not say how often the memory came back unaided.
-- The method helps ordinary people recall more. 268 people aged 9 to 89 named 9.19 recent contacts with the method and 6.83 without. Leading themselves through a recorded video did as well as a live interviewer, 7.99 against 8.00 (according to PubMed, Goldfarb and others 2024, [DOI](https://doi.org/10.1038/s41598-024-55267-3); verified, read in full by me). Answers were typed. The authors could not check whether the names were right, and the method took about twice as long.
-- A review of 46 papers and 2,887 people found many more correct details (d = 1.20) and somewhat more wrong ones (d = 0.24) (Memon, Meissner and Fraser 2010; read by the researcher in the authors' copy, not by me).
-- Against it: a 2026 study of 28 people found that a chatbot told to follow a police interview guide helped no more than a plain one, 24.20 against 24.23 right answers out of 50 (Zhou and others; reported by the second tester, not read by me). No study tests the method on lost objects.
+**Why nobody has done it.** The technology was not ready, and partly still is not. Phones have been able to cut out the main objects of a picture since 2023, and Apple's developer pages of 2026 describe getting the outline of any object from one tap, computed on the phone (verified by the researcher; that it needs the 2026 system is inference). A phone still does not know what "out of place" means, so the person must mark things first.
 
-**3. An ordinary day.** The spare car key is gone. You say "the spare key". The voice asks you to shut your eyes and go back to the last time you are sure you held it. What could you hear? What was in your other hand? After four minutes you remember putting it down on the freezer when the phone rang. (An invented example.)
+**5. Why it could work now.** The outline-from-a-tap ability, and fixed-camera methods that tell that a thing has gone even when the light changes (shown on 19 surveillance clips, one bag at a time).
 
-**4. What exists or was tried, and where I looked.**
+**6. The best argument against it.** "Changed" is not "put right": moving a pile to the bed would score. The person blocks the camera, so the note comes late. One false note spoils the pleasure. Marking twenty things adds work before starting, and starting is the hard part. A free time-lapse and some music already give much of the feeling.
 
-- *The first search and first test* (app stores in nine countries, GitHub, Hacker News, web searches in four languages, research papers) found the method in use for other purposes: Spot, a chatbot for incidents at work, since 2018; iWitnessed, a phone app for crimes and accidents, 2018, abandoned with 24 ratings; CogTracer, for Covid contacts, 2020. For everyday forgetting it found one app with 0 ratings.
-- *The second test* read 50 sources and looked where the first had not: plain websites, GitHub projects and the directories of custom chatbots. **For a lost thing, which is the first use the idea names, it has been built at least seven times since January 2024.** The closest, Lost Item Helper from Taiwan, is live and free: it asks one question at a time, built from your last answer, and sends you back to "the moment in your memory". None shows real use. The most used had about 200 conversations in almost three years, and some are already dead.
-- *What is left.* One voice that speaks and listens, keeps to the real method, never suggests an answer, and is for moments that are not lost things: what the doctor said, who that man was. The tester calls that remainder thin, and so do I.
-- *Not checked.* Chinese app stores and mini-programs, where asking a chatbot to find lost things is a reported habit. No voice assistant was tried by hand.
+**7. My confidence.** New 6. Use 3. Build 5. The final judges gave 6 to 7, 3 to 4, and 4 to 5.
 
-**Why nobody has done it.** They have, for lost things. For the rest, the method stayed inside the police because it needed a trained person who listens and waits (the researcher's inference).
+### 4. The walk you know by heart
 
-**5. Why it could work now.** A phone can now speak, wait through a silence and choose the next open question from what was just said.
+**1. What it is.** In bed, a slow quiet voice walks you along a real route you know by heart, such as the way to your first school, one corner at a time. The gaps between its words grow until it stops.
 
-**6. The best argument against it.** A free chat assistant with a voice will do most of this if asked, and the whole method fits in one paragraph of instructions. Seven small versions exist and show no use. The need is frequent and small. Four slow minutes with eyes shut is a lot to ask of someone late for work. Under the brief's rule ("if it finds one, move the candidate to the other group or drop it") it cannot move to the other group either, because nothing is clearly different now.
+**2. Who needs it, and the evidence.** People who lie awake. The evidence is for the technique, and partly against the product.
 
-**7. My confidence, from 1 to 10.** That it is new: 3. That people would use it: 3. That it can be built: 7.
+- 14.5% of American adults had trouble falling asleep on most days in 2020 (national health survey; verified by the researcher). That is one in seven, not the vast majority.
+- Picturing a familiar walk is well-known sleep advice, in print since at least 2019 and given by the sleep scientist Matthew Walker in 2022. One video of a "house tour" for sleep has about 1.9 million views. In the one trial behind it, 41 people with insomnia who were told to picture an engaging scene fell asleep sooner than those told nothing (Harvey and Payne 2002; the paper is closed, so the researcher read the abstract and a later review, and neither of us relies on more than that).
+- **The nearest evidence goes against a voice.** In a four-week trial of 495 poor sleepers, bedtime stories told by a voice did no better for falling asleep than an unrelated feature of the same app (Vazzaz and others 2026; main parts read by the researcher). In a laboratory, a slow recorded voice with long breaks did not speed sleep and halved deep sleep in one group of 21 (Cordi and Rasch 2021; read in full by the researcher).
+- Nobody was found asking or paying for a led version of their own walk.
+
+**3. An ordinary day.** Once, by day, you say where the walk starts and ends. The app lays it on the map and you correct two corners and add the bakery and the green gate. At night you press one button. "You close the front door. The step is cold." A long gap. "The corner of Mill Lane." A longer gap. You do not hear the fourth corner. (A made-up example.)
+
+**4. What exists or was tried, and where we looked.** Four researchers. None found it.
+
+- *Nearest:* the walk done unaided. Walk Me To Sleep (one US rating after nine months). ImagineSleep, which plays your own prompts with set gaps. mySleepButton (215 US ratings), which reads random words. Made-to-order sleep stories (0 to 17 US ratings each). The large sleep apps, with 27,000 to 106,000 ratings, offer stories and invented places. PodWalk narrates real routes for daytime walking tours. The large assistants can talk with the screen locked, but their help pages describe no long unprompted speech with growing silences, and a writer who tried one at bedtime in 2025 said it "often stopped too soon".
+- *Where the researchers looked, in their own words:*
+  - *First researcher (large products):* 34 web searches in English, German, Spanish, Portuguese, Japanese, Korean and Chinese, covering apps, voice skills, assistants, patents, forums and press. Apple's store by search in the US, UK and Germany (Japan, Korea and Brazil searches mostly refused) and by id lookup for ratings in the US, UK, Germany, Japan, Korea and Brazil, plus China for one app. GitHub repository search with five phrases, nothing relevant. Google and OpenAI pages opened; Amazon, Samsung, Spotify, Calm and Alexa skills seen only in search results; no specific check of Microsoft or Meta. Weakest spot: Google Play, seen only through web results with no install…
+  - *Second researcher (small and far):* 35 web searches in English, Chinese, Japanese, Korean, German, Spanish and French, by problem and by solution. Apple store lookups by number for about 45 apps, mostly in the US, GB, JP and ES, with CN for the large Chinese sleep app. GitHub repository search (12 queries) and Hacker News search (6 queries) by API, with nothing near. Product Hunt through web search, one patent search, one hackathon search, one voice-skill search, one search limited to Google Play, PubMed and arXiv. Weakest cover: Google Play, Chinese Android stores and mini-programs, voice skills, custom chatbots, and browser add-on stores (one mixed search only).
+  - *Third researcher (the unopened leads):* Listed pages first: seven opened (ChatGPT Voice, Walk Me To Sleep and Driftly on Google Play, AlternativeTo Mental Walk, Spotify support, Tom's Guide, Gemini Live help). Driftly is ordinary soundscapes, breathing and stories, 10+ installs. Apple lookup by id for about 30 apps, mostly in three or more of US, GB, JP, KR, DE, CN and AU. Apple phrase search answered only for US, JP, KR and CN, one or two phrases each. Google Play through web search only. Web searches in English, Chinese, Japanese, Korean, Spanish and German. GitHub repository search with 16 phrases in four languages. One search each for browser add-ons, patents, and dem…
+- *Not checked:* nobody could ask a signed-in assistant to do it. You can (see Part 7).
+- *How sure I am that it is new:* 7 out of 10.
+
+**Why nobody has done it.** A missing idea, and probably also a good reason: the technique is complete without a product.
+
+**5. Why it could work now.** A free open map gave spoken-ready street names for whole routes in seven cities on five continents, with 0 to 8% of the way unnamed (tested by the researcher), though not in rural places. It gives today's names and the shortest way, not the way a child took thirty years ago, so the person must correct it once.
+
+**6. The best argument against it.** The walk seems to work because you do the picturing yourself, and the two studies above suggest that a voice may add nothing or get in the way. A voice can overtake you or take a turn you never took. After a few nights the route is learnt and the app is not needed. Its own evidence researcher concluded that it falls. Two of the three final judges pass it with a serious reservation, and so do I, in last place.
+
+**7. My confidence.** New 7. Use 3. Build 7.
+
+### Nearest to a fifth place, not counted: the dog that is only a sound
+
+Put in your earphones for a walk and a dog comes along, made only of sound: paws at your knee, a run ahead, a sigh when you sit. Two researchers did not find it. The one real audio dog drew 47 US ratings in eight years, and nobody was found wanting a dog by ear. All three final judges call it a near miss: charming for one walk.
 
 ### Ranking of this group
 
-1. **Since when?** It gives new information, it rests on evidence about what old photos really hold, and it needs nothing that the person must prepare.
-2. **What You Told Sam.** The join of parts is new, but the person already knows the advice, the nearest experiments found no gain, and a chat must be exported first.
-3. **Walk me back.** Mostly done already, and unused where done.
-
-Fewer than five. Two more ideas were not found anywhere and are still off the list; Part 4 says why.
+1. Talk that melts. 2. Since when? 3. The room that dings. 4. The walk you know by heart. The first is well ahead. The other three are close together and each has a serious reservation: needed rarely, may not work well, may not help.
 
 ---
 
 ## Part 2. Tried but failed
 
-**Nothing passes.** Seven hunters each took a different way in: the project's own long list, things that changed in the last two years, products people loved that were killed, things used in one country or one profession only, products that died outside the English-speaking world, products many people wanted and were let down by, and procedures proven in research and never offered to ordinary people. Four near misses were then judged against the brief's own words. Last, a second reading went back over about 285 rejections, in case my own test had been stricter than the brief. In all, about 450 products and procedures.
+### 1. Get back the pictures you are not in
 
-The reasons repeat. The thing that failed still fails for the same cause. Or the one thing that changed has already been used, by a large company for free or by a handful of tiny apps that nobody uses. Where a phone gained a new ability, its maker shipped the feature. Where a rule changed, the regulated company fixed the problem itself. Where only the cost of building fell, 5 to 40 small apps appeared within months. (That pattern is my inference from the cases below.)
+**1. What it is.** The person who takes the family's pictures is hardly in any of them. It reads your photo library once, finds the gatherings where you were surely there, and writes one ordinary message to each of two or three people who were with you, asking for their pictures from that day.
 
-The nearest misses, closest first. The scores are the researchers'.
+**2. Who needs it, and the evidence.** In a survey of 1,001 American parents, 73% of mothers and 67% of fathers said they are usually behind the camera, and only 15% of mothers and 23% of fathers feel they are in enough photos (Shutterfly, April 2026). Of more than 500 British mothers, 58% are rarely or never pictured in their baby's first year and 66% are sad about it (CEWE, March 2026). Both companies sell photo products, and the researchers could not see their methods. No survey asks whether other people hold pictures of you that you have never seen.
 
-**1. Walk towards your own music.** The music you are already playing comes from the direction you should walk.
-- *Who tried, and when:* university prototypes (AudioGPS, gpsTunes, ONTRACK, 2002 to about 2008); Microsoft Soundscape (2018, removed 3 January 2023, over 500,000 trips by blind and partly sighted people); Bose AR (2018 to mid 2020); waveOut (2021, still on sale, 2 US ratings).
-- *Why it failed:* the large owners ended it by choice or tied it to their own hardware (verified). The small makers could steer only their own beeps or files, not the sound you were already playing (the researcher's inference).
-- *What is different now:* since iOS 27 (September 2026) an iPhone app can receive the sound of any other app and steer it.
-- *Why it is not on the list:* a fresh check found Ord 2.0 (17 November 2026, free, 1 US rating), which is the idea almost word for word. The stated cause of failure is also not the whole cause: byEar in Japan let you choose the song in 2020 and has 4 ratings. A 2020 field test with 22 people found music guidance on a par with spoken directions (reported, abstract only). Spoken walking directions with the phone in the pocket are already free.
+**3. An ordinary day.** One evening, not every day. It shows you three days: the lake in 2023, your father's seventieth, a wedding. For each it names who was there and offers a message you can change: "Have you any pictures of me from Dad's birthday? I took all the ones I have." You send two. On Sunday your sister sends eleven.
 
-**2. The television goes quiet for adverts.** The phone hears the advert break and turns the television down.
-- *Who tried, and when:* Japanese video recorders (1990 to spring 2011, dropped under pressure from broadcasters); ReplayTV (2001 to 2003, sued, owner bankrupt); Dish AutoHop (2012, cut back 2014 to 2016 in deals with the networks); TiVo SkipMode (about 2015 to 2 November 2026); Fernsehfee in Germany (1999 and 2013).
-- *Why it failed:* the versions people liked belonged to companies that depend on broadcasters, and were sued or bargained away. The independent ones needed a box or people watching every channel.
-- *What is different now:* a phone can listen across a room and turn the television down over Wi-Fi.
-- *Why it is not on the list:* AdHush (Android, August 2026) already is that product, and about 25 other 2026 projects are near it, all unused. The loved versions skipped adverts in recordings, which is a different thing. Nobody has measured whether a phone can tell a break fast enough, and the mute button is free.
+**4. Who tried, when, what happened and why.**
 
-**3. Ask once for a lost thing.** One request that goes to every place you might have left it.
-- *Who tried, and when:* Crowdfind (2013), Bounty (2018), DoNotPay (2021), Foundify (2022).
-- *Why it failed:* a register is empty until venues join; each person needs it seldom; nobody pays; somebody had to ring every place by hand.
-- *What is different now:* a machine can ring businesses for you. Google's assistant has done it free in the US since 17 November 2026.
-- *Why it is not on the list:* the new part is already free from a large company. It is relief on a rare bad day, which fails "it should also be exciting".
+- **Facebook Moments, June 2015 to 25 February 2019.** It matched faces and swapped pictures between friends, and its launch post described this exact problem. It reached first place in the American store in 2016 after Facebook told people that their synced photos would be deleted unless they moved to it. Facebook's stated reason for closing it: "people weren't using it".
+- **PicSee, October 2025 to July 2026.** The reported reasons: one user got nothing alone, whole groups of friends had to join, and it "couldn't crack the distribution".
+- Earlier small ones (MeFinder and PicShareParty in 2014, and three apps now gone from the stores): how they ended was not established.
+- *Alive and doing part of it:* one small app tells you "You're in 0 photos this month". Phones have suggested sharing back fresh events since 2018.
+- *Where the researchers looked:* three researchers; their records are in `research/tests-outcome.md`.
 
-**4. Reviews you can believe.** A grade for how far to trust a product's reviews.
-- *Who tried, and when:* Fakespot (2015 to July 2025, about 700,000 Chrome users); ReviewMeta (2016 to early 2026).
-- *Why it failed:* shoppers did not pay and reading millions of reviews cost money; Amazon closed the data; nobody could prove the grades.
-- *What is different now:* only the cost of running it.
-- *Why it is not on the list:* "If nothing is different, it does not make the list." Amazon shows outsiders about 8 reviews.
+**5. What is different now.** The other person installs nothing: it is one ordinary message. And the newest phones notice when a message asks for a photo and offer the right pictures by themselves (iOS 27 Messages on recent iPhones, and Google's Pixel; reported from guides and from Google's own blog, not tested by us). Both earlier products died because other people had to join, so the difference touches the cause.
 
-**5. What did they just say?** The last 15 seconds you missed, as text.
-- *Who tried, and when:* the Personal Audio Loop (research, 2003 to 2008); HEARD (2013, 25 ratings); Kapture, a wristband (2013 to 2015).
-- *Why it failed:* it must be on before you miss something; people forget it at the moment they need it; asking again is quicker; the people nearby have not agreed to be recorded.
-- *What is different now:* a phone can turn nearby speech into text for free, so you can read and not replay. That removes one of five causes.
-- *Why it is not on the list:* it fails "the vast majority of people". Apple announced its own version on 9 September 2026 and held it back on 14 December after a row about consent.
+**6. The best argument against it.** The two things that decide it are unmeasured: whether the pictures exist on other people's phones, and whether people will press send. In the nearest study about a third of people sent a message to an old friend, and a ready-made draft did not raise that. The surveys suggest that many of the pictures were never taken. It is mostly a one-time job, and anyone can type the message today.
 
-**6. Is my price different?** A check of whether a shop shows you a different price from other people.
-- *Who tried, and when:* $heriff, a university project (2013 to 2017, 1,265 people).
-- *Why it failed:* the answer was nearly always "no difference": 3.8% of shops differed.
-- *What is different now:* new laws in several US states and in China, and more awareness.
-- *Why it is not on the list:* none of that removes the cause. A European Commission study found 94% of prices identical on open pages. The large gaps are inside signed-in apps, where one person alone cannot see them.
+**7. My confidence.** Something is truly different 6. Use 4. Build 6.
 
-**7. Is there a hidden camera in this room?**
-- *Who tried, and when:* about 45 apps in the US App Store with 28,728 ratings together, and one Google Play app with over 10 million installs.
-- *What happened:* a December 2026 test of the 20 most used could recommend none. In an August 2026 study, 34 people in a mock room missed 58.8% of hidden devices with a detector and 66.7% by eye.
-- *Why it is not on the list:* nothing new on an ordinary phone removes the cause. The lens often cannot be seen, and the versions that work in research need extra hardware.
+### 2. A radio station of real voices, made for one listener
 
-**8. Choose what you dream about tonight.**
-- *Who tried, and when:* Takara's Yumemi Kobo (Japan, 2004); the Dream:ON app (UK, 2012, over 500,000 downloads).
-- *What is different now:* new sleep research on sounds tied to something before sleep.
-- *Why it is not on the list:* the effect is small. In a 2026 laboratory study 7.8% of cued puzzles entered ordinary dreams; in a 2024 home study 154 of 416 people recalled no dream at all. Three apps from 2026 already sell it, each with 0 US ratings.
+**1. What it is.** You press play and it talks: the news, the best few minutes of a long interview, a piece on something you care about, cut from real podcasts and broadcasts in the voices of the people who made them. You choose nothing and it learns from what you skip.
+
+**2. Who needs it, and the evidence.** People who want speech without choosing. NPR One's users listened for nearly 2.5 hours a week, and more than twice the usual share were still there after 30 days. About 30 posts mourn Spotify's Daily Drive as a one-press habit for the drive to work. Against: 88% of podcast listeners give at least half their time to one favourite show (1,205 people, September 2026), and those who want speech without choosing already have the radio.
+
+**3. An ordinary day.** You get into the car and press one button. A two-minute bulletin, then six minutes of an interview that starts at a question, then a short piece from a show you follow. You skip one, and tomorrow there is less of that.
+
+**4. Who tried, when, what happened and why.** Nine attempts: Swell (2013 to 2014, bought by Apple), BBC Radio Explorer (2014 to 2016), NPR One (2014 to 2023, its stream lives on inside NPR's app), 60dB (2016 to 2017, "not big enough to impact anyone's bottom line", team went to Google), Scout FM (2018 to 2020, bought by Apple), Google's Your News Update (2019 to 2021), Podz (2021, bought by Spotify), Spotify's Daily Drive (2019 to March 2026) and Audioburst. The large ones had real use and were ended by their owners, mostly without a stated reason. Small copies of 2026 have 0 to 84 US ratings. The records are in `research/tests-outcome.md`.
+
+**5. What is different now.** A phone can write out a recording and find where the subject changes (one maker's claim, April 2026, not tried by us), so no server, staff or buyer is needed, and an owner cannot end it.
+
+**6. The best argument against it.** The small apps of 2026 already use that change and are ignored, so it may not touch the real cause. Listeners follow a person, and this hands them strangers in mid-sentence. One researcher's verdict was "not for everyone: a better talk station for the drive". The strictest judge calls it a near miss.
+
+**7. My confidence.** Something is truly different 4. Use 4. Build 5.
+
+### 3. The adverts turn to rain (live radio on the iPhone)
+
+**1. What it is.** You listen to live radio in the app you already use. When the adverts start they fade to rain, and the show comes back when they end.
+
+**2. Who needs it, and the evidence.** People who hear adverts on the radio. A clumsy Android advert silencer has over 100,000 installs and another about 1.1 million. A leading podcast player began selling advert skipping in December 2026. Nobody was found asking for rain in place of adverts.
+
+**3. An ordinary day.** Saturday morning, the football phone-in. You chose "Rain" as the output once. At the break the shouting sinks into rain for three minutes, and the presenter's voice comes back with the next caller.
+
+**4. Who tried, when, what happened and why.**
+
+- **Adblock Radio, France, 2015 to 2019.** Its own player skipped adverts on 79 stations in 13 countries. It closed, and its maker wrote why: it fell into a "Bermuda triangle" between what listeners were willing to pay for, what he was able to build, and what media companies' lawyers would allow (verified by the researcher on the maker's page).
+- **faidr, United States, 2021 to now.** Alive, with 752 US ratings after five years. Its owner reported no revenue in the first nine months of 2022 and of 2023, lost 8.7 million dollars in 2024 and made the paid features free in August 2025 (verified from its reports). Why so few came is not known.
+- **Kalistom, 2026,** an unpublished Android project, mutes adverts in any app with about 23 seconds of programme wrongly muted per hour, by its maker's own test.
+- *Where the researchers looked, in their own words:*
+  - *First researcher:* 31 web searches in English, German, Japanese, Chinese, Korean and Spanish. Apple's public store records for the US, UK, Germany, Japan, Korea and Brazil. Apple's developer documentation, GitHub, Google Play and patent titles through search. About half of the App Store word searches gave no answer, including the only Portuguese one, so the store check is weak. Confidence that no finished iPhone version exists: 7 of 10.
+  - *The researcher of the rules and the history:* Apple's entitlement page, App Review Guidelines and developer forum; SEC filings (10-K for 2024 in part, 10-Q for September 2023); Adblock Radio's own site and its 2019 post; a Japanese talk by EffectDeck's maker; US App Store lookup. 23 web searches, mostly English, one French, one Japanese. Two late searches for an advert-covering app or a sleep-effect app on the new route found none.
+
+**5. What is different now.** Since iOS 27 an app can sit behind any player and receive its sound, so the maker need not fetch a station's stream, keep a player or run servers. That removes part of two of the three causes Adblock Radio's maker named. It does nothing for the third, what listeners will pay.
+
+**6. The best argument against it.** Telling adverts from programme on an unknown station is unproven. Apple could refuse this use of the route. It needs a recent iPhone, live radio with adverts and a choice made by hand, which is far from the vast majority. faidr does the same job free for American stations and few came. The two researchers disagreed on it, and a third settled it in this narrow form only.
+
+**7. My confidence.** Something is truly different 5. Use 4. Build 4.
+
+### Nearest to a fourth and fifth place, not counted
+
+- **Your own page.** A few fixed pages about your own life and town, always in the same place. Teletext and iGoogle are its ancestors and their causes of death are known. One judge passes it. I do not, because several small apps of 2026 already build such pages and have a handful of ratings.
+- **Called It.** You shout your answers at any television quiz and the phone on the sofa scores you against the contestants. Sony's Jeopardy! PlayShow (2018 to 2023) and Germany's ARD (2019, over 500,000 spoken answers in weeks) show the wish is real. But no maker said why it stopped, the known complaint was misheard answers, and hearing a viewer over a television is harder than what failed. All three final judges call it a near miss.
+
+### Ranking of this group
+
+1. Get back the pictures you are not in. 2. A radio station of real voices. 3. The adverts turn to rain. The first has the best history and the clearest change. None of the three is strong.
 
 ---
 
 ## Part 3. Which one I would pick, and why
 
-**Since when?, for the face only.**
+**Talk that melts.**
 
-- It gives the person something new. The other two give back what the person already knows (their own advice) or could get by sitting quietly (their own memory).
-- It rests on the best evidence of the three, and I read it myself: ordinary photos dated a child's cataract in 9 of 11 cases, and eight profile pictures settled the question for one stroke patient. Both are small, and both show what was in the pictures, not that anyone ended up healthier.
-- It needs nothing prepared. The photos are already there. No diary, no export, no record to keep.
+- It is the only idea that both survived repeated hard searching and attaches to something very many people already do every night. It asks for no new habit, no record and no second person.
+- It is fully valuable to one person alone, and a thirty-second clip explains it to anyone.
+- A small maker can build it: first as a player for open podcasts and your own files, and on the iPhone possibly as a sound choice that works with any app.
+- It largely escapes the commonest weakness of this list, delight for one evening, because people press play at bedtime anyway.
 
-What speaks against my own pick: I am 3 out of 10 that people would use it, 5 out of 10 that it is new, and the companies that own the photo library could add it in one release. Before anyone designs anything, the cheapest honest check would be to try it by hand on a few people's own libraries and count how often a clear answer comes out.
+What speaks against the pick: it is a pleasure, not a need. It must be offered as company at night and a gentler ending than silence, never as a cure for bad sleep. And everything rests on one untested question, whether people prefer the melt to a plain fade.
 
-If the question were "is any of these good enough to build?", my answer today is no.
+**The test that would decide it** costs almost nothing and needs no product: melted versions of people's own shows made by hand, twenty people who already sleep to talk, alternating nights against a plain fade for two weeks, and a free choice in the third week. If fewer than half choose the melt, or several say the dissolving words kept them awake, drop it.
 
----
+If you would rather have a "tried but failed" idea, I would take the pictures you are not in, and test it the same way first: ten people, three messages each, counting what comes back.
 
-## Part 4. Not found anywhere, but left off the list
+## Part 4. Camera glasses
 
-Two ideas passed the "never done" test and still do not belong among the candidates. I list them because the brief asks why nobody has done a thing, and here the answer is "for a good reason".
+You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses. Only three of the 88 ideas need glasses. None came near the top, so the lists above are unchanged by the rule.
 
-**Did You Miss It?** With your consent, the phone quietly holds back some of the day's notifications without saying which, and watches whether you go looking for them. At night it shows you: "I held back 41 of 88. You opened 3 of those apps. Shall the rest stay quiet?"
+| Idea | What it is | Where it ended |
+|------|------------|----------------|
+| You are standing in a painting | On a walk, a voice says unasked that the view in front of you is nearly a known painting, and shows you the picture. | Two of three first judges: falls. Its phone form, "accidental old master", was tested three times and is a near miss. |
+| Eye and paper | You draw what is in front of you on paper, and the glasses say the one thing that is off. | All three first judges: possible. None ranked it in their best fifteen. Not tested. |
+| The paper book with a score | Music and sound follow the page of the paper book you are reading. | All three first judges: falls. Not tested. |
 
-- *Where it was looked for:* 761 Google Play and 628 App Store descriptions, 17 wordings on GitHub, Hacker News, five patents, the web in nine languages; then a fresh researcher with other wordings and about 2,400 more store descriptions. Nothing does this. The fresh researcher could not knock it down (7 out of 10 that it is new).
-- *What exists:* three of its four parts. Instagram dropped notifications to its own users at random to see who came anyway, for its own benefit (the company's account, 2022). Android stops notifications from apps you have not opened for months. Several small apps count what they held back (Quell, JunkNot, Karui).
-- *Why nobody has done it: a good reason not to.* You cannot go looking for a message you do not know exists. On the day the neighbour writes that the water will be off, the card would say "you did not miss it". People also open apps from habit: 205 young adults in one logged study checked their phones about 86 times a day. So the noisiest group chat would count as "missed" and the school's app as "not missed" (the researcher's reasoning). An outside app on Android cannot hold a notification silently, because the phone sounds before the app can remove it, and on an iPhone it cannot be done at all. The free old way is better: turn everything off for a week and turn back on what you miss.
-- *The researcher's own scores:* people would use it 2, it can be built 4. They would not take it further, and neither would I.
+## Part 5. What fell in this search, and why
 
-**Does this match what I already said?** On the last page before you pay for a trip, a quiet check says "this is not the week you searched for" or "you have something else that day".
+Ideas of the new wave that were tested and did not make the lists:
 
-- *Where it was looked for:* 58 sources in the hard search, then 42 by a fresh researcher, including patents and the extension stores. No single product for the public does it.
-- *What exists:* a 2009 patent application by Cisco describes the calendar half almost word for word. Second Glance, a browser add-on of November 2026 with 7 users, already waits on the final page of 25 travel sites and speaks only when a limit you set is broken. A Spanish travel agency uses its own tool that stops a ticket with the wrong date. China's railway refuses clashing tickets itself. Google's assistant has nudged about double bookings since 14 December 2026, after the booking.
-- *Why it is off the list:* the slip is real but nobody counts it (the one figure is a travel agency's poll in which 10% said they had once booked wrong dates). What is left is one setting that an existing add-on could gain. The fresh researcher advised dropping it, and I agree.
+| Idea | What happened |
+|------|---------------|
+| The same view (a film of one view you photographed over the years) | Ranked second by the first judges. Two researchers found the same thing in small apps of 2026 (ShotWeave, Revisit, Yearlap) with 0 or 1 ratings. Not new, and too young to have failed. |
+| Accidental old master (your snaps that look like paintings) | Three tests: part exists. Matching one chosen photo to a painting exists, and since September 2026 Google's assistant can be asked to work through a photo library on a schedule, though its pages do not mention paintings. A delight for one evening. |
+| What your heart knew (your watch's old heartbeats) | Each part exists in small apps, and two studies found that pulse rises at rest meant no more to people than random moments. Watch owners only. |
+| Exactly your age (your parent at the age you are today) | Small same-age apps exist, and dating old prints by a known face is patented. No failure with a known cause. |
+| Turn him down (the television sinks when one person speaks) | At least five small tools that mute one speaker appeared in late 2026. Not new, and not yet failed. |
+| True size (anything at life size in your room) | Google's life-size animals faded without a stated cause. Nothing shows that a longer list cures that. |
+| The guesser you never answer (it reads yes and no from your hand's sway) | The join was not found, but nobody has shown that a phone can read an unspoken yes or no. |
+| The stranger's letter (your own trouble comes back in disguise) | Not found, but the surprise works once, and the study behind it found that simply asking people to step back does as much. |
+| One word through the years, news of your old life, captions only when you would miss it | Each is one step from something that exists, or patented three times. |
+| The cover is your life, the take you never played | Each exists with few users. |
 
-## Part 5. Everything that was searched and dropped
+The other 69 new ideas were judged by three judges and not tested. Every idea, verdict and record is in the files listed at the end. The census of dead products gave 34 candidates, of which two stand above (the pictures and the radio) and four are weak (bring home everything you left online, photograph the map on the sign, "you already have it", your own page). What fell there is in `research/tests-outcome.md`. The closing-day rescue from that round was not found by five researchers and is a near miss, because perhaps 1 to 10 people in 1,000 a year need it badly.
 
-Each of these had a hard search of 50 to 185 sources, or was knocked down by a fresh researcher. The notes are in `round-two/research/candidates/`, `prove/` and `quick-checks/`.
+## Part 6. Keeping you out of it
 
-| Idea | What it was | What the search found |
-|---|---|---|
-| The coach that speaks first | The phone watches you do a task and speaks up at the moment you go wrong | Shipped by large companies: Doubao, free in China since 5 August 2026, and ChatGPT since 18 December 2026. Small copies have 0 to 4 ratings. |
-| A second pair of eyes before the button | A check on what you are about to buy, send or sign | About 40 browser add-ons with almost no users. In a trial with 7,430 people in the EU, warnings did not change what people did. |
-| The way home a careful local would choose | A lit, busy walking route at night | Shipped inside Yandex, Amap, Citymapper, NAVITIME and KakaoMap. The stand-alone apps died or stayed tiny. |
-| The honest mirror | Honest feedback on how you come across when you speak | Exists and is almost unused (Larkin and a dozen small apps). Amazon's Halo (2020 to 2023), Microsoft's Speaker Coach (ended August 2025) and Poised (closed October 2026) were withdrawn, and nothing is different now. |
-| The money you are owed | Refunds and claims found in your receipts and claimed for you | Shipped: Meta's Muse and OpenAI's dots read the inbox unasked and act. Settlemate has 76,343 ratings. |
-| Can You Tell? | The phone runs an honest blind taste test on you | An app already guides one person through it (0 ratings), a turntable for one person sells for 80 dollars, and a machine was patented in March 2026. |
-| What Was That? | Press a button after a bang or a siren and get the likeliest cause | In use where the records are public: Sirene (Netherlands), Kaji Doko Sokuhou (Japan, 144,068 reports), Citizen (United States, 531,838 ratings). |
-| It Was Fine | Your old worries, and how each turned out | Worry Box (30 September 2026, 0 ratings) does the typed-in form. Repeated reassurance can keep anxiety going. |
-| You used to | What quietly dropped out of your life, from your photographs | KISEKI (open source, August 2026) lists places and interests that went quiet. Magnets (China, 16 December 2026) has the page for places. A recap app has "who fell off this year". |
-| Nine Seconds of Dad | How many seconds of a person's voice you hold, played back | Voice Excavation (Korea, open source, 16 November 2026, 1 star) prints the seconds and plays them by year. Two apps do the photo half, with 0 ratings. |
-| Straight Answer | Which of your own questions was not answered, while you can still ask | Contio (July 2026), Stand (Japan, November 2026), Cluinn and Microsoft Teams do it for work. On tape, doctors left 3 in 100 questions unanswered, so most alarms would be false. |
-| An evening's eye | Learn to tell things apart from fast real pictures, as pilots do | eBird's quiz (40,000 people since 2018), Second Nature (November 2026), a program from about 2013 that died, and an expired patent. |
+- I chose from the research alone. I did not open your saved memory, your past chats or your other projects. Your account memory was not attached to this thread. The project's own memory was, and it holds the rules and the state of this run.
+- No researcher or judge was told anything about you. Every prompt said that the researcher knows nothing about the person who commissioned the work and must not try to find out.
+- **What I could see without looking for it** is what the first report lists: your account details, a list of installed skills of which one shows a professional field, a list of connectors of which I used only the one for medical literature, and the project chat. Since then I have also heard what you said on calls in this thread: your instructions about the search and about usage, the rule on camera glasses, your opinion of one candidate, and passing remarks about your own life. The instructions I followed. The opinion is quoted under "Since when?" and did not change its rank. The remarks I left out of this file and did not use.
+- **Does any candidate resemble any of that?** "Since when?" touches the professional field, as the first report says. Two candidates concern falling asleep, which is near that field in a loose way. They came from inventors who knew nothing about you, and my reasons for ranking them are written above. Two candidates are about photo libraries, a subject that came up on a call after the first report. Both were found before or apart from that. The detail is in the thread and not here, because this repository is public. You should still weigh that I may be biased without knowing it.
 
-Smaller leads that the last three hunters closed: music made by your own movement (four apps exist with 0 to 5 ratings each), sentences laid out by their meaning (a free add-on with 461 users), a remembered face rebuilt by picking faces (too rare a need), phone text sharpened for your own eyes (the newest test with people went against it), the band placed around your room (an app of November 2026 does it), a camera that takes the party pictures by itself (four apps, almost unused), typing without looking (the makers were bought or blocked, and the new ones are unused).
+## Part 7. What I could not do, and what you can check in ten minutes each
 
-Ideas from the six inventors that I did not take to a hard search, because a quick look or their own inventor already found the thing, a free old way, or a need that comes once a year: In Tune With the Hum, the phone that knows your glasses are off, Only what is new to you, Where is that noise?, The other end, The sitter, The passenger, What It Leaves Out, Just Ask, Can They Hear Us?, Only You Would Know, The Planted Mistake, Pick Yours Out. They are described in `round-two/research/first-batch-outcome.md` and `second-batch-outcome.md`.
+No researcher could install a phone app, sign in to an assistant or show an idea to a real person. The shared tool for opening web pages allowed about 100 pages an hour for all researchers together and ran dry in every round, so many pages were judged from search results. Each record lists what its researcher could not open. Google Play and the Chinese stores were covered worse than Apple's.
 
-Two more ideas from the inventors were never checked at all: "Five Minutes Away" (what "five minutes away" has really meant when this friend said it, learned from old messages) and "You keep saying that" (what you keep telling different people, from your own sent messages). Their inventors guessed "never done", 7 and 6 out of 10. Their quick checks were among the ten agents I stopped in the third batch to stay inside the usage rule, and I did not run them again. The first version of this report wrongly listed them among the ideas above.
+Things you can check yourself:
 
-## Part 6. Where I looked, and what I could not do
+1. **Talk that melts.** Listen for one night to the podcast "Bore Me To Sleep: Unintelligible Lecture" to feel whether meaningless talk soothes or irritates you. Open dozr.co.uk and the site of Nonsense Podcast, which we could not.
+2. **The sound route.** On an iPhone with iOS 27, install Sound Relay Equalizer or EffectDeck, choose it as the output while a podcast app plays, and see whether the sound passes through. This decides whether "in the app you already use" is real.
+3. **The walk.** In an assistant's voice mode, at bedtime, say: "Walk me slowly from my old home to my old school, one corner at a time, with long silences, and stop after ten minutes."
+4. **Since when?** Ask the assistant in your photo library to show one mark on your face across the years.
+5. **The pictures.** Send one relative: "Have you any pictures of me from that day? I took all the ones I have."
 
-- **Starting point.** The 122 needs, strand notes, screening and reading log of round one, as the brief asked. All 122 needs were gone over again (`round-two/research/re-screening.md`).
-- **Widening.** Nine strands on parts of life, jobs, countries and languages that round one covered thinly, on things that became possible in the last two years, and on needs people have stopped noticing. They added 79 needs, N123 to N201 (`round-two/02-long-list_round-two.md`).
-- **Deepening.** Five batches, 48 research reports: six inventors (a seventh, on live facts that no page holds, stopped early without a result and was not run again), thirteen hard searches, five quick checks, seven hunters, four judges, a second reading of rejections, and twelve fresh prove-it-exists tests. Each batch has its own account in `round-two/research/`.
-- **Sources.** The researchers' own counts add up to about 3,160 for the five batches, with overlaps. The reading log holds 3,354 entries for round two, and 4,675 for both rounds.
-- **Places.** Web searches in up to twelve languages (English, German, French, Spanish, Portuguese, Italian, Russian, Turkish, Hindi, Chinese, Japanese, Korean). Apple's App Store search in up to 23 countries, with thousands of app descriptions read by script. Google Play, GitHub, Hacker News, Product Hunt, the Chrome and Firefox add-on stores, Google Patents, arXiv, OpenAlex and PubMed.
-- **What could not be done.** No app was installed or run, so every "it does this" rests on a description, a listing or source code. No assistant was tried by hand. Chinese app stores, WeChat mini-programs and Xiaohongshu were reached only through general web searches. Reddit and X were hardly searched: where they refused a page, my instructions told the researchers to move on, and the reading log holds no page from either. No crowdfunding site, no web-archive page and no Stack Exchange page was opened. Many patent sites refused access. Each batch shared a fixed allowance of web searches, and the fourth batch ran out, so four of its fresh tests were cut short; the two that mattered were run again.
+## Part 8. How the five lessons of round one were used
 
-## Part 7. How the five lessons were used
-
-1. *Read the studies in full.* Every researcher had to open the study a claim rests on and say whether it measured what people did or what they said. For the ideas in Part 1, I then read the main studies myself: Sawhney 2009 and Mittal 2012 for "Since when?"; Grossmann and Kross 2014 and Shirvani 2025 for "What You Told Sam"; Goldfarb 2024 and Mogle 2023 for "Walk me back". Where I did not read a study myself, the text says so. Reading them changed the picture twice: the 2014 study turned out to rest on imagined cases and to hand over the best argument against the idea, and the 2025 experiment turned out to show no overall gain.
-2. *Other languages and the last six months.* Asia and the last six months are where most ideas fell: a Korean tool six weeks old, a Chinese app ten days old, a Japanese app seventeen days old.
-3. *One standard.* Every idea faced the same steps: a quick check, a hard search, then a fresh researcher told to prove that it exists. My own favourites fell by the same test as the others.
-4. *"Exists, with little use" means weak demand unless shown otherwise.* I applied it to products that are years old. Where the only copies are a few months old and unknown, I say so and treat it as weak evidence either way.
-5. *Benefit the same day, with no record to keep.* All three ideas in Part 1 work from what the person already holds or remembers.
-
-Three rules were added during round two: ask whether a general assistant would already do it when simply asked; search GitHub, the add-on stores and the app stores directly, because ordinary web searches missed small products again and again; and let an idea fail on plain grounds, when the free old way is good enough or the person already knows the answer.
-
-## Part 8. Keeping you out of it
-
-- I chose from the research alone. I did not open your saved memory, your past chats or your other projects. Your account memory was not attached to this thread at all. The project's own memory was, and it holds only the rules for this run.
-- No researcher was told anything about you. Every research prompt said that the researcher knows nothing about the person who commissioned the work and must not try to find out.
-- **What I could see without looking for it:** your display name, your GitHub name and an email address, as account details. A list of add-on skills installed for the account; one skill's short description shows a professional field. A list of connectors to outside services; I used only the one for medical literature, to read studies. One line in my instructions that points to a profile memory, which I did not open. And messages in the project chat, which I had to read for the work; they mentioned an everyday activity and another project of yours.
-- **Does any candidate resemble any of that?** Yes, in one case that matters: one of the three ideas in Part 1 touches the professional field. Which one, and how, is in the thread. It came from two needs on the long list and from an inventor's prompt that knew nothing about you, and my reasons for ranking it are the ones written above. You should still weigh that I may be biased without knowing it.
-- Two dropped ideas also brush against things I could see. One used, as its example, an everyday activity that a later chat message happened to mention; it was chosen and dropped before that message. One would have read receipts in a mailbox; it came from the needs list, not from the list of connectors. Your other project is, by its subject, the kind of product the brief leaves out, and no candidate is of that kind.
-- The detail is in the thread and not here, because this repository is public.
-
-## Part 9. Limits of this report
-
-- The verdicts on what exists are the researchers'. I read every result and the notes for the final ideas, but I did not re-open each store page.
-- "Not found" means not found in the places listed. The pattern of this round is that a fresh search often finds what the first one missed, so each "never done" is a claim with a number on it, not a fact.
-- The confidence numbers are judgements.
-- Several findings are days or weeks old and may have changed.
-- Studies I did not read myself are marked: Munson 2019, Hanrahan 1997, Lin 2023, Hermanto and Zuroff, Breines and Chen, Memon 2010 and Zhou 2026.
+1. *Read in full any study the idea rests on.* Researchers read the studies behind the four "never done" ideas in full where they could get them, and said where they could not. I read the main study behind the pick in full myself. The reading changed verdicts: the brain studies do not support the melt, and the trial evidence goes against the walk.
+2. *Search in other languages and for apps of the last six months.* Every test did, and most of what it found was under six months old.
+3. *One standard for every candidate.* One dossier, three judges, the same seven points.
+4. *"Exists with little use" is a sign of weak demand.* It is why "the same view" and several others fell, and why "use" is 3 or 4 everywhere.
+5. *Prefer a benefit that comes the same day and needs no record kept.* Talk that melts and the adverts give their benefit the first night. The pictures need one evening. The room that dings needs marking first, and I counted that against it.
 
 ## Where the notes are
 
-- The brief: `round-two/00-brief.md`. My plan: `round-two/01-plan.md`.
-- The new needs: `round-two/02-long-list_round-two.md`. The screening: `round-two/research/screening_round-two.md`.
-- One account per batch: `round-two/research/first-batch-outcome.md` to `fifth-batch-outcome.md`.
-- My own notes on the six studies I read in full: `round-two/research/own-readings.md`.
-- Every result as the researchers returned it: `round-two/research/deepen-a-results.json` to `deepen-e-results.json`.
-- The researchers' own notes: `round-two/research/candidates/`, `prove/`, `hunters/`, `inventors/`, `quick-checks/` and `near-misses/`.
-- Every source: `reading-log.md` in the root. Every decision: `DECISIONS.md`.
-
-What happens next is yours to choose. Until you do, I write no concept, design, review packet or code, I start no review, and `build-requirements.md` stays closed.
-
-## Corrections, 26 December 2026
-
-After this report was delivered, five independent readers audited the whole search (`round-two/04-what-was-not-searched.md`). They found three inaccurate statements here, and I corrected them in place: Part 5 listed two ideas as already found that were in fact never checked; Part 6 said "six inventors" without saying that a seventh gave no result; and Part 6 said Reddit and X were "mostly blocked" when they were hardly tried. The audit's larger finding is that the search was narrower than this report makes it sound, above all for "tried but failed", where the researchers judged products they remembered and opened almost no register of dead products. A wider search is running, and its results will be reported separately.
+- This pass: `04-what-was-not-searched.md` (the audit), `research/wave-one-outcome.md` and `research/tests-outcome.md` (the census and its tests), `research/invent-ideas.md` (all 88 ideas), `research/judge-results.json` (first judges), `research/tests2-outcome.md` and `research/test2-results.json` (25 tests), `research/finalists-results.json` (11 second tests and the final panel), `research/test2/` (every researcher's notes).
+- The scripts that ran the researchers are in `workflows/`.
+- Every source read is in `reading-log.md` in the root.
