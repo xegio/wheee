@@ -1,0 +1,272 @@
+{
+ "run": "wf_5ab7b4a0-3e0",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 11:06",
+ "state": "complete",
+ "results": {
+  "test missing-prove-small": {
+   "notes_file": "/home/user/wheee/round-two/research/test/missing-prove-small.md",
+   "searches_used": 32,
+   "could_not_open": [
+    "uxdesign.cc article on the gap in Google Photos (site refused)",
+    "schieb.de 'Was hilft, wenn man immer auf den eigenen Fotos fehlt?' (page budget spent)",
+    "thememorypalace.ai blog (page budget spent)",
+    "Google Play page of PicSee (client error)",
+    "github.com/jo-tud/Lichtjahr/pull/27 'Who appears how often' (refused three times; known only by its title)",
+    "venturebeat.com on Facebook Moments (page budget spent; TechCrunch read instead)",
+    "About half of the Apple catalogue searches (refused for going too fast)"
+   ],
+   "verdicts": [
+    {
+     "idea": "Who is missing from your photos",
+     "verdict": "few users",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "claimed_change": "The closest product's own store listing (read in English and Japanese) says it recognises family faces on the device and counts photos per person per month. It notifies 'You're in 0 photos this month' and estimates who is always behind the camera from the device model recorded in each photo, including shared albums. It groups photos into events and says which family members are not in them, and it suggests photographing the missing person next. It does not say that it names who probably holds missing pictures, drafts a request, files what comes back, or shows absences lasting years. The app was not run, so these are the maker's claims.",
+     "nearest": [
+      {
+       "name": "Who's in Photos? Family Count (Japanese name: 誰が多く写ってる？家族写真の偏りチェック), by Susumu Yamanaka",
+       "does": "Has sections headed 'Who's always behind the camera' and 'Who's missing from each event'. Also gives monthly counts per person, low-count alerts, a balance score, counts of combinations and a shareable report card. This is the finding-out half of the idea, almost word for word.",
+       "use": "0 ratings in Japan, US, UK, South Korea, Germany, Australia and Canada on 26 Dec 2026. First and only version 1.0, 8 Dec 2026. Free with adverts.",
+       "address": "https://apps.apple.com/us/app/id6844037027"
+      },
+      {
+       "name": "AirSwap AI, by AllFriends Inc",
+       "does": "The asking half: 'Request photos of you that your friends have', 'See how many photos of you your friends have', and shared albums made after meetups. Friends must install it. It does not report who is absent from your library.",
+       "use": "81 ratings US, 1 UK, 0 Japan. First version 26 Feb 2025, last 18 Aug 2025.",
+       "address": "https://apps.apple.com/us/app/id6741516040"
+      },
+      {
+       "name": "mhuot/immich-coverage",
+       "does": "An add-on for the Immich self-hosted photo server: 'Find out who is missing, or poorly photographed, in an Immich album'. Takes a list of people and one album, and reports who still needs a photo. Built for teams and rosters. Early development.",
+       "use": "0 stars. Created 16 Oct 2026.",
+       "address": "https://github.com/mhuot/immich-coverage"
+      },
+      {
+       "name": "Spotted: Easy Photo Sharing, by Suitr LLC",
+       "does": "Shared albums that fill themselves with the photos you are in from everyone's phones. Everyone must join. No absence report.",
+       "use": "1 rating US, 2 UK, 0 India. First version 24 Dec 2025, last 21 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/spotted-get-photos-youre-in/id6755150879"
+      },
+      {
+       "name": "Apple Photos sharing suggestions (iOS 12, 2018)",
+       "does": "'Friends who receive photos are prompted to share back any photos and videos they have from the same trip or event.' Covers fresh events you have just shared, not gaps in old ones.",
+       "use": "Built into the iPhone; no usage figure found.",
+       "address": "https://www.apple.com/newsroom/2018/06/apple-previews-ios-12/"
+      },
+      {
+       "name": "PicSee, by Billion Hearts (India)",
+       "does": "Finds friends' faces in your camera roll and sends them their pictures, in both directions, automatically after 24 hours. Both sides must install it.",
+       "use": "Launched Oct 2025 on iOS and Android with 4 million dollars raised. No user figure found and its store page could not be opened.",
+       "address": "https://techcrunch.com/2025/10/15/co-founder-of-indian-social-network-koo-releases-a-new-photo-sharing-app/"
+      }
+     ],
+     "missing_part": "Not claimed by any product found: naming which people probably hold the missing pictures, drafting an ordinary message to them when they have installed nothing, filing what comes back in the right place, and showing absences over years rather than months.",
+     "history": "Finding-out half: one app, 18 days old, so it has not failed; it simply has no visible use yet. Zero ratings does not prove zero users. The same seller has about 20 small apps, nearly all with no ratings. Exchange half: Facebook Moments (2015) scanned your camera roll and suggested sending people the pictures they were in. Services ended 25 Feb 2019 because, as TechCrunch reported, 'people weren't using it'. AirSwap AI, PicSee and Spotted are successors; AirSwap has had no update since August 2025.",
+     "need_evidence": "PetaPixel, 25 March 2026, on a survey by the photo printer CEWE of more than 500 UK mothers aged 18 to 50: 88% always or often take the photos, 58% are 'almost never' in the frame, 66% are sad to have few photos of themselves from this time, 34% simply forget to include themselves, 33% say their partner does not think to include them. CEWE sells photo products and the method is not described. Separate apps also sell on the complaint: KeepHere, a camera app, uses the headline 'I'm not in any of the photos.'",
+     "studies": [
+      {
+       "citation": "CEWE survey of UK mothers, reported by PetaPixel, 25 March 2026",
+       "read_in_full": false,
+       "who_and_how_many": "More than 500 mothers in the UK, aged 18 to 50",
+       "measured": "Self-reported: who takes the family photos, how often the mother is in them, and how she feels about it",
+       "result": "88% always or often take the photos; 58% are almost never in the frame; 66% are sad to have few photos of themselves",
+       "limits": "The seller of photo products ran it. Method and question wording are not given. The news report was read, not the survey. It does not ask whether other people hold pictures of the mother, which the idea depends on."
+      }
+     ],
+     "strongest_form": "Drop 'tells you who is missing' as the new thing, because an app already claims it. What is left is 'Get back the pictures you are not in'. It reads the whole library once, across all years, and finds the gatherings where you were clearly present as the photographer. It names the two or three people whose faces are in those pictures. It writes each one a single ordinary message with the date, the place and one of your pictures as a reminder. The other person installs nothing, and whatever returns is filed by date. That combination was not found. It is a feature-sized gap: the existing app or any large photo app could add it with data it already holds.",
+     "argument_against": "The detection already exists free, on the device, in English and Japanese. Facebook Moments had Facebook's reach and still closed for lack of use. Apple has prompted people to share back fresh events since 2018, which leaves only old events, where friends have changed phones or cannot find the picture. It is mostly a one-time job: after one round of messages little remains. Often the missing pictures do not exist because nobody else took any (33% in the survey say the partner does not think of it), and then the cure is taking pictures now, which is what the existing app already suggests.",
+     "where_looked": "GitHub repositories (about 30 phrasings) and issues (6); Hacker News (7 phrasings); 32 web searches in English, Japanese, Korean, Chinese, German and Spanish covering wedding and event apps, shared albums, family history, self-hosted photo servers and patents. Apple's store catalogue for the US, UK, Japan, South Korea, China, Germany and Spain, with about half the queries refused. Weak spots: Google Play, Product Hunt, browser add-on stores and patents were seen only through web search. Very sure that the detection half exists. Moderately sure, about 7 in 10, that no product joins it to asking the right people."
+    }
+   ]
+  },
+  "test missing-prove-big": {
+   "notes_file": "/home/user/wheee/round-two/research/test/missing-prove-big.md",
+   "searches_used": 36,
+   "could_not_open": [
+    "Shutterfly 2026 Family Photo Representation Study, 'Who's Missing from Family Memories?' (title seen only)",
+    "Apple App Store pages of Photo Statistic (id6761420688), PicSee and Beam - Request Photos: tried, refused by the shared page budget, so no ratings or version dates",
+    "Apple App Store page of Sling Photos Reveal (id6761888897): tried, refused. This and Photo Statistic are the likeliest hiding places for a 'least photographed' list and should be opened",
+    "Google's current help page on sharing suggestions (whether the 2017 reminder to others still runs)",
+    "9to5Mac article of 17 Dec 2026 on a new Photos feature in iOS 27.3",
+    "schieb.de German article on always being absent from your own photos",
+    "Not tried: the Facebook Moments closure articles, the yearbook patent US 8839094, the Narrative page on coverage checking, and the Amazon Photos and Samsung Gallery pages (titles seen only)"
+   ],
+   "verdicts": [
+    {
+     "idea": "Who is missing from your photos: names the people absent from your library, says who probably holds the missing pictures, drafts the request, files what comes back",
+     "verdict": "part only",
+     "claimed_change": "Google's help page for Ask Photos (copy of 19 Dec 2026) says it answers free-form questions over backed-up pictures and lets you name faces and relationships in chat. It is opt-in, in selected countries, and 'may give unexpected or inaccurate results'. The page shows no example of counting people or finding absence, and describes no messaging or requesting of photos. MacRumors' iOS 27 guide (a secondary source, not Apple's own page) lists a 'Captured by Me' folder and links that let others, including Android and Windows users, upload into a shared album. It lists nothing on people statistics, absence or whom to ask. Google Photos Recap 2026 shows who appears MOST (PetaPixel). No assistant was tried on a real library, so whether one can answer 'who is missing?' when asked is untested.",
+     "missing_part": "In what I could read, nothing names the person who is ABSENT, compares a gathering with the people who usually attend, says who probably has the missing pictures, or drafts a request because of that absence. Finding a person, counting who appears most, isolating pictures you took, suggesting recipients, reminding those present to add theirs, and receiving uploads have all been shipped by Google or Apple, though I did not confirm that Google's 2017 reminder still runs.",
+     "nearest": [
+      {
+       "name": "Google Photos (Ask Photos, Recap, Suggested sharing)",
+       "does": "Free-form questions over the library; yearly count of who appears most; since June 2017, suggests recipients by machine learning, and friends who were there 'may get a reminder to add their photos to the album, too'. That is triggered by your sharing, not by an absence.",
+       "use": "Very large product. A Google blog title from 2017 says 500 million people; no current figure or store count obtained.",
+       "address": "https://blog.google/products-and-platforms/products/photos/give-and-get-photos-you-care-about/"
+      },
+      {
+       "name": "Apple Photos, iOS 27 (2026)",
+       "does": "'Captured by Me' folder; shared-album upload links open to Android and Windows users; activity log. No people statistics and no absence.",
+       "use": "Built into the iPhone; no figure obtained",
+       "address": "https://www.macrumors.com/guide/ios-27-photos-app/"
+      },
+      {
+       "name": "PicSee (Billion Hearts, India)",
+       "does": "Scans your phone for a friend's face; after an invite, both sides exchange pictures of each other, and it prompts when new ones appear. Does the 'get the pictures back' half only.",
+       "use": "Launched October 2025 on Android and iOS; no user count in the article, store page refused",
+       "address": "https://petapixel.com/2025/10/17/picsee-solves-the-problem-of-friends-not-sending-you-photos"
+      },
+      {
+       "name": "School yearbook coverage reports (Pixami; similar titles from Studio Source and eDesign)",
+       "does": "Face matching tags candid pictures, then a report lists each student with times used and pages, sortable by times used. Same counting idea in another trade, for one book rather than a life. The page does not say whether students with zero appearances are listed.",
+       "use": "Trade software for schools; no numbers obtained",
+       "address": "https://support.pixami.com/hc/en-us/articles/22095294118413-Viewing-Student-Coverage-Reports"
+      },
+      {
+       "name": "Google Photos Group Camera (unreleased)",
+       "does": "Shared camera for an event, with everyone's pictures in one album. Prevents future gaps and does nothing for old ones.",
+       "use": "Not released; found in app code, 14 October 2026",
+       "address": "https://androidauthority.com/google-photos-group-camera-first-look-3722917"
+      },
+      {
+       "name": "Facebook Moments",
+       "does": "Matched friends' faces in your camera roll and offered to swap pictures with them (from search results, not opened)",
+       "use": "Dead: launched June 2015, closed 25 February 2019; user numbers not obtained",
+       "address": "https://techcrunch.com/2019/01/24/facebook-is-shutting-down-moments-heres-how-to-save-all-your-photos"
+      }
+     ],
+     "history": "The asking half has been built several times. Facebook Moments ran from June 2015 to 25 February 2019 (dates from search results; I did not read a source for why it closed). Google shipped suggested recipients and reminders to those present on 28 June 2017 (opened). PicSee launched in October 2025 (opened). Search results also show small apps called Rolly, Faceout and Beam - Request Photos; none was opened. The counting half exists in yearbook software. I found no one who joined the two halves around absence.",
+     "need_evidence": "CEWE survey of more than 500 UK mothers aged 18 to 50, reported by PetaPixel on 25 March 2026: 88% always or often take the pictures, 58% are 'almost never' in them, 66% are sad about it, 34% forget to include themselves, 33% say their partner does not think of it. CEWE prints photos, so it has an interest. Shutterfly published a 2026 study titled 'Who's Missing from Family Memories?', which I could not open. This shows the regret is real; it does not show that people would send requests or that others would answer.",
+     "studies": [
+      {
+       "citation": "CEWE survey of UK mothers, reported by PetaPixel, 25 March 2026",
+       "read_in_full": false,
+       "who_and_how_many": "More than 500 UK mothers aged 18 to 50",
+       "measured": "Who takes the family pictures and how often the mother is in them",
+       "result": "88% always or often take the pictures; 58% almost never in the frame; 66% sad not to have more",
+       "limits": "Read through a news report, not the original; run by a photo-print company; self-reported; mothers only; no fieldwork dates given"
+      }
+     ],
+     "strongest_form": "Not a new photo app, but a one-time look back over the library a person already has. It names the three or four people the pictures lose, starting with the owner, shows the gatherings where they were surely present, and writes one specific message to one person ('You were at the lake in 2016. Do you have any with me in it?'). The honest value is in old pictures on other people's phones, which no shared camera, album link or new sharing app reaches. It should be described as a new join of known parts turned towards absence, not as something without predecessors.",
+     "argument_against": "A library only shows who is in the pictures. 'Was there but not pictured' is a guess for everyone except the phone's owner, and 'vanishes for years' may mean death, divorce or a quarrel. The owner's own gap is hardly news: 88% of mothers in the survey already say they take the pictures. The hard part is getting others to look and send, which is what Facebook Moments and similar apps attempted. It may also be useful only once. Google already counts who appears most and could add the reverse list to Recap in one release. This is my reasoning, not sourced.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 5,
+     "where_looked": "36 web searches in English, German, Japanese, Korean, Portuguese, French and Chinese, by problem and by solution: large photo products, assistants, app stores, patents, open source, photo-book makers, yearbook, camp and wedding software. Results gave titles and addresses only. I did not search six countries' stores directly and have NO ratings or install counts from any store, because the shared page budget refused every store page I tried. Amazon Photos and Samsung Gallery were checked by search titles only. Confidence that no large product does the whole job: 7 of 10. Confidence that no small app does: 5 of 10."
+    }
+   ]
+  },
+  "test radio-wanting": {
+   "notes_file": "/home/user/wheee/round-two/research/test/radio-wanting.md",
+   "searches_used": 17,
+   "could_not_open": [
+    "RAJAR's own quarterly tables (listening hours for speech stations): page budget ran out",
+    "Edison Research split of spoken-word listening by age: page budget ran out",
+    "IBC paper 'Personalising linear radio: Model and user evaluation': full text behind a sign-up; not relied on",
+    "core.ac.uk paper 161917928 and Fraunhofer 'What radio listeners want': page budget ran out",
+    "NPR's own notice closing NPR One; Germany's Online Audio Monitor 2025: not opened",
+    "Apple's customer review feed came back empty; only the reviews shown on store pages were seen",
+    "Last 13,000 of 113,000 characters of the Reuters Institute 2018 report"
+   ],
+   "verdicts": [
+    {
+     "idea": "A radio station of real voices, made for one listener (question: do people want it?)",
+     "verdict": "stands as tried but failed",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "claimed_change": "Phones can now turn speech into text and split it with no server or staff (reported from the earlier notes, which read Apple's developer page: it gives text with time codes and says nothing about choosing the good passage). It removes cost. It does not create wanting: small living versions already have it and are nearly empty.",
+     "history": "Swell (2013-14, bought by Apple), BBC Radio Explorer (2014-16), NPR One (2014-2023, folded into the NPR app and still there), 60dB (2016-17, team to Google), Scout FM (2018-20, bought by Apple), Google's Your News Update (2019-21), Spotify's Daily Drive (2019-March 2026): dates reported from the earlier notes. New here: Google did give a thin reason, 'streamlining' of 'our audio news products to improve users' experience' (verified, Nieman Lab 2021), and NPR One's audience 'seemed to plateau' in 2020 (verified, same article). Only NPR One published how many people stayed: over 22% after 30 days against 11% for news apps (reported, maker's figure). No owner said people did or did not want it, so cost and low interest cannot be told apart as the cause.",
+     "need_evidence": "People clearly want speech that plays by itself, and it is called the radio (verified): UK 36% of adults hear speech radio weekly, Radio 4 8.7 million; France Inter 6.5 million a day; Deutschlandfunk 2.2 million a weekday. In the US podcasts passed radio for speech (40% against 39% at the end of 2025; radio had 75% in 2015), so having to choose did not stop people. Reasons: UK speech radio, news 52%, learning 36%; US podcasts, 81% want something on while doing something else. No good survey was found showing people are worn out by choosing podcasts. Clips: 89% of US podcast listeners watch them at least sometimes and about a third often or always go on to the show, but by eye while scrolling or waiting; nothing shows this carries over to the ear in a car. Likeliest users (inference): talk-radio drivers tired of adverts and repeats, people who want short news with no set-up, and followers of one subject such as sport. No independent study read tested the idea itself on ordinary people.",
+     "nearest": [
+      {
+       "name": "Live speech radio (Radio 4, France Inter, Deutschlandfunk, LBC)",
+       "does": "Real voices, plays by itself, free; not personal, cannot skip",
+       "use": "Radio 4 8.7 million a week, LBC 3.6 million (UK, Q3 2026); France Inter 6.5 million a day (Sept-Oct 2026); Deutschlandfunk 2.25 million a weekday (2026)",
+       "address": "https://pressgazette.co.uk/media-audience-and-business-data/media_metrics/rajars-q3-2026-news-uk-stations-record-strongest-growth/"
+      },
+      {
+       "name": "NPR One stream inside the NPR app",
+       "does": "Personal stream of real public radio pieces, with skip",
+       "use": "80,996 US ratings for the whole app, December 2026 (reported, earlier notes); audience 'seemed to plateau' in 2020",
+       "address": "https://apps.apple.com/us/app/id324906251"
+      },
+      {
+       "name": "Snipd (Daily DJ Mix)",
+       "does": "Morning run of real podcast highlights",
+       "use": "Over 100,000 Android installs, 4.1 stars, about 1,900 ratings (December 2026); 1,158 US iPhone ratings (reported); use of the mix itself not published",
+       "address": "https://play.google.com/store/apps/details?id=ai.topicfinder.podcastdiscovery&hl=en_IE&gl=US"
+      },
+      {
+       "name": "The Cutdown",
+       "does": "Daily playlist cut from sport podcasts, real voices, chosen length",
+       "use": "23 US ratings, 5.0 average, December 2026; a reviewer: 'sort of replaced talk radio and podcasts for me'",
+       "address": "https://apps.apple.com/us/app/id6789682753"
+      },
+      {
+       "name": "Micropod Smart Mix",
+       "does": "Clips cut on the phone from shows you follow, 3 to 10 minutes",
+       "use": "US 3 ratings, 3.7 average; Spain 14 (reported), December 2026"
+      },
+      {
+       "name": "News briefings on smart speakers",
+       "does": "Say one phrase and news talks",
+       "use": "Used daily by 21% of UK and 18% of US speaker owners (2018)",
+       "address": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2018/future-voice-implications-news/index.html"
+      }
+     ],
+     "studies": [
+      {
+       "citation": "Newman, The Future of Voice and the Implications for News, Reuters Institute, November 2018",
+       "read_in_full": false,
+       "who_and_how_many": "Online surveys of about 3,000 each in the UK and US, plus 1,000 and 500 extra speaker owners; home interviews and focus groups in the US, UK and Germany; over 20 publishers",
+       "measured": "What owners say they use and dislike; not outcomes in life",
+       "result": "About one owner in five used news briefings daily; 1% in the UK called news the most important feature. Complaints: too long, stale, machine voices, repeats, no skipping. Few wanted to change the BBC default.",
+       "limits": "Self-report; platforms gave no use data; read through a page reader, first 100,000 of 113,000 characters"
+      },
+      {
+       "citation": "Ofcom, Audio Report 2025",
+       "read_in_full": false,
+       "who_and_how_many": "3,484 UK adults; 1,504 weekly podcast listeners",
+       "measured": "Stated habits and reasons",
+       "result": "36% hear speech radio weekly: news 52%, learning 36%, entertainment 35%. 41% prefer podcasts as sound only, 29% prefer to watch.",
+       "limits": "Self-report; read through a page reader; its men and women figures do not match the 36% total, so the bases must differ"
+      },
+      {
+       "citation": "Sounds Profitable, The Podcast Atlas part 3, 2026",
+       "read_in_full": false,
+       "who_and_how_many": "US podcast listeners; number not stated on the page",
+       "measured": "Stated clip watching and what follows",
+       "result": "89% watch clips at least sometimes; 30% often or always go on to the episode, 33% often or always become regular listeners",
+       "limits": "Self-report among existing podcast listeners; author warns it is not a conversion rate"
+      },
+      {
+       "citation": "Pew Research Center, How Americans use and engage with podcasts, April 2023",
+       "read_in_full": false,
+       "who_and_how_many": "US adults; number not stated on the page",
+       "measured": "Stated reasons for listening",
+       "result": "81% want something on while doing something else (52% a major reason); news a major reason for 29%",
+       "limits": "Self-report; three years old"
+      },
+      {
+       "citation": "Reuters Institute, Digital News Report 2025, chapter on personal news",
+       "read_in_full": false,
+       "who_and_how_many": "27 countries; number not stated on the page",
+       "measured": "Comfort and interest",
+       "result": "About half comfortable with machine-chosen news; interest in any one machine-made form under 30%, turning text into sound last",
+       "limits": "Authors: interest does not mean use; it asked about machine-read text, not real voices"
+      },
+      {
+       "citation": "Personalising linear radio: Model and user evaluation (IBC)",
+       "read_in_full": false,
+       "result": "Not read: sign-up needed. The nearest title to a real test of this idea; not relied on",
+       "limits": "Full text not available"
+      }
+     ],
+     "strongest_form": "Not for everyone: a better talk station for the drive. It opens at once with a short, fresh, real bulletin from a station the listener already trusts, then short whole pieces with favourites mixed in, a skip button that works, and learning that can be undone. Test first with about twenty talk-radio drivers and hand-made streams for two weeks, counting who still presses play on day fourteen.",
+     "argument_against": "Those who want speech without choosing already have it free, live, with a trusted name, on a button in the car; those with particular tastes have a favourite show and host. NPR One, with a famous name and a good product, served the space between and levelled off. On NPR's app page in 2018 users complained that it 'decided' for them. Today's small versions have the new ability and few users.",
+     "where_looked": "17 web searches in English, German and French. Press and audience figures for the UK, US, France and Germany; Ofcom, Pew, Reuters Institute, Edison, Sounds Profitable, Jacobs; Nieman Lab; US app store pages and Google Play reviews; the three earlier notes. Nothing read on listening in Asia, Africa or Latin America."
+    }
+   ]
+  }
+ }
+}

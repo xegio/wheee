@@ -15,7 +15,7 @@ A person asked for ideas for software that would be broadly useful: valuable to 
 
 WHAT WENT WRONG BEFORE
 An earlier search wrote up 63 ideas and kept two weak ones. An audit found why. Nearly all the ideas were phone apps that fix a problem. Nothing started from pleasure, play, curiosity, beauty or meaning. Nothing started from a watch, earphones, a television, a car or a home speaker. Ideas were tested hard for newness and hardly at all for wanting, so the ideas people would want most were dropped. And in late 2026 almost any "app that does X with a language model in a chat window" already exists five to forty times with no users, while the large assistants do most things when simply asked. The ideas that lasted longest came from odd angles: something a device can do because of where it is or what it senses, material people already hold by accident, a moment that a chat window cannot be in.
-The ideas already searched and dropped are listed in Part 5 of round-two/03-candidates_round-two.md. Read that part first (search the file for "## Part 5"), so that you do not hand one of them back unchanged.
+The ideas already searched and dropped are listed in Part 5 of round-two/03-candidates_round-two.md. Read that part first (search the file for "## Part 5"), so that you do not hand one of them back unchanged. Since then a census of 35,886 dead products and 28 tests have judged about 70 more ideas: read round-two/research/judged-so-far.md as well (one line each).
 
 THE BAR
 - Any device that a large share of people already own counts: phone, computer, earphones, watch, television, car screen, home speaker, e-reader, games console. Glasses with a camera are not widely owned: an idea that needs them is welcome but must be marked glasses_only.
