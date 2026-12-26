@@ -84,6 +84,13 @@ No fourth or fifth passes. The nearest are "your own page" and "Called It".
 
 **7. My confidence.** New 7. People would use it 4. Can be built 7. The three final judges gave 7 for new, 4 to 5 for use and 6 to 7 for build.
 
+**Added after the report, on 26 December 2026: two endings you suggested.** These came from you, on a call after you had read the report. They are ideas and not findings, they did not come from the research, and neither has been searched or tested.
+
+- *Pink noise, then nothing.* The words melt into a murmur, the murmur melts into pink noise, and the pink noise fades to silence. The report had only a fade at the end. This gives the night a soft landing.
+- *A warm heartbeat.* The murmur settles into something like the low rumble and slow heartbeat heard before birth, which then slows and fades.
+
+What this changes: the listening test in Part 3 could try each ending against a plain fade to silence. What is not checked: whether steady pink noise or a heartbeat helps adults fall asleep (I have read no study on either for this note), and whether any sleep player already ends a programme this way. Noise tracks and heartbeat tracks on their own are common in sleep and baby apps, which is my recollection and not a search.
+
 ### 2. Since when?
 
 This is the leading idea of the first report. Nothing in the new search changed the facts about it. Its full section, with the studies I read in full, is in `03-candidates_round-two_first-report.md`. In short:
