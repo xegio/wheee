@@ -1,0 +1,1471 @@
+{
+ "run": "wf_2cef4d47-9da",
+ "script": "round-two/workflows/deepen-e.js",
+ "saved_at_utc": "2026-12-26 04:42",
+ "state": "complete",
+ "results": {
+  "hunt second-reading": {
+   "notes_file": "/home/user/wheee/round-two/research/hunters/second-reading.md",
+   "considered_count": 285,
+   "sources_read": 43,
+   "summary": "I re-read four hunters' rejections (about 285 products and ideas) against the brief's own words. Most were rejected for a reason the brief gives. About 25 fell mainly to the stricter test. I checked the best eight and hand back one: walk towards your own music instead of following a map.\n\nIt was dropped on a mistake about dates. The hunter wrote that the exact product, Ord, had been on sale for two years with one rating. The App Store history shows that the version which steers music from any app came out on 17 November 2026. It is five and a half weeks old. It depends on Apple's Media Device framework, new in iOS 27 (September 2026). None of the project files I read names that framework.\n\nWeakest points: the full form needs iOS 27 and AirPods with head tracking (about one US iPhone owner in four has AirPods of any kind). It matters only when you do not know the way. A free app already does it and is still unknown. Apple's own page discourages this use of the framework. I found no study in which people used it for weeks, so whether they would keep it is unknown.\n\nThe other seven each fail a sentence of the brief. I did not add a second candidate to fill the space.\n\nGaps: the quick-checks folder was read only through the outcome files. For 'find it again' and 'what are they building there', most of the history rests on the hunters' facts. ONTRACK, Apple's forum and some papers would not open. No web searches were made in Korean, German, Hindi or Spanish.",
+   "candidates": [
+    {
+     "name": "Walk towards your own music (working name: Follow the Music)",
+     "group": "tried but failed",
+     "two_sentences": "You tell your phone where you are going and put it in your pocket. The music or podcast you are already playing then comes from the direction you should walk, swings round the corner before each turn, and falls behind you if you go wrong.",
+     "who_needs_it": "Anyone on foot in a place they do not know, wearing earphones. It works for one person alone, on the first walk. Weakest point: the full form needs an iPhone with iOS 27 and AirPods that track the head. A simpler left-and-right form could work with other earphones and the phone's compass, but on Android an app cannot take over another app's sound in the same way.",
+     "need_evidence": [
+      {
+       "claim": "195 students each walked about 1.5 km with Google Maps. They looked at the phone about 13 times on average, and took 1.27 wrong turns with step-by-step directions or 1.05 with only the map.",
+       "tag": "verified",
+       "source": "Savino and others, PLOS ONE, 2026",
+       "url": "https://doi.org/10.1371/journal.pone.0340711",
+       "measured": "outcome or behaviour",
+       "read_in_full": false,
+       "note": "I read the methods and results in full. A partner counted. They were students, so this is not everyone."
+      },
+      {
+       "claim": "In 33 adults in Japan walking about 1,300 m, more looks at the phone went with more stops and more route mistakes. The authors ask for \"an alternative navigation system that does not rely on screen-checking\".",
+       "tag": "verified",
+       "source": "According to PubMed: Shimokihara and others, mHealth, 2025",
+       "url": "https://doi.org/10.21037/mhealth-25-33",
+       "measured": "outcome or behaviour",
+       "read_in_full": false,
+       "note": "Abstract only."
+      },
+      {
+       "claim": "49% of 1,181 US adults agree \"I very easily get lost in a new city\" (21% strongly, 28% somewhat).",
+       "tag": "verified",
+       "source": "YouGov, May 2025, full tables",
+       "measured": "prediction, attitude or self-report",
+       "read_in_full": true,
+       "note": "What people said, not what they did."
+      },
+      {
+       "claim": "A Japanese student study chose this idea because voice directions turn music down or stop it. Popular songs with the sound image moved could turn walkers left and right as intended, and many said they would use it.",
+       "tag": "verified",
+       "source": "Kai, University of Tsukuba, 2022 (one-page summary, Japanese)",
+       "url": "https://klis.tsukuba.ac.jp/archives/2022/202013523a.pdf",
+       "measured": "outcome or behaviour, plus self-report",
+       "read_in_full": false,
+       "note": "Only the one-page summary opened. It does not give the number of people."
+      }
+     ],
+     "need_numbers": [
+      "About 13 looks at the phone in a 1.5 km walk (195 students, counted)",
+      "1.27 wrong turns per walk with step-by-step directions, 1.05 with only the map (same study)",
+      "49% of US adults say they very easily get lost in a new city (YouGov, May 2025)",
+      "40% of 24,601 US adults wear earphones in public at least sometimes; 40% never do (YouGov, 4 May 2025)",
+      "44% of US iPhone owners have Bluetooth earphones, and 59% of those have AirPods, so about one in four (CIRP, July 2025; the product is my inference)"
+     ],
+     "attempts": [
+      {
+       "name": "AudioGPS, gpsTunes, Melodious Walkabout, ONTRACK",
+       "maker": "University research groups",
+       "dates": "2002 to about 2008",
+       "what_it_did": "Laboratory systems. The later ones moved the walker's own music files left and right to show the way.",
+       "what_happened": "People found their way. None was sold.",
+       "why_it_failed": "They were research. They needed extra sensors, and could steer only music files kept on the device. People later moved to streaming apps that an outside app could not touch (inference).",
+       "tag": "verified",
+       "source": "gpsTunes paper (2005) and a 2007 paper that lists the others. ONTRACK itself would not open."
+      },
+      {
+       "name": "Microsoft Soundscape",
+       "maker": "Microsoft Research",
+       "dates": "App 2018, removed 3 January 2023",
+       "what_it_did": "A beacon sound that comes from the place you want to reach.",
+       "what_happened": "Ended and the code was given away. Community versions live on for blind people (VoiceVista 213 US ratings, Soundscape Community 82).",
+       "why_it_failed": "The owner's decision: \"As we evolve our research portfolio, it is natural to end or transition some projects.\" It used its own sound, not your music.",
+       "evidence_of_use": "More than 500,000 trips by blind and partly sighted people",
+       "tag": "verified",
+       "source": "Microsoft, TechCrunch"
+      },
+      {
+       "name": "Bose AR",
+       "maker": "Bose",
+       "dates": "2018 to mid 2020",
+       "what_it_did": "Headphones and glasses that placed sound in the world around you.",
+       "what_happened": "Ended.",
+       "why_it_failed": "It needed Bose hardware and was \"not for broad, daily use\".",
+       "tag": "reported",
+       "source": "Digital Trends (read in part); the quotation is from the hunter's notes, by way of Engadget"
+      },
+      {
+       "name": "waveOut",
+       "maker": "Dreamwaves",
+       "dates": "2021 to now",
+       "what_it_did": "Plays its own melody from the direction you should walk.",
+       "what_happened": "Still on sale, almost unused.",
+       "why_it_failed": "The phone must be held or worn so that its camera sees the street, and it plays its own sounds, not yours. That this is the reason is my inference.",
+       "evidence_of_use": "2 US App Store ratings; \"1K+\" downloads on Google Play",
+       "tag": "verified",
+       "source": "App stores",
+       "url": "https://play.google.com/store/apps/details?id=io.dreamwaves.waveout&hl=en-US"
+      },
+      {
+       "name": "Ord 1.0",
+       "maker": "Riley Walz",
+       "dates": "15 November 2024 to November 2026",
+       "what_it_did": "Walking directions placed in sound through AirPods.",
+       "what_happened": "Almost no use. It was rebuilt as 2.0 on 17 November 2026 for iOS 27.",
+       "why_it_failed": "Before iOS 27 an app could not steer the sound of other apps (the limit is verified; that it caused the low use is inference).",
+       "evidence_of_use": "1 US rating by December 2026",
+       "tag": "verified",
+       "source": "App Store version history",
+       "url": "https://apps.apple.com/us/app/id6673886082"
+      },
+      {
+       "name": "Audinav, DreamwavesGO, PingPing, Sempervia, AirCompass",
+       "maker": "Small makers",
+       "dates": "December 2024 to December 2026",
+       "what_it_did": "Beacons, or steering by the app's own music or radio.",
+       "what_happened": "On sale or on GitHub, unused.",
+       "why_it_failed": "Unknown. Several are only weeks or months old, so they say little either way.",
+       "evidence_of_use": "0 ratings or stars each",
+       "tag": "verified",
+       "source": "App Store and GitHub"
+      }
+     ],
+     "why_it_failed_overall": "The large owners ended it by choice or tied it to their own hardware. The small makers could steer only their own beeps, files or radio. People who walk with earphones are listening to something in another app, so using it meant giving up their own sound or hearing a beep on top. The first part is documented. The second part is my inference from what the apps could and could not do.",
+     "what_is_different_now": "Since iOS 27 (September 2026), Apple's Media Device framework lets an app appear in the sound picker of any iPhone app and receive its sound in real time. So your own music or podcast can be the guide. Headphones that sense which way your head points are also now common; the 2005 system needed a separate sensor pack. This removes the technical cause of failure. It does not prove that people will want it.",
+     "different_now_evidence": [
+      {
+       "claim": "Apple's framework lets \"people stream media from any iOS app to your playback hardware through the media device picker\", with the sound delivered in real time. New in iOS 27.",
+       "tag": "verified",
+       "source": "Apple developer documentation, Media Device framework",
+       "measured": "other",
+       "read_in_full": false,
+       "note": "Apple made it for speakers and televisions. The same documentation says \"Don't add functionality to your app bundling a media extension other than deployment of the extension and instruction for someone using it.\" That is a real risk."
+      },
+      {
+       "claim": "\"Until iOS 27, an app could not sit in the system audio path at all.\" At least five small apps now use this door, including Sound Relay Equalizer (20 US ratings) and Ord.",
+       "tag": "verified",
+       "source": "Maker of Pragmatic Audio PEQ, 6 October 2026; App Store pages",
+       "measured": "other",
+       "read_in_full": true,
+       "note": "Limits: you pick the output by hand, again after a restart; the app must keep running; apps that show video may refuse."
+      },
+      {
+       "claim": "In Google's own test, a sound that plays only when you face the wrong way led to fewer route mistakes than Google Maps' spoken directions (p < 0.001).",
+       "tag": "verified",
+       "source": "Navig-AI-tion, Google researchers, CHI EA 2026",
+       "url": "https://arxiv.org/abs/2603.13200",
+       "measured": "outcome or behaviour",
+       "read_in_full": false,
+       "note": "Read apart from the appendix. Only 12 people, mostly software engineers, with a phone on a helmet. No gain in memory of the area. Some missed the cue."
+      },
+      {
+       "claim": "Newcomers led by a sound later pointed to places with an average error of 17 degrees, against 37 degrees for those given spoken directions.",
+       "tag": "verified",
+       "source": "According to PubMed: Clemenson and others, Scientific Reports, 2021",
+       "url": "https://doi.org/10.1038/s41598-021-87148-4",
+       "measured": "outcome or behaviour",
+       "read_in_full": true,
+       "note": "53 Microsoft staff and interns, fewer than the authors wanted, paid for by Microsoft. The comparison was a person reading directions aloud."
+      },
+      {
+       "claim": "Against: 8 of 24 people disliked what moving the singer's voice did to their music; 9 liked it.",
+       "tag": "verified",
+       "source": "Yamazaki and Hasegawa, 2022",
+       "url": "https://ar5iv.labs.arxiv.org/html/2212.13085",
+       "measured": "prediction, attitude or self-report",
+       "read_in_full": false,
+       "note": "Read in part. In a virtual scene. It means the music should be moved only near turns or when you face the wrong way."
+      }
+     ],
+     "trap_check": "Found: Ord 2.0 (Riley Walz, 17 November 2026, free, iOS 27, AirPods with head tracking) steers any app's sound. It has 1 US rating and none in Japan or Germany, and I found no press about it. Audinav 2.0 (4 November 2026) steers with its own music or radio and has 0 ratings. AirCompass (GitHub, 15 December 2026) has 0 stars. A search limited to Google Play, Product Hunt and GitHub found nothing with users. A Japanese search found university papers and waveOut. A Chinese search found nothing. Large companies: none found shipping it. Google's glasses (November 2026) and Google Maps speak directions but say nothing of directional sound. Lists of new AirPods features in iOS 27 do not have it. Apple holds patents, including US 12,264,931, \"Navigation assistance using spatial audio\", granted 1 April 2025. HERE, Nokia and Sony have related patents or filings. Apple and Google could both ship it. The new copies are five to eight weeks old, so their lack of users is weak evidence either way.",
+     "different_now_version_already_exists": "yes, unused",
+     "what_a_general_assistant_cannot_do": "An assistant can speak the directions when asked. It cannot change where your own music seems to come from, or follow your head as you turn (inference).",
+     "how_it_could_be_built": "An iPhone app with the iOS 27 media device extension, AirPods head-motion data, and Apple Maps walking routes. It sets true direction from the way you are actually walking, so the compass matters less. It leaves the music alone on a straight road and moves it only near a turn or when you face the wrong way. A plain left-and-right version serves other earphones. The first test needs little: 20 people, two unknown 1.5 km routes each, one with Google Maps' voice and one with this. Count looks at the phone and wrong turns, then see who still uses it after a month.",
+     "ordinary_day": "You come out of a station you have never used, on the way to a clinic. You press play on your podcast and start to walk. The voice comes from your left, so you turn left without stopping to spin the phone round. You look at the street, not a screen. Near the corner the voice slides to the right, and you follow it. When you walk past the door, it falls behind you, and you turn back.",
+     "best_argument_against": "Spoken directions in Google Maps and taps from an Apple Watch are free and already let you keep the phone in your pocket. People mostly walk where they know the way. The full version needs AirPods and a new iPhone system, so it does not reach most people today. Ord already gives it away free and is unknown. GPS is poor among tall buildings, just where people get lost. Apple could forbid this use or ship its own. No study shows that people keep using it after the first few walks.",
+     "confidence_need_is_real_1_to_10": 6,
+     "confidence_something_is_different_1_to_10": 8,
+     "confidence_people_would_use_1_to_10": 5,
+     "confidence_can_be_built_1_to_10": 8
+    }
+   ],
+   "rejected": [
+    {
+     "product_or_need": "Find it again across everything you saw (Greplin/Cue, Atlas Recall, Rewind)",
+     "why_rejected": "Fails \"If nothing is different, it does not make the list.\" Microsoft ships the main part as Recall in Windows, and Chrome searches its own history (hunter's fact). On a phone, an outside app still cannot see other apps' screens (own knowledge, not checked)."
+    },
+    {
+     "product_or_need": "The world around you turned into music (RjDj 2008 to 2013, Inception app, Hear)",
+     "why_rejected": "Fails \"but the need is real\" and \"the vast majority of people\". The founder said in 2016 that it \"was attractive to a niche market\". Google's Lyria Camera (December 2025) is also gone. I found no evidence of a need."
+    },
+    {
+     "product_or_need": "One press, a surprising good page (StumbleUpon, 2001 to 30 June 2018)",
+     "why_rejected": "Fails \"If nothing is different, it does not make the list.\" Cloudhiker (34.9 million views) and Kagi Small Web already do it. Nothing new removes the cause of the decline."
+    },
+    {
+     "product_or_need": "One tap to tighten the privacy settings of all your accounts (Jumbo, 2019 to 2023)",
+     "why_rejected": "Fails \"say what is different now\" and \"It should also be exciting.\" It ended because people would not pay enough, and that has not changed. Kanary and Block Party's extension do parts of it. An assistant working in the browser can do the steps (inference)."
+    },
+    {
+     "product_or_need": "What are they building there? (EveryBlock 2008 to 2018, PlanningAlerts UK)",
+     "why_rejected": "Fails \"the vast majority of people\", and I found no measure of the need. Records differ from town to town. New ones are small: Town Crier UK (June 2026) has 10 ratings, Mapview Australia 47."
+    },
+    {
+     "product_or_need": "What illness is going round here this week (Google Flu Trends, Sickweather, FluStar)",
+     "why_rejected": "Fails \"but the need is real\", because nothing measured supports it, and \"It should also be exciting.\" Wastewater Trends has 9 ratings after two years, which is long enough to be a sign of weak demand."
+    },
+    {
+     "product_or_need": "Which teeth did I miss, with the brush you own (Brushlink, Oral-B position detection)",
+     "why_rejected": "Fails \"it died or almost nobody uses it\" and \"It should also be exciting.\" Large companies ship it with their own brushes: Oral-B's app has 204,554 US ratings and Sonicare's 59,928."
+    },
+    {
+     "product_or_need": "Adverts in your ears go quiet, in any app (Adblock Radio, 2018 to 2021)",
+     "why_rejected": "Extra lead from the same iOS 27 change, looked at briefly. Fails \"it died or almost nobody uses it\": Mutify on Android is reported to have over a million downloads (hunter), podcast apps sell skipping, and music services sell a tier without adverts. It is also close to the television idea that already fell."
+    }
+   ]
+  },
+  "hunt wanted-and-let-down": {
+   "notes_file": "/home/user/wheee/round-two/research/hunters/wanted-and-let-down.md",
+   "candidates": [],
+   "rejected": [
+    {
+     "product_or_need": "NEAREST MISS: Is there a hidden camera in this room? (a phone check of a hotel room or rental)",
+     "why_rejected": "The need is real and people were let down. One Google Play app shows 10M+ installs, 3.6 stars and 30.8K reviews (verified). The US App Store has about 45 such apps with 28,728 ratings together (verified by search). EFF tested the 20 most used on 6 December 2026: 'These apps worked so inconsistently that we can't in good faith recommend any of them' (verified). UCL's study (SOUPS, August 2026, full paper read, measured what 34 people did in a mock room) found they missed 66.7% of hidden devices by eye and still 58.8% with a detector; the phone camera-finder apps gave more false alarms. It fails on three points. (1) Nothing new removes the cause. In UCL's dark-room test, lens reflections from the disguised cameras 'were not visible even when the camera was active'. The research systems need more than an ordinary phone: LAPD 2021 needs a depth sensor (full paper read; the 88.9% is 8 of 9 objects scanned by an author, not by ordinary users), and SweepLED 2026 needs a case with 15 lights (abstract and KAIST release read; the paper was blocked). (2) The obvious new version is already on sale: the oldest app (2012, 1,890 US ratings, maker claims over 2 million downloads) compares a photo with known spy cameras; SpyFy (281) and CamSeek (43) also offer AI; an app that maps where you have looked came out on 29 November 2026 with 0 ratings. (3) The apps are not dead or unused, so it only partly fits 'tried but failed'. OPPO also shipped a Wi-Fi version in China in March 2022 (reported). A wrong 'nothing found' does harm. Scores: need 7, different 3, would use 6, can be built so that it works 2."
+    },
+    {
+     "product_or_need": "Type on a phone without looking or aiming (BlindType 2010, Fleksy 2012, Minuum 2013, FlickType 2018)",
+     "why_rejected": "Ended because the makers were bought or, for FlickType's iPhone keyboard in August 2021, blocked by Apple ('Apple has thrown us obstacle after obstacle', verified). Small language models now guess words from very sloppy taps (3-Key-Input, June 2026: 12.2% wrong words on 300 sentences, no people tested, verified). But neither cause of death has clearly gone. Several attempts also faded on Android, where nobody blocked them, which suggests weak demand (inference). New ones exist with little use: Finale 28, JustType 35, EFKey 169, Typewise 862 US ratings. Scores: need 5, different 6, use 4, build 5."
+    },
+    {
+     "product_or_need": "Navigation that stays quiet on roads you already know",
+     "why_rejected": "Weak demand: 84 votes in twelve years on Waze's idea board, and Waze said it 'doesn't fit on our roadmap'. Google published the idea in March 2021. All verified."
+    },
+    {
+     "product_or_need": "Lucid dreaming with sound cues (Remee and other crowdfunded masks)",
+     "why_rejected": "Already on sale as phone apps: Lucyd (July 2026, 98 US ratings), Oniri (3,888 ratings)."
+    },
+    {
+     "product_or_need": "Silent dictation by lip reading",
+     "why_rejected": "Voiceless does it on the phone since 2 December 2026 (14 ratings). Too new to call unused, and nothing it clearly lacks was found."
+    },
+    {
+     "product_or_need": "Where have I seen this actor before?",
+     "why_rejected": "Role Credits (August 2026, 4 ratings) and Callsheet (2,810 ratings) already do it."
+    },
+    {
+     "product_or_need": "Captions written by viewers on YouTube (removed September 2020)",
+     "why_rejected": "522,022 signatures (verified), but automatic captions and translation took over, and it needs other people."
+    },
+    {
+     "product_or_need": "Bring-back petitions for iOS 18 Photos, Musi and Apple Watch Walkie-Talkie",
+     "why_rejected": "The petitions are tiny: 498, 71 and 136 signatures (verified). A petition existing is not proof of wide demand."
+    },
+    {
+     "product_or_need": "Turn off sports commentators and keep the crowd noise",
+     "why_rejected": "A large company ships it. Samsung's 2026 televisions let you 'adjust the volumes of the individual commentator voices and background sound' (verified)."
+    },
+    {
+     "product_or_need": "Collision and lane warnings in an old car from the phone (iOnRoad 2011)",
+     "why_rejected": "Only thinly checked. US results were dash-cam recorders and apps for bought cameras; the British search gave no answer. The phone cannot run the camera behind a map app, which was one likely reason earlier ones failed and still holds (inference)."
+    },
+    {
+     "product_or_need": "The same takeaway meal compared across delivery apps",
+     "why_rejected": "FoodBoss is still listed (424 ratings), and the data belongs to the delivery companies."
+    },
+    {
+     "product_or_need": "About 24 others in the notes table (Pressy button, Reading Rainbow, Hemlis messenger, The Grid, Scanadu, Breathometer, YouTube dislikes, Apollo for Reddit, old Snapchat, unlimited photo storage and so on)",
+     "why_rejected": "Dropped at first look, mostly from recall and not from opened sources: a large company ships it, a used replacement exists, it needs hardware or other people, or the platform still refuses."
+    }
+   ],
+   "summary": "I hand back no candidate. I listed 35 products that many people wanted, searched the best six properly, and none passes honestly.\n\nThe nearest miss is \"Is there a hidden camera in this room?\". The need is strong and the let-down is well proven. One app has over 10 million installs. EFF's December 2026 test of 20 apps could not recommend any of them. In UCL's August 2026 study, 34 people still missed 58.8% of hidden devices with a detector, against 66.7% with their eyes alone. It fails because nothing new on an ordinary phone removes the cause: the lens glint is often not visible on a disguised camera, and the versions that work in research need extra hardware. Apps that use AI on a photo are already on sale. The notes explain this so that nobody needs to search it again.\n\nA lesson for the other hunters: UCL found that tools which name the thing and help you find it did far better than tools that only signal that something is there.\n\nGaps in my search:\n- Reddit could not be read, so its \"I wish there were an app\" threads are missing.\n- Crowdfunding was searched thinly: two English searches and one Japanese. I did not search Wadiz or Modian. So I have not shown that no failed crowdfunded app fits, only that I did not find one.\n- Product Hunt and Google Patents refused my searches, and the Chrome Web Store page came back without results.\n- Apple's search gave no answer for Germany, Japan and Brazil on the hidden camera lead.\n- I ran 30 web searches of the 40 allowed.\n\nI changed two files in the repository: the notes file, and reading-log.md through the log tool. I committed nothing. The source count is my own estimate.",
+   "considered_count": 37,
+   "sources_read": 60
+  },
+  "prove what-you-told-sam-2": {
+   "notes_file": "round-two/research/prove/what-you-told-sam-2.md",
+   "group_claimed": "Never done",
+   "verdict": "stands only in a narrower form",
+   "narrower_form": "Only the join of three parts looks new. The words come from help you really gave a real friend. The app picks out those moments and matches them to today's trouble. It then shows what the friend wrote back later. Handing back your own old words, asking one exported chat a question, and showing the original messages all exist already.",
+   "reason": "I found no product, add-on, open project, patent or study that does the same thing. But several small tools now answer any question from one exported chat and show the original messages (WhatsApp Ask, Ask Pip, Staty, Lembic). One typed question would probably get most of the way; I did not test that. Two diary apps, Echo and Offscript, already show you your own old words when a trouble returns, and have 0 to 1 ratings per store checked. Offscript would need only a chat import to come very close. The nearest study of recalling help you gave (168 students) found no overall gain, and people who seldom seek help scored lower than their comparison group. In one real archive of about 20 years, supportive or mentoring days were about 2 in 100. The new part is therefore small, easy to copy and unproven. Reddit, X and many patent searches were blocked, so I am only 5 out of 10 sure that it is new.",
+   "confidence_it_is_new_1_to_10": 5,
+   "matches": [
+    {
+     "name": "Offscript: Mindful Journal",
+     "maker": "Arctura Technologies",
+     "dates": "25 Sept 2026, version 3.7.4 of 23 Dec 2026",
+     "kind": "product",
+     "what_it_does": "Under a new note it shows a related line you wrote before, always in your own words, found on the phone. It asks later how things turned out. It imports from other diaries.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "It is a diary, not messages to a friend. Its listing names no chat import. The outcome is your own, not the friend's reply.",
+     "use_evidence": "1 rating in the US, 1 in Japan, 0 in Korea",
+     "tag": "V",
+     "url": "https://apps.apple.com/us/app/offscript-mindful-journal/id6791363943"
+    },
+    {
+     "name": "Echo - Ask Your Past Self",
+     "maker": "One developer, China",
+     "dates": "China 29 Aug 2026, US 25 Oct 2026",
+     "kind": "product",
+     "what_it_does": "You ask 'How did I get through it last time?' and it answers, showing the diary entries it quoted, word for word.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "It reads what you wrote to yourself, not to a friend. A machine writes a reply around the quotes, on a server.",
+     "use_evidence": "0 US ratings, 1 in China",
+     "tag": "V",
+     "url": "https://apps.apple.com/us/app/echo-ask-your-past-self/id6805437358"
+    },
+    {
+     "name": "WhatsApp Ask",
+     "maker": "RobertoReale",
+     "dates": "27 Sept 2026, updated 19 Dec 2026",
+     "kind": "open source",
+     "what_it_does": "Asks Claude about one exported WhatsApp chat. Every answer cites the original messages, and each can be opened with the messages around it.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "It is a general question box. It names no advice use and does not look for help you gave. A machine writes the answer.",
+     "use_evidence": "0 stars",
+     "tag": "V",
+     "url": "https://github.com/RobertoReale/whatsapp-ask"
+    },
+    {
+     "name": "Chat Inspector: AI Analyzer (Ask Pip)",
+     "dates": "2026",
+     "kind": "product",
+     "what_it_does": "Imports WhatsApp, Instagram, Snapchat or Messenger chats. Ask anything, and Pip answers from your messages.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "It is made to judge the relationship, not to return your own advice.",
+     "use_evidence": "1K+ installs on Google Play, no rating shown",
+     "tag": "V",
+     "url": "https://play.google.com/store/apps/details?id=com.IntelliChat.ChatAnalysisAI"
+    },
+    {
+     "name": "Staty - Chat Statistics",
+     "dates": "9 Jan 2026 (German App Store), chat assistant in version 1.4.0 of 1 Aug 2026",
+     "kind": "product",
+     "what_it_does": "Takes a WhatsApp export and answers plain questions about the chat.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Statistics come first. Its examples are who texts first and who said I love you first.",
+     "use_evidence": "6 ratings in Germany",
+     "tag": "V",
+     "url": "https://apps.apple.com/de/app/staty-chat-statistics/id6757274430"
+    },
+    {
+     "name": "Lembic",
+     "kind": "product",
+     "what_it_does": "A Mac app that exports one iMessage thread for ChatGPT, Claude or Gemini. A ready prompt pulls out every message on a topic, with dates and quotes.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "You must think of asking. Nothing is aimed at help you gave.",
+     "use_evidence": "None seen",
+     "tag": "V",
+     "url": "https://textstoai.com/"
+    },
+    {
+     "name": "Dear Alex",
+     "maker": "buzludeniz",
+     "dates": "Nov 2026",
+     "kind": "open source",
+     "what_it_does": "You coach an invented friend, then your own sentences come back to you as a letter.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "The friend is invented and the advice is typed for the app. Known from the first check and not re-opened by me.",
+     "use_evidence": "0 stars, from the first check",
+     "tag": "R",
+     "url": "https://github.com/buzludeniz/dear-alex"
+    },
+    {
+     "name": "WhatsApp Conversation Analyzer",
+     "maker": "Moa1er",
+     "dates": "Aug 2026",
+     "kind": "open source",
+     "what_it_does": "Answers questions about a chat with numbered messages as proof, on your own computer.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "General questions only.",
+     "use_evidence": "0 stars",
+     "tag": "V",
+     "url": "https://github.com/Moa1er/whatsapp-conversation-analyzer"
+    },
+    {
+     "name": "WeChat's helper Xiaowei",
+     "maker": "Tencent",
+     "dates": "Trial since June 2026",
+     "kind": "feature of a large product",
+     "what_it_does": "Inside one friend's chat you ask in plain words and it finds messages with their times.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Tencent staff say it reads the recent chat only. It is not aimed at your own advice.",
+     "use_evidence": "Trial. No figures seen.",
+     "tag": "V for the news reports",
+     "url": "https://news.qq.com/rain/a/20260625A06I2900"
+    },
+    {
+     "name": "Relive: Chat Memories",
+     "dates": "16 Nov 2026, version 1.3.0 of 9 Dec 2026",
+     "kind": "product",
+     "what_it_does": "Imports a WhatsApp or Telegram chat and shows real words from a random day or the same date in earlier years. It never invents replies.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Not matched to a trouble, and not limited to help you gave.",
+     "use_evidence": "0 US ratings, 10+ installs on Google Play",
+     "tag": "V",
+     "url": "https://apps.apple.com/us/app/relive-chat-memories/id6821738274"
+    },
+    {
+     "name": "미광 일기",
+     "dates": "2 Nov 2026",
+     "kind": "product",
+     "what_it_does": "A Korean diary that answers only from your own entries, with the sentences as proof, and searches by meaning.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "A diary, not messages to a friend.",
+     "use_evidence": "0 ratings",
+     "tag": "V",
+     "url": "https://apps.apple.com/kr/app/id6822642187"
+    },
+    {
+     "name": "Patent US10853717B2: chat bot of a specific person",
+     "maker": "Microsoft",
+     "kind": "patent or announced only",
+     "what_it_does": "A chat bot built from emails, texts and letters. The person may be oneself at an earlier age.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "It copies style and writes new words. I saw nothing on showing real messages or help given. I could not see the claims.",
+     "tag": "R",
+     "url": "https://patents.google.com/patent/US10853717B2/en"
+    }
+   ],
+   "facts_checked": [
+    {
+     "claim": "Nobody offers your own real words to a friend, matched to your trouble today, with the friend's later reply.",
+     "what_i_found": "Nothing the same turned up in app stores, add-on stores, GitHub, the patents I could reach, hackathon sites or web searches in ten languages. Reddit, X and many patent searches were blocked.",
+     "holds": "partly"
+    },
+    {
+     "claim": "No study has tested rereading advice you really gave to someone else.",
+     "what_i_found": "28 searches of OpenAlex and PubMed and one web search found none. Two studies come closer than those in the notes: both had people recall help they gave, not reread it.",
+     "holds": "yes"
+    },
+    {
+     "claim": "Being reminded of help you gave a friend makes you kinder to yourself.",
+     "what_i_found": "Hermanto and Zuroff: 168 students, eight times in four days, no overall effect (p = .95). People who seldom seek help scored lower than their comparison group (17.65 against 19.57). Breines and Chen found small gains minutes later in groups of 58 and 32 students. All of it is mostly what people said.",
+     "holds": "partly",
+     "url": "https://doi.org/10.82308/15727"
+    },
+    {
+     "claim": "The 2025 self-clone study (180 people) found no overall difference, and a gain only among the 53% who believed the copy.",
+     "what_i_found": "The paper says the same. Engagement was 23.35 for the plain chatbot against 25.03 and 25.34 for believers, who were 64 of 120.",
+     "holds": "yes",
+     "url": "https://arxiv.org/html/2509.06393v1"
+    },
+    {
+     "claim": "LINE has a prototype that reads chats for what people worried about and how they supported each other.",
+     "what_i_found": "The release of 28 August 2026 says this. It makes a short memory film. It is due in steps within the business year.",
+     "holds": "yes",
+     "url": "https://www.lycorp.co.jp/ja/news/release/020773/"
+    },
+    {
+     "claim": "Old chats hold enough real help to show.",
+     "what_i_found": "One man's archive of 1.2 million messages over about 20 years had 5,695 tagged conversation days. Only 59 were one-sided supportive days and 50 were mentoring days, about 2 in 100. This is one person only, and mixed days may hold more.",
+     "holds": "partly",
+     "url": "https://drobinin.com/posts/am-i-a-bad-friend/"
+    },
+    {
+     "claim": "A large company has shipped or announced the same thing since July 2026.",
+     "what_i_found": "Not found for Tencent, LINE, Meta, Samsung, Microsoft, Kakao, Huawei or ByteDance. Naver and Xiaomi had one search each. Amazon was not searched.",
+     "holds": "no"
+    }
+   ],
+   "key_sources_reopened": [
+    {
+     "title": "Talking to an AI Mirror (Shirvani and others, 2025)",
+     "url": "https://arxiv.org/html/2509.06393v1",
+     "what_the_notes_claim": "180 people, no overall difference from a plain counsellor chatbot, and a gain only among those who believed the copy.",
+     "what_it_says": "The same. There were no significant differences between conditions when people were not split by belief. The friend was invented and the words were machine-made.",
+     "measured_what_people_did_or_what_they_said": "Mostly what they said, on engagement scales",
+     "read_in_full": false
+    },
+    {
+     "title": "Exploring Solomon's paradox (Grossmann and Kross, 2014)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/24916084/",
+     "what_the_notes_claim": "Three experiments with 104, 120 and 469 people. People reason more wisely about a friend's trouble than their own, and stepping back in the mind closes most of the gap.",
+     "what_it_says": "The abstract agrees: three experiments, N = 693, and self-distancing eliminated the gap. I re-opened the abstract only.",
+     "measured_what_people_did_or_what_they_said": "What they said about imagined cases, according to the notes",
+     "read_in_full": false
+    },
+    {
+     "title": "LINE press release, eight new assistant prototypes, 28 August 2026",
+     "url": "https://www.lycorp.co.jp/ja/news/release/020773/",
+     "what_the_notes_claim": "A prototype reads chats for what you worried about and how you supported each other, and makes a keepsake video.",
+     "what_it_says": "The same. It is a prototype, planned in steps within the business year.",
+     "measured_what_people_did_or_what_they_said": "Not a study",
+     "read_in_full": true
+    },
+    {
+     "title": "Echo - Ask Your Past Self, App Store listing",
+     "url": "https://apps.apple.com/us/app/echo-ask-your-past-self/id6805437358",
+     "what_the_notes_claim": "It answers from your diary and shows the quoted entries word for word.",
+     "what_it_says": "The same. It is a diary, with 0 US ratings.",
+     "measured_what_people_did_or_what_they_said": "Not a study",
+     "read_in_full": true
+    }
+   ],
+   "limited_searches_run": [
+    "Google Play by script: 103 wordings in 13 or more languages, 1,960 different apps. Nothing the same. New near matches: Staty, Chat Inspector, Voice Journal.",
+    "Apple's search interface: 92 calls in 16 countries, 1,363 apps (3 calls failed, 17 empty). Nothing the same.",
+    "Chrome Web Store: 30 wordings, 215 add-ons. Nothing the same. Several ask-your-chat tools for WhatsApp Web and Telegram Web.",
+    "Firefox add-ons: the same 30 wordings, 242 add-ons. Nothing.",
+    "Edge add-ons: 3 wordings through a real browser. Nothing. Thin.",
+    "Google Patents: about 28 queries in English, Japanese, Chinese and Korean, about half blocked. Nothing close.",
+    "Patent sites by web search: 3 searches. Nothing close.",
+    "GitHub: about 34 wordings, many returning 0. Two new projects that question a WhatsApp chat.",
+    "Hacker News: 20 wordings since 2020. Nothing.",
+    "OpenAlex 25 searches and PubMed 3. Two new studies on recalling help given. None on rereading real advice.",
+    "Hackathon sites (Devpost, ETHGlobal, lablab, DoraHacks, Unstop): 2 web searches. Nothing the same.",
+    "Launch sites (Product Hunt, Peerlist, BetaList, Indie Hackers and others): 1 web search. Nothing the same.",
+    "Custom ChatGPT store: 1 web search. Nothing. The store cannot be browsed from here.",
+    "Xiaohongshu, Weibo, Douban, Zhihu and Bilibili: 1 web search. Nobody found using their own old advice.",
+    "note.com, Zenn, Qiita, Hatena, Ameblo and Togetter: 1 web search. People study themselves from LINE chats, but not their own advice.",
+    "Open web: one search each in German, French, Spanish, Portuguese, Hindi, Russian and Korean, and several in Japanese, Chinese and English. Nothing the same.",
+    "X, Threads, Bluesky and Tumblr: 1 search, rejected by the network. Not searched.",
+    "Reddit: 1 limited search rejected and pages refused. Not really searched."
+   ],
+   "assistants_checked": "Read about, not tried on a real chat. Tencent's Xiaowei answers inside one WeChat chat but seems limited to recent messages. WhatsApp Side Chat was in small tests in May and June 2026, and I found no later news. Meta Muse in Instagram handles saved posts and plans. Samsung's Now Nudge recalls facts for replies and forms, and Bixby may get a memory (reported). Microsoft 365 Copilot has a communication memory for work accounts. LINE has a chat video prototype and a mood reading of recent talk (reported). Kakao, Huawei and ByteDance handle plans, reminders and errands. Naver and Xiaomi had one search each with nothing found. Amazon was not searched. None offers your own old advice unasked. A general assistant given one exported chat could probably do much of this if asked (my inference).",
+   "where_the_first_search_was_thin": "Both earlier checks missed plain ask-your-exported-chat tools such as Staty, Chat Inspector and WhatsApp Ask. They also missed two studies on recalling help you gave, which test the idea more closely than most studies they cite. Patents were hardly looked at. They are better covered now, but still not well.",
+   "could_not_check": [
+    "WIPO, Espacenet and Justia refused access. Lens, FreePatentsOnline and KIPRIS gave nothing. The US patent office search returned errors. The Japanese patent office was opened but not searched.",
+    "About half of the Google Patents queries were blocked. The claims of US10853717B2, KR102975950B1 and JPWO2019082687A1 were not seen.",
+    "Reddit and X were not really searched. That is where stories of doing this by hand would most likely be.",
+    "Xiaohongshu and WeChat mini-programs were reached only through one web search. The Huawei and Xiaomi app stores were not opened.",
+    "The custom ChatGPT store cannot be browsed from here.",
+    "Amazon was not searched.",
+    "Whether WhatsApp Side Chat is open to everyone, and how far back WeChat's Xiaowei can read.",
+    "No app was run and no assistant was tried on a real chat. Descriptions are the makers' own words."
+   ],
+   "languages": [
+    "English",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Hindi",
+    "Russian",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Italian",
+    "Indonesian",
+    "Turkish",
+    "Vietnamese"
+   ],
+   "wordings_used": [
+    "the advice I gave my friend",
+    "my own advice",
+    "what you told friends",
+    "comfort words you sent",
+    "be your own friend",
+    "past self",
+    "message previously sent by the user to another person (patent wording)",
+    "eigener Rat, früheres Ich, eigene Worte",
+    "mes conseils, moi du passé, mes propres mots",
+    "mis propios consejos, yo del pasado",
+    "meus conselhos, eu do passado",
+    "अपनी ही सलाह, पुरानी चैट",
+    "мои советы, прошлый я, свои слова",
+    "安慰别人的话, 劝别人 劝自己, 自己说过的话",
+    "友達を励ました自分の言葉, 過去の自分, 自分に相談",
+    "친구에게 해줬던 위로 말, 내가 한 조언, 과거의 나"
+   ],
+   "sources_read": 72
+  },
+  "prove walk-me-back-2": {
+   "notes_file": "/home/user/wheee/round-two/research/prove/walk-me-back-2.md",
+   "group_claimed": "Never done",
+   "verdict": "stands only in a narrower form",
+   "confidence_it_is_new_1_to_10": 3,
+   "reason": "For a lost thing, which is the first use the candidate names, it has been done. At least seven makers have built it since January 2024. The closest, Lost Item Helper from Taiwan, is live and free. It says 'We will help you reconstruct what happened', asks one question at a time built from your last answer, and sends you back to 'the moment in your memory' (verified). None of them shows real use: the most used had 200+ conversations in almost three years, two are dead, and the live ones show no user figures. I did not find one voice that both speaks and listens, keeps to the real method, never suggests an answer, and serves half-forgotten moments that are not lost things (what the doctor said, who that man was, what your father said). That remainder is thin. In a small 2026 study of 28 people, a chatbot told to follow a police interview guide helped no more than the plain chatbot (24.20 against 24.23 right out of 50). A general voice assistant can probably already hold such a talk if asked (my inference). I found no sign that people want it as a separate product. 'Never done' must not be claimed for lost things. It should not move to 'tried before, now possible' either, because I found nothing that is clearly different now.",
+   "narrower_form": "One voice that speaks and listens, leads you back by the real interview method and never suggests an answer, for half-forgotten moments of daily life that are not lost objects: what the doctor said, who that man was, what your father said that day.",
+   "matches": [
+    {
+     "name": "Lost Item Helper (Lost Item AI)",
+     "maker": "Wang Hsiang Ho, Cousin Eter Studio, Taiwan",
+     "dates": "2026, live; research code since 29 August 2026",
+     "kind": "product",
+     "url": "https://lost-item-ai.cousin-eter-studio.workers.dev",
+     "what_it_does": "Free website, no account, Chinese and English. Three opening questions, then up to three AI rounds built only from your answers, with 'one useful next question'. 'Before searching, return to the moment in your memory.' Keeps what you remember apart from guesses.",
+     "use_evidence": "No figures shown. Feedback form not available yet. Research code has 1 star.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Typed; I found no speech in its code. Lost things only. It also shows possible places.",
+     "tag": "verified"
+    },
+    {
+     "name": "Spot",
+     "maker": "All Turtles, London and San Francisco",
+     "dates": "February 2018, live",
+     "kind": "product",
+     "url": "https://www.talktospot.com/",
+     "what_it_does": "Chatbot that ran a cognitive interview with follow-up questions and no leading. The home page now sells AI-driven intake and case handling.",
+     "use_evidence": "Maker claims 50,000+ employees supported.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "For incidents at work, sold to employers. Not for everyday forgetting.",
+     "tag": "verified: home page opened again; the memory interview part comes from the first check"
+    },
+    {
+     "name": "Treasure-Finder Extraordinaire",
+     "maker": "Keith Crowe",
+     "dates": "Recorded since 13 January 2024; closed with all custom GPTs on 11 December 2026",
+     "kind": "dead product",
+     "url": "https://gptstore.ai/gpts/knJ7S5Zag-treasure-finder-extraordinaire",
+     "what_it_does": "'Your ultimate lost-item detective! Just describe the missing object, and I'll guide you through places to check, questions to jog your memory, and creative ways to find it.' A copy adds misplaced ideas and forgotten plans.",
+     "use_evidence": "200+ conversations in all, no ratings.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Also suggests places. No named interview method. Mostly lost things.",
+     "tag": "verified"
+    },
+    {
+     "name": "Guided GPT witness assistant",
+     "maker": "Zhou and others, CHI 2026",
+     "dates": "January 2026",
+     "kind": "research prototype",
+     "url": "https://arxiv.org/abs/2601.21460",
+     "what_it_does": "GPT-4 told to follow a police first-interview guide: open questions, follow what was said, do not lead.",
+     "use_evidence": "28 people in a lab. No gain over plain GPT-4.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Research only, typed, a crime film and not daily life.",
+     "tag": "verified"
+    },
+    {
+     "name": "What Was It Again?",
+     "maker": "Little Better Studio",
+     "dates": "Version 1.0.1, 7 September 2026",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/id6808445502",
+     "what_it_does": "iPhone app that 'starts from the moment you have already forgotten'.",
+     "use_evidence": "0 ratings.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Found by the first check; I only confirmed that the listing holds. It is not the spoken interview.",
+     "tag": "verified: listing opened again"
+    },
+    {
+     "name": "Retrace My Steps",
+     "maker": "lakshya-aran",
+     "dates": "8 November 2026, live",
+     "kind": "open source",
+     "url": "https://lakshya-aran.github.io/retrace-app/",
+     "what_it_does": "'Asks one small question at a time, rebuilds the journey you took since you last had the item, and ranks the places to look first.'",
+     "use_evidence": "0 stars.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "You tap answers from fixed lists. No voice. Lost things only. It guesses places.",
+     "tag": "verified"
+    },
+    {
+     "name": "Lost Memory",
+     "maker": "Safak Seyrek",
+     "dates": "Two entries; closed 11 December 2026",
+     "kind": "dead product",
+     "url": "https://gptstore.ai/gpts/dw3npA3l5k-lost-memory",
+     "what_it_does": "'Lost a memory? Let's find it together!' 'Let's rediscover your memories, step by step.' One starter is 'I'm recalling an event, it involved...'",
+     "use_evidence": "10+ conversations.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Mostly names of films, songs and games.",
+     "tag": "verified"
+    },
+    {
+     "name": "Lost-Item Detective",
+     "maker": "yuvalpeleg1",
+     "dates": "2 August 2026",
+     "kind": "open source",
+     "url": "https://raw.githubusercontent.com/yuvalpeleg1/lost-item-detective/main/README.md",
+     "what_it_does": "AI detective chat with targeted questions, recorded clues and a ranked search plan.",
+     "use_evidence": "0 stars.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Typed, runs on your own computer, lost things only.",
+     "tag": "verified"
+    },
+    {
+     "name": "Finderian",
+     "maker": "David Lu",
+     "dates": "About February 2026, dead",
+     "kind": "dead product",
+     "url": "https://www.producthunt.com/posts/1092115",
+     "what_it_does": "'Rebuilding what you did and where you were, then telling you where to look.' 4.99 dollars.",
+     "use_evidence": "0 to 1 votes. Its address may be for sale.",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "Tells you the answer. Lost things only.",
+     "tag": "verified; the first hunter wrongly listed it as a stored-record app"
+    },
+    {
+     "name": "Find-It-Now Wizard",
+     "maker": "Keith Crowe",
+     "dates": "Closed 11 December 2026",
+     "kind": "dead product",
+     "url": "https://gptstore.ai/gpts/90jNo7rcU9-find-it-now-wizard",
+     "what_it_does": "'Aids in retrace steps to find lost items.'",
+     "use_evidence": "60+ conversations, one rating.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Lost things only, also suggests places.",
+     "tag": "verified"
+    },
+    {
+     "name": "Memry",
+     "maker": "Tony Azuike Okfor",
+     "dates": "30 November 2026",
+     "kind": "product",
+     "url": "https://apps.apple.com/us/app/id6834042080",
+     "what_it_does": "Voice memory journal. An AI companion asks open-ended questions about your memories.",
+     "use_evidence": "1 US and 3 UK ratings.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "For moments you want to keep, not for something you cannot reach.",
+     "tag": "verified"
+    },
+    {
+     "name": "MemoryMate",
+     "maker": "Research team, Chinese-language study",
+     "dates": "December 2026",
+     "kind": "research prototype",
+     "url": "https://arxiv.org/abs/2612.38782",
+     "what_it_does": "Guides you by conversation to recall what lies behind your own photos.",
+     "use_evidence": "30 people in a lab, 12 in the field.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Needs a photo.",
+     "tag": "verified, main parts read"
+    },
+    {
+     "name": "Memologue",
+     "maker": "Research team",
+     "dates": "December 2026",
+     "kind": "research prototype",
+     "url": "https://arxiv.org/abs/2612.33277",
+     "what_it_does": "Live voice conversation about your own photos.",
+     "use_evidence": "12 adults for 7 days.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Starts from a photo.",
+     "tag": "verified, abstract only"
+    },
+    {
+     "name": "ClueFinder.ai",
+     "dates": "About December 2025 or January 2026",
+     "kind": "dead product",
+     "url": "https://www.producthunt.com/posts/1057703",
+     "what_it_does": "A recovery plan for a lost thing.",
+     "use_evidence": "5 votes. Site returned error 522.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Gives a plan, does not bring back a memory.",
+     "tag": "verified"
+    },
+    {
+     "name": "Lost Item Finder Chatbot",
+     "maker": "yuvrajsinghkaushal1770-create",
+     "dates": "March 2026",
+     "kind": "open source",
+     "url": "https://raw.githubusercontent.com/yuvrajsinghkaushal1770-create/lost-item-finder-ai/main/README.md",
+     "what_it_does": "Five fixed questions, then a guess.",
+     "use_evidence": "1 star.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Fixed questions, typed, lost things only.",
+     "tag": "verified"
+    },
+    {
+     "name": "RemiVoice",
+     "maker": "Research team",
+     "dates": "August 2026",
+     "kind": "research prototype",
+     "url": "https://arxiv.org/abs/2608.15273",
+     "what_it_does": "Voice-first reminiscence for people with mild dementia.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Comfort and exercise, not getting one thing back.",
+     "tag": "verified, abstract only"
+    }
+   ],
+   "facts_checked": [
+    {
+     "claim": "Never done, for any half-forgotten thing in everyday life",
+     "what_i_found": "For lost things it has been done at least seven times since January 2024, with little or no visible use. For other half-forgotten moments I found nothing the same by voice.",
+     "holds": "partly",
+     "url": "https://lost-item-ai.cousin-eter-studio.workers.dev"
+    },
+    {
+     "claim": "The interview method helps ordinary people remember more",
+     "what_i_found": "Goldfarb and others 2024: 268 people aged 9 to 89, 9.19 contacts named with the method and 6.83 without; leading yourself did as well as a live interviewer. The authors could not check whether the names were right. Fisher and others 2000 and Mosser 2017 point the same way (abstracts only).",
+     "holds": "partly",
+     "url": "https://doi.org/10.1038/s41598-024-55267-3"
+    },
+    {
+     "claim": "A chatbot that follows the interview method beats a plain chatbot",
+     "what_i_found": "CHI 2026, 28 people: 24.20 right with the guide, 24.23 with plain GPT-4, no difference. Small, typed, a 36-second film, and no group without a chatbot.",
+     "holds": "no",
+     "url": "https://arxiv.org/abs/2601.21460"
+    },
+    {
+     "claim": "The method has been tested on lost objects",
+     "what_i_found": "I found no such test. Against the need: Tenney 1984 (281 young and 153 old people, questionnaire, abstract only) found that more of the old people had found things in plain sight, in the proper place or where they had already looked. That is a failure of looking.",
+     "holds": "no",
+     "url": "https://doi.org/10.1111/j.2044-835x.1984.tb00533.x"
+    },
+    {
+     "claim": "Everyday forgetting is common and matters to people",
+     "what_i_found": "Mogle and others 2023: 2,018 adults, 8 days of daily questions. Forgetting where something was placed on 15.0% of days, but interference with the day was 2.04 and irritation 3.28 on a scale of 10. Common, but small.",
+     "holds": "partly",
+     "url": "https://doi.org/10.1186/s12877-023-04363-6"
+    },
+    {
+     "claim": "General assistants just guess when asked where the keys are",
+     "what_i_found": "Mixed. The maker of Lost Item AI found that the model often asks a recall question without being told to. Wenhui Daily reports DeepSeek listing likely places, with three different answers to one person. No direct test or transcript found.",
+     "holds": "partly",
+     "url": "https://lost-item-ai-research.vercel.app/findings"
+    },
+    {
+     "claim": "Patents block or already claim this",
+     "what_i_found": "Claims of US 11,133,099, US 11,366,634 and US 2021/0349686 read. All need a stored record of your activities, speech or text. None claims questioning a person who has no record. Patents they cite were not opened.",
+     "holds": "no",
+     "url": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11133099"
+    },
+    {
+     "claim": "A large company ships or has announced it",
+     "what_i_found": "None found. Google, Amazon and Huawei record first or search your cameras, notes and photos. Meta, Apple and Samsung seen by headline only. Nothing found for Xiaomi and ByteDance.",
+     "holds": "no",
+     "url": "https://www.remio.ai/post/google-home-memory-adds-personal-camera-searches"
+    },
+    {
+     "claim": "Finderian is an app that stores records (first hunter)",
+     "what_i_found": "Wrong. It rebuilt what you did and where you were after the loss. It is dead.",
+     "holds": "no",
+     "url": "https://www.producthunt.com/posts/1092115"
+    },
+    {
+     "claim": "OpenAI closed custom GPTs",
+     "what_i_found": "Yes, for all plans on 11 December 2026. Plugins replace them. So the GPT matches are gone from ChatGPT.",
+     "holds": "yes",
+     "url": "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    }
+   ],
+   "key_sources_reopened": [
+    {
+     "title": "Zhou and others, CHI 2026: guided GPT for witnesses (new, not in the earlier notes)",
+     "url": "https://arxiv.org/abs/2601.21460",
+     "what_the_notes_claim": "Not in the earlier notes.",
+     "what_it_says": "28 people, 13 with plain GPT-4 and 15 with the guided one. 24.20 against 24.23 right answers out of 50, no difference. In the guided group, how clear people felt matched how right they were (r = .55).",
+     "measured_what_people_did_or_what_they_said": "What people did: a recognition test an hour later.",
+     "read_in_full": false
+    },
+    {
+     "title": "Goldfarb and others 2024",
+     "url": "https://doi.org/10.1038/s41598-024-55267-3",
+     "what_the_notes_claim": "The method brought back more contacts, also when people led themselves.",
+     "what_it_says": "Holds. 268 people, 9.19 against 6.83. Self-led 7.99 against interviewer 8.00. The authors could not check accuracy. I reopened the full text and reread the methods, main results and limits.",
+     "measured_what_people_did_or_what_they_said": "What people recalled, not checked for truth.",
+     "read_in_full": false
+    },
+    {
+     "title": "Mogle and others 2023",
+     "url": "https://doi.org/10.1186/s12877-023-04363-6",
+     "what_the_notes_claim": "Memory lapses are common in daily life and bother people little.",
+     "what_it_says": "Holds. 2,018 adults, lapses on 40.9% of daily reports, where something was placed on 15.0% of days, interference 2.04 out of 10. I reopened the full text and reread the methods and main results.",
+     "measured_what_people_did_or_what_they_said": "What they said, in daily questions.",
+     "read_in_full": false
+    },
+    {
+     "title": "Wenhui Daily, January 2026, on asking DeepSeek for lost things",
+     "url": "https://www.shobserver.cn/wx/detail.do?id=1056240",
+     "what_the_notes_claim": "People ask DeepSeek to find lost things and it guesses.",
+     "what_it_says": "Holds. It lists likely places from the thing, time and place given. One person got three different answers.",
+     "measured_what_people_did_or_what_they_said": "A news report of what people did, no count.",
+     "read_in_full": true
+    },
+    {
+     "title": "What Was It Again? store entry",
+     "url": "https://apps.apple.com/us/app/id6808445502",
+     "what_the_notes_claim": "Starts from the moment you have already forgotten, no users visible.",
+     "what_it_says": "Holds. Version 1.0.1, 7 September 2026, 0 ratings.",
+     "measured_what_people_did_or_what_they_said": "Neither, a store entry.",
+     "read_in_full": true
+    },
+    {
+     "title": "Retrace My Steps read-me",
+     "url": "https://raw.githubusercontent.com/lakshya-aran/retrace-app/main/README.md",
+     "what_the_notes_claim": "Known by its short description only.",
+     "what_it_says": "One small question at a time, tap answers, asks how sure you are, ranks places. No voice. Live as a website.",
+     "measured_what_people_did_or_what_they_said": "Neither, the maker's own text.",
+     "read_in_full": true
+    },
+    {
+     "title": "Talk to Spot home page",
+     "url": "https://www.talktospot.com/",
+     "what_the_notes_claim": "A cognitive interview chatbot, alive, sold to employers.",
+     "what_it_says": "Alive and sold to companies. The home page now speaks of 'proven investigative methods' and case handling, not of memory.",
+     "measured_what_people_did_or_what_they_said": "Neither, the maker's own text.",
+     "read_in_full": true
+    }
+   ],
+   "assistants_checked": "No live test was possible, and I found no direct test or transcript of someone saying only 'help me remember where I put my keys'. Indirect evidence: plain GPT often asks a recall question without being told to (Lost Item AI maker's trials with gpt-5.4-mini, no count given; CHI 2026, where people used plain GPT 'as a recall coach'). DeepSeek lists likely places and gave one person three different answers (Wenhui Daily, January 2026). Doubao gives general advice and Huawei Xiaoyi searches your saved notes (Mydrivers, September 2026). Claude suggested and wrote a Bluetooth signal meter for a lost phone (Business Today, August 2026). Alexa returns only what you told it earlier. Google Home searches its memory and your cameras. I found no assistant maker that ships or has announced recall by questions.",
+   "limited_searches_run": [
+    "gptstore.ai own search, about 47 wordings in 9 languages: Treasure-Finder Extraordinaire, Find-It-Now Wizard, Lost Memory, word and film finders",
+    "GPTStore and YesChat address lists, 109,048 addresses scanned by name only: the same ones",
+    "chatgpt.com and GPT lists, 3 web searches: nothing more",
+    "gptstore.ai plugin search (plugins replaced GPTs): nothing",
+    "Apple App Store, 210 calls in 21 countries (10 failed), 3,157 apps, descriptions scanned by script: Memry, otherwise record-first apps",
+    "Google Play, 2 web searches and 9 listings opened: record-first only",
+    "GitHub, about 43 wordings in 8 languages: Retrace My Steps, Lost-Item Detective, Lost Item AI, Lost Item Finder Chatbot, XUNWU",
+    "Product Hunt, Devpost and BetaList, 1 web search and 5 pages opened: Finderian, ClueFinder.ai",
+    "skills.sh, 10 wordings: nothing",
+    "Hacker News, 14 wordings: no product",
+    "Chrome, Firefox and Edge add-ons, 1 web search: nothing",
+    "Alexa skills, 1 web search: record-first or ring-a-tag only",
+    "OpenAlex, about 20 wordings: Tenney 1984, Fisher 2000, Mosser 2017, RemiVoice, Memologue",
+    "PubMed, 3 wordings: nothing more",
+    "arXiv, 9 tries of which 3 answered: MemoryMate",
+    "Patents, 1 web search and 3 opened with claims read: all need a stored record",
+    "Reddit, X, Threads and Quora, 1 limited web search: refused, so not covered directly"
+   ],
+   "wordings_used": [
+    "Ordinary: help me remember where I put it; retrace my steps; jog my memory; walk me back; where did I leave it; what did I forget",
+    "Developer: lost item detective; memory interviewer; guided recall voice agent; recall coach",
+    "Researcher: self-administered cognitive interview; context reinstatement; memory elicitation",
+    "Patent: memory recall assistance; prompting a user with cues to recall an event or object location",
+    "Chinese: 帮我回忆; 想起来; 找东西 AI; 寻物助手; 东西放哪了; 失物侦探; 认知访谈; 找回记忆; 記憶重建; 尋物推理",
+    "Japanese: 思い出す; 探し物 AI; 失くし物 探偵; どこに置いた; 記憶をたどる; 認知面接",
+    "Korean: 기억 찾기; 잃어버린 물건 AI; 어디 뒀더라; 되짚어; 인지면담; 깜빡",
+    "German: Schlüssel verlegt; erinnern helfen; kognitives Interview",
+    "French: où ai-je mis; objet perdu; objet égaré; trou de mémoire; entretien cognitif",
+    "Spanish: dónde dejé; ayúdame a recordar; reconstruir tus pasos; entrevista cognitiva",
+    "Portuguese: onde deixei; me ajude a lembrar; refazer os passos; esqueci",
+    "Russian: помоги вспомнить; куда положил; где я оставил",
+    "Hindi: भूल गया; याद; सामान कहाँ रखा; khoya saman; yaad dilao"
+   ],
+   "languages": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Russian",
+    "Hindi",
+    "Italian, Turkish, Dutch and Polish (a few store searches only)"
+   ],
+   "sources_read": 50,
+   "where_the_first_search_was_thin": "The first check searched the open web in English only and did not look inside the custom GPT directories, where three of the lost-thing and lost-memory matches were. It rested on the App Store and on papers, while the new matches are plain websites and GitHub projects. The first hunter listed Finderian by title only and got it wrong. Retrace My Steps had been seen by its description only.",
+   "could_not_check": [
+    "Xiaohongshu, WeChat mini-programs, and the Huawei and Xiaomi app stores. This is the largest hole, because asking a chatbot to find lost things is a reported habit in China",
+    "Reddit and X directly: the limited search was refused",
+    "A live test of any voice assistant",
+    "Gemini gems: no public list found",
+    "The plugin store beyond what gptstore.ai lists",
+    "Whether Lost Item Helper has any users, and whether anyone used the GPTs by voice",
+    "Full texts of Tenney 1984, Fisher 2000 and Mosser 2017: abstracts only",
+    "Results of the review of technology for misplaced objects at home: only the plan was read",
+    "Devpost entries TraceBack, Refindi and FoundIt!",
+    "Patents cited by the three that were read",
+    "The source count of 50 is approximate"
+   ]
+  },
+  "hunt died-abroad": {
+   "notes_file": "round-two/research/hunters/died-abroad.md",
+   "candidates": [],
+   "considered_count": 70,
+   "sources_read": 60,
+   "rejected": [
+    {
+     "product_or_need": "NEAREST MISS. Choose what you dream about tonight: Takara's Yumemi Kobo (Japan, 2004, 14,800 yen before tax) and the Dream:ON app (UK, 2012, over 500,000 downloads)",
+     "why_rejected": "Fails four tests. (1) Effect too weak: in a 2026 sleep laboratory only 7.8% of puzzles cued by a sound entered ordinary dreams (verified, study read in part; according to PubMed, https://doi.org/10.1093/nc/niaf067). At home in 2024, 154 of 416 users recalled no dream at all, and trained sounds did not clearly beat silence (verified, read in full, https://doi.org/10.1016/j.concog.2024.103759). (2) Already on sale and unused: Dremotto (May 2026), Dream Library (30 September 2026) and Dust (7 December 2026) all have 0 US ratings; three open-source projects also appeared between October and December 2026. (3) Why the first ones stopped was not found, so I cannot show the cause is gone. (4) No survey found on how many people want to choose dreams. Pew 2023 (5,079 US adults) says 46% have been visited by a dead relative in a dream, which is not the same want. One part that no rival's page offers: a video of your own, with its real sound, as both the bedtime film and the night sound. No study tests it."
+    },
+    {
+     "product_or_need": "The band in your room: Bandai LITTLE JAMMER (Japan, 2003 on; 60,000 sold by March 2006, 100,000 by October 2008)",
+     "why_rejected": "The thing that is different now is already built. Soundome (12 November 2026, 0 ratings) splits your own songs and places each player around you. Vedike (2021, 5 ratings), Toneloom and RipX Backstage are close. It is a pleasure, not a need. Why it stopped was not found."
+    },
+    {
+     "product_or_need": "A camera that takes the party pictures by itself: Sony Party-shot (Japan, 2009)",
+     "why_rejected": "The phone-only version exists several times and is unused: Stilly (July 2026, 0 ratings), Hai, Ima! (0), Real Smiles (3), SmileSelfie (74). The many-tiny-apps pattern."
+    },
+    {
+     "product_or_need": "Smartisan Big Bang, Idea Pills and One Step (China, 2016 to 2021)",
+     "why_rejected": "Loved, but phone makers absorbed them. A Chinese owner said so in October 2026 (verified, sspai)."
+    },
+    {
+     "product_or_need": "Text At and Science of Love (Korea, 2013 to 2021): reading a chat to guess the other person's feelings",
+     "why_rejected": "A flood: at least 25 apps in Korea and the US. The Cringe has 1,176 ratings, RealTalk 467."
+    },
+    {
+     "product_or_need": "Get back what you left on dead sites: Cyworld (Korea, 32 million members, 17 billion photos), Skyblog (France)",
+     "why_rejected": "Ghost Finder is free and already searches 90 platforms, 21 of them dead. Private photos cannot be reached from outside. Used once."
+    },
+    {
+     "product_or_need": "kakaku.com's list of everything shown on television (Japan, ended 30 May 2024)",
+     "why_rejected": "The end date is verified on its own page, but no reason is given. A rival, datazoo.jp, still runs. An assistant that searches the web could use it (inference)."
+    },
+    {
+     "product_or_need": "Resi News (Germany, 2016 to 2018): news as a chat",
+     "why_rejected": "Tens of thousands used it daily and it closed for lack of a business model. Assistants and news chats now do it."
+    },
+    {
+     "product_or_need": "bokete (Japan, 2008 to 2026): funny captions for photos",
+     "why_rejected": "Needs other people. Closed because of an old system and server costs."
+    },
+    {
+     "product_or_need": "Ali Xiaohao (China, to 31 August 2025): a second number for strangers",
+     "why_rejected": "Carriers demanded the end. Elsewhere Burner, Hushed and Cloaked sell it and are used."
+    },
+    {
+     "product_or_need": "Li Tiaotiao (China, to August 2023): closes the advert at the start of every app",
+     "why_rejected": "Stopped after a lawyer's letter. That cause remains, and the iPhone does not allow it (reported)."
+    },
+    {
+     "product_or_need": "NewsLokal (Germany, 2009 to 2018) and WhatsOnFlix (Germany, 2018 to 2021)",
+     "why_rejected": "Stopped by Apple's rule on paywalls and by Netflix blocking. I found no change in either."
+    },
+    {
+     "product_or_need": "Jike in its first form (China, 2015 to about 2018): tells you only when one narrow thing happens",
+     "why_rejected": "Not fully checked. Assistants now have scheduled tasks (reported), and it is close to a reminder or alert."
+    },
+    {
+     "product_or_need": "DisMoi (France, 2017 on): experts' notes on the page you are reading",
+     "why_rejected": "Still online. Needs experts to write. An assistant beside the page answers the same need (inference)."
+    },
+    {
+     "product_or_need": "JustDrive (Poland, 1 to 2 February 2018): pay for fuel from the car",
+     "why_rejected": "The fuel company Orlen cut its access the day after launch. It cannot work for one person without a partner."
+    },
+    {
+     "product_or_need": "Red Light / Kirmizi Isik, Vodafone (Turkey, 2014 on): hidden help button",
+     "why_rejected": "Not searched. It needs other people to answer, so it fails the one-person test (inference)."
+    },
+    {
+     "product_or_need": "Networks and messengers: Tuenti, Nasza Klasa, StudiVZ, Orkut, Fotolog, Hike, Lang-8, Sekai Camera, Dopplr, Jam Live",
+     "why_rejected": "All needed other people to be there. Rejected from recall, not searched one by one."
+    },
+    {
+     "product_or_need": "Couriers and human helpers: Dunzo, YesBoss, GoButler, Jam, Haptik, Pecotter, Zaihang and Fenda",
+     "why_rejected": "Needed people to do the work. The part that is only talk is now done by assistants (reported)."
+    },
+    {
+     "product_or_need": "Phone-maker features: Nokia Situations and Lifeblog, Mieru Denwa, SensMe, i-concier, Yandex.Razgovor, ABBYY TextGrabber, Kooaba Paperboy",
+     "why_rejected": "Shipped by Apple, Google or Samsung in some form (reported)."
+    },
+    {
+     "product_or_need": "Money, receipt and shopping records: Walnut, GuiaBolso, Reposito, Meu Carrinho, LINE Keep, TV Time",
+     "why_rejected": "Trackers or records, which the brief excludes."
+    },
+    {
+     "product_or_need": "Travel tools: Captain Train, Qixxit, Whim, Tranquilien, Wazypark, Navigon",
+     "why_rejected": "Map apps and railways do it, or it needs other drivers (reported)."
+    },
+    {
+     "product_or_need": "The rest of the wide list: AlarmMon, PostPet, Nabaztag, HumOn, Dialekt App, Toro Station, Manga Library Z, AppGratis, FindFace, LINE Notify and others",
+     "why_rejected": "Each has a one-line reason in the notes: already met, a toy used once, hardware, licences, or privacy harm. Mostly from recall."
+    }
+   ],
+   "summary": "I hand back no candidate. I listed about 70 products that died, or stayed small, outside the English-speaking world, and checked about 15 of them with searches in nine languages. None passes all the tests.\n\nThe nearest miss is \"choose what you dream about tonight\", from Takara's Yumemi Kobo (Japan, 2004) and the Dream:ON app (UK, 2012, over 500,000 downloads). It is exciting, and there is real new science: a sound tied to something before sleep can shift dreams. But the effect is small and most nights nothing would happen. In a 2026 laboratory study only 7.8% of the cued puzzles entered ordinary dreams. In a 2024 home study 154 of 416 people recalled no dream at all. Three store apps already sell the idea, all from 2026 and all with 0 US ratings; one involves two of the scientists behind these studies (reported). I could not find why the first ones stopped, or any figure for how many people want it.\n\nThe second lead, Bandai's Little Jammer (100,000 sold by 2008), was closed by an app from November 2026 that already does the new version.\n\nWhat I learned from this way in (inference): most services that died in Japan, China, Korea, Brazil and Europe needed other people, content, shops or couriers. The few that were tools for one person have been taken over by phone makers, by assistants, or by many tiny apps with no users. I saw that last pattern with automatic party photographers, chat-reading apps, dream shaping and room-placed music.\n\nLimits. Much of the wide list is from recall and is marked so in the notes. Jike's first form was not fully checked and Vodafone's hidden help button was not searched. I did not search Google Patents or the browser add-on stores. Product Hunt pages would not open. Two of the 2026 studies were read only in part, and one 2025 study nearly in full. All 40 web searches were used. The source count is an estimate; the log has the exact list."
+  },
+  "check second-reading 1": {
+   "notes_file": "/home/user/wheee/round-two/research/prove/second-reading-1.md",
+   "group_claimed": "tried but failed",
+   "verdict": "falls: the same thing exists with little use",
+   "reason": "Ord 2.0 (Riley Walz, 17 November 2026, free) is this product, almost in the candidate's own words. It uses the same new iOS 27 ability the candidate relies on, so 'what is different now' has already been acted on. It has 1 US rating and 0 in 17 other countries.\n\nFour further findings weaken the case:\n1. The reason given for the earlier failures ('they could only steer their own sounds') is not the whole cause. byEar in Japan (2020) let you choose the song and has 4 ratings; the first researcher missed it. On Android, a left-and-right version using other apps' music has been technically open since 2018.\n2. The best field test I found (Attracktion, 2020, 22 people, abstract only) found music guidance merely 'on par with spoken turn-by-turn navigation instructions'. The first notes do not mention it.\n3. The need to walk with the phone in the pocket is now met free by spoken directions: Naver Map (19 June 2026), Meta's glasses (31 August 2026) and Google Maps.\n4. Apple's written rule says the app holding this permission must have as its 'sole purpose' delivering the extension. A copy would live on tolerance.\n\nGoogle (2015) and Apple (2017) both patented steering the listener's own audio, and I found no sign that either shipped it.\n\nIn fairness, Ord 2.0 is five and a half weeks old and seems unpromoted, so its low use says little about demand. The idea itself is plainly taken.",
+   "narrower_form": "None worth carrying. The only gaps left are an Android left-and-right version (possible since 2018, not found with users) and moving only the singer or one instrument (tested in 2018 and 2020, on par with a voice).",
+   "confidence_it_is_new_1_to_10": 1,
+   "matches": [
+    {
+     "name": "Ord: Spatial Navigation 2.0",
+     "maker": "Riley Walz",
+     "url": "https://apps.apple.com/us/app/ord-spatial-navigation/id6673886082",
+     "kind": "product",
+     "dates": "1.0 on 15 November 2024; 2.0 on 17 November 2026",
+     "what_it_does": "Any app's music, podcast or audiobook comes from the way you should walk, 'swings round the corner just before you reach it', and falls behind you, muffled, if you go wrong. The phone stays in the pocket.",
+     "closeness_1_to_10": 10,
+     "how_it_differs": "Nothing of substance. It adds a bell in the ear at each turn.",
+     "use_evidence": "1 US rating, 0 in 17 other countries checked by script on 26 December 2026. No press found. Not listed among the projects on the maker's own front page.",
+     "tag": "verified"
+    },
+    {
+     "name": "Audinav",
+     "maker": "Audiodimension",
+     "url": "https://apps.apple.com/us/app/audinav/id6737915599",
+     "kind": "product",
+     "dates": "December 2024; 2.0 on 4 November 2026",
+     "what_it_does": "'Get guided solely with music or radio' through AirPods with head tracking, on foot or by bike.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Plays its own music or radio, not the app you are already listening to.",
+     "use_evidence": "0 ratings in 7 countries.",
+     "tag": "verified"
+    },
+    {
+     "name": "byEar, a compass of sound (音のコンパス)",
+     "maker": "Connectome Design, Japan",
+     "url": "https://apps.apple.com/jp/app/id1491414789",
+     "kind": "dead product (still listed, not updated since July 2020)",
+     "dates": "28 May 2020 to 28 July 2020",
+     "what_it_does": "Put on any stereo earphones and the song or sound you chose comes from the direction of your destination.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Gives the direction of the destination only, no turns. The phone must point the way you walk. Missed by the first researcher.",
+     "use_evidence": "4 ratings in Japan, 0 in 7 other countries.",
+     "tag": "verified"
+    },
+    {
+     "name": "SoundPath",
+     "maker": "Student project, POSTECH, South Korea",
+     "url": "https://github.com/smanchajm/SoundPath-Spatial-Audio-Navigation-App",
+     "kind": "open source",
+     "dates": "October 2024 to September 2025",
+     "what_it_does": "Android app that shifts your chosen music left or right along a Mapbox walking route, with vibration when you go wrong.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Uses music you load yourself. No head tracking.",
+     "use_evidence": "1 GitHub star.",
+     "tag": "verified"
+    },
+    {
+     "name": "PingPing: AudioNav",
+     "maker": "Doo Yon Kim",
+     "url": "https://apps.apple.com/de/app/pingping-audionav/id6800228466",
+     "kind": "product",
+     "dates": "29 August 2026",
+     "what_it_does": "Plays a left or right cue for a shared map destination while your map app and music keep running.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "A cue laid over your music, not the music itself.",
+     "use_evidence": "1 rating in South Korea, 0 in 7 other countries.",
+     "tag": "verified"
+    },
+    {
+     "name": "HearWalk (循声漫步)",
+     "maker": "伟 宋",
+     "url": "https://apps.apple.com/cn/app/id6834681057",
+     "kind": "product",
+     "dates": "16 December 2026",
+     "what_it_does": "Directional cues lead you to a surprise or chosen place, playing on top of music, podcasts and audiobooks.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "A cue on top of your sound; mainly for surprise walks.",
+     "use_evidence": "0 ratings in 8 countries.",
+     "tag": "verified"
+    },
+    {
+     "name": "Sempervia",
+     "maker": "Aaron Matthew Deibele",
+     "url": "https://apps.apple.com/jp/app/sempervia/id6748201574",
+     "kind": "product",
+     "dates": "October 2026",
+     "what_it_does": "Cycling app in which chords come from the direction of each road you could take.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "Its own music, tuned for cycling.",
+     "use_evidence": "1 US rating.",
+     "tag": "verified"
+    },
+    {
+     "name": "waveOut",
+     "maker": "Dreamwaves",
+     "url": "https://apps.apple.com/us/app/waveout/id1496541182",
+     "kind": "product",
+     "dates": "June 2021 to October 2025",
+     "what_it_does": "Follow a sound placed along your route.",
+     "closeness_1_to_10": 4,
+     "how_it_differs": "Its own sounds; the phone camera must see the street.",
+     "use_evidence": "2 US ratings; 1K+ downloads on Google Play.",
+     "tag": "verified"
+    },
+    {
+     "name": "Binaural navigation cues (US 9,464,912, US 9,746,338, EP 3 292 378 B1)",
+     "maker": "Google",
+     "url": "https://patents.google.com/patent/US9746338",
+     "kind": "patent",
+     "dates": "Priority 6 May 2015; European grant 4 October 2023; second US patent lapsed 6 October 2025 for unpaid fees",
+     "what_it_does": "Claim 1: the audio you are playing sounds normal until a change of course is needed, then comes from the direction you should face.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "Same method; no product found.",
+     "use_evidence": "None found.",
+     "tag": "verified"
+    },
+    {
+     "name": "Spatial audio navigation (US 11,709,068 B2)",
+     "maker": "Apple",
+     "url": "https://patents.google.com/patent/US11709068B2/en",
+     "kind": "patent",
+     "dates": "Priority September 2017; granted 25 July 2023; listed as active",
+     "what_it_does": "Moves the sound in your headphones continuously along the path to the destination. Claim 5 names music, an audio book and a podcast.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "Same method; no product found.",
+     "use_evidence": "None found.",
+     "tag": "verified"
+    },
+    {
+     "name": "Attracktion",
+     "maker": "Heller, Adamczyk and Luyten",
+     "url": "https://doi.org/10.1145/3379503.3403546",
+     "kind": "research prototype",
+     "dates": "2020",
+     "what_it_does": "Moves one part of a song to guide walkers; tested in the field with 22 people.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Needs recordings with separate tracks; never sold as far as I found.",
+     "use_evidence": "Study only: on par with spoken directions.",
+     "tag": "verified (abstract only)"
+    },
+    {
+     "name": "Ray-Ban Meta walking directions (v128)",
+     "maker": "Meta",
+     "url": "https://9to5google.com/2026/10/05/meta-ray-ban-audio-turn-by-turn-navigation-updates/",
+     "kind": "feature of a large product",
+     "dates": "31 August 2026 onwards",
+     "what_it_does": "Spoken turn-by-turn walking directions in the ear. The same update adds an optional spatial sound setting for music.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "A voice tells you the turn. Nothing I read says the sound comes from the turn.",
+     "use_evidence": "'Broadly available' by October 2026, according to 9to5Google.",
+     "tag": "verified"
+    },
+    {
+     "name": "Naver Map spoken walking directions",
+     "maker": "Naver",
+     "url": "https://mobile.newsis.com/view/NISX20260619_0003675419",
+     "kind": "feature of a large product",
+     "dates": "19 June 2026",
+     "what_it_does": "Spoken walking directions with the phone in a pocket or bag.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "A voice, not your music.",
+     "use_evidence": "Naver says the app has over 31 million users a month; use of this feature is not given.",
+     "tag": "verified"
+    },
+    {
+     "name": "Soundscape Community and VoiceVista",
+     "maker": "Community heirs of Microsoft Soundscape",
+     "url": "https://apps.apple.com/us/app/id6450388413",
+     "kind": "product",
+     "dates": "2023 to now",
+     "what_it_does": "A beacon sound from the place you want, with callouts.",
+     "closeness_1_to_10": 3,
+     "how_it_differs": "Made for blind people; its own sound, not your music.",
+     "use_evidence": "VoiceVista: 213 US and 119 German ratings. Soundscape Community: 82 US and 117 French.",
+     "tag": "verified"
+    }
+   ],
+   "facts_checked": [
+    {
+     "claim": "AudioGPS, gpsTunes, Melodious Walkabout and ONTRACK (2002 to about 2008) were research and none was sold",
+     "what_i_found": "The research ran on well past 2008: Navigation-by-Music (2006), 'Oh music, where art thou?' (2011, Android), EyeSound (2012), Guided by music (Aalto and Nokia, 2016), NavigaTone (2018), Attracktion (2020). I found no sign that any was sold. I did not re-open gpsTunes or ONTRACK.",
+     "holds": "partly",
+     "url": "https://doi.org/10.1145/3379503.3403546"
+    },
+    {
+     "claim": "Microsoft Soundscape ended by the owner's decision and used its own sound",
+     "what_i_found": "Microsoft's page: 'As we evolve our research portfolio, it is natural to end or transition some projects.' It left the App Store on 3 January 2023, and installed copies worked until the end of August 2023.",
+     "holds": "yes",
+     "url": "https://www.microsoft.com/en-us/research/blog/microsoft-soundscape-new-horizons-with-a-community-driven-approach/"
+    },
+    {
+     "claim": "Bose AR ended because it needed Bose hardware and was 'not for broad, daily use'",
+     "what_i_found": "It ended in June 2020. Digital Trends quotes a Bose spokesperson: 'Bose AR didn't become what we envisioned'. I did not find the words 'not for broad, daily use' in the pages I opened.",
+     "holds": "partly",
+     "url": "https://digitaltrends.com/?p=2512214"
+    },
+    {
+     "claim": "waveOut is still on sale and almost unused; the phone camera must see the street",
+     "what_i_found": "Confirmed: 2 US ratings, 1K+ downloads on Google Play, and the description says the camera must face the way you look.",
+     "holds": "yes",
+     "url": "https://apps.apple.com/us/app/waveout/id1496541182"
+    },
+    {
+     "claim": "Ord 1.0 (2024) steered only its own sound",
+     "what_i_found": "Versions 1.0 and 1.0.1 existed in November 2024. I found no copy of the first description, so what it did is unknown.",
+     "holds": "could not check",
+     "url": "https://apps.apple.com/us/app/ord-spatial-navigation/id6673886082"
+    },
+    {
+     "claim": "Earlier products failed because they could not use the walker's own music",
+     "what_i_found": "byEar (Japan, 2020) let you pick the song, and SoundPath (Android, 2024) used your own files. Neither found users. Android has allowed separate left and right gain on another player's sound since Android 9 (2018).",
+     "holds": "partly",
+     "url": "https://byear.jp/"
+    },
+    {
+     "claim": "On Android an app cannot take over another app's sound in the same way",
+     "what_i_found": "True for full head-tracked sound. But Android's DynamicsProcessing (API level 28) sets gain per channel on another player's audio session, and Wavelet offers channel balance with 5M+ downloads. It works only with players that announce themselves.",
+     "holds": "partly",
+     "url": "https://developer.android.com/reference/android/media/audiofx/DynamicsProcessing"
+    },
+    {
+     "claim": "Since iOS 27 an app can appear in the sound picker of any app and receive its sound in real time",
+     "what_i_found": "True, in Apple's documentation. Limits: you pick the output by hand, the app must stay open, and video apps or Spotify with looping videos on may refuse.",
+     "holds": "yes",
+     "url": "https://developer.apple.com/documentation/mediadevice.md"
+    },
+    {
+     "claim": "Apple could forbid this use",
+     "what_i_found": "The written rule already points that way: 'The container app's sole purpose must be the delivery and installation of the media device extension.' Ord was accepted all the same.",
+     "holds": "yes",
+     "url": "https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.media-device-extension.md"
+    },
+    {
+     "claim": "No large company ships it or has announced it",
+     "what_i_found": "None found. But both Google (2015) and Apple (2017) patented steering the listener's own audio, and Meta and Naver shipped spoken walking directions in 2026.",
+     "holds": "yes",
+     "url": "https://patents.google.com/patent/US11709068B2/en"
+    },
+    {
+     "claim": "The need is real: people look at the phone and go wrong",
+     "what_i_found": "The study counts looks and errors among 195 students. It does not show that people mind. Its main result is that a plain map did as well as step-by-step guidance, and 44% of 222 people surveyed prefer the plain map.",
+     "holds": "partly",
+     "url": "https://doi.org/10.1371/journal.pone.0340711"
+    }
+   ],
+   "key_sources_reopened": [
+    {
+     "title": "Ord: Spatial Navigation, App Store page and version history",
+     "url": "https://apps.apple.com/us/app/ord-spatial-navigation/id6673886082",
+     "what_the_notes_claim": "Rebuilt on 17 November 2026 to steer any app's sound; 1 US rating.",
+     "what_it_says": "Confirmed. The page describes the candidate itself, point by point.",
+     "measured_what_people_did_or_what_they_said": "Neither; a listing with a rating count",
+     "read_in_full": true
+    },
+    {
+     "title": "Navig-AI-tion: Navigation by Contextual AI and Spatial Audio (Google, 2026)",
+     "url": "https://arxiv.org/abs/2603.13200",
+     "what_the_notes_claim": "With 12 people, a sound that plays only when you face the wrong way gave fewer mistakes than Google Maps' voice.",
+     "what_it_says": "The sound was tested only together with spoken directions naming landmarks, written by a language model. That combination reduced going off route. The sound alone was never tested. It gave no gain in knowing where you are. The sound is off when you face the right way, so people can listen to their own audio.",
+     "measured_what_people_did_or_what_they_said": "What people did (going off route, distance walked) and how they ranked the systems",
+     "read_in_full": false
+    },
+    {
+     "title": "Savino and others 2026, Evaluating route preview as an alternative to turn-by-turn navigation (PLOS ONE)",
+     "url": "https://doi.org/10.1371/journal.pone.0340711",
+     "what_the_notes_claim": "About 13 looks at the phone; 1.27 wrong turns with step-by-step directions and 1.05 with only the map, 195 students.",
+     "what_it_says": "No significant difference between the two ways in errors, looks or learning the route. 44% of 222 people surveyed prefer the plain map, 76% in familiar places. I did not see the exact 13, 1.27 and 1.05 figures in the parts I read.",
+     "measured_what_people_did_or_what_they_said": "Study 2: what people did. Study 1: what they said.",
+     "read_in_full": false
+    },
+    {
+     "title": "Attracktion: Field Evaluation of Multi-Track Audio as Unobtrusive Cues for Pedestrian Navigation (2020)",
+     "url": "https://doi.org/10.1145/3379503.3403546",
+     "what_the_notes_claim": "Not mentioned in the first notes.",
+     "what_it_says": "Field study with 22 users: on par with spoken turn-by-turn directions in path efficiency, errors and mental workload. Users liked it for serendipity.",
+     "measured_what_people_did_or_what_they_said": "What people did, plus ratings (abstract only)",
+     "read_in_full": false
+    },
+    {
+     "title": "Navigation-by-Music for Pedestrians (Waikato, 2006)",
+     "url": "https://researchcommons.waikato.ac.nz/bitstreams/ae6c2dfc-8226-47c4-aa3f-3b46da51efc1/download",
+     "what_the_notes_claim": "Not mentioned in the first notes.",
+     "what_it_says": "10 students on real walks guided only by panned music. 24 of 28 walks reached the target, about 75% slower than an expert. People were lost during quiet parts and fades. Enjoyment 7.2 out of 10. Read through a page reader.",
+     "measured_what_people_did_or_what_they_said": "What people did, plus ratings",
+     "read_in_full": false
+    }
+   ],
+   "limited_searches_run": [
+    "Apple's store by script: about 130 calls in 20 countries (us, gb, ca, au, de, at, ch, fr, jp, kr, in, br, pt, es, mx, cn, tw, hk, ru, nl), 1,318 different apps, descriptions filtered by script and hits read",
+    "Google Play: 3 web searches limited to play.google.com (English and Japanese); found only Soundscape, waveOut, Sonic Compass, SoundSpace; nothing that steers your music on a route",
+    "GitHub: 31 wordings by the API and 2 web searches limited to github.com; found SoundPath, AirCompass, SonarNav, AudioGhost, EchoPath",
+    "Chrome Web Store, Firefox and Edge add-ons: 1 web search limited to them; only tools that pan tab sound",
+    "Hacker News: 14 wordings, stories and comments; nothing about this idea or Ord",
+    "Product Hunt: 2 searches; PingPath and Soundscape only",
+    "Reddit: refused by the search tool",
+    "Patents: 1 web search; 4 patents opened and claims read (Google twice, Apple, HERE); Google's patent search refused scripts",
+    "Papers: OpenAlex (8 wordings plus two cited-by lists), arXiv (2 queries)",
+    "Large companies: 5 web searches (Apple Maps, Google Maps, Amap/Baidu/Petal, Meta/Samsung/Sony/Huawei, Meta release notes)",
+    "32 web searches in all"
+   ],
+   "assistants_checked": "I found none that moves your own music to guide you.\n- Apple: Maps and AirPods features in iOS 27 have no directional walking sound. It holds an active patent on the idea.\n- Google: Maps gives spoken walking guidance with Gemini since January 2026. A 2026 research prototype plays a directional sound only when you face the wrong way. It holds patents on the idea.\n- Meta: spoken walking directions on its glasses since 31 August 2026, and a separate spatial sound setting.\n- Naver: spoken walking directions with the phone in the pocket since 19 June 2026, and on Meta glasses since October 2026.\n- Amap (Alibaba): a talking companion for walkers, in testing in April 2026.\n- Samsung, Sony, Huawei and Xiaomi: nothing found, by web search only.\n- OpenAI, Microsoft, Amazon, ByteDance: not searched separately.",
+   "where_the_first_search_was_thin": "It was thin in several places:\n- Japanese store descriptions: it missed byEar, which used your chosen song in 2020.\n- Research after 2008: it missed the 2020 field test that found no gain over a voice, and the 2006 test on real walks.\n- Google's patents on the same method.\n- What Android allows.\n- Apple's 'sole purpose' rule in the permission page.\n- The 2026 spoken walking directions from Naver and Meta.\n- It also described Google's 12-person study as a test of the sound alone, which it was not.",
+   "wordings_used": [
+    "walk towards the music",
+    "follow the sound navigation",
+    "screen free walking directions",
+    "spatial audio navigation",
+    "head tracking AirPods walk",
+    "media device extension audio output head tracking",
+    "navigation by music / auditory beacon / eyes free navigation",
+    "presenting audio media in a directional playback state (patent)",
+    "空间音频 导航 / 听声辨位 导航 / 音乐 步行导航",
+    "音で道案内 / 立体音響 道案内 / 音のコンパス",
+    "공간 음향 길찾기 / 음악 도보 길안내 / 에어팟 내비게이션",
+    "Navigation Musik Fußgänger Kopfhörer / Klang Kompass",
+    "navigation audio spatial piéton / marcher musique guidage écouteurs",
+    "navegación audio 3D caminar / brújula sonora",
+    "navegação som 3D / bússola sonora",
+    "навигация звук наушники / звуковой компас",
+    "संगीत नेविगेशन पैदल"
+   ],
+   "languages": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese",
+    "Russian",
+    "Hindi"
+   ],
+   "could_not_check": [
+    "What Ord 1.0 did in 2024 (the web archive is blocked here)",
+    "Posts about Ord on X or Reddit, and downloads of any iPhone app",
+    "Full papers of Attracktion, NavigaTone, EyeSound, Guided by music and ONTRACK (closed, or the library was down for maintenance)",
+    "Apple's US 12,264,931, which the notes cite (page not found; the related US 11,709,068 was read instead)",
+    "Huawei and Xiaomi stores and WeChat mini-programs, except through general web searches in Chinese",
+    "Whether byEar could play songs from a streaming service",
+    "Meta's own release note for v128 (four press reports read instead)"
+   ],
+   "sources_read": 61
+  },
+  "hunt proven-in-research": {
+   "notes_file": "/home/user/wheee/round-two/research/hunters/proven-in-research.md",
+   "candidates": [],
+   "considered_count": 65,
+   "sources_read": 32,
+   "rejected": [
+    {
+     "product_or_need": "NEAR MISS 1 (number 64). Your own movement makes the music, and the effort feels smaller (the Jymmin method). It would have been 'never done for ordinary people'.",
+     "why_rejected": "Best fit with the product bar, but it fails the trap check. EVIDENCE (verified; according to PubMed): 63 people, 53 of 61 SAID effort was lower, and in 19 people whose bodies were measured the body used more oxygen when the music was only played to them (https://doi.org/10.1073/pnas.1217252110, methods and results read). 16 inactive people of about 70 lasted 249 seconds against 183, but with fewer repetitions per minute (https://doi.org/10.3389/fspor.2022.915926, read in full). 19 people held a hand in ice water 50 seconds against 45 (https://doi.org/10.3389/fpsyg.2017.02312, read in full). A 2025 review found people moved more, but no certain effect on felt effort (https://doi.org/10.2196/70372, abstract only). The inventor is an author of all three Jymmin studies and part-owner of the company. Nobody was tested alone or with a phone. TRAP (verified, App Store, 26 December 2026): StepBeats (2017, 4 ratings), MusicFit (2018, 5), Movuku (2021, 0, movement-sensitive songs, also from the Apple Watch; the closest), Motio (June 2026, 0). It exists and is unused. My searches in German, Japanese and Korean brought back very little, so that part is thin."
+    },
+    {
+     "product_or_need": "NEAR MISS 2 (number 65). Sentences laid out by their meaning, so that you understand more of what you read.",
+     "why_rejected": "It exists, free, and is almost unused: Cascade Reading, a Chrome extension with 461 users and 3 ratings, updated 24 September 2026; and Clausewise for iPhone, GitHub, 4 December 2026, 0 stars (verified). The evidence looks strong: gains of 0.41 to 0.69 standard deviations in year-long classroom trials (https://doi.org/10.1109/ipcc.2007.4464068). But I read abstracts only, and that trial was run by people from the company that owns the method."
+    },
+    {
+     "product_or_need": "NEAR MISS 3 (number 60). The face you remember, made visible by picking whole faces and not by describing parts (the police method EvoFIT).",
+     "why_rejected": "I found nobody who offers this method to ordinary people, but the need is too rare: most people have photographs of the faces they care about, and it would probably be used once (inference). The method works with a trained helper: 23 studies, 1,069 people, faces over four times more likely to be named (https://doi.org/10.1108/jfp-08-2014-0025, first half read). Alone it was worse: 21.1% named against 34.3% with a helper in one experiment, no difference in the other, and 45 to 64 minutes of work (2018 paper, read in full). A newer research system took 8.3 minutes alone (12 people, arXiv 2412.06323). Also, about nine tiny 'build a face from memory' apps appeared in November and December 2026, all by parts, 0 to 17 ratings (verified)."
+    },
+    {
+     "product_or_need": "NEAR MISS 4 (number 63). Phone text sharpened for your own eyes, to read without glasses.",
+     "why_rejected": "No product found in five countries, but it does not work well enough. The 2015 study was informal: 22 young people with blur added by a lens, and 82% SAID it was easier to read (https://www.cs.purdue.edu/cgvlab/papers/aliaga/tog15.pdf). A 2026 thesis with 16 people and a headset found they chose the sharpened letters only 32.1% and 22.6% of the time (https://doi.org/10.25675/3.027401, summary and conclusion read). Bigger text is already free on every phone."
+    },
+    {
+     "product_or_need": "Giving advice helps the one who gives it (number 59)",
+     "why_rejected": "Tested on 1,982 school pupils (small gain in grades) and 74,692 teacher candidates (0.4 to 2.1 points, men only), but two trials with public employees went the other way. For adults most results are what they said. The exact product exists: Dear Alex (open source, October 2026, 0 stars), and Solomon-Chat is close (verified)."
+    },
+    {
+     "product_or_need": "Footsteps that sound lighter, so that you feel lighter (number 61)",
+     "why_rejected": "In the 2026 outdoor study (28 people) the clear difference was between the light and the heavy sound. Against ordinary footsteps, feeling lighter was not certain (p = 0.069), and no change in the way people walked was shown. Nobody has shown that people walk more. It plays on how heavy people feel, which could hurt some (inference)."
+    },
+    {
+     "product_or_need": "A slow false heartbeat before the thing you dread (number 62)",
+     "why_rejected": "Exists many times with 0 to 10 ratings: Haptic Heartbeat (2023), Adiem (2021), VagusCalm, QuietTap, CalmingVibration, CardiCalm and others (verified, App Store)."
+    },
+    {
+     "product_or_need": "The page that notices that your mind has wandered (number 51)",
+     "why_rejected": "Main study read in full: 104 students, no overall gain (57.6% right with it, 58.1% without). Several tiny apps exist with 0 ratings."
+    },
+    {
+     "product_or_need": "Breathing guided at the edge of the screen while you work (number 1)",
+     "why_rejected": "Free tools exist (breathe, 267 stars; exhale, 44) and tiny apps from 2026 do it on the iPhone."
+    },
+    {
+     "product_or_need": "Caffeine timing by the US Army's model (number 2)",
+     "why_rejected": "About eight small apps already tell you when to drink coffee, most with 0 to 7 ratings."
+    },
+    {
+     "product_or_need": "HippoCamera, short replays of your own day (number 4)",
+     "why_rejected": "It is now a free public app. It also needs you to film your day first, which is a record."
+    },
+    {
+     "product_or_need": "Puzzles against car sickness (number 7)",
+     "why_rejected": "A 2024 replication paper is titled 'Visuospatial Training Does Not Reduce Motion Sickness Susceptibility' (title and abstract)."
+    },
+    {
+     "product_or_need": "A practice scam call (number 8)",
+     "why_rejected": "Twelve simulators on GitHub, eight of them made from September to December 2026, all with 0 stars."
+    },
+    {
+     "product_or_need": "The audiobook or music that only plays while you move (number 13)",
+     "why_rejected": "WalkStar (2025), Noisapp (2015) and at least five small open projects already do this."
+    },
+    {
+     "product_or_need": "Telling your problem as somebody else's and advising that person (number 52), and sleep on it with sound cues (number 53)",
+     "why_rejected": "The first rests on 58 people and only on what they said. The second was not found again in a 2021 study."
+    },
+    {
+     "product_or_need": "Navigation by a sound that teaches the way (number 9)",
+     "why_rejected": "Already dropped by two other hunters. Not repeated."
+    },
+    {
+     "product_or_need": "Accent training, partial captions, own-voice speech (10, 15, 50), hazard training for drivers (19), fatigue self-test (54), click at the right instant (14)",
+     "why_rejected": "Narrow need, or already on sale. Judged with light checks only. My App Store searches for accents and own-voice speech were not finished."
+    }
+   ],
+   "summary": "I hand back nothing. I listed 65 procedures and prototypes that were tested in research and checked about 20 of them. None passes all the tests.\n\nThe pattern was nearly always the same (my inference from the checks). Either the thing works and somebody already offers it, and almost nobody uses it. Or nobody offers it, and the studies turned out weaker than their summaries, or the need was rare.\n\nThe four closest are in the rejected list as near misses, best first:\n1. Your own movement makes the music, and the effort feels smaller. It fits the product bar best: one person alone, same day, no record, and an assistant cannot do it. The studies are small, and the inventor owns part of the company. It fails because StepBeats, MusicFit, Movuku and Motio already exist, with 0 to 5 ratings each. It could only come back if somebody showed that those apps failed because they followed running speed or used toy sounds, and not how far and how hard you move. I found no evidence for that.\n2. Sentences laid out by their meaning. It exists free, with 461 users.\n3. The remembered face, made by picking faces. I found nobody who offers the method to ordinary people, but few need it, and rarely.\n4. Text sharpened for your own eyes. I found no product, but the newest test with people went against it.\n\nWhat I could not do:\n- Apple's search refused me for part of the work. App Store searches were not finished for numbers 9, 10, 11, 6, 3, 17, 15 and 52. They are unchecked, not cleared.\n- Google Play could only be seen through web search.\n- About 40 of the 65 rows were judged from memory only, and the notes say which.\n- Papers read only as abstracts are marked in the notes.\n\nI used about 25 web searches. I used no memory, contacted nobody, and committed nothing. In the repository I changed only my own notes file, and the reading log through the logging tool, which also passes counts to tools/progress.py as it normally does."
+  }
+ }
+}
