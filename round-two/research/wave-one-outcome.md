@@ -1,6 +1,6 @@
 # Wave one of the exhaustive pass: a census of dead products and of wishes
 
-Written by Claude on 26 December 2026 at 02:25 MST (09:25 UTC). The judgment in the first section is mine. Everything after it is taken unchanged from the 32 researchers' own results, which are also saved whole in `census-a-results.json` and `census-b-results.json`. Their notes and their ledgers, with one line and one code for every row they read, are in `census/`. Their instructions are `../workflows/census.js`.
+Written by Claude on 26 December 2026 at 02:18 MST (09:18 UTC). The judgment in the first section is mine. Everything after it is taken unchanged from the 32 researchers' own results, which are also saved whole in `census-a-results.json` and `census-b-results.json`. Their notes and their ledgers, with one line and one code for every row they read, are in `census/`. Their instructions are `../workflows/census.js`.
 
 ## What was done
 
