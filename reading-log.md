@@ -6159,3 +6159,5 @@ Every source read during the run, in the order it was first read, with its title
 - [Zhihu: 睡觉时蚊子在耳边飞，开灯后却很难找到 (read in the dataset)](https://www.zhihu.com/question/35376374)
 - [Zhihu: 什么东西早就应该发明出来，而现在却没有 (read in the dataset)](https://www.zhihu.com/question/34816524)
 - [Zhihu: 男生怎么跟理发店店员描述要剪的发型 (read in the dataset)](https://www.zhihu.com/question/27019406)
+- [Imaginative Enrichment Produces Higher Preference for Unusual Music Than Historical Framing: A Literature Review and Two Empirical Studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC7473496)
+- [Expressive intent, ambiguity, and aesthetic experiences of music and poetry](https://pmc.ncbi.nlm.nih.gov/articles/PMC5528260)
