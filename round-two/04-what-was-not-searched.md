@@ -238,4 +238,4 @@ The round two report found two weak candidates and nothing for "tried but failed
 - **The usage limit decides how far this goes.** About two waves fit before the weekly figure reaches the 90% line. Then the work waits for the person.
 - **Not done:** a direct test of which outside sites answer from this machine. The researchers report, site by site, what refused them.
 
-One question is the person's to answer: whether glasses with a camera and a display count as a device. Few people own them today, so I have left them out.
+One question was the person's to answer: whether glasses with a camera count as a device. The answer, given on 25 December at 22:54 MST, is no: they are not broadly useful, so they stay out.
