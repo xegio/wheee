@@ -12,6 +12,9 @@ const N_SECOND = 12
 
 /*DATA*/
 const picked = DATA.picked
+// DATA.done holds tests that an earlier, shorter run already made, by test key. DATA.first_only stops after the first tests.
+const DONE = DATA.done || {}
+const FIRST_ONLY = !!DATA.first_only
 
 //@@SLICE 16-20@@
 
@@ -51,10 +54,12 @@ phase('Test')
 log(picked.length + ' ideas to test')
 const tests = await parallel(picked.map((g, i) => async () => {
   const qs = g.questions.length ? g.questions.map(q => '- ' + q).join('\n') : '- Does it already exist, and would people want it?'
-  const first = await safe(fill(THEAD + ORIGIN + T1 + TTAIL, { IDEA: ideaText(g), QUESTIONS: qs, DIR: 'wave4-tests', KEY: g.tkey, SEARCHES: '25' }),
+  const had = DONE[g.tkey] || {}
+  const first = had.first || await safe(fill(THEAD + ORIGIN + T1 + TTAIL, { IDEA: ideaText(g), QUESTIONS: qs, DIR: 'wave4-tests', KEY: g.tkey, SEARCHES: '25' }),
     { label: 'test ' + g.tkey, phase: 'Test', schema: TSCHEMA, effort: 'high', model: 'opus' })
-  let second = null
-  if (first && i < N_SECOND && SURVIVES.indexOf(first.verdict) >= 0 && (first.confidence_people_would_use || 0) >= 3) {
+  if (FIRST_ONLY) return { first, second: had.second || null }
+  let second = had.second || null
+  if (!second && first && i < N_SECOND && SURVIVES.indexOf(first.verdict) >= 0 && (first.confidence_people_would_use || 0) >= 3) {
     second = await safe(fill(THEAD + ORIGIN + T2 + TTAIL, { IDEA: ideaText(g), FIRST: firstText(first), DIR: 'wave4-tests', KEY: g.tkey + '-second', SEARCHES: '20' }),
       { label: 'test ' + g.tkey + '-second', phase: 'Test', schema: TSCHEMA, effort: 'high', model: 'opus' })
   }
@@ -62,6 +67,7 @@ const tests = await parallel(picked.map((g, i) => async () => {
 }))
 const testOut = {}
 picked.forEach((g, i) => { testOut[g.tkey] = tests[i] })
+if (FIRST_ONLY) return { tests: testOut, note: 'first tests only' }
 
 // ---------------------------------------------------------------- Panel
 //@@STANDING@@

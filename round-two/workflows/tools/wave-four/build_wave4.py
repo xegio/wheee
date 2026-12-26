@@ -5,6 +5,7 @@ and from line ranges of round-two/workflows/wave-three.js (code that is reused u
   python3 build_wave4.py a                          writes round-two/workflows/wave-four.js
   python3 build_wave4.py b RESULTS.json OUT.js      writes the second run, with the first run's picks built in
      optional: --drop X12,X40   leave these picks out      --keep 12   keep only the first N picks
+               --first-only     stop after the first tests  --done FILE.json   reuse the tests of an earlier, shorter run
 """
 import re, json, sys, os
 S = os.path.dirname(os.path.abspath(__file__))
@@ -64,6 +65,11 @@ elif mode == 'b':
     if '--keep' in extra:
         picked = picked[:int(extra[extra.index('--keep') + 1])]
     data = {'picked': picked, 'untested': res.get('untested', []), 'n_ideas': res.get('n_ideas', len(res.get('ideas', [])))}
+    if '--first-only' in extra: data['first_only'] = True
+    if '--done' in extra:
+        done = json.load(open(extra[extra.index('--done') + 1]))
+        if 'result' in done and 'tests' not in done: done = done['result']
+        data['done'] = {k: v for k, v in (done.get('tests') or {}).items() if v and (v.get('first') or v.get('second'))}
     t = build('b.src.js')
     t = rep(t, '/*DATA*/', 'const DATA = ' + json.dumps(data, ensure_ascii=False))
     t = rep(t, 'for example S3 or W17', 'for example S3 or X17')
