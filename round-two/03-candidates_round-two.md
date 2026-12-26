@@ -301,6 +301,7 @@ Three rules were added during round two: ask whether a general assistant would a
 - The brief: `round-two/00-brief.md`. My plan: `round-two/01-plan.md`.
 - The new needs: `round-two/02-long-list_round-two.md`. The screening: `round-two/research/screening_round-two.md`.
 - One account per batch: `round-two/research/first-batch-outcome.md` to `fifth-batch-outcome.md`.
+- My own notes on the six studies I read in full: `round-two/research/own-readings.md`.
 - Every result as the researchers returned it: `round-two/research/deepen-a-results.json` to `deepen-e-results.json`.
 - The researchers' own notes: `round-two/research/candidates/`, `prove/`, `hunters/`, `inventors/`, `quick-checks/` and `near-misses/`.
 - Every source: `reading-log.md` in the root. Every decision: `DECISIONS.md`.

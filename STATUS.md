@@ -44,7 +44,7 @@ Round two, in the order of `round-two/01-plan.md`:
 
 ## Needs from Beast
 
-- **A choice.** The round two report is in. Beast decides what happens next: one of the two candidates, the third idea, or something else. Nothing further is done until then.
+- **A choice.** The round two report is in. Beast decides what happens next: one of the two candidates, the third idea, or something else. Nothing further is done until then. A decision card with four options is open in the thread since 21:57 MST on 25 December: "Since when? (face only)", "What You Told Sam", "Neither, stop here" and "Keep looking for more ideas".
 
 ## Notes for a resumed run
 
