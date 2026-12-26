@@ -1,0 +1,1063 @@
+{
+ "run": "wf_95aeed41-d4f",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 09:56",
+ "state": "complete",
+ "results": {
+  "test judge-user": {
+   "notes_file": "/home/user/wheee/round-two/research/test/judge-user.md",
+   "verdicts": [
+    {
+     "numbers": [
+      1,
+      4,
+      5,
+      15
+     ],
+     "name": "Radio of real voices, made for one listener",
+     "verdict": "strong",
+     "needs_glasses": false,
+     "reason": "Same idea found four times. The only idea that most people would want, understand at once and still use daily after a month. The near things opened (TL;DL, Particle, Hypermedia, InstaPodz) do something else, though one search is not proof."
+    },
+    {
+     "numbers": [
+      14,
+      33
+     ],
+     "name": "Your own page of small facts (teletext or described front page)",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Judged together. The daily habit is proven in the Netherlands (690,000 people a day, reported), but it is not very exciting, and ordinary people will not set up a dozen sources."
+    },
+    {
+     "numbers": [
+      34
+     ],
+     "name": "Find the mosquito",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Wanted across the warm world, and people already pay for tone apps that cannot work, so they would find it unprompted. Whether a mid-priced phone can see a mosquito across a real bedroom is unproven, and no independent test was found."
+    },
+    {
+     "numbers": [
+      23,
+      26
+     ],
+     "name": "Bring home everything you left online",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Same idea found twice, with the strongest emotional pull in the file. It is one wonderful day and then silence, and the new data rights cover large firms while the services that die are often small."
+    },
+    {
+     "numbers": [
+      32
+     ],
+     "name": "Photograph the map on the sign and see yourself on it",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Understood in one second, and partly tried by its researcher (middle error 15 m at one zoo, 168 m on a sparse trail map). Used only a few times a year, so easily forgotten."
+    },
+    {
+     "numbers": [
+      9
+     ],
+     "name": "The cook's conductor",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Timing is the top headache of holiday cooks (56% of 712, reported), but weekday need is unproven. The cause of ChopChop's death is unknown, so the required 'why it failed' cannot be filled in."
+    },
+    {
+     "numbers": [
+      19
+     ],
+     "name": "A lived-in home while you are out",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Everyone who locks a door understands it, and people already leave a radio on. It would be used at holidays, not daily, and nobody can see whether it worked."
+    },
+    {
+     "numbers": [
+      3,
+      21
+     ],
+     "name": "The listening guide for any song",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Same idea found twice, on the most universal subject here. Most people play music in the background with the phone in a pocket, and the microphone route fails with earphones."
+    },
+    {
+     "numbers": [
+      20
+     ],
+     "name": "The Museum of Me",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Nearly everyone has the pictures and would enjoy one evening of it. Apple and Google already show memories to a very large public, so only the walk-through is new."
+    },
+    {
+     "numbers": [
+      7
+     ],
+     "name": "The photographs in your own old mail",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Real joy for people who mailed photos around 2000 to 2012. Under-30s and people in phone-first countries mostly have no such mailbox, so it falls short of the vast majority. It could be a first piece of 23 and 26."
+    },
+    {
+     "numbers": [
+      29
+     ],
+     "name": "Today's words played softly in deep sleep",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The wish is huge (one video has 28 million views, reported). The honest gain is small and needs study and a watch, so disappointment would come inside a month."
+    },
+    {
+     "numbers": [
+      11
+     ],
+     "name": "Everything you own, read from photos you already have",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Skipping the walk round the house is new. But people do not photograph cupboards, the need is rare, and in daily life it is an inventory list."
+    },
+    {
+     "numbers": [
+      30
+     ],
+     "name": "What just did that?",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The only 'never done' claim. It works fully only on computers and not on iPhones, and Samsung phones already name the app behind a notification sound. A useful repair tool, not exciting."
+    },
+    {
+     "numbers": [
+      24
+     ],
+     "name": "Lay a paper book down and it is read to you",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Good for small children, tired eyes and weak readers. Reading a photographed page aloud already exists in many forms; only going on when the page turns is new."
+    },
+    {
+     "numbers": [
+      2
+     ],
+     "name": "What is on near you tonight",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Many would like it, but it is thin outside cities and not daily. The change removes only one or two of the five reasons it keeps dying."
+    },
+    {
+     "numbers": [
+      13
+     ],
+     "name": "The alarm that moves with your morning",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Everyone has an alarm, but school and shifts fix most start times, so it helps on a few mornings a year. The iPhone does not promise to run it at night."
+    },
+    {
+     "numbers": [
+      6
+     ],
+     "name": "Choose which real-world sounds reach your ears",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Software cannot get inside other firms' earphones, so it is a hardware product, and hardware is what killed it."
+    },
+    {
+     "numbers": [
+      8
+     ],
+     "name": "Fairy tales from the road outside",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Charming, but only for families with young children and a car, not the vast majority."
+    },
+    {
+     "numbers": [
+      10
+     ],
+     "name": "Set my privacy, everywhere",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "A twice-a-year chore. Only about 40% of Jumbo's paying users stayed each year (reported), and nothing different now changes that."
+    },
+    {
+     "numbers": [
+      12
+     ],
+     "name": "The room to ask for",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "It helps on a few hotel nights a year, which much of the world never has, and the desk can say no."
+    },
+    {
+     "numbers": [
+      16
+     ],
+     "name": "Type a conversation, watch it acted",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "A toy that was a fashion. Google Vids, with 7 million monthly users (reported), gives something near it."
+    },
+    {
+     "numbers": [
+      17
+     ],
+     "name": "A constant sense of north",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "More than half call themselves good or excellent navigators, the gain takes weeks to feel, and the parts have existed for years."
+    },
+    {
+     "numbers": [
+      18
+     ],
+     "name": "The nap that starts when you fall asleep",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "An alarm set ten minutes later is nearly as good, and it is not exciting."
+    },
+    {
+     "numbers": [
+      22
+     ],
+     "name": "The red pen for handwriting",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "A mild wish with survey evidence from Japan alone, and improving takes weeks of drill that most people drop."
+    },
+    {
+     "numbers": [
+      25
+     ],
+     "name": "Say how your phone should look",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Impossible on iPhones. It pleases but does not help, and the big makers are already doing it in pieces."
+    },
+    {
+     "numbers": [
+      27
+     ],
+     "name": "Which way is that noise?",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The need is strong in flats, but by its own account little is different now, which fails the person's rule. A wrong answer sends an angry person to an innocent door."
+    },
+    {
+     "numbers": [
+      28
+     ],
+     "name": "The phone that shouts when you go out without it",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Anyone else leaving sets it off, so it is deleted after a few false calls. It is also close to a reminder."
+    },
+    {
+     "numbers": [
+      31
+     ],
+     "name": "The missing player",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "One person asked for it. Showing cards to a phone and moving them for it is more work than playing on a screen."
+    }
+   ],
+   "ranking": [
+    {
+     "rank": 1,
+     "name": "Radio of real voices, made for one listener (1, 4, 5, 15)",
+     "why": "It is just a radio, so nobody must learn anything, and it fits driving, cooking and cleaning every day. Version 5, with 'name a subject' as an extra, is the one to test.",
+     "deciding_question": "If 40 pieces are cut by machine and played to ten people who never use podcasts, do fewer than one in three start in the middle of nothing, and do people play it again next day unasked?"
+    },
+    {
+     "rank": 2,
+     "name": "Your own page of small facts (14, 33)",
+     "why": "A daily habit already proven among ordinary people in one country, and quick for old and young. Fixed numbered pages are the better form. Low excitement holds it back.",
+     "deciding_question": "Can it be useful within one minute of giving only a street and two interests, with every fact right for a week?"
+    },
+    {
+     "rank": 3,
+     "name": "Find the mosquito (34)",
+     "why": "Wanted by rich and poor across much of the world, and people already search for and pay for apps that cannot do it. All the doubt is in whether it works.",
+     "deciding_question": "On a mid-priced phone in five real bedrooms, does it find a resting mosquito from 2 to 3 metres in under a minute, more often than a person with a torch?"
+    },
+    {
+     "rank": 4,
+     "name": "Bring home everything you left online (23, 26)",
+     "why": "The strongest emotional pull in the file, and easy to tell a friend about. It is one great day, not a habit.",
+     "deciding_question": "For ten ordinary people, how many of the old services they name still hold their things and let a program take them all out without being stopped?"
+    },
+    {
+     "rank": 5,
+     "name": "Photograph the map on the sign (32)",
+     "why": "Needs no explaining to a parent at a zoo, and the hard step was partly tried and worked on one map full of names.",
+     "deciding_question": "With crooked phone pictures of 30 real boards, on how many is the dot right to within about 20 metres, and does it refuse on the rest?"
+    },
+    {
+     "rank": 6,
+     "name": "The cook's conductor (9)",
+     "why": "Most households cook, and having everything ready at once is a named headache. The evidence is only about feasts.",
+     "deciding_question": "On an ordinary weekday, not a feast, would people who cook by habit start it a second time?"
+    },
+    {
+     "rank": 7,
+     "name": "A lived-in home while you are out (19)",
+     "why": "Everyone who locks a door understands it, people already do it badly with a radio, and an old phone is enough.",
+     "deciding_question": "Played behind a closed door, does it fool people on the landing, and does the owner still switch it on for the third outing?"
+    },
+    {
+     "rank": 8,
+     "name": "The listening guide for any song (3, 21)",
+     "why": "Music is the most universal subject here, and noticing something new in an old favourite is a real thrill.",
+     "deciding_question": "Can it follow a song from a normal streaming app while the person wears earphones?"
+    }
+   ],
+   "overall": "The 34 candidates come down to 28 ideas, and none needs camera glasses. Only the radio of real voices is clearly for everybody, every day; the rest are daily but plain (the page), thrilling but once (old photos, museum, map), or wanted but unproven (mosquito). The commonest weakness is rarity, not lack of need: people would love it on the day and forget its name before the next time. The change named most often, that a model on the phone makes it free, removes the maker's cost but rarely the reason people did not come. Four searches were made and five pages opened, through machine summaries; figures from the candidates file are tagged as reported because their sources were not reopened."
+  },
+  "test radio-deepen": {
+   "notes_file": "/home/user/wheee/round-two/research/test/radio-deepen.md",
+   "searches_used": 31,
+   "could_not_open": [
+    "Nieman Lab (403, all pages; its 2021 piece on Google's exit is known only through earlier notes)",
+    "60dB farewell on Medium: opened only through a page reader that summarised it, not verbatim",
+    "Scout FM founder's Medium post (blocked)",
+    "9to5Mac articles on Scout FM, Swell and Google's news update (text not shown)",
+    "Bloomberg on Scout FM via Yahoo (429)",
+    "Fast Company on Google's news update (403)",
+    "AppleInsider on Overcast's Mac mini servers (403)",
+    "Product Hunt pages: Overlap, Narrowcast (403)",
+    "The Podcast Host survey 'Friends before bots' (403)",
+    "PyPI podcue and GitHub lunacy (blocked), not judged",
+    "Apple developer forum thread on phone transcription speed (verification page)",
+    "App Store page for Hypermedia - Vibe Listening (404)"
+   ],
+   "verdicts": [
+    {
+     "idea": "A radio station of real voices, made for one listener: press play and it plays news, the best minutes of long interviews and pieces you care about, cut from real podcasts and broadcasts, learning from skips and fitting the trip",
+     "verdict": "stands as tried but failed",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 4,
+     "claimed_change": "Partly true. Castamatic 13 (April 2026) writes out an episode and finds topic changes on the iPhone, offline, 'in minutes'. Fennec Cast transcribes with the screen locked. Both are the makers' claims; neither was tried. It does NOT show that a phone can find a good piece that makes sense on its own. No phone figures for time or battery were found. Machine cutting itself is not new: Google analysed 'what's being said' in audio files in 2019, and Podz cut 60-second clips by machine in 2021. 'No server' is mostly true: Overcast, a one-man firm, reportedly still runs 48 Mac minis to transcribe for everyone, with the phone as fallback. What is new is that no company is needed, so there is nothing to buy or switch off.",
+     "history": "Nine attempts found, not six. Swell (June 2013 to July 2014): no head count; company said returning users listened over 110 minutes a week; bought by Apple for a reported 30 million dollars; closed with a short thank-you message and no reason. BBC Radio Explorer (May 2014 to December 2016): a 10%-time project; no reason given. NPR One (July 2014 to December 2023): over 650,000 downloads by 2015, near 2.5 hours a week per user, 33-minute sessions, more than double the usual 11% still using it after 30 days. It did not die; its stream lives inside the NPR app. 60dB (2016 to 10 November 2017): no head count; 'not big enough to impact anyone's bottom line'; team went to Google. Scout FM (May 2018 to 2020): 1.5 million minutes in total before launch, no revenue; bought by Apple. Google's Your News Update (November 2019 to November 2021): no figure, no reason. Podz (February to June 2021): missed by the claim; bought by Spotify for previews. Spotify Daily Drive (June 2019 to March 2026): no figure and no public statement. Audioburst (from 2018): its fate was not found. WHY: no maker or buyer has publicly said why. They had no income and were sold for their teams, or an owner switched them off. The 'cost of contracts' story is inference and partly wrong: Swell ran mostly on free public feeds. 60dB signed contracts only to play segments of longer shows, which is exactly what this idea would do without asking. The phone-only change touches owner kill and running cost. It does not touch publishers' terms, the pull of a favourite host, or getting noticed.",
+     "missing_part": "Nothing found does all of it: chosen for you across shows, cut to the good minutes, real voices only, fitted to the trip. Spotify's Prompted Playlist lists real 'episodes and chapters' from your history and renews daily, but it is for paying members in seven countries, needs a written request, and does not claim to fit a trip. PodPal cuts to a chosen length in the speakers' own words, but one episode at a time. NPR's stream is public radio only.",
+     "nearest": [
+      {
+       "name": "Spotify Prompted Playlist for podcasts",
+       "address": "https://newsroom.spotify.com/2026-04-07/prompted-playlist-for-podcasts-launch/",
+       "does": "From one written request, builds a list of real podcast episodes and chapters using your history; can renew daily or weekly",
+       "use": "No figure for the feature; paying members in 7 countries, English, since 7 April 2026"
+      },
+      {
+       "name": "NPR app (NPR One flow)",
+       "address": "https://www.npr.org/about-npr/1218775096/npr-unifies-mobile-app-experience-for-listeners-sunsets-npr-one-app",
+       "does": "Continuous personal stream of real radio pieces and podcasts; public radio",
+       "use": "80,996 ratings, US App Store, 26 December 2026"
+      },
+      {
+       "name": "PodPal",
+       "address": "https://apps.apple.com/us/app/podpal/id6775019893",
+       "does": "Shortens one chosen episode to 1 to 60 minutes in the speakers' own words; transcript on the phone; shortening needs the user's own key",
+       "use": "1 rating, US App Store, 26 December 2026; released 25 June 2026"
+      },
+      {
+       "name": "podEssence",
+       "address": "https://apps.apple.com/app/podessence/id6766071552",
+       "does": "Machine-picked clips in the original voices, business and tech shows only",
+       "use": "0 ratings, US App Store, 26 December 2026; released May 2026"
+      },
+      {
+       "name": "Next Podcast",
+       "address": "https://apps.apple.com/app/id6759800800",
+       "does": "Continuous personal stream that learns from skips; whole episodes from over 1,000 shows",
+       "use": "1 rating, US App Store, 26 December 2026; released 27 March 2026"
+      },
+      {
+       "name": "Headliner TL;DL",
+       "address": "https://podnews.net/press-release/tldr-headliner",
+       "does": "Joins real clips from up to five episodes you choose into 5 to 20 minutes, with a machine host",
+       "use": "No figure found; beta, 19 May 2025"
+      }
+     ],
+     "need_evidence": "Best: NPR One's own figures (near 2.5 hours a week per user, more than double the usual share still there after 30 days), though from people who already liked public radio. About 30 posts mourn Daily Drive as a one-press commute habit, but that product was mostly music with three short news shows at launch. AM/FM radio holds 55% of US in-car listening time (Edison, first quarter 2026), much of it music. Against: 88% of podcast listeners give at least half their time to one favourite show, and 82% say the host is a big part of or the only reason (1,205 people, September 2026). Among Americans who never use podcasts, only 14% say they cannot find an interesting one, while 41% prefer TV or films. Today, hands-busy listeners use the radio, one favourite show, or YouTube (over 1 billion podcast users a month).",
+     "studies": [
+      {
+       "citation": "Holtz, Carterette, Chandar, Nazari, Cramer, Aral (2020), The Engagement-Diversity Connection: Evidence from a Field Experiment on Spotify, arXiv 2003.08203",
+       "read_in_full": true,
+       "who_and_how_many": "852,937 paying Spotify users in 17 countries who had never played a podcast there; 18 April to 2 May 2019",
+       "measured": "Podcast plays and variety of categories, when one home-screen shelf was personal rather than popular in the user's age and sex group. Not minutes, satisfaction or benefit",
+       "result": "Plays per user up 28.90%, from a base of about 0.08 plays each, nearly all from more people trying one; variety within a person down 11.51%",
+       "limits": "Two weeks only; the effect shrank quickly or vanished once the shelf ended; authors cannot speak to long exposure. It tested whole episodes on a shelf, not a stream of cut pieces, so it is only a neighbour to this idea"
+      },
+      {
+       "citation": "Sounds Profitable, The Last Quarter (2026), from The Podcast Landscape 2025 survey",
+       "read_in_full": false,
+       "who_and_how_many": "1,187 Americans who never used a podcast, out of 5,034 adults",
+       "measured": "Stated barriers and interest (opinions, not behaviour)",
+       "result": "41% prefer TV or films, 19% lack time, 14% cannot find an interesting one; for something in the car, 34% interested and 41% not",
+       "limits": "Read through the use-case and political-profile pages, not to the end; trade body with an interest in growth"
+      },
+      {
+       "citation": "The Podcast Study 2026 (Strategic Solutions Research and Point-To-Point Marketing), press release on Podnews",
+       "read_in_full": false,
+       "who_and_how_many": "1,205 US podcast users",
+       "measured": "Survey answers about hosts and habits",
+       "result": "88% spend at least half their podcast time with one favourite; 82% say the host is a big part of or the only reason",
+       "limits": "Only the press release was available; sponsored by podcast makers"
+      }
+     ],
+     "strongest_form": "Free, on the phone, nothing stored elsewhere. Open with a whole short bulletin, since newscasts were the least skipped thing in NPR One. Then whole short pieces, which need no cutting and drew over 70% of 60dB's listening. Cut only long interviews, starting at a question, with one spoken line saying who is talking. Mix in the listener's own favourites so a known voice is never far. Leave the ads in, name and link the show, and drop any show that asks. Aim for 5 to 7 minutes a piece. LAW, not legal advice: playing a public feed needs no contract by trade custom, and jumping about in an unaltered file on the listener's own phone is probably defensible. But the same custom says audio will not be edited. NPR's terms allow only personal, noncommercial use and bar deleting or modifying audio. The BBC requires permission for clips and computer analysis. The US right to skip parts at home covers motion pictures only. Copying and re-hosting clips draws attack at once (Podclips, PodcastAdBlock). No lawyer was asked and no case on exactly this was found.",
+     "argument_against": "Every part already exists and the small versions are ignored: 0 to 3 ratings each. Apple, Google, Spotify and YouTube hold the people who built the earlier ones and have not brought the idea back in full. Listeners follow a person, and this hands them strangers mid-sentence. NPR One found that a typical podcast loses 20 to 35% of its audience in the first five minutes and that sharp openings matter, and a slice from the middle of a chat has no opening. The best news sources forbid altering or clipping in writing. Spotify already offers its paying members a self-renewing list of real chapters. And no one has shown that low running cost was what these attempts lacked.",
+     "where_looked": "Makers' posts and farewells (60dB, Google, NPR, Spotify, BBC engineer, YouTube, Castamatic); press of the time (TechCrunch, Current, RAIN News, TNW, Android Police, Digiday, Podnews, CB News, Puremedias, Clubic); Spotify Community; US and French App Store lookups; Google Play; terms of NPR and the BBC; US copyright statute; one German law firm note; Edison Research and Sounds Profitable; arXiv. Searches in English, French and German only. Not covered: patents, Asian languages, Spanish; GitHub pages were not readable."
+    }
+   ]
+  },
+  "test guide-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/guide-prove.md",
+   "searches_used": 37,
+   "could_not_open": [
+    "itunes.apple.com search service (403), so App Store results came from web search plus each app's store page",
+    "sfcv.org article on audiences and concert apps (blocked)",
+    "Product Hunt page for Music AI Bubble (came back empty)",
+    "skillsmp.com 'listening companion' skill page (blocked)",
+    "File listing of github.com/olivia130830/musiccompanion (refused), so whether its comments come from the sound is unknown",
+    "The 2010 Margulis paper itself; only the university's release was read",
+    "Any source for the claim that the 1990s discs sold about half a million copies"
+   ],
+   "verdicts": [
+    {
+     "idea": "The listening guide for any song: short lines telling you what to notice at the moment it happens, for any recording",
+     "verdict": "part only",
+     "claimed_change": "The framework is real. Apple's own pages list MusicUnderstanding for system version 27.0 on iPhone, iPad, Mac, TV, Watch and Vision. It returns rhythm (beats, bars, tempo), key over time ranges, loudness, pace, structure, and instrument activity, all on the device. Its limits matter. (1) There are only four instrument groups: vocal, drum, bass, other. (2) Sections, segments and phrases come back as plain time ranges with no labels, so it never says 'chorus'. (3) It gives no melody or chords, and nothing about which part carries the tune. (4) It has an error, hasProtectedContent, for DRM-protected assets that 'cannot be decoded for analysis', so subscription streams are out and 'any recording you like' becomes files you own, or possibly a microphone feed. (5) Only loudness is documented as arriving while analysis runs. Of the three sample lines, 'drums drop out' and 'moved up a key' can be derived; 'the bass carrying the tune' cannot. BeatLens already uses it and tells users that DRM tracks from streaming services cannot be analysed.",
+     "missing_part": "Apple Music Classical shows timed, moment-by-moment expert notes while you listen, for 150+ popular classical works. It does not cover pop, rock, hip-hop, jazz or anything else, and it does not cover a recording its editors have not written up. For popular music the two halves exist apart. Popup Music shows timed pop-ups for any song but writes them from the title only. Moises, Chord ai, BeatLens and lacuna.fm analyse the sound but give charts or a report, not a line at the moment. I found no shipped product that joins the two outside classical music.",
+     "nearest": [
+      {
+       "name": "Apple Music Classical, time-synced listening guides",
+       "does": "Since 25 March 2025 (version 2.2), descriptions appear on screen in real time as you listen. 150+ works, written by editors, in English, French, German, Japanese, Korean and Chinese. The same job, classical only.",
+       "use": "Whole-app ratings, not the feature, 26 Dec 2026: US 29,308; GB 4,150; DE 5,637; JP 9,299; KR 4,712; BR 1,533. Google Play 5.6K reviews, 500K+ installs. App first released March 2023, last version 6 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id1598433714"
+      },
+      {
+       "name": "Popup Video Music (Popup Music)",
+       "does": "Recognises any song by microphone and shows 20 to 40 pop-ups spread over it, including 'Technical Analysis'. Only song metadata goes to the server, so it does not hear the moments.",
+       "use": "No ratings in US, GB, DE, JP, KR or BR. First version 12 Aug 2025, last 18 Aug 2025.",
+       "address": "https://apps.apple.com/us/app/id6749782458"
+      },
+      {
+       "name": "Opus: Classical Music Guide",
+       "does": "AI-assisted companion that follows Apple Music, Apple Music Classical or Spotify and helps you 'understand the music in real time', at three depths. Classical only.",
+       "use": "1 rating in US; none in GB, DE, JP, KR or BR. First version 30 March 2026, last 21 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6758754835"
+      },
+      {
+       "name": "Wolfgang (Fabrique)",
+       "does": "'Subtitles for symphonies': short, well-timed sentences on what to listen for, in concerts and, since March 2025, at home for selected works.",
+       "use": "1 rating in US, 3 in DE, none in GB, JP, KR or BR. First version 24 May 2015, last 14 May 2025.",
+       "address": "https://apps.apple.com/us/app/id992867441"
+      },
+      {
+       "name": "lacuna.fm Song Analyzer",
+       "does": "Upload any song file up to 10 minutes. An AI listening model returns intro, verse, chorus and so on, 'each with start and end times and a note on what changes there', and you can play any section from the report. Aimed at people who make and study songs.",
+       "use": "No user numbers found; live on the web on 26 Dec 2026.",
+       "address": "https://www.lacuna.fm/song-analyzer"
+      },
+      {
+       "name": "musiccompanion (GitHub prototype)",
+       "does": "'A web prototype that provides timeline-based companion comments while users listen to music.' Closest in form for any genre. Its code could not be inspected.",
+       "use": "5 stars worldwide. Created 16 June 2026, last change 21 Oct 2026.",
+       "address": "https://github.com/olivia130830/musiccompanion"
+      }
+     ],
+     "history": "1989: Voyager's Beethoven's Ninth companion by Robert Winter, followed by Stravinsky and Dvorak titles. I could not confirm the claimed half a million copies. 2003 to 2005: the Concert Companion, a handheld from the Kansas City Symphony's former director, gave timed text in the hall. It was tested with several US orchestras, including the New York Philharmonic, and funded by four foundations; I found no product after it. 2012: Songle, from Japan's AIST, shows sections, beats, melody and chords for songs on the web; it is still up, with 2.9 million songs registered and its last news item in 2019. 2014 onward: LiveNote, EnCue, Octava and Wolfgang for orchestras. January 2016 to about May 2021: Spotify and Genius, Behind the Lyrics, timed pop-up notes on popular songs in an app with 75 million users at launch. Spotify staff said it was 'removed to make way for Lyrics'. That is the main death for popular music, and it was the owner's choice; no usage figures were found.",
+     "need_evidence": "For: after a New York Philharmonic test on 27 May 2004, the man who wrote the texts reported that everybody he heard from said it made them listen harder (an interested witness). Spotify users asked for Behind the Lyrics back. Apple chose to build the form in 2025. Against: every small app that does this has between 0 and 3 ratings per country. BeatLens, which holds most of the needed data, has none. Two studies point the wrong way (see studies).",
+     "studies": [
+      {
+       "citation": "Margulis, 'When program notes don't help: music descriptions and enjoyment', Psychology of Music, 2010; read through the University of Arkansas news release",
+       "read_in_full": false,
+       "who_and_how_many": "University of Arkansas community members, none of them music majors or professionals; number not given in the release",
+       "measured": "Enjoyment of short Beethoven quartet excerpts after a dramatic description, a structural description, or none",
+       "result": "People consistently enjoyed the music more when they had not read a description first. Dramatic descriptions were singled out as interfering.",
+       "limits": "Text read before the music, not during it; short classical excerpts; a first hearing"
+      },
+      {
+       "citation": "PHENICX project, first end user experiment with text guides during the event, 15 October 2014",
+       "read_in_full": true,
+       "who_and_how_many": "20 users in a concert hall, Shostakovich Symphony No. 5",
+       "measured": "Reactions to timed explanatory texts sent to their phones during the music",
+       "result": "'The expected level of intrusion is very high.' The information was welcomed by several, but most acknowledged it distracted them from listening.",
+       "limits": "Small group, project web page only, no figures, live hall rather than home listening"
+      },
+      {
+       "citation": "MusTBench: Benchmarking and Advancing Temporal Grounding in Music LLMs, arXiv 2605.29300, May 2026",
+       "read_in_full": false,
+       "who_and_how_many": "Existing audio-language models tested on expert-checked music data",
+       "measured": "Whether answers about music point to the right moment, such as instrument entries and rhythm changes",
+       "result": "Existing models 'face challenges in precise temporal grounding'; the authors' training method improves it.",
+       "limits": "Abstract only; no figures read"
+      }
+     ],
+     "strongest_form": "Apple Music Classical's listening guide, for popular songs. It would show at most five or six short lines per song, on a second listen that the person chooses, starting with well-known songs whose notes are prepared and checked in advance. Sound analysis would find and place the moments. For anything else it would work only on files the person owns, saying only what the machine can be sure of: drums out, voice in, key up, chorus louder. That is an extension of a shipped feature, not something never done, and 'any recording you like' has to go.",
+     "argument_against": "Apple already ships this exact experience in an app with tens of thousands of ratings and also owns the analysis framework, so extending it to pop is a small step for the one company that can also read protected streams. An outsider cannot analyse the streams most people listen to. The framework cannot name a guitar, a piano or a chorus. The best evidence found suggests many people enjoy music less, or feel interrupted, when it is explained. Small apps doing nearly this in 2025 and 2026 drew almost no users. Spotify, with far more reach, removed its own timed notes and now offers untimed story cards (About the Song, 2026).",
+     "where_looked": "App Store pages in US, GB, DE, JP, KR and BR; Google Play in US, GB and JP; Chrome Web Store; GitHub search including Chinese and Japanese terms; Hacker News 2025 to 2026; Apple developer documentation and WWDC26 session 253; Spotify, Amazon, YouTube Music and QQ Music features through official posts and press; one patent search (synchronised scores and video only, nothing on commentary); research papers. Searches in English, Chinese, Japanese, Korean, German, Spanish and Portuguese. Weak spots: Android stores in China, WeChat mini-programs, Product Hunt pages, and Samsung, Meta and Microsoft features, which were not checked separately.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4
+    }
+   ]
+  },
+  "test guide-deepen": {
+   "notes_file": "/home/user/wheee/round-two/research/test/guide-deepen.md",
+   "searches_used": 37,
+   "verdicts": [
+    {
+     "idea": "The listening guide for any song: you play any recording and the phone tells you, one short line at a time, what to notice at the moment it happens",
+     "verdict": "falls",
+     "claimed_change": "From Apple's own documentation (opened). Music Understanding returns, on the device and with times: beats, bars and tempo; key over time ranges; loudness; pace; sections, segments and phrases; and instrument activity. It takes a file or a stream of sound buffers that the app already holds. It gives less than the idea assumes. (1) Instruments are only four categories: vocal, drum, bass and 'other'. (2) Sections come as bare time ranges with no name such as 'chorus'. (3) No result says which part carries the tune, so 'that is the bass carrying the tune', one of the idea's own three examples, cannot come from it. 'The drums drop out here' and 'the key has moved up' can. Whether it can be used on songs from Apple Music is still unsettled: the two forum threads on it stopped at a security check again.",
+     "history": "1) Voyager and Microsoft, 1989 to about 1996. The Beethoven disc sold 130,000 copies including the Windows version; most Voyager discs sold under 10,000 (Digital Antiquarian). 'Almost a half-million' is for four guides together, in the author's university magazine, October 1995. The two figures fit only if all four sold nearly as well as the best seller, so treat the half million as doubtful (inference). Ended with Voyager in 1996: a dispute between partners, no capital for a bigger company, and a weak market for discs (Salon). Winter was already moving to popular music in 1995 with a ragtime guide. 2) Concert Companion, 2003 to about 2006: 93% of testers would use it again (the inventor's count). It died because nobody but foundations would pay. 3) Pop-Up Video, VH1, 1996 to 2002 and 2011 to 2012: short bubbles every 10 to 15 seconds over pop videos, for a time VH1's highest-rated show. The bubbles were gossip and jokes, not the music. 4) LiveNote, Philadelphia, 2014: about 20% used it, 44% on an evening built around it; present state not established. 5) Behind the Lyrics on Spotify, about 2016 to 2021: retired by the company 'to make way for Lyrics', with only small complaint threads found. 6) Wolfgang, Netherlands, 2015 to today: still alive (see nearest).",
+     "need_evidence": "FOR: in all three places where users of timed notes were asked (Concert Companion, LiveNote, Kansas) nearly all were pleased. In the one good test of teaching, a short lesson about the music itself raised liking. Rick Beato has 5.98 million subscribers, and his two song breakdowns of November 2026 drew 1.5 and 1.2 million views; people come for him and a show, not for text over their own listening. AGAINST: offered free to people already sitting in a concert, timed notes were used by 12.8% (Kansas), 18 to 20% (LiveNote trials) and 10%, later 20 to 25% (Wolfgang). Non-users in Philadelphia were 'generally strongly opposed'. MIDiA says that background listeners are the majority. The only controlled test found of reading while listening showed a weaker response in the moment. No study was found that compares timed notes with none, for ordinary people, with enjoyment measured.",
+     "studies": [
+      {
+       "citation": "Acquiring musical knowledge increases music liking: Evidence from a neurophysiological study. PsyCh Journal, East China Normal University. doi 10.1002/pchj.791 (PMC11608780, found through PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "48 young women with no musical training, 24 in each group",
+       "measured": "Liking, as a weighted count of moments pressed as high pleasure, before and after a ten-minute video lesson on one 190-second Schumann piece",
+       "result": "Liking rose after both lessons, and more after the lesson about the music itself than after the one about its history (3.75 against 1.79; d = 0.66, p = 0.027)",
+       "limits": "One piece, women only, and no group that simply heard it twice, so repetition may explain part of the rise. The teaching came between hearings, not during the music. Nothing about later behaviour."
+      },
+      {
+       "citation": "Silveira and Diaz 2014, The effect of subtitles on listeners' perceptions of expressivity, Psychology of Music 42(2), author's manuscript",
+       "read_in_full": true,
+       "who_and_how_many": "103 music students, random groups",
+       "measured": "Expressiveness marked moment by moment on a 0 to 255 dial during 13 minutes of La Boheme, and ratings afterwards",
+       "result": "Sound only 138.9, with picture 134.4, with picture and subtitles 116.5 (p < .001). No difference in ratings given afterwards.",
+       "limits": "Musicians; expressiveness and not enjoyment; the text was a translation, not a guide; one production; repeated readings were treated as independent."
+      },
+      {
+       "citation": "Cipriano 2018, Interactive Concert Programs Software for Enhancing Live Performances, University of Kansas dissertation",
+       "read_in_full": false,
+       "who_and_how_many": "About 104 users out of 809 present or watching; 28 answered",
+       "measured": "Take-up, and usefulness for enjoyment rated 0 to 100",
+       "result": "12.8% used it and stayed to the end. Live notes were rated 89 against 71 for printed notes; 93% wanted it again always or sometimes.",
+       "limits": "Results chapter and discussion read, not every page. No control group, answers from volunteers only, printed p value does not fit the printed t. The author says that no scientific conclusion can be drawn."
+      },
+      {
+       "citation": "Chmiel and Schubert 2020, Imaginative Enrichment Produces Higher Preference for Unusual Music Than Historical Framing, Frontiers in Psychology. doi 10.3389/fpsyg.2020.01920 (found through PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "118 and 105 Australian students",
+       "measured": "Liking, 0 to 10",
+       "result": "History notes with things to listen for did not raise liking. Being told to imagine freely beat positive notes for one atonal piece (5.58 against 3.78, d = 0.55). Reports an earlier review: 56% of experiments on historical notes found no difference, 21% a gain, 5% a loss, 18% mixed.",
+       "limits": "Whole classes, not random individuals; one block of text, not timed; no group without instructions"
+      },
+      {
+       "citation": "Luo and others 2023, Do Programme Notes Influence Listening Experiences?, Durham student journal",
+       "read_in_full": true,
+       "who_and_how_many": "69 people online",
+       "measured": "Liking and perceived character of one 18th-century movement",
+       "result": "No significant difference; the group without notes had the highest averages",
+       "limits": "Small, notes read before the music, one piece"
+      },
+      {
+       "citation": "Margulis and others 2017, Expressive intent, ambiguity, and aesthetic experiences of music and poetry, PLOS ONE. doi 10.1371/journal.pone.0179145 (found through PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "118 US students",
+       "measured": "Enjoyment 1 to 7 of 30-second extracts with a line about the composer's intention",
+       "result": "Happy intention +0.15 (not significant), sad intention -0.23 (significant)",
+       "limits": "Invented intentions, not descriptions of the sound"
+      },
+      {
+       "citation": "Krause and others 2023, Listen Up: A case study examination of focused listening, Musicae Scientiae",
+       "read_in_full": false,
+       "who_and_how_many": "187 people who had attended a guided session in Sydney",
+       "measured": "Own report, afterwards, of mood, stress and anxiety",
+       "result": "Better mood and less stress",
+       "limits": "Methods, implications and limits read, not every results table. Guidance was about feelings and body, not the music; no control group; the authors say that it cannot be generalised to other guided listening."
+      },
+      {
+       "citation": "Margulis 2010, When program notes don't help, Psychology of Music",
+       "read_in_full": false,
+       "who_and_how_many": "16 non-musicians (press account)",
+       "result": "Extracts were enjoyed more with no text beforehand",
+       "limits": "Full text not obtained, so not relied on. Text came before the music. The author calls it preliminary."
+      },
+      {
+       "citation": "Fischinger, Kaufmann and Schlotz 2018, If it's Mozart, it must be good?, Psychology of Music",
+       "read_in_full": false,
+       "who_and_how_many": "170 people in Germany",
+       "result": "Lively text gave more liking than formal analysis (the institute's own account)",
+       "limits": "Full text refused, so not relied on. No group without text."
+      }
+     ],
+     "nearest": [
+      {
+       "name": "Wolfgang",
+       "does": "One timed line at a time about what is happening in the music, in live classical concerts. Since May 2025 also at home, for a selection of streamed classical works.",
+       "use": "About 500 works written. 10% of an audience at first, later 20 to 25% (founder, March 2025). Ratings: Netherlands 8, Germany 3, United States 1, Britain 0 (26 December 2026).",
+       "address": "https://bachtrack.com/interview-johan-idema-wolfgang-smartphone-app-march-2025"
+      },
+      {
+       "name": "Apple Music Classical listening guides",
+       "does": "Guides written by experts and timed to selected classical recordings",
+       "use": "App has 29,308 US ratings (December 2026); use of the guides is not published",
+       "address": "https://support.apple.com/guide/apple-music-classical/deve2c01269e/web"
+      },
+      {
+       "name": "Opus: Classical Music Guide",
+       "does": "Machine-made listening notes for classical pieces playing in Apple Music or Spotify",
+       "use": "1 US rating since March 2026; updated 21 December 2026",
+       "address": "https://apps.apple.com/app/id6758754835"
+      },
+      {
+       "name": "SongMap",
+       "does": "Finds and names the sections of any imported audio file, aimed at song makers and 'anyone curious'",
+       "use": "0 US ratings since May 2026",
+       "address": "https://apps.apple.com/us/app/songmap-ai-song-analyzer/id6762045630"
+      },
+      {
+       "name": "Music Summary (Chrome extension)",
+       "does": "Comments by invented characters timed to a song on YouTube Music, made from titles and captions and not from the sound",
+       "use": "7 users (December 2026)",
+       "address": "https://chromewebstore.google.com/detail/inegjdfhlphlbfolnmbocifahoifpddc"
+      },
+      {
+       "name": "LiveNote, Philadelphia Orchestra",
+       "does": "Timed notes on the phone during concerts",
+       "use": "About 20% of the audience in 2014, 44% on its launch evening in January 2015",
+       "address": "https://www.inquirer.com/philly/entertainment/arts/20150115_App_serves_new_orchestra_audience.html"
+      }
+     ],
+     "strongest_form": "Between hearings, not during them. Play a song you love. Then the phone names three things you probably missed, each with the few seconds of sound that prove it. Then you play the song again with nothing on the screen. That is the order that raised liking in the Chinese study, it needs no screen while you listen, and an uncertain guess can be left out. It would still suit a minority.",
+     "argument_against": "It has already been put, free, in front of the people most likely to want it, for ten years, by a maker who tests his texts on listeners. At most about a quarter take it. His tests say one line every minute and a half; faster feels rushed. Cheap content did not bring a crowd, so the cost of writing was only part of why the old guides died. The idea is a drier version, small measurable facts, for people who care less, with the phone in a pocket. The framework cannot name most instruments, the chorus or the tune, and the one controlled test of reading while listening found a weaker response in the moment.",
+     "missing_part": "Not found anywhere: timed lines about what is happening in the sound itself, for pop and any other recording. Living guides cover classical works only; the pop features give facts and stories.",
+     "where_looked": "37 web searches in English, Dutch, Chinese and Japanese. US, Dutch, German and British App Store data, Chrome store, a GitHub index, Apple documentation, the makers' and orchestras' own words, press from 1989 to 2026, Spotify and Mac forums, PubMed, university theses, Japanese research records. Not opened: Margulis 2010, Fischinger 2018, Bennett and Ginsborg 2018, two student theses (abstracts only), the Rotterdam thesis on Wolfgang, Apple forum threads 829763 and 829739, Nieman Lab and Trapital on Genius. Verdict 'falls' is on wanting, not on novelty, with confidence 7 out of 10.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 3
+    }
+   ],
+   "could_not_open": [
+    "Margulis 2010, When program notes don't help (full text)",
+    "Fischinger and others 2018, full text at pure.mpg.de (403)",
+    "Bennett and Ginsborg 2018, Curtin repository (empty answer)",
+    "James Madison 2019 and Missouri-St. Louis 2021 student theses, full files (403)",
+    "Rotterdam thesis on the Wolfgang app (sign-in)",
+    "Apple developer forum threads 829763 and 829739 (security check)",
+    "Knight Foundation Magic of Music final report (404)",
+    "San Francisco Classical Voice article on the Concert Companion (blocked)",
+    "Nieman Lab and Trapital on Genius (403)",
+    "Rephonic podcast audience pages (403)",
+    "Benjamins is.24026.guo and the NTNU thesis on guided listening (403)"
+   ]
+  },
+  "test sleep-deepen": {
+   "notes_file": "/home/user/wheee/round-two/research/test/sleep-deepen.md",
+   "searches_used": 16,
+   "could_not_open": [
+    "The page-opening tool's shared hourly budget was exhausted from the first try and never recovered (eight rounds), so no web page was opened. Papers were read through PubMed and app listings through Apple's lookup service.",
+    "MIT thesis 'Designing a Smartwatch App for Automated Targeted Memory Reactivation' (dspace.mit.edu/handle/1721.1/156994): title seen only. The prover should open this first.",
+    "MIT Media Lab pages on SleepStim and 'SleepPlus' (media.mit.edu/tools/sleepplus/): the likeliest place for a living version of this idea",
+    "Preprint 'Slow wave stimulation using a smartwatch improves sleep quality' (bioRxiv 2025.07.28.666762)",
+    "Der Standard article on 'Lazy Learn', an app for learning asleep: title seen only",
+    "RAND review P-534 of learn-while-you-sleep studies, and the Simon and Emmons papers of 1955 and 1956: titles or PubMed records only",
+    "EurekAlert release 1103900",
+    "Read in abstract only: Cordi 2018 (over 60), Nicolas 2024 (older adults), Gao 2020 (nine-month follow-up), the three watch-accuracy studies, and several laboratory nulls of 2025 and 2026"
+   ],
+   "verdicts": [
+    {
+     "idea": "What you studied today, played back softly in deep sleep",
+     "verdict": "falls",
+     "claimed_change": "The claim is that replaying already-studied material works (g = 0.29) and that ordinary watches can now find deep sleep at home. The first half is weaker than stated. The 2020 meta-analysis reports publication bias. Corrected, the effect is 0.18 or 0.13, and it turns negative under the harshest model. Cueing without sleep monitoring had no significant effect. The second half is only partly true. A home study published 24 December 2026 calls deep sleep 'the least reliably classified stage' on consumer trackers. In the one watch-based system tested, only 34.7 percent of sounds fell in deep sleep, against 21.1 percent by chance.",
+     "history": "1927 to the 1950s: Psycho-Phone, Dormiphone and Modernophone sold records that taught new things to sleepers. They ended after tests with brain-wave recording in the mid-1950s found nothing was learned (reported; papers not read). 2019: Fribourg gave 66 people an iPod at home. There was no overall benefit, and 19 people woken by the words lost memory for exactly those words, because the sound ran on a timer. 2020: TMR Memory Test by Backyard Brains, a classroom demonstration needing electrodes, 0 US ratings, last changed December 2020. 2022: SleepStim, a Fitbit and Android phone system from Northwestern, failed in its first trial and worked in its second. It stayed research code, and why it never became a product was not found. 2025: the only word trial at home with sleep sensing used the Dreem 2 headband, whose maker then withdrew the stimulation because of 'changes in company policies'. 2026: Pillow English (May), SleepLearn (June) and Lullingo (November) each have 0 US ratings, and none senses deep sleep.",
+     "nearest": [
+      {
+       "name": "SleepStim (home-tmr code)",
+       "does": "A Fitbit and an Android phone find likely deep sleep and play quiet cues for half of what was learned, pausing on arousal. Tested on positions of pictures, not words.",
+       "use": "Research only: 120 and 44 people started its two trials (US, 2022). Code has 24 stars (earlier notes, December 2026)",
+       "address": "https://doi.org/10.1111/jsr.13731"
+      },
+      {
+       "name": "Lullingo: Sleep and Learn",
+       "does": "Waits until the phone lies still, then plays words from a fixed course with their meaning, pauses on movement, quiz in the morning. Does not sense deep sleep.",
+       "use": "0 ratings, US App Store, released 24 November 2026",
+       "address": "https://apps.apple.com/us/app/id6830406433"
+      },
+      {
+       "name": "Pillow English",
+       "does": "An evening lesson of 10 to 15 minutes, then replays tonight's words as you drift off, then a morning quiz. No sleep sensing.",
+       "use": "0 ratings, US App Store, released 19 May 2026",
+       "address": "https://apps.apple.com/us/app/id6769011738"
+      },
+      {
+       "name": "SleepLearn: Vocabulary Review",
+       "does": "Active study, bedtime audio with a fade-out, morning recall. No sleep sensing.",
+       "use": "0 ratings, US App Store, released 3 June 2026",
+       "address": "https://apps.apple.com/us/app/id6773015969"
+      },
+      {
+       "name": "TMR Memory Test (Backyard Brains)",
+       "does": "A teaching tool that replays half the learned sounds in deep sleep, with do-it-yourself brain-wave equipment",
+       "use": "0 ratings, US App Store, last changed December 2020; demonstrated on seven people",
+       "address": "https://apps.apple.com/us/app/id1467896935"
+      }
+     ],
+     "missing_part": "No product was found that senses deep sleep and replays the user's own studied words or names. The combination is new as a product, but not as research.",
+     "need_evidence": "The wish to remember words and names is real, but the evidence of demand is for a different wish: learning without work. The earlier notes record YouTube videos with up to 28 million views for that. No one was found asking for 'study first, cues later'. When the same laboratory released a free sleep-cue app for lucid dreams, 416 people used it at least once and 50 completed the seven nights and met the dream-recall rule.",
+     "strongest_form": "An honest nightly experiment for adults under about 40 who already study a language. It would use brain-wave earbuds or a band, not a watch, with sound capped at barely audible. Half the words are played and half not, with a running comparison and advice to stop if there is no gain. On present evidence a scent does better and needs no software. In 45 pupils at home, the lesson's smell at night gave 50 percent right a week later, against 37 percent with a different smell.",
+     "argument_against": "There is no trial with a watch on words, names or a speech. The two watch trials used picture positions, came from one laboratory, and kept only 61 of 120 and 24 of 44 people; one failed and one worked. The laboratory that first showed the word effect could not repeat it in 2023 with the same task, and words played in deep sleep were lost more often (3.5 against 2.1). It found no word effect in people over 60 or at ages 11 to 13. The names-and-faces study was a laboratory nap, and its main result was null (p = 0.36). Badly timed sound weakens the very items chosen. With 12 items a night the gain is under one word, so the built-in comparison would mostly show nothing.",
+     "studies": [
+      {
+       "citation": "Hu, Cheng, Chiu, Paller 2020, meta-analysis, doi 10.1037/bul0000223",
+       "read_in_full": true,
+       "who_and_how_many": "91 experiments, 212 effects, 2,004 people, mean age 23",
+       "measured": "Memory tests after sleep, plus some ratings and skin responses",
+       "result": "g = 0.29. Language 0.40 (nine effects), paired associates 0.17. Corrected for publication bias: 0.18 or 0.13, and -0.05 under the harshest model. No significant effect without sleep monitoring.",
+       "limits": "72 of 212 effects significant on their own; publication bias found; data to June 2019. Methods, results and nearly all of the discussion read; the introduction and closing part not."
+      },
+      {
+       "citation": "Goldi and Rasch 2019, home, doi 10.1038/s41539-019-0044-2",
+       "read_in_full": true,
+       "who_and_how_many": "66 healthy adults aged 18 to 30, three nights at home, no sleep sensing",
+       "measured": "Recall of 120 Dutch words",
+       "result": "No overall benefit (163 against 167 percent of the starting score). 15 undisturbed sleepers gained about 12 points; 19 people woken by the words lost about 17 points on played words.",
+       "limits": "Groups formed afterwards from self-report; no sleep recording"
+      },
+      {
+       "citation": "Whitmore, Harris, Kovach, Paller 2022, home, doi 10.1111/jsr.13731",
+       "read_in_full": true,
+       "who_and_how_many": "Experiment 1: 120 started, 61 analysed. Experiment 2: 44 started, 24 analysed. Mean age about 21.",
+       "measured": "Positions of 50 pictures on a grid",
+       "result": "Experiment 1: no effect, and louder was worse. Experiment 2, with sound capped: benefit at the last test (p = 0.007), not after the first night.",
+       "limits": "About half of participants excluded; only 34.7 percent of cues in deep sleep and about 16 percent while awake; no words or names"
+      },
+      {
+       "citation": "Salfi and others 2025, home, doi 10.1111/jsr.70000",
+       "read_in_full": true,
+       "who_and_how_many": "31 enrolled, 24 analysed, mean age 23.6, good sleepers who sleep alone",
+       "measured": "Recall of 40 invented words, one night",
+       "result": "Played words 9.5 points ahead next morning, about two words in 20",
+       "limits": "Brain-wave headband since withdrawn; small, young sample; no later test"
+      },
+      {
+       "citation": "Whitmore, Bassard, Paller 2022, names and faces, doi 10.1038/s41539-021-00119-2",
+       "read_in_full": true,
+       "who_and_how_many": "24 adults aged 18 to 31, a laboratory nap with a technician",
+       "measured": "Recall of 80 names from faces",
+       "result": "Main effect null (+0.75 against +0.21 names, p = 0.36). Benefit appeared only with more deep sleep and less disturbance.",
+       "limits": "Not at home; the favourable subgroup was split from the data; music played as well as names"
+      },
+      {
+       "citation": "Whitmore and Paller 2023, harm, doi 10.1101/lm.053615.122",
+       "read_in_full": true,
+       "who_and_how_many": "24 adults, laboratory nap",
+       "measured": "Positions of 75 pictures",
+       "result": "Played items were forgotten more than unplayed ones (p = 0.025). Even soft sounds caused a brief arousal 43 percent of the time.",
+       "limits": "One nap, immediate test, designed to disturb sleep"
+      },
+      {
+       "citation": "Wick and Rasch 2023, laboratory replication, doi 10.1101/lm.053683.122",
+       "read_in_full": false,
+       "who_and_how_many": "21 young adults for a night, 13 more for three hours",
+       "measured": "Recall of 119 Dutch words",
+       "result": "No benefit: 100.4 and 97.3 percent for played words, 103.9 for unplayed. More words lost after deep-sleep cueing.",
+       "limits": "Low power, as the authors say. Main results and most of the discussion read, not every section."
+      },
+      {
+       "citation": "Wilhelm and others 2020, ages 11 to 13, doi 10.1038/s41598-020-61183-z",
+       "read_in_full": false,
+       "who_and_how_many": "18 pupils in a laboratory",
+       "measured": "Recall of 92 Dutch words next day and a week later",
+       "result": "No benefit: 97 percent for played words, 103 for unplayed",
+       "limits": "Small; results section read only"
+      },
+      {
+       "citation": "Vidal and others 2022, scent at home, doi 10.1038/s41598-022-14588-x",
+       "read_in_full": false,
+       "who_and_how_many": "45 high-school pupils",
+       "measured": "A school history test a week later",
+       "result": "50.0 percent right with the lesson's smell at night, 37.1 percent with another smell (p = 0.013)",
+       "limits": "One lesson, self-administered, no sleep recording; results and parts of the text read"
+      },
+      {
+       "citation": "Neumann, Oberhauser, Kornmeier 2020, scent at home, doi 10.1038/s41598-020-57613-7",
+       "read_in_full": true,
+       "who_and_how_many": "54 pupils aged 11 and 12",
+       "measured": "School vocabulary tests",
+       "result": "25 percent errors with a scent while learning and sleeping, 36 percent without (d = 0.61)",
+       "limits": "Controls got no dummy stick; fixed order; use by self-report"
+      },
+      {
+       "citation": "Recher and others 2024, home, doi 10.1038/s41398-024-03192-4",
+       "read_in_full": false,
+       "who_and_how_many": "80 healthy adults, two to five nights with a research headband",
+       "measured": "Ratings of a distressing memory, not recall",
+       "result": "Small extra fall in distress, arousal and vividness; none in valence",
+       "limits": "One-sided tests; 32 percent heard words; only 14 percent of cues in deep sleep. Results and discussion read."
+      }
+     ],
+     "where_looked": "PubMed: all 64 papers since 2024 that name the method were listed and 40 abstracts scanned, plus every home, wearable or smartphone trial found, and tests in older adults and adolescents. US App Store records for five apps. Web searches in English, German, Japanese and Chinese, titles only. No web page could be opened.",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 3
+    }
+   ]
+  },
+  "test radio-prove-small": {
+   "notes_file": "/home/user/wheee/round-two/research/test/radio-prove-small.md",
+   "searches_used": 27,
+   "could_not_open": [
+    "GitHub README files for adamarussell-sudo/wadm, fleet4302/kbel-fm, vaseem00/recallcast and Sylvia10114/flipod. Reading single repositories is refused in this environment, and the official way round it needs a clone, which the house rules forbid. Only name, date, description and stars were seen.",
+    "https://firehose.exalto.ai/ (the site's robots.txt could not be read, so it is unknown whether the site is alive)",
+    "https://play.google.com/store/apps/details?id=com.micropod.android (page-reading budget shared by all researchers was exhausted; installs not read)",
+    "https://www.ycombinator.com/launches/LQw-overlap-curating-the-best-podcast-moments-for-you and https://www.ycombinator.com/companies/overlap (budget exhausted)",
+    "https://www.ivoox.com/blog/resumenes-inteligentes-ivoox/ (budget exhausted; unknown whether the 20 per cent summaries keep the original voices)",
+    "https://www.journalists.org/news/case-study-how-bayerischer-rundfunk-used-modular-journalism-to-personalize-radio-news-based-on-loca (budget exhausted)",
+    "https://techcrunch.com/2026/05/22/audio-generation-app-huxe-founded-by-former-notebooklm-developers-shuts-down/ (budget exhausted; title only)",
+    "Product Hunt pages for Lisn and Clipcast (budget exhausted)",
+    "App Store search service (refused most searches, including Japanese, German and Spanish; two Chinese searches returned nothing; lookups by app number worked)"
+   ],
+   "verdicts": [
+    {
+     "idea": "A radio station of real voices, made for one listener: press play and it plays the best pieces cut from real podcasts and broadcasts, skips teach it, and it can fit the length of a trip",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Micropod, Smart Mix (Spain, one developer; iPhone, Android version in Google Play)",
+       "does": "A daily montage of AI-cut clips from your downloaded episodes, in the original voices, made on the phone with no server (iPhone 15 Pro and later). You choose about 3, 6 or 10 minutes; the current store text says 5 to 7. A tap continues the full episode. It has CarPlay and Siri. It is limited to shows you already follow. Verified in the Applesfera interview of 7 July 2026 and the store record.",
+       "use": "Ratings on 26 December 2026: Spain 14, US 3, Mexico 2, UK 0, Germany 0, Japan 0, Argentina 0. First version 16 December 2025, latest 2.19.0 on 25 December 2026. Smart Mix is part of the paid plan. Google Play installs not read.",
+       "address": "https://www.applesfera.com/analisis/ia-te-crea-clips-importante-tus-podcasts-pendientes-hablamos-fede-garcia-desarrollador-micropod"
+      },
+      {
+       "name": "The Cutdown (US, iPhone)",
+       "does": "Scans each day's sports podcasts, including shows you do not follow, and builds a daily playlist of segments about your teams and players. Every clip is the actual show audio, and the length runs from 5 minutes to everything. Free, no account. Sport only. Verified.",
+       "use": "Ratings on 26 December 2026: US 23, UK 0, Japan 0, India 0. First version 2 September 2026, latest 1.1.1 on 23 November 2026.",
+       "address": "https://apps.apple.com/us/app/id6789682753"
+      },
+      {
+       "name": "Firehose by Exalto (web)",
+       "does": "One feed of short clips cut from long podcasts. In the maker's words, you listen or skip and the recommendation model (in theory) learns; one tap opens the full episode at that point. Verified from the maker's Hacker News post.",
+       "use": "Hacker News launch 9 November 2025: 1 point, 3 comments. Site could not be read on 26 December 2026.",
+       "address": "https://news.ycombinator.com/item?id=45868169"
+      },
+      {
+       "name": "Podtoc (web and iPhone)",
+       "does": "10 to 20 minute clips from real podcasts chosen by a language model, swipe to next, recommendations based on previous listening. The maker says the length suits a commute or a chore. Verified from the maker's posts.",
+       "use": "Hacker News launches 2 and 10 January 2026: 2 points each. No store rating found.",
+       "address": "https://news.ycombinator.com/item?id=46561495"
+      },
+      {
+       "name": "Overlap AI podcast app (US, iPhone)",
+       "does": "Daily playlists of podcast clips on topics you choose, or a playlist from a typed request; clips instead of episodes. A reviewer says it learns quickly. Verified on Product Hunt.",
+       "use": "415 votes, fourth of the day, 11 August 2024. Search-result titles now describe the company as video tools for businesses (reported). Store rating not found.",
+       "address": "https://www.producthunt.com/posts/overlap-ai-podcast-app"
+      },
+      {
+       "name": "WADM (open source, GitHub)",
+       "does": "Its own description is 'a personal radio station made of podcasts'. Whether it cuts pieces or plays whole episodes was not read.",
+       "use": "0 stars; created 1 November 2026, last changed 26 December 2026.",
+       "address": "https://github.com/adamarussell-sudo/wadm"
+      }
+     ],
+     "missing_part": "No single product was found that joins all the parts: fresh news from broadcasters, interview pieces and subject pieces from shows you do not know, one endless hands-free stream, learning from skips, and trip length. Micropod lacks shows you do not follow and is short. The Cutdown covers sport only. For Firehose and Podtoc, no trip length and no broadcaster news were found. This is a difference of assembly, not a new kind of product.",
+     "claimed_change": "Partly true, already used, and not the obstacle. Apple's developer page (iOS 26 and later) says SpeechAnalyzer turns speech from files or live sound into text, works with time codes, needs a language file installed on the device, handles one input sequence at a time per analyzer, and limits how many run at once. Nothing on that page says it chooses, ranks or cuts passages; that needs a second model. The page does not state language coverage or whether hours of audio can run in the background, and those pages were not read. Micropod already makes clips on the phone with no server and has 19 ratings across the seven countries checked. Podtoc and Firehose did the cutting and choosing automatically, as very small projects. Picking the good minutes is still weak: the Rhapsody paper (2025) says strong general language models struggle with it.",
+     "history": "Found by this researcher: Clippz (July 2020 to August 2021, listeners' own clips, 6 US ratings). Hark (since November 2020, clips chosen by human editors, a daily and a weekly personal mix, CarPlay; US 84, UK 10, India 1 ratings; last version 12 November 2025, still in the store). Podyssey (July to November 2024; US 1, India 4). Overlap (August 2024, 415 votes, then apparently moved to business video tools; reported, the reason was not read). Headliner TL;DL (19 May 2025, real clips joined by a machine host, 5 to 20 minutes, listener picks the episodes). PodZ by Quesoft (July to November 2025; UK 1, US 0). Firehose (November 2025) and Podtoc (January 2026), both almost unnoticed. podEssence (May to October 2026, original voices, business only; India 3, US 0). The older history in the claim (Swell, 60dB, Scout FM, Daily Drive, Google, BBC) was not rechecked. Why most of the small ones stalled is not stated in any source read; the pattern is that they work and nobody comes.",
+     "need_evidence": "Mixed. For: after Spotify ended Daily Drive, one open-source copy gathered 69 stars from March 2026 and at least three more copies appeared in 2026, but these mix whole episodes and music, not cut pieces. New makers keep building the same clip stream each year and describe the same frustration with two-hour episodes. Against: every clip stream found has between 0 and about 95 ratings in the countries checked, while Snipd, which marks passages rather than running a station, has 1,158 in the US, and whole-programme services are large (Voicy 47,286 and radiko 570,965 ratings in Japan).",
+     "studies": [
+      {
+       "citation": "Park, Diwan, Harwath, Choi. Rhapsody: A Dataset for Highlight Detection in Podcasts. COLM 2025, arXiv 2505.19429",
+       "read_in_full": false,
+       "who_and_how_many": "13,000 podcast episodes",
+       "measured": "Whether models can pick the segments that YouTube marks as most replayed",
+       "result": "Strong general language models struggle with the task; models trained on this kind of data do much better, and using the sound as well as the text helps.",
+       "limits": "Abstract only read. 'Most replayed' on YouTube is not the same as what one listener would value. Models have improved since 2025."
+      }
+     ],
+     "strongest_form": "There is no honest 'never done' form and no honest 'newly possible on the phone' form. The best that remains is 'tried but failed': earlier versions each stopped short, because they covered one subject, used only shows you follow, had to be looked at, or lasted ten minutes. The open form is a hands-free endless stream for the car or kitchen that opens with fresh broadcaster news, draws from shows the listener does not know, fills a 40-minute trip exactly and learns from the skip button. That version needs a shared list of cut points made on a server, since one phone cannot transcribe hundreds of shows a day to find ten good passages, so it must give up the 'no server' claim. Before listing it, the project would have to explain why listeners would come to this one when Micropod and The Cutdown, both current and updated within five weeks, have 19 and 23 ratings. I found no convincing reason, so I would leave it off the list.",
+     "argument_against": "It exists several times over today, in real voices, with one press and a chosen length, including one made entirely on the phone. The claimed change has already happened and did not bring listeners. Choosing the best minutes is still unreliable, clips lose the context and companionship that make people like podcasts, and live radio and whole episodes already fill a drive with no effort.",
+     "where_looked": "GitHub (about 35 searches), Hacker News launches since January 2025, App Store records in the US, UK, Germany, Japan, India, Spain, Mexico and Argentina, Product Hunt (one page plus search results), patents (titles only: US 11,609,738, US 12,086,503, US 11,874,124, US 11,036,466), arXiv. Languages: English, Chinese, Japanese, Korean, German, Spanish. Not covered: browser add-on stores, Google Play installs, patent texts, features inside Chinese apps. Chinese, Japanese and Korean searches surfaced no such stream in Ximalaya, Dedao, Xiaoyuzhou, Voicy, radiko or Naver, but mostly only titles were seen, so confidence there is moderate to low. Confidence that the same thing exists with few users is high.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    }
+   ]
+  },
+  "test sleep-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/sleep-prove.md",
+   "searches_used": 23,
+   "could_not_open": [
+    "https://github.com/rynjung1/nightcue (top search hit for this exact idea; refused by a rate limit on every try, so an unread lead)",
+    "https://github.com/riapap1982/project-insomnia- (only search listing seen: Aug to Dec 2026, 0 stars)",
+    "https://github.com/nathanww/home-tmr read-me (only search listing seen)",
+    "https://onlinelibrary.wiley.com/doi/full/10.1111/jsr.70000 (abstract read through PubMed instead)",
+    "https://forum.developer.samsung.com/t/accessing-sleep-stages-in-a-standalone-wear-os-4-app/34684 (came back empty; live sleep stages on Galaxy watches unchecked)",
+    "https://secure.businesswire.com/news/home/20260209682904/en/Muse-Brings-Deep-Sleep-Stimulation-Home (fetch budget; the maker's own page was read instead)",
+    "Apple store search for local-language terms in Korea, China and Germany, and the ratings of SomniCue (rate limit)",
+    "Google Play install counts (web search only)",
+    "Huxiu, 36Kr and iThome articles on Chinese sleep hardware, and Der Standard on Lazy Learn (not opened)"
+   ],
+   "verdicts": [
+    {
+     "idea": "What you studied today, played back softly in deep sleep: evening study, quiet cues in deep sleep from phone and watch, stop if you stir, morning test",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "PhoneticSleep (cenk yilmaz)",
+       "does": "The same evening, night and morning loop for sounds and words in 8 languages: evening drill, quiet replay in the first sleep cycles, half held back as a control, cued and uncued scored apart in the morning. Uses a timer, not live detection; watch sleep stages are only read back the next morning.",
+       "use": "0 ratings in US, UK, Germany, Japan, Korea and Brazil, 26 Dec 2026. First version 23 Jun 2026, latest 12 Oct 2026.",
+       "address": "https://apps.apple.com/us/app/id6780997861"
+      },
+      {
+       "name": "Remory (Brandon Christian)",
+       "does": "Study with a scent, then sleep-timed scent and spoken notes, with Apple Watch or Oura to tighten the timing, and a 60-second morning check comparing cued with uncued material. Aimed at exams.",
+       "use": "0 ratings in the US, 26 Dec 2026; not returned by the UK, German, Japanese, Korean or Brazilian stores. First listed 28 Jul 2026, latest 26 Sep 2026.",
+       "address": "https://apps.apple.com/us/app/remory/id6765495565"
+      },
+      {
+       "name": "SleepStim / home-tmr (Northwestern University)",
+       "does": "The exact machinery: a Fitbit Versa and an Android phone detect deep sleep live, play quiet cues, stop on arousal, and memory is tested each morning. A research system with open code, tested on object positions, not words.",
+       "use": "Study samples only (61 and 24 analysed). Code: 24 stars on GitHub, last push Dec 2022.",
+       "address": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9649863/"
+      },
+      {
+       "name": "SomniCue",
+       "does": "iPhone app that pairs a sound with waking practice and replays it in naps or nights; calls itself the first consumer app for targeted memory reactivation. No wearable, no stated way of finding sleep stage, no morning test described.",
+       "use": "No numbers given; testimonials are from pre-launch testers; ratings could not be read. 2026.",
+       "address": "https://www.somnicueapp.com/"
+      },
+      {
+       "name": "Lullingo: Sleep and Learn",
+       "does": "Phone on the mattress; once movement stops it plays words and meanings for about an hour, pauses if you move, and quizzes you in the morning. Plays lesson words rather than what you studied that evening, and does not detect deep sleep.",
+       "use": "0 ratings in all six countries, 26 Dec 2026. First version 24 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id6830406433"
+      },
+      {
+       "name": "Muse Deep Sleep Boost (InteraXon)",
+       "does": "EEG headband detects deep sleep live, plays pink-noise pulses timed to slow waves and pauses at signs of waking. Does not replay studied material and reports no memory test.",
+       "use": "Muse app ratings, 26 Dec 2026: US 1,472, UK 136, Germany 103, Japan 79, Brazil 37, Korea 4. Headband from $474.99.",
+       "address": "https://choosemuse.com/blogs/news/deep-sleep-boost"
+      }
+     ],
+     "missing_part": "In the two store apps: PhoneticSleep has no live deep-sleep detection, so it does not wait for deep sleep. Remory adds watch timing, but its page does not say it reads deep sleep live. No store app was found that names people you met or lines of a speech as its use. In the larger products (Muse, SleepSpace) the missing part is the studied content and the memory test.",
+     "history": "2008: a US patent family (now Lotus Magnus LLC) described a wearable sensor, a phone controller, replayed cues for material learned awake, and choosing cues from recall after sleep; its 2018 application is listed as abandoned. 2019: a plugin for the Anki flashcard program, one day of work, 0 stars. 2020: Backyard Brains' TMR Memory Test for classrooms, last updated Dec 2020, 0 ratings. 2020 to 2022: Northwestern's SleepStim with a Fitbit and a phone; it stayed a research tool. 2024: an MIT thesis with a watch that vibrates in deep sleep; no significant effect, sample too small. 2025: a flashcard app from a master's thesis, 1 star. June to November 2026: PhoneticSleep, Remory, SomniCue and Lullingo, all with no visible users. NOVA, a headband for the same purpose, has a waiting list and is estimated for 2027. No commercial product was found that grew and then closed, so 'died' does not apply. The store apps are one to six months old: unnoticed rather than proven failures.",
+     "claimed_change": "The research claim is right: the 2020 meta-analysis covers 91 experiments with g = 0.29, and 0.27 in slow-wave sleep. The device claim is wrong for Apple Watch. An Apple engineer states that sleep-stage samples 'are not written incrementally ... during sleep. They are written in a batch after the sleep session ends', and that no API exposes more. A third-party app must guess deep sleep from pulse and movement, which researchers already did with a Fitbit in 2022; then only 34.7% of cues fell in deep sleep against a base rate of 21.1%, and about 16% fell while awake. Live detection by EEG does exist in Muse, for noise pulses only. Samsung and other Android watches were not verified.",
+     "studies": [
+      {
+       "citation": "Hu, Cheng, Chiu, Paller 2020, Psychological Bulletin, https://doi.org/10.1037/bul0000223 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "91 experiments, 212 effect sizes, N = 2,004",
+       "measured": "Memory for cued against uncued material after sleep",
+       "result": "Hedges' g = 0.29 [0.21, 0.38]; slow-wave sleep 0.27; stage 2 0.32; no effect in REM or awake",
+       "limits": "Abstract only read. Later vocabulary studies found no effect."
+      },
+      {
+       "citation": "Whitmore, Harris, Kovach, Paller 2022, Journal of Sleep Research, https://doi.org/10.1111/jsr.13731 (via PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "Students at home; 120 recruited and 61 analysed, then 44 recruited and 24 analysed",
+       "measured": "Object positions on a grid over 3 nights, cued by watch and phone",
+       "result": "Experiment 1: no significant effect. Experiment 2 with quieter sound: a benefit, p = 0.007",
+       "limits": "Not words or names; many people excluded; loud cues tended to reverse the effect"
+      },
+      {
+       "citation": "Goeldi and Rasch 2019, npj Science of Learning, https://doi.org/10.1038/s41539-019-0044-2 (via PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "66 young adults at home, 3 nights",
+       "measured": "Dutch-German words replayed on a timer",
+       "result": "No overall benefit (163.4% cued against 167.3% uncued, p = 0.26). About 12 points better in 15 undisturbed sleepers; about 17 points worse in 19 people woken by the words",
+       "limits": "No sleep detection. This is the closest test of what the 2026 timer apps do"
+      },
+      {
+       "citation": "Salfi and others 2025, Journal of Sleep Research, https://doi.org/10.1111/jsr.70000 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "24 adults at home with a Dreem 2 EEG headband",
+       "measured": "Translations of 40 pseudowords",
+       "result": "Cued +8.6%; uncued -4.6%, not significant",
+       "limits": "One small study; needed an EEG headband; abstract only read"
+      },
+      {
+       "citation": "Wick and Rasch 2023, Learning and Memory, https://doi.org/10.1101/lm.053683.122 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "34 young adults in the laboratory",
+       "measured": "120 Dutch-German word pairs",
+       "result": "No overall benefit; the authors say it questions 'the robustness and replicability' of the effect on their vocabulary task",
+       "limits": "Abstract only read"
+      },
+      {
+       "citation": "Wilhelm and others 2020, Scientific Reports, https://doi.org/10.1038/s41598-020-61183-z (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "Adolescents aged 11 to 13",
+       "measured": "Dutch vocabulary overnight",
+       "result": "No benefit",
+       "limits": "Abstract only read; sample size not noted"
+      }
+     ],
+     "need_evidence": "Several builders independently made the same thing in 2026, which shows interest among builders. No sign of demand from users was found: no ratings, and only two testimonials on one site. The wider wish to remember what you study is real, but it is already served by flashcard and review apps.",
+     "strongest_form": "A personal experiment for people who already sleep with an EEG headband that finds slow waves live, such as Muse: load tonight's 20 words, replay half, keep half silent, and after two or three weeks say plainly whether it works for this person, stopping by itself if it does not. That is a feature for a small group, not something for the vast majority. With a phone and watch alone, the honest form is an evening review and a morning test with no sound at night, which ordinary flashcard apps already cover. It should not be listed as never done, and it is weak as tried but failed, because the claimed change on Apple Watch is not real.",
+     "argument_against": "Pooled laboratory evidence is positive, and one small home study with a headband helped words. No store app was found that joins live deep-sleep detection, careful volume control and a fair morning test for names and speeches. Today's apps are only months old and barely marketed, so zero ratings show they are unnoticed, not that people reject the idea. An app could also build its own detector from pulse and movement, as the 2022 study did.",
+     "where_looked": "Apple store: English searches in the US, UK, Germany, Japan, Korea and Brazil, some refused for rate, with direct look-ups by app number working in all six. Local-language store searches answered only for Japan and Brazil. Google Play by web search only. GitHub search listing. Google Patents and US patent titles. PubMed. Apple developer forum. Makers' pages for Muse, SleepSpace, NOVA, Sloom and SomniCue. Web searches in English, Japanese, Chinese, Korean, German and Spanish.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3
+    }
+   ]
+  },
+  "test radio-prove-big": {
+   "notes_file": "/home/user/wheee/round-two/research/test/radio-prove-big.md",
+   "searches_used": 26,
+   "could_not_open": [
+    "Apple store search service: refused (HTTP 403) after about 25 searches and again later, so the Brazil, Japan and Germany searches are incomplete",
+    "Page-reading quota (100 an hour, shared by all agents) ran out repeatedly: Spotify community thread on Daily Drive, ferryman.app article on Snipd's numbers, and the store pages for SpeedRadio and SmashNotes Radio (read through Apple's lookup record instead)",
+    "Never opened for lack of quota: BBC, Samsung, Alexa, Google Daily Listen, Huxe and New York Times audio pages, Google Play pages, Android on-device speech pages"
+   ],
+   "verdicts": [
+    {
+     "idea": "A radio station of real voices, made for one listener, cut from real podcasts and broadcasts, no choosing, learns from skips, fits the trip",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Snipd: Daily DJ Mix and AI DJ",
+       "does": "Maker's page, listed under 2026: 'Daily DJ Mix to wake up to a personalised selection of podcast highlights every morning', customisable to your interests, with CarPlay and Siri. A secondary source says the related AI DJ keeps the original voices, with a machine voice only for the links between clips. This is essentially the idea. Its page does not mention news or trip length.",
+       "use": "Whole app, not the mix: ratings US 1,158, GB 183, DE 187, JP 28, KR 4, BR 25 (26 Dec 2026). App first released 10 Aug 2021, latest 15 Dec 2026. Use of the mix itself is unknown.",
+       "address": "https://www.snipd.com/blog/some-of-the-things-weve-shipped-in-2026-and-2025"
+      },
+      {
+       "name": "NPR One stream inside the NPR app",
+       "does": "Live today: press play on the Home screen for 'a personalized, continuous stream of shows, news, headlines, and music from every corner of public radio'; skip what you do not want. Public radio only.",
+       "use": "Whole app, not the stream: ratings US 80,996, GB 159, DE 171, JP 254, KR 173, BR 54 (26 Dec 2026). First released 15 Aug 2009, latest 11 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id324906251"
+      },
+      {
+       "name": "SmashNotes Radio",
+       "does": "'An effortless radio stream of one-minute highlights' from real podcast episodes. Plays at launch, works with the screen off, skip by headphone, continue the episode from the clip. Does not claim to learn, carry news or fit a trip.",
+       "use": "0 ratings in US, GB, DE, JP, KR, BR. First released 22 Dec 2026, latest 23 Dec 2026.",
+       "address": "https://itunes.apple.com/lookup?id=6839380729"
+      },
+      {
+       "name": "SpeedRadio",
+       "does": "'A personalised feed of short spoken clips, shaped by what you listen to and like', a minute or less, in the speaker's own words. The text does not say the clips are cut from podcasts.",
+       "use": "US 1 rating, 0 in GB, DE, JP, KR, BR. First released 22 Sept 2026, latest 15 Dec 2026.",
+       "address": "https://itunes.apple.com/lookup?id=6780411607"
+      },
+      {
+       "name": "Spotify Prompted Playlist for podcasts",
+       "does": "You write a prompt and get episodes and specific chapters, chosen from your history and interests, refreshed daily or weekly. Premium, seven markets, English, beta. Its pages do not say whether only the chapter plays before moving on.",
+       "use": "Whole Spotify app: ratings US 43.9M, GB 7.2M, DE 6.0M, JP 5.3M, KR 0.50M, BR 11.6M (26 Dec 2026). Use of the feature is unknown. Launched for podcasts 7 April 2026.",
+       "address": "https://newsroom.spotify.com/2026-04-07/prompted-playlist-for-podcasts-launch/"
+      },
+      {
+       "name": "Hark Audio",
+       "does": "Editors' mixtapes of real podcast moments, a Hark Daily, and 'Your Weekly Hark', a mix of moments chosen for you.",
+       "use": "US 84 ratings, GB 10, absent from the DE, JP, KR and BR results. First released 23 Nov 2020, latest 12 Nov 2025.",
+       "address": "https://itunes.apple.com/lookup?id=1540109137"
+      }
+     ],
+     "missing_part": "NPR One (many users of the whole app) lacks everything outside public radio, and a trip length. Spotify, as far as its pages say, lacks a start with nothing to choose, learning from each skip, and confirmed play of the chapter alone. Snipd's page does not mention news bulletins, broadcasts, a trip length, or the work being done on the phone. No product found claims to fit a trip or to mix today's news with cut passages from any publisher. These absences come from product text, not from using the products.",
+     "claimed_change": "Apple's developer page (opened) says SpeechTranscriber turns speech into text on iOS 26 and later, for 'normal conversation and general purposes'. The app must check that the device and the locale are supported, and some language models must be downloaded. The page says nothing about choosing good passages or cutting audio, so 'cuts them by itself' is not supported by it. Speed on long recordings and running in the background are not covered there either. The Android side was not checked. Snipd already ships the result, so the change removes a cost, not the reason people did not listen (inference).",
+     "history": "Partly checked. Spotify Daily Drive: users found it missing in March 2026, with no official announcement or reason (reported, Distractify). Seen only as search-result headlines or addresses, not opened: Huxe, a machine-voiced rival, closed in May 2026; Google ended Your News Update; NPR folded the separate NPR One app into the NPR app; the New York Times is shutting its audio app. Smaller tries are still listed but stale: MindBites (2020, last update Nov 2022), Jumper (2024, last update Apr 2025), PodZ (July 2025, last update Nov 2025), with 0 to 5 ratings each in the countries checked. Swell, 60dB, Scout FM and BBC Radio Explorer were not checked by this researcher.",
+     "studies": [],
+     "need_evidence": "Weak and indirect. NPR still keeps the NPR One stream on its Home screen, and Snipd, Spotify, Particle and Headliner all shipped clip or chapter features in 2025 or 2026, so makers believe in the need. Against that, every small app devoted to it has between 0 and 84 US ratings. No figure was found for how many people use any of the streams.",
+     "strongest_form": "It is not a new invention, so 'never done' falls. At best it is 'tried but failed': one stream with nothing to choose, mixing today's news with cut passages from any publisher, fitted to the trip and private to the phone. That combination was not found. It is a narrow gap, and it would have to show why it beats Snipd's Daily DJ Mix and the NPR One stream, and what stops Spotify from adding it, since Spotify already has automatic chapters, prompts and a daily refresh. No evidence for either was found.",
+     "argument_against": "The core already ships: Snipd offers a daily personalised mix of podcast highlights in the car, and a new app released on 22 December 2026 calls itself a radio stream of one-minute real podcast highlights. NPR One has long offered the press-play, skip version for public radio. Dedicated apps gather almost no ratings, and the claimed technical change does not by itself pick good passages.",
+     "where_looked": "Apple store searches and lookup records for US, UK, Germany, Japan, Korea and Brazil (searches cut short by refusals; lookups worked). Spotify newsroom, help and creator pages; Apple newsroom and developer documentation; TechCrunch, 9to5Mac and Android Authority on YouTube, YouTube Music, Apple Podcasts and Particle; Snipd's own blog; Product Hunt; Podnews. Search results only, pages not opened, for Alexa, Samsung, Google, BBC, SiriusXM, iHeart and GitHub. Web searches in English, with one each in German and Japanese; store searches also in Korean and Portuguese. Google Play installs were not counted.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    }
+   ]
+  }
+ }
+}
