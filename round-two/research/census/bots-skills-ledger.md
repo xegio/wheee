@@ -1,0 +1,1092 @@
+# Ledger: dead or withered bots, skills and small platform apps
+
+One line per row: name | years | what it did | code. The codes are B (business or trade), P (needs other people), L (lives on), A (an assistant or the phone does it), U (unwanted), T (tracker or list), N (narrow), G (game or pure content), K (keep), K? (unsure).
+
+Rows coded: 1056. Counts: L 432, G 303, A 115, N 72, T 43, B 33, P 30, K? 17, U 7, K 4.
+
+Parts 1 to 3 come from full copies of the Alexa store (see bots-skills.md). The code was given by a set of word rules written by the researcher, whose whole output was then read through and corrected by eye; there was no search per row. So every code is **inference**, and a few wrong ones will remain. Codes K and K? are the triage verdict, before the closer look. A review row can repeat: about half of the rows in the 2023 copy are duplicates, so its counts are upper limits.
+
+## Part 1. Alexa skills with 15 or more reviews in April 2017 that were gone by April 2023
+
+- Nest | 2016 to between 2017 and 2023 | Alexa and Nest work together to help you set the perfect temperature (416 reviews 2017) | L
+- Short Bedtime Story | 2016 to between 2021 and 2023 | Have Alexa tell a short bedtime story. (326 reviews 2017) | K?
+- Find My Phone | 2016 to between 2017 and 2023 | Use TrackR to find your phone, even on when its on silent (280 reviews 2017) | A
+- PIckup Lines | 2016 to between 2017 and 2023 | This skill simply tells the user a random pickup line. (274 reviews 2017) | G
+- AT&T Send Message | 2016 to between 2017 and 2023 | With the AT&T Send Message skill, you can send text messages to (202 reviews 2017) | A
+- 4AFart | 2015 to between 2021 and 2023 | The best reason yet to own an Echo! (168 reviews 2017) | G
+- Abra | 2016 to between 2017 and 2023 | Abra is a character-guessing game. (160 reviews 2017) | G
+- Uber | 2016 to between 2021 and 2023 | Official Uber Skill for Amazon Alexa. (133 reviews 2017) | L
+- SmartThings | 2016 to between 2017 and 2023 | With the SmartThings skills for Alexa, you can now control a wide (126 reviews 2017) | L
+- Night Light | 2016 to between 2017 and 2023 | Turn Alexa into a nightlight. (116 reviews 2017) | L
+- LIFX | 2015 to between 2017 and 2023 | LIFX, the worlds brightest color Wi-Fi smart lights. (111 reviews 2017) | L
+- The Wayne Investigation | 2016 to between 2021 and 2023 | In this Batman-themed choose-your-own-adventure mystery game, you play a detective investigating the (111 reviews 2017) | G
+- Capital One | 2016 to between 2021 and 2023 | Use your Capital One skill to hear how much money you have, (105 reviews 2017) | L
+- The Bartender | 2015 to between 2017 and 2023 | Gives Alexa access to over 12,000 cocktail recipes and instructions on how (90 reviews 2017) | A
+- AnyMote Smart Remote | 2015 to between 2021 and 2023 | Turn your voice into a real universal remote! (85 reviews 2017) | L
+- Iris - Optimized for Smart Home | 2016 to between 2017 and 2023 | Use nothing more than the sound of your voice to control the (81 reviews 2017) | L
+- AccuWeather | 2015 to between 2017 and 2023 | Stay connected to the latest in weather forecasting with AccuWeather. (78 reviews 2017) | A
+- Where'sMyPhone | 2016 to between 2017 and 2023 | Ever lose your phone under the couch? (71 reviews 2017) | A
+- Thermostat Controller | 2016 to between 2017 and 2023 | Control your Nest thermostat using only your voice. (71 reviews 2017) | L
+- August Home | 2016 to between 2017 and 2023 | Control your August Home Smart Locks and check their status. (71 reviews 2017) | L
+- Phone Finder for Alexa | 2015 to between 2017 and 2023 | Tired of missing your phone in your home? (70 reviews 2017) | A
+- Stock Exchange | 2015 to between 2017 and 2023 | Real-time stock quotes from NASDAQ and NYSE, market summaries from S&P 500, (66 reviews 2017) | A
+- The Grand Tour | 2016 to between 2017 and 2023 | The Grand Tour Skill tests your knowledge of the latest episode of (63 reviews 2017) | G
+- TV Shows | 2015 to between 2017 and 2023 | TV Shows provides the time and network for the next episode of (62 reviews 2017) | A
+- LIGHTIFY | 2016 to between 2017 and 2023 | Voice Control LIGHTIFY in your home and control your lighting through Amazon (61 reviews 2017) | L
+- Food Network | 2016 to between 2017 and 2023 | Your living room meets your kitchen! (59 reviews 2017) | K?
+- Quick Events | 2015 to between 2017 and 2023 | Quickly add events to your primary Google Calendar. (58 reviews 2017) | T
+- KAYAK | 2016 to between 2021 and 2023 | Alexa + KAYAK = hands-free travel planning. (58 reviews 2017) | L
+- My Chef - Kitchen Assistant by Chefling | 2016 to between 2021 and 2023 | My Chef is developed by Chefling, Inc. (54 reviews 2017) | A
+- Cat Facts | 2015 to between 2021 and 2023 | Cat Facts is the premier skill for feline fun. (53 reviews 2017) | G
+- SMS With Molly | 2016 to between 2017 and 2023 | Send Free Text Messages With Amazon Echo. (50 reviews 2017) | A
+- The Listeners | 2015 to between 2021 and 2023 | The Listeners is a conversational performance offering interaction with Alexa, who speaks (46 reviews 2017) | G
+- FreeBusy Scheduling Assistant | 2015 to between 2017 and 2023 | FreeBusy enables Alexa to work with all calendars: iCloud, Office 365, Exchange, (45 reviews 2017) | T
+- Translator for Alexa | 2015 to between 2017 and 2023 | Use Translator for Alexa to translate English words and phrases into over (44 reviews 2017) | A
+- Yo Momma Jokes | 2015 to between 2017 and 2023 | Tells a "yo momma" joke. (42 reviews 2017) | G
+- Lyft | 2016 to between 2021 and 2023 | A ride whenever you need it (42 reviews 2017) | L
+- Movie Quotes Trivia Game | 2015 to between 2021 and 2023 | Match the famous movie quote with the movie it came from. (40 reviews 2017) | G
+- ELLE Horoscopes by The Astro Twins | 2015 to between 2021 and 2023 | The Astro Twins forecast every sign's horoscope for today. (40 reviews 2017) | G
+- White Noise | 2016 to between 2021 and 2023 | Play white noises to help sleep or remain calm (39 reviews 2017) | L
+- Beat Cylinder | 2016 to between 2021 and 2023 | Alexa shows off her beat-boxing skills. (38 reviews 2017) | G
+- PGA TOUR | 2016 to between 2017 and 2023 | Get up to the minute scores and player standings from every PGA (38 reviews 2017) | G
+- Eric's Integration for Logitech Harmony | 2016 to between 2017 and 2023 | This skill allows access to all activities on your Logitech Harmony Hubs (38 reviews 2017) | L
+- Knock Knock Jokes | 2015 to between 2017 and 2023 | Knock, knock! (38 reviews 2017) | G
+- Automatic | 2015 to between 2017 and 2023 | Find out where your car is parked, how much gas you have (37 reviews 2017) | K?
+- Peaceful Habit | 2016 to between 2017 and 2023 | Peaceful Habit helps you meditate for 5, 10, 20, or 40 minutes (37 reviews 2017) | L
+- Magic 8-Ball | 2015 to between 2017 and 2023 | Ask me anything! (37 reviews 2017) | G
+- CNN | 2016 to between 2017 and 2023 | List to the latest news and breaking news today from CNN (36 reviews 2017) | G
+- Glad Recycler | 2016 to between 2021 and 2023 | Glad Recycler is a simple and fun way to quickly check if (36 reviews 2017) | A
+- Dog Facts | 2015 to between 2021 and 2023 | Dog Facts (36 reviews 2017) | G
+- ISY Optimized for Smart Home V2 | 2016 to between 2017 and 2023 | Voice control your ISY devices, scenes, and even programs! (35 reviews 2017) | N
+- Good Housekeeping | 2016 to between 2017 and 2023 | The Good Housekeeping experts will provide recommendations for how to remove the (35 reviews 2017) | K?
+- Zoo Keeper | 2016 to between 2021 and 2023 | Zoo Keeper: Talk to the Animals (35 reviews 2017) | G
+- Teach Alexa new responses - Prank your friends | 2016 to between 2017 and 2023 | Make Alexa say what you want. (35 reviews 2017) | G
+- Patrn Tequila | 2016 to between 2021 and 2023 | Alexa, ask Patrn to find a spicy margarita. (33 reviews 2017) | G
+- Jab | 2016 to between 2017 and 2023 | Send and receive messages from Alexa. (33 reviews 2017) | A
+- Angry Bard | 2015 to between 2021 and 2023 | This skill provides on-demand insults from Shakespeare's plays. (33 reviews 2017) | G
+- Stop, Breathe & Think | 2016 to between 2021 and 2023 | Daily guided meditations to help you reduce stress and feel the calm. (32 reviews 2017) | L
+- Pizza Hut | 2016 to between 2017 and 2023 | Ordering your favorite pizza just got even easier with Alexa! (32 reviews 2017) | L
+- Radio Locator | 2016 to between 2017 and 2023 | Find local radio stations and their frequencies (31 reviews 2017) | A
+- The Bible | 2015 to between 2021 and 2023 | Listen to Alexa read inspirational scriptures to you from the Bible. (31 reviews 2017) | G
+- HuffPost | 2015 to between 2017 and 2023 | The Huffington Post is a Pulitzer Prize-winning source of news, features, and (31 reviews 2017) | G
+- Thrive Global | 2016 to between 2021 and 2023 | Thrive for Alexa from Thrive Global offers an 8 minute guided meditation (30 reviews 2017) | L
+- Hardcore History | 2016 to between 2021 and 2023 | Was Alexander the Great as bad a person as Hitler? (29 reviews 2017) | G
+- Beat The Dealer | 2015 to between 2017 and 2023 | Beat the dealer in this game of Blackjack. (29 reviews 2017) | G
+- Glympse | 2015 to between 2017 and 2023 | Glympse allows family and friends to temporarily share their live location and (28 reviews 2017) | P
+- Sankrit Mantras | 2016 to between 2021 and 2023 | This skill plays sankrit short mantras. (28 reviews 2017) | G
+- What's My Sign | 2016 to between 2017 and 2023 | A daily horoscope. (28 reviews 2017) | G
+- Simple Control | 2015 to between 2021 and 2023 | Take charge of your Simple Control automated home using nothing more than (26 reviews 2017) | L
+- The Voice | 2016 to between 2017 and 2023 | Go inside NBCs immensely popular musical competition series, The Voice! (26 reviews 2017) | G
+- Campbell's Kitchen | 2015 to between 2017 and 2023 | Your kitchen just got a whole lot smarter. (26 reviews 2017) | A
+- Ask Earthquakes | 2016 to between 2017 and 2023 | Recent earthquake information (26 reviews 2017) | N
+- Daily Buzzword | 2016 to between 2017 and 2023 | Reads the definition of the Merriam-Webster Daily Buzzword from their website with (26 reviews 2017) | G
+- Venstar | 2016 to between 2017 and 2023 | Monitor and control your Skyport compatible thermostat. (26 reviews 2017) | L
+- Cave Master | 2016 to between 2021 and 2023 | Cave Master, a voice based adventure game. (25 reviews 2017) | G
+- Hunt the Yeti | 2016 to between 2021 and 2023 | Hunt the Yeti (or Yeti Hunt) is an interpretation of the game (25 reviews 2017) | G
+- TD Ameritrade | 2016 to between 2021 and 2023 | Alexa, ask TD Ameritrade (25 reviews 2017) | L
+- Stock Quote | 2016 to between 2017 and 2023 | Have Alexa fetch stock quotes for you.... (25 reviews 2017) | A
+- Tide Pooler | 2015 to between 2017 and 2023 | Use Tide Pooler to get tide information for major coastal cities. (25 reviews 2017) | N
+- QRZ | 2016 to between 2017 and 2023 | Provides easy lookup of FCC licenses by callsign. (24 reviews 2017) | N
+- Audio Hangman | 2016 to between 2021 and 2023 | Single player game of hangman. (24 reviews 2017) | G
+- Eliza | 2015 to between 2021 and 2023 | Is something on your mind? (23 reviews 2017) | G
+- Rock Paper Scissors Lizard Spock | 2016 to between 2021 and 2023 | Alexa can play the Rock Paper Scissors Lizard Spock game. (23 reviews 2017) | G
+- Magic Jukebox | 2016 to between 2017 and 2023 | Stream music Powered by SoundCloud. (23 reviews 2017) | A
+- Lyrical | 2016 to between 2021 and 2023 | Lyrical helps you remember a song name when you provide it with (22 reviews 2017) | K?
+- Mosaic | 2016 to between 2021 and 2023 | Mosaic allows you to connect smart devices and digital services together, while (22 reviews 2017) | K?
+- Luma WiFi | 2016 to between 2017 and 2023 | Control your Luma WiFi with Amazon Echo. (21 reviews 2017) | L
+- House Band | 2016 to between 2021 and 2023 | House Band allows you to access your JRiver Media Center music server. (21 reviews 2017) | L
+- SimilarWeb | 2016 to between 2017 and 2023 | This action enables you to find out basic statistics about every website (20 reviews 2017) | B
+- What To Expect | 2016 to between 2017 and 2023 | What to Expect, the world's #1 pregnancy brand, guides you through pregnancy (20 reviews 2017) | N
+- Ditty | 2016 to between 2017 and 2023 | Ditty sings anything you say (20 reviews 2017) | G
+- Cleaning Buddy | 2016 to between 2021 and 2023 | Fully clean your home with step-by-by step cleaning tasks given to you (20 reviews 2017) | A
+- Email Assistant | 2016 to between 2017 and 2023 | Alexa + Email = the only assistant you can ask about upcoming (20 reviews 2017) | A
+- Ask Daddy | 2015 to between 2017 and 2023 | Ask Daddy provides comic relief as it realistically responds to questions asked (19 reviews 2017) | G
+- Star Wars Quiz | 2015 to between 2017 and 2023 | How well do you know the Star Wars Galaxy? (19 reviews 2017) | G
+- HomeSeer | 2016 to between 2017 and 2023 | Control your HomeSeer Devices (19 reviews 2017) | L
+- Guitar Tuner | 2015 to between 2021 and 2023 | Use Guitar Tuner to tune your guitar. (19 reviews 2017) | N
+- Trumpdown unofficial | 2016 to between 2017 and 2023 | Countdown until Trump is out of office, unofficial (19 reviews 2017) | G
+- Horoscopes | 2016 to between 2017 and 2023 | This skill will tell you your daily horoscope. (19 reviews 2017) | G
+- Blink for Home | 2016 to between 2017 and 2023 | Blink is the one-of-a-kind, ultra-affordable, battery-powered, HD home security and video monitoring (19 reviews 2017) | L
+- SkyBell | 2016 to between 2021 and 2023 | Control your SkyBell HD video doorbell, including live video recordings! (19 reviews 2017) | L
+- Classical Study Music | 2016 to between 2021 and 2023 | Set the scene with delightful focus, featuring Bach's famous Goldberg Variations! (19 reviews 2017) | L
+- Scout Alarm | 2015 to between 2017 and 2023 | Controlling your Scout security system has never been easier. (19 reviews 2017) | L
+- A Yo Mama Joke | 2016 to between 2017 and 2023 | This skill will randomly pick from over 2,000 Yo Mama Jokes. (18 reviews 2017) | G
+- Capital Quiz | 2015 to between 2017 and 2023 | Capital Quiz helps you practice and then quizzes you on the names (18 reviews 2017) | G
+- The Rabbi | 2015 to between 2017 and 2023 | Gives you the start and end times for Shabbos by city, the (18 reviews 2017) | N
+- Notion - Talk to your Email | 2016 to between 2017 and 2023 | Talk to your email! (18 reviews 2017) | A
+- StubHub | 2015 to between 2017 and 2023 | What's going on this weekend? (18 reviews 2017) | L
+- Opening Bell | 2016 to between 2017 and 2023 | Retrieve stock quotes of publicly traded companies (on NASDAQ & NYSE exchanges) (17 reviews 2017) | A
+- MLB.com Gameday Audio | 2016 to between 2017 and 2023 | Use MLB.com Gameday Audio to listen to every Major League Baseball game (17 reviews 2017) | G
+- The Scriptures | 2016 to between 2021 and 2023 | Listen to Alexa read inspirational scriptures to you. (17 reviews 2017) | N
+- MyMessages | 2016 to between 2017 and 2023 | A messaging service used to send short messages to others (or yourself) (17 reviews 2017) | A
+- Spelling Quest | 2016 to between 2017 and 2023 | Super fun level based Spelling game for Alexa! (17 reviews 2017) | A
+- Space Weather | 2015 to between 2017 and 2023 | The Space Weather skill for Alexa will tell you the current conditions (17 reviews 2017) | N
+- Daily Word | 2015 to between 2017 and 2023 | Selects a new word for every day of the year. (17 reviews 2017) | G
+- Blumoo | 2016 to between 2017 and 2023 | Make your voice a simple and powerful universal remote control. (17 reviews 2017) | L
+- Potterhead Quiz | 2016 to between 2017 and 2023 | Are you a muggle or a wizard? (17 reviews 2017) | G
+- Tide - Stain Remover | 2016 to between 2021 and 2023 | Stains are a pain, but Tide has you covered! (17 reviews 2017) | A
+- RefNet Christian Radio | 2016 to between 2021 and 2023 | RefNet Christian Radio (16 reviews 2017) | G
+- CTA Tracker | 2016 to between 2021 and 2023 | Track trains on the CTA (16 reviews 2017) | N
+- Pug Bomb | 2015 to between 2017 and 2023 | Cute pugs shoved straight into your ears. (16 reviews 2017) | G
+- Bingo | 2015 to between 2021 and 2023 | With the Bingo skill, Alexa will call the numbers for you. (16 reviews 2017) | G
+- Scryb | 2016 to between 2017 and 2023 | Scryb makes it easy for anyone to send a text message hands-free (16 reviews 2017) | A
+- LostThings | 2016 to between 2017 and 2023 | LostThings helps you find your lost Apple items. (16 reviews 2017) | A
+- ISY | 2015 to between 2017 and 2023 | ISY skill allows you to control your home using an ISY home-automation (16 reviews 2017) | N
+- Milo | 2016 to between 2017 and 2023 | Find where you can view your favorite movie on free, paid and (15 reviews 2017) | A
+- Holy Rosary | 2016 to between 2021 and 2023 | Holy Rosary allows you to pray the Holy Rosary along with Alexa. (15 reviews 2017) | N
+- Perfect Pitch | 2015 to between 2017 and 2023 | Plays a musical note for you to identify. (15 reviews 2017) | N
+- BoxOffice | 2016 to between 2021 and 2023 | This skill helps to find movie ratings. (15 reviews 2017) | A
+- GLaDOS Quotes | 2015 to between 2021 and 2023 | Alexa quotes GLaDOS from Valve's Portal. (15 reviews 2017) | G
+- Recycling Reminder | 2016 to between 2021 and 2023 | Use Alexa to help you remember what week your recycling will be (15 reviews 2017) | T
+- Hockey Goals | 2016 to between 2017 and 2023 | Hockey Goals will play the goal celebration horn and sound of every (15 reviews 2017) | G
+- Boston Transit | 2016 to between 2017 and 2023 | Find out the status of MBTA public transit (subway, Silver, and commuter (15 reviews 2017) | N
+
+## Part 2. Alexa skills with 48 or more review rows in the April 2023 store
+
+Where the register gives no description, the third column is the researcher's reading of the name and the reviews.
+
+- Ask My Buddy | 2015, listed April 2023 | You can't predict when you'll need help, use Ask My Buddy to (2576 review rows, mean 4.6) | K?
+- Ooma (Phone and Home Security) | 2015, listed April 2023 | Listen to your Ooma voicemail. (1797 review rows, mean 1.9) | A
+- Plex | ?, listed April 2023 | service lives in its own app (1670 review rows, mean 2.2) | L
+- Sleep Sounds: Eternity Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (1478 review rows, mean 4.9) | L
+- DISH | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (1468 review rows, mean 2.0) | L
+- Sonys TV C Basic | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (1403 review rows, mean 2.0) | L
+- LIFX Optimized for Smart Home | 2016, listed April 2023 | The world's brightest Wi-Fi LED smart lights, no cables or hub needed! (1388 review rows, mean 2.3) | L
+- Los mejores sonidos de lluvia | ?, listed April 2023 | sleep sounds, calm or stories; many live (1274 review rows, mean 4.5) | L
+- Wink | 2016, listed April 2023 | With Amazon Alexa, Wink smart home users can use simple voice commands (1267 review rows, mean 2.5) | L
+- Sons Ambiants : Vaisseau Spatial | ?, listed April 2023 | sleep sounds, calm or stories; many live (1195 review rows, mean 4.7) | L
+- YI Home Camera | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (1187 review rows, mean 1.7) | L
+- Fios | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (1183 review rows, mean 2.0) | L
+- Japanese Garden Sounds by Healing FM | ?, listed April 2023 | sleep sounds, calm or stories; many live (1174 review rows, mean 4.7) | L
+- Five Minute Workout: Core and Cardio | ?, listed April 2023 | exercise, sleep or calm audio; many live (1112 review rows, mean 4.7) | L
+- Show my Facebook Photos | ?, listed April 2023 | your Facebook photos on the speaker screen (1066 review rows, mean 1.5) | K?
+- Sons Ambiants : Pluie sur une tente | ?, listed April 2023 | sleep sounds, calm or stories; many live (1051 review rows, mean 4.9) | L
+- Everyday Positivity Flash Briefing | ?, listed April 2023 | news, talk or media feed (1012 review rows, mean 4.8) | G
+- ecobee | 2016, listed April 2023 | Control your ecobee thermostat using your Amazon Alexa. (1003 review rows, mean 2.6) | L
+- Rain Storm by Healing FM | ?, listed April 2023 | sleep sounds, calm or stories; many live (998 review rows, mean 4.8) | L
+- Govee Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (998 review rows, mean 2.4) | L
+- Relaxing Sounds: Gregorian Chants | ?, listed April 2023 | sleep sounds, calm or stories; many live (955 review rows, mean 4.9) | L
+- The Best Thunderstorm Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (944 review rows, mean 4.7) | L
+- Sports News Minute Flash Briefing and Daily Update | ?, listed April 2023 | news, talk or media feed (928 review rows, mean 4.9) | G
+- eWeLink Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (906 review rows, mean 2.6) | L
+- Gaming Observer: A Video Games News Flash Briefing | ?, listed April 2023 | game, joke or novelty (892 review rows, mean 4.9) | G
+- HEOS Home Entertainment | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (862 review rows, mean 1.7) | L
+- Jinvoo Smart | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (780 review rows, mean 2.6) | L
+- NORAD Tracks Santa | ?, listed April 2023 | game, joke or novelty (776 review rows, mean 3.1) | G
+- VeSync | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (746 review rows, mean 3.0) | L
+- ESPN Flash Briefing | ?, listed April 2023 | news, talk or media feed (732 review rows, mean 1.6) | G
+- Suoni per dormire: Suono del Fiume | ?, listed April 2023 | sleep sounds, calm or stories; many live (714 review rows, mean 4.8) | L
+- Mindful Meditation | ?, listed April 2023 | sleep sounds, calm or stories; many live (712 review rows, mean 4.6) | L
+- Bedtime Stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (708 review rows, mean 3.3) | L
+- Audible | ?, listed April 2023 | service lives in its own app (701 review rows, mean 1.9) | L
+- Sensi | 2016, listed April 2023 | "Alexa, set my thermostat to 72 degrees." Control your Sensi Wi-Fi Programmable (699 review rows, mean 3.0) | L
+- TCL Assistant | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (687 review rows, mean 1.5) | L
+- CNN Flash Briefing | ?, listed April 2023 | news, talk or media feed (684 review rows, mean 2.4) | G
+- Disney Stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (662 review rows, mean 2.1) | L
+- Insteon | 2016, listed April 2023 | The most affordable, complete, connected home solution (658 review rows, mean 2.8) | L
+- Sleep Sounds: Cricket Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (658 review rows, mean 4.9) | L
+- TuneIn Live | ?, listed April 2023 | service lives in its own app (631 review rows, mean 1.6) | L
+- Fish Tank for Echo Show | ?, listed April 2023 | sleep sounds, calm or stories; many live (630 review rows, mean 4.6) | L
+- Volley FM | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (618 review rows, mean 4.6) | L
+- BBC World Service | ?, listed April 2023 | news, talk or media feed (616 review rows, mean 2.5) | G
+- WiZ Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (611 review rows, mean 2.3) | L
+- Sons Ambiants : Train | ?, listed April 2023 | exercise, sleep or calm audio; many live (605 review rows, mean 4.8) | L
+- Endel | ?, listed April 2023 | sleep sounds, calm or stories; many live (600 review rows, mean 3.6) | L
+- MLB | ?, listed April 2023 | news, talk or media feed (586 review rows, mean 2.1) | G
+- Hisense Smart TV | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (581 review rows, mean 1.5) | L
+- AnyList | ?, listed April 2023 | list, counter or reminder (546 review rows, mean 3.4) | T
+- Bose (not for SoundTouch) | ?, listed April 2023 | sleep sounds, calm or stories; many live (520 review rows, mean 1.4) | L
+- Sleep Sounds: Pink Noise | ?, listed April 2023 | sleep sounds, calm or stories; many live (492 review rows, mean 4.5) | L
+- Knight Manager | ?, listed April 2023 | game, joke or novelty (474 review rows, mean 4.4) | G
+- Rumore Ambientale: Uccelli | ?, listed April 2023 | sleep sounds, calm or stories; many live (469 review rows, mean 4.7) | L
+- ihc | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (464 review rows, mean 2.2) | L
+- Ocean Sounds for Sleep, Relaxation, and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (456 review rows, mean 4.7) | L
+- Reolink Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (447 review rows, mean 1.9) | L
+- Sons de la Nature | ?, listed April 2023 | sleep sounds, calm or stories; many live (443 review rows, mean 4.7) | L
+- Suoni per dormire: Lago di Montagna | ?, listed April 2023 | sleep sounds, calm or stories; many live (441 review rows, mean 4.8) | L
+- Daily Tech Headlines | ?, listed April 2023 | news, talk or media feed (438 review rows, mean 2.9) | G
+- Night Night | ?, listed April 2023 | sleep sounds, calm or stories; many live (436 review rows, mean 4.3) | L
+- My Leviton | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (433 review rows, mean 2.6) | L
+- Weird AF News | ?, listed April 2023 | news, talk or media feed (427 review rows, mean 4.1) | G
+- My Media | ?, listed April 2023 | service lives in its own app (408 review rows, mean 3.1) | L
+- Hypno Therapist | 2016, listed April 2023 | Alexa plays hypnotherapy recordings by British Clinical Hypnotist Barry Thain. (408 review rows, mean 3.9) | K?
+- Kuna | 2016, listed April 2023 | Alexa Can Now Control Your Kuna Powered Smart Light(s) (406 review rows, mean 1.7) | L
+- Avis | ?, listed April 2023 | service lives in its own app (400 review rows, mean 1.3) | L
+- Island Sounds for Sleep, Relaxation, and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (398 review rows, mean 4.8) | L
+- Deezer | ?, listed April 2023 | service lives in its own app (398 review rows, mean 1.9) | L
+- Chompers | ?, listed April 2023 | two-minute toothbrushing show for children (398 review rows, mean 4.5) | K?
+- Burglar Deterrent | ?, listed April 2023 | plays house or dog sounds while you are out (392 review rows, mean 3.0) | K
+- Nanoleaf Smarter Series | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (379 review rows, mean 1.9) | L
+- Audible Clock | ?, listed April 2023 | list, counter or reminder (372 review rows, mean 2.7) | T
+- Sons Ambiants | ?, listed April 2023 | sleep sounds, calm or stories; many live (367 review rows, mean 3.8) | L
+- Roborock Plus | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (361 review rows, mean 2.0) | L
+- Healing Sounds for Sleep, Relaxation, and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (360 review rows, mean 4.7) | L
+- EZVIZ | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (360 review rows, mean 2.3) | L
+- Rain Sounds for Sleep, Relaxation, and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (358 review rows, mean 4.6) | L
+- Vivint.SmartHome - Basic | 2016, listed April 2023 | Control your Vivint lights and thermostats with easy-to-use voice commands (for Vivint (358 review rows, mean 2.4) | L
+- Sonidos Para Dormir: tormenta de nieve | ?, listed April 2023 | sleep sounds, calm or stories; many live (354 review rows, mean 4.4) | L
+- newsmax | ?, listed April 2023 | news, talk or media feed (351 review rows, mean 2.0) | G
+- Control4 | 2016, listed April 2023 | Add Alexa voice control to your Control4 Smart Home to orchestrate lighting, (347 review rows, mean 2.7) | L
+- EarthCam | ?, listed April 2023 | sleep sounds, calm or stories; many live (346 review rows, mean 3.8) | L
+- Meross | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (346 review rows, mean 2.7) | L
+- Are You Smarter Than A 5th Grader? | ?, listed April 2023 | game, joke or novelty (344 review rows, mean 3.1) | G
+- White Noise | ?, listed April 2023 | sleep sounds, calm or stories; many live (341 review rows, mean 2.6) | L
+- 6-Minute Full Body Stretch | ?, listed April 2023 | exercise, sleep or calm audio; many live (338 review rows, mean 4.8) | L
+- Yeelight | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (336 review rows, mean 2.8) | L
+- Wake on Lan (WoL) | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (334 review rows, mean 3.0) | L
+- The Pitch with Amy Summers | ?, listed April 2023 | business or trade (330 review rows, mean 4.9) | B
+- Virtual Trump | ?, listed April 2023 | game, joke or novelty (318 review rows, mean 2.3) | G
+- Front Row Entrepreneur | ?, listed April 2023 | business or trade (312 review rows, mean 4.9) | B
+- Sonidos Para Dormir: Selva Nocturna | ?, listed April 2023 | sleep sounds, calm or stories; many live (311 review rows, mean 4.8) | L
+- Todoist | ?, listed April 2023 | list, counter or reminder (306 review rows, mean 2.1) | T
+- Schlage Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (301 review rows, mean 2.3) | L
+- Aladdin Connect Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (300 review rows, mean 2.1) | L
+- Twinkly | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (300 review rows, mean 1.9) | L
+- Popcorn Tycoon | ?, listed April 2023 | game, joke or novelty (295 review rows, mean 3.8) | G
+- One America News Live | ?, listed April 2023 | news, talk or media feed (294 review rows, mean 3.3) | G
+- My Better Nutrition | ?, listed April 2023 | news, talk or media feed (292 review rows, mean 4.9) | G
+- Lennox iComfort S30 and E30 | ?, listed April 2023 | sleep sounds, calm or stories; many live (291 review rows, mean 2.0) | L
+- The Tonight Show Monologue | ?, listed April 2023 | news, talk or media feed (290 review rows, mean 2.4) | G
+- Freeze Dancers | ?, listed April 2023 | game, joke or novelty (290 review rows, mean 3.9) | G
+- NETGEAR | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (288 review rows, mean 2.2) | L
+- Relaxing Sounds: White Noise | ?, listed April 2023 | sleep sounds, calm or stories; many live (282 review rows, mean 4.3) | L
+- Nanit Show | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (280 review rows, mean 1.7) | L
+- Amcrest Cloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (276 review rows, mean 1.4) | L
+- Country Song Quiz | ?, listed April 2023 | game, joke or novelty (273 review rows, mean 4.7) | G
+- My Points | ?, listed April 2023 | list, counter or reminder (272 review rows, mean 1.9) | T
+- Govee | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (266 review rows, mean 1.7) | L
+- Lively for Jitterbug Flip2 | ?, listed April 2023 | small or local group (264 review rows, mean 1.3) | N
+- Pentair ScreenLogic | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (262 review rows, mean 1.9) | L
+- Santa - holiday personality for Alexa | ?, listed April 2023 | game, joke or novelty (260 review rows, mean 2.4) | G
+- Morning Rooster | ?, listed April 2023 | rooster alarm (252 review rows, mean 3.2) | K?
+- Sonidos Para Dormir: Sonidos del tren | ?, listed April 2023 | sleep sounds, calm or stories; many live (252 review rows, mean 4.9) | L
+- Guard Dog | ?, listed April 2023 | plays house or dog sounds while you are out (251 review rows, mean 2.7) | K
+- Store Card | ?, listed April 2023 | service lives in its own app (249 review rows, mean 2.6) | L
+- ESPN | ?, listed April 2023 | news, talk or media feed (244 review rows, mean 2.0) | G
+- mipc | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (230 review rows, mean 1.8) | L
+- Mercedes me | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (230 review rows, mean 1.9) | L
+- Windy Meadow by Sleep Jar? | ?, listed April 2023 | sleep sounds, calm or stories; many live (229 review rows, mean 4.7) | L
+- Film Quiz | ?, listed April 2023 | game, joke or novelty (226 review rows, mean 4.4) | G
+- ECO Plugs | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (224 review rows, mean 2.6) | L
+- Smart TV Remote Pro | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (224 review rows, mean 1.8) | L
+- Jetstream Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (224 review rows, mean 1.3) | L
+- BroadLink | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (224 review rows, mean 2.1) | L
+- WeatherBug | 2016, listed April 2023 | WeatherBug (222 review rows, mean 2.5) | A
+- Wansview | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (219 review rows, mean 1.8) | L
+- Easy Yoga | ?, listed April 2023 | sleep sounds, calm or stories; many live (216 review rows, mean 3.4) | L
+- OneBusAway | 2016, listed April 2023 | Real-time transit information for Atlanta, Rogue Valley, San Diego, Seattle/Tacoma/Puget Sound, Tampa (216 review rows, mean 2.9) | N
+- Carrier Infinity? Touch Control 2020 | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (212 review rows, mean 1.3) | L
+- ASUS ROUTER | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (212 review rows, mean 1.8) | L
+- Nissan | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (212 review rows, mean 1.8) | L
+- Game Changing Dads Snapshot | ?, listed April 2023 | game, joke or novelty (210 review rows, mean 4.8) | G
+- Closeli | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (210 review rows, mean 1.2) | L
+- Suoni per dormire: Suono del Camino | ?, listed April 2023 | sleep sounds, calm or stories; many live (207 review rows, mean 4.7) | L
+- Key By Amazon | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (206 review rows, mean 1.8) | L
+- Moen | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (205 review rows, mean 2.2) | L
+- TTLock | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (205 review rows, mean 2.0) | L
+- SafeTrek | ?, listed April 2023 | voice remote; the service lives in its own app (204 review rows, mean 4.8) | L
+- Rejuvenating Sounds for Sleep Relaxation and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (204 review rows, mean 4.6) | L
+- MusicCast Smart Home | ?, listed April 2023 | service lives in its own app (204 review rows, mean 2.2) | L
+- Voice Pad (Dictation) | ?, listed April 2023 | takes dictation and mails it (204 review rows, mean 2.1) | K?
+- Midea Air Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (203 review rows, mean 2.2) | L
+- Toshiba iMicrowave | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (201 review rows, mean 1.4) | L
+- Cove | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (201 review rows, mean 2.4) | L
+- Rumore Ambientale: Rana | ?, listed April 2023 | sleep sounds, calm or stories; many live (200 review rows, mean 4.8) | L
+- Alarm.com Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (198 review rows, mean 2.3) | L
+- My Notebook note taking skill | 2016, listed April 2023 | Create notes in your favorite note-taking services, such as Evernote and OneNote (196 review rows, mean 2.8) | T
+- Sony's TV | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (195 review rows, mean 1.5) | L
+- Dog teaser | ?, listed April 2023 | game, joke or novelty (194 review rows, mean 3.4) | G
+- Air Conditioner Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (190 review rows, mean 4.1) | L
+- School Menus By Nutrislice | 2016, listed April 2023 | "What's for lunch?" is the question of the day. (190 review rows, mean 2.1) | N
+- Big Ass Fans | 2016, listed April 2023 | Control your Haiku fans and lights (190 review rows, mean 2.8) | L
+- How Many Days | ?, listed April 2023 | list, counter or reminder (188 review rows, mean 1.5) | T
+- Trump Impeachment Clock | ?, listed April 2023 | list, counter or reminder (188 review rows, mean 2.1) | T
+- Notify Me | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (186 review rows, mean 4.5) | L
+- Recipe Keeper | ?, listed April 2023 | assistant or phone does it when asked (184 review rows, mean 2.1) | A
+- Modern Forms Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (183 review rows, mean 1.8) | L
+- Whirlpool Connected Appliances | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (182 review rows, mean 1.8) | L
+- Vera Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (182 review rows, mean 3.1) | L
+- My Pod | ?, listed April 2023 | service lives in its own app (181 review rows, mean 3.9) | L
+- Sons de Sommeil: Sons Sous Marins | ?, listed April 2023 | sleep sounds, calm or stories; many live (180 review rows, mean 4.8) | L
+- Motiv Ring | ?, listed April 2023 | sleep sounds, calm or stories; many live (180 review rows, mean 3.3) | L
+- Sleep Music by Urban Yogi | ?, listed April 2023 | sleep sounds, calm or stories; many live (180 review rows, mean 4.2) | L
+- Yonomi | 2016, listed April 2023 | Yonomi connects your devices under one roof for free, like Logitech Harmony, (180 review rows, mean 3.5) | L
+- Sleep Sounds: Monk Chant | ?, listed April 2023 | sleep sounds, calm or stories; many live (179 review rows, mean 4.9) | L
+- Screen Test / Movie Quote Quiz | ?, listed April 2023 | game, joke or novelty (178 review rows, mean 3.8) | G
+- Rinnai control?r 2.0 | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (178 review rows, mean 1.5) | L
+- XMcosy | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (178 review rows, mean 4.5) | L
+- Guided Sleep Meditation : Ultimate Deep Relaxation | ?, listed April 2023 | sleep sounds, calm or stories; many live (176 review rows, mean 3.4) | L
+- Fox News | ?, listed April 2023 | news, talk or media feed (176 review rows, mean 2.6) | G
+- Carrier C?r Thermostat Control | 2016, listed April 2023 | Control your Cr thermostat using your Amazon Alexa. (176 review rows, mean 1.8) | L
+- Mi (Asia) | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (174 review rows, mean 2.1) | L
+- WiOn | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (174 review rows, mean 2.7) | L
+- Suono Ambientale | ?, listed April 2023 | sleep sounds, calm or stories; many live (173 review rows, mean 4.5) | L
+- The Tickle Monster Game! | ?, listed April 2023 | game, joke or novelty (172 review rows, mean 4.3) | G
+- Sensibo Smart Air Conditioner | 2016, listed April 2023 | Sensibo smart air conditioner (170 review rows, mean 2.5) | L
+- Sleep Jar? - Sleep Sounds & Stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (168 review rows, mean 3.8) | L
+- Pentair IntelliCenter | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (168 review rows, mean 1.6) | L
+- Cloudedge | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (168 review rows, mean 1.5) | L
+- Suoni per dormire: Verso del Gufo | ?, listed April 2023 | sleep sounds, calm or stories; many live (168 review rows, mean 4.9) | L
+- Cat Translator | ?, listed April 2023 | game, joke or novelty (166 review rows, mean 3.4) | G
+- Razer Synapse | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (166 review rows, mean 1.3) | L
+- Good Morning Gorgeous | ?, listed April 2023 | news, talk or media feed (166 review rows, mean 4.9) | G
+- WTF Just Happened Today | ?, listed April 2023 | news, talk or media feed (166 review rows, mean 4.1) | G
+- Riddle of the Day | ?, listed April 2023 | show, song, joke or novelty (165 review rows, mean 3.8) | G
+- Deadpool | ?, listed April 2023 | game, joke or novelty (164 review rows, mean 1.2) | G
+- Audio Station | ?, listed April 2023 | service lives in its own app (164 review rows, mean 2.2) | L
+- Damn Girl | 2016, listed April 2023 | Damn, girl! (164 review rows, mean 4.1) | G
+- Track by Nutritionix | 2016, listed April 2023 | Use Track by Nutritionix to get nutritional information on all your favorite (164 review rows, mean 2.9) | T
+- TransportMe | ?, listed April 2023 | service lives in its own app (164 review rows, mean 4.9) | L
+- Away Mode | ?, listed April 2023 | plays house or dog sounds while you are out (162 review rows, mean 2.5) | K
+- Up First | ?, listed April 2023 | news, talk or media feed (162 review rows, mean 3.5) | G
+- Get Me Up | ?, listed April 2023 | nags you out of bed (160 review rows, mean 4.3) | K?
+- Lullaby Sounds by Healing FM | ?, listed April 2023 | sleep sounds, calm or stories; many live (160 review rows, mean 4.6) | L
+- President Trump Tweets | ?, listed April 2023 | game, joke or novelty (158 review rows, mean 3.5) | G
+- wopet feeder | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (156 review rows, mean 1.4) | L
+- Twitter Reader | 2016, listed April 2023 | Twitter Reader can read your home Timeline, Mentions, Retweets and Likes. (156 review rows, mean 2.7) | G
+- Bring! Shopping List | ?, listed April 2023 | list, counter or reminder (156 review rows, mean 2.1) | T
+- Best Buy | ?, listed April 2023 | service lives in its own app (154 review rows, mean 1.9) | L
+- CPI Security inTouch | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (154 review rows, mean 1.7) | L
+- Retirement Quick Tips with Ashley | ?, listed April 2023 | business or trade (152 review rows, mean 4.7) | B
+- CBS News: Live Breaking News | ?, listed April 2023 | news, talk or media feed (152 review rows, mean 2.3) | G
+- What Time Is It? | ?, listed April 2023 | assistant or phone does it when asked (152 review rows, mean 1.3) | A
+- Samsung Wireless Audio | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (150 review rows, mean 1.8) | L
+- The Price is Right | ?, listed April 2023 | game, joke or novelty (148 review rows, mean 3.9) | G
+- Home Assistant | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (148 review rows, mean 3.5) | L
+- YouVersion Rest | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (148 review rows, mean 3.7) | L
+- PowerView? Scenes | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (146 review rows, mean 2.2) | L
+- Joke of the Day Flash Briefing | ?, listed April 2023 | game, joke or novelty (146 review rows, mean 3.9) | G
+- Shush my baby | ?, listed April 2023 | sleep sounds, calm or stories; many live (144 review rows, mean 2.6) | L
+- Comfort Sounds: Celtic Music | ?, listed April 2023 | sleep sounds, calm or stories; many live (144 review rows, mean 4.2) | L
+- Help Me Sleep: The 15 Minute Insomnia Cure | ?, listed April 2023 | exercise, sleep or calm audio; many live (144 review rows, mean 2.9) | L
+- Sylvania Smart WiFi | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (143 review rows, mean 2.1) | L
+- GaryVee 365 | ?, listed April 2023 | news, talk or media feed (142 review rows, mean 4.2) | G
+- Trump 2020 | ?, listed April 2023 | game, joke or novelty (142 review rows, mean 2.7) | G
+- CNBC Flash Briefing | ?, listed April 2023 | news, talk or media feed (142 review rows, mean 3.0) | G
+- Crazy Fact | 2016, listed April 2023 | Ask for a 'Crazy Fact' and Alexa will give a fact that (142 review rows, mean 3.8) | G
+- My Tesla (Unofficial) | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (142 review rows, mean 2.9) | L
+- Tasks In The Hand | ?, listed April 2023 | list, counter or reminder (140 review rows, mean 2.4) | T
+- Pocket Casts | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (138 review rows, mean 2.3) | L
+- Starfinder | ?, listed April 2023 | game, joke or novelty (136 review rows, mean 4.7) | G
+- TP-Link Router | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (136 review rows, mean 2.4) | L
+- eFamilyCloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (136 review rows, mean 2.9) | L
+- CNBC | 2016, listed April 2023 | Access fast, accurate and actionable business news, financial information and market data (134 review rows, mean 2.7) | G
+- Koogeek Home | ?, listed April 2023 | voice remote; the service lives in its own app (134 review rows, mean 1.3) | L
+- Bryant Housewise Thermostat Control | 2016, listed April 2023 | Control your Bryant Housewise thermostat using your Amazon Alexa. (132 review rows, mean 1.9) | L
+- Oprah Magazine | ?, listed April 2023 | news, talk or media feed (132 review rows, mean 4.3) | G
+- Start Farting | ?, listed April 2023 | game, joke or novelty (132 review rows, mean 3.0) | G
+- Baby Stats | 2016, listed April 2023 | Baby stats is a skill that counts stats for your baby (feeding, (132 review rows, mean 4.3) | T
+- Bloomberg | 2016, listed April 2023 | The Bloomberg skill delivers security quotes, indices updates and the latest episode (132 review rows, mean 2.4) | G
+- Find My Phone and Keys | ?, listed April 2023 | assistant or phone does it when asked (132 review rows, mean 1.5) | A
+- Run To Your Leadership Challenges! | ?, listed April 2023 | business or trade (132 review rows, mean 4.8) | B
+- Fidelity Investments | 2015, listed April 2023 | Ask Fidelity Quote Lookup and Market Update (130 review rows, mean 2.2) | L
+- My Cloud Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (130 review rows, mean 2.2) | L
+- Bamboo Learning | ?, listed April 2023 | assistant or phone does it when asked (128 review rows, mean 5.0) | A
+- Jungle Sounds for Sleep, Relaxation, and Focus | ?, listed April 2023 | sleep sounds, calm or stories; many live (128 review rows, mean 4.8) | L
+- Funny Word History - Flash Briefing | ?, listed April 2023 | game, joke or novelty (128 review rows, mean 4.2) | G
+- Prayer Times | ?, listed April 2023 | small or local group (126 review rows, mean 2.7) | N
+- ltimas noticias de CNN en Espa?ol | ?, listed April 2023 | news, talk or media feed (126 review rows, mean 2.1) | G
+- Pinkfong Baby Shark | ?, listed April 2023 | game, joke or novelty (126 review rows, mean 1.9) | G
+- Amcrest Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (125 review rows, mean 1.2) | L
+- New England Patriots | ?, listed April 2023 | game, joke or novelty (124 review rows, mean 3.7) | G
+- Sleep Sounds: Airplane Ride | ?, listed April 2023 | sleep sounds, calm or stories; many live (123 review rows, mean 4.9) | L
+- Voice Monkey - Inicia Rutinas Desde IFTTT | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (123 review rows, mean 4.1) | L
+- Yahoo Fantasy Football | 2016, listed April 2023 | Ready to track your stats? (122 review rows, mean 2.9) | G
+- Pete's Points - Business and Leadership Strategies | ?, listed April 2023 | business or trade (120 review rows, mean 4.9) | B
+- Pit Boss Grill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (119 review rows, mean 2.1) | L
+- Potty Training | ?, listed April 2023 | counter or reminder (116 review rows, mean 2.2) | T
+- Call Santa | ?, listed April 2023 | game, joke or novelty (116 review rows, mean 2.0) | G
+- The Daily Show | 2016, listed April 2023 | Get all of your Daily Show needs met without lifting a finger. (114 review rows, mean 2.6) | G
+- Genesis | 2016, listed April 2023 | The Genesis Skill allows G80 & G90 owners the ability to Remote (112 review rows, mean 3.6) | L
+- sleep w/ me / 18min Guided Sleep Meditation | ?, listed April 2023 | sleep sounds, calm or stories; many live (112 review rows, mean 4.4) | L
+- NHL Flash Briefing | ?, listed April 2023 | news, talk or media feed (112 review rows, mean 2.1) | G
+- Honda | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (112 review rows, mean 1.9) | L
+- Puwell Cloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (111 review rows, mean 1.3) | L
+- Christmas Kindness | 2016, listed April 2023 | Christmas Kindness is an Alexa skill that provides you with a daily (110 review rows, mean 4.9) | G
+- Cloud Intelligence | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (109 review rows, mean 2.1) | L
+- Ocean Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (108 review rows, mean 3.9) | L
+- Blue Sky | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (108 review rows, mean 1.0) | L
+- Roborock Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (106 review rows, mean 2.0) | L
+- Kohler? Konnect | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (106 review rows, mean 1.5) | L
+- Red Bull TV | ?, listed April 2023 | service lives in its own app (105 review rows, mean 1.2) | L
+- Garmin | ?, listed April 2023 | service lives in its own app (104 review rows, mean 2.5) | L
+- SmartLife | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (104 review rows, mean 1.2) | L
+- Chore chart | ?, listed April 2023 | list, counter or reminder (104 review rows, mean 1.5) | T
+- Tom Bilyeu | ?, listed April 2023 | news, talk or media feed (102 review rows, mean 3.9) | G
+- Dwelo Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (102 review rows, mean 1.3) | L
+- Legrand Lighting Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (102 review rows, mean 1.7) | L
+- Flash Light for Echo Show & Spot | ?, listed April 2023 | assistant or phone does it when asked (102 review rows, mean 2.2) | A
+- Music Player / Unofficial YouTube Playlist Player | ?, listed April 2023 | service lives in its own app (102 review rows, mean 2.1) | L
+- Energizer Connect | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (101 review rows, mean 2.1) | L
+- The Daily | ?, listed April 2023 | news, talk or media feed (101 review rows, mean 2.7) | G
+- Amazon Photos | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (100 review rows, mean 1.7) | L
+- Hubitat | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (100 review rows, mean 3.8) | L
+- Impresora Epson | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (100 review rows, mean 2.1) | L
+- Motorized Shade Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (100 review rows, mean 1.8) | L
+- Jawa camera | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (100 review rows, mean 1.9) | L
+- Cookpad | ?, listed April 2023 | assistant or phone does it when asked (100 review rows, mean 2.0) | A
+- eero | 2016, listed April 2023 | Use eeros Alexa skill to control your WiFi and find devices throughout (100 review rows, mean 2.9) | L
+- Hayward | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (98 review rows, mean 2.1) | L
+- Yoga Studio | ?, listed April 2023 | sleep sounds, calm or stories; many live (98 review rows, mean 2.4) | L
+- America's Test Kitchen Daily Cooking Q&A | ?, listed April 2023 | news, talk or media feed (98 review rows, mean 3.2) | G
+- LE Lampux | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (97 review rows, mean 2.2) | L
+- Carrier Infinity? System Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (97 review rows, mean 1.3) | L
+- Blue By ADT | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (97 review rows, mean 1.8) | L
+- Associated Press Top News | ?, listed April 2023 | news, talk or media feed (96 review rows, mean 1.7) | G
+- Bamboo Math | ?, listed April 2023 | assistant or phone does it when asked (96 review rows, mean 3.8) | A
+- Aquarium Screensaver | ?, listed April 2023 | sleep sounds, calm or stories; many live (96 review rows, mean 3.7) | L
+- Seinfeld Fan Trivia | 2016, listed April 2023 | Are you a Seinfeld fan? (96 review rows, mean 3.7) | G
+- SmartRent | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (95 review rows, mean 1.8) | L
+- Daily Meditation | ?, listed April 2023 | exercise, sleep or calm audio; many live (94 review rows, mean 3.3) | L
+- The Instagram Stories | ?, listed April 2023 | news, talk or media feed (94 review rows, mean 4.8) | G
+- Brother Printer | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (93 review rows, mean 1.1) | L
+- Calm Radio | ?, listed April 2023 | news, talk or media feed (93 review rows, mean 2.2) | G
+- Smart TV Voice Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (92 review rows, mean 2.0) | L
+- MEATER | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (92 review rows, mean 2.5) | L
+- Nexxt Solutions Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (92 review rows, mean 2.7) | L
+- Bamboo English | ?, listed April 2023 | assistant or phone does it when asked (92 review rows, mean 4.8) | A
+- Nethome Plus Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (91 review rows, mean 2.4) | L
+- SwitchBot Smart | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (90 review rows, mean 2.6) | L
+- AT&T Calling with Alexa | ?, listed April 2023 | assistant or phone does it when asked (90 review rows, mean 1.3) | A
+- Gospel Voice | ?, listed April 2023 | news, talk or media feed (90 review rows, mean 3.6) | G
+- Pledge Free Stream from KQED | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (90 review rows, mean 2.3) | L
+- Cmara Furbo para Perros | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (90 review rows, mean 2.4) | L
+- iHeartRadio Family | ?, listed April 2023 | news, talk or media feed (89 review rows, mean 1.7) | G
+- Rosetta Stone | ?, listed April 2023 | assistant or phone does it when asked (89 review rows, mean 2.2) | A
+- Kia | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (89 review rows, mean 2.2) | L
+- Food Network Daily Bite | ?, listed April 2023 | news, talk or media feed (88 review rows, mean 2.3) | G
+- HomeSeer SmartHome | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (88 review rows, mean 2.9) | L
+- Rush Limbaugh Morning Update | ?, listed April 2023 | news, talk or media feed (88 review rows, mean 3.1) | G
+- The Wall Street Journal Minute Briefing | ?, listed April 2023 | news, talk or media feed (88 review rows, mean 3.0) | G
+- Gluten Free News | ?, listed April 2023 | news, talk or media feed (88 review rows, mean 5.0) | G
+- Cosy Fireplace | ?, listed April 2023 | sleep sounds, calm or stories; many live (88 review rows, mean 3.4) | L
+- Simple Commands | ?, listed April 2023 | assistant or phone does it when asked (88 review rows, mean 2.3) | A
+- Morgan Freeman Motivation | ?, listed April 2023 | news, talk or media feed (88 review rows, mean 1.6) | G
+- Altice One | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (88 review rows, mean 1.8) | L
+- JW.ORG What's New | ?, listed April 2023 | small or local group (87 review rows, mean 4.4) | N
+- Los mejores sonidos del ocano | ?, listed April 2023 | sleep sounds, calm or stories; many live (87 review rows, mean 4.4) | L
+- FIBARO Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (86 review rows, mean 2.3) | L
+- Star Trek - Bridge Sounds | ?, listed April 2023 | game, joke or novelty (86 review rows, mean 4.0) | G
+- Aviation Weather | 2016, listed April 2023 | Aviation Weather METAR's & Flight Rules (86 review rows, mean 2.4) | N
+- Paranormal Prank | ?, listed April 2023 | game, joke or novelty (86 review rows, mean 4.0) | G
+- Calm My Pet | ?, listed April 2023 | sleep sounds, calm or stories; many live (86 review rows, mean 3.7) | L
+- Cursed Painting | ?, listed April 2023 | game, joke or novelty (86 review rows, mean 3.7) | G
+- Hubspace | ?, listed April 2023 | sleep sounds, calm or stories; many live (86 review rows, mean 1.7) | L
+- Retirement Countdown | ?, listed April 2023 | list, counter or reminder (84 review rows, mean 3.2) | T
+- GLAS | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 1.6) | L
+- Cielo Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 2.4) | L
+- Somfy myLink Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 2.5) | L
+- Hydrawise? | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 2.4) | L
+- Libratone | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 1.7) | L
+- Lock Him Up | ?, listed April 2023 | game, joke or novelty (84 review rows, mean 1.4) | G
+- Bedtime stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (84 review rows, mean 2.3) | L
+- The Accountability Minute with Anne Bachrach | ?, listed April 2023 | business or trade (84 review rows, mean 4.9) | B
+- Yoga Nidra | ?, listed April 2023 | sleep sounds, calm or stories; many live (84 review rows, mean 4.7) | L
+- TOPGREENER | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (84 review rows, mean 2.5) | L
+- PlusMinus | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (83 review rows, mean 2.7) | L
+- Imprimante jet d'encre Canon | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (82 review rows, mean 2.5) | L
+- Fox Business | ?, listed April 2023 | business or trade (82 review rows, mean 3.0) | B
+- mydlink Home - Optimized for Smart Home | 2016, listed April 2023 | Controlling D-Link Smart Plugs by speaking to Alexa, directly connected to the (82 review rows, mean 2.6) | L
+- Canary | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (82 review rows, mean 2.6) | L
+- EyezOn | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (82 review rows, mean 3.8) | L
+- Daily Kindness / Spreading Kindness in the World | ?, listed April 2023 | news, talk or media feed (82 review rows, mean 4.5) | G
+- Unofficial Samsung SmartTV Controller | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (82 review rows, mean 2.3) | L
+- OnStar Guardian | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (82 review rows, mean 2.3) | L
+- The Queen's Mathematician | ?, listed April 2023 | game, joke or novelty (80 review rows, mean 4.8) | G
+- Vrai ou Faux | ?, listed April 2023 | game, joke or novelty (80 review rows, mean 4.1) | G
+- NPR Business Story of the Day | ?, listed April 2023 | business or trade (80 review rows, mean 2.3) | B
+- Harvard Business Review: Management Tip | ?, listed April 2023 | business or trade (80 review rows, mean 3.5) | B
+- INFINITI | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (80 review rows, mean 1.6) | L
+- Delta Waves | ?, listed April 2023 | sleep sounds, calm or stories; many live (80 review rows, mean 3.6) | L
+- Play-Fi | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (80 review rows, mean 2.1) | L
+- Delta | ?, listed April 2023 | service lives in its own app (80 review rows, mean 3.3) | L
+- Lutron Connect - HomeworksQS + RadioRA2 | 2016, listed April 2023 | Control your Lutron RadioRA 2 or HomeWorks QS systems lights, shades and (80 review rows, mean 3.4) | L
+- MySomm | 2016, listed April 2023 | MySomm turns Alexa into Wine Gal, your personal wine sommelier that can (80 review rows, mean 2.5) | L
+- Guardian Technologies | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (80 review rows, mean 1.6) | L
+- Maytag Smart Appliances | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (80 review rows, mean 1.6) | L
+- Escape the Room 2 | ?, listed April 2023 | game, joke or novelty (79 review rows, mean 4.0) | G
+- Sleep Tales - Relaxing Bedtime Stories for All | ?, listed April 2023 | sleep sounds, calm or stories; many live (79 review rows, mean 4.3) | L
+- Nooie | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (79 review rows, mean 1.6) | L
+- Eight Sleep | ?, listed April 2023 | sleep sounds, calm or stories; many live (78 review rows, mean 2.2) | L
+- Brown noise | ?, listed April 2023 | sleep sounds, calm or stories; many live (78 review rows, mean 2.2) | L
+- The Tick's Housework Hero | ?, listed April 2023 | show, song, joke or novelty (78 review rows, mean 4.5) | G
+- Just The Temperature | ?, listed April 2023 | assistant or phone does it when asked (78 review rows, mean 3.7) | A
+- The Shade Store V1 | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (78 review rows, mean 1.9) | L
+- Lenovo Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (78 review rows, mean 1.6) | L
+- Our Daily Bread | ?, listed April 2023 | news, talk or media feed (76 review rows, mean 4.0) | G
+- Mobile Link | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (76 review rows, mean 2.4) | L
+- World news in spanish | ?, listed April 2023 | news, talk or media feed (76 review rows, mean 1.4) | G
+- Text To Voice | ?, listed April 2023 | assistant or phone does it when asked (76 review rows, mean 2.4) | A
+- Star Trek Discovery: Black Alert | ?, listed April 2023 | game, joke or novelty (74 review rows, mean 3.1) | G
+- Short Bedtime Stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (74 review rows, mean 2.7) | L
+- YNAB | 2016, listed April 2023 | "Alexa, ask Why Nab for the balance of Groceries" (74 review rows, mean 3.5) | T
+- NASCAR | ?, listed April 2023 | news, talk or media feed (74 review rows, mean 2.3) | G
+- Anghami | ?, listed April 2023 | news, talk or media feed (73 review rows, mean 1.6) | G
+- Netvue Live Video | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (73 review rows, mean 2.3) | L
+- Nexx Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (72 review rows, mean 2.6) | L
+- Medicine Tracker | ?, listed April 2023 | list, counter or reminder (72 review rows, mean 1.3) | T
+- Phone Link - Texting, Calling, Phone Finder, Music | ?, listed April 2023 | assistant or phone does it when asked (72 review rows, mean 2.2) | A
+- New Year Countdown | ?, listed April 2023 | list, counter or reminder (72 review rows, mean 1.6) | T
+- TV Remote | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (72 review rows, mean 2.0) | L
+- WeatherFlow Smart Weather | ?, listed April 2023 | assistant or phone does it when asked (72 review rows, mean 3.1) | A
+- Hisense Smart Air | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (72 review rows, mean 1.6) | L
+- Relaxing Sleep Sounds: Thunderstorm Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (71 review rows, mean 4.3) | L
+- EseeCloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (71 review rows, mean 1.5) | L
+- Remo+ Show | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (70 review rows, mean 1.9) | L
+- Sleeping Sounds: Relax, Study or Meditate | ?, listed April 2023 | sleep sounds, calm or stories; many live (70 review rows, mean 4.7) | L
+- MagicLight WiFi | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (70 review rows, mean 3.4) | L
+- Announcements | ?, listed April 2023 | assistant or phone does it when asked (69 review rows, mean 4.2) | A
+- Go Smart | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (69 review rows, mean 2.7) | L
+- Lincoln Way | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (69 review rows, mean 2.7) | L
+- Emby | ?, listed April 2023 | service lives in its own app (68 review rows, mean 1.6) | L
+- AccuWeather Daily Briefing | ?, listed April 2023 | news, talk or media feed (68 review rows, mean 1.6) | G
+- How Many Days | ?, listed April 2023 | list, counter or reminder (68 review rows, mean 1.0) | T
+- The Jazz Groove | ?, listed April 2023 | service lives in its own app (68 review rows, mean 4.2) | L
+- Omron Health | ?, listed April 2023 | assistant or phone does it when asked (68 review rows, mean 1.8) | A
+- Trump Timer | ?, listed April 2023 | list, counter or reminder (68 review rows, mean 3.0) | T
+- Dream Time | ?, listed April 2023 | sleep sounds, calm or stories; many live (68 review rows, mean 4.5) | L
+- Smart Tree | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (68 review rows, mean 1.8) | L
+- CBC News | ?, listed April 2023 | news, talk or media feed (68 review rows, mean 3.4) | G
+- TickTick | ?, listed April 2023 | list, counter or reminder (68 review rows, mean 1.6) | T
+- Brilliant - Smart Home Control | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (66 review rows, mean 3.8) | L
+- Sense | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (66 review rows, mean 2.6) | L
+- The Briefing Flash News | ?, listed April 2023 | news, talk or media feed (66 review rows, mean 3.5) | G
+- Nuki Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (66 review rows, mean 1.2) | L
+- APC Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (66 review rows, mean 1.8) | L
+- Recipe Speak | ?, listed April 2023 | assistant or phone does it when asked (66 review rows, mean 3.2) | A
+- Beat Navy | ?, listed April 2023 | small or local group (66 review rows, mean 4.9) | N
+- Aqara Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (65 review rows, mean 1.6) | L
+- NP Facts | ?, listed April 2023 | game, joke or novelty (64 review rows, mean 4.5) | G
+- Zen Spa: Relaxing Sound / Relax your mind | ?, listed April 2023 | sleep sounds, calm or stories; many live (64 review rows, mean 4.7) | L
+- Lysol | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (64 review rows, mean 3.9) | L
+- White House | ?, listed April 2023 | news, talk or media feed (64 review rows, mean 2.0) | G
+- iCSee Pro | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (64 review rows, mean 1.3) | L
+- Ryan Smith - Knoxville and Maryville Real Estate | ?, listed April 2023 | business or trade (64 review rows, mean 5.0) | B
+- Daily Inspirational Quote ?? Hosted By Trina! | ?, listed April 2023 | game, joke or novelty (64 review rows, mean 4.8) | G
+- WTF Just Happened Today | ?, listed April 2023 | news, talk or media feed (64 review rows, mean 4.3) | G
+- Long Island Train Information | 2016, listed April 2023 | This skill returns the next few trains that run from one station (64 review rows, mean 2.2) | N
+- PetSafe? Smart Feed | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (64 review rows, mean 1.7) | L
+- Tubi | ?, listed April 2023 | service lives in its own app (63 review rows, mean 2.5) | L
+- Level Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (63 review rows, mean 1.5) | L
+- Daily Cup of Tea (Top Reddit Posts) | ?, listed April 2023 | news, talk or media feed (62 review rows, mean 3.7) | G
+- CompliBot | 2016, listed April 2023 | CompliBot is your best bud. (62 review rows, mean 4.0) | B
+- Netatmo Weather | 2016, listed April 2023 | Alexa, ask Netatmo whats the temperature outside (62 review rows, mean 2.8) | A
+- Mike Hrezo - Valencia Real Estate | ?, listed April 2023 | business or trade (62 review rows, mean 4.9) | B
+- Chipolo | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (62 review rows, mean 2.2) | L
+- ISY otimizado para Smart Home v3 | ?, listed April 2023 | small or local group (62 review rows, mean 4.7) | N
+- IFTTTrigger | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 3.9) | L
+- Ubox | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 1.0) | L
+- Arenti | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 1.8) | L
+- Calm Radio - Music to Super-Relax | ?, listed April 2023 | news, talk or media feed (60 review rows, mean 2.8) | G
+- GasBuddy | ?, listed April 2023 | service lives in its own app (60 review rows, mean 2.8) | L
+- JumpStart Academy | ?, listed April 2023 | assistant or phone does it when asked (60 review rows, mean 3.2) | A
+- Prayer Helper | 2016, listed April 2023 | Ask Alexa to pray 20 of the most common catholic prayers such (60 review rows, mean 4.3) | G
+- Verizon | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 3.3) | L
+- Moshi Kids | ?, listed April 2023 | sleep sounds, calm or stories; many live (60 review rows, mean 1.5) | L
+- Mitsubishi Electric US kumo cloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 2.1) | L
+- Cheddar | ?, listed April 2023 | news, talk or media feed (60 review rows, mean 2.6) | G
+- CBS Sports Minute | ?, listed April 2023 | news, talk or media feed (60 review rows, mean 1.5) | G
+- Reebok Sneaker Drop | ?, listed April 2023 | news, talk or media feed (60 review rows, mean 4.8) | G
+- Fuzzible | ?, listed April 2023 | game, joke or novelty (60 review rows, mean 2.2) | G
+- NBC Sports Update | ?, listed April 2023 | news, talk or media feed (60 review rows, mean 2.2) | G
+- Ayudante de tomate | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (60 review rows, mean 3.1) | L
+- Toshiba AC NA Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (58 review rows, mean 2.4) | L
+- GREE Smart home NA | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (58 review rows, mean 2.0) | L
+- Human Touch Super Novo Virtual Therapist | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (58 review rows, mean 1.8) | L
+- The Wall Street Journal Tech News Briefing | ?, listed April 2023 | news, talk or media feed (58 review rows, mean 3.4) | G
+- Lollipop Camera | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (58 review rows, mean 1.1) | L
+- Virgin Pulse | ?, listed April 2023 | list, counter or reminder (58 review rows, mean 2.3) | T
+- Red Riding Hood - Interactive story for kids | ?, listed April 2023 | game, joke or novelty (58 review rows, mean 3.9) | G
+- How Many Days | ?, listed April 2023 | list, counter or reminder (58 review rows, mean 1.4) | T
+- Caavo | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (57 review rows, mean 3.0) | L
+- blurams | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (57 review rows, mean 1.9) | L
+- Flash Briefing | ?, listed April 2023 | news, talk or media feed (57 review rows, mean 1.8) | G
+- FishWise | 2016, listed April 2023 | FishWise helps you determine the best times and places to fish (57 review rows, mean 1.8) | N
+- GREE Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (57 review rows, mean 2.0) | L
+- Momentum Secure | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (56 review rows, mean 1.0) | L
+- Holiday Yule Log - HD Fireplace Display | ?, listed April 2023 | sleep sounds, calm or stories; many live (56 review rows, mean 4.4) | L
+- Guided Sleep | ?, listed April 2023 | sleep sounds, calm or stories; many live (56 review rows, mean 3.4) | L
+- El Santo Rosario | ?, listed April 2023 | small or local group (56 review rows, mean 2.1) | N
+- Jimmy Kimmel Live Monologue | ?, listed April 2023 | news, talk or media feed (56 review rows, mean 3.0) | G
+- MyNextbase Dash Cam | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (56 review rows, mean 1.8) | L
+- Ambient Sounds : Music for Deep Relaxation | ?, listed April 2023 | sleep sounds, calm or stories; many live (56 review rows, mean 4.8) | L
+- Baby Connect | ?, listed April 2023 | small or local group (56 review rows, mean 2.2) | N
+- Plum | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (56 review rows, mean 4.2) | L
+- Onelink Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (56 review rows, mean 1.8) | L
+- Amazon Math | ?, listed April 2023 | assistant or phone does it when asked (56 review rows, mean 3.3) | A
+- Thinking Cap Math | ?, listed April 2023 | assistant or phone does it when asked (56 review rows, mean 4.4) | A
+- ChurchKids Stories | ?, listed April 2023 | sleep sounds, calm or stories; many live (56 review rows, mean 4.9) | L
+- Chrysler | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (56 review rows, mean 2.4) | L
+- Good News from PureWow | ?, listed April 2023 | news, talk or media feed (55 review rows, mean 4.0) | G
+- Savant | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (55 review rows, mean 2.8) | L
+- Automate Shades | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (54 review rows, mean 1.9) | L
+- Acura | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (54 review rows, mean 2.9) | L
+- Neo smart blinds controller | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (54 review rows, mean 2.3) | L
+- remember this | ?, listed April 2023 | list, counter or reminder (54 review rows, mean 2.4) | T
+- T-Minus Countdown | ?, listed April 2023 | list, counter or reminder (54 review rows, mean 3.4) | T
+- Pandora's Box | ?, listed April 2023 | game, joke or novelty (54 review rows, mean 2.6) | G
+- Kenmore Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (54 review rows, mean 2.1) | L
+- YouVersion Kids Bible | ?, listed April 2023 | news, talk or media feed (54 review rows, mean 3.8) | G
+- AutoVoice | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (54 review rows, mean 4.0) | L
+- Global Player | ?, listed April 2023 | news, talk or media feed (54 review rows, mean 2.0) | G
+- Trakt | 2016, listed April 2023 | Combined with a trakt.tv account, Alexa can now update you on what (54 review rows, mean 2.5) | L
+- Sleeptracker | ?, listed April 2023 | list, counter or reminder (52 review rows, mean 2.7) | T
+- Apex Fusion | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (52 review rows, mean 4.2) | L
+- Toshiba Smart Home Skill | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (52 review rows, mean 1.2) | L
+- PuwellCloud | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (52 review rows, mean 1.7) | L
+- eHomeLife | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (52 review rows, mean 1.9) | L
+- City Bike | ?, listed April 2023 | service lives in its own app (52 review rows, mean 4.2) | L
+- Charles Stanley Radio | ?, listed April 2023 | news, talk or media feed (51 review rows, mean 4.0) | G
+- SmartHVAC | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (51 review rows, mean 1.9) | L
+- The Dark Citadel | ?, listed April 2023 | game, joke or novelty (51 review rows, mean 4.2) | G
+- Feels Like | ?, listed April 2023 | assistant or phone does it when asked (50 review rows, mean 2.3) | A
+- FriedrichGo | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 1.6) | L
+- Today's Health Tip | ?, listed April 2023 | news, talk or media feed (50 review rows, mean 4.0) | G
+- Kwikset Smart Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 2.4) | L
+- Youtube Recommendations(unofficial) | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 1.1) | L
+- Vont Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 2.4) | L
+- Trivial Pursuit Edizione Famiglia | ?, listed April 2023 | game, joke or novelty (50 review rows, mean 2.0) | G
+- Volkswagen Car-Net? | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 2.6) | L
+- Linkind | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (50 review rows, mean 2.0) | L
+- Free Stuff | ?, listed April 2023 | service lives in its own app (50 review rows, mean 3.7) | L
+- MAGA | ?, listed April 2023 | news, talk or media feed (50 review rows, mean 2.4) | G
+- ChargePoint | ?, listed April 2023 | service lives in its own app (50 review rows, mean 2.6) | L
+- Hive | 2016, listed April 2023 | You can now control your Hive devices with Amazon Echo and Alexa. (50 review rows, mean 1.6) | L
+- Business Leadership Series | ?, listed April 2023 | business or trade (50 review rows, mean 4.8) | B
+- Uh-huh feature | ?, listed April 2023 | game, joke or novelty (50 review rows, mean 2.6) | G
+- Post Reports from The Washington Post | ?, listed April 2023 | news, talk or media feed (50 review rows, mean 3.5) | G
+- Today In Jewish History | ?, listed April 2023 | news, talk or media feed (50 review rows, mean 4.7) | G
+- Bedtime Explorers | ?, listed April 2023 | sleep sounds, calm or stories; many live (50 review rows, mean 3.8) | L
+- Zen Sounds | ?, listed April 2023 | sleep sounds, calm or stories; many live (50 review rows, mean 4.6) | L
+- 1000 Schlager | ?, listed April 2023 | show, song, joke or novelty (49 review rows, mean 4.6) | G
+- Apache Trash Day | 2016, listed April 2023 | Tells you when the next trash and/or recycle day is in the (48 review rows, mean 1.8) | T
+- Yale Home | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 1.2) | L
+- Wayzn Automatic Sliding Door | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 3.8) | L
+- Watch Your Words | ?, listed April 2023 | game, joke or novelty (48 review rows, mean 3.2) | G
+- MLB Flash Briefing | ?, listed April 2023 | news, talk or media feed (48 review rows, mean 2.0) | G
+- Family Duel | ?, listed April 2023 | game or quiz (48 review rows, mean 3.5) | G
+- RolliCool | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 3.2) | L
+- MasterSwords | ?, listed April 2023 | game, joke or novelty (48 review rows, mean 3.2) | G
+- Breitbart | ?, listed April 2023 | show, song, joke or novelty (48 review rows, mean 3.2) | G
+- Deep Breath | 2016, listed April 2023 | How often do you find yourself overwhelmed? (48 review rows, mean 4.0) | L
+- Calm My Dog | ?, listed April 2023 | sleep sounds, calm or stories; many live (48 review rows, mean 4.9) | L
+- Water Reminder | ?, listed April 2023 | list, counter or reminder (48 review rows, mean 2.8) | T
+- The Dishwasher | 2016, listed April 2023 | Ask Alexa about the dishes in your dishwasher. (48 review rows, mean 3.7) | A
+- Marine Aquarium for Echo Show, Echo Spot | ?, listed April 2023 | sleep sounds, calm or stories; many live (48 review rows, mean 3.2) | L
+- Mi | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 1.8) | L
+- I'M HOME Random Greetings To Welcome You Home | ?, listed April 2023 | greets you at the door; rated 1.8 (48 review rows, mean 1.8) | U
+- The Song That Never Ends | ?, listed April 2023 | game, joke or novelty (48 review rows, mean 2.7) | G
+- Sun Humidifier | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 1.8) | L
+- Pop Culture & Movie News - Let Your Geek SideShow | ?, listed April 2023 | game, joke or novelty (48 review rows, mean 4.8) | G
+- 'We Are' Cheer | 2016, listed April 2023 | Alexa leads you in the iconic 'We Are' cheer. (48 review rows, mean 4.1) | G
+- Five Minute Pushups | ?, listed April 2023 | exercise, sleep or calm audio; many live (48 review rows, mean 4.7) | L
+- Alula | ?, listed April 2023 | voice remote for a gadget or service; the maker's app lives (48 review rows, mean 1.2) | L
+- Lyfe Trak | ?, listed April 2023 | news, talk or media feed (48 review rows, mean 5.0) | G
+- Bloomberg First Word | ?, listed April 2023 | game, joke or novelty (48 review rows, mean 3.0) | G
+- Diana | ?, listed April 2023 | sleep sounds, calm or stories; many live (48 review rows, mean 4.2) | L
+- Remind Me | ?, listed April 2023 | list, counter or reminder (48 review rows, mean 2.8) | T
+
+## Part 3. Alexa skills with 5 to 14 reviews and 3 stars or more in April 2017, gone by April 2023
+
+- Magic Podcast | 2016 to between 2017 and 2023 | Have Magic Podcast play your favorite podcast or find one on a (14 reviews 2017) | G
+- Potterhead Sorting Ceremony | 2016 to between 2021 and 2023 | The enchanted PotterHead Sorting Ceremony looks into the head of the wearer (14 reviews 2017) | G
+- Expedia | 2016 to between 2021 and 2023 | The Expedia skill for Amazon Alexa lets you hear quick details on (14 reviews 2017) | L
+- My Horoscope | 2016 to between 2017 and 2023 | 'My Horoscope' allows you to get your daily, monthly, yearly horoscopes based (14 reviews 2017) | G
+- MobiLinc | 2016 to between 2017 and 2023 | Allows you to control your home using an ISY home-automation controller with (13 reviews 2017) | L
+- The Art of War | 2016 to between 2021 and 2023 | Glean strategic insight and actionable intelligence from Sun Tzu's ancient Chinese military (13 reviews 2017) | G
+- Area Code | 2016 to between 2017 and 2023 | Area Code Lookup (13 reviews 2017) | N
+- DrinkMaster | 2016 to between 2017 and 2023 | Mature Audiences: Let Alexa curate your next party with a series of (13 reviews 2017) | G
+- Positive Prayer / Silent Unity | 2016 to between 2017 and 2023 | Silent Unity connects you to your oneness with God through positive prayers. (13 reviews 2017) | G
+- Devotionals | 2016 to between 2021 and 2023 | Hear an uplifting devotion and be strengthened in your faith! (13 reviews 2017) | G
+- Athan | 2016 to between 2017 and 2023 | Athan provides the Islamic Prayer Times in a given city. (12 reviews 2017) | N
+- Drunk Santa | 2016 to between 2021 and 2023 | Drunk Santa will let you know if you've been naughty or nice! (12 reviews 2017) | G
+- National Day Tracker | 2016 to between 2017 and 2023 | National Day Tracker is a comprehensive database of national observances. (12 reviews 2017) | T
+- Pentair ScreenLogic | 2016 to between 2017 and 2023 | Skill for Pentair IntelliTouch and EasyTouch pool/spa control systems with the ScreenLogic (12 reviews 2017) | L
+- Real Estate | 2016 to between 2017 and 2023 | An app where you can search for houses to buy and rent, (12 reviews 2017) | B
+- Starlanes | 2015 to between 2017 and 2023 | The Echo's first and best MMORPG. (12 reviews 2017) | P
+- Restaurant Explorer | 2016 to between 2017 and 2023 | This skill will help you find good restaurants around the zip code (12 reviews 2017) | A
+- USA Today | 2016 to between 2017 and 2023 | The USA Today skill for the Amazon Echo keeps you informed 24/7 (12 reviews 2017) | G
+- KidsMD | 2016 to between 2021 and 2023 | Seek general health information for common ailments and medication dosing from Boston (11 reviews 2017) | A
+- Sorting Game for Harry Potter | 2016 to between 2021 and 2023 | Answer questions to find out which of the four Hogwarts houses you (11 reviews 2017) | G
+- Music Trivia | 2016 to between 2017 and 2023 | Music Trivia is a Trivia Game about, what else, MUSIC! (11 reviews 2017) | G
+- General Electric Podcast Theater | 2016 to between 2021 and 2023 | When youre ready for your favorite podcasts, all you have to do (11 reviews 2017) | G
+- The Dave Ramsey Show | 2016 to between 2021 and 2023 | The Dave Ramsey Show is about real life and how it revolves (11 reviews 2017) | G
+- Mail Box | 2016 to between 2017 and 2023 | Access your Gmail account with the Mail Box skill. (11 reviews 2017) | A
+- The Lord's Prayer | 2016 to between 2017 and 2023 | Recite The Lord's Prayer along with Alexa (10 reviews 2017) | G
+- Get Burned! | 2016 to between 2021 and 2023 | Listen to some sick insults! (10 reviews 2017) | G
+- Stringify | 2016 to between 2017 and 2023 | Stringify connects your smart home, wearable devices, and services to create truly (10 reviews 2017) | L
+- Weather Sky | 2016 to between 2017 and 2023 | Detailed weather conditions, weather alerts, time travel, and the power to change (10 reviews 2017) | A
+- abode | 2016 to between 2021 and 2023 | Control your abode home security system with Alexa voice commands. (10 reviews 2017) | L
+- Next Train for Caltrain | 2016 to between 2017 and 2023 | Real-time info on the next Caltrain (10 reviews 2017) | N
+- Techcrunch News | 2015 to between 2017 and 2023 | The latest technology news and information on startups. (10 reviews 2017) | G
+- 21 Blackjack | 2016 to between 2017 and 2023 | Compete with the dealer to score 21 points in this classic card (10 reviews 2017) | G
+- Chemistry Choice | 2016 to between 2021 and 2023 | This stirring app was created by a high schooler. (10 reviews 2017) | G
+- Best Recipes | 2016 to between 2017 and 2023 | Don't just stare at the fridge. (9 reviews 2017) | A
+- Message Wall | 2016 to between 2017 and 2023 | This skill let users leave random messages to each other without knowing (9 reviews 2017) | P
+- stopwatch | 2015 to between 2021 and 2023 | A stopwatch for timing the duration of things. (9 reviews 2017) | A
+- Wedding Countdown | 2016 to between 2021 and 2023 | Countdown the number of days until your wedding date. (9 reviews 2017) | T
+- Ankuoo REC | 2016 to between 2021 and 2023 | Ankuoo REC (9 reviews 2017) | L
+- Star fish UK | 2016 to between 2017 and 2023 | Status and information from all things British. (9 reviews 2017) | G
+- LDS Daily Message | 2016 to between 2017 and 2023 | Get an inspirational message from the LDS Daily Message Alexa App (9 reviews 2017) | N
+- Conversation Starter | 2015 to between 2017 and 2023 | Conversation Starter is a great way to get suggested conversation topics for (9 reviews 2017) | A
+- Bible Verse | 2016 to between 2021 and 2023 | Recite a bible verse (9 reviews 2017) | G
+- Trivia Challenge: U.S History | 2016 to between 2017 and 2023 | Practice your knowledge of U.S History from the colonial times to current (9 reviews 2017) | G
+- Wiki Brains | 2016 to between 2021 and 2023 | Wiki Brains can read you many of the 5000 most accessed articles (9 reviews 2017) | A
+- Nerdy Pickup Lines | 2016 to between 2017 and 2023 | This skill gives a nerdy pickup line when asked. (9 reviews 2017) | G
+- Trump versus Trump | 2016 to between 2017 and 2023 | Trump vs Trump. (9 reviews 2017) | G
+- Geek Trivia | 2016 to between 2017 and 2023 | Alexa will ask you 5 trivia questions per game. (9 reviews 2017) | G
+- Curiosity | 2016 to between 2021 and 2023 | Join millions of people getting smarter, daily. (9 reviews 2017) | G
+- insult me | 2016 to between 2017 and 2023 | spits out a random (PG) insult (9 reviews 2017) | G
+- Baseball Reference | 2016 to between 2017 and 2023 | A baseball statistics app that returns the names of players based on (8 reviews 2017) | G
+- Geek Humor | 2016 to between 2021 and 2023 | Geek Humor makes you laugh with funny jokes about nerdy topics like (8 reviews 2017) | G
+- Inspiration From Daily Word | 2016 to between 2017 and 2023 | The Inspiration From Daily Word skill offers samples of affirmations, messages, and (8 reviews 2017) | G
+- Trivia for "The Simpsons" | 2016 to between 2017 and 2023 | A simple trivia game featuring questions from the TV show "The Simpsons". (8 reviews 2017) | G
+- Baker Street Experience | 2016 to between 2021 and 2023 | The Bakerstreet Experience Players Present Two Days Later: A Sherlock Holmes Mystery (8 reviews 2017) | G
+- The Joe Rogan Experience | 2016 to between 2021 and 2023 | The podcast of Comedian Joe Rogan (8 reviews 2017) | G
+- Gayatri Mantra | 2016 to between 2017 and 2023 | Daily Gayatri Mantra (8 reviews 2017) | G
+- Bible Glossary | 2016 to between 2017 and 2023 | Welcome to the Bible Glossary (8 reviews 2017) | G
+- Marvee | 2016 to between 2017 and 2023 | Marvee is a care companion and concierge that gives those hindered by (8 reviews 2017) | N
+- Useless Facts | 2016 to between 2017 and 2023 | Gives a random, useless fact. (8 reviews 2017) | G
+- Surfable | 2016 to between 2017 and 2023 | Get the surf reports for popular surfing spots in California. (8 reviews 2017) | N
+- BART Times | 2015 to between 2017 and 2023 | BART Times provides the times of the next trains between your home (8 reviews 2017) | N
+- Sound Machine | 2016 to between 2017 and 2023 | Sound Machine allows you to punctuate your everyday conversations with appropriate sound (8 reviews 2017) | G
+- Colonial History | 2016 to between 2017 and 2023 | Biographies of US Colonial Figures, Key Reference Documents, including Bill of Rights, (8 reviews 2017) | G
+- Scriptures Every Day | 2016 to between 2021 and 2023 | Have Alexa read a daily passage from the Bible or Book of (8 reviews 2017) | N
+- Livy | 2016 to between 2017 and 2023 | Learn what happened today in history, including major events and notable birthdays. (8 reviews 2017) | G
+- The Dude | 2016 to between 2017 and 2023 | Converse with The Dude! (8 reviews 2017) | G
+- Rise Above | 2016 to between 2021 and 2023 | Provides daily healthy lifestyle tips to inspire active people to eat simply (7 reviews 2017) | G
+- PokeyFinder | 2016 to between 2017 and 2023 | Now Alexa can tell you about information of 721 pokemon. (7 reviews 2017) | N
+- Tricky Genie | 2016 to between 2021 and 2023 | Think you can outsmart the tricky genie? (7 reviews 2017) | G
+- DC Metro Tracker | 2016 to between 2017 and 2023 | Get arrival times, alerts and delays, estimated travel time, filter trains by (7 reviews 2017) | N
+- 7Sigma | 2015 to between 2021 and 2023 | Get concise updates on all elements of your operation and infrastructure based (7 reviews 2017) | B
+- Metro North Track | 2016 to between 2017 and 2023 | Gets the train time and track number for Metro North (7 reviews 2017) | N
+- 1-800-Flowers | 2016 to between 2021 and 2023 | Quickly order flowers for contacts in your 1-800-Flowers account. (7 reviews 2017) | L
+- Marshawn Lynch's BeastMode | 2016 to between 2017 and 2023 | The BeastMode Skill is a fun and informative skill. (7 reviews 2017) | G
+- Joke Fairy (unofficial Reddit joke search) | 2016 to between 2017 and 2023 | Ask joke fairy to tell you a joke about anything you like. (7 reviews 2017) | G
+- Morse Coder | 2016 to between 2017 and 2023 | This skill makes you an expert for Morse codes. (7 reviews 2017) | N
+- Chilling Facts | 2016 to between 2017 and 2023 | Horrifying, bone-chilling, and creepy facts. (7 reviews 2017) | G
+- Power Ball | 2016 to between 2017 and 2023 | Ask Power Ball (7 reviews 2017) | A
+- My Airport Info | 2016 to between 2017 and 2023 | My Airport Info provides you with status and delays at Major US (7 reviews 2017) | L
+- Air Quality Report | 2016 to between 2021 and 2023 | Get air quality report for 5-digit US ZIP codes (7 reviews 2017) | A
+- LDS Fun Facts | 2016 to between 2017 and 2023 | Ask Alexa for fun and interesting facts about the Church of Jesus (7 reviews 2017) | N
+- Unofficial Labyrinth | 2016 to between 2017 and 2023 | Labyrinth (Unofficial) - Remind me of the babe (7 reviews 2017) | G
+- L Train | 2015 to between 2017 and 2023 | Ask Alexa when the next train is coming to your NYC MTA (7 reviews 2017) | N
+- RhymeZone | 2016 to between 2017 and 2023 | Find rhymes, synonyms, related words, and adjectives for any word, and get (7 reviews 2017) | G
+- Brain Facts | 2016 to between 2017 and 2023 | Facts on human brain (7 reviews 2017) | G
+- Muslim Guide | 2016 to between 2017 and 2023 | Muslim Guide Skill app tells you prayer times, open (azan/athan) plus more (7 reviews 2017) | N
+- Skill Finder | 2016 to between 2017 and 2023 | Amazons Skill Finder is a new way to discover Alexa skills. (7 reviews 2017) | A
+- Toronto Transit | 2016 to between 2017 and 2023 | Toronto Transit provides live predictions for the arrival time of Toronto buses (7 reviews 2017) | N
+- Skyscanner Flight Search | 2016 to between 2017 and 2023 | Search for flight prices anywhere in the world, by conversing with Alexa. (7 reviews 2017) | L
+- Mini Chef | 2016 to between 2017 and 2023 | Mini Chef helps you find a tasty cooking recipe out of an (7 reviews 2017) | A
+- APRS | 2016 to between 2021 and 2023 | Locate APRS stations (6 reviews 2017) | N
+- Spell Book for Dungeons and Dragons | 2016 to between 2017 and 2023 | Lookup spells from Dungeons and Dragons (6 reviews 2017) | N
+- Distance Calculator | 2016 to between 2017 and 2023 | Calculates the driving distance between two locations (6 reviews 2017) | A
+- A Cloud Guru | 2016 to between 2021 and 2023 | Are you studying for an Amazon Web Services Certification exam? (6 reviews 2017) | N
+- Cowboys Suck | 2016 to between 2017 and 2023 | This is a skill designed to insult the Cowboys. (6 reviews 2017) | G
+- Song Genius | 2016 to between 2017 and 2023 | Uses the Genius API to find lyrics definitions (6 reviews 2017) | A
+- Beer Goggles | 2016 to between 2021 and 2023 | Should you have another beer? (6 reviews 2017) | G
+- Giant Spoon | 2016 to between 2017 and 2023 | The world class Giant Spoon app allows you to ask for world (6 reviews 2017) | B
+- Is The Lake Full Yet? | 2016 to between 2017 and 2023 | Is The Lake Full Yet?. (6 reviews 2017) | N
+- Cinemate | 2016 to between 2017 and 2023 | This skill provides a vast amount of movie information for all movie, (6 reviews 2017) | A
+- My Realtor | 2016 to between 2017 and 2023 | My Realtor can provide you with current and detail information of any (6 reviews 2017) | B
+- Wiser Air | 2016 to between 2021 and 2023 | The Wiser skill enables voice control of Wiser Air. (6 reviews 2017) | L
+- N.Y.C. Status | 2016 to between 2017 and 2023 | NYC Status give info about parking rules, school closings and garbage collection (6 reviews 2017) | N
+- Places | 2016 to between 2021 and 2023 | Places allows you to ask Alexa for directions to a location (store, (6 reviews 2017) | A
+- Pod Buddy | 2016 to between 2017 and 2023 | A one stop shop of 1200+ plus podcast feeds for Alexa. (6 reviews 2017) | L
+- Baseball Live | 2016 to between 2021 and 2023 | Detailed information about current major league baseball games and teams (6 reviews 2017) | G
+- twenty questions | 2016 to between 2017 and 2023 | 20 Questions (6 reviews 2017) | G
+- Chesster | 2016 to between 2021 and 2023 | Channel your inner Bobby Fischer and put your skills to the test (6 reviews 2017) | G
+- Trainer Tips | 2016 to between 2021 and 2023 | The Trainer Tips skill gives you hands-free reference for those difficult battles (6 reviews 2017) | N
+- Drinking Gods - Drinking Game | 2016 to between 2017 and 2023 | The best drinking game for Echo! (6 reviews 2017) | G
+- S.L.P. Praxis Review | 2016 to between 2021 and 2023 | S.L.P. (6 reviews 2017) | N
+- my email | 2016 to between 2017 and 2023 | Read, manage and print your GMail using your voice (6 reviews 2017) | A
+- HomeAdvisor | 2016 to between 2017 and 2023 | Instantly connect with pre-screened home service professionals for hundreds of home projects. (6 reviews 2017) | B
+- Powerball Number Generator | 2016 to between 2017 and 2023 | Ask Alexa to generate your Powerball numbers, and get the latest results. (6 reviews 2017) | A
+- IntervalTrainer | 2016 to between 2021 and 2023 | Test your musical interval ear training skills with scoring and feedback. (6 reviews 2017) | N
+- Listening Comprehension Practice | 2016 to between 2017 and 2023 | The Listening Comprehension Practice skill allows listeners to sharpen their comprehension of (6 reviews 2017) | N
+- Goat Compliments | 2016 to between 2017 and 2023 | Random compliments with screaming goats for some added excitement! (6 reviews 2017) | G
+- Radio Inner Sanctum | 2016 to between 2017 and 2023 | Are you interested in the old-time radio show Inner Sanctum Mysteries? (6 reviews 2017) | G
+- Presidential Trivia | 2016 to between 2017 and 2023 | This is a multiple-choice trivia game to challenge what you know and (6 reviews 2017) | G
+- Daily Mass Readings | 2016 to between 2017 and 2023 | Hear the daily Mass readings from the convenience of your Alexa-enabled device. (6 reviews 2017) | N
+- Sub War | 2016 to between 2021 and 2023 | You're the commander of your own naval attack class submarine, tasked with (6 reviews 2017) | G
+- Guess The Animal | 2016 to between 2017 and 2023 | Guess the Animal is a simple fun game. (6 reviews 2017) | G
+- Radio Suspense | 2016 to between 2017 and 2023 | Are you interested in the old-time radio show Suspense? (6 reviews 2017) | G
+- Baby Animals | 2016 to between 2017 and 2023 | Test your knowledge of the names of baby animals in our fun (6 reviews 2017) | G
+- Tweech for Twitter | 2016 to between 2021 and 2023 | Tweech - the tweet reader - reads your twitter timeline to you. (6 reviews 2017) | G
+- Luther's Small Catechism | 2016 to between 2017 and 2023 | Learn about the teachings of Holy Scripture with the Luther's Small Catechism (6 reviews 2017) | N
+- StoneRidgeFood | 2016 to between 2017 and 2023 | Tells users the Stone Ridge School's entree menu for a given day (6 reviews 2017) | N
+- Today in History | 2016 to between 2021 and 2023 | Today in History (6 reviews 2017) | G
+- Bible Game | 2016 to between 2021 and 2023 | Bible Study Game (5 reviews 2017) | G
+- Box of Birds | 2016 to between 2021 and 2023 | This box houses hundreds of birds, including an occasional surprise. (5 reviews 2017) | G
+- SirKnocksAlot | 2016 to between 2021 and 2023 | Sir Knocks A Lot's favorite knock knock jokes! (5 reviews 2017) | G
+- Wheel of the Year | 2016 to between 2021 and 2023 | The Wheel of the Year is an annual cycle of seasonal festivals, (5 reviews 2017) | N
+- Frigidaire | 2016 to between 2021 and 2023 | Control your Frigidaire Cool Connect Smart Air Conditioner. (5 reviews 2017) | L
+- Nica Facts | 2016 to between 2017 and 2023 | Learn amazing facts from Nicaragua culture, geography and history with this great (5 reviews 2017) | G
+- This Day in US Naval History | 2016 to between 2017 and 2023 | In keeping with the heritage of the Navy this skill will let (5 reviews 2017) | G
+- Stack Lighting | 2016 to between 2017 and 2023 | Stack lights use embedded sensors to automatically adjust to the rhythm of (5 reviews 2017) | L
+- z Horo | 2016 to between 2021 and 2023 | this skills give horoscope of users for daily weekly monthly and year (5 reviews 2017) | G
+- Football Schedule | 2016 to between 2017 and 2023 | Football Schedule (5 reviews 2017) | G
+- Math Challenge | 2016 to between 2017 and 2023 | Practice your math arithmetic with this skill (5 reviews 2017) | A
+- Best Picture Oscars The Last 30 Years | 2016 to between 2021 and 2023 | Best Picture Oscars: The Last 30 Years (5 reviews 2017) | G
+- Super Brain | 2016 to between 2017 and 2023 | a skill to relax and challenge your brain. (5 reviews 2017) | G
+- Number Guessing Game | 2016 to between 2021 and 2023 | Play a number guessing game with Alexa (5 reviews 2017) | G
+- Bacon Facts | 2016 to between 2017 and 2023 | A skill that will recite facts about bacon. (5 reviews 2017) | G
+- InControlHA | 2016 to between 2021 and 2023 | Control your home automation devices, including z-wave, Philips Hue, Nest and Sonos. (5 reviews 2017) | L
+- Landing Times | 2016 to between 2017 and 2023 | Tasked with picking someone up from the airport? (5 reviews 2017) | N
+- Destiny Public Events | 2016 to between 2017 and 2023 | The Alexa skill for DestinyPublicEvents.com. (5 reviews 2017) | G
+- BF Helper | 2016 to between 2017 and 2023 | A companion Skill for Basic Fantasy RPG players. (5 reviews 2017) | N
+- Ask Purina | 2016 to between 2021 and 2023 | Use Purinas guided search to learn more about dog breeds and help (5 reviews 2017) | A
+- Trump (unauthorized and unfiltered) | 2016 to between 2021 and 2023 | Plays Trump quotes, as spoken by The Donald himself. (5 reviews 2017) | G
+- Transit Tracker | 2016 to between 2017 and 2023 | Ask Transit Tracker to get you arrival times for bus or train (5 reviews 2017) | N
+- r. jokes | 2016 to between 2017 and 2023 | The finest jokes from Reddit, courtesy of r/jokes. (5 reviews 2017) | G
+- Weed Buddy | 2016 to between 2017 and 2023 | The #1 marijuana app! (5 reviews 2017) | G
+- Style Check | 2016 to between 2017 and 2023 | Simple Weather Forecasts That Help You Dress Appropriately. (5 reviews 2017) | A
+- Titus | 2016 to between 2017 and 2023 | Find where you can view your favorite TV shows on free, paid (5 reviews 2017) | A
+- Fit Assist | 2016 to between 2021 and 2023 | This is a simple skill to allow you to ask Alexa to (5 reviews 2017) | A
+- Utterly Body Quiz | 2016 to between 2017 and 2023 | A family friendly trivia quiz about the human body. (5 reviews 2017) | G
+- Puget Sound | 2016 to between 2017 and 2023 | A way to find local information in the Washington State Puget Sound (5 reviews 2017) | N
+- Census Data | 2016 to between 2017 and 2023 | Learn about the United States through data from the U.S. (5 reviews 2017) | N
+- Shadow Realm | 2016 to between 2021 and 2023 | Realm of Shadows is a fantasy role-playing game. (5 reviews 2017) | G
+- Existential Despair | 2016 to between 2017 and 2023 | Listen to Alexa speak famous quotes of utter despair. (5 reviews 2017) | G
+- Golden Ticket | 2016 to between 2017 and 2023 | Given two movies, can you name the actor or actress that is (5 reviews 2017) | G
+- Better Life tips for modern living | 2016 to between 2017 and 2023 | Better Life - tips for modern living (5 reviews 2017) | G
+- Currency Monitor | 2016 to between 2017 and 2023 | Currency Monitor that provides today's dollar conversion rate to Indian Rupee. (5 reviews 2017) | A
+- Issac for The Division | 2016 to between 2017 and 2023 | Issac provides useful information for The Division video game. (5 reviews 2017) | N
+- WRAL | 2016 to between 2017 and 2023 | Alexa, ask WRAL for the weather forecast.. (5 reviews 2017) | A
+- Tube Status | 2016 to between 2017 and 2023 | Access the current London tube status from your Amazon Echo. (5 reviews 2017) | N
+- H2O-Pal | 2016 to between 2021 and 2023 | The best way to track your water intake throughout the day. (5 reviews 2017) | T
+- Chore Roulette | 2016 to between 2021 and 2023 | Chore Roulette is a simple game to inspire you to do your (5 reviews 2017) | T
+- Witlingo | 2016 to between 2017 and 2023 | Recites Shakespeare quotes and various famous proverbs, spoken by a pleasant male (5 reviews 2017) | G
+- Famous Artists Facts | 2016 to between 2017 and 2023 | Ask Alexa fun art facts (5 reviews 2017) | G
+- 24G Holiday Trivia | 2016 to between 2017 and 2023 | test your holiday trivia knowledge with our quick five question game (5 reviews 2017) | G
+- FAST Bible | 2016 to between 2017 and 2023 | Request a verse, passage, or chapter. (5 reviews 2017) | G
+- Christmas Facts | 2016 to between 2017 and 2023 | Christmas Facts is the perfect skill for learning new interesting things about (5 reviews 2017) | G
+- Air Boss | 2016 to between 2021 and 2023 | I feel the need ... (5 reviews 2017) | G
+- We Study Billionaires | 2016 to between 2017 and 2023 | The Investors Podcast - We Study Billionaires from Preston Pysh and Stig (5 reviews 2017) | G
+- Earth's Facts | 2016 to between 2017 and 2023 | A fact skill to share earth's facts. (5 reviews 2017) | G
+- Empire State Building Colors | 2016 to between 2017 and 2023 | Hear what colors the Empire State Building is displaying tonight. (5 reviews 2017) | N
+- The Future of Amerika | 2016 to between 2017 and 2023 | Hear United States President Elect's inspiring quotes on the subject of making (5 reviews 2017) | G
+- Hawaiian Time | 2016 to between 2017 and 2023 | Going on vacation, missing Hawaii, or a long-term resident looking for more (5 reviews 2017) | N
+- FantasyMetrix | 2016 to between 2017 and 2023 | Fantasy Football metrics for those who have the sickness (5 reviews 2017) | G
+- Disney Fan Quiz | 2016 to between 2021 and 2023 | A Disney quiz by fans for fans. (5 reviews 2017) | G
+- Music Teacher | 2016 to between 2017 and 2023 | Trying to learn the basics on how to play the piano? (5 reviews 2017) | N
+
+## Part 4. Facebook, MySpace and Orkut apps, 2007 to 2015 (names from TechCrunch, The Next Web, TechRadar and Adweek; years and codes partly from general knowledge)
+
+- Museum of Me (Intel) | 2011 to about 2015 | turned your profile into a filmed museum exhibition of you | K
+- iLike | 2006-2012 | music on your profile, concerts, a music quiz | L
+- Graffiti | 2007-? | draw on your friends' profiles | P
+- Where I've Been | 2007-? | world map of places you have been | L
+- Cities I've Visited | 2007-? | pins on a map, by TripAdvisor | L
+- Zoho Online Office | 2007-? | office documents inside Facebook | L
+- Fantasy Stock Exchange | 2007-? | pretend share trading | G
+- Flickr Photos | 2007-? | Flickr pictures on your profile | L
+- My Flickr | 2007-? | Flickr albums on your profile | L
+- Honesty Box | 2007-about 2011 | anonymous messages between friends | P
+- Box.net Files | 2007-? | files on your profile | L
+- SuperPoke! | 2007-2008 | throw sheep at friends | P
+- Friend Match | 2007-? | rate friends as couples | P
+- SuperWall | 2007-about 2010 | a wall with video and pictures | P
+- FunWall | 2007-about 2010 | the same, by Slide | P
+- Facebook Gifts | 2007-2010 | one-dollar pictures for friends | P
+- Facebook Courses | 2007 | class schedules of fellow students | P
+- Scrabulous | 2007-2008 | Scrabble with friends | G
+- Wordscraper | 2008-? | Scrabble with other tiles | G
+- Scrabble Worldwide | 2008-2013 | the official Scrabble | G
+- fbCal | 2007-? | birthdays and events into your calendar | A
+- 30 Boxes | 2006-? | a calendar inside Facebook | T
+- Twitter app for Facebook | 2007-? | tweets become status lines | P
+- Flixster Movies | 2007-? | rate films and compare with friends | P
+- Picnik | 2005-2013 | edit pictures in the browser | L
+- Last.fm Music | 2007-? | playlists on the profile | L
+- Page Manager | 2008-? | manage business pages | B
+- Blog RSS Feed Reader | 2007-? | feeds on the profile | L
+- Visual Bookshelf | 2007-? | books read and rated | L
+- Testimonials | 2008-? | references from friends | P
+- MSN Messenger Button | 2008-? | adds you to a chat list | U
+- Causes | 2007-2013 | charity campaigns among friends | P
+- To-Do List | 2008-? | a list | T
+- ExitReality 3D Apartment | 2009-? | a walk-in room made from your profile; 285,000 a month | U
+- 2009 Bracket Challenge | 2009 | basketball predictions | G
+- Cheers! | 2009 | send drinks | P
+- Deal or No Deal | 2009 | the television game | G
+- Take This Lollipop | 2011-? | a scare film made with your profile | G
+- myPersonality | 2007-2012 | proper personality tests with feedback | L
+- Friend Wheel | 2007-about 2015 | drew the web of your friends | U
+- TouchGraph Photos | 2007-about 2015 | map of friends and shared pictures | U
+- Personal analytics for Facebook (Wolfram Alpha) | 2012-2015 | charts of your own Facebook life | K?
+- Give Me My Data | 2010-about 2015 | exported your own Facebook data | L
+- Social Interview | 2009-2011 | questions about friends | P
+- FarmVille | 2009-2020 | farm game | G
+- Mafia Wars | 2008-2016 | crime game | G
+- Pet Society | 2008-2013 | pet game | G
+- Restaurant City | 2009-2012 | restaurant game | G
+- Texas Hold'em Poker | 2007-now | poker | G
+- (Lil) Green Patch | 2007-2010 | gardens for charity | P
+- Vampires, Zombies, Werewolves | 2007-? | bite your friends | P
+- Compare People | 2007-? | rank friends | P
+- Top Friends | 2007-2009 | a short list of best friends | P
+- BuddyPoke (Orkut, MySpace, Facebook) | 2008-? | cartoon figures of you and friends | L
+- Colheita Feliz (Orkut) | 2009-2014 | farm game | G
+- MySpace profile music players | 2005-? | songs on your page | P
+- Slide shows for MySpace | 2005-2012 | moving pictures on your page | L
+- Likester, Klout style score apps | 2010-2018 | a score for your fame | U
+- Profile Banner makers | 2010-2012 | one picture over the profile strip | U
+- My Calendar - Birthdays | 2007-? | birthdays | T
+
+## Part 5. iGoogle gadgets, 2005 to 2013 (Wikipedia's list and general knowledge)
+
+- iGoogle itself | 2005-2013 | one start page of small panels; 7.1 million users in 2007 | L
+- Framed Photo | 2007-2013 | your pictures on the start page | L
+- GoogleGram | 2007-2013 | a daily message for one person | P
+- Daily Me | 2007-2013 | your mood of the day for others | P
+- Free Form | 2007-2013 | your own text and picture | L
+- YouTube Channel gadget | 2007-2013 | videos from one channel | L
+- Personal List | 2007-2013 | a list | T
+- Countdown | 2007-2013 | counts the days | T
+- Daily Literary Quote | 2007-2013 | a quotation | G
+- Meteo-si | ?-2013 | weather | A
+- eBay gadget | ?-2013 | search eBay | L
+- Date and Time | 2005-2013 | clock | A
+- Gmail panel | 2005-2013 | first lines of new mail | L
+- To-Do List gadget | ?-2013 | a list | T
+- Wikipedia search | ?-2013 | search box | A
+- Google Translate gadget | ?-2013 | translation box | A
+- Sticky Note | ?-2013 | a note | T
+- Art of the Day | ?-2013 | a painting each day | G
+- How to of the Day | ?-2013 | an article each day | G
+- Hangman, PacMan, Sudoku gadgets | ?-2013 | games | G
+- Joke of the Day | ?-2013 | a joke | G
+- Currency Converter | ?-2013 | money sums | A
+- Bejeweled gadget | ?-2013 | game | G
+
+## Part 6. Facebook Messenger bots and Kik bots, 2015 to 2020 (names from SiliconANGLE, TechCrunch, The Register, BuzzFeed News and press headlines)
+
+- Facebook M | 2015-2018 | people and software did any errand you typed | K?
+- Poncho | 2013-2018 | a joking cat with your weather | K?
+- 1-800-Flowers bot | 2016-? | order flowers | L
+- CNN bot | 2016-? | news by keyword | G
+- HealthTap bot | 2016-? | questions to doctors | L
+- HP Print Bot | 2016-? | print a photo from chat | L
+- Operator | 2015-2017 | experts shop for you | A
+- Sequel Stories | 2016-? | choose your own story | G
+- Spring bot | 2016-2018 | shopping help | L
+- PullString Jessie and Humani | 2016-? | story you chat with | G
+- Wall Street Journal bot | 2016-? | news and prices | G
+- KLM bot | 2016-? | boarding pass and flight news | L
+- Bank of America bot | 2016-? | account alerts | L
+- Burger King bot | 2016-? | order food | L
+- Business Insider bot | 2016-? | news | G
+- eBay ShopBot | 2016-2018 | shopping search in chat | A
+- Expedia bot | 2016-? | hotel search | L
+- Fandango bot | 2016-? | film times | L
+- Mic bot | 2016-? | news | G
+- Philz Coffee bot | 2016-? | coffee shop chat | B
+- Rogers bot | 2016-? | telephone company chat | B
+- Staples bot | 2016-? | orders and stock | B
+- StubHub bot | 2016-? | tickets | L
+- theScore bot | 2016-? | sport scores | L
+- Thrillist bot | 2016-? | food tips | A
+- UNICEF U-Report | 2016-now | polls of young people | N
+- Zalando Jaff | 2016-? | clothes tips | A
+- Zingle | 2016-? | hotel guest chat | B
+- Shopify Messenger | 2016-? | order updates | B
+- Swelly | 2016-? | vote between two pictures | P
+- Christian Grey bot | 2016-? | film promotion | G
+- MemeChicken | 2016-? | makes a joke picture | G
+- Andy English Bot | 2016-? | English practice in chat | A
+- Instant Translator | 2016-? | translation in chat | A
+- Pepper self care bot | 2016-? | kind words | A
+- Record Bird | 2016-? | new music alerts | L
+- Chatible | 2016 | strangers to talk to | P
+- MotivateBot | 2016-? | encouraging words | G
+- ChatterOn | 2016-? | build a bot | B
+- Vexera | 2016-? | many small answers | A
+- Lemonade Stand | 2016-? | game | G
+- Woebot in Messenger | 2017-2025 | daily talk about low mood | A
+- DoNotPay bot | 2016-now | fights parking fines | L
+- Trim | 2015-? | finds and cancels subscriptions | L
+- Digit bot | 2015-2023 | saves small sums for you | L
+- Visabot | 2016-2018 | visa forms by chat | N
+- HelloVote | 2016 | voter registration by chat | N
+- Icon8 bot | 2016-? | turns photos into paintings | L
+- Kik Sephora bot | 2016-2019 | make-up tips | L
+- Kik H&M bot | 2016-2019 | outfit ideas | A
+- Kik Weather Channel bot | 2016-2019 | weather | A
+- Kik promoted chats | 2014-2019 | brands that talk back | G
+
+## Part 7. Telegram bots listed in 2017 (from the fwolf list on GitHub, and general knowledge for the dates)
+
+- ChannelBro | 2017 | manage a channel | B
+- Junction Bot | 2017 | merge channels | B
+- Combot | 2017-now | group statistics | B
+- Controller Bot | 2017-now | schedule posts | B
+- GetIDs Bot | 2017 | shows account numbers | B
+- Group Butler | 2017 | group rules | P
+- Like bot | 2017 | thumbs under posts | P
+- Manybot | 2017 | make your own bot | B
+- MarkdownBot | 2017 | formats text | B
+- Vote bot | 2017-now | polls | P
+- DriveIt | 2017 | sends files to your cloud disk | L
+- IFTTT bot | 2017 | links to other services | L
+- PosterBot | 2017 | follows social accounts | L
+- TweetItBot | 2017 | a Twitter client in chat | L
+- Rust RSS bot | 2017 | feeds in chat | L
+- Findo | 2016-2019 | one search over mail, notes and files | A
+- StoreBot | 2015-? | catalogue of bots | G
+- BotListBot | 2016-2022 | catalogue of bots | G
+- Gif bot | 2016-now | finds moving pictures | L
+- HideIt | 2017 | hides a message until tapped | L
+- Sticker bot | 2016-now | finds stickers | L
+- Text 2 Speech Bot | 2017 | reads text aloud | A
+- Big text bot | 2017 | text as a sticker | L
+- APK Downloader | 2017 | fetches Android apps | N
+- Fake Mail | 2017 | throwaway mail address | L
+- TempMail | 2017-now | throwaway mail address | L
+- Translate Bot | 2017 | translation | A
+- Yandex Translate bot | 2017 | translation | A
+- LexicoBot | 2017 | dictionary | A
+- File Converter | 2017-now | changes file types | L
+- GIF Rewind | 2017 | plays a moving picture backwards | L
+- YouTube to GIF bots | 2017 | cuts a clip into a picture | L
+- Save Video Bot | 2017 | downloads videos | L
+- YouTube Downloader | 2017 | downloads videos | L
+- Favorite Stickers | 2017 | makes a sticker set | L
+- Sticker to image | 2017 | sticker to picture | L
+- Voicy style transcribers | 2016-now | voice message to text | A
+
+## Part 8. LINE accounts and bots (from an Appllio guide in Japanese)
+
+- LINE Weather | 2013-now | weather by town, daily notice | A
+- LINE News digest | 2013-now | three digests a day | L
+- Prime Minister's Office account | 2012-now | government news | G
+- LINE interpreters (four languages) | 2011-? | translate inside a chat | A
+- Yamato Transport | 2016-now | parcel notices and new delivery time | L
+- Mizuho Bank | 2015-? | balance by sending a sticker | L
+- Amazon Japan account | 2015-? | order notices | L
+- Domino's Pizza | 2015-? | order by chat | L
+- NAVITIME | 2015-? | train routes by chat | A
+- Rinna | 2015-? | a schoolgirl to chat with | A
+- LINE Notify | 2016-2025 | any service could send you a message | N
+
+## Part 9. Google Assistant: features removed in January 2024 (TechCrunch) and Actions closed in June 2023
+
+- Play Books by voice | ?-2024 | audiobooks by voice | L
+- Music and radio alarms | ?-2024 | wake to a station | L
+- Cookbook and step-by-step recipes | ?-2024 | read a recipe aloud step by step | A
+- Stopwatch on speakers | ?-2024 | stopwatch | A
+- Call or broadcast to the family group | ?-2024 | message to relatives' speakers | P
+- Send mail or audio message by voice | ?-2024 | hands-free message | A
+- Move an appointment by voice | ?-2024 | calendar change | A
+- Driving mode launcher | ?-2024 | messages and music while driving | A
+- Family Bell | 2020-2024 | bells for the household day | T
+- Calm meditations | ?-2024 | meditation | L
+- Fitbit activities by voice | ?-2024 | start an exercise by voice | N
+- Sleep summaries on other clocks | ?-2024 | how you slept | L
+- Caller ID from speakers | ?-2024 | your number shown | N
+- Commute to work panel | ?-2024 | travel time on the display | A
+- Travel plans by voice | ?-2024 | my next flight | A
+- Contact details by voice | ?-2024 | a friend's number | A
+- Payments, bookings, posts by voice | ?-2024 | errands by voice | A
+- My Storytime | 2018-2023 | parent records stories the child can call up | K?
+- Conversational Actions as a whole | 2016-2023 | "Talk to..." games, stories, lessons | G

@@ -1,0 +1,458 @@
+# Ledger: everything Apple and Amazon closed
+
+name | years | what it did | code
+
+Codes: B business or developer, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T list or tracker, N narrow, G game or content, K keep, K? looked at again.
+Triage is from the register text and the researcher's general knowledge, with no search per row. Years marked ? are not in the register. Where the register gives a year only for the purchase, the closing year is an estimate. After "close look" stands the final code. Some rows group several near-identical company tools; each group says how many.
+
+
+## Apple 1: the "Killed by Apple" dataset
+
+- Apple III | 1980-1984 | Apple's business computer | B
+- Apple Lisa | 1983-1986 | Apple's first GUI-based business computer at $9,995 | B
+- Apple QuickTake | 1994-1997 | One of the first consumer digital cameras, made by Fujifilm and | U
+- Pippin | 1996-1997 | Apple's multimedia gaming platform co-developed with Bandai | U
+- Newton MessagePad | 1993-1998 | Apple's pioneering PDA | A
+- Power Macintosh G3 | 1997-1999 | Apple's first G3 desktop line, spanning the beige minitowers and the | L
+- AirPort Base Station (Graphite) | 1999-2001 | The original flying-saucer Wi-Fi base station Apple launched with the iBook | L
+- Power Mac G4 Cube | 2000-2001 | A fanless, silent 8-inch cube of a Mac and a genuine | U
+- iTools | 2000-2002 | Apple's first internet services bundle, offering a free @mac.com email address | L
+- Macintosh Server G4 | 2001-2002 | Apple's pre-Xserve tower server, essentially a Power Mac G4 sold with | B
+- Cinema Tools | 2002-2003 | Apple's film-editing companion for Final Cut Pro | B
+- AirPort Base Station (Dual Ethernet) | 2001-2003 | Apple's second-generation flying-saucer Wi-Fi base station, with built-in firewall, dual Ethernet | L
+- AirPort Card | 1999-2003 | Apple's original 802.11b wireless card for the iBook and other AirPort-ready | L
+- HyperCard | 1987-2004 | A revolutionary hypermedia and scripting environment that predated and inspired the | K? (close look: assistants and app builders make small programs on request, so A)
+- iPod mini | 2004-2005 | The colorful, compact iPod that made portable music fashionable | L
+- Soundtrack | 2003-2005 | Apple's loop-based royalty-free music tool for video editors, DVD authors, and | N
+- Production Suite | 2004-2005 | Apple's short-lived pre-Final Cut Studio bundle, combining Final Cut Pro HD | B
+- Apple Wireless Mouse | 2003-2006 | Apple's first Bluetooth mouse, launched alongside the first Apple Wireless Keyboard | L
+- Apple Wireless Keyboard | 2003-2015 | Apple's long-running Bluetooth desktop keyboard line, from the chunky white full-size | L
+- Xserve RAID | 2003-2008 | Apple's 3U rack-mount RAID array for Xserve and pro media workflows | B
+- Shake | 2002-2009 | Professional VFX compositing software used on major Hollywood films | B
+- Final Cut Studio | 2005-2011 | Apple's flagship pro-video suite bundling Final Cut Pro, Motion, Soundtrack Pro | B
+- Apple Cinema Display | 1999-2011 | Apple's widescreen external monitors | L
+- Apple Studio Display | 1998-2004 | Apple's CRT and flat-panel monitor line from the translucent late-90s and | L
+- Final Cut Server | 2008-2011 | A collaborative media asset management system for Final Cut Pro workflows | B
+- Front Row | 2005-2011 | A full-screen media center app for Macs | L
+- iDVD | 2001-2011 | DVD menu and disc authoring software bundled with every Mac | L
+- iWeb | 2006-2011 | Drag-and-drop personal website creator, tightly integrated with MobileMe hosting | K? (close look: Wix, Google Sites, assistants do it, so L)
+- Logic Express | 2004-2011 | The affordable entry point to professional music production on Mac | N
+- Rosetta | 2006-2011 | The translation layer that let PowerPC apps run on Intel Macs | N
+- Xserve | 2002-2011 | Apple's rack-mounted 1U server hardware and one of Apple's few genuine | B
+- iTunes Ping | 2010-2012 | Apple's music-focused social network | P
+- MobileMe | 2008-2012 | Apple's cloud sync and email service | L
+- Aperture | 2005-2015 | Apple's professional photo management and RAW editing suite, and Lightroom's closest | N
+- iPod classic | 2001-2014 | The hard-drive click-wheel iPod that defined the line for more than | L
+- Beats Music | 2014-2015 | Dr | L
+- iPhoto | 2002-2015 | The photo management app bundled with every Mac for over 13 | L
+- iAd | 2010-2016 | Apple's mobile advertising platform | B
+- iPhone Headphone Jack | 2007-2016 | The 3.5mm audio port was present on every iPhone for 9 | L
+- QuickTime for Windows | 1994-2016 | Apple's media player for Windows, kept alive for over 20 years | L
+- Thunderbolt Display | 2011-2016 | Apple's last standalone external monitor before the Pro Display XDR. Discontinued | L
+- 32-bit iOS App Support | 2007-2017 | iOS 11 dropped support for 32-bit apps, rendering thousands of older | G
+- iPod nano | 2005-2017 | The ultra-thin, colorful iPod that evolved through seven generations and countless | L
+- iPod shuffle | 2005-2017 | The tiny clip-on music player with no screen, just shuffle | L
+- AirPort Express | 2004-2018 | Apple's compact Wi-Fi router that doubled as a wired AirPlay audio | L
+- AirPort Extreme | 2003-2018 | Apple's flagship home Wi-Fi router, later redesigned into a striking vertical | L
+- Time Capsule | 2008-2018 | A Wi-Fi router with a built-in hard drive for automatic, wireless | K? (close look: hardware; network drives do it, so L)
+- iTunes | 2001-2019 | The app that defined the digital music era, powered the iPod | L
+- MacBook (12-inch) | 2015-2019 | Apple's thinnest, lightest laptop, with a single USB-C port, fanless design | L
+- 32-bit macOS App Support | 2001-2019 | macOS Catalina dropped 32-bit app support entirely, breaking thousands of games | G
+- Texture | 2012-2019 | A magazine subscription service born as Next Issue and later rebranded | L
+- Apple Remote | 2005-2021 | Apple's minimalist infrared remote for Macs, iPod docks, and early Apple | L
+- iTunes U | 2007-2021 | Platform for universities, schools, and educators to share lectures and course | G
+- iPod touch | 2007-2022 | The last surviving iPod, an iPhone without the cellular contract | L
+- macOS Server | 1999-2022 | Apple's server OS, once a serious enterprise product with directory services | B
+- HomePod (1st gen) | 2018-2021 | Apple's premium smart speaker with genuinely excellent audio quality | L
+- iPhone SE (3rd gen) | 2022-2025 | Apple's last iPhone with a Home button, Touch ID, an LCD | L
+- Macintosh TV | 1993-1994 | A Mac LC 520 in a black case with a built-in | U
+- eMate 300 | 1997-1998 | A Newton-powered clamshell laptop built for students, with an integrated keyboard | N
+- AppleWorks | 1991-2007 | Apple's bundled office suite, born as ClarisWorks in 1991 | L
+- .Mac | 2002-2008 | The paid successor to iTools | L
+- iSync | 2002-2011 | A Mac utility for syncing contacts, calendars, and bookmarks across Macs | L
+- eMac | 2002-2006 | An education-focused all-in-one Mac built around a 17-inch CRT. Initially sold | L
+- iSight | 2003-2006 | Apple's sleek external FireWire webcam | L
+- 30-pin Dock Connector | 2003-2012 | The wide 30-pin connector used on every iPod and iPhone for | L
+- Apple Display Connector | 2000-2004 | Apple's one-cable display connector that combined power, USB, and video for | N
+- WebObjects | 1996-2016 | A powerful web application server born at NeXT that Apple used | B
+- Game Center app | 2010-2016 | Apple's standalone iOS app for achievements, leaderboards, and multiplayer matchmaking | P
+- Apple TV (3rd gen) | 2012-2016 | The streaming set-top box that never got an App Store | L
+- iTunes Radio | 2013-2016 | Apple's free ad-supported streaming radio service | L
+- Newsstand | 2011-2015 | A dedicated iOS app folder for digital magazine and newspaper subscriptions | U
+- 3D Touch | 2015-2019 | Pressure-sensitive display tech enabling Peek, Pop, and shortcut menus based on | K? (close look: hardware; long press replaced it, so L)
+- Mac Pro (Trash Can) | 2013-2019 | The radical cylindrical Mac Pro | B
+- Apple TV Remote app | 2016-2020 | Apple's official iPhone and iPad app for controlling Apple TV. Pulled | L
+- Dashboard | 2005-2019 | macOS's dedicated layer of mini-apps called widgets, accessed with a keystroke | K? (close look: desktop widgets returned in macOS, so L)
+- Network Utility | 2001-2020 | A Mac app for network diagnostics | B
+- Touch Bar | 2016-2023 | The OLED strip that replaced the function key row on MacBook | U
+- Lightning Connector | 2012-2023 | Apple's slim, reversible 8-pin connector, used on iPhone for more than | L
+- AirPower | 2017-2019 | Apple's wireless charging mat, announced in 2017 to charge iPhone, AirPods | U
+- iMac G3 | 1998-2003 | The translucent Bondi Blue all-in-one that helped pull Apple back from | L
+- iMac G4 | 2002-2004 | The sunflower iMac, with a flat-panel display floating on a chrome | L
+- iMac G5 | 2004-2006 | The flat-panel all-in-one that hid the whole computer behind the screen | L
+- iBook | 1999-2006 | Apple's consumer laptop line, born as the colorful G3 clamshell in | L
+- Power Mac G4 | 1999-2003 | Apple's pro tower line through the early Mac OS X years | L
+- Power Mac G5 | 2003-2006 | Apple's aluminum tower with a perforated cheese-grater face, promoted as the | L
+- PowerBook | 1991-2006 | Apple's professional laptop line for 15 years, evolving from the chunky | L
+- Hockey Puck Mouse | 1998-2000 | The round USB mouse that shipped with the original iMac G3 | U
+- Apple Pro Mouse | 2000-2005 | Apple's first optical mouse, shipped in translucent clear plastic after the | L
+- Apple Pro Keyboard | 2000-2007 | Apple's full-size clear-plastic desktop keyboard with built-in USB ports, bundled across | L
+- Mighty Mouse | 2005-2009 | Apple's first widely sold multi-button mouse, with a tiny clickable scroll | L
+- Wireless Mighty Mouse | 2006-2009 | The cordless version of Apple's tiny-scroll-ball mouse | L
+- iPod Hi-Fi | 2006-2007 | Apple's $349 boombox speaker dock for the iPod, personally championed by | U
+- Smart Battery Case | 2015-2020 | Apple's official iPhone case with a built-in battery, instantly recognizable for | L
+- iPhone 5c | 2013-2015 | The plastic, candy-colored iPhone marketed as the affordable option, sold alongside | L
+- iPhone X | 2017-2018 | Apple's tenth-anniversary iPhone, the first with Face ID and an edge-to-edge | L
+- iPhone 13 mini | 2021-2023 | The last genuinely small modern iPhone | L
+- Apple Watch (Series 0) | 2015-2016 | The original Apple Watch, launched in 2015 amid breathless hype as | L
+- Sherlock | 1998-2005 | The system search tool in Mac OS that hunted across local | A
+- iChat | 2002-2012 | Apple's instant messaging client, supporting AIM, Jabber, and Bonjour | L
+- Safari for Windows | 2007-2012 | Apple's attempt to bring Safari to Windows, announced by Steve Jobs | U
+- Mac OS 9 | 1999-2002 | The final version of the classic Mac OS, foundation of Apple | L
+- OpenDoc | 1992-1997 | Apple's ambitious component-based document framework | B
+- AppleTalk | 1985-2009 | The networking protocol that let any Mac on a LocalTalk cable | N
+- iTunes Festival | 2007-2017 | Apple's annual month-long free concert series at London's Roundhouse, featuring artists | G
+- Photo Stream | 2011-2023 | Apple's free photo sync service that automatically pushed the last 1,000 | L
+- FireWire | 1999-2016 | Apple's high-speed serial bus for digital video and audio professionals | N
+- MagSafe (laptop) | 2006-2016 | The magnetic power connector that detached harmlessly when someone tripped over | L
+- eWorld | 1994-1996 | Apple's cheerful AOL rival | P
+- Cyberdog | 1996-1997 | Apple's OpenDoc-based internet suite with a web browser, email, news, FTP | U
+- A/UX | 1988-1995 | Apple's first official Unix operating system, blending UNIX System V with | B
+- Classic Environment | 2001-2007 | The compatibility layer that let Mac OS 9 apps run inside | N
+- iWork.com | 2009-2012 | Apple's web-based document sharing and commenting service for Pages, Numbers, and | P
+- Cards | 2011-2013 | An iOS app for designing physical letterpress greeting cards that Apple | K? (close look: paper cards by app live on (Postable, TouchNote), so L)
+- iBooks Author | 2012-2020 | Apple's Mac app for creating interactive ebooks and textbooks | N
+- Clips | 2017-2025 | Apple's playful short-form video editor for iPhone and iPad, with captions | K? (close look: CapCut and others, so L)
+- Apple Music Voice Plan | 2021-2023 | A cheaper Siri-only Apple Music subscription that removed the normal app | U
+- iMovie Theater | 2013-2023 | iMovie's iCloud-backed showcase for shared clips, movies, and trailers across Mac | U
+- Apple Pay Later | 2023-2024 | Apple's own buy-now-pay-later service, letting users split purchases into four payments | L
+- Back to My Mac | 2007-2019 | A remote access feature that used iCloud to find and connect | L
+- Apple SIM | 2014-2022 | A carrier-switching SIM system for cellular iPads | N
+- Dark Sky | 2012-2023 | The beloved hyperlocal weather app famous for minute-by-minute rain alerts | K? (close look: rain alerts are in Apple Weather and many apps, so L)
+- Lala.com | 2006-2010 | A cloud music service where users could stream their libraries and | L
+- HopStop | 2005-2015 | A transit directions app covering hundreds of cities before Apple Maps | L
+- Chomp | 2009-2012 | An app search and discovery engine that helped users find apps | L
+- Find My Friends | 2011-2019 | Apple's standalone location-sharing app for keeping track of friends and family | P
+- Final Cut Express | 2003-2011 | Apple's semi-pro video editor for people who wanted more than iMovie | N
+- Soundtrack Pro | 2005-2011 | Apple's professional audio editing and sound design app for video editors | B
+- DVD Studio Pro | 2001-2011 | High-end DVD authoring software for creating professional menus, masters, and replicated | B
+- Color | 2007-2011 | A professional color-grading app born from Apple's acquisition of Silicon Color | B
+- iMac Pro | 2017-2021 | The Space Gray all-in-one workstation Apple built as a stopgap for | B
+- 27-inch iMac | 2009-2022 | The big-screen iMac that defined desktop Macs for over a decade | L
+- Mac Pro | 2006-2026 | Apple's tower workstation line for professionals who needed maximum expansion and | B
+- MacBook Air (11-inch) | 2010-2016 | The tiny wedge-shaped MacBook Air that felt like a netbook from | L
+- MacBook Pro (17-inch) | 2006-2012 | Apple's biggest professional notebook | L
+- Apple Watch Edition (gold) | 2015-2016 | The original luxury Apple Watch made from 18-karat gold and sold | U
+- MagSafe Battery Pack | 2021-2023 | Apple's magnetic battery pack for iPhone 12 and later, elegant but | L
+- MagSafe Duo Charger | 2020-2023 | Apple's folding travel charger for iPhone and Apple Watch | L
+- Apple USB SuperDrive | 2008-2024 | The external CD and DVD drive that survived long after Apple | L
+- Apple Network Server | 1996-1997 | A short-lived PowerPC server line that did not even run Mac | B
+- Apple II line | 1977-1993 | The 8-bit computer family that made Apple a real company and | L
+- LaserWriter line | 1985-1997 | Apple's PostScript laser printer family, a key piece of the desktop | B
+- Launchpad | 2010-2025 | MacOS’s app launcher, showing installed apps in an iPad-like grid so | L
+
+## Apple 2: extra software from The Apple Wiki and Wikipedia app lists
+
+- Music Memos | 2016-2021 | records a tune idea, adds drums and bass | K? (close look: songwriters only, so N)
+- MobileMe iDisk | 2008-2012 | online disk for files | L
+- MobileMe Gallery | 2007-2012 | web albums of your photos | L
+- LiveType | 2003-2009 | animated titles for video | B
+- iAd Gallery | 2012-? | showed adverts to advertisers | B
+- iAd Tester | ?-? | tested adverts | B
+- iAd Producer | 2010-2016 | made interactive adverts | B
+- 12 Days of Gifts | ?-? | free download each day after Christmas | G
+- 12 Days of Christmas | ?-? | earlier name of the same give-away | G
+- iPhone 4 Case Program | 2010 | ordered a free case | U
+- iTunes Movie Trailers | ?-? | watched film trailers | G
+- iPod Music (iOS app) | 2007-2011 | played music on the phone | L
+- iCloud Drive app | 2015-2017 | browsed cloud files | L
+- Shazam (RED) | ?-? | charity edition of song finder | L
+- Siri Assistant (original app) | 2010-2011 | booked tables and taxis by voice | A
+- Find My iPhone (app) | 2010-2019 | located a lost phone | L
+- Videos (app) | 2012-2016 | played bought films | L
+- WWDC (app) | ?-? | developer conference videos | B
+- YouTube (Apple's app) | 2007-2012 | played YouTube videos | L
+- Google Maps (Apple's app) | 2007-2012 | maps in the phone | L
+- GameStore | ?-? | unclear from the register | U
+- Cover Flow | 2006-2018 | flipped through album covers and files | U
+- Heart Study app | 2017-? | research on irregular pulse | N
+- Keynote Remote | ?-? | phone as slide clicker | L
+- Health Support | ?-? | unclear, health service | N
+- HealthHabit | ?-? | staff health challenge | N
+- Apple Health Link | ?-? | unclear, health service | N
+- Apple Store for iPad | ?-? | shop app | L
+- COVID Guide | 2020-? | symptom check and advice | L
+- Media Feed Validator | ?-? | checked publishers' feeds | B
+- MIPACT | ?-? | university health study | N
+- QuickTime VR | 1995-? | turn around in a photographed place | L
+- QuickTime Pro | ?-2016 | simple film cutting and export | L
+- QuickTime Streaming Server | 1999-2011 | sent video to viewers | B
+- iTunes LP | 2009-2018 | albums with pictures and notes | G
+- Qmaster | ?-2011 | shared rendering work | B
+- Qadministrator | ?-2011 | managed the rendering | B
+- Bento | 2008-2013 | home database for collections, contacts, projects | T
+- Pixelmator Classic | 2007-? | photo editor | L
+- MacDraw | 1984-? | drew plans and diagrams | L
+- MacPaint | 1984-? | painted pictures | L
+- MacWrite | 1984-? | word processor | L
+- MacProject | 1984-? | project plans | T
+- MacTerminal | 1984-? | terminal to big computers | B
+- Apple Media Tool | 1990s | made multimedia titles | B
+- Xgrid | 2004-2012 | joined Macs for sums | B
+- Dashcode | 2007-? | built widgets | B
+- ResEdit | 1985-? | changed the inside of programs | B
+- Quartz Composer | 2005-? | drew moving graphics by wiring boxes | B
+- Interface Builder (separate) | 1988-2011 | laid out app windows | B
+- FoundationDB product | 2015 | database, sales stopped after purchase | B
+- Grab | 1989-2018 | took pictures of the screen | L
+- ODBC Administrator | 2002-2009 | database links | B
+- Printer Setup Utility | 2001-2007 | set up printers | L
+- Post-install welcome video | 2001-2011 | greeted a new Mac owner | U
+
+## Apple 3: features removed from iOS and macOS (Wikipedia release articles)
+
+- Slide to unlock | 2007-2016 | opened the phone with a swipe | L
+- Notifications grouped by app, own order | 2011-2016 | sorted alerts by hand | L
+- PPTP VPN | ?-2016 | old secure link | B
+- Twitter, Facebook, Flickr, Vimeo built in | 2011-2018 | shared without the app | L
+- True off switch for Wi-Fi in Control Centre | 2013-2017 | turned radio fully off | L
+- Picture Frame on iPad lock screen | 2010-2013 | iPad as photo frame | L
+- Live wallpapers | 2015-2022 | picture moved when pressed | L
+- Calculator widget in Notification Centre | ?-2020 | quick sums | L
+- Font smoothing switch | ?-2020 | text looks | N
+- Hide the menu bar clock | ?-2020 | no clock on screen | N
+- Photo Booth own backgrounds | 2007-2019 | joke backdrops | L
+- GNU Emacs | ?-2019 | text editor for programmers | B
+- Old Safari extensions | 2010-2019 | add-ons for the browser | L
+- HFS disk writing and reading | ?-2019 | old disks | N
+- Battery time remaining (Mac) | ?-2016 | minutes left on the battery | L
+- Sub-pixel text | ?-2018 | sharper text on old screens | N
+- Mail plug-ins | ?-2023 | add-ons for Mail | L
+- PostScript in Preview | ?-2022 | opened print files | B
+- Network Locations window | ?-2022 | switched network settings | N
+- Scheduled start-up window | ?-2022 | Mac wakes at a set hour | N
+- Compact Safari tabs | 2021-2025 | small tab bar | L
+- Save As | 1984-2011 | saved a copy under a new name | L
+- Java and Flash bundled | ?-2011 | old web add-ons | L
+- Remote Install Mac OS X | 2008-2011 | installed over the network | N
+- Language per app in Finder | ?-2009 | one app in another language | L
+- Creator codes | 1984-2009 | file remembers its program | N
+- USB sync of calendar and contacts | ?-2013 | private sync with no cloud | L
+- RSS in Mail and Safari | 2005-2012 | news feeds in the mail | L
+- Web Sharing switch | ?-2012 | served a site from your Mac | N
+- Update history list | ?-2012 | what was installed | L
+- Resolution menu | ?-2012 | changed screen size fast | N
+- The leather and paper look | ?-2013 | apps looked like real things | U
+- Finder labels | 2003-2013 | coloured file names, became tags | L
+- Game Center on Mac | 2012-2016 | game scores | P
+- Night-time person-to-person pay in first iOS 11 | 2017 | came back later | L
+- Home button and Touch ID on flagship | 2013-2017 | fingerprint unlock | L
+- Mute switch | 2007-2024 | silence by feel | L
+- The Mac start-up of legacy AirDrop | 2011-2019 | file passing with old Macs | L
+
+## Apple 4: companies Apple bought whose product closed or vanished (Wikipedia list, consumer products and the rest)
+
+- Swell (Concept.io) | 2013-2014 | endless talk radio that learns your taste | K (dug: candidate 1)
+- Scout FM | ?-2020 | podcasts as themed radio stations | K (dug: candidate 1)
+- Cue (was Greplin) | 2010-2013 | searched your mail, files and calendar, made a day sheet | K? (close look: Siri AI and other assistants now search personal data, so A)
+- BookLamp | ?-2014 | matched books by style and pace | K? (close look: StoryGraph and assistants, so L)
+- Pop Up Archive | 2012-2017 | searched spoken words in recordings | L
+- Laserlike | 2015-2018 | followed any interest across the web | L
+- Gliimpse | 2013-2016 | gathered your medical records | L
+- Beddit | 2012-2018 | sleep sensor under the sheet | L
+- Tueo Health | ?-2018 | night asthma watch for children | N
+- Workflow | 2014-2017 | chained phone actions, became Shortcuts | L
+- SnappyCam | ?-2014 | very fast burst photos | L
+- Matcha | ?-2013 | what to watch and where | L
+- Embark | ?-2013 | city transit maps | L
+- Catch | ?-2013 | notes on every device | T
+- Spotsetter | ?-2014 | friends' tips on a map | P
+- Topsy | 2007-2015 | searched every tweet | B
+- Dryft | ?-2014 | keyboard that follows your fingers | L
+- Prss | ?-2014 | made iPad magazines | B
+- OttoCat | ?-2013 | sorted app store by topic | L
+- Semetric (Musicmetric) | ?-2015 | music statistics | B
+- Regaind | ?-2017 | judged and picked photos | L
+- Spektral | ?-2017 | cut people out of video | L
+- Init.ai | ?-2017 | chat assistant for firms | B
+- PullString | 2011-2019 | talking toys and voice apps | B
+- Voysis | ?-2020 | voice for shops | B
+- VocalIQ | ?-2015 | speech dialogue engine | B
+- Novauris | ?-2013 | speech recognition engine | B
+- Perceptio | ?-2015 | picture recognition on the phone | L
+- Emotient | ?-2016 | read emotions from faces | B
+- Faceshift | ?-2015 | face capture for films | B
+- Metaio | ?-2015 | augmented reality tools | B
+- Flyby Media | ?-2016 | augmented reality messages | B
+- Polar Rose | ?-2010 | named faces in photos | L
+- IMSense | ?-2010 | better light in photos | L
+- C3 Technologies; Placebase; Poly9; Locationary; BroadMap; Mapsense | ?-2015 | six map makers | B
+- WiFiSlam; Indoor.io | ?-2016 | position inside buildings | B
+- Coherent Navigation | ?-2015 | precise positioning | B
+- Turi; Tuplejump; Lattice Data; Curious AI; DarwinAI; Datakalab; Kuzu; Q.ai | ?-2026 | eight data and model firms | B
+- Silk Labs | ?-2018 | home camera that understood | L
+- Xnor.ai | ?-2020 | picture recognition with no cloud | B
+- AI Music | ?-2022 | music that adapts to you | G
+- Primephonic | 2017-2021 | classical music service, became Apple Music Classical | L
+- NextVR; Spaces; Vrvana | ?-2020 | three virtual reality firms | G
+- Camerai | ?-2020 | camera effects tools | B
+- Spectral Edge | ?-2019 | low-light photos | L
+- IKinema | ?-2019 | body movement for games | B
+- Drive.ai | ?-2019 | self-driving vans | L
+- Buddybuild; Burstly; Stamplay; Particle; Fleetsmith; Acunu; LegbaCore | ?-2020 | seven developer or company tools | B
+- LearnSprout | ?-2016 | school statistics | B
+- Camel Audio; Redmatica; Emagic for Windows | ?-2015 | three music production tools | B
+- Mobeewave | ?-2020 | phone as card reader | B
+- Credit Kudos | ?-2022 | credit checks from bank data | B
+- PowerSchool | sold 2006 | school records | B
+- Quattro Wireless | ?-2010 | phone adverts | B
+- AuthenTec retail products | ?-2013 | fingerprint readers | B
+- SensoMotoric; Akonia; Mira; InVisage; LinX; PrimeSense | ?-2023 | six sensor or display makers | B
+- FingerWorks | 1998-2005 | gesture keyboards loved by people with sore hands | N
+- Bluefish Labs; SoundJam; Astarte; Spruce; Nothing Real; Silicon Grail; Prismo; Silicon Color; Proximity | ?-2006 | nine firms folded into Apple media software | B
+- Silicon Valley Data Science; Gipsy Moth; SchemaSoft; Propel; NetSelector; bluebuzz | ?-2017 | six service firms | B
+- General Magic (part-owned) | 1990-2002 | pocket assistant and voice secretary | A
+- Kaleida; Taligent (joint) | 1992-1998 | two system projects | B
+- Photomator, Color.io, MotionVFX, Animato, Annie, Samplab, Sonera, PlasmaSolve | bought 2024-2026 | fate not settled in the register | L
+
+## Amazon 1: closed devices
+
+- Halo Band | 2020-2023 | health band without a screen | L
+- Halo View | 2021-2023 | health band with a screen | L
+- Halo Rise | 2022-2023 | bedside sleep sensor and lamp | L
+- Halo: Movement Health | 2021-2023 | phone camera scored how you move, gave exercises | K (dug: Apple's Health app does it since iOS 27 in September 2026, so L)
+- Halo: Body | 2020-2023 | body fat and 3D figure from photos | U
+- Halo: Tone | 2020-2023 | said how your voice sounded | U (already covered elsewhere in this project)
+- Halo: Made for You shirts | 2020-2023? | T-shirt cut to your scan | N (sizing covered elsewhere in this project)
+- Echo Look and Style Check | 2017-2020 | camera judged your outfit | A
+- Echo Connect | 2017-2024 | landline calls by voice | N
+- Echo Buttons | 2017-2020 | game buzzers | G
+- Echo Loop | 2019-2020 | ring with a voice helper | U
+- Echo Flex | 2019-? | plug-in speaker | L
+- Echo Plus | 2017-2020 | speaker with home hub | L
+- Echo Tap | 2016-2018 | carry-round speaker | L
+- Dash Button | 2015-2019 | pressed to reorder one item | L
+- Dash Wand | 2014-2020 | scanned kitchen items to a list | T
+- Cloud Cam | 2017-2022 | home camera | L
+- Glow | 2021-2022 | projector for play with far-off grandparents | P
+- Fire Phone | 2014-2015 | phone with depth effect | U
+- Firefly (on Fire Phone) | 2014-2015 | named what the camera saw | L
+- Mayday button | 2013-2018 | live helper saw and drew on your screen | K? (close look: Gemini, Copilot and ChatGPT see the screen free of charge, so A)
+- Fire TV Recast | 2018-2022 | recorded aerial television | L
+- Fire TV Cube (first) | 2018-2019 | television box with voice | L
+- Kindle Fire HDX | 2013-2015 | tablet | L
+- Kindle DX and keyboard Kindles | 2009-2014 | e-readers with keys or big page | N
+- Echo Wall Clock; Echo Input; Echo Studio (first) | 2018-? | three accessories or models | L
+- Halo accessory bands; Amazon Glow Bits | 2020-2023 | extras | U
+
+## Amazon 2: closed apps, services and shop experiments
+
+- Amazon Drive | 2011-2023 | online disk | L
+- Music Storage and Cloud Player uploads | 2011-2019 | your own songs online | L
+- Amazon Local | 2011-2015 | daily deals near you | P
+- Amazon Destinations | 2015 | booked short trips | L
+- Amazon Wallet | 2014-2015 | kept gift and loyalty cards | L
+- Local Register | 2014-2016 | card reader for small shops | B
+- WebPay | ?-2014 | sent money | L
+- PayPhrase | 2009-2012 | paid by saying a phrase | U
+- Askville | 2006-2013 | questions answered by strangers | P
+- Amapedia | 2007-2010 | shared product encyclopedia | P
+- Spark | 2017-2019 | shopping as a picture feed | P
+- Inspire | 2022-2025 | shopping as short videos | U
+- Freevee | 2019-2025 | free films with adverts | L
+- Kindle Newsstand | 2007-2023 | newspapers on Kindle | L
+- Kindle MatchBook | 2013-2019 | cheap e-book of a paper book you own | K? (close look: ended by publishers' rights, nothing different)
+- Kindle Scout | 2014-2018 | readers chose what is published | P
+- Kindle Vella | 2021-2025 | stories in episodes | P
+- Kindle text to speech (first run) | 2009-2012 | read any book aloud | L
+- Kindle Download and Transfer by USB | ?-2025 | kept your own copy of a bought book | K? (close look: rights, not technology, so nothing different)
+- Amazon Rapids | 2016-? | children's stories as chat messages | G
+- Storywriter and Storybuilder | 2015-2019 | wrote and pinned up screenplays | N
+- Amazon Smile | 2013-2023 | gave part of each purchase to charity | L
+- Prime Pantry | 2014-2021 | box of groceries | L
+- Prime Now | 2014-2021 | delivery in two hours | L
+- Instant Pickup | 2017-2018 | collected in minutes | U
+- Restaurants | 2015-2019 | meal delivery | L
+- Treasure Truck | 2016-? | surprise deal from a lorry | U
+- Prime Wardrobe, Try Before You Buy | 2017-2025 | tried clothes at home before paying | K? (close look: posting and returns cost, not software)
+- Amazon Books, 4-star, Pop-up, Style shops | 2015-2023 | four kinds of shop | L
+- Amazon Go; Just Walk Out in Fresh | 2018-2026 | shop without a till | L
+- Amazon Fresh shops | 2020-2026 | grocery shops | L
+- Amazon Care | 2019-2022 | doctor by video for staff | L
+- Amazon Clinic | 2022-2024 | folded into One Medical | L
+- Amazon Academy (India) | 2021-2024 | exam lessons | G
+- Amazon Distribution (India) | ?-2022 | stock for small shops | B
+- Junglee (India) | 2012-2017 | compared shop prices | L
+- Endless; MyHabit; Fabric.com | 2007-2022 | three clothes or cloth shops | L
+- Vine.com; Soap.com; Diapers.com; Wag; YoYo; Casa; BeautyBar | 2010-2017 | seven online shops | L
+- Amazon Elements nappies | 2014-2015 | own-brand nappies | U
+- Auctions and zShops | 1999-2006 | auctions | P
+- Honor System | 2001-2008 | tips for web sites | P
+- Product Ads | ?-2015 | adverts to other shops | B
+- Webstore | 2010-2016 | ready-made shop site | B
+- Early Reviewer Program | ?-2021 | paid first reviews | B
+- Prime Video Direct (factual) | 2016-2021 | sent in your own film | B
+- Video Unbox | 2006-2011 | downloaded films | L
+- A9 portal, toolbar, diary | 2004-2008 | search that kept your history and notes | L
+- Block View street photos | 2005-2006 | pictures of shopfronts | L
+- Alexa Internet rank | 1996-2022 | how popular a site is | B
+- GameOn; GameSparks; Lumberyard; Sumerian; Reflexive | ?-2022 | five game or 3D tools | B
+- Digital Game Store | ?-? | downloads of games | L
+- Twitch Prime | 2016-2020 | renamed Prime Gaming | L
+- Scout robot | 2019-2022 | pavement delivery robot | B
+- Amazon Explore | 2020-2022 | live tour with a guide by video | P
+- Test Drive for apps | 2011-2015 | tried an app before installing | L
+- Underground | 2015-2019 | paid apps made free | G
+- Wickr Me | 2012-2023 | messages that vanish | P
+- Mobipocket; Lexcycle Stanza | 2000-2016 | two loved e-book readers | L
+- Shelfari | 2006-2016 | your bookshelf online | P
+- 43 Things | 2005-2015 | shared list of life goals | T
+- PlanetAll | 1996-2000 | address book your friends kept up to date | P
+- SnapTell | ?-2010 | photo of a cover found the item | L
+- Partpic and Part Finder | 2013-? | named a loose screw or bolt by camera | K? (close look: occasional need, apps exist with few users, so N; covered elsewhere in this project)
+- Shoefitr | 2010-2015 | said how a shoe fits against yours | K? (close look: sizing already covered elsewhere in this project)
+- Body Labs | 2013-2017 | 3D body from a photo | B
+- UpNext | ?-2012 | 3D city maps | L
+- Evi | 2012-2016? | answered spoken questions | A
+- Yap | 2006-2011 | voicemail to text | L
+- TenMarks | 2009-2019 | school maths practice | B
+- TeachStreet | 2008-2012 | found classes nearby | P
+- Tapzo | ?-2018 | many Indian services in one app | L
+- Do.com | ?-2017 | meeting notes and tasks | T
+- Graphiq | 2009-2017 | compared anything in charts | A
+- Withoutabox | 2000-2019 | entered films in festivals | B
+- CDNow; LoveFilm; Amie Street; BuyVIP; Book Depository; Souq.com; ComiXology app | 1994-2023 | seven shops for discs, music, books, comics | L
+- DPReview (closing announced, later saved) | 1998-2023 | camera tests | G
+- Quidsi; Egghead; Back to Basics Toys; Tool Crib; OurHouse; LiveBid; Leep; e-Niche; Accept; Convergence; MindCorps | 1998-2017 | eleven early purchases folded in | B
+- Liquavista; Touchco | 2010-2018 | two screen makers | B
+- Double Helix; GoodGame; Curse parts; Bebo; Spirit.ai | 2014-2022 | five game or chat firms | G
+- CreateSpace | 2005-2018 | printed your own book, now KDP | L
+- EC2-Classic, WorkDocs, Cloud9, Chime and about ten more AWS services | ?-2025 | services for companies | B
+
+## Amazon 3: withdrawn Alexa features
+
+- Email on Alexa | 2017-2021 | read and answered mail aloud | A
+- Do Not Send Voice Recordings | ?-2025 | speech handled in the home only | K? (close look: Apple's and others' on-device speech, so L)
+- Celebrity voices | 2019-2023 | a star's voice answers | G
+- Alexa Together and Care Hub | 2020-2024 | family watched over an older person | P
+- Alexa Guard free sounds | 2019-? | heard glass or a smoke alarm | L
+- Baby Activity skills | 2019-2020 | logged feeds and nappies | T
+- Education skills | 2019-2021 | homework news from school | B
+- Gadgets toolkit | 2018-2021 | toys that move with Alexa | B
+- Knowledge skills | ?-2022 | company facts by voice | B
+- Skill Flow Builder | 2019-? | wrote spoken stories | B
+- List skills and list access | 2017-2024 | other apps could read your list | T
+- Amazon Pay in skills | ?-? | paid by voice | B
+- Automotive skills | ?-2026 | car controls by voice | L
+- Business skills; ASP residential; PBX; skill templates | ?-2024 | four features for firms | B
+- Developer rewards; A/B testing; intent history; test sets; speech test tool; dialog tool; quality coach | ?-2026 | seven developer tools | B
+- Display, Networking, MediaMetadata, EventDetection, CustomIntent interfaces; Smart Home v2 | ?-2025 | six programming interfaces | B
+- Alexa Routines Kit | ?-2026 | ready-made routines from app makers | B
+- App/Website skill; private skill distribution | ?-? | two maker tools | B
+- Voice skill for Plex | ?-2026 | played your own films by voice | L
+
+## Counts
+
+Rows: 424. Products named in them: about 515.
+First code: L 185, B 101, N 33, U 29, P 22, K? 18, G 17, A 8, T 8, K 3.
+After the closer look: L 195, B 101, N 35, U 29, P 22, G 17, A 11, T 8, K? 4, K 2 (K? here means the closer look ended without a letter: rights, postage, or covered elsewhere).

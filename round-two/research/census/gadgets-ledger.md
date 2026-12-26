@@ -1,0 +1,545 @@
+# Ledger: dead gadgets whose value was their software
+
+One line per row: name | years | what it did | code. B business, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T list or tracker, N narrow, G game, content or pure toy, K keep, K? looked at again.
+Rows were judged from the register's own words and, for the Wikipedia rows, from the article name and the researcher's general knowledge; no search was made per row. A few devices stand in both part 1 and part 2 because both registers list them (Echo Look, Juicero, Google Glass, Microsoft Band, Harmony, Gear VR and some others). Families of near-identical players or toys are one line with the number of names in brackets. Years marked ~ are from memory and unchecked.
+
+Rows: 526. Counts: L 313, U 57, N 51, G 36, K? 23, B 17, A 12, T 8, P 7, K 2.
+
+
+## 1. PIRG Electronic Waste Graveyard, 2026 (all 127 cards): 127 rows
+
+- Kindle Fire HD 7 | Sep 2012-May 2026 | tablet or reading device, store access ended | L
+- Kindle Fire HD 8.9 | Nov 2012-May 2026 | tablet or reading device, store access ended | L
+- Kindle Fire 2 (2nd generation) | Sep 2012-May 2026 | tablet or reading device, store access ended | L
+- Kindle Paperwhite (1st generation) | Oct 2012-May 2026 | tablet or reading device, store access ended | L
+- Kindle 5 (5th generation) | Sep 2012-May 2026 | tablet or reading device, store access ended | L
+- Kindle Fire (1st generation) | Nov 2011-May 2026 | tablet or reading device, store access ended | L
+- Kindle Touch | Nov 2011-May 2026 | tablet or reading device, store access ended | L
+- Kindle 4 | Sep 2011-May 2026 | tablet or reading device, store access ended | L
+- Kindle Keyboard (Kindle 3) | Aug 2010-May 2026 | tablet or reading device, store access ended | L
+- Kindle DX Graphite | Jul 2010-May 2026 | tablet or reading device, store access ended | L
+- Kindle DX | Jun 2009-May 2026 | tablet or reading device, store access ended | L
+- Kindle 2 | Feb 2009-May 2026 | tablet or reading device, store access ended | L
+- Kindle (1st generation) | Nov 2007-May 2026 | tablet or reading device, store access ended | L
+- Meta Quest 1 (Oculus Quest) | May 2019-Aug 2024 | headset or phone holder for virtual reality | L
+- Neato Botvac / D-series robot vacuums | Oct 2016-Oct 2025 | connected home device, cloud switched off | L
+- Logitech POP Smart Button + Bridge | Aug 2016-Oct 2025 | wall button that runs a home routine | L
+- Belkin Wemo (multiple models, 2015–2023) | Aug 2015-Jan 2026 | connected home device, cloud switched off | L
+- Nest Learning Thermostat (2nd gen) | Oct 2012-Oct 2025 | connected home device, cloud switched off | L
+- Nest Learning Thermostat (1st gen) | Oct 2011-Oct 2025 | connected home device, cloud switched off | L
+- Galaxy Note 20 Ultra | Aug 2020-Mar 2026 | phone, updates ended | L
+- Galaxy Note 20 | Aug 2020-Mar 2026 | phone, updates ended | L
+- Galaxy S20 FE | Oct 2020-Mar 2026 | phone, updates ended | L
+- Multiple devices | to Oct 2025 | laptop, updates ended | L
+- Halo Rise | Sep 2022-Aug 2023 | bedside light that watches sleep, wakes gently | L
+- Halo View | Dec 2021-Aug 2023 | wristband with screen, same Halo service | L
+- Car Thing | Oct 2021-Dec 2024 | small Spotify screen for the car | L
+- Pixel 5 | Oct 2020-Oct 2023 | phone, updates ended | L
+- Galaxy Z Fold 2 | Sep 2020-Oct 2024 | phone, updates ended | L
+- Pixel 4a | Aug 2020-Nov 2023 | phone, updates ended | L
+- Guide | Aug 2020-Feb 2024 | toothbrush dock with voice assistant | U
+- Halo Band | Aug 2020-Aug 2023 | wristband: tone of voice, body fat, movement check | U
+- Motorola Edge (2020) | Apr 2020-Feb 2024 | phone, updates ended | L
+- Charge 4 | Apr 2020-Mar 2024 | step and sleep wristband | L
+- Moxie Robot | Apr 2020-Dec 2024 | robot that talks with children to practise feelings | N
+- Motorola Razr (2019) | Nov 2019-Feb 2024 | phone, updates ended | L
+- Pixel 4 | Oct 2019-Feb 2023 | phone, updates ended | L
+- Galaxy Fold | Sep 2019-Nov 2023 | phone, updates ended | L
+- Versa 2 SE (Special Edition) | Sep 2019-Dec 2022 | step and sleep wristband | L
+- Galaxy Note 10 (and 10+) | Aug 2019-Sep 2023 | phone, updates ended | L
+- Pixel 3a | May 2019-Sep 2022 | phone, updates ended | L
+- Ace 2 | May 2019-Mar 2023 | step and sleep wristband | L
+- Harmony Express | Apr 2019-Sep 2020 | voice remote for the whole television stack | L
+- Inspire HR | Mar 2019-Dec 2022 | step and sleep wristband | L
+- Inspire | Mar 2019-Dec 2022 | step and sleep wristband | L
+- Versa Lite | Mar 2019-Dec 2022 | step and sleep wristband | L
+- Chromebook Tablet CT100 | Jan 2019-Aug 2023 | tablet or reading device, store access ended | L
+- North Focals (1.0) | Jan 2019-Jul 2020 | ordinary-looking glasses with messages and directions | L
+- Hive Leak | Nov 2018-Sep 2023 | water leak sensor | L
+- Pixel 3 | Oct 2018-Feb 2022 | phone, updates ended | L
+- Charge 3 | Oct 2018-Dec 2022 | step and sleep wristband | L
+- Ace | Jun 2018-Mar 2021 | step and sleep wristband | L
+- iKamand | Jun 2018-Jun 2023 | fan that holds barbecue temperature | N
+- Oculus Go | May 2018-Dec 2022 | headset or phone holder for virtual reality | L
+- Versa | Mar 2018-Dec 2021 | step and sleep wristband | L
+- Clips | Feb 2018-Dec 2021 | camera that takes candid pictures by itself | K?
+- SmartThings Link for NVIDIA® SHIELD™ | Jan 2018-Jun 2021 | connected home device, cloud switched off | L
+- Cloud Cam | Nov 2017-Dec 2022 | connected home device, cloud switched off | L
+- Nest Secure | Nov 2017-Apr 2024 | connected home device, cloud switched off | L
+- Pixel 2 | Oct 2017-Dec 2020 | phone, updates ended | L
+- Ionic | Oct 2017-Sep 2022 | step and sleep wristband | L
+- ADT SmartThings Home Security & Safety System | Oct 2017-Jun 2021 | connected home device, cloud switched off | L
+- Jacquard Commuter Trucker Jacket | Oct 2017-Apr 2023 | touch sleeve controls music | U
+- Galaxy Note 8 | Sep 2017-Aug 2021 | phone, updates ended | L
+- Echo Connect | Sep 2017-Feb 2024 | landline calls through a speaker | N
+- Essential Phone | Aug 2017-Feb 2020 | phone, updates ended | L
+- Chromebox 2 CN62 | Jul 2017-Jun 2021 | small computer, updates ended | L
+- Echo Look | Jul 2017-Jul 2020 | camera that says which outfit looks better | A
+- Sous Vide Cooker | May 2017-Jul 2020 | connected slow cooker | L
+- Jamboard | May 2017-Sep 2024 | office whiteboard display | B
+- Chromebook Pro | Apr 2017-Jun 2023 | laptop, updates ended | L
+- Alta HR | Mar 2017-Mar 2021 | step and sleep wristband | L
+- Chromebook Plus | Feb 2017-Aug 2023 | laptop, updates ended | L
+- Chromebook 13 3380 | Feb 2017-Jun 2023 | laptop, updates ended | L
+- Chromebook 11 2-in-1 3189 | Feb 2017-Jun 2022 | laptop, updates ended | L
+- Chromebook 11 3180 | Feb 2017-Jun 2022 | laptop, updates ended | L
+- Chromebook 3 | Nov 2016-Jun 2022 | laptop, updates ended | L
+- Daydream View | Nov 2016-Oct 2019 | headset or phone holder for virtual reality | U
+- Chromebook 15 CB3-532 | Oct 2016-Jun 2022 | laptop, updates ended | L
+- Pixel 1 | Oct 2016-Dec 2019 | phone, updates ended | L
+- Flex 2 | Oct 2016-Mar 2021 | step and sleep wristband | L
+- Arlo Pro Camera (VMC4030) | Oct 2016-Jul 2023 | connected home device, cloud switched off | L
+- Charge 2 | Aug 2016-Dec 2020 | step and sleep wristband | L
+- Moto G4 | Jul 2016-Oct 2019 | phone, updates ended | L
+- View-Master™ Deluxe VR Viewer | Jul 2016-Nov 2019 | headset or phone holder for virtual reality | U
+- Chromebook 14 CB3-431 | Jun 2016-Jun 2022 | laptop, updates ended | L
+- Withings Body Cardio Scale | Jun 2016-Jan 2018 | scale that estimated artery stiffness | L
+- ThinkPad 11e Yoga Chromebook (3rd gen) | Mar 2016-Jun 2022 | laptop, updates ended | L
+- Alta | Mar 2016-Mar 2021 | step and sleep wristband | L
+- Juicer | Mar 2016-Sep 2017 | internet juice press | U
+- Blaze | Feb 2016-Oct 2020 | step and sleep wristband | L
+- Compute Stick | Jan 2016-Sep 2022 | small computer, updates ended | L
+- View-Master™ VR Starter Pack | Dec 2015-Nov 2019 | headset or phone holder for virtual reality | U
+- Chromebook 14 G4 | Nov 2015-Sep 2021 | laptop, updates ended | L
+- Gear VR | Nov 2015-Sep 2020 | headset or phone holder for virtual reality | U
+- ASUS Chromebit CS10 | Nov 2015-Nov 2020 | small computer, updates ended | L
+- Nexus 6P | Oct 2015-Nov 2018 | phone, updates ended | L
+- Nexus 5X | Oct 2015-Nov 2018 | phone, updates ended | L
+- ASUS OnHub | Oct 2015-Jan 2023 | connected home device, cloud switched off | L
+- Chromebook 13 7310 | Sep 2015-Jun 2021 | laptop, updates ended | L
+- Chromebox Commercial | Aug 2015-Sep 2021 | small computer, updates ended | L
+- Moto G (3rd Gen) | Aug 2015-Aug 2018 | phone, updates ended | L
+- TP-Link OnHub | Aug 2015-Jan 2023 | connected home device, cloud switched off | L
+- Chromebook 11 C740 | Jul 2015-Jun 2021 | laptop, updates ended | L
+- ThinkCentre Chromebox | Jul 2015-Jun 2021 | small computer, updates ended | L
+- Chromebook Pixel (2015) | Mar 2015-Jun 2021 | laptop, updates ended | L
+- Chromebook 11 3120 | Feb 2015-Sep 2021 | laptop, updates ended | L
+- Surge | Jan 2015-Sep 2019 | step and sleep wristband | L
+- Charge HR | Jan 2015-Sep 2018 | step and sleep wristband | L
+- Chromebox | Dec 2014-Sep 2019 | small computer, updates ended | L
+- UP3 | Nov 2014-Jul 2017 | wristband: sleep, steps, power nap that waits for sleep | K
+- Nexus 6 | Nov 2014-Oct 2017 | phone, updates ended | L
+- Charge | Nov 2014-Jul 2018 | step and sleep wristband | L
+- Arlo Wire-Free Camera (VMC3030) | Nov 2014-Jul 2023 | connected home device, cloud switched off | L
+- Chromebook 14 G3 | Oct 2014-Oct 2019 | laptop, updates ended | L
+- Chromebook 11 | Oct 2014-Jun 2019 | laptop, updates ended | L
+- Smart Alert Nightlight | Oct 2014-Nov 2019 | night light that hears smoke alarms, rings phone | K?
+- Band | Oct 2014-May 2019 | wristband with guided workouts | L
+- ThinkPad 11e Yoga Chromebook | Sep 2014-Jun 2019 | laptop, updates ended | L
+- Chromebook 13 CB5-311 | Sep 2014-Sep 2019 | laptop, updates ended | L
+- Moto G (2nd Gen) | Sep 2014-Aug 2018 | phone, updates ended | L
+- iPhone 6 Plus | Sep 2014-Jan 2023 | phone, updates ended | L
+- iPhone 6 | Sep 2014-Jan 2023 | phone, updates ended | L
+- Stone | Sep 2014-Jun 2020 | clip that feels tense breathing and nudges you | K?
+- Lift | Aug 2014-Apr 2019 | chest clip that buzzes when you slouch | L
+- Wemo NetCam HD+ | Jul 2014-Jun 2020 | connected home device, cloud switched off | L
+- Google Glass | May 2014-Sep 2023 | glasses with camera and small display | L
+- Chromebox | Mar 2014-Sep 2019 | small computer, updates ended | L
+
+## 2. Press lists of failed gadgets (The Verge 84, Complex 50, Gizmodo 20, TNW 20, PCWorld 12, BuzzFeed News 16, SlashGear 15 and 10, Failory 12, Digital Trends 10), duplicates merged, entries that are not products left out: 109 rows
+
+- Google Nexus Q | 2012-2013 | ball that streamed Google media to speakers | L
+- JooJoo | 2009-2010 | web tablet | L
+- Google Reader | 2005-2013 | feed reader (not a gadget) | L
+- Magic Leap One | 2018 | mixed-reality headset | U
+- Pono player | 2014-2017 | high-resolution music player and store | N
+- Google Tango | 2014-2018 | phone that measured rooms and mapped space | L
+- Leap Motion | 2013 | hand gestures in the air control computer | U
+- ISIS / Softcard | 2010-2015 | pay by phone | L
+- Lily Drone | 2015-2017 | throw-in-the-air following camera drone | L
+- HTC First (Facebook phone) | 2013 | phone with Facebook as home screen | U
+- Google Daydream | 2016-2019 | phone-based virtual reality | U
+- Ouya | 2013-2019 | small open games console | G
+- Essential Phone | 2017-2020 | minimal phone | L
+- Samsung Bixby | 2017 | voice assistant | L
+- Project Ara / modular phones | 2013-2016 | phone from swappable parts | N
+- Microsoft Kinect | 2010-2017 | camera that reads body movement in the room | L
+- Nikon 1 | 2011-2018 | small camera with best-moment burst choice | L
+- Google smartwatches | 2014 | watch glances and suggestions | L
+- Sony PlayStation Vita | 2011-2019 | handheld console | G
+- Red Hydrogen | 2018-2019 | phone with a depth screen | U
+- will.i.am Puls | 2014 | wrist phone | U
+- HP TouchPad | 2011 | tablet | L
+- Juicero | 2016-2017 | juice press | U
+- Steam Machines | 2015-2018 | living-room gaming computer | G
+- Nintendo Wii U | 2012-2017 | console with tablet controller | G
+- GoPro Karma | 2016-2018 | camera drone | L
+- Hoverboards | 2015 | rideable board | L
+- Microsoft Kin | 2010 | social phone; Studio saved everything to web timeline | L
+- Coolest Cooler | 2014-2019 | cool box with blender | U
+- Amazon Fire Phone | 2014-2015 | phone; Firefly named things it saw | L
+- Theranos Edison | 2003-2018 | blood test from a drop (fraud) | U
+- 3D television | 2010-2017 | depth picture at home | U
+- AMD Bulldozer | 2011 | processor | B
+- Sony Tablet P | 2011 | folding two-screen tablet | L
+- Canon EOS M | 2012 | camera | L
+- Lytro | 2012-2018 | focus the picture after taking it | L
+- Microsoft Surface RT | 2012-2015 | tablet that could not run programs | L
+- Apple Mac Pro 2013 | 2013-2019 | computer | L
+- Microsoft Band | 2014-2019 | wristband with guided workouts | L
+- Samsung Gear VR | 2015-2020 | phone-based virtual reality | U
+- LG Watch Sport | 2017 | overloaded watch | L
+- Apple HomePod first model | 2018-2021 | speaker | L
+- LeEco | 2016-2017 | televisions, phones, cars | L
+- Pebble | 2013-2016 | simple long-lasting watch | L
+- AirPower | 2017-2019 | charging mat never sold | L
+- Palm Pre and webOS | 2009-2011 | phone with cards and just-type search | L
+- Coin, Plastc | 2013-2017 | one card for all bank cards | L
+- Echo Look | 2017-2020 | outfit camera and verdict | A
+- Revolv | 2013-2016 | smart home hub | L
+- Iris by Lowe's | 2012-2019 | smart home platform | L
+- Hive security (US) | 2016-2020 | home sensors | L
+- Philips Hue bridge v1 | 2012-2020 | lamp hub | L
+- Logitech Harmony | 2001-2021 | one button sets the whole television stack | K?
+- Dropcam | 2009-2024 | home camera | L
+- Google Wave | 2009-2012 | shared messages and documents | P
+- Xybernaut Poma | 2002 | wearable computer | U
+- Sony NW-HD1 | 2004 | music player with own format | L
+- BlackBerry PlayBook | 2011-2013 | tablet | L
+- OQO Model 1 | 2004-2009 | pocket Windows computer | L
+- ViewSonic AirPanel | 2003 | wireless screen for home computer | L
+- WebTV / MSN TV | 1996-2013 | web and mail on a television | A
+- Samsung Q1 | 2006 | small Windows tablet | L
+- Apple Pippin | 1996-1997 | console and network computer | G
+- CueCat | 2000-2001 | scan printed codes to open web page | L
+- IBM PCjr | 1984-1985 | home computer | L
+- Kodak Disc | 1982-1999 | film camera | L
+- Neo 1973 | 2007 | open phone | N
+- Olympus Eye-Trek | 2000 | video glasses | L
+- Philips CD-i | 1991-1998 | interactive disc player | G
+- Everex CloudBook | 2008 | netbook | L
+- Eyetop wearable DVD | 2004 | film in glasses | L
+- Garmin Nuvifone | 2009-2010 | phone with navigation | L
+- Microsoft Bob | 1995-1996 | home as a drawn house | U
+- Virtual Boy | 1995-1996 | depth game console | G
+- TwitterPeek | 2009 | handheld only for Twitter | U
+- MSN Direct / SPOT watches | 2004-2012 | glances of news and weather over radio | L
+- 3Com Audrey | 2000-2001 | kitchen internet screen | L
+- Oakley Thump | 2004 | sunglasses that play music | L
+- DataPlay disc | 2002 | tiny disc | L
+- Motorola ROKR E1 | 2005 | phone with iTunes | L
+- Modo | 2000 | pager with what is on in the city tonight | L
+- Apple Newton | 1993-1998 | notes, handwriting, "assist" sentences | A
+- EyeToy | 2003 | camera body games | G
+- DIVX disc | 1998-1999 | films that expire | U
+- Sirius S50 | 2005 | recorder for satellite radio | L
+- Palm Foleo | 2007 | laptop companion for phone, not sold | L
+- Zune | 2006-2011 | music player | L
+- Rocbox | 1998 | music player | L
+- Gizmondo | 2005-2006 | handheld console | G
+- Nokia N-Gage | 2003-2006 | game phone | G
+- DigiScents iSmell | 2001 | smells from the computer | U
+- Humane AI Pin | 2024-2025 | pin that answers and projects | A
+- Rabbit R1 | 2024 | handheld assistant that does tasks | A
+- Amazon Dash button | 2015-2019 | press to reorder one thing | L
+- Google Stadia | 2019-2023 | streamed games | G
+- Meta AI glasses | 2023 | camera glasses with assistant | L
+- Tesla Optimus | not sold | robot | U
+- Snapchat Spectacles | 2016 | camera glasses | L
+- Rejuvenique mask | 1999 | electric face mask | U
+- Palm phone (TCL) | 2018 | small second phone to use phone less | N
+- Skarp laser razor | 2015 | razor never made | U
+- Amabrush | 2017-2019 | ten-second toothbrush | U
+- Torquing Zano | 2014-2015 | pocket drone | L
+- Tiko | 2015-2017 | cheap 3D printer | N
+- Znaps | 2015 | magnetic plug | L
+- CST-01 | 2013-2016 | thinnest watch | L
+- iBackPack | 2015 | battery rucksack (fraud) | U
+- Montrex watch | 2015 | watch | L
+- Triton gills | 2016 | breathing under water (false) | U
+
+## 3. Wikipedia categories: devices whose value was their software: 246 rows
+
+- Acetrax | 2006-2013 | film store on televisions | L
+- BeIA devices | 2000-2001 | software for internet appliances | B
+- I-Opener | 1999-2002 | cheap kitchen web screen | A
+- Minitel | 1980-2012 | screen by the telephone for services | L
+- Sony Mylo | 2006-2008 | chat handheld | P
+- Nokia Internet Tablet | 2005-2010 | web handheld | L
+- Personal Internet Communicator | 2004-2006 | cheap web computer | L
+- Sony eVilla | 2001 | portrait web screen for home | L
+- Virgin Webplayer | 2000 | web screen paid by adverts | U
+- Fossil Wrist PDA | 2003-2005 | Palm on the wrist | L
+- I'm Watch | 2011-2014 | watch | L
+- IBM WatchPad | 2001 | research watch | B
+- Kreyos | 2013-2014 | watch, failed delivery | U
+- LG G Watch | 2014 | watch | L
+- LG G Watch R | 2014 | watch | L
+- LG Watch Style | 2017 | watch | L
+- LG Watch Urbane | 2015 | watch | L
+- Martian Watches | 2012-~2018 | watch for voice commands | A
+- MetaWatch | 2011-~2015 | watch notifications | L
+- Moto 360 | 2014 | watch | L
+- Motoactv | 2011-2013 | watch that learned which songs speed you up | K?
+- Nokia Steel HR | 2017 | watch with step count | L
+- Olio Model One | 2015-2017 | watch that filtered what deserves attention | L
+- Omate TrueSmart | 2013 | watch phone | L
+- Pebble Time | 2015-2016 | watch with a timeline of the day | L
+- Neptune Pine | 2013 | watch phone | U
+- Qualcomm Toq | 2013 | watch | L
+- Ruputer | 1998 | wrist computer | L
+- Samsung Galaxy Gear | 2013 | watch with camera | L
+- Samsung Gear 2 | 2014 | watch | L
+- Samsung Gear Fit | 2014 | wristband | L
+- Samsung Gear Fit 2 | 2016 | wristband | L
+- Samsung Gear Live | 2014 | watch | L
+- Samsung Gear S | 2014 | watch phone | L
+- Samsung Gear S2 | 2015 | watch | L
+- Samsung Gear S3 | 2016 | watch | L
+- Samsung Gear Sport | 2017 | watch | L
+- Sony SmartWatch | 2012-2016 | watch | L
+- Timex Datalink | 1994-~2006 | watch that copied calendar from the screen | L
+- WIMM One | 2011 | watch platform | B
+- ZGPAX S5 | 2013 | watch phone | L
+- ZYPAD | 2006 | wrist computer for work | B
+- AntVR | 2014 | headset | G
+- Augmate | ~2013 | glasses for factory workers | B
+- BodyMedia | 1999-2016 | armband measuring calories burned | L
+- CuteCircuit Hug Shirt | 2006 | shirt that sends hugs | P
+- Emotiv | 2009 | brain-wave headset | N
+- Forbrain | 2014 | hear your own voice through bone | N
+- HoloLens | 2016-2024 | headset for work | B
+- Hovding | 2011-2023 | airbag helmet for cyclists | N
+- LifeBEAM | ~2015 | helmet and voice running coach | L
+- Misfit | 2011-~2018 | step tracker | L
+- Muse headband | 2014 | hears brain waves to guide meditation | N
+- Qardio | 2012 | blood pressure | L
+- Quell | 2015 | electric pulses against pain | N
+- Soundhawk | 2014-~2016 | earpiece to hear speech in noise | L
+- Spectacles | 2016 | camera glasses | L
+- Thync | 2015-~2018 | calm or energy by electric pulses | U
+- Wearsafe | ~2015 | press for help, sends sound to friends | L
+- Xyloband | 2012 | concert light bracelet | P
+- Glucoboy | 2007 | game that rewards glucose tests | N
+- Nike FuelBand | 2012-2018 | wristband points for moving | L
+- Nike+iPod | 2006-~2015 | shoe sensor, voice tells pace over music | L
+- WakeMate | 2010-2013 | wristband that wakes you in light sleep | L
+- Zeo | 2009-2013 | headband measuring sleep, with coaching | L
+- Zephyr Technology | 2003 | body sensors for teams | B
+- Ballie | shown 2020-2026 | rolling home robot | U
+- AISoy1 | 2010 | programmable robot | N
+- Musio | 2015 | robot to practise English talk | L
+- PaPeRo | 1997-~2010 | home talking robot | U
+- Paro | 2003 | seal robot for dementia care | N
+- QRIO | 2003-2006 | walking robot never sold | U
+- Nabaztag / Karotz | 2005-2015 | rabbit that speaks news, moves its ears | K?
+- Nao | 2008-2025 | robot for schools and labs | B
+- Roboquad, Roboraptor, Robosapien (6 rows) | 2004-~2010 | toy robots | G
+- Sony Rolly | 2007-~2009 | egg speaker that danced to your music | U
+- Spykee | 2008 | remote camera robot | L
+- Butler in a Box | 1983-~1995 | voice control for the home | L
+- Friends smart speaker | 2017-~2020 | speaker for messaging firm | L
+- Harman Kardon Invoke | 2017-2021 | speaker with Cortana | L
+- Meta Portal | 2018-2022 | video-call screen that follows you round the room | L
+- Mycroft | 2015-2023 | private open voice speaker | N
+- Samsung Galaxy Home | 2018 | speaker, never sold | L
+- Naver Wave | 2017 | speaker | L
+- DingDong | 2015 | speaker | L
+- Microsoft SenseCam | 2003-~2013 | camera round neck, aids memory of a day | N
+- MyLifeBits | 2001-~2010 | research: store everything of one life | K?
+- Narrative Clip | 2012-2016 | clip camera, a picture every 30 seconds | U
+- Autographer | 2012-2016 | worn camera that chose its own moments | K?
+- Hackaball | 2015 | ball children can program | N
+- JabberMask | ~2012 | toy | G
+- Nomiku | 2012-2019 | slow cooker with scanned meals | L
+- NODE sensor | 2012 | pocket sensor kit | N
+- Petcube | 2012 | camera and laser for pets | L
+- Pressy | 2013 | extra button for Android phones | L
+- Roadie Tuner | 2014 | turns guitar pegs | N
+- Triggertrap | 2011-2017 | phone fires camera by sound or time | N
+- Trovebox | 2011-2015 | own your photo store | L
+- Twine | 2011-~2016 | box that messages when home sensor changes | L
+- WakaWaka | 2012-~2020 | lamp and charger | N
+- CastAR | 2013-2017 | glasses for table games | G
+- Nextbit Robin | 2015-2017 | phone that offloads unused apps to cloud | L
+- Bluesmart | 2014-2018 | connected suitcase | L
+- Panono | 2013-2017 | throwable all-round camera | N
+- Scanadu Scout | 2013-2017 | touch to forehead for vital signs | L
+- Batteroo Boost | 2015 | battery sleeve (false) | U
+- Vessyl | 2014-~2017 | cup that knows what is in it | U
+- Agenda VR3 | 2001 | organiser | L
+- Amstrad E-mailer | 2000-~2011 | telephone with mail | A
+- Atari Portfolio | 1989-~1993 | pocket computer | L
+- Avigo 10 | 1997 | organiser | L
+- Ben NanoNote | 2010 | open pocket computer | N
+- Casio Cassiopeia | 1996-~2005 | pocket computer | L
+- Cybiko | 2000-~2003 | teen handheld with local messages | P
+- EO Personal Communicator | 1993-1994 | pen tablet phone | L
+- Franklin eBookMan | 2000-2002 | reader | L
+- Itsy | 1998 | research handheld | B
+- LifeDrive | 2005-2007 | organiser with disk | L
+- Magic Link (General Magic) | 1994-~1996 | agents that run errands for you | A
+- Motorola Envoy | 1994-~1996 | the same with radio | A
+- Motorola Marco | 1995 | Newton with radio | L
+- Osaris | 1997 | organiser | L
+- PenPad | 1992 | organiser | L
+- Pocket LOOX | ~2002 | organiser | L
+- Pocket Viewer | ~1999 | organiser | L
+- Psion series (3 rows) | 1984-2001 | keyboard organiser with loved Agenda | T
+- REX 5000, REX 6000 | 1997-~2001 | card-sized organiser | T
+- ReQall | 2007-~2016 | say it, get it back at right time | T
+- Sharp Wizard | 1989 | organiser | T
+- Sharp Zaurus | 1993-2007 | organiser | T
+- Sony CLIE | 2000-2005 | organiser | L
+- T-Mobile Sidekick | 2002-~2010 | chat phone | L
+- Treo 680 | 2006 | phone | L
+- Yopy | ~2002 | organiser | L
+- Isaac camera phone | 2006 | phone with few buttons | N
+- Epiphany Eyewear | ~2013 | camera glasses | L
+- Friend pendant | 2024 | pendant that chats about your day | U
+- Golden-i | ~2010 | headset for work | B
+- Google Contact Lens | 2014-2018 | glucose lens | N
+- OrCam | 2013 | camera on glasses reads aloud for blind | L
+- Project Iris | 2022-2023 | glasses | L
+- Skully | 2013-2016 | helmet with display | N
+- 2-XL | 1978-~1995 | tape robot that quizzes child | L
+- CloudPets | 2015-2018 | toy that carries voice messages | P
+- Cindy Smart | 2002 | doll that reads cards | N
+- LeapFrog Tag | 2008-~2013 | pen reads the printed book aloud | K?
+- LeapPad (book) | 1999-~2008 | touch a word in the book, hear it | K?
+- Leapster | 2003-2019 | learning console | G
+- Mindflex | 2009 | ball moved by concentration | G
+- My Friend Cayla | 2014-2017 | talking doll, banned for listening | U
+- Paper Jamz | 2010 | cardboard guitar | G
+- Playmation | 2015-~2017 | body games with wrist gear | G
+- PowerTouch | 2003 | touch book reader | N
+- Sifteo Cubes | 2011-~2014 | small screens that know their neighbours | G
+- Speak & Spell | 1978-~1992 | spelling voice | L
+- Talkboy | 1992-~1999 | recorder that changes voice | L
+- VideoNow | 2003-~2007 | small video player | L
+- Yak Bak | 1994 | instant record and play | L
+- Zowie | 1998-2000 | playset that drives a computer game | G
+- Armatron, Omnibot, R.O.B., Big Trak (4 rows) | 1979-~1987 | toy robots | G
+- Smart bookmark | 2000s | scan print to open web | L
+- iSocket | ~2010 | plug that texts at power cut | N
+- Air Quality Egg | 2012 | air sensor | N
+- Myfox | ~2010-2016 | home alarm | L
+- Ambient object work of David Rose | 2002-~2012 | orb, umbrella that glows when rain comes | L
+- FoldiMate | 2010-2020 | laundry folder | U
+- QIVICON | 2011 | home platform | L
+- Wink | 2013 | home hub that began charging | L
+- Insteon | 2005-2022 | home hub, cut off, revived by owners | L
+- WeMo | 2012-2026 | plugs | L
+- Amazon Astro | 2021 | home robot | U
+- EEVE Willow | ~2020 | mowing robot | L
+- Posha | 2017 | cooking robot | N
+- Roborior, Wakamaru, Enon (3 rows) | 2005-~2008 | home robots from Japan | U
+- Rotimatic | 2014 | flatbread robot | N
+- Scooba | 2005-~2016 | floor washing robot | L
+- AIBO first series, ERS-7 | 1999-2006 | robot dog | N
+- Genibo | 2007 | robot dog | N
+- i-Cybie | 2000 | robot dog | G
+- iDog | 2005-~2008 | dog that nods to music | G
+- Poo-Chi, Tekno (2 rows) | 2000 | robot dogs | G
+- Pleo | 2007-~2012 | dinosaur that grows up | N
+- Furby | 1998 | talking toy | G
+- Kota, Robopanda, Roboreptile, Squawkers (4 rows) | 2005-~2010 | toy animals | G
+- ZhuZhu Pets | 2009 | toy hamsters | G
+- Aurasma, Blippar, Junaio, Layar (4 rows) | 2009-~2023 | point phone at print, see extras | U
+- Curzon Memories App | 2011 | cinema stories in place | N
+- Dekko | ~2012 | city overlay | U
+- Meta (glasses company) | 2012-2019 | glasses for work | B
+- Netpage | ~2000-2012 | paper you can click with a pen | U
+- Recon Instruments | 2008-2017 | speed and maps in ski goggles | N
+- Spirit Camera | 2012 | game | G
+- SixthSense | 2009 | projector and camera round neck | U
+- Wikitude | 2008 | overlay of places | U
+- Wonderbook | 2012 | game book | G
+- Fly pentop computer | 2005-2009 | pen: draw a calculator or piano, tap it | K?
+- Archos players (8 rows) | 2000-~2012 | music and film players | L
+- Creative Zen and Nomad (6 rows) | 1999-~2011 | music players | L
+- Cowon and iAudio (2 rows) | 2000-~2015 | music players | L
+- iRiver players (9 rows) | 1999-~2012 | music players | L
+- Rio players (8 rows) | 1998-2005 | music players | L
+- Samsung YEPP and P2 (6 rows) | 1999-~2012 | music players | L
+- SanDisk Sansa (6 rows) | 2005-~2014 | music players | L
+- Sony Walkman series (10 rows) | 1979 | music players | L
+- iPod family (12 rows) | 2001-2022 | music players | L
+- Zune family (6 rows) | 2006-2011 | music players; Zune Pass, wireless sharing | L
+- Dell Digital Jukebox | 2003-2006 | music player | L
+- Empeg Car | 1999-2001 | music in the car | L
+- Toshiba Gigabeat | 2004-~2008 | music player | L
+- Microsoft Portable Media Center | 2004-~2007 | film player | L
+- Play-Yan | 2005 | film on a game console | L
+- Personal Jukebox | 1999 | first disk player | L
+- MPMan | 1998 | first player | L
+- Madplayer | 2002 | player that composed its own music | L
+- Philips GoGear | 2004 | music player | L
+- The Pacemaker | 2008-~2011 | pocket disc-jockey deck | N
+- Sirius Stiletto | 2006 | pocket satellite radio | L
+- RCA Lyra | 1999-~2009 | music player | L
+- Waterproof audio player | 2000s | music while swimming | N
+- Google Cardboard | 2014-2021 | phone holder for virtual reality | U
+- Chromebit, Chromecast (2 rows) | 2013-2024 | television sticks | L
+- Internet bench | 2001 | bench with web sockets | U
+- Microsoft Cordless Phone System | 1998 | home phone that names callers, takes orders by voice | L
+- MSN Companion | 2000-~2002 | web screen | L
+- Microsoft PixelSense table | 2007-~2012 | table that sees objects | B
+- TouchLight | 2004 | research screen | B
+- Sony Pyxis | 1991 | early satellite locator | L
+- Sony Dream Machine | 1968-~2015 | bedside clock radio | L
+- 20Q | 2003 | guesses what you think of | G
+- Lights Out, Bop It, Merlin, Simon and similar (25 rows) | 1977-~2005 | electronic games | G
+- Pokemon Pikachu and Tamagotchi (2 rows) | 1996 | pets fed by walking or care | G
+- LeapTV, Zeebo, Swinxs (3 rows) | 2008-~2016 | children's consoles | G
+- Flip Video | 2006-2011 | one-button video camera with own editing software | L
+- Kodak EasyShare | 2001-2012 | camera with share button | L
+- Windows SideShow | 2007-2013 | second small screen on laptop lid | U
+- Yahoo Widgets | 2003-2012 | small live tiles on desktop | L
+- enTourage eDGe, Pocket eDGe (2 rows) | 2010-2011 | book and notebook that open together | N
+- Google TV first series | 2010-2014 | search across television | L
+- Windows Media Center | 2002-2015 | record and watch from sofa | L
+- Xi3 Piston | 2013-2015 | small games computer | G
+- Kinect for Azure | 2020-2023 | depth camera | B
+- Nintendo Video, Everybody Votes, Check Mii Out (3 rows) | 2006-2014 | console channels | G
+- M (assistant with human helpers) | 2015-2018 | does your errands by message | A
+- Ed (chatbot) | 2024 | school helper | B
+- Google Now | 2012-~2016 | shows what you need before you ask | L
+- Field Trip | 2012-2019 | tells you about places as you walk by | K?
+
+## 4. Named in the task or remembered while reading, not taken from a list (marked so that the count stays honest): 44 rows
+
+- Chumby | 2008-2012 | bedside screen running small live programs | L
+- Little Printer | 2012-2014 | prints your own tiny daily paper | K?
+- Ambient Orb | 2002-~2012 | glass ball glows with market or weather | L
+- Ambient Umbrella | 2007-~2012 | handle glows when rain is forecast | L
+- Jibo | 2014-2019 | talking table robot with charm | U
+- Kuri | 2017-2018 | roaming robot that took family videos | K?
+- Anki Cozmo and Vector | 2016-2019 | small robot with moods | N
+- Basis | 2012-2016 | watch measuring sleep and pulse | L
+- Livescribe | 2007 | pen: tap written word, hear what was said then | K?
+- Doppler Here One | 2016-2017 | earphones that turn down chosen real sounds | K?
+- Bragi Dash | 2014-2019 | earphones that count, coach, take nods | L
+- Pilot translating earphones | 2016-~2020 | speech translation in the ear | L
+- Nuraphone | 2016-2023 | measures your hearing, tunes music to it | L
+- Kapture | 2013-~2016 | wristband saving last minute of sound | K?
+- Looxcie | 2010-~2014 | ear camera saving last 30 seconds | L
+- North Paw / Haptic compass anklet | 2009-~2013 | constant buzz at north gives sense of direction | K
+- HAPIfork | 2013-~2018 | fork that buzzes when you eat too fast | K?
+- Moov Now | 2014-~2021 | voice corrects running, boxing, exercise as you move | K?
+- Yamaha BODiBEAT | 2007-~2011 | picks and shapes music to running pace | K?
+- Philips Activa | 2010-~2012 | the same | K?
+- Pantelligent | 2014-~2019 | pan that says when to turn the steak | K?
+- Automatic | 2013-2020 | car plug: trips, engine codes, crash help | N
+- Sense (Hello) | 2014-2017 | bedside ball watching sleep and room | L
+- Mother (Sen.se) | 2014-~2017 | tags that watch household habits | T
+- Good Night Lamp | 2012 | lamp pairs across distance | P
+- Hidrate and smart bottles | 2015 | reminders to drink | T
+- Slingbox | 2005-2022 | watch your home television anywhere | L
+- Griffin RadioShark, Pogo YourWay (2 rows) | 2003-~2010 | record radio by timetable | N
+- WikiReader | 2009-2014 | Wikipedia without connection | L
+- NovaDreamer | 1993-~2004 | mask cues you that you are dreaming | N
+- TeleZapper | 2001-~2007 | makes sales callers hang up | L
+- CIDCO MailStation | 1999-~2010 | mail for people without computers | N
+- Peek | 2008-2012 | mail-only handheld | L
+- WhyCry baby analyser | ~2004 | says why the baby cries | N
+- SCiO | 2014-~2019 | pocket scanner of what food contains | U
+- LeapFrog, IntelliScanner, Hiku, GeniCan (3 more rows) | 2008-~2018 | scan household goods to lists | T
+- Re-Timer, goLITE | 2005 | light against winter and jet lag | N
+- Navdy | 2014-2017 | directions floating over the bonnet | L
+- Ringly | 2013-~2018 | ring that glows only for chosen people | L
+- Olive, Pip (2 rows) | 2013-~2018 | squeeze or wear to see stress | L
+- Halo movement check | 2021-2023 | camera test of how you move, then exercises | K?
+- Vuzix, Everysight (2 rows) | 2010s | sport and work glasses | N
+- Nintendo Vitality Sensor | shown 2009 | pulse to relax, never sold | U
+- Ubooly | 2012-~2017 | soft toy round a phone that tells stories | N

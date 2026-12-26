@@ -1,0 +1,514 @@
+# Ledger: everything Microsoft closed
+
+One line per row: name | years | what it did | code. The codes are B business or one trade, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T list or tracker, N narrow, G game or content, K keep, K? looked at closer. Triage was done from the register's own words with no search per row, so a code is a judgement (inference), not a finding. Years are the register's own; "?" means that the register gives none.
+
+## A. Killed by Microsoft, all 208 rows (208 rows)
+
+- .NET Interactive | 2017-2026 | engine and an API that allows to run, test, and | B
+- 3D Movie Maker | 1995-1996 | children's computer program to make films by placing 3D characters | K?
+- 3D Viewer | 2016-2026 | 3D computer graphics viewer and augmented reality application that was | L
+- Acompli | 2014-2014 | mobile app that allowed for user interaction with email messages | L
+- ActiMates | 1997-2000 | family of interactive stuffed toys which can interact with many | U
+- Active Server Pages (ASP) | 1996-2002 | Microsoft's first server-side scripting language and engine for dynamic web | B
+- Age of Empires Online | 2011-2014 | multiplayer online real-time strategy game developed by Robot Entertainment and | G
+- AltspaceVR | 2015-2023 | vibrant, community-centric, VR platform (acquired in 2017), which hosted events | P
+- Atom | 2014-2022 | free, hackable, cross-platform and open-source text editor developed by GitHub | B
+- Azure Data Studio | 2017-2026 | data management and development tool with connectivity to popular cloud | B
+- Azure Kinect | 2019-2023 | PC peripheral which employs the use of artificial intelligence sensors | B
+- Azure Media Services | 2012-2024 | media streaming service that enabled customers to encode, store, and | B
+- Bing Maps for Enterprise | 2005-2025 | geospatial mapping platform allowing developers to create applications that layer | B
+- Calendar | 2007-2024 | personal calendar application made by Microsoft included in its OS | L
+- Channel 9 | 2004-2021 | website for hosting videos and podcasts that Microsoft employees create | B
+- Classic Visual Basic | 1991-2008 | third-generation event-driven programming language known for its Component Object Model | B
+- CodePlex | 2006-2017 | hosting platform for open-source software, offering features such as support | B
+- Cortana | 2014-2023 | virtual assistant that uses the Bing search engine to perform | A
+- Cortana (for Mobile) | 2015-2021 | frontend app for iOS and Android to access to the | A
+- Cortana (for Xbox) | 2016-2020 | frontend app to access to the virtual assistant Cortana | A
+- Creative Writer | 1993-1997 | word processor designed for children | N
+- Delve | 2015-2024 | used to manage users' Microsoft 365 profile, and to discover | B
+- Dev Home | 2023-2025 | control center for Windows providing the ability to monitor projects | B
+- Digital Sound System 80 | 1998-2000 | three-piece PC audio system co-developed with Philips | L
+- DirectSound3D | 1996-2007 | extension to DirectSound to standardize real-time 3D audio, allowing games | B
+- DriveSpace | 1993-2000 | OS service to increase the amount of data the user | L
+- EdgeHTML | 2014-2020 | proprietary browser engine used in Microsoft Edge and in Universal | B
+- Encarta | 1993-2009 | digital multimedia encyclopedia, originally sold on CD-ROM or DVD, then [an assistant or Wikipedia now] | A
+- Flight Arcade | 2015-2021 | web-app clone of Flight Simulator game created as a showcase | G
+- Flip | 2014-2024 | free-to-use video discussion platform bought by Microsoft for use in | P
+- Forza Street | 2018-2022 | free-to-play racing game dow Windows 10, Android, and iOS | G
+- Games for Windows – Live | 2007-2014 | online gaming service used by Games for Windows–branded PC titles | G
+- Gears Pop! | 2019-2021 | mobile real-time strategy video game in which two players battle | G
+- GitHub Classroom | 2015-2026 | free tool designed to help educators using GitHub distribute coding | B
+- Groove Music | 2015-2022 | audio player software application that was included with Windows 8 | L
+- Groove Music Pass | 2006-2017 | music subscription service, which allows subscribers to download an unlimited | L
+- HealthVault | 2007-2019 | web-based personal health record to store and maintain health and | L
+- HealthVault Connection Center | 2007-2019 | client-side tool to allow users to upload data from personal | L
+- HockeyApp | 2011-2019 | mobile beta distribution and crash analytics startup acquired by Microsoft | B
+- Home Team | 2015-2019 | social app for Windows Phone that helps people find the | P
+- Hyper-V Server | 2008-2024 | free limited version of Windows Server with Hyper-V role to | B
+- ILoo | 2003-2003 | smart portable toilet integrating the complete equipment to surf the | U
+- Internet Explorer | 1995-2022 | default web browser of Windows OS before the launch of | L
+- Kakuto Chojin | 2002-2003 | fighting game for the Xbox gaming console, retired after few | G
+- Kin | 2010-2011 | short-lived mobile phone line from Microsoft designed for users of | L
+- Live Search Academic | 2006-2008 | web search engine for scholarly literature that existed, part of | B
+- Lumia | 2011-2017 | line of mobile devices that was originally designed and marketed | L
+- Mail | 2007-2024 | email client developed by Microsoft and was included in the | L
+- Microsoft Academic | 2016-2021 | free public web search engine for academic publications and literature | B
+- Microsoft Academic Search | 2009-2014 | research project and an academic search engine | B
+- Microsoft Amalga | 1997-2010 | fully integrated hospital information system designed for developing and emerging | B
+- Microsoft Anti-Virus for Windows | 1993-1996 | antivirus program introduced for MS-DOS operating system, finally acquired and | L
+- Microsoft AutoCollage | 2008-2009 | photomontage desktop application to create a collage of representative elements | L
+- Microsoft BackOffice Server | 1994-2001 | computer software package featuring Windows NT Server and other Microsoft | B
+- Microsoft Band | 2014-2019 | line of smart bands with smartwatch and activity tracker/fitness tracker | L
+- Microsoft bCentral | 1999-2004 | service for small businesses to easily establish an online presence | B
+- Microsoft Bob | 1995-1996 | user-friendly interface for the Windows 3.1x, Windows 95 and Windows | U
+- Microsoft Broadband Networking | 2002-2004 | series of computer networking hardware products ranging from Wi-Fi routers | L
+- Microsoft Cinemania | 1992-1997 | application distributed on CD-ROMs that shown information about films such | G
+- Microsoft Classroom | 2016-2018 | online learning platform for schools that aimed to simplify grading | B
+- Microsoft Comic Chat | 1996-1999 | graphical IRC client | P
+- Microsoft Content Management Server | 1997-2009 | web-based content management system to prepare and publish web-based content | B
+- Microsoft Cordless Phone System | 1998-1999 | cordless telephone featuring personal computer integration and it was the | L
+- Microsoft Data Analyzer | 2001-2002 | program to analyze and visualize data and data trends, and | B
+- Microsoft Digital Image | 1996-2007 | photo editing application designed for casual users and initially inspired | L
+- Microsoft Essentials | 2008-2017 | discontinued suite of freeware applications that includes email, instant messaging | L
+- Microsoft Expression Studio | 2007-2012 | suite of tools for designing and building Web and Windows | B
+- Microsoft Fingerprint Reader | 2004-2007 | USB Fingerprint reader to unlock PC and apps | L
+- Microsoft Forefront | 2007-2015 | family of line-of-business security software designed to help protect computer | B
+- Microsoft Forefront Threat Management Gateway | 1997-2015 | network router, firewall, antivirus program, VPN server and web cache | B
+- Microsoft GIF Animator | 1996-1997 | computer software program to create simple animated GIFs | L
+- Microsoft Hohm | 2009-2012 | web application that enables consumers to better understand their energy | K?
+- Microsoft Image Composite Editor | 2008-2021 | advanced panoramic image stitcher made by the Microsoft Research division | N
+- Microsoft InfoPath | 2003-2016 | application for designing, distributing, filling and submitting electronic forms containing | B
+- Microsoft Internet Games | 2000-2020 | bundle of online games bundled in Windows Me, XP, and | G
+- Microsoft Java Virtual Machine | 1997-2001 | proprietary Java virtual machine | B
+- Microsoft Kaizala | 2016-2023 | secure messaging and work management software application for collaboration among | B
+- Microsoft Kinect | 2010-2017 | line of motion sensing input devices for Windows and Xbox | K?
+- Microsoft Lens | 2014-2026 | OneNote companion app designed to capture, scan and enhance images | L
+- Microsoft Liquid Motion | 1998-2000 | application to create Java animations to compete with Macromedia Flash | B
+- Microsoft MapPoint | 2000-2014 | program and a service created by Microsoft that allows users | B
+- Microsoft Math Solver | 2006-2025 | entry-level educational app that solved math and science problems. Until | A
+- Microsoft Media Services | 2000-2008 | streaming media server software that allows a Windows Server administrator | B
+- Microsoft Money | 1991-2011 | personal finance management software program. It has capabilities for viewing | L
+- Microsoft Movies & TV | 2012-2025 | digital video service developed that offered movies and TV shows | L
+- Microsoft NetMeeting | 1996-2007 | VoIP and multi-point videoconferencing client and incorporated technology acquired from | P
+- Microsoft Office Accounting | 2007-2009 | accounting software application targeting small businesses that had between 1 | B
+- Microsoft Office FrontPage | 1995-2006 | WYSIWYG HTML editor and website administration tool for Windows | B
+- Microsoft Office PerformancePoint Server | 2007-2013 | business intelligence software product and it was generally an integration | B
+- Microsoft Office Picture Manager | 2003-2013 | raster graphics editor included up to Office 2010 to organize | L
+- Microsoft Photo Editor | 1996-2003 | raster graphics editor component of Microsoft Office first included with | L
+- Microsoft Photo Story | 2002-2006 | free application that allows users to create a visual story | K
+- Microsoft PhotoDraw 2000 | 1999-2004 | vector graphics and raster imaging software | L
+- Microsoft PhotoSynth | 2008-2017 | program that generates a three-dimensional model and a point cloud [judged earlier in the project] | L
+- Microsoft Plus! | 1994-2005 | commercial enhancement for Windows which included a variety of software | L
+- Microsoft Popfly | 2007-2009 | website that allowed users to create web pages, program snippets | L
+- Microsoft Publisher | 1991-2026 | desktop publishing application focusing on page layout and graphic design | K?
+- Microsoft Reader | 2000-2012 | application for reading e-books, specialized for .lit format | L
+- Microsoft Reader | 2011-2018 | app to read PDF, XPS and TIFF files by Microsoft | L
+- Microsoft SharePoint Designer | 2006-2016 | HTML editor freeware for creating or modifying Microsoft SharePoint sites | B
+- Microsoft Stream (classic) | 2017-2024 | corporate video-sharing service that replaced the former Office 365 Video | B
+- Microsoft Streets & Trips | 1988-2014 | mapping program targeting the average consumer to do a variety | K
+- Microsoft TechNet | 1998-2013 | Microsoft web portal and web service for IT professionals, containing | B
+- Microsoft Visual SourceSafe | 1994-2006 | source control program oriented towards small software development projects, originally | B
+- Microsoft Vizact | 1999-2000 | program that allowed creation of interactive documents using HTML+TIME (Timed | B
+- Microsoft WebMatrix | 2003-2016 | cloud-connected website builder and HTML editor for Windows, geared towards | B
+- Microsoft Whiteboard | 2018-2026 | free multi-platform application, as well as an online service and | L
+- Microsoft Works | 1988-2009 | intuitive and cheap alternative to Office. It included a word | L
+- Microsoft XNA | 2006-2013 | freeware set of tools with a managed runtime environment provided | B
+- Minecraft Earth | 2019-2021 | Augmented Reality mobile game that allowed its players to collect | G
+- Minecraft: Apple TV Edition | 2016-2018 | version of Bedrock Edition designed to run on tvOS | G
+- Mixer | 2016-2020 | video game live streaming platform, originally named Beam before the | P
+- Ms. Dewey | 2006-2009 | web search engine based on an experimental interface, developed in | U
+- MSN Chat | 1999-2006 | Microsoft Network version of IRCX (Internet Relay Chat extensions), which | P
+- MSN Messenger | 1999-2013 | cross-platform instant messaging client | P
+- MSN Music | 2002-2008 | store of music, music news, music videos, spotlights on new | G
+- MSN QnA | 2006-2009 | question and answer service, part of MSN group of services | P
+- MSN TV | 1996-2013 | web access product consisting of a thin client device which | K?
+- Myth: The Fallen Lords | 1997-2002 | real-time tactics video game developed originally by Bungie until Microsoft | G
+- NewsBot | 2004-2007 | search engine specialized to offer personalized news using advanced MSN | L
+- Office Assistant | 1996-2007 | intelligent user interface for Microsoft Office that assisted users by | K?
+- Office Excel Viewer | 1997-2018 | freeware program for viewing and printing spreadsheet documents created by | L
+- Office Online Server | 2016-2026 | on-premise version of browser-based Office applications hosted on companies proprietary | B
+- Office PowerPoint Viewer | 1992-2018 | free application to be used on computers without PowerPoint installed | L
+- Office Remote | 2013-2019 | app to control Office products such as PowerPoint, Word and | L
+- Office Word Viewer | 1995-2017 | freeware program for Microsoft Windows to display and print Microsoft | L
+- Onfolio | 2004-2008 | online research tool to collect data from the web and | L
+- Outlook Express | 1996-2008 | email and news client included with Internet Explorer versions 3.0 | L
+- Outlook Lite | 2022-2025 | smaller, lighter version of Outlook Mobile, having multi-account, calendar, and | L
+- Paint 3D | 2016-2024 | raster graphics and 3D computer graphics application which should have | L
+- People | 2016-2021 | contact management app and address book included in Windows 8 | L
+- PixelSense | 2008-2014 | interactive surface computing platform that allows one or more people | L
+- Polyglot Notebooks | 2020-2026 | extension which brought support for multi-language (Jupyter) notebooks to Visual | B
+- ProClarity | 2001-2012 | desktop business intelligence software suite that enabled the user to | B
+- Project Origami | 2006-2010 | code name for ultra-mobile PCs (also known as ultra-mobile personal | L
+- QBasic | 1991-2000 | integrated development environment and interpreter for a variety of dialects | B
+- Remix 3D | 2016-2020 | website for users to browse, distribute, and download 3D objects | P
+- Remote Desktop | 2012-2025 | app to access remote Windows PCs for Windows, macOS, Android | L
+- Response Point | 2007-2010 | advanced VoIP-based telephone system targeting small businesses | B
+- SideShow | 2007-2013 | feature introduced in Windows Vista to supply information such as | U
+- Sidewinder | 1995-2014 | name given to a family of digital game controllers for | L
+- Silverlight | 2005-2021 | application framework for writing and running rich Internet applications, similar | B
+- Skype | 2003-2025 | proprietary telecommunications application operated by Skype Technologies, a division of [calls to landlines: Viber Out, Google Voice and others] | L
+- Skype for Business | 2007-2025 | enterprise instant messaging software developed by Microsoft as part of | B
+- Smart Personal Objects Technology (SPOT) | 2004-2012 | initiative to create intelligent and personal home appliances, consumer electronics | U
+- So.cl | 2012-2017 | social networking service and social search engine operated by Microsoft | P
+- Soapbox on MSN Video | 2007-2009 | internet video-sharing service offered via MSN portal, similar to YouTube | P
+- Soundscape | 2018-2023 | service for iOS that aims to give people who are [code passed on; volunteers keep a free copy] | K?
+- Stand-alone phones for Skype | 2005-2017 | phones to use skype network and account without the need | L
+- Sunrise Calendar | 2013-2016 | calendar application for web, mobile and desktop, featuring live aggregation | L
+- Surface Duo | 2020-2024 | family of foldable dual-screen smartphones based on Android | L
+- Surface Studio | 2017-2024 | all-in-one PC famous for featuring a unique hinge design that | L
+- Tafiti | 2007-2009 | animated search engine launched by Microsoft and TrappsInteractive to showcase | U
+- Take Control TC1000 | 1998-1999 | IR remote control designed in conjunction with Microsoft equipped with | L
+- TakeLessons | 2008-2024 | platform for freelance teachers to connect with students | B
+- Tay | 2016-2016 | chatbot that was shutdown after only 16 hours since it | U
+- Teams Live Chat | 2025-2026 | website chat widget that allowed businesses to connect with website | B
+- TouchDevelop | 2011-2019 | educational, touch-friendly and cross-platform app for teaching coding to kids | L
+- TruePlay | 2017-2018 | anti-cheat feature of Windows 10 to add an extra level | B
+- Virtual Academy | 2011-2019 | free online training area for Microsoft technologies, replaced by Microsoft | B
+- Visual FoxPro | 1995-2010 | data-centric procedural programming language with object-oriented programming (OOP) features | B
+- Visual J# | 2002-2007 | programming language and development tooling which was meant to help | B
+- Visual J++ | 1996-2004 | Microsoft's implementation of Java which ran only on MSJVM, the | B
+- Visual Studio App Center | 2017-2025 | set of integrated services for building, testing, releasing, and monitoring | B
+- Visual Studio for Mac | 2017-2024 | integrated development environment (IDE) and, despite the name, it was | B
+- Visual Studio LightSwitch | 2011-2017 | extension and framework specifically tailored for creating line-of-business applications built | B
+- Viva Goals | 2022-2025 | goal-setting and management solution that uses the OKR (Objectives and | B
+- Wiki for MS Teams and Sharepoint | 2016-2024 | simple and effective Wikipedia embedded in these two products | B
+- Windows 10 IoT Core | 2016-2020 | embedded OS for smaller and lower-cost industry devices, it was | B
+- Windows Application Driver | 2016-2020 | open-source service to support Selenium-like UI Test Automation on Windows | B
+- Windows Bridge for iOS | 2015-2025 | open-source project allowing reuse of existing apps and libraries written | B
+- Windows Embedded Automotive | 1998-2011 | operating system subfamily of Windows Embedded based on Windows CE | B
+- Windows Essential Business Server 2008 | 2008-2010 | operating system for server for mid-size businesses (up to a | B
+- Windows Home Server | 2007-2013 | intended to be a solution for homes with multiple connected | L
+- Windows Journal | 2002-2016 | application to create and organize handwritten notes and drawing, included | L
+- Windows Live | 2005-2012 | brand-name for a set of web services and software products | L
+- Windows Live Expo | 2006-2008 | classified advertisements website, similar to Craigslist, with sections devoted to | P
+- Windows Live FrameIt | 2008-2010 | service under the Windows Live brand to extend the functionality | L
+- Windows Live Mail | 2007-2017 | freeware email client designed (but not limited) to use the | L
+- Windows Live Mesh | 2010-2013 | file synchronization application supporting both direct PC-to-PC and cloud-based synchronization | L
+- Windows Live OneCare | 2006-2009 | computer security and performance enhancement service developed for Windows based | L
+- Windows Live Spaces | 2004-2011 | highly customizable blogging and social networking platform that integrated closely | P
+- Windows Media Center | 2002-2015 | digital video recorder and media player for Windows | L
+- Windows Messenger | 2001-2008 | instant messaging client included in Windows XP and designed for | P
+- Windows Mixed Reality | 2017-2024 | platform which provides augmented reality and virtual reality experiences with | U
+- Windows Mobile | 2000-2010 | family of mobile operating systems developed by Microsoft for smartphones | L
+- Windows Movie Maker | 2000-2017 | video editing software program for home users | L
+- Windows MultiPoint Mouse | 2006-2010 | technology that enables the use of multiple pointing devices on | B
+- Windows MultiPoint Server | 2010-2018 | operating system based on Microsoft Windows Server using Remote Desktop | B
+- Windows Phone | 2010-2019 | family of mobile operating systems for smartphones as the replacement | L
+- Windows Photo Gallery | 2003-2017 | image organizer, photo editor and photo sharing program and it | L
+- Windows Server Essentials | 1997-2024 | integrated server suite for businesses with no more than 25 | B
+- Windows Sets | 2018-2018 | supposed to be a feature of Windows that allowed all | U
+- Windows Storage Server | 2003-2022 | variant of the Windows Server operating system targeted towards network-attached | B
+- Windows Subsystem for Android | 2022-2025 | feature of Windows 11 which allows users to install and | L
+- Windows Virtual PC | 1997-2011 | virtualization program for Microsoft Windows originally developed as a Macintosh | L
+- WordPad | 1995-2024 | word processor more advanced than the Notepad text editor by | L
+- Wunderlist | 2010-2020 | cloud-based task management application, acquired by Microsoft in June 1 | T
+- Xamarin | 2011-2024 | first native cross-platform mobile application development framework which provided the | B
+- Xbox Fitness | 2013-2017 | online service that took the world’s best fitness videos and | K
+- Xbox Games Store | 2005-2024 | digital store for Xbox 360 games | G
+- Xenix | 1980-1989 | version of the Unix operating system for various microcomputer platforms | B
+- Yammer | 2008-2024 | internal communication system for the genealogy website Geni.com launched in | B
+- Zo | 2016-2019 | English chatbot for the principal social networks and messaging apps | A
+- Zune | 2006-2012 | line of digital media products and services | L
+- Zune (software) | 2006-2012 | media management software that functions as a full media player | L
+- Zune Marketplace | 2006-2013 | online store that offered music, podcasts, TV shows, movies, music | G
+- Zune Media Player | 2006-2011 | line of portable media players | L
+
+## B. Wikipedia: list of Microsoft software and its categories, rows not in A (76 rows)
+
+- Microsoft To Do | ?-2027 | task list, successor of Wunderlist | T
+- Windows Maps | 2012-2025 | maps with offline areas on Windows | L
+- Windows Photo Viewer | 2001-2015 | opens pictures quickly | L
+- Windows DVD Maker | 2007-2016 | burns home films to DVD with menus | L
+- Microsoft Bookshelf | 1987-2000 | dictionary, atlas, quotations on one disc | A
+- Microsoft Write | 1985-1995 | simple word processor | L
+- Windows CardSpace | 2006-2011 | digital identity cards for signing in | U
+- Windows Live Writer | 2007-2017 | writes blog posts offline | N
+- Windows Live Toolbar | 2006-2017 | search toolbar in the browser | U
+- Microsoft Family Safety (old desktop edition) | 2006-2017 | filters what children see | L
+- Microsoft Outlook Hotmail Connector | ?-2017 | Hotmail inside Outlook | L
+- Windows Live Essentials: Photo Fuse | 2010-2017 | best face from several group shots | L
+- Microsoft Office Live | 2006-2012 | web sites and documents for small firms | B
+- Docs.com | 2010-2017 | publish Office documents to the public | P
+- Microsoft Entourage | 2000-2011 | mail and calendar for the Mac | L
+- Microsoft Office Live Meeting | 2003-2017 | web conferences | B
+- SharePoint Workspace (Groove) | 2001-2013 | shared team folders offline | B
+- Smart tag (Microsoft) | 2001-2010 | turns names and dates in text into actions | L
+- Microsoft Office Mix | 2014-2018 | narrated interactive slides | B
+- Microsoft Script Editor | 1999-2007 | edits web scripts in Office | B
+- Office Web Components | 1999-2007 | live spreadsheets in web pages | B
+- Office Genuine Advantage | 2006-2010 | checks that Office was paid for | U
+- Information Bridge Framework | 2004-? | business data inside documents | B
+- Microsoft Agent | 1997-2009 | talking cartoon helpers on screen | A
+- Microsoft Student | 2006-2009 | homework help, step solver, Encarta | A
+- Microsoft Research Songsmith | 2009-? | sing, and it plays chords behind you | L
+- Microsoft Private Folder | 2006-2006 | locked folder; pulled after company complaints | L
+- Microsoft Gadgets | 2005-2012 | small widgets for desktop and web | L
+- Microsoft Fresh Paint | 2012-? | oil painting that behaves like wet paint | L
+- Microsoft Voice Command | 2003-2009 | speak to a pocket computer to call, play, ask | A
+- Microsoft Pix | 2016-? | camera that picks the best moment by itself | L
+- Project Tuva | 2009-? | annotated Feynman lectures | G
+- Seadragon Software | 2003-2011 | smooth zoom into huge pictures | L
+- Microsoft Live Labs Pivot | 2009-2010 | browse a large collection as a zooming wall | N
+- Windows SteadyState | 2005-2010 | shared PC returns to clean state at restart | N
+- Windows To Go | 2012-2020 | your Windows on a USB stick | N
+- Microsoft Security Essentials | 2009-2020 | free virus protection | L
+- MSN Dial-Up Internet Access | 1995-? | internet by telephone | L
+- Mediaroom | 2007-2013 | television over the internet for operators | B
+- Microsoft Forecaster | ?-? | budgets for firms | B
+- Microsoft Network Monitor | ?-? | inspects network packets | B
+- Microsoft Baseline Security Analyzer | 2004-? | checks a PC for missing updates | B
+- RootkitRevealer | 2005-? | finds hidden malware | B
+- FlexWiki | 2003-? | wiki engine | B
+- COFEE | 2006-? | police tool for seized PCs | B
+- Computer Vision "Bing Vision" | 2010-2016 | camera reads text, codes, book covers | A
+- Bing Audio | 2011-2016 | names the song that is playing | A
+- Bing Mobile | 2004-? | search, maps and voice on old phones | L
+- Bing 411 | 2007-? | free telephone directory by voice | A
+- Live Search Books | 2006-2008 | scanned books | L
+- Bing Cashback | 2008-2010 | money back for shopping by search | L
+- SearchPerks! | 2008-2009 | gifts for searching | L
+- Bing Travel with Farecast | 2008-2013 | said whether an air fare would rise or fall | L
+- Microsoft Vine | 2009-2010 | alerts between neighbours in emergencies | P
+- Wallop | 2004-2008 | social network by invitation | P
+- MSN Groups | 1995-2009 | community pages | P
+- Microsoft Pinpoint | ?-? | directory of firms and consultants | B
+- Microsoft Research Maps (TerraServer) | 1998-2012 | public aerial photographs | L
+- Windows Marketplace | 2004-2008 | software shop | L
+- Windows Marketplace for Mobile | 2009-2012 | phone app shop | L
+- Windows Phone Store | 2010-2019 | phone app shop | L
+- Yupi | ?-? | Spanish language portal | G
+- Active Channel | 1997-? | web pages pushed to the desktop | U
+- BrowserChoice.eu | 2010-2014 | choose a browser, by European order | L
+- Skype Qik | 2014-2016 | group video messages | P
+- Skype WiFi | 2011-2017 | pay by the minute at hotspots | L
+- Lync, Outlook Groups, Office 365 Video (mobile) | ?-2018 | work groups on the phone | B
+- JobLens | 2011-? | jobs seen over the street in the camera | N
+- MixRadio | 2011-2016 | free personal radio with no account or adverts | L
+- Nokia Mail and Nokia Chat | ?-2015 | mail for simple phones | L
+- Microsoft Data Gathering | ?-? | field surveys by phone | B
+- Motion Data | 2014-? | steps counted by the phone | T
+- Modern Mayor; Climate Mission | ?-? | city games | G
+- Xbox SmartGlass | 2012-? | second screen for the console | L
+- Windows Phone App Studio | 2013-2017 | make an app without code | L
+- Microsoft TechRewards | ?-? | points for shop staff | B
+
+## C. Wikipedia: discontinued Windows components, rows not above (48 rows)
+
+- 3D Maze | 1995-2001 | screensaver | G
+- Active Desktop | 1997-2006 | live web content as wallpaper | L
+- ActiveMovie | 1996-? | plays video files | L
+- ActiveSync | 1996-2007 | syncs a pocket computer | L
+- Briefcase | 1995-2017 | keeps files the same on two computers | L
+- CAPICOM | ?-? | encryption for programmers | B
+- Cardfile | 1985-1995 | index cards for addresses and notes | L
+- CD Player | 1995-2000 | plays music discs | L
+- Clipboard Viewer and ClipBook | 1985-2003 | shows and keeps what you copied | L
+- Windows Desktop Update | 1997-? | web style shell | L
+- Direct cable connection | 1995-2006 | two PCs joined by a cable | L
+- Full Tilt! Pinball | 1995-2001 | pinball game | G
+- Hover! | 1995-? | game | G
+- HyperTerminal (HyperACCESS) | 1995-2006 | talks to modems | B
+- Imaging for Windows | 1995-2001 | scans and marks up pages | L
+- InkBall | 2002-2009 | pen game | G
+- Microsoft Fax | 1995-2001 | sends faxes from the PC | L
+- Microsoft Solitaire; Reversi | 1985-2012 | card and board games | G
+- Microsoft Tips | 2015-? | teaches Windows one tip at a time | U
+- MS-DOS 7 and 8 | 1995-2006 | system under old Windows | L
+- Next-Generation Secure Computing Base | 2002-2004 | locked hardware trust | U
+- NTBackup | 1995-2006 | backs up to tape or file | L
+- Program Manager; File Manager | 1990-2001 | old shell | L
+- Video for Windows | 1992-? | first video playback | L
+- Virtual DOS machine | 1993-? | runs old programs | N
+- Windows Address Book | 1996-2006 | contacts | L
+- Windows Anytime Upgrade | 2006-? | pays for a better edition | U
+- Windows Deployment Services | ?-? | installs many PCs | B
+- Windows Desktop Gadgets | 2007-2012 | small widgets; removed for security | L
+- Windows Easy Transfer | 2006-2015 | moves files and settings to a new PC | L
+- Windows File Protection | 2000-2006 | guards system files | B
+- Windows Meeting Space | 2006-2009 | shares a screen nearby | P
+- Windows Messaging | 1995-1999 | mail | L
+- Windows on Windows | 1993-? | runs 16-bit programs | B
+- Windows Ultimate Extras | 2007-2009 | extra toys for the dear edition | U
+- WinHelp | 1990-2006 | help files | B
+- Desktop Cleanup Wizard | 2001-2006 | tidies unused icons away | U
+- Dr. Watson | ?-2006 | crash reports for experts | B
+- Quick View | 1995-2000 | looks into a file without opening it | L
+- Windows Chat | 1993-2006 | typed chat on one network | P
+- Windows Contacts | 2006-? | contacts as files | L
+- Problem Steps Recorder | 2009-? | writes down your clicks as a guide with pictures | L
+- Phone Companion | 2015-2018 | helps join a phone to the PC | L
+- Windows Speech Recognition | 2006-2024 | dictation and control by voice | L
+- Recovery Console | 2000-2006 | repairs Windows by commands | B
+- Windows Fax and Scan | 2006-? | faxes and scans | L
+- Windows Mobility Center | 2006-? | laptop settings in one window | L
+- Winqual; Windows Rally; other plumbing | ?-? | for hardware makers | B
+
+## D. Features removed from Windows (Vista, 7, 8, 10, 11 lists; several hundred bullets, only those an ordinary person would notice) (46 rows)
+
+- Search Companion | 2001-2006 | animated dog helps you find files | U
+- Offline Favorites | 1997-2006 | keeps web pages to read with no connection | L
+- Filmstrip view | 2001-2006 | browse pictures in a strip | L
+- Startup and logon sounds of your own | 1992-2012 | your own sound at login | L
+- Party Mode in Media Player | 2003-2009 | locked full-screen jukebox for guests | N
+- Lyrics in Media Player | ?-2009 | words shown in time with the song | L
+- WordPad opens Word files | ?-2006 | reads .doc files | L
+- One-click network Repair | 2001-2006 | fixes a broken connection | L
+- SerialKeys | 1995-2006 | input by speech devices | N
+- Scraps on the desktop | 1995-2006 | drag a piece of text to the desktop, keep it | L
+- Stacks and saved searches in Explorer | 2006-2009 | piles files by author, date, tag | N
+- Import live video from a camera | 2006-2009 | copies camcorder tape | N
+- Windows DreamScene | 2007-2009 | moving wallpaper | L
+- Voice notes in Sticky Notes | ?-2009 | spoken note on the desktop | L
+- Windows Classic theme | 1995-2012 | old look | N
+- Aero Glass; Flip 3D | 2006-2012 | see-through windows | U
+- Start button (Windows 8) | 1995-2012 | came back in 8.1 | L
+- Unified search | 2006-2012 | one search for everything, came back | L
+- Bluetooth speaker role | 2009-2012 | PC plays the phone's music, came back in 2020 | L
+- Network Map | 2006-2012 | picture of the home network | N
+- Previous Versions of files | 2003-2012 | go back to yesterday's file | L
+- Windows Experience Index | 2006-2013 | one number for PC speed | U
+- Facebook and Flickr in Photos | 2012-2013 | pictures from everywhere together | L
+- Charms | 2012-2015 | side menu | U
+- Bing Food & Drink | 2012-2015 | recipes, page turned by waving a hand | A
+- Bing Health & Fitness | 2012-2015 | exercises and diary | T
+- Bing Travel app | 2012-2015 | destinations and fares | L
+- Location-aware printing | 2009-2015 | right printer at home and at work | L
+- Tap and Send | 2012-2015 | touch devices to share | L
+- Wi-Fi Sense | 2014-2016 | shares network passwords with contacts | P
+- 3D Builder | 2013-2017 | makes shapes for printing | N
+- Games Explorer | 2006-2018 | games in one folder | L
+- HomeGroup | 2009-2018 | shares files at home without setup | L
+- Messaging app sync | 2016-2019 | texts on the PC | L
+- Windows Timeline | 2018-2021 | scroll back through what you were doing | L
+- My People | 2017-2025 | favourite people on the taskbar | L
+- Live tiles | 2010-2021 | app icons that show news at a glance | L
+- Folder picture previews | 2001-2021 | small pictures on a folder | L
+- Wallpaper sync; settings roaming | 2012-2021 | same look on each PC | L
+- Tablet mode | 2015-2021 | touch layout | L
+- Wallet | 2015-2019 | pay with the phone | L
+- News and Interests | 2021-2021 | news on the taskbar | L
+- Taskbar on any side | 1995-2021 | moved back in 2026 | L
+- Math Input Panel | 2009-? | write a formula by hand | A
+- System Image Backup | 2006-? | copy of the whole PC | L
+- Microsoft Anna | 2006-2012 | reads text aloud | L
+
+## E. Microsoft Garage (the list on Wikipedia and names met in the press) (35 rows)
+
+- Snip | 2015-? | talk over a screenshot, share it as a film | L
+- Plumbago | 2016-? | handwriting notebook that smooths writing | L
+- 3-in-1 Dock | 2014-? | stand for a tablet PC | N
+- Tetra Lockscreen | 2014-? | useful tiles on the lock screen | L
+- Join Conference | 2014-? | dials you into a meeting by voice | B
+- SquadWatch | 2014-? | see where friends are | P
+- DevSpace | 2014-? | watch builds from the phone | B
+- InstaNote | 2014-? | always listening; saves the last 30 seconds you choose | K?
+- Receipt Tracker | 2014-? | reads receipts into a sheet | T
+- Torque (Cortana by a wrist twist) | 2014-? | ask by turning the watch | A
+- Next Lock Screen | 2014-2018 | launcher and agenda on the lock screen | L
+- Journeys & Notes | 2014-? | notes left by riders on the same route | P
+- Your Weather | 2014-? | weather in Chinese cities | A
+- Keyboard for Excel | 2014-? | number keys for sheets | B
+- Snap to Pin | 2015-? | saves articles by screenshot | T
+- Parchi | 2015-2017 | quick notes | T
+- Connections | 2015-2017 | keeps up relations with contacts | T
+- Mimicker Alarm | 2016-2017 | alarm stops only when you do a task | L
+- Sprightly | 2016-2017 | flyers and price lists from the phone | B
+- Hub Keyboard | 2016-2017 | find files and translate from the keys | L
+- Tossup | 2015-2017 | friends vote on where to go | P
+- Send | 2015-2018 | email as quick as chat | L
+- Invite | 2015-2018 | find a meeting time | P
+- Twist | 2015-? | talk by photographs | P
+- MyMoustache.net | 2015-? | adds a moustache | G
+- Fetch! | 2016-? | names your dog's breed | A
+- SandDance | 2016-? | charts for analysts | B
+- maker.js | 2015-? | drawings for cutters | B
+- Cache | 2015-2018 | keeps snippets and links across devices | L
+- Word Flow for iPhone | 2016-2017 | keys in an arc for one thumb | L
+- News Pro | 2016-2017 | news for your trade | L
+- Personal Shopping Assistant | 2017-? | compares prices | L
+- Group Transcribe | 2021-? | several phones write down who said what | P
+- Hearing AI | 2016-? | shows sounds to deaf people | L
+- What the register gives of Microsoft Hyperlapse | 2014-? | smooth speeded-up film from shaky video | L
+
+## F. Microsoft Home line, rows not above (23 rows)
+
+- Encarta Africana; 500 Nations; Ancient Lands | 1994-2001 | reference discs | G
+- Automap Road Atlas; AutoRoute Express | 1995-2013 | plans a road trip (see Streets & Trips) | L
+- Music Central; Complete Baseball; Complete NBA Basketball | 1994-1997 | reference discs | G
+- Complete Gardening | 1996-? | what to plant where | A
+- Reader's Digest Complete Do-It-Yourself Guide | 1996-? | how to mend the house | A
+- Oceans; World of Flight; Dinosaurs; Dangerous Creatures; Dogs | 1993-1996 | picture discs | G
+- Musical Instruments; Art Gallery; The Ultimate Robot; Frank Lloyd Wright | 1992-1995 | picture discs | G
+- Wine Guide | 1995-? | which wine | A
+- Julia Child: Home Cooking with Master Chefs | 1995-? | cooking films step by step | A
+- Composer Collection (Multimedia Beethoven and four more) | 1992-1995 | tells you what is happening while the music plays | K
+- Fury3; Hellbender; Deadly Tide; Golf; Arcade; Pinball Arcade | 1993-2001 | games | G
+- Flight Simulator (old line); Space Simulator | 1982-2009 | simulators, line revived in 2020 | G
+- The Magic School Bus (eight titles) | 1994-2000 | science adventures for children | G
+- The Ultimate Haunted House | 1993-? | game | G
+- Fine Artist | 1993-? | drawing for children | L
+- Ghostwriter Mysteries; P.J.'s Reading Adventures; Explorapedia | 1995-? | children's reading | G
+- Nickelodeon 3D Movie Maker | 1996-? | children make animated films | N
+- Plus! for Kids; Bob Plus Pack; Great Greetings | 1995-? | add-ons | G
+- My Personal Tutor | 1997-? | teaches a small child to read and count | L
+- Greetings Workshop; Home Publishing | 1996-2002 | cards and banners to print | L
+- Publisher Design Packs | 1993-? | templates | L
+- Scenes; SoundBits | 1992-1995 | wallpapers and sounds | G
+- Natural Keyboard; Home Mouse; Sound System 2.0 | 1993-1995 | hardware | L
+
+## G. MSN, Windows Live, Live Labs, Plus! parts, Lumia photo apps, research prototypes (35 rows)
+
+- MSN Money app | 2012-? | shares and money news | L
+- MSN Autos; MSN Travel; MSN Health apps | 2012-? | portal sections as apps | L
+- Windows Live Agents | 2007-2009 | chat robots about one subject | A
+- Windows Live Alerts | ?-2010 | news sent to mail or phone | L
+- Windows Live Barcode (Microsoft Tag) | ?-2015 | codes the camera reads | L
+- Windows Live Call | ?-2010 | calls from the PC | L
+- Windows Live Devices | 2008-? | manages syncing | L
+- Windows Live Events | 2007-2010 | party invitations | P
+- Windows Live Favorites | 2004-2009 | bookmarks on every PC | L
+- Windows Live Gallery | 2006-2011 | add-ons | L
+- Windows Live Groups | 2008-2013 | groups | P
+- Windows Live Home; Help Community | 2006-2013 | portal pages | L
+- Windows Live FolderShare | 2005-2010 | same files on your PCs with no cloud | L
+- Live Clipboard; Deepfish; Entity Extraction; Volta | 2006-2010 | lab trials for web makers | B
+- Listas | 2007-2010 | shared lists | T
+- Plus! Analog Recorder | 2003-2006 | records tapes and LPs, cleans, splits songs | L
+- Plus! Personal DJ | 2001-2006 | playlist from what you own by mood | L
+- Plus! Dancer | 2003-2006 | dancer on the desktop | G
+- Plus! CD Label Maker | 2001-2006 | prints covers | L
+- Plus! Sleep Timer; Alarm Clock | 2003-2006 | music to sleep and wake by | L
+- Lumia Cinemagraph | 2012-2016 | still photo with one moving part | L
+- Lumia Refocus | 2013-2016 | change the focus afterwards | L
+- Lumia Storyteller | 2013-2016 | photos laid on a map as a story | L
+- Lumia Creative Studio; Selfie; Panorama; Smart Shoot | 2012-2016 | photo edits | L
+- PhotoBeamer | 2013-2016 | throw a photo to any screen by a code | L
+- Microsoft SenseCam and MyLifeBits | 1999-? | worn camera keeps your whole day | N
+- Microsoft Courier | 2008-2010 | folding notebook, never sold | U
+- IllumiRoom; TouchLight | 2004-2013 | room as a screen, never sold | U
+- HomeOS | 2010-? | joins home devices | L
+- LiveStation | 2006-2016 | live television on the PC | L
+- Penny Black | ?-? | makes spam costly | P
+- Kodu Game Lab | 2009-? | children make games | N
+- WorldWide Telescope | 2008-? | fly through the sky, now open source | L
+- ChronoZoom | 2011-? | zoomable history of everything | N
+- Microsoft adCenter Labs | ?-? | tests for advertisers | B
+
+## Counts
+
+Rows: 471. A 23, B 111, G 35, K 4, K? 8, L 204, N 20, P 32, T 9, U 25
+
+## What became of the K and K? rows
+
+- Composer Collection: dug, handed back as the one candidate.
+- Xbox Fitness: dug, near miss. Camera coaches exist in number and nobody uses the small ones.
+- Microsoft Streets & Trips: dug, near miss. RV Trip Wizard and Furkot do it.
+- Microsoft Hohm: dug, near miss. Utilities now do it for their customers.
+- Microsoft Photo Story: dug a little, near miss. Many copies.
+- Microsoft Publisher: read about, near miss. A move to another program, not a new thing.
+- InstaNote: near miss. The project has already judged the same need.
+- Soundscape, 3D Movie Maker, MSN TV, Kinect, Office Assistant: looked at again from the register and general knowledge only, no page opened. Not kept: free copy exists and few need it; children only; a tablet does it; other body games are sold; disliked while it lived.
+
+## Rows not reached
+
+About 40 programming and research projects in Wikipedia's category "Microsoft Research" (compilers, languages, provers) are not listed one by one: all would be B. About 250 bullets in the "features removed" lists are settings and drivers and are not listed. Wikipedia's own category "Discontinued Microsoft software" and the categories for MSN and Windows Live did not open. Microsoft Garage's own page did not open, so its later projects (2017 to 2026) are mostly missing.

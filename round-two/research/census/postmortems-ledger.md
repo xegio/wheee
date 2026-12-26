@@ -1,0 +1,1978 @@
+# Ledger: collections of start-up post-mortems
+
+One line per product: name | years | what it did | code.
+
+Sources merged, duplicates joined: CB Insights (460 rows), IdeaProof data set (1066), Loot Drop (982), Failory cemetery (135), "Our Incredible Journey" farewell letters (198). Result: 1963 rows.
+
+How the codes were given, stated plainly:
+- A star (*) means the researcher gave the code by eye, for that row: 417 rows. These are the rows that looked like consumer software one person could use.
+- No star means a keyword rule gave the code from the register's own sector and description: 1546 rows. The rule is rough. It is right that these rows are businesses, networks, shops, cars, lenders and schools far more often than not, but a single unstarred code can be wrong, above all between B, P and L. The names and one-line descriptions of most consumer rows were read before the rule was trusted; the business rows were only skimmed.
+- "to 2016" means the register gives only the end or the date of the letter.
+- Descriptions are cut from the register and are sometimes clumsy.
+- A row that several registers name twice under different spellings may appear twice.
+
+Counts: B 928, L 537, P 349, A 55, G 35, T 29, N 19, U 8, K 3.
+
+- Musical.ly | 2014-2018 | Video-based social network | P *
+- Justin.tv | 2007-2014 | Online video streaming platform | P
+- Toys R Us | 1957-2021 | Toy, baby, and clothing retail store | L
+- Houseparty | 2011-2021 | Video-based social media app | P *
+- Xinja | 2017-2020 | ’s founding promise was to liberate a generation from the inertia | L
+- Quirky | 2009-2015 | Community-led invention platform | B
+- Atrium | 2017-2020 | Modern law firm for startups | A *
+- Glitch | 2009-2012 | set out to create a digital playground where creativity and collaboration | G *
+- Yogome | 2011-2018 | ’s core value proposition was to transform the way children engage | L
+- Tink Labs | 2012-2020 | set out to transform the hotel stay by bridging the digital | L
+- Daqri | 2010-2019 | ’s vision was to bring the power of augmented reality directly | L
+- Katerra | 2015-2021 | Transforming Construction Through Innovation | B
+- HubHaus | 2016-2020 | co-living startup based in California designed to create community-centric shared housing | P
+- ScaleFactor | 2014-2020 | Finance and accounting software for SMEs | L
+- Desti | 2012-2014 | travel and mapping iPad application employing AI technology to revolutionize the | A *
+- HotelsAroundYou | 2015-2019 | technology-driven platform aimed at the Indian market, offering last-minute and short-stay | P
+- HiGear | 2011-2011 | Private car-sharing club for luxury and sports cars | P
+- Zirtual | 2011-2015 | online platform that specialized in connecting busy entrepreneurs and business owners | P
+- RoomsTonite | 2013-2016 | pioneering platform in the last-minute hotel booking sector, specifically designed for | P
+- Secret | 2013-2015 | Online platform to share personal secrets | P *
+- Rafter | 2006-2016 | initially founded as BookRenter, targeting the educational sector by providing physical | B
+- Netscape | 1994-2008 | Developed enterprise software solutions | B
+- Sharingear | 2014-2020 | niche platform aimed at independent musicians, focusing on the logistics of | B
+- PepperTap | 2014-2016 | India's hyperlocal grocery delivery platform that promised to deliver groceries to | P
+- Zulily | 2009-2023 | Online retailer that offered daily deals | B
+- 37Coins | 2013-2015 | pioneering Bitcoin wallet service targeting emerging markets like the Philippines and | L
+- 99dresses | 2010-2014 | Virtual closet to trade fashion items | L
+- Admazely | 2012-2014 | Danish startup providing a platform tailored to small and medium-sized webshops | B
+- Alikolo | 2014-2017 | Indonesian eMarketplace founded to facilitate online shopping for consumers and provide | P
+- Anki | 2010-2019 | Building emotionally intelligent robots | L *
+- Appiterate | 2013-2015 | specialized in mobile marketing through precise and targeted user experiences, leveraging | B
+- Argyle Social | 2009-2013 | social media marketing tool targeted at enhancing customer engagement and lead | B
+- Aria Insights | 2008-2019 | Air vehicles for search and rescue missions | B
+- ArsDigita | 1997-2002 | web development firm established to cultivate online communities via its innovative | L
+- Auctionata | 2012-2017 | Online auction platform for art & luxury | L
+- Beepi | 2013-2017 | P2P used car online marketplace | P
+- Berg | 2005-2014 | Little Printer: small paper news for your home | N *
+- BitPass | 2002-2007 | Online payment system for digital content | L
+- Brisk | 2012-2016 | sophisticated online platform that sought to empower salespeople by aggregating and | B
+- Call9 | 2015-2018 | innovative healthcare startup that aimed to revolutionize emergency medical care within | B
+- ChaCha | 2006-2016 | innovative human-driven search engine service that launched in 2006, designed to | A *
+- Circa | 2011-2015 | short news; follow a story, see only new parts | U * (looked closer: modest audience)
+- CircleBack Lending | 2012-2016 | revolutionize the personal loan market by establishing an online marketplace that | P
+- Crowdmix | 2014-2016 | designed as an innovative music streaming platform that distinguished itself from | P
+- Dazo | 2015-2016 | originally known as TapCibo, was a food-tech startup based in Bangalore | P
+- Delicious | 2003-2017 | pioneering social bookmarking service that transformed how users stored, accessed, and | L *
+- Design Inc. | 2015-2018 | digital marketplace that efficiently connected freelance designers with clients seeking design | P
+- Digg | 2004-2012 | concept of democratized news curation through crowd-sourced voting, tapping into a | L *
+- Dinner Lab | 2011-2016 | Membership-based social dining experiment | B
+- Dinnr | 2012-2013 | transform the culinary experience for urban food enthusiasts by providing same-day | L
+- Dopplr | 2007-2009 | friends' trips | P *
+- DotCloud | 2008-2012 | innovative platform-as-a-service (PaaS) provider whose mission was to streamline application deployment | L
+- EventVue | 2007-2010 | revolutionize the way conference attendees network by providing a digital platform | P
+- Fab | 2009-2013 | Online design marketplace | P
+- Flowtab | 2011-2013 | Mobile app to order drinks on nightclubs | L
+- Flud | 2010-2013 | forward-thinking social news aggregator developed to enhance how individuals consumed news | A *
+- Formspring | 2009-2013 | Encouraged people to get to know each other | P *
+- FoundationDB | 2009-2015 | database | B *
+- Frankly | 2014-2016 | me was a social platform designed to foster engagement between Indian | P
+- Friendster | 2002-2015 | Social gaming site focused on entertainment | P
+- Fuhu | 2008-2015 | Inc. was a pioneering technology company known for its Nabi series | B
+- Gowalla | 2007-2013 | passport of places | P *
+- Grooveshark | 2006-2015 | Web-based on-demand music application | L *
+- HitMeUp | 2015-2018 | location-based advertising platform focused on enabling local businesses to boost sales | A *
+- Juicero | 2013-2017 | First home cold-pressed juicing system | L *
+- Karhoo | 2015-2016 | digital platform designed to aggregate taxi services, offering a transparent price | B
+- Kiko | 2003-2008 | Ajax-style online calendar application | L
+- Kitchit | 2012-2016 | on-demand dining platform that enabled users to book professional chefs to | P
+- Kno | 2009-2013 | Education software startup | L *
+- Koinex | 2017-2019 | India's first multi-cryptocurrency exchange, launching in 2017 during the global crypto | L
+- Laurel & Wolf | 2014-2019 | pioneering digital marketplace designed to democratize interior design by creating a | P
+- LayerVault | 2011-2015 | designed to transform how designers collaborate by providing a comprehensive platform | L
+- Leap Transit | 2013-2015 | Provider of private transit and offers bus services | B
+- Lookery | 2007-2009 | data analytics company that specialized in leveraging extensive demographic data primarily | B
+- Lumos | 2017-2020 | revolutionize the home automation industry by creating smart, internet-connected switches designed | L
+- Mailbox | 2011-2015 | swipe mail to zero | L *
+- Maple | 2014-2017 | High-quality food delivery startup | P
+- MatterFab | 2013-2017 | make metal-based additive manufacturing significantly more accessible through cost-effective 3D printers. | B
+- Monitor110 | 2003-2008 | Real-time internet monitoring services | B
+- Moped | 1998-2014 | Free messaging application | P
+- Move Loot | 2013-2016 | Furniture online marketplace | P
+- Munchery | 2010-2019 | Gourmet meals at your doorstep | P
+- MySpace | 2003-2010 | Social network based on personal user pages | P
+- Navdy | 2013-2017 | produced an aftermarket HUD (Heads-Up Display) device for vehicles, designed to | L *
+- OpTier | 2003-2015 | cloud-based enterprise software provider focused on Business Transaction Monitoring and Application | B
+- Parse | 2011-2017 | app back end | B *
+- Pixate | 2012-2016 | app prototyping | B *
+- Poliana | 2013-2016 | startup focused on enhancing political transparency in the United States. It | N *
+- PoliMobile | 2011-2014 | pioneering SaaS platform launched in 2011 that aimed to revolutionize political | B
+- PostRocket | 2010-2013 | Facebook page marketing platform | B
+- QBotix | 2012-2016 | enhance the efficiency of photovoltaic systems by deploying robotic technology to | B
+- Quibi | 2018-2020 | designed as a streaming platform completely optimized for mobile screens, offering | G *
+- Radar Radio | 2014-2018 | innovative London-based online radio station that served as a vibrant platform | L
+- Rdio | 2010-2015 | music streaming | L *
+- Reach.ly | 2010-2012 | analytics tool designed to provide e-commerce businesses with actionable insights into | B
+- RethinkDB | 2009-2016 | solve a critical pain point in the real-time web era: making | B
+- RewardMe | 2010-2013 | designed to transform local commerce by equipping businesses with a sophisticated | B
+- Salorix | 2009-2014 | pioneering platform in the arena of social media analytics, designed to | B
+- SchoolGennie | 2013-2014 | Provide data to schools about their pain points | B
+- SellanApp | 2012-2015 | crowdfunding platform designed to democratize the app development process by bridging | P
+- Selltag | 2014-2015 | Platform for people to sell and buy items | P
+- Seven Dreamers Laboratories | 2014-2019 | developed Laundroid, a home automation robot designed to wash, dry, iron | L *
+- Shipbeat | 2014-2016 | logistics solution specifically crafted for small to medium-sized e-commerce businesses. The | B
+- Shipitwise | 2015-2018 | ShipItWise developed a SaaS platform designed to provide instant freight shipping | B
+- Shuddle | 2014-2016 | on-demand ride service tailored for parents in need of a reliable | P
+- Shyp | 2013-2018 | On-demand shipping startup | P
+- Sidecar | 2011-2015 | Provided B2B delivery transportation network | B
+- Sip | 2017-2019 | daily tech news in a few cards | L *
+- Skully | 2013-2016 | Augmented reality motorcycle helmets | B
+- SpoonRocket | 2013-2016 | Next-gen, ultra-fast delivery platform | L
+- Sprig | 2013-2017 | Online app that provided healthy organic meals | L
+- Springpad | 2008-2014 | digital organization tool that allowed users to collect, organize, and access | T *
+- Stayzilla | 2005-2017 | tapped into India's massive domestic travel market by aggregating budget accommodations—homestays | P
+- Stereomood | 2008-2015 | developed a music streaming platform that differentiated itself by curating playlists | L *
+- Stratolaunch | 2010-2019 | Launching rockets into space from airplanes | B
+- Sunrise | 2012-2016 | calendar | T *
+- Take Eat Easy | 2013-2016 | on-demand food delivery platform aimed at elevating the dining experience by | P
+- TeeBeeDee | 2007-2010 | early social network designed to cater specifically to the over-40 demographic | P
+- Teforia | 2014-2017 | revolutionize the traditional tea brewing experience by integrating state-of-the-art technology. The | L *
+- Theranos | 2003-2018 | Consumer healthcare technology company | L
+- Tilt | 2012-2017 | group money collection | P *
+- Totsy | 2009-2013 | online flash sale platform designed specifically for the economic downturn, focusing | L
+- Transpose | 2012-2018 | initially launched as KustomNote, was designed as an alternative to the | L *
+- Turntable.fm | 2011-2013 | Online interactive platform for DJs and listeners | P *
+- Tutorspree | 2010-2013 | Web-based tuition services | B
+- Utrip | 2012-2019 | AI-powered platform designed to transform travel planning into a highly personalized | A *
+- Verelo | 2012-2013 | Canadian startup offering comprehensive website monitoring solutions, allowing users to keep | B
+- Vine | 2012-2017 | Platform to share short looping video clips | P *
+- Vreal | 2015-2019 | pioneering venture in the virtual reality space, crafting a platform akin | L
+- Wantful | 2011-2013 | e-commerce platform that aimed to revolutionize the gift-giving market by leveraging | B
+- Wattage | 2013-2015 | pioneering platform focused on democratizing hardware design. It aimed to empower | L *
+- Wesabe | 2005-2010 | Personal finance management website | T *
+- WOW Air | 2011-2019 | low-cost airline based in Iceland, launched with the intention of making | L
+- Yik Yak | 2013-2017 | Anonymous location-based social network | P *
+- Zoomo | 2014-2016 | Bangalore-based startup that sought to revolutionize the Indian used car market | P
+- Koyo | to 2023 | Open banking lender Loans winds down after failing to raise funding Digital | L
+- Intergalactic Therapeutics | to 2023 | once buzzy gene therapy startup lays off staff and shuts down said | B
+- Multichain | to 2023 | Crypto Project Shuts Down, Says CEO Arrested in China Cross-chain router protocol | L
+- Recur | to 2023 | RECUR, once worth more than $300 million, is just the latest NFT | L
+- Casai | to 2023 | inspired by Mexico and Brazil folded at the end of July. The | B
+- XACT Robotics | to 2023 | shuts down, lays off 65 — a medical robotics startup — shut | B
+- 54gene | 2019-2023 | After raising $45 million, African genomics startup, 54Gene, shuts down Genomics startup | B
+- Fronted | to 2023 | Startup founded by Apple and Monzo execs wanting to disrupt rental market | L
+- Resson | to 2023 | Mahindra & Mahindra’s Canada-based associate firm Aerospace winds up operations — a | B
+- BAKX Therapeutics | to 2023 | UPDATE: Cell death biotech BAKX dissolves in ‘challenging funding environment,’ ends Ipsen | B
+- Zume | 2015-2023 | $500 million robot pizza startup you never heard of has shut down | L
+- IRL | 2017-2023 | Unicorn social app to shut down after admitting 95% of its users | P
+- Vedere Bio II | to 2023 | unable to replicate past work that led to Novartis acquisition, closes up | B
+- Fuzzy | to 2023 | San Francisco startup shuts down after raising $80 million Pet healthcare company | P
+- Buzzer | 2020-2023 | launched in 2020 as a sports streaming platform designed to deliver | L
+- Cana Technology | to 2023 | Cana, The Startup Building a Make-Any-Drink Beverage Printer, Shuts Down Cana One | L *
+- Wyre | to 2023 | Operations Update Cryptocurrency infrastructure platform announced that it was winding down in | B
+- Summation Bio | to 2023 | RA Capital-backed gene therapy startup shuts down Gene therapy biotech closed down | B
+- Seeker Biologics | to 2023 | 5AM Ventures-backed biotech startup shuts down — a 5AM Venture spinoff focused | B
+- Tessera | to 2023 | Paradigm-Backed NFT Ownership Platform is Shutting Down , Escher NFT trading platform | L
+- Mandolin | to 2023 | Livestream Platform Shuts Down After Three Years — a platform for live | L *
+- Goldfinch Bio | to 2023 | falls from the sky after failing to find a path forward for | B
+- Mindstrong | 2014-2024 | digital phenotyping for mental health, using smartphone interaction patterns (typing speed | L *
+- Aristea Therapeutics | to 2023 | Faced with safety issues over inflammation drug, AstraZeneca spinout Aristea closes shop | B
+- CODA Biotherapeutics | to 2023 | Biotech pain continues as Versant, MPM gene therapy startup calls it quits | B
+- Tascent | to 2023 | Market difficulties take Biometric authentication startup shut down in March. Founded in | L
+- New Age Meats | to 2023 | Cultivated meat maker New Age Eats shuts down — a cultivated meat | P
+- Food Rocket | to 2023 | Shuts Down as Ultrafast Delivery Faces Reckoning Continuing a recent startup failure | B
+- Clim8 | to 2023 | Sustainable investment fintech shutters Sustainable investment app shut down at the end | L
+- TenureX | to 2023 | Fintech startup shuts down after funding dries up Correspondent banking platform closed | L
+- Formfunction | to 2023 | to shutter marketplace amid Solana NFT slump Solana NFT marketplace announced its | P
+- Argo AI | 2016-2022 | deliver Level 4 autonomous driving technology at scale, positioning itself as | L
+- Faze Medicines | to 2023 | Third Rock-backed shutters two years after launch — a biotech startup focused | B
+- Triplet Therapeutics | to 2023 | Atlas-backed gene-silencing startup winds down In mid-October, reports indicated that , a | B
+- Nuri | to 2023 | German Crypto Exchange Shuts Down — a crypto bank formerly known as | L
+- GloriFi | to 2023 | Neobank shuts down following turbulent launch — a neobank for conservatives — | L
+- Fifth Season Collection | to 2023 | Vertical farming robotics startup Fifth Season shuts down October also saw the | B
+- ProntoPiso | to 2023 | La ‘start up’ echa el cierre cinco años después — a proptech | B
+- Kite | 2014-2024 | With ’s demise, can generative AI for code succeed? AI-assisted coding startup | A
+- Curb Food | to 2023 | EQT-backat ”spökkök” lägger ned verksamheten Building on last year’s series of food | P
+- Brodmann17 | to 2023 | Computer vision technology startup has shut down Computer vision tech startup shut | B
+- CommonBond | to 2022 | Student loan startup is quietly winding down operations after the pandemic’s interest | L
+- Reali | 2015-2022 | to close down, reveals job cuts , a real-estate marketplace, stated that | P
+- Quillion Tech | to 2022 | CPU Chip Company nology Ceases Operations Mid-way through Q3’22, notified its employees | B
+- Kitty Hawk | 2010-2022 | Flying-Car Startup Kittyhawk to Shut Down Flying car startup , founded by | L
+- Bank North | to 2022 | SME neobank goes bust after failing to raise Series B Neobank was | L
+- Modsy | 2015-2022 | I-powered 3D interior design visualization, allowing homeowners to upload photos of | A *
+- ShopX | 2015-2022 | attacked the massive inefficiency in India's retail distribution: the 12+ million | L
+- Bolt Mobility | to 2022 | Micromobility startup Bolt abruptly shuts down in several cities — the e-bike | L
+- Propzy | 2016-2022 | Vietnam's ambitious attempt to modernize real estate transactions through a full-stack | B
+- B3i Services | to 2022 | Major insurers pull the plug on B3i insurance blockchain consortium B3i was | B
+- Wriggle | to 2022 | Bristol restaurant app closes down for good following pandemic Restaurant discovery app | L
+- Airlift | to 2022 | Pakistan’s top startup, shutting down following funding crunch Pakistan-based — a ridesharing | B
+- Butler | to 2022 | shows hundreds of employees the door after raising $50M for room service | P
+- Volt Bank | 2017-2022 | ustralia's first neobank to receive a full banking license from APRA | L
+- Wingocard | to 2022 | Teen financial literacy app shuts down , a personal finance platform for | L
+- BeyondMinds | to 2022 | AI startup shutting down, laying off all 65 employees In a scenario | A
+- Fast | 2019-2022 | eliminate checkout friction entirely with a universal one-click checkout button that | B
+- Zero Grocery | to 2022 | Delivery Startup Suddenly Folds, Leaving Food Business Owners With Thousands in Unpaid | L
+- Munchies | to 2022 | Unilever-backed quick commerce startup shuts operations — a 30-minute delivery startup — | L
+- Fridge No More | to 2022 | Grocery Startup Shutters in Failed DoorDash Deal Fifteen-minute grocery delivery startup shuttered | L
+- Lido Learning | 2019-2022 | solve India's K-12 education crisis through small-group, live online classes that | L
+- Humm | to 2022 | closes, but tech lives on , a once-promising graduate of the UC | B
+- Nice Tuan | 2018-2021 | China's ambitious attempt to challenge Meituan's dominance in the group-buying and | P
+- Movez | to 2022 | Sport-tech startup shutting down due to Roman Abramovich sanctions – an augmented | B
+- OnwardMobility | to 2022 | BlackBerry revival is officially dead as shuts down had hoped to help | B
+- Protonn | to 2022 | Digital solutions startup shutdown in less than a year after raising $9 | B
+- Local Motors | to 2022 | startup behind the Olli autonomous shuttle, has shut down Olli — the | L
+- Neufund | to 2022 | Once Promising German Digital Security Platform Shuts Down , a developer of | B
+- askRobin | to 2022 | Estonian FinTech startup shuts down after reaching almost 2M customers Estonia-based was | P
+- Ikos | to 2022 | ’ ‘winding down’ of operations comes after years of rapid growth for | B
+- LendUp | to 2022 | CFPB shuts down payday lender it calls ‘a darling’ of venture capital | B
+- Binance | to 2022 | shuts down Singapore cryptocurrency exchange Singapore In mid-December 2021, announced that it | L
+- 1520 | to 2021 | Instant delivery startup reportedly closes its doors — a rapid grocery delivery | B
+- Apervita | to 2021 | ceases operations , a health analytics startup, closed its doors in October | B
+- Yunniao | to 2021 | Logistics unicorn backed by U.S. investors goes bankrupt Same-city logistics company went | B
+- Payvision | to 2021 | ING Phases out ING announced that it would begin the shutdown of | L
+- YCloset | to 2021 | Alibaba-backed fashion rental app shuts down after five years — a fashion | L
+- KupiVIP & Mamsy | to 2021 | Russian Online Retail Pioneer KupiVIP Shuts Down Discount e-commerce retailer KupiVIP and | L
+- Abundant Robotics | to 2021 | US: fruit harvesting robot company shuts down Robotic apple harvester developer announced | B
+- Yelo | to 2021 | Exclusive: Matrix-backed neo-banking app shuts down July 2021 saw the closure of | L
+- Orthrus Studios | to 2021 | Distant Kingdoms dev shuts down after entire team is laid off Scotland-based | L
+- Clickety | to 2021 | Closing At the end of August, project management tool announced it would | T
+- Mastree | to 2021 | Unacademy shuts after a year of acquisition Unacademy shut down online learning | L
+- Madefire | to 2021 | Digital comics startup is shutting down , a digital comics startup, entered | G *
+- Aerion Corporation | to 2021 | Aerion Supersonic shuts down, ending plans to build silent high speed business | B
+- Periscope | to 2021 | Farewell, , the livestreaming app that popularized mobile livestreaming, shut down at | P *
+- SuperData Research | to 2021 | Nielsen to Shut Down its SuperData Gaming Division Market intelligence provider was | L
+- Hubba | to 2021 | To Shut Down Canada-based e-commerce startup shut down in February 2021. The | B
+- Hey Tiger | to 2021 | Farewell Letter From Our Founder, Cyan Ta’eed Ethical chocolate brand announced its | B
+- Beam | to 2021 | FTC shuts down savings app under tentative settlement Mobile savings app was | B
+- JAAK | to 2021 | Early blockchain music startup Jaak has shut down UK-based blockchain music startup | B
+- V1 Interactive | to 2021 | Disintegration developer shuts down Video game developer announced its closure in March | L
+- Aura Financial | to 2021 | Hammered by pandemic, consumer lender Aura shuts down Latino-focused consumer lender | B
+- Loon | 2011-2021 | Alphabet punctures internet balloon project , the high-flying internet balloon project spun | L
+- GoBear | to 2021 | Financial services firm closing business Despite having raised $17M in fresh funding | L
+- Quantopian | to 2021 | Crowdsourced Quant Fund Fizzles in Era of Democratized Trading Quantitative trading platform | P
+- AWOK | to 2021 | Dubai’s Awok shuts down just a year after raising $30 million Series | L
+- Brideside | to 2021 | Wedding apparel retailer abruptly shuts down Launched in 2013, wedding and bridesmaid | P
+- Joonko | to 2021 | fintech company to cease operations after only 12 months of existence Berlin-based | L
+- TerrAvion | to 2021 | Abruptly Files For Bankruptcy, Ceases Operations Agtech imaging startup folded abruptly in | B
+- Rubica | to 2021 | Seattle cybersecurity startup shuts down after running out of cash Cybersecurity startup | B
+- Haven | to 2021 | mazon-Berkshire-JPMorgan venture to disrupt health care, is disbanding after 3 years | L
+- TenX | to 2021 | Crypto payment and wallet project shuts down Cryptocurrency payments startup is sunsetting | L
+- Lumina Networks | to 2021 | SDN startup closes shop, citing Covid-19 impact , a provider of open | P
+- Starsky Robotics | 2016-2019 | autonomous trucking company aiming to revolutionize the logistics industry by combining | B
+- Essential Products | 2015-2020 | Essential promised a premium, modular smartphone ecosystem that would eliminate device | L *
+- Jumpshot | to 2020 | Avast Antivirus Is Shutting Down Its Data Collection Arm, Effective Immediately Avast | L
+- Sorabel | to 2020 | Indonesian fashion e-commerce startup to shutter operations Fashion e-commerce startup was unable | L
+- Hollar | to 2020 | Online dollar store to wind down Launched in 2015, — backed by | L
+- The Outline | to 2020 | ttempt to build a bolder kind of news site, appears to have | G *
+- Stay Alfred | to 2020 | to permanently close down Apartment rental startup was hit hard by the | L
+- Stockwell | to 2020 | I-vending machine startup formerly known as Bodega, is shutting down July 1 | A
+- Pillow and ApartmentJet | to 2020 | Expedia Shuts a Short-Term Rental Biz It Created From 2 Acquisitions In | L
+- Mixer | to 2020 | Microsoft is shutting down and partnering with Facebook Gaming Acquired in 2016 | P
+- Lasso | to 2020 | Facebook is dumping its failed TikTok clone to make way for its | B
+- Trover | to 2020 | Photo-sharing startup , started by Rich Barton and acquired by Expedia, is | P *
+- Sienna Biopharmaceuticals | to 2020 | to shut down by end of week California-based had raked in $86M | B
+- Vicis | to 2020 | N.F.L.’s Favorite Helmet Maker Is in Financial Trouble Football helmet maker entered | L
+- Stratoscale | to 2020 | closes down, lays off 60 Once valued at nearly $90M, developed data | B
+- Hipmunk | to 2020 | flight search sorted by agony | L *
+- IgnitionOne | to 2020 | How , an adtech company that holding company Dentsu bought for $275 | B
+- Omni | to 2020 | storage & rentals fails, shutters, sells engineers to Coinbase Storage and rental | L
+- Miaoshenghou | to 2020 | closes all 80 stores; another fresh food e-commerce company folds Fresh food | L
+- Juno | to 2020 | Gett Announces Closure of and Strategic Partnership With Lyft New York ride-hailing | P
+- CrediFi | to 2020 | RE data startup to shut down following failed sale Commercial real estate | L
+- Kettlebell Kitchen | to 2020 | Shuts Down Its Prepared Meal Delivery Service Meal kit startup , which | L
+- Vaniday | to 2020 | Rocket-Internet backed salon booking service Singapore shuts shop Beauty booking platform shut | L
+- Coolest Cooler | 2014-2019 | Crowdfunding disaster is shutting down and blaming tariffs for its downfall Widely | P
+- Inboard Technology | to 2020 | Electric skateboard startup Inboard is for sale and all employees have been | L
+- Spacious | to 2020 | WeWork is shutting down a restaurant coworking startup it acquired only 4 | B
+- 8tracks | to 2020 | To everything there is a reason After 11 years, music streaming platform | L *
+- uBiome | 2012-2019 | tapped into the emerging consumer fascination with personalized health and the | L *
+- Singulex | to 2019 | East Bay blood testing company closes, laying off 71 Medical testing startup | L
+- Reach Robotics | to 2019 | – End of the Road , the startup behind gaming robot MekaMon | B
+- Oryx Vision | to 2019 | Low-Cost LiDAR Startup Shuts Down Israel-based lidar startup made the unusual move | B
+- Pellion Technologies | to 2019 | death of a promising battery startup exposes harsh market realities Rechargeable battery | B
+- Phytelligence | to 2019 | Ag tech startup shuts down after losing dispute over Cosmic Crisp apple | B
+- DocTalk | to 2019 | Matrix Partners-backed health-tech startup winds up operations , an India-based startup backed | L
+- Homepolish | to 2019 | Instagram Versus Reality at Failed Interior-Design Start-up , a customizable interior design | B
+- Mac & Mia | to 2019 | Kids’ Clothing Startup Shuts Down Kids’ apparel delivery service announced it would | L
+- Panda TV | 2015-2019 | China's premium live-streaming platform for gaming and esports content, founded by | L
+- Roadstar.ai | to 2019 | Rise and Fall of a Self-Driving Startup Autonomous vehicle startup was developing | L
+- Lesara | to 2019 | No investor found: ’s online store is now offline The German online | L
+- Crazy Teacher | to 2019 | “” announced that it will stop operating Chinese home tutoring app — | L
+- Arivale | to 2019 | Scientific wellness startup closes abruptly in ‘tragic’ end to vision to transform | L *
+- Shoes of Prey | 2009-2019 | tapped into a powerful psychological desire: the fantasy of being your | B
+- HomeShare | to 2019 | Closing Its Doors Homeshare aimed to help users find affordable accommodation but | L
+- Fabric | to 2019 | automatic diary from places, photos and people | L * (phone journals and maps history)
+- Aiwujiwu | to 2019 | Chinese Online Property ‘Unicorn’ Shuts Down While no official statement has been | B
+- Arrivo | to 2019 | Hyperloop startup is shutting down The company hasn’t announced its shutdown, but | B
+- Chariot | to 2019 | Important Update from The Ford-owned shuttle transportation company announced its decision to | B
+- Fifth Dimension | to 2019 | Predictive Analytics Company Shuts Down According to Israel’s CTech: Tel Aviv-based predictive | B
+- Lighthouse AI | to 2019 | Lights out ’s CEO Alex Teichman shared a farewell message on the | L *
+- Naya Health | to 2019 | Breast pump start-up shuts down after failing to raise money The women’s | L
+- Onavo | to 2019 | Apple removed Facebook’s from the App Store for gathering app data The | L
+- Poppy Care Company | to 2019 | With Heavy Hearts, Poppy is Discontinuing its Services The platform connecting families | B
+- SCHAFT | to 2019 | Google parent to pull plug on bipedal robot development The Google-owned robotics | B
+- Sophia | to 2019 | has closed The company, which sought to match people with life counselors | B
+- Airware | to 2018 | Drone startup crashes, shuts down after burning $118M In a statement, drone | L
+- Alta Motors | to 2018 | reportedly shutting down production of [its] electric motorcycles The company hasn’t announced | L
+- CanadaDrugs.com | to 2018 | Fake meds draw concerns from online pharmacy users The circumstances of the | B
+- CloudMine | to 2018 | Center City’s , $6M in debt, files for bankruptcy An email statement | B
+- Defy Media | to 2018 | home of YouTube superstars Smosh, is shutting down The digital media company | L
+- Driver | to 2018 | ‘We ran out of money’ The company, which sought to match patients | B
+- Eleven James | to 2018 | What’s Happening to Subscription Watch Club ? Reports describe the quiet shutdown | B
+- Fastbee | to 2018 | I’d do it all over again, says founder of failed start-up founder | L
+- Halo+ Smoke Alarm | to 2018 | Dear Halo customers Halo said goodbye to customers in a post: It | L *
+- Henri Bendel | to 2018 | L Brands Takes Action to Increase Shareholder Value – Announces 2019 Closure | L
+- Liquavista | to 2018 | Amazon has shut down The Digital Reader confirmed the screen tech company’s | B
+- Path | 2010-2018 | small-circle social network | P *
+- Seatwave | to 2018 | GET ME IN! and are shutting down Ticketmaster addressed the shutdown of | P
+- Treato | to 2018 | Israeli medical intelligence startup shuts down The Israeli medical intelligence startup shuttered | A *
+- Wimdu | to 2018 | Rocket Internet’s Airbnb clone, to shut down this year ‘facing significant business | P
+- Wonga | 2006-2018 | promised instant, frictionless microloans (£50-£1000) delivered in minutes through a fully | L
+- Apprenda | to 2018 | Troy-based stopping operations, investor says Safeguard CEO and president Brian Sisko gave | L
+- Chef’d | to 2018 | Meal-kit company suddenly shut down and laid off its hundreds of employees | L
+- Bluesmart | 2013-2018 | tapped into the intersection of IoT hype, millennial travel culture, and | L *
+- CareSync | to 2018 | shuts down posted the following message on its website: This was a | L *
+- Lantern | 2019-2022 | analytics platform focused on providing comprehensive media consumption insights to content | L *
+- StumbleUpon | to 2018 | one button to a web page you may like | L * (looked closer: near miss)
+- Cambridge Analytica | to 2018 | and Scl Elections Commence Insolvency Proceedings and Release Results of Independent Investigation | L
+- OSSIC | to 2018 | Very Sad Goodbye posted a message on its Kickstarter page explaining why | L *
+- DaWanda | to 2018 | Letter From The CEO Founder and CEO Claudia Helming shared this message | P
+- Fieldbook | to 2018 | Shutting Down In a Medium post, the executive team at explained its | B
+- Puddle | to 2018 | Peer to Peer Micro-Credit Site Shuts Down The company sent out an | P
+- DASH Stores | to 2018 | Closing Our DASH Doors Kim Kardashian West spoke for her sisters (and | L
+- Ivanka Trump | to 2018 | Closes $100 Million Fashion Business released the following statement about her brand | L
+- Klout | to 2018 | Sunsetting CEO of parent company Lithium Peter Hess posted a message on | P *
+- Doughbies | to 2018 | Team is moving on The team from recorded a short video explaining | L
+- Weddington Way | to 2018 | has closed On their website, announced its closure to customers: We are | B
+- Coinprism | to 2018 | ‘Colored coins’ startup is shutting down web wallet In an email to | L
+- Kuvée | to 2018 | $178 wine bottle that connects to Wi-Fi raised $6 million from investors | L *
+- IntroNet | to 2018 | experienced startup founder learns some new lessons Mike Krupit, CEO of | B
+- Chorus | to 2018 | Dick Costolo explains why he shut down his fitness startup after 8 | L
+- Sansaire | to 2018 | High-tech cooking startup shutting down, ceasing production of new sous vide device | B
+- Baroo | to 2018 | Pet care startup shuts down as competitors raise hundreds of millions AmericanInno | L
+- Zoomer | 2014-2017 | on-demand food delivery service that aimed to optimize delivery speed and | B
+- Otto | to 2018 | So close. digital locks Smart lock startup CEO Sam Jadallah wrote a | B
+- Vidme | to 2018 | Goodbye for now video platform Many creators with millions of subscribers on | P
+- Doppler Labs | 2013-2017 | earbuds that turned chosen real-world sounds up or down | K * (candidate 2)
+- Blin.gy | to 2017 | My Mobile AR Start-Up Died So Yours Doesn’t Have To App founder | B
+- Jawbone | 1999-2017 | to Be Liquidated as Rahman Moves to Health Startup The Information broke | L *
+- Hello | to 2017 | Goodbye, . ‘s Sense smart sleep sensor It’s with a heavy heart | T *
+- Pearl Automation | to 2017 | Auto startup Pearl shuts down ‘s wireless rear-view camera Pearl’s demise was | L *
+- Wikimart | to 2017 | How .ru went bankrupt after raising dozens of millions ‘s B2C e-commerce | P
+- Fresco News | to 2017 | When the money runs out ‘ social reporting platform The Outline referenced | P
+- Doorman | to 2017 | Package delivery startup is shutting down Excerpts from a TechCrunch report: The | L
+- Raptr | to 2017 | shutting down this month , the online optimization platform founded by former | G
+- Markafoni | to 2017 | Naspers e-commerce firm to shut down was an online shopping destination for | L
+- Imzy | to 2017 | nicer Reddit, is shutting down lmzy was created by former Reddit employees | P *
+- HomeHero | 2013-2017 | HomeHero was a marketplace platform connecting families with vetted, professional caregivers | L *
+- BTCjam | to 2017 | Sets Closing Date. Users May Withdraw Stored Bitcoin until July BTCJam | P
+- AudienceScience | to 2017 | Shuts Its Doors Less Than A Month After P&G Client Loss “ | L
+- Bridj | to 2017 | Out of Aces. “We made the strategic choice to pursue a deal | B
+- Quixey | 2009-2017 | closure reportedly due to Alibaba debt deal , which revealed last month | A *
+- AOptix Technologies | to 2017 | It’s Lights Out for AOptix Long-time Free-Space Optics (FSO) player AOptix has | L
+- Quidsi | to 2017 | Amazon Pulls Apps After Announcing Plan To Shut Down All Sites After | L
+- Mobeam | to 2017 | “Death of Paper Coupons” Will Have to Wait Another company’s dreams of | L *
+- Guvera | 2008-2017 | ad-supported music streaming platform that attempted to disrupt Spotify and Pandora | L *
+- snapCard | to 2017 | Wyre Pivoted Away from Consumer Bitcoin Payments “We had to look at | L
+- Aquion Energy | to 2017 | Files For Chapter 11 Bankruptcy Company CEO, Scott Pearson, commented: “Creating a | B
+- Table8 | to 2017 | Restaurant Reservation Startup Is Shutting Down (aka TableNow) posted the following note | B
+- LOYAL3 | to 2017 | Discount Brokerage Loyal3 Shutting Down Loyal3, a commission-free brokerage that initially emphasized | L *
+- Plastc | 2014-2017 | consolidate every credit card, debit card, loyalty card, and gift card | L *
+- Rithmio | to 2017 | watch recognised and counted any gym exercise | T * (a log of workouts)
+- Dealstruck | to 2017 | Why is Finance for Small Business Still Broken? closed its doors after | B
+- Shoes.com | to 2017 | Vancouver’s shuts down operations Doug Stephens, founder of consultancy Retail Prophet, said | L
+- Lily Robotics | to 2017 | dventure Comes to an End In the past year, the Lily family | B
+- VidAngel | to 2017 | Just Crowdfunded $10M Using Reg A+ & Now Court Orders Video Streaming | L *
+- App.net | to 2017 | shutting down Ultimately, we failed to overcome the chicken-and-egg issue between application | P *
+- TaskBob | to 2017 | Home services startup Taskbob shuts shop …a solid [home services] business is | L
+- ChangeCoin | to 2017 | ChangeTip Shutting Down We’ve explored dozens of options [to stay in business] | B
+- Buildzar | to 2017 | Exclusive: Building materials marketplace shuts down started off as a pure-play B2C | P
+- Vinaya | to 2017 | lot more wearable woe as restructures and seeks pivot to b2b Whilst | L *
+- Besomebody | to 2017 | Boston startup , once featured on ‘Shark Tank,’ shuts down app Shaikh | B
+- BriefMe Media | to 2017 | Unfortunate News In short, due to a lack of funding, we are | G
+- Angel Sensor | to 2017 | Open source wearable Angel shuts down We’ve been through a really rough | L *
+- Loanbase/BitLendingClub | to 2017 | BitLendingClub Closing Soon Due to Regulatory Pressure We’ve worked extremely hard to | P
+- Rendeevoo | to 2017 | no more … we never managed to raise the next round in | B
+- Omniref | to 2017 | Y Combinator-backed is shutting down on January 31, 2017 This isn’t how | B
+- Bitphone | to 2017 | closing due to regulatory requirements bitphone After 1.5 years in operation, bitphone.net | L
+- All Romance eBooks | to 2017 | Shutting Down It is with a great sadness that we announce the | B
+- Opsh | to 2017 | Final Farewell From The Founders …ultimately we fell victim to the notoriously | L
+- Plain Vanilla Games | to 2017 | Plain Vanilla Closes Shop, Lays off Staff In 2015 it was announced | G *
+- Pixelmage Games | to 2017 | Hello Hero’s Song Players For the last year, our team has worked | L
+- Scarf | to 2017 | Alberta Health Services shuts down innovative meal-sharing system Alberta Health Services issued | P
+- Shelfie | to 2017 | photo of your shelf, cheap e-books of it | N * (looked closer: needs publishers)
+- The Social Radio | to 2017 | #TheParrot says goodbye! began as a side project … raised money as | L *
+- WhatsOnRent | to 2017 | Exclusive: Online rental marketplace shuts shop; returns 50% funding “The shutdown was | P
+- Vrideo | to 2017 | Taking Our Goggles Off With only $2 million raised, we’ve accomplished all | P
+- The Happy Home Company | to 2016 | photo of a home problem, they got it fixed | A * (photo and question to an assistant)
+- SunEdison | 1959-2016 | How went from Wall Street star to bankruptcy at its core is | B
+- Wash.io | 2013-2016 | Washio Shuts Down Its On-Demand Dry Cleaning Service “We generated millions in | P
+- Drugstore.com | to 2016 | Walgreens to Shut Down , Focus On Own Website [Walgreen’s wants] to | B
+- Maximum Play | to 2016 | MaxPlay lays off almost all workers as game engine startup switches to | G
+- Gozoomo | to 2016 | Millions still in the bank, GoZoomo shuts shop, returns VC money. The | B
+- Picturelife | to 2016 | Photo-storage service shuts down 18 months after being acquired Nobody is interested | L *
+- Hivebeat | to 2016 | Why we’re shutting down and what we’ve learned along the way We’ve | B
+- Electroloom | to 2016 | Thanks and farewell The bottom line is that we simply do not | L *
+- MobileIgniter | to 2016 | to Shut Down After Five Years and Multiple Pivots What we found | B
+- Sonitus Medical | to 2016 | CMS Killed My $80M Venture-Backed Startup We took a prevalent surgical treatment | B
+- Gawker Media | to 2016 | Gawker Says Goodbye With Emotion and Defiance I wish I’d known how | G *
+- Kitchensurfing | to 2016 | On-demand chef service shuts down The startup had originally allowed customers to | P
+- BlackJet | to 2016 | Celeb-backed Is Grounded. Again. “We probably did more with less than anyone | B
+- Yeloha | to 2016 | Lights Out for – Why We Shut Down the Solar Sharing Network | P *
+- SharpScholar | to 2016 | We Shut Down Our Edtech Startup. Here’s What We Learned. The stakeholders | B
+- Backplane | to 2016 | Lady Gaga’s startup burns out and sells assets The problem was that | L
+- Jumio | to 2016 | Identity verification startup files for bankruptcy, will sell assets to early backer | L
+- TrustBuddy | to 2016 | Loses Trust. Peer to Peer Platform Closes Following “Suspected Misconduct”, Swedish Police | B
+- Fashion Project | to 2016 | After laying off most of its staff, clothing resale startup regroups [CEO | B
+- PostGhost | to 2016 | Post Ghost Shutdown: An Open Letter to Twitter On July 6, 2016 | N *
+- Chef Nightly | to 2016 | food delivery app shuts down amid intense competition “We focused on creating | L
+- KiOR | to 2016 | How Tech Billionaire Vinod Khosla’s Biofuel Dream Went Bad Different parties disagree | B
+- Healthspot | to 2016 | Why did HealthSpot fail? The telemedicine industry weighs in Jason Gorevic, CEO | B
+- Flytenow | 2014-2017 | revolutionize the general aviation industry by creating an on-demand platform that | P
+- Delivree King | to 2016 | Dehli-based logistics startup shuts down “We had scaled to about 15 cities | B
+- Top 10 | to 2016 | London hotel ranking startup Top10 raised $12 million in funding — but | L
+- Prismatic | to 2016 | shutting down its news app for iOS, Android, and Web on December | A *
+- Carrier IQ | to 2016 | AT&T Snaps Up Assets, Talent From Carrier iQ, Phone Monitoring Startup Goes | L
+- Laguna Pharmaceuticals | to 2016 | Heart Drug Safety Concerns Prompt Shutdown at Two months into its roughly | B
+- Pixable | to 2015 | Closing Up Shop After One Crazy, Awesome Ride We achieved what we | P
+- Bonafide | to 2015 | Bitcoin Reputation Startup to Shut Down In the email, co-founders Karthik Balasubramanian | L
+- Dine In | to 2015 | After Falling Through The Series A Gap, Restaurant Delivery Startup Shutters “We | L
+- Homejoy | 2012-2015 | tapped into a powerful consumer desire: the fantasy of effortless domestic | L
+- Zen99 | to 2015 | Why Shut Down We had a user acquisition problem, and the best | L *
+- Vatler | to 2015 | Inside story of VATLER’s shut down We started VATLER during the summer | P
+- Better | to 2015 | Lessons From Mayo Clinic-backed Shutting Down had one of the best consumer | A *
+- Shopa | to 2015 | shuts down just months after raising £7m in growth capital Shoppers were | B
+- Kato | to 2015 | ‘ Slack Ate the World ‘ Slack ate the world and we | B
+- The Last Guide Company | to 2015 | One Last Update Unfortunately, having failed to execute on our original vision | B
+- UDesign | to 2015 | My Startup Failed and This is How It Went Down It turns | B
+- Patterbuzz | to 2015 | Down, But Not Out Everything was going good. But we always had | P *
+- Nebula | to 2015 | Shutting Down At the same time, we are deeply disappointed that the | B
+- DoneByNone | to 2015 | Goes Down Here’s the long story: we’re a small start-up, and as | B
+- Brawker | to 2015 | Shuts Down However, our growth rate did not meet our expectations, and | B
+- ProtoExchange | to 2015 | Company Update Unfortunately, our attempts to change the face of manufacturing weren’t | B
+- Balanced | to 2015 | Migrating from to Stripe Unfortunately, we haven’t been able to reach the | L
+- Wardrobe Wake-Up | to 2015 | to Shut Down Ultimately, we were unable to secure outside funding at | B
+- Why Own It | to 2015 | Verleih App, Shareconomy Unfortunately, not everyone who likes an app recommends it | P *
+- Melotic | to 2015 | Exchange Shutting Down After much deliberation, we at have decided to take | B
+- Digital Royalty | to 2015 | Hanging Up the Crown Some of these shifts were in our control | B
+- Ordr.in | to 2015 | Why This Google-Backed Brooklynite Says Congress Could Have Saved His Business THE | L
+- Talentpad | to 2015 | Shutting Down We failed to figure out a scalable business for a | B
+- This Is My Jam | to 2015 | Jam Preserves But as these platforms matured and consolidated, streams moved from | P *
+- Campus | to 2015 | Build Is Shutting Down Despite continued attempts to alter the company’s current | B
+- ratemyspeech | to 2015 | Let It Go, Let It Go…Sunset of My First Startup Eventually I | L *
+- Kinly | to 2015 | Idea Is Dead…Love Live the Idea By postponing the investor challenge, we | L
+- Kolos | 2016-2018 | developed a unique hardware accessory designed to enhance gaming experiences on | N *
+- College Inside View | to 2015 | Case Study of a Failed Startup I overestimated the likelihood that I | B
+- ComboCats Studio | to 2015 | Traps for Friends – Our Attempt at Fair IAP Multiplayer And maybe | B
+- Bitshuva | to 2015 | My Startup’s Dead! 5 Things I Learned What I didn’t understand was | B
+- Allmyapps | to 2015 | Story of an Almost Successful French Startup It took us time to | L *
+- Seismic Video | to 2014 | How I Failed Launching Sure, it was seven years ago, pre-iPhone and | L
+- Treehouse Logic | to 2014 | Thoughts on shutting down Startups fail when they are not solving a | B
+- Backchat | to 2014 | End of a Great Experience Unfortunately we were not able to adapt | P
+- Patient Communicator | to 2014 | Why Failed I realized that many of the true money-making businesses in | L
+- Twitpic | to 2014 | shutting down Unfortunately we do not have the resources to fend off | L *
+- Wishberg | to 2014 | Final Note We set very high goals for us when we raised | L
+- GreenGar Studios | to 2014 | Failure of a success If you still remember my pitch: “We already | B
+- Rivet & Sway | to 2014 | inside story of If only running a business were straightforward enough to | B
+- Dijiwan | to 2014 | Why our startup failed A good product idea and a strong technical | B
+- Disruptive Media | to 2014 | Disruptive Advantage 3 Launching this globally would have required lots of funding | B
+- Calxeda | to 2014 | Low power won’t bag ARM the server crown In [’s] case, we | B
+- Nirvanix | to 2014 | Postmortem – Why There’s No Replacement For Due Diligence The cloud is | B
+- VoterTide | to 2014 | Postmortem We didn’t spend enough time talking with customers and were rolling | B
+- SkyRocket | to 2014 | Startup Postmortem But one day something changed. Money stopped coming in the | B
+- GameLayers | to 2014 | Story of Ultimately I believe PMOG lacked too much core game compulsion | G
+- Serendip | to 2014 | Shutting Down The high costs of processing millions of posts every day | B
+- Unifyo | to 2014 | – Post Mortem We aimed to build a great, highly automated user | B
+- Canvas Networks | to 2014 | Today my startup failed It may seem surprising that a seemingly successful | P
+- Blurtt | to 2014 | Shutting Down I started to feel burned out. I was ’s fearless | B
+- Manilla | to 2014 | Shutting Down This was a hard decision given that, over the past | T *
+- Pumodo | to 2014 | startup postmortem with a happy ending? ..in Thailand Our biggest self-realization was | B
+- Exfm | to 2014 | Changing Tune The high costs of processing millions of new songs every | L *
+- Samba Mobile | to 2014 | Samba Closing Down Samba has had to take the difficult decision to | L *
+- inBloom | to 2014 | Retiring It is a shame that the progress of important innovation has | B
+- Findory | to 2014 | Starting : The end I learned that a cheap is good, but | A *
+- FindIt | to 2014 | shutting down – Thank you for all the support! Starting a company | B
+- MyFavorites | to 2014 | little startup that couldn’t (a postmortem of ) Having a web app | B
+- Inq Mobile | to 2014 | Shuts Down Inq has been a really exciting business over the last | L *
+- Outbox | to 2014 | collected, opened and scanned your paper post | N * (looked closer: needs the post office)
+- Argyle | to 2014 | Social is shutting down our service We’re a very small company based | P
+- Exec | to 2014 | What I learned about online-to-offline Many new online-to-offline entrepreneurs have asked me | B
+- Bloom.fm | to 2014 | Close, but no cigar After was placed into administration we received incredible | L *
+- Stipple | to 2014 | Shuts Down We had turned on revenue, but did not scale fast | B
+- Zumbox | to 2014 | to Shutter its Operations All of us at remain committed to the | L *
+- Delight | to 2014 | Failed to delight: Post-mortem of my first startup Customers pay for information | B
+- Mochi Media | to 2014 | Winding Down Services Nobody at Mochi wanted this to happen and there | G
+- HowDo | to 2014 | last step Our goal was now to transform that passion into a | P *
+- Readmill | to 2014 | the kindest reading app for e-books | L * (other reading apps)
+- Plancast | to 2014 | Uphill Battle Of Social Event Sharing: A Post-Mortem for Social networks (by | P *
+- Intellibank | to 2014 | 7 Things I learned from Startup Failure Focus and simplicity are often | L
+- Teamometer | 2015-2018 | SaaS platform focused on enhancing team performance within organizations by aiming | T *
+- Standout Jobs | to 2014 | Postmortem Analysis of I raised too much money, too early for (~$1.8M). | B
+- Cusoy | to 2014 | postmortem I didn’t want a startup, but an actual business that generates | B
+- Mass-customized Jeans | to 2014 | Internet Startup: Lessons from Failure We weren’t going to draw from the | L
+- Parceld | to 2014 | Lessons from my failed startup No one likes someone who is too | B
+- Saaspire | to 2014 | Lessons from my failed startup If you’re bootstrapping, cashflow is king. If | B
+- GroupSpaces | to 2014 | Looking back at 7 years with my startup …we most definitely committed | B
+- Zillionears.com | to 2014 | My Startup Failed. F@<#. More importantly though, people really didn’t really LIKE | B
+- Everpix | to 2014 | all photos in one place, best ones picked | L * (phone photo libraries)
+- HelloParking | to 2014 | Part Two of the postmortem: a look back, and a new perspective | B
+- Sonar | 2020-2023 | YC-backed social startup that aimed to revolutionize how people connect through | P
+- Decide.com | to 2014 | Postmortem of a Venture-Backed, Acquired Startup Decide how you want do things | A *
+- Shnergle | to 2014 | Post Mortem Does your idea only monetise at scale? If your idea | B
+- Tigerbow | to 2014 | Tis the Season for a Post Mortem Don’t raise money from people | L
+- Travelllll.com | to 2014 | Travelllll Post-Mortem If your monetisation strategy is advertising, you need to be | B
+- Vitoto | to 2014 | Offically Shutting Down Product outside area of specialization: Nobody in the team | B
+- On-Q-ity | to 2014 | Cancer Diagnostic R.I.P. (A VC’s perspective) Getting the technology right, but the | B
+- Condom Key Chains | to 2014 | How My Startup Failed There was no doubt about it: I had | B
+- RiotVine | to 2014 | Post-Mortem It’s not about good ideas or bad ideas: it’s about ideas | B
+- Nouncer | to 2014 | Last AnNounce(r)ment A month ago, half way through my angel funds raised | B
+- BricaBox | to 2014 | Goodbye World! Go vest yourself. When a co-founder walks out of a | B
+- Boompa.com | to 2014 | Launch Postmortem, Part 1: Research, Picking a Team, Office Space and Money | L
+- YouCastr | to 2014 | Post-Mortem The market was not there. The thesis of our current business | L
+- IonLab | to 2014 | Leaving Second, as one of my friends observed, I talked to about | B
+- Devver | to 2014 | Lessons Learned The most significant drawback to a remote team is the | L
+- Overto | to 2014 | Lessons Learned: Startup Failure Part 1 Thin line between life and death | B
+- NewsTilt | to 2014 | Why We Shut Down None of these problems should have been unassailable | G
+- Aftermath | to 2014 | Diffle For anyone faced with winding down a company, I’d highly recommend | B
+- Link Management System | to 2014 | 6 reasons why my VC funded startup did fail So the most | B
+- PlayCafe | to 2014 | 10 Lessons from a Failed Startup I would advise any entrepreneur or | L
+- SMSnoodle | to 2014 | Lessons from our Failed Startup I have been hearing this advise from | B
+- Untitled Partners | to 2014 | Post-Mortem Hiring is hard, and without proper experience, we should have leaned | B
+- Cryptine Networks | to 2014 | Key Lessons from ’ Failure No matter how close of friends, how | P
+- Imercive | to 2014 | Post-Mortem For one, we stuck with the wrong strategy for too long. | B
+- Meetro | to 2014 | Post Mortem (aka Lefora) We could have gone about trying to fix | B
+- eCrowds | to 2014 | Post Mortem on a Failed Product As the product became more and | P
+- RealTime Worlds | to 2014 | Hubris, ambition and mismanagement: the first post-mortem of (Editorial) Dave Jones made | G
+- Q&A Service | to 2014 | Startup Idea Postmortem: Proof That Good Ideas Aren’t Always Good Business But | A *
+- Backfence | to 2014 | Co-Founder Potts Shares Lessons Learned from Bust Hyper-local is really hard. Don’t | P
+- Sedna Wireless | to 2014 | What an Entrepreneur Learned from His Failed Startup (Interview) Finances were just | L
+- FTX | 2019-2022 | be the 'safest and easiest way to buy and sell crypto'—a | B
+- WeWork | 2010-2019 | revolutionize commercial real estate by transforming sterile office spaces into vibrant | P
+- Solyndra | 2005-2011 | revolutionize solar energy with cylindrical photovoltaic panels that captured light from | B
+- Better Place | 2007-2013 | EV/CleanTech; Wrong Timing & Over-ambition | B
+- Northvolt | 2016-2024 | build Europe's first large-scale, sustainable battery manufacturing ecosystem to challenge Asian | B
+- Lordstown Motors | 2019-2023 | deliver the first mass-market electric pickup truck for commercial fleets, targeting | B
+- Proterra | 2004-2023 | revolutionize public transit and commercial fleets by manufacturing electric buses with | B
+- Terraform Labs (Terra/Luna) | 2018-2022 | promised a decentralized financial system anchored by algorithmic stability—a vision that | L
+- 23andMe | 2006-2025 | direct-to-consumer genetic testing, democratizing access to ancestry and health insights that | L *
+- SmileDirectClub | 2014-2023 | direct-to-consumer teledentistry model for orthodontics, offering clear aligners at ~60% lower | L
+- Virgin Orbit | 2017-2023 | democratize satellite launches through air-launch technology—launching rockets from a modified Boeing | B
+- Hyperloop One | 2014-2023 | Transportation; Ten years, one test track, zero commercial | B
+- Three Arrows Capital (3AC) | 2012-2022 | Crypto Hedge Fund; Leverage + Terra/Luna Contagion | B
+- Voyager Digital | 2018-2022 | Voyager promised retail investors a seamless bridge to crypto wealth: earn | B
+- Byju's | 2011-2025 | EdTech juggernaut that promised to revolutionize K-12 and test-prep education through | L
+- Fisker Inc. | 2016-2024 | Fisker promised to democratize electric luxury through stunning design and accessible | B
+- Bird | 2017-2023 | promised urban mobility freedom: unlock a scooter via app, ride for | B
+- Olive AI | 2012-2023 | be the 'internet of healthcare' - an AI workforce that would | B
+- Convoy | 2015-2023 | Freight/Marketplace; Freight Recession Killed Take Rates | B
+- Veev | 2008-2024 | revolutionize homebuilding through prefabricated, modular construction using a proprietary panelized system. | B
+- Fab.com | 2010-2013 | tapped into a powerful psychological insight: design-conscious consumers craved curated, flash-sale | B
+- MoviePass | 2011-2020 | Entertainment/SaaS; Unsustainable Unit Economics | B
+- Pets.com | 1998-2000 | E-commerce/Pet; Dot-Com Era Overexpansion | B
+- Hopin | 2019-2024 | replace physical conferences and events with a comprehensive virtual platform that | B
+- Celsius Network | 2017-2022 | Celsius promised to democratize finance by offering retail investors up to | B
+- Genesis Global | 2013-2023 | Crypto/Lending; Counterparty Losses & Contagion | L
+- Arrival | 2015-2024 | revolutionize electric vehicle manufacturing through microfactories—small, modular production facilities that could | B
+- Canoo | 2017-2025 | electric vehicle (EV) startup that promised to revolutionize urban mobility through | P
+- Stability AI | 2019-2024 | AI/ML; Governance & Monetization | A
+- Inflection AI | 2022-2024 | AI/ML; Acqui-hire by Microsoft | P
+- Builder.ai | 2016-2025 | democratize software development through an AI-powered assembly line model. The psychological | B
+- Pear Therapeutics | 2013-2023 | prescription digital therapeutics (PDTs) - FDA-cleared software applications that treat medical | B
+- Babylon Health | 2013-2023 | democratize healthcare through AI-powered symptom checking and virtual GP consultations, offering | L *
+- Plastiq | 2012-2023 | fintech payments platform that allowed businesses and consumers to pay bills | B
+- Brandless | 2016-2020 | E-commerce/Consumer; Poor Repeat + High CAC | L
+- Wish (ContextLogic) | 2010-2024 | E-commerce; Quality Reputation & Shipping | L
+- Boo.com | 1998-2000 | be the global fashion destination for the internet generation—a slick, magazine-quality | L
+- BlockFi | 2017-2022 | bring traditional banking services to cryptocurrency holders—earn interest on your crypto | L
+- Cue Health | 2010-2024 | built a molecular diagnostics platform enabling rapid, lab-quality health tests at | L *
+- Lilium | 2015-2025 | Lilium was developing electric vertical take-off and landing (eVTL) aircraft for | L
+- Vroom | 2013-2024 | e-commerce platform for buying and selling used cars entirely online, promising | P
+- Flooz.com | 1998-2001 | Flooz was a digital currency platform that allowed users to earn | L
+- Quill (Chat) | 2019-2023 | work chat | B *
+- Heap (Analytics) | 2013-2024 | SaaS/Analytics; Acquisition Below Value | B
+- Plenty Unlimited | 2014-2025 | vertical farming technology to grow fresh produce indoors using 99% less | B
+- Proteus Digital Health | 2001-2020 | Healthcare/IoT; Adoption Failure & Complexity | L
+- Outcome Health | 2006-2020 | installed interactive screens in doctors' waiting rooms and exam rooms to | B
+- EasyKnock | 2016-2024 | Real Estate/Fintech; Market Shift & Regulatory Issues | L
+- Ghost Autonomy | 2017-2024 | pursued a capital-intensive approach to autonomous vehicle technology, attempting to build | B
+- Tally | 2015-2024 | automated debt management platform that promised to help consumers pay off | L
+- Eaze | 2014-2024 | Cannabis/Delivery; Regulatory Burden & Cash Burn | L
+- Color Health | 2013-2024 | Healthcare/Genomics; Post-Pandemic Revenue Collapse | L
+- Hyperscience | 2014-2024 | AI/Enterprise; Sales Execution & Market Fit | B
+- Trusted Health | 2017-2024 | Healthcare/Staffing; Post-Pandemic Demand Collapse | L
+- Flink | 2020-2024 | Q-Commerce / Delivery; Burned through capital on the same broken | B
+- Getir | 2015-2024 | promised the impossible: groceries delivered to your door in under 10 | B
+- Gorillas | 2020-2022 | Q-Commerce / Delivery; Unprofitable dark-store model in Western Europe; absorbed | L
+- Synapse Financial | 2014-2024 | Banking-as-a-Service (BaaS) platform that promised to democratize fintech infrastructure by letting | B
+- The Messenger | 2023-2024 | Digital Media; Burned $50M in 8 months on a | G *
+- Pebble | 2011-2016 | simple watch with week-long battery | L *
+- Aereo | 2012-2014 | 's value proposition was elegantly subversive: it promised to liberate consumers | L *
+- Jibo | 2012-2019 | Consumer Robotics; Three-year shipping delay, $899 price point, undercut | L *
+- Clinkle | 2011-2017 | Fintech/Mobile Payments; Product Never Shipped Meaningfully | L
+- Artifact | 2020-2023 | YC-backed startup designed to revolutionize content consumption by personalizing news feeds | U *
+- Freshly | 2012-2023 | Food Delivery; Unprofitable Unit Economics Post-Acquisition | L
+- ZestFinance | 2009-2020 | Fintech/AI Lending; Market Fit & Pivot Fatigue | L
+- Moxion Power | 2020-2024 | CleanTech/Energy; Manufacturing & Demand Shortfall | B
+- Luxe Valet | 2013-2017 | On-demand/Parking; Unsustainable Service Model | P
+- Rain AI | 2017-2025 | deep-tech semiconductor startup building neuromorphic AI chips designed to mimic brain | B
+- SciFi Foods | 2019-2024 | Food Tech/Lab Meat; Unviable Production Costs | L
+- Pandion | 2020-2025 | reinvent parcel delivery by building a vertically integrated, tech-enabled logistics network | B
+- Cushion | 2017-2025 | fintech startup that aimed to help Americans manage and reduce their | L
+- Treehouse | 2011-2023 | EdTech; Competition from Free Resources | L
+- Jasper AI | 2021-2025 | AI/ML; general assistants made its product common | A
+- Covariant | 2017-2024 | AI/Robotics; Acqui-hire by Amazon | B
+- Emerge (Character AI competitor) | 2022-2025 | AI/Consumer; competition from general assistants | A *
+- Adept AI | 2022-2024 | AI Agents / Foundation Models; Founding team acqui-hired by Amazon; company left | A
+- FTX US | 2020-2022 | Crypto/Fintech; Parent Company Fraud Contagion | L
+- Celsius Mining | 2021-2022 | Crypto/Mining; Parent Company Insolvency | L
+- Core Scientific | 2017-2022 | vertically integrated Bitcoin mining and blockchain infrastructure company that owned massive | B
+- Hodlnaut | 2019-2022 | Crypto/Lending; Terra/Luna Losses & Fraud | L
+- Bolt Financial | 2014-2025 | Fintech/E-commerce; Governance Crisis & Overvaluation | L
+- Brex (SMB Exit) | 2017-2023 | Fintech; Abandoned Core SMB Market | B
+- Current | 2015-2025 | Fintech/Neobank; Unit Economics & Banking Complexity | L
+- Divvy Homes | 2017-2025 | PropTech / Rent-to-Own; Rent-to-own economics broken by rates; sold to | B
+- Dave | 2016-2024 | Fintech/Neobank; SPAC Implosion & Thin Margins | L
+- Cerebral | 2020-2024 | Healthcare/Telehealth; Overprescription Scandal & DOJ Investigation | L
+- Forward Health | 2016-2024 | radical reimagining of primary care that attempted to merge concierge medicine | L *
+- AeroFarms | 2004-2024 | revolutionize agriculture through vertical farming—growing leafy greens indoors using aeroponics (misting | B
+- AppHarvest | 2017-2023 | revolutionize American agriculture by building massive high-tech indoor farms in Appalachia | B
+- Casper Sleep | 2014-2022 | DTC/Consumer; CAC caught up with LTV in a | L
+- Allbirds (Post-IPO) | 2016-2024 | E-commerce/DTC Fashion; DTC Shoe Brand Failed to Scale Beyond | P
+- Peloton | 2012-2024 | Fitness/Hardware; Post-Pandemic Demand Collapse | B
+- GoPuff | 2013-2025 | Quick Commerce/Delivery; Unsustainable Unit Economics | L
+- Diem (Meta/Facebook) | 2019-2022 | Crypto/Fintech; Regulatory Opposition | L
+- Webvan | 1996-2001 | E-commerce/Grocery; Overexpansion Ahead of Demand | B
+- Clubhouse | 2020-2024 | Social Media/Audio; Feature Copied by Twitter/Spotify | P
+- BeReal | 2020-2024 | Social Media; Engagement collapse, no monetization, sold at fire-sale | P *
+- Eko | 2010-2024 | Media/Interactive Video; Interactive Video Never Found Mass Audience | L
+- Nikola Motor | 2014-2025 | EV/Automotive; Fraud & Execution Failure | L
+- Electric Last Mile Solutions | 2020-2022 | Electric Vehicles; SEC probe, founder exits, and unable to | B
+- Kitchen United | 2017-2024 | Food Tech/Ghost Kitchens; Ghost Kitchen Market Collapse | L
+- Opendoor | 2014-2022 | PropTech / iBuying; Algorithm overpaid for homes in a falling | B
+- Zillow Offers (iBuying) | 2018-2021 | Real Estate/iBuying; Algorithmic Pricing Failures | L
+- Liqid (Nuclear Microreactors) | 2020-2025 | Energy/Nuclear; Regulatory Timeline vs. Startup Funding Cycle | L
+- Wag! | 2015-2024 | Marketplace/Pet; Two-sided marketplace beaten by Rover | B
+- Mixpanel | 2009-2023 | SaaS/Analytics; Amplitude Competition & Free Tools | B
+- Juul Labs | 2015-2022 | Consumer/Health; Regulatory Crackdown & Youth Vaping | B
+- Blue Apron | 2012-2023 | Meal Kits/DTC; Rising CAC and churn in a commodity | L
+- Indigo Agriculture | 2014-2025 | AgTech; Failed Business Model Pivots | B
+- Lemonade | 2015-2025 | InsurTech; Insurtech Margin Reality | B
+- Metromile | 2011-2022 | pay-per-mile auto insurance, targeting low-mileage drivers who were overpaying for traditional | L *
+- Root Insurance | 2015-2025 | InsurTech; Insurtech Profitability Challenge | B
+- Nuro (Autonomous Delivery) | 2016-2025 | Autonomous Vehicles/Delivery; Regulatory & Scaling Challenges | L
+- Haus | 2019-2023 | DTC/Alcohol; DTC Alcohol Regulations & CAC | B
+- Ipsy/BoxyCharm (BFA Industries) | 2011-2024 | E-commerce/Beauty; Subscription Box Fatigue | L
+- Vice Media | 1994-2023 | capture the voice of a generation—millennials and Gen Z—through edgy, irreverent | G *
+- BuzzFeed News | 2011-2023 | Digital Media; Pulitzer-winning newsroom couldn't outrun ad revenue collapse | G *
+- OYO Rooms | 2013-2024 | Hospitality/Travel; Aggressive Expansion & Quality Issues | L
+- Rent the Runway | 2009-2024 | E-commerce/Fashion; Logistics Complexity & Post-Pandemic Demand | B
+- Compass Real Estate | 2012-2024 | Real Estate/PropTech; Tech Premium in Low-Margin Industry | B
+- wefox | 2015-2024 | InsurTech; Growth at All Costs Failure | B
+- Qualtrics (Silver Lake buyout) | 2002-2024 | SaaS/Enterprise; Taken Private at Massive Discount | B
+- Flexe | 2013-2024 | Logistics/Warehousing; Demand Slowdown & Competition | B
+- OneWeb | 2012-2020 | democratize global internet access by deploying a constellation of 650+ low | B
+- Snap Spectacles | 2016-2022 | Consumer Electronics/AR; No Consumer Demand for Camera Glasses | U *
+- Stitch Fix | 2011-2024 | E-commerce/Fashion; Revenue decline and restructuring (company still operating) | L
+- Rivian (Value Destruction) | 2009-2024 | EV/Automotive; Production Scaling & Cash Burn | L
+- Mt. Gox | 2010-2014 | world's first dominant Bitcoin exchange, handling over 70% of all Bitcoin | B
+- BitConnect | 2016-2018 | Crypto/Fintech; Ponzi Scheme | L
+- QuadrigaCX | 2013-2019 | Crypto/Fintech; Fraud & Mysterious Death of Founder | L
+- Wirecard | 1999-2020 | be Europe's answer to PayPal—a full-stack payment processor and financial services | P
+- Greensill Capital | 2011-2021 | Greensill promised to democratize supply chain finance by allowing businesses to | L
+- BitMEX | 2014-2020 | Crypto/Fintech; Regulatory Evasion & Criminal Charges | L
+- N26 US | 2013-2022 | Fintech/Neobank; Regulatory Failures & Market Misfit | L
+- Health IQ | 2013-2023 | InsurTech/HealthTech; Fraud — Fabricated Metrics & False Claims | B
+- Vicarious | 2010-2022 | AI/Robotics; Over-ambition & No Product-Market Fit | B
+- Kindred AI | 2014-2023 | AI/Robotics; Failed Commercialization | B
+- Outdoor Voices | 2013-2024 | DTC/Fashion; Founder Drama & Unsustainable Spending | P
+- HQ Trivia | 2017-2020 | Media/Entertainment; Founder Death, No Revenue Model & User | G *
+- Ozy Media | 2013-2021 | Media/News; Fabricated Metrics & Fraud | G *
+- Frank (JPMorgan Fraud) | 2016-2023 | free platform to simplify the FAFSA (Free Application for Federal Student | L
+- Zenefits | 2013-2022 | HR Tech/SaaS; Compliance Violations & Hypergrowth Chaos | B
+- Rethink Robotics | 2008-2018 | democratize manufacturing automation through 'collaborative robots' (cobots) that could work safely | B
+- Faraday Future | 2014-2024 | EV/Automotive; Founder Fraud, Governance Failures & Endless Delays | L
+- DataRobot | 2012-2024 | AI/ML; Commoditization & Failed Enterprise Pivot | B
+- Clarifai | 2013-2024 | AI/Computer Vision; Commoditization by Cloud AI APIs | B
+- x.ai (Scheduling AI) | 2014-2021 | assistant that arranged meetings by email | A *
+- Mighty AI | 2014-2019 | AI/Data Labeling; Race to Bottom in Training Data | A
+- Narrative Science | 2010-2022 | AI/Natural Language Generation; Niche Market & language models | B
+- Anodot | 2014-2024 | AI/Analytics; Niche Market & Cloud Platform Competition | B
+- C3.ai | 2009-2024 | AI/Enterprise; Slow Growth, Stock Collapse & Customer Concentration | B
+- Determined AI | 2017-2021 | AI/ML Infrastructure; Open-Source Competition & Cloud Platform Bundling | B
+- Clover Health | 2014-2024 | HealthTech/Insurance; SPAC Fraud Allegations & Unsustainable Losses | B
+- Nurx | 2015-2023 | HealthTech/Telehealth; Regulatory Issues & Unsustainable Unit Economics | B
+- Practice Fusion | 2005-2020 | HealthTech/EHR; DOJ Kickback Fraud & Failed Business Model | B
+- Wheel Health | 2018-2024 | HealthTech/Telehealth Infrastructure; Post-COVID Telehealth Collapse | B
+- Zuora | 2007-2024 | Enterprise SaaS/Billing; Slow Growth & Failed IPO Promise | B
+- Domo | 2010-2024 | Enterprise SaaS/BI; Overfunding, Slow Growth & BI Market Shift | B
+- Sumo Logic | 2010-2024 | Enterprise SaaS/Observability; Lost to Datadog & Cloud Platform Bundling | B
+- Fastly | 2011-2024 | Enterprise SaaS/Edge Computing; Customer Concentration, TikTok Dependency & CDN Commoditization | B
+- Cloudera | 2008-2021 | Enterprise SaaS/Big Data; Hadoop Obsolescence & Cloud Data Platform Shift | B
+- Apttus | 2006-2020 | Enterprise SaaS/CPQ; Overfunding, Complex Product & CRM Platform Dependency | B
+- Radius Intelligence | 2012-2019 | Enterprise SaaS/Data; B2B Data Became Commoditized | B
+- Sprinklr | 2009-2024 | Enterprise SaaS/Social Media Management; Complex Enterprise Sales & Stock Decline | B
+- Glossier | 2014-2024 | E-commerce/Beauty; DTC Model Collapse & Retail Pivot Too | L
+- Casper (Post-IPO) | 2014-2021 | E-commerce/DTC; Unsustainable Unit Economics & Commoditized Product | L
+- Boxed | 2013-2023 | E-commerce/Wholesale; SPAC Implosion & Failed Costco Challenger Model | L
+- Jet.com | 2014-2020 | E-commerce; Failed Amazon Challenger Absorbed & Shut Down | P
+- Groupon | 2008-2024 | E-commerce/Local Deals; Daily Deals Model Proved Unsustainable for Merchants | B
+- Farmstead | 2016-2019 | innovative grocery delivery service aiming to simplify the local grocery shopping | B
+- Deliveroo | 2013-2024 | Food Delivery; Chronic Unprofitability Despite Massive Scale | L
+- Jokr | 2021-2023 | Food/Instant Delivery; Burned $430M in 2 Years on Failed | L
+- Didi (DiDi Global) | 2012-2024 | Transportation/Ride-hailing; Regulatory Crackdown After Controversial US IPO | P
+- Getaround | 2011-2024 | Transportation/Car Sharing; Peer-to-Peer Car Sharing Never Achieved Profitability | P
+- Zum | 2015-2024 | Transportation/School; School Transportation Tech Faced Razor-Thin Public Sector | B
+- Grab Holdings | 2012-2024 | Transportation/Super-app; Southeast Asia's Super-App Struggles to Reach Profitability | B
+- Better.com | 2016-2024 | Real Estate/Fintech; Toxic CEO Culture & Market Timing Disaster | L
+- Tumblr (Yahoo Acquisition) | 2007-2019 | Media/Social; $1.1B Acquisition Wrote Down to $3M — | P
+- SolarCity (Tesla Acquisition) | 2006-2016 | CleanTech/Solar; Unsustainable economics & bailout acquisition | B
+- Bloom Energy | 2001-2024 | CleanTech/Energy; Chronic unprofitability & accounting issues | B
+- Quanergy Systems | 2012-2022 | Hardware/LiDAR; Failed to deliver solid-state LiDAR | B
+- Desktop Metal | 2015-2023 | Hardware/3D Printing; Revenue never matched valuation | L
+- SoftBank Robotics (Pepper) | 2012-2021 | Robotics/Consumer; No clear use case for humanoid robot | B
+- Starship Technologies | 2014-2024 | Robotics/Delivery; Unit economics didn't scale | B
+- SoFi Technologies | 2011-2024 | FinTech/Lending; Student loan moratorium & competition | L
+- Luma (Camera Hardware) | 2013-2017 | steady video on phone | L *
+- Kuri (Mayfield Robotics) | 2015-2018 | Robotics/Consumer; No compelling use case for home robot | L *
+- Velodyne Lidar | 2005-2023 | Hardware/LiDAR; Pioneer overtaken by cheaper competitors | B
+- Karma Automotive | 2014-2024 | CleanTech/EV; Luxury EV with no market | B
+- Body Labs | 2013-2017 | Hardware/AI/3D; B2B 3D body scanning market too small | B
+- Carbon Robotics | 2018-2024 | Robotics/AgTech; Hardware costs exceeded farmer ROI | B
+- ecobee | 2007-2024 | Hardware/Smart Home; Couldn't compete with Google/Amazon smart home | L
+- Impossible Aerospace | 2016-2021 | Hardware/Drones; Battery-centric drone design couldn't compete | B
+- Plastc Card | 2014-2017 | Hardware/FinTech; Failed to ship smart card product | L
+- Zume Pizza (Detailed) | 2015-2023 | Robotics/Food; Robot pizza was a solution looking for | B
+- ICON (3D-Printed Homes) | 2017-2024 | Hardware/Construction; 3D-printed homes not cheaper than traditional | B
+- TripAdvisor (Decline) | 2000-2024 | Travel/Reviews; Google dominance & shifting travel behavior | L
+- Getaway House | 2015-2024 | Travel/Hospitality; Overexpansion & thin margins in cabin rental | L
+- Sonder Holdings | 2014-2025 | Travel/Hospitality; Cash burn & unsustainable lease commitments | L
+- Kiwi.com | 2012-2024 | Travel/Flights; Virtual interlining model collapse & airline pushback | B
+- Flyr | 2013-2024 | Travel/Airline Tech; Overambitious airline SaaS pivot & cash burn | B
+- Luminance | 2015-2025 | Legal Tech/AI; AI overpromise & slow legal enterprise sales | B
+- DoNotPay | 2015-2024 | Legal Tech/Consumer; Legal accuracy failures & unauthorized practice claims | A *
+- Clio (Growth Challenges) | 2008-2025 | Legal Tech/Practice Management; Overfunding & LLM disruption threat to premium | B
+- Notarize | 2015-2024 | Legal Tech/Notary; Post-COVID demand collapse & regulatory fragmentation | B
+- Hippo Insurance | 2015-2024 | InsurTech/Home; Catastrophic loss ratios & climate risk underpricing | B
+- Parler | 2018-2023 | Social Media/Political; Platform deplatforming & content moderation failure | B
+- Ello | 2014-2023 | Social Media/Anti-Ad; No business model beyond anti-advertising manifesto | B
+- Google+ | 2011-2019 | Social Networking; Ghost Town + Data Breach | P *
+- Oscar Health | 2012-2025 | InsurTech/Health; Healthcare costs outpaced tech savings | B
+- Mastodon | 2016-2025 | Social Media/Decentralized; Complexity barrier & post-Twitter hype collapse | P
+- Honest Policy / PolicyGenius Struggles | 2014-2024 | InsurTech/Comparison; Insurance comparison margins too thin for VC | B
+- Snapdeal | 2010-2022 | E-commerce; Intense Competition & Cash Burn | L
+- Housing.com | 2012-2016 | Real Estate/PropTech; Founder Misconduct & Cash Burn | B
+- Hike Messenger | 2012-2021 | India's ambitious attempt to build a homegrown WhatsApp competitor with localized | P *
+- Koo | 2020-2024 | India's answer to Twitter—a microblogging platform designed for regional language users | P
+- Vedantu | 2014-2023 | EdTech; Post-COVID Demand Decline & Cash Burn | L
+- ShopClues | 2011-2020 | E-commerce; Founder Disputes & Competition | L
+- TinyOwl | 2014-2016 | India's hyperlocal food delivery platform that promised to revolutionize how urban | L
+- Paytm Mall | 2017-2023 | E-commerce; Cashback Fraud & Strategic Confusion | B
+- BharatPe | 2018-2023 | Fintech; Governance Crisis & Founder Scandal | L
+- Zilingo | 2015-2022 | began as a fashion marketplace connecting Southeast Asian merchants with global | B
+- FreshMenu | 2014-2022 | Food/Cloud Kitchen; Cloud Kitchen Economics & Competition | B
+- Udaan | 2016-2024 | B2B E-commerce; Cash Burn & B2B Marketplace Challenges | B
+- CommonFloor | 2007-2016 | Real Estate/PropTech; Competition & Market Timing | B
+- Rivigo | 2014-2024 | Logistics/Trucking; Capital-Intensive Model & Market Challenges | B
+- Portea Medical | 2013-2023 | HealthTech; Unit Economics & Scaling Challenges | L
+- CureFit (Cult.fit) | 2016-2023 | Health & Fitness; Over-Diversification & COVID Impact | B
+- Bounce | 2014-2023 | Mobility/EV; Asset-Heavy Model & EV Pivot Failure | B
+- WhiteHat Jr | 2018-2023 | EdTech platform teaching coding to children (ages 6-14) through live 1:1 | B
+- Unacademy | 2015-2024 | EdTech; Excessive Acquisitions & Post-COVID Decline | L
+- Meesho (Challenges) | 2015-2023 | Social Commerce; Profitability Struggles & Model Pivots | P
+- Vogo | 2016-2023 | Mobility; COVID Impact & Asset-Heavy Model | B
+- Grofers (pre-Blinkit) | 2013-2022 | Grocery Delivery; Model Failure & Forced Pivot | L
+- Sono Motors | 2016-2023 | democratize solar mobility by building an affordable electric vehicle with integrated | B
+- Auxmoney (Down Round) | 2007-2023 | Fintech/Lending; Rate Hikes & Default Spike | P
+- Vay (Berlin Exit) | 2018-2024 | Mobility/Teledriving; Pivot Away from Berlin Market | L
+- Coya | 2016-2022 | Insurtech; Acquisition at Steep Discount | B
+- Kiwigrid | 2011-2024 | Cleantech/Energy IoT; Insolvency After Strategic Investor Pullback | B
+- VEACT | 2011-2023 | Automotive SaaS/CRM; Customer Concentration & Insolvency | B
+- Infarm | 2013-2023 | revolutionize urban agriculture by placing modular, IoT-enabled vertical farms directly inside | B
+- Forto (Down Round & Layoffs) | 2016-2023 | Logistics/Freight Forwarding; Freight Rate Collapse & Layoffs | B
+- Solaris SE Crisis | 2016-2024 | Banking-as-a-Service; Berlin banking-as-a-service pioneer Solaris SE (formerly Solarisbank) | B
+- Olist (Down Round & Layoffs) | 2015-2023 | E-commerce SaaS; Macro Reversal & Profitability Push | B
+- Loft (Down Round) | 2018-2023 | Real Estate/PropTech; iBuying Model & Brazilian Rates | B
+- Facily | 2018-2023 | Social Commerce; Unsustainable Unit Economics | B
+- Vnda (Closed) | 2014-2023 | E-commerce SaaS; Acquired & Sunsetted | L
+- Kavak (Brazil Exit) | 2016-2023 | Used Car Marketplace; Capital-Intensive Inventory Model | B
+- Buggy | 2020-2023 | Used Car/E-commerce; Unviable Inventory Economics | L
+- Yellow (Grow Mobility) | 2017-2020 | Micromobility; Unit Economics & COVID | P
+- Easynvest (Sold at Discount) | 2010-2020 | Fintech/Brokerage; Outcompeted by XP & Nubank | L
+- Mosaicoon | 2010-2019 | AdTech/Video; Pivot Fatigue & Cash Burn | L
+- Cortilia (Down Round) | 2011-2023 | E-commerce/Grocery; Failed to Reach Profitability | L
+- Jobrapido (Symphony Pull) | 2006-2023 | HR Tech/Job Search; Lost independence after changes of ownership | B
+- Hype/Banca Sella Pivot | 2015-2023 | Fintech/Neobank; Strategic Failure & Banca Sella Buyback | L
+- Musement (TUI Write-Down) | 2013-2023 | Travel/Experiences; Acquired & Largely Wound Down | L
+- MoneyFarm (Flat Round & Layoffs) | 2011-2023 | Fintech/WealthTech; Failed to Reach Profitability | B
+- Velasca (Distress) | 2013-2024 | DTC/Footwear; DTC Footwear Margins | L
+- Everli (Supermercato24) | 2014-2024 | Quick Commerce/Grocery Delivery; Milan grocery-delivery scaleup Everli (formerly Supermercato24) raised | B
+- Casavo (Distress & Layoffs) | 2017-2024 | PropTech/iBuyer; iBuyer Model & Italian Property Slowdown | B
+- Scalapay | 2019-2024 | Fintech/BNPL; Milan BNPL unicorn Scalapay raised $808.5M across | B
+- MainStreaming (Insolvency) | 2014-2024 | Video Streaming/CDN; Liquidation & Asset Sale | B
+- Supplyme | 2017-2023 | B2B SaaS/Procurement; Failed to Find PMF in Italian SMBs | B
+- Depop (Etsy Write-Down) | 2011-2023 | Marketplace/Fashion; Etsy Acquisition Write-Down | P
+- YOOX Net-A-Porter (Richemont Write-Down) | 2000-2023 | E-commerce/Luxury Fashion; Strategic Failure & €2.7B Impairment | L
+- Milkman (Insolvency) | 2015-2024 | Logistics/Last-Mile Delivery; Last-Mile Unit Economics | B
+- Treedom (Layoffs & Restructure) | 2010-2024 | ClimateTech/Reforestation; Corporate ESG Spending Pullback | B
+- MilkRun | 2020-2023 | revolutionize the food supply chain by providing direct delivery of farm-fresh | B
+- Send | 2020-2022 | Quick Commerce/Grocery; Quick-Commerce Collapse | L
+- Metigy | 2014-2022 | AI-powered social media marketing platform designed to democratize digital marketing for | B
+- Brighte (Down Round) | 2015-2023 | Fintech/BNPL Solar; Rates & BNPL Reckoning | B
+- Plenti (Stock Collapse) | 2014-2023 | Fintech/Lending; Margin Compression & Equity Collapse | P
+- Wealthsimple (Down Round) | 2014-2023 | Fintech/Wealth; Crypto Winter & Margin Compression | L
+- Tehama (Wind-Down) | 2017-2023 | SaaS/Remote Work; Post-COVID Demand Collapse | B
+- Thinkific (Stock Collapse) | 2012-2023 | EdTech/SaaS; Post-COVID Demand Decline | P
+- ApplyBoard (Down Round & Layoffs) | 2015-2023 | EdTech/Enrollment; Visa Policy Risk & Layoffs | L
+- Lightspeed Commerce (Value Destruction) | 2005-2024 | POS/SaaS; Short Report & Stock Collapse | B
+- Delphia | 2018-2024 | Fintech/AI; SEC Settlement & Wind-Down | L
+- Cityscoot (Insolvency) | 2014-2024 | Mobility/Scooter Sharing; Paris-based free-floating electric scooter service Cityscoot, founded | P
+- Luko | 2016-2024 | French insurtech startup that aimed to revolutionize home insurance through a | B
+- Habx (Acquired in Distress) | 2016-2024 | PropTech/Real Estate; French Property Market Collapse | B
+- Ÿnsect | 2011-2025 | AgTech / Insect Farming; Insect protein market demand never materialized at | B
+- Tilkee (Acquired Distress) | 2013-2023 | B2B SaaS/Sales Enablement; Failed to Scale Internationally | B
+- Cazoo France (Market Exit) | 2018-2023 | Auto/E-commerce; Pan-European Retreat | B
+- Withings (Nokia Acquisition Crisis) | 2008-2017 | ConnectedHealth Hardware; Nokia Write-Down & Failed Integration | L
+- ManoMano (Massive Down Round) | 2013-2023 | E-commerce/DIY Marketplace; Post-COVID Demand & Profitability Push | P
+- Ledger (Crypto-Winter Down Round) | 2014-2024 | Crypto/Hardware Wallets; Crypto Winter & Markdown | L
+- Sorare (Markdown) | 2018-2023 | Web3/Fantasy Sports NFTs; NFT Crash & Volume Collapse | L
+- Believe (Public Markdown) | 2005-2024 | Music/Digital Distribution; Public-Market Failure & Take-Private | L
+- Ornikar (Down Round & Layoffs) | 2013-2023 | EdTech/Driving Schools; Failed International Expansion & Layoffs | B
+- Meero (Founder-Driven Crisis) | 2016-2023 | Marketplace/Photography; Mass Layoffs & Restructuring | P
+- Honestbee | 2015-2019 | be Asia's answer to seamless urban living—a super-app that would handle | P
+- iPrice Group (Wind-Down) | 2014-2023 | E-commerce/Aggregator; Margin Compression & SEO Risk | P
+- Vouch (Wind-Down) | 2016-2023 | Hospitality/SaaS; Post-COVID Demand & Margin | L
+- Carousell (Down Round & Layoffs) | 2012-2023 | Marketplace; Path to Profitability Pressure | P
+- Mfine Singapore (Wind-Down) | 2017-2023 | Healthtech; Post-COVID Demand Collapse | L
+- Dash | 2019-2023 | be the 'Venmo for Africa,' enabling instant, free peer-to-peer mobile money | P
+- Lazerpay | 2021-2023 | Crypto/Payments; Failed to Raise Seed & Crypto Winter | L
+- OkHi (Pivot/Wind-Down) | 2014-2023 | Geospatial/Identity; Slow B2B Sales Cycles | B
+- Vibra | 2021-2023 | Crypto/Exchange; Crypto Winter & Regulation | L
+- Thepeer | 2021-2024 | Fintech/API; Slow Adoption & Failed Product-Market Fit | B
+- Fabelio | 2015-2022 | Indonesia's ambitious attempt to become the 'Wayfair of Southeast Asia'—a vertically | P
+- TaniHub | 2016-2024 | solve Indonesia's agricultural supply chain inefficiency by connecting smallholder farmers directly | B
+- Pluang (Down Round) | 2019-2023 | Fintech/Wealth; Crypto Winter & Path to Profit | L
+- Ula | 2020-2023 | B2B E-commerce; Capital-Intensive Inventory Model | B
+- Sirclo (Layoffs) | 2013-2023 | E-commerce SaaS; Post-COVID Demand & Profitability Push | L
+- Halofina (Wind-Down) | 2018-2023 | Fintech/Wealth; Failed to Reach Scale | L
+- Xueba100 | 2013-2020 | Chinese EdTech platform launched in 2013 that aimed to democratize access | P
+- Qkids | 2015-2021 | online English education platform connecting Chinese children (ages 4-12) with North | L
+- Gobee.bike | 2017-2018 | launched in 2017 as Hong Kong's first dockless bike-sharing platform, attempting | P
+- Xiaoming Bike | 2016-2018 | Chinese bike-sharing startup that launched in 2016 during the explosive growth | B
+- Magic Ears | 2016-2021 | Chinese EdTech platform launched in 2016 that connected North American English | L
+- Hujiang | 2001-2021 | China's pioneering online education platform, founded in 2001 as a community-driven | P
+- DaDaABC | 2013-2021 | Chinese online English tutoring platform connecting native English-speaking teachers with Chinese | B
+- 17zuoye | 2011-2021 | China's largest K-12 online homework and adaptive learning platform, serving over | L
+- Wukong Rental | 2014-2024 | launched in 2014 as China's answer to the sharing economy boom | P
+- Huohua Siwei | 2016-2021 | Chinese online education platform focused on math and logic training for | P
+- Koolearn | 2005-2021 | Koolearn was the K-12 online education subsidiary of New Oriental Education | L
+- CodeMao | 2015-2021 | China's largest coding education platform for children aged 7-16, offering visual | L
+- Weidai | 2011-2023 | Chinese peer-to-peer (P2P) lending platform founded in 2011 that connected individual | P
+- Chuming | 2000-2021 | Chinese startup that operated from 2000 to 2021, raising $67M over | B
+- Thunder Power | 2015-2024 | Chinese electric vehicle manufacturer founded in 2015 by Shen Wei with | B
+- Changingedu | 2014-2021 | Chinese EdTech platform founded in 2014 that aimed to revolutionize K-12 | B
+- Qianhe | 2014-2019 | Chinese peer-to-peer (P2P) lending platform launched in 2014 during China's explosive | P
+- Orbital Express | 2016-2026 | Danish logistics and delivery startup founded in 2016 that aimed to | B
+- Yuanfudao | 2012-2021 | China's most valuable EdTech unicorn, reaching a $15.5B valuation at its | L
+- Baqi | 2016-2023 | Baqi was a Chinese AgTech startup founded in 2016 that aimed | B
+- Hantoo | 2016-2022 | Chinese hospitality startup backed by travel giant Ctrip and tech titan | B
+- Lekee | 2015-2021 | Chinese hotel SaaS platform founded in 2015 that aimed to digitize | B
+- Bridgetech China | 2021-2025 | Health Care / SaaS (B2B); Regulatory & go-to-market execution | B
+- Dadao | 2015-2024 | Chinese PropTech platform founded in 2015 that aimed to revolutionize commercial | B
+- Lekee China | 2015-2021 | Information Technology; Unsustainable unit economics in low-margin SaaS | B
+- Yiguo E-commerce | 2005-2020 | China's pioneering fresh produce e-commerce platform, founded in 2005 by Jin | B
+- Xiaohe | 2020-2023 | libaba Health's ambitious telemedicine platform launched in 2020, backed by $150M | L
+- Yunniao Logistics | 2014-2021 | emerged in 2014 as China's ambitious answer to last-mile delivery optimization | B
+- Zesty | 2013-2018 | corporate catering marketplace that connected offices with local restaurants for daily | B
+- Sleek USA | 2019-2023 | Financial & Fintech; Late entry, undifferentiated, market correction | L
+- Fermata | 2019-2024 | Israeli agtech startup that developed precision fermentation technology to produce sustainable | B
+- Nirvana | 2019-2024 | fintech infrastructure startup that aimed to modernize insurance distribution by building | B
+- Gogohire | 2014-2020 | recruiting automation platform that emerged during the mid-2010s wave of HR | B
+- 24quan | 2010-2013 | China's ambitious answer to Groupon, launching in 2010 during the global | P
+- MySee China | 2004-2007 | Communication Services; Too early, undercapitalized, execution challenges | B
+- Lysto | 2021-2024 | social commerce platform launched in India in 2021 that aimed to | B
+- VIPKid | 2013-2021 | online English education for Chinese children (ages 4-15) by connecting them | L
+- Metao | 2014-2016 | Chinese social commerce platform that attempted to blend social networking with | P
+- Spotlight Bio\USA | 2018-2025 | biotechnology company founded in 2018 that aimed to revolutionize drug discovery | B
+- Zuoyebang | 2015-2021 | China's largest online education platform, offering homework help, live tutoring, and | L
+- RupeeRedee | 2018-2025 | Indian fintech startup that aimed to digitize and democratize access to | P
+- PayMate | 2006-2025 | B2B payments platform founded in 2006 that enabled small and medium | B
+- Limeroad | 2012-2025 | LimeRoad was a social commerce platform that pioneered visual discovery shopping | P
+- K-Scale Labs | 2024-2025 | emerged in 2024 as an ambitious robotics infrastructure company aiming to | B
+- MaaS Global | 2015-2024 | Mobility-as-a-Service (MaaS) with Whim, a single app combining public transit, taxis | B
+- Kyte | 2020-2024 | Kyte was a B2B SaaS platform founded in 2020 that aimed | B
+- Shape Robotics | 2015-2025 | Danish educational robotics company founded in 2015 that developed modular robot | B
+- Vanti | 2019-2024 | Israeli startup that aimed to revolutionize customer engagement through AI-powered conversational | B
+- Grasp\UK | 2022-2024 | UK-based fintech startup that aimed to democratize investing by making financial | L
+- Invenia | 2011-2024 | AI-powered energy optimization platform that used machine learning to predict electricity | B
+- Guardian Agriculture | 2017-2025 | built autonomous spray drones for precision agriculture, targeting the $15B+ crop | B
+- Cubyn | 2014-2024 | logistics-as-a-service platform founded in 2014 that aimed to solve the last-mile | B
+- EasyMile | 2014-2024 | French autonomous vehicle technology company founded in 2014 that developed self-driving | B
+- Fig | 2020-2024 | terminal autocomplete | B *
+- Nuvion Limited | 2021-2025 | Irish enterprise that raised $15M in private equity funding between 2021-2025 | B
+- Zoe | 2016-2024 | B2B SaaS platform that promised to revolutionize customer engagement through AI-powered | B
+- CodeSee | 2020-2024 | emerged in 2020 as a developer tool startup focused on code | B
+- Teemyco | 2019-2024 | built a virtual office platform designed to recreate spontaneous workplace interactions | B
+- Wonder | 2020-2024 | Berlin-based startup that aimed to revolutionize professional networking by creating an | U *
+- Pesto | 2020-2024 | fintech platform that aimed to help software engineers in emerging markets | L
+- Hyer | 2018-2024 | 'Uber for private aviation,' offering on-demand charter flights through a mobile | B
+- WunderGraph | 2020-2024 | emerged in 2020 as an open-source Backend-for-Frontend (BFF) framework designed to | B
+- Sider | 2012-2024 | Japanese B2B SaaS platform founded in 2012 that provided automated code | B
+- The Landing | 2019-2024 | co-living and community platform targeting young professionals seeking affordable, flexible housing | B
+- Enzo | 2020-2024 | B2B SaaS platform that aimed to streamline property management operations for | B
+- Skiff | 2020-2024 | encrypted mail and documents | L *
+- Blueboard | 2014-2024 | Software as a Service (B2B); Unsustainable marketplace unit economics, high operational overhead | B
+- Railsr | 2016-2024 | Banking-as-a-Service (BaaS) platform that promised to democratize financial services by providing | B
+- Embark Trucks | 2016-2024 | utonomous trucking technology for long-haul freight, targeting the $800B U.S. trucking | B
+- Aspiration | 2013-2024 | sustainability-focused neobank that promised to align consumer banking with environmental and | L
+- Zebec | 2021-2025 | Solana-based payroll streaming protocol that promised to revolutionize how people get | B
+- Bonsai DevTool | 2014-2025 | machine learning platform designed to simplify the creation and deployment of | B
+- Fringe | 2018-2024 | employee benefits platform that aimed to democratize perks beyond traditional health | B
+- Acre Platforms | 2018-2025 | UK-based proptech venture backed by insurance giant Aviva Ventures with $12M | B
+- Qredo | 2018-2024 | built a decentralized digital asset management infrastructure for institutions, offering multi-party | B
+- Solid | 2017-2025 | B2B SaaS platform that promised to revolutionize enterprise data integration and | B
+- Kevin. | 2018-2024 | European open banking infrastructure provider that aimed to become the 'Plaid | B
+- Elvie | 2013-2025 | femtech hardware category with two flagship products: a Kegel trainer (pelvic | L *
+- Wejo | 2014-2023 | connected vehicle data platform that aggregated real-time telematics data from millions | B
+- Varamis | 2020-2025 | UK-based startup founded in 2020 by Phil Read that raised $5M | L
+- Tallarna | 2018-2025 | UK-based climate tech startup founded in 2018 that aimed to revolutionize | B
+- Anthropos Digital | 2017-2025 | UK-based enterprise software company founded in 2017 that aimed to revolutionize | B
+- Petalite | 2014-2025 | UK-based AI voice assistant startup founded in 2014 by Leigh Purnell | A *
+- Virtual Arts | 2016-2025 | UK-based startup founded in 2016 that aimed to democratize access to | L
+- Ionx Networks | 2019-2025 | emerged in 2019 as a UK-based networking infrastructure provider targeting the | B
+- Pod Space | 2008-2025 | UK-based modular workspace provider that emerged during the 2008-2010 period when | B
+- Graphica Display | 2010-2025 | UK-based digital signage and display technology company that operated in the | B
+- Flip\USA | 2019-2025 | employee engagement and communication platform that raised $200M to digitize frontline | B
+- Plenty | 2014-2025 | vertical farming technology promising to grow fresh produce indoors using 99% | B
+- Singleton Electronics | 2015-2025 | Chinese consumer electronics manufacturer that emerged during the mid-2010s smartphone and | B
+- Suzhou SIP Precision | 2010-2025 | government-backed Chinese semiconductor equipment manufacturer launched in 2010 within the Suzhou | B
+- MicroPort | 1998-2024 | Chinese medical device manufacturer founded in 1998 that aimed to break | B
+- Dingli | 2005-2024 | Chinese aerial work platform (AWP) manufacturer that emerged during China's infrastructure | B
+- Sichuan Kelun-Biotech | 2016-2024 | Chinese biopharmaceutical company spun out of Kelun Pharmaceutical Group in 2016 | B
+- Aetech | 2020-2025 | Chinese hardware startup founded in 2020 that attempted to build advanced | B
+- Han's CNC | 2002-2024 | strategic spin-out from Han's Laser, China's dominant laser equipment manufacturer, launched | B
+- BuilderX Robotics | 2018-2025 | emerged in 2018 during China's aggressive push toward manufacturing automation and | B
+- Base Therapeutics | 2021-2025 | Chinese biotech startup founded in 2021 by Xu Tianhong, focused on | B
+- Tuosai | 2019-2024 | Chinese startup that operated in the competitive online education and tutoring | L
+- Lingyun | 2014-2024 | Chinese autonomous driving technology startup founded in 2014 by Zhu Jiangming | B
+- Jidixian | 2016-2024 | Chinese on-demand logistics and delivery platform launched in 2016, targeting the | B
+- Lidian\China | 2017-2024 | Chinese autonomous vehicle startup founded in 2017 that raised $300M to | B
+- Qianxun SI | 2015-2025 | China's ambitious attempt to build a nationwide high-precision positioning network service | B
+- SpaceTy | 2016-2025 | Chinese commercial aerospace startup founded in 2016 by Yang Feng, aiming | B
+- Hanking Electronics | 2011-2024 | $250M bet by Chinese conglomerate Hanking Group to build a vertically-integrated | B
+- Saimo Technology | 2015-2024 | Chinese autonomous driving startup founded in 2015 that raised $180M to | B
+- Youon Hydrogen | 2019-2025 | Chinese hydrogen fuel cell and infrastructure company launched in 2019 by | B
+- Ningbo Borine | 2005-2024 | Chinese electric vehicle (EV) battery and powertrain manufacturer founded in 2005 | B
+- Fapon Biotech | 2001-2024 | Chinese pharmaceutical company founded in 2001 that aimed to develop and | B
+- Nettrix | 2019-2025 | China's ambitious attempt to build a domestic alternative to VMware's virtualization | B
+- LeSee | 2014-2024 | LeEco's ambitious electric vehicle division, launched in 2014 by Jia Yueting | B
+- Tuhui Car Tech Branch | 2011-2025 | Chinese automotive technology venture that operated during the explosive growth phase | B
+- Jingxi | 2019-2024 | JD.com's ambitious $1.5B bet to compete directly with Pinduoduo in China's | B
+- GAC Stellantis China | 2010-2023 | Automotive Manufacturing; Misread China's auto market evolution | B
+- Xingji Shidai Chip Unit | 2021-2023 | Geely Group's ambitious attempt to vertically integrate semiconductor design and manufacturing | B
+- GAC Mitsubishi Tech Unit China | 2012-2024 | Automotive / Electric Vehicles; Failed to adapt to EV disruption | B
+- Jiyan AI | 2021-2024 | libaba's ambitious internal venture to build a comprehensive AI-powered healthcare diagnostics | B
+- Borgward China | 2015-2023 | ambitious attempt to resurrect the defunct German automotive brand Borgward (originally | B
+- Tantan (International Units) | 2014-2024 | China's leading Tinder-clone dating app, achieving massive domestic success with 360M+ | P
+- Dukaan | 2020-2024 | launched in 2020 as a no-code e-commerce platform targeting India's massive | B
+- Bluelearn | 2021-2024 | community-first social learning platform targeting Gen Z professionals and students in | P
+- Fanclash | 2020-2024 | fantasy sports and gaming platform launched in India in 2020, targeting | P
+- Pando | 2018-2024 | supply chain visibility and collaboration platform that aimed to solve the | B
+- Starry | 2014-2023 | fixed wireless internet service provider (ISP) founded by Chet Kanojia (previously | B
+- Nuverse | 2019-2024 | ByteDance's ambitious gaming division launched in 2019 to compete with Tencent's | B
+- Frontdesk | 2017-2024 | operated a tech-enabled aparthotel network targeting business travelers and digital nomads | P
+- Zeus Living | 2015-2024 | operated a tech-enabled corporate housing platform targeting business travelers and relocating | P
+- iRobot | 1990-2025 | consumer robotics with the Roomba vacuum, achieving mass-market success in autonomous | L *
+- Phantom Auto | 2017-2024 | remote teleoperation technology for autonomous vehicles, enabling human operators to remotely | B
+- Volansi | 2015-2023 | built autonomous VTOL (Vertical Take-Off and Landing) drones for middle-mile logistics | B
+- Spotlight Therapeutics | 2017-2025 | clinical-stage biotechnology company developing precision immunotherapies for cancer treatment. Founded in | B
+- Baoneng | 2017-2024 | massive Chinese conglomerate-backed venture that attempted to build a vertically integrated | B
+- Penguin Esports | 2016-2024 | Tencent's ambitious attempt to build China's dominant esports media and tournament | B
+- Xingsheng Youxuan | 2018-2025 | community group-buying platform that aggregated demand from neighborhood-level 'team leaders' who | P
+- Pico | 2015-2024 | Chinese VR hardware manufacturer founded in 2015, producing standalone VR headsets | B
+- Powin Energy | 2011-2025 | battery energy storage systems (BESS) manufacturer that raised $400M to build | B
+- NetEase Koala | 2015-2024 | China's premium cross-border e-commerce platform launched in 2015, targeting middle-class Chinese | B
+- Rad Power Bikes | 2007-2025 | direct-to-consumer electric bicycle market in North America, offering affordable e-bikes ($1,200-$2,500) | B
+- Monster Worldwide | 1994-2025 | online job boards in 1994, transforming recruitment from newspaper classifieds to | B
+- Digital River | 1994-2025 | Digital River was an e-commerce enablement platform that provided end-to-end global | B
+- Humane | 2018-2025 | replace the smartphone with a wearable AI device called the Ai | A *
+- Wolfspeed | 1987-2025 | silicon carbide (SiC) semiconductors for electric vehicles, renewable energy, and 5G | B
+- Byju's Alpha (US) | 2021-2025 | Byju's Alpha was the US subsidiary of Indian edtech giant Byju's | B
+- Luminar Technologies | 2012-2025 | developed high-performance LiDAR sensors for autonomous vehicles, promising superior range (250+ | B
+- Jianke | 2011-2024 | China's ambitious attempt at building a comprehensive online healthcare platform during | P
+- Yiyao | 2015-2024 | Chinese healthcare platform that attempted to bridge the gap between patients | P
+- Haiming | 2019-2024 | Chinese consumer-facing platform that attempted to capitalize on China's booming digital | B
+- Xueersi | 2021-2024 | TAL Education's flagship online K-12 tutoring platform, launched to capitalize on | B
+- iQiyi VR | 2016-2024 | virtual reality division of Chinese streaming giant iQiyi (the 'Netflix of | L
+- Tencent XR Division | 2022-2024 | internal corporate venture launched in 2022 with $300M in funding to | L
+- Dianwoda | 2015-2024 | China's ambitious on-demand delivery platform attempting to build a hyperlocal logistics | B
+- Yimidida | 2015-2024 | Chinese community group-buying platform that aggregated consumer demand for fresh produce | B
+- Leishen Power | 2016-2024 | Chinese battery technology company founded in 2016 that aimed to develop | B
+- Yudo Auto | 2015-2024 | Chinese electric vehicle (EV) manufacturer founded in 2015 during China's EV | B
+- Hikeen | 2018-2024 | Chinese consumer electronics company that emerged during the 2018-2020 smart home | B
+- Zhenxin Computing | 2021-2024 | Chinese semiconductor and computing infrastructure startup that emerged during China's aggressive | B
+- Globalegrow | 2007-2024 | Chinese cross-border e-commerce giant that operated multiple online retail brands (Zaful | B
+- Zhongzhi | 2015-2024 | massive Chinese shadow banking and wealth management conglomerate that operated as | L
+- Shanghai Wusheng Semi | 2021-2024 | Chinese semiconductor manufacturing startup founded in 2021 during China's aggressive push | B
+- Weidong Cloud | 2012-2024 | Chinese healthcare IT platform that aimed to digitize medical education, clinical | B
+- Royole Corporation | 2012-2024 | flexible display technology, claiming to be first-to-market with a foldable smartphone | L
+- Zhenai China | 2005-2024 | Online Dating; Competitive displacement, strategic rigidity, unsustainable model | P
+- Dingdong Maicai | 2017-2024 | Chinese on-demand grocery delivery platform that promised 29-minute delivery of fresh | P
+- Fenbi | 2015-2024 | China's leading online education platform focused on civil service exam preparation | L
+- Kujiale | 2011-2025 | cloud-based interior design and home furnishing platform that enabled users to | B
+- Moka | 2015-2025 | Chinese HR SaaS platform focused on Applicant Tracking Systems (ATS) and | B
+- QingCloud | 2012-2025 | Chinese Infrastructure-as-a-Service (IaaS) cloud computing platform founded in 2012, positioning itself | B
+- Kingsoft Cloud | 2012-2025 | Chinese public cloud infrastructure provider that emerged during the 2012-2015 cloud | B
+- Bairong Yunda | 2014-2025 | Chinese fintech infrastructure company that provided AI-driven credit scoring, risk assessment | B
+- Suishou Technology | 2010-2024 | Chinese fintech infrastructure company founded in 2010 that built payment processing | B
+- OKX China | 2017-2024 | mainland Chinese operations of OKX (formerly OKCoin), one of the world's | L
+- Bitmain | 2013-2024 | world's dominant Bitcoin mining hardware manufacturer, producing ASIC chips (Application-Specific Integrated | B
+- Huobi China | 2013-2024 | one of the world's largest cryptocurrency exchanges, founded in 2013 during | B
+- Juzi | 2015-2024 | Chinese entertainment and lifestyle platform that emerged during China's mobile-first consumer | B
+- Tencent Huiying | 2017-2024 | Tencent's ambitious internal venture into short-form video streaming, launched in 2017 | P
+- KuaiGou Dache | 2014-2024 | Chinese ride-hailing platform launched in 2014 during the explosive growth of | B
+- Youxin | 2011-2024 | China's largest C2C used car trading platform, founded in 2011 by | B
+- Dali Education | 2020-2024 | Chinese K-12 online tutoring platform that emerged during the pandemic-driven EdTech | L
+- GoGoKid | 2018-2021 | ByteDance's ambitious entry into the online English education market for Chinese | L
+- Waka | 2020-2024 | ByteDance's ambitious attempt to crack the Southeast Asian short-form video market | P
+- Jiyue | 2021-2025 | premium electric vehicle (EV) joint venture between Chinese tech giant Baidu | L
+- LinkSure China | 2013-2024 | Communication Services; Regulatory, market obsolescence, inability to pivot | B
+- Meten EdtechX | 2006-2024 | China's largest adult English language training provider, operating a hybrid model | L
+- Rise Education | 2007-2023 | China's largest premium English language training provider for children aged 3-18 | B
+- Zhubajie | 2006-2024 | China's largest freelance marketplace, connecting businesses with creative professionals for services | P
+- Kaola | 2015-2019 | NetEase's ambitious cross-border e-commerce platform launched in 2015 to capitalize on | B
+- Kuaibo (Qvod) | 2007-2014 | China's dominant P2P video streaming platform that captured over 300 million | P
+- Levteo (Letin) | 2008-2023 | Levteo (operating as Letin) was a Chinese electric vehicle manufacturer founded | B
+- Shixianghui | 2018-2021 | community group-buying platform targeting lower-tier Chinese cities (Tier 3-5) with a | B
+- Wall Street English China | 2000-2021 | EdTech; Regulatory changes, pandemic, flawed business model | L
+- Iwjw (Love Home) | 2014-2019 | Chinese home services marketplace that attempted to digitize and standardize the | P
+- Quanmin TV | 2015-2019 | Chinese live-streaming platform launched in 2015 during the explosive growth phase | P
+- Tuandaiwang | 2011-2019 | peer-to-peer (P2P) lending platform founded in 2011 during China's fintech gold | P
+- Passel | 2016-2018 | Australian startup that attempted to solve the fragmented problem of group | P
+- YourGrocer | 2013-2023 | Australian online grocery delivery platform founded in 2013 by Morgan Ranieri | B
+- Halo Food Co. | 2017-2023 | Australian plant-based food company that emerged during the 2017-2019 alt-protein boom | P
+- Voly Australia | 2021-2022 | Financial & Fintech; Oversaturated market, poor unit economics, low differentiation | L
+- Big Un Australia | 2013-2018 | Communication Services/Marketplace; Massive securities fraud and fabricated revenue | P
+- Booktopia | 2004-2024 | ustralia's largest independent online bookstore, founded in 2004 by Tony Nash | P
+- Unlockd | 2014-2018 | mobile advertising monetization by offering users free data, content, or rewards | L *
+- GetSwift | 2015-2021 | last-mile delivery management and logistics optimization platform during the explosive growth | B
+- Wukong Wenda | 2017-2021 | ByteDance's ambitious attempt to challenge Zhihu's dominance in China's Q&A knowledge-sharing | P
+- Hanteng Auto | 2013-2021 | Chinese automotive manufacturer founded in 2013 during China's electric vehicle (EV) | B
+- Zhidou | 2006-2019 | Chinese electric vehicle manufacturer founded in 2006 that positioned itself as | B
+- Feiliao (Flipchat) | 2019-2021 | Feiliao (marketed internationally as Flipchat) was ByteDance's ambitious attempt to create | P
+- Tacoma Nanjing | 2015-2020 | ambitious electric vehicle (EV) manufacturing venture launched in 2015 in Nanjing | B
+- Chengxin Youxuan | 2020-2021 | community group-buying platform spun off from Didi Chuxing in 2020, targeting | B
+- Enovate Motors (Tianji) | 2015-2023 | Chinese premium electric vehicle manufacturer founded in 2015 during China's EV | B
+- Xuebajun | 2013-2021 | Chinese EdTech platform that promised to revolutionize K-12 education through AI-powered | L
+- Dangke Apartment (Eggshell) | 2015-2020 | China's largest co-living and apartment rental platform, operating a 'rent arbitrage' | B
+- Saleen China | 2009-2020 | joint venture between American high-performance sports car manufacturer Saleen Automotive and | B
+- Wujiang Hotels | 2019-2020 | budget hotel chain startup in China that attempted to capitalize on | B
+- Baicheng | 2000-2020 | early Chinese e-commerce platform founded in 2000 during China's first internet | B
+- Bitspark | 2014-2020 | Hong Kong-based blockchain remittance platform that aimed to disrupt the $700B+ | B
+- Bordrin Motors | 2016-2021 | Chinese electric vehicle (EV) startup founded in 2016 by Huang Ximing | B
+- LeSports China | 2014-2018 | Communication Services/Sports Streaming; Unsustainable spending on content rights | L
+- Dev Bootcamp | 2012-2017 | immersive coding bootcamp model in 2012, offering a 9-week (later 19-week) | L
+- The Iron Yard | 2013-2017 | coding bootcamp network that emerged during the 2013-2015 EdTech boom, offering | P
+- ITT Technical Institute | 1969-2016 | EdTech; Regulatory execution due to systemic fraud | L
+- Corinthian Colleges | 1995-2015 | Education Tech; Regulatory crackdown on systemic fraud | B
+- Juni Learning | 2017-2024 | online tutoring platform that provided 1-on-1 coding and math instruction for | L
+- AltSchool | 2013-2019 | ambitious attempt to reimagine K-8 education through personalized learning powered by | B
+- Zovio | 2004-2022 | education technology services company that provided technology, academic, and enrollment services | B
+- AllHere | 2016-2024 | AI-powered student engagement and attendance platform designed to combat chronic absenteeism | B
+- Udacity | 2011-2024 | MOOC (Massive Open Online Course) revolution in 2011, born from Sebastian | L
+- Dux Education | 2020-2023 | Indian EdTech startup founded in 2020 during the COVID-19 pandemic boom | L
+- 2U | 2008-2024 | edtech platform that partnered with elite universities (MIT, Yale, Georgetown) to | L
+- Invact Metaversity | 2021-2022 | immersive education platform leveraging metaverse technology to deliver professional upskilling courses | L
+- Crejo.Fun | 2020-2022 | no-code platform enabling creators and small businesses in India to build | B
+- Yellow Class | 2020-2023 | Indian edtech startup that emerged during the COVID-19 pandemic boom (2020) | B
+- Udayy | 2019-2022 | Indian edtech startup founded in 2019 that aimed to provide live | B
+- Pluralsight | 2004-2024 | enterprise technology skills platform that aimed to solve the critical problem | B
+- Bitwise Industries | 2013-2023 | dual-mission social enterprise: building tech talent pipelines in underserved communities (Fresno | B
+- Dada English | 2013-2021 | Chinese EdTech startup founded in 2013 that pioneered online one-on-one English | L
+- Silicon Valley Bank (SVB) | 1983-2023 | not a startup but a 40-year-old financial institution that became the | L
+- Bitfront USA | 2020-2023 | Financial & Fintech; Late-mover disadvantage, insufficient differentiation | P
+- Neeva | 2019-2023 | ad-free, privacy-first search engine founded by Sridhar Ramaswamy, Google's former SVP | L *
+- VisionAI | 2020-2025 | enterprise computer vision platform during the 2020-2025 window, likely targeting industrial | B
+- Locomation | 2018-2023 | utonomous truck platooning technology—a system where a lead truck driven by | B
+- TuSimple | 2015-2024 | Level 4 autonomous trucking technology, promising to revolutionize long-haul freight with | B
+- SunCable | 2018-2023 | audacious infrastructure megaproject aiming to build the world's largest solar farm | B
+- Embark | 2016-2023 | autonomous trucking company founded in 2016 with the ambitious vision of | B
+- Groop | 2017-2021 | Turkish social commerce and group buying platform that attempted to leverage | P
+- Incita | 2018-2022 | Turkish startup that operated from 2018-2022, likely in the enterprise software | B
+- Tazemasa | 2012-2023 | Turkish online grocery delivery platform that emerged during the first wave | B
+- Lidyana | 2012-2022 | Turkey's premier women's lifestyle platform, launched in 2012 as a digital | B
+- Vebitcoin | 2017-2021 | Turkey's largest domestic cryptocurrency exchange, founded in 2017 during the global | B
+- GittiGidiyor | 2001-2022 | GittiGidiyor ('It's Going Going' in Turkish) was Turkey's pioneering C2C marketplace | P
+- Thodex | 2017-2021 | Turkish cryptocurrency exchange that emerged during the 2017-2021 crypto boom, positioning | L
+- Alle App | 2023-2026 | social commerce platform launched in India in 2023, attempting to bridge | B
+- Subspace\USA | 2018-2022 | 'real-time internet' infrastructure company, building a dedicated global network optimized for | B
+- ADAMOS | 2017-2023 | joint venture consortium launched by German industrial giants DMG MORI, Dürr | B
+- Meatable | 2018-2025 | Dutch cultivated meat (cellular agriculture) startup founded in 2018 that aimed | B
+- Smartisan | 2012-2019 | Luo Yonghao's ambitious attempt to create a premium Chinese smartphone brand | B
+- Stadia | 2019-2023 | Google's ambitious cloud gaming platform that promised to eliminate the need | G *
+- InStream | 2015-2023 | Polish video streaming and monetization platform that aimed to help content | B
+- Fair.com | 2016-2022 | 'car-as-a-service' model, positioning itself as the first mobile app for flexible | P
+- Lovely | 2016-2022 | Polish proptech startup that aimed to modernize the apartment rental search | B
+- TurboTranslations | 2014-2023 | Polish translation services platform that attempted to bridge the gap between | B
+- Woolet | 2015-2021 | Polish hardware startup that created a smart wallet with Bluetooth tracking | L *
+- Arrinera | 2008-2021 | Poland's ambitious attempt to build a world-class supercar manufacturer from scratch | B
+- RightHello | 2014-2022 | customer engagement and live chat platform designed to help e-commerce businesses | B
+- Surge Cloud | 2018-2023 | Polish cloud infrastructure provider that attempted to compete in the European | B
+- Cinkciarz.pl (Conotoxia) | 2010-2024 | Polish fintech platform offering currency exchange, money transfers, and multi-currency payment | L
+- Zortrax | 2013-2024 | Polish 3D printer manufacturer that emerged during the 2013-2015 desktop 3D | B
+- Neon Shake | 2009-2023 | Polish digital agency and product studio that operated for 14 years | B
+- NK.pl | 2006-2021 | Poland's pioneering social networking platform launched in 2006, predating Facebook's international | P
+- Ursus | 1893-2021 | Polish state-owned agricultural machinery and heavy equipment manufacturer founded in 1893 | B
+- Merlin.pl | 1999-2024 | Poland's pioneering e-commerce marketplace, launched in 1999 during the first dot-com | B
+- Onkyo | 1946-2022 | not a startup but a 76-year-old Japanese consumer electronics manufacturer specializing | B
+- Tateru | 2006-2021 | Japanese proptech company that operated a digital platform for apartment investment | B
+- Renown Japan | 1902-2020 | Apparel Retail; Distribution channel obsolescence, failure to adapt | L
+- FCNT | 2018-2023 | Fujitsu spin-off that attempted to revive Japan's once-dominant mobile phone manufacturing | B
+- Rumah.com | 2011-2023 | PropertyGuru's Indonesian real estate classifieds platform, launched in 2011 to capture | B
+- Airy Rooms | 2015-2020 | Traveloka's ambitious attempt to standardize Indonesia's fragmented budget hotel market through | P
+- iGrow Indonesia | 2014-2024 | Agritech/Crowdfunding; Unsustainable unit economics in agricultural crowdfunding | B
+- Panda Auto | 2015-2021 | ambitious electric vehicle (EV) venture launched by Lifan Group, a Chinese | B
+- JOLED | 2015-2023 | Japanese display manufacturer spun out from Sony and Panasonic's OLED divisions | B
+- Marie Zélie | 2016-2023 | Polish fashion-tech startup that attempted to bridge the gap between traditional | B
+- Qingchi | 2018-2022 | Chinese social networking platform launched in 2018 that positioned itself as | P
+- Qraved Indonesia | 2013-2021 | Consumer/Marketplace; Unsustainable marketplace unit economics | P
+- UangTeman\Indonesia | 2014-2022 | Indonesia's pioneering peer-to-peer (P2P) lending platform that aimed to democratize access | B
+- Zenius | 2004-2024 | Indonesia's pioneering online education platform, founded in 2004—well before the global | L
+- GetBack | 2012-2018 | Polish debt collection and debt purchasing company that went public in | B
+- Investree\Indonesia | 2015-2024 | Indonesian peer-to-peer (P2P) lending platform that connected SMEs and individual borrowers | B
+- Origami | 2012-2020 | Japan's pioneering mobile payment platform, launched in 2012 to digitize cash-heavy | B
+- Zen Rooms | 2015-2022 | become the 'Oyo of Southeast Asia' by aggregating budget hotels and | P
+- Bebgroup (Beb) | 2019-2023 | Vietnamese fintech attempting to capture the underbanked Southeast Asian market during | P
+- Pegipegi | 2012-2023 | Indonesia's early-stage online travel agency (OTA) that capitalized on the explosive | B
+- Elevenia Indonesia | 2014-2022 | E-commerce; Strategic misalignment, competitive suffocation | B
+- Stoqo | 2017-2020 | attacked the fragmented Indonesian food supply chain by positioning itself as | B
+- Iflix | 2014-2020 | 'Netflix of emerging markets'—a streaming platform designed for price-sensitive consumers in | L
+- TutorGroup (iTutor) | 2004-2021 | TutorGroup (operating as iTutorGroup) pioneered the live online tutoring model at | L
+- Qiantu Motor | 2015-2020 | represented China's ambitious bet on becoming a global EV leader through | L
+- Zhangmen | 2014-2022 | China's largest online K-12 tutoring platform, connecting students with private tutors | L
+- HiPhi (Human Horizons) | 2017-2024 | HiPhi represented China's ambition to create a premium electric vehicle brand | B
+- Bluepad India | 2020-2024 | Creator Economy/SaaS; Broken unit economics, failed product-market fit | P
+- Nintee | 2023-2024 | health-tech solution in India's rapidly digitizing healthcare market. The psychological hook | B
+- Niutron | 2021-2023 | ambitious Chinese electric vehicle (EV) startup founded by Li Yinan, a | B
+- LocalBanya | 2012-2015 | tapped into a powerful psychological hook in 2012 India: the promise | B
+- Doodhwala | 2015-2019 | tapped into a deeply ingrained Indian consumer behavior: daily doorstep delivery | L
+- Mojocare | 2020-2023 | tapped into a massive cultural taboo in India: men's sexual health | P
+- FrontRow | 2020-2023 | democratize celebrity-led learning in India by offering live masterclasses from Bollywood | P
+- ShopX India | 2015-2022 | B2B E-commerce; Poor unit economics and low margins | B
+- Nitrous.io | 2012-2016 | promised developers instant, cloud-based development environments—a 'code anywhere' IDE that eliminated | B
+- Toplyne | 2021-2024 | solve the perennial B2B SaaS problem: identifying which free/trial users would | B
+- Meerkat | 2015-2016 | live-streaming mobile app that allowed users to broadcast video directly to | P *
+- Coin | 2013-2017 | one card for all cards | L *
+- Viddy | 2011-2014 | 'Instagram for video' during the 2011-2013 mobile video gold rush. The | P
+- Joost | 2006-2012 | represented the audacious vision of Skype's co-founder to reinvent television for | L *
+- Pearl Auto | 2014-2017 | democratize advanced driver assistance systems (ADAS) by retrofitting existing vehicles with | L *
+- Winc | 2011-2022 | tapped into a powerful consumer desire: the anxiety of wine selection | B
+- Le Tote | 2012-2020 | tapped into the psychological desire for novelty without commitment—a 'closet-as-a-service' model | B
+- Primary Data | 2013-2018 | solve one of enterprise IT's most painful problems: data gravity. As | B
+- Viggle | 2010-2016 | loyalty rewards platform that paid users for watching TV shows and | G *
+- Domio | 2016-2020 | solve the 'missing middle' in travel accommodation: groups of 4-8 people | B
+- Lyric | 2014-2020 | 'Airbnb for corporate housing,' targeting a massive inefficiency in the extended-stay | B
+- Wine.com (1.0) | 1994-2001 | represented the quintessential dot-com era bet: apply internet distribution to a | L
+- Mode Media | 2004-2016 | premium lifestyle content network that aggregated independent blogs and publishers under | B
+- Lytro | 2006-2018 | fundamentally change photography by capturing the entire light field—every ray of | L *
+- Tintri | 2008-2018 | solve a real pain point in enterprise IT: VM-aware storage that | B
+- Knotel | 2016-2021 | solve the 'Goldilocks problem' of commercial real estate: companies wanted flexibility | L
+- Answerly | 2013-2016 | customer service automation platform that attempted to reduce support ticket volume | B
+- Q-Cells | 1999-2012 | founded on the promise of democratizing solar energy through mass-produced, affordable | B
+- SolarWorld | 1998-2017 | founded on the belief that solar energy could become economically competitive | B
+- MatchesFashion | 1987-2024 | luxury fashion e-commerce platform that bridged the gap between high-end designer | B
+- Amigo Loans | 2005-2023 | guarantor loan model in the UK, targeting subprime borrowers who couldn't | P
+- Blade (Shadow) | 2015-2021 | Shadow promised to democratize high-end gaming by streaming a full Windows | B
+- Navya | 2014-2023 | dream of autonomous public transit—driverless electric shuttles that promised to revolutionize | B
+- Ve Interactive | 2009-2017 | solve e-commerce's most expensive problem: cart abandonment. The pitch was seductive—using | B
+- Blippar | 2011-2018 | point the phone at things to learn about them | L *
+- Lightyear | 2016-2023 | set out to solve range anxiety and charging infrastructure limitations by | B
+- Kano | 2013-2023 | London-based hardware startup that sold build-it-yourself computer kits designed to teach | L
+- Made.com | 2010-2022 | democratize designer furniture by cutting out the middleman. The value proposition | P
+- Bulb Energy | 2013-2021 | democratize the UK energy market by offering 100% renewable electricity and | B
+- Signa Sports | 2018-2023 | United was a roll-up empire built on a seductive thesis: consolidate | P
+- Cake | 2016-2024 | Swedish electric motorcycle manufacturer that promised to democratize premium electric mobility | B
+- Farfetch | 2007-2024 | audacious attempt to solve luxury fashion's existential digital crisis. Founded by | P
+- Tada (VCNC) | 2011-2020 | Tada was South Korea's audacious attempt to break the taxi cartel's | B
+- Leflair | 2015-2020 | Vietnam's answer to Gilt Groupe and Vente-Privée—a flash sales platform promising | P
+- Trell | 2016-2024 | India's answer to Pinterest meets Instagram—a visual discovery and social commerce | P
+- Kaodim | 2014-2022 | Southeast Asia's answer to Thumbtack and TaskRabbit—a two-sided marketplace connecting consumers | P
+- Hooq | 2015-2020 | premium video-on-demand streaming service launched as a joint venture between Singtel | P
+- Best Express | 2007-2021 | China's ambitious attempt to build a nationwide logistics network that could | B
+- ZestMoney | 2015-2023 | digital EMI (Equated Monthly Installment) financing for India's credit-invisible population—the 400+ | L
+- Qoros Auto | 2007-2022 | China's audacious attempt to build a premium automotive brand from scratch—a | L
+- Aiways | 2017-2024 | emerged during China's electric vehicle gold rush with a bold promise: | B
+- Ezubao | 2014-2016 | promised Chinese retail investors extraordinary returns (9-14.6% annually) by pooling their | L
+- Levdeo | 2008-2023 | China's ambitious attempt to build a homegrown luxury electric vehicle brand | B
+- Renrenche | 2014-2020 | China's answer to the fragmented used car market—a C2C platform that | B
+- Bluegogo | 2016-2017 | solve China's 'last mile' transportation problem with dockless bike-sharing at unprecedented | B
+- Tongcheng Life | 2018-2021 | community group-buying platform that promised to revolutionize China's fresh produce supply | B
+- Gionee | 2002-2018 | Chinese smartphone manufacturer that rode the explosive wave of China's mobile | B
+- Yiguo Fresh | 2005-2020 | China's online grocery delivery model before the infrastructure existed to support | B
+- Zeku | 2019-2023 | Oppo's audacious $1.4B bet on vertical integration in the smartphone chip | B
+- Taojiji | 2018-2019 | China's ambitious attempt to create a community-driven social commerce platform targeting | P
+- Missfresh | 2014-2022 | 'front warehouse' model in China—a radical reimagining of grocery delivery that | B
+- OneSmart Edu China | 2008-2021 | EdTech; Regulatory crackdown, unsustainable economics, premium paradox | L
+- Byton | 2016-2021 | reimagine the electric vehicle not as a car with a screen | B
+- HSMC | 2017-2021 | China's audacious attempt to leapfrog TSMC and Samsung in advanced chip | B
+- Kibu.com | 1999-2000 | Kibu was an online community and content portal designed exclusively for | B
+- Singulato | 2014-2023 | democratize electric vehicle ownership in China by building premium, intelligent EVs | B
+- WM Motor | 2015-2023 | democratize electric vehicles in China by delivering affordable, tech-forward EVs at | B
+- DrKoop.com | 1997-2001 | democratize medical knowledge by bringing the credibility of America's most trusted | A *
+- eToys.com | 1997-2001 | be the definitive online toy superstore, offering parents a stress-free alternative | B
+- Garden.com | 1995-2000 | democratize gardening expertise by bringing the nursery experience online. The value | P
+- Zulzi | 2016-2023 | deliver groceries to South African consumers within 60 minutes, targeting the | B
+- Powa Technologies | 2007-2016 | Powa promised to revolutionize retail with a comprehensive mobile commerce ecosystem | P
+- Volta Trucks | 2019-2025 | revolutionize urban logistics with purpose-built, fully electric commercial vehicles designed specifically | B
+- LeEco | 2004-2017 | promised a vertically-integrated 'ecosystem' spanning streaming content, smartphones, TVs, electric vehicles | B
+- Sigfox | 2009-2022 | connect billions of IoT devices through a proprietary, ultra-low-power, low-cost global | B
+- Mister Hot | 2015-2016 | promised piping hot meals delivered within 15 minutes by positioning micro-kitchens | P
+- Zepz | 2010-2024 | democratize international money transfers by offering a mobile-first, low-cost alternative to | P
+- Frontier Car Group | 2016-2020 | operated a portfolio of online used car marketplaces across emerging markets | B
+- Britishvolt | 2019-2023 | build the UK's first large-scale gigafactory for electric vehicle batteries, positioning | B
+- GoMechanic | 2016-2023 | solve India's chaotic car servicing market by creating a tech-enabled network | P
+- Mobike | 2015-2018 | promised urban mobility liberation: unlock a bike anywhere via smartphone, ride | B
+- A123 Systems | 2001-2012 | revolutionize energy storage through advanced lithium-ion battery technology using nanoscale electrode | B
+- Mozido | 2005-2017 | be the universal mobile wallet that would finally crack the code | B
+- Ofo | 2014-2020 | promised urban mobility liberation: unlock a bike anywhere with your phone | B
+- Intarcia Therapeutics | 1997-2020 | Intarcia promised to revolutionize diabetes treatment with ITCA 650, an implantable | B
+- Zymergen | 2013-2021 | revolutionize materials science by using machine learning, automation, and synthetic biology | B
+- Cazoo | 2018-2023 | revolutionize used car buying by offering a fully online experience with | B
+- Waterproof Digital Camera | 2013-2017 | niche affiliate-driven blog that focused on reviewing and promoting waterproof digital | N *
+- HitroNaSplet | 2013-2018 | hosting reseller that specialized in leveraging search engine optimization (SEO) to | B
+- Twitch Highlights | 2017-2019 | facilitate content distribution for Twitch streamers by analyzing streamed content and | B
+- QuickHaggle | 2018-2021 | ambitious attempt to revolutionize traditional barter systems by offering an online | P
+- WorldOS | 2017-2020 | WorldOS aimed to revolutionize decentralized computing by offering a peer-to-peer infrastructure | B
+- ToyGaroo | 2010-2012 | introduced a novel subscription-based model for toys, letting parents rent a | B
+- Okami Pack | 2018-2021 | designed a versatile survival backpack tailored for outdoor enthusiasts and preppers | N *
+- Rent Nest | 2016-2019 | digital platform intended to revolutionize the rental property landscape by building | P
+- Cuddli | 2015-2019 | niche dating application aimed at geeks and nerds, addressing the unique | P
+- VO2 Sportswear | 2014-2020 | niche-focused startup attempting to revolutionize the triathlon apparel industry by providing | B
+- Readership | 2015-2018 | provide analytics solutions by leveraging Twitter's API to offer visual insights | B
+- Gawkbox | 2015-2019 | GawkBox was a monetization platform targeted at live streamers, enabling them | B
+- Mongoose Cricket | 2008-2012 | revolutionize the traditional cricket equipment market with its uniquely designed cricket | N *
+- 140 Canvas | 2012-2014 | e-commerce platform that aimed to capitalize on the intersection of social | B
+- The Blogging Manifesto | 2012-2015 | educational platform designed to assist bloggers in overcoming typical obstacles in | L
+- Berg UK | 2005-2014 | Consumer IoT; Unsustainable hardware-plus-platform monetization | L
+- Formatically | 2015-2017 | web-based platform designed to alleviate the tedious task of citation creation | A *
+- BusyMind | 2017-2022 | mobile application designed to make mindfulness accessible and straightforward for a | T *
+- Young Entrepreneurs' Program | 2015-2019 | provide young adults aged 17 to 23 with indispensable entrepreneurial skills | L
+- Refolo | 2017-2021 | meal-planning application designed to facilitate the adoption of plant-based diets by | T *
+- RingDaddy | 2019-2021 | revolutionize the way digital marketers approached SMS marketing tailored specifically for | B
+- NE Lounge | 2020-2021 | Amazon FBA store focusing on inflatable products designed for leisure and | L
+- LocalTown\USA | 2019-2022 | designed as a niche online marketplace platform tailored for makers and | B
+- Juice Startup | 2018-2020 | was an entrepreneurial initiative based in Bangkok focused on capitalizing on | B
+- Hubrif | 2018-2021 | strived to be the 'Netflix for African short films,' spearheaded by | G *
+- Botnim | 2016-2019 | web application tailored for health-conscious consumers who frequently dine out yet | T *
+- 101 Studios | 2018-2021 | carve a niche by intertwining gaming and education with the creation | L
+- WedMap | 2018-2021 | Lithuanian startup that aimed to overhaul the wedding planning process through | P
+- Vacation Bird | 2010-2014 | positioned to capitalize on the rapidly expanding vacation rental market by | B
+- Raw Gains | 2017-2021 | fitness application designed to appeal to bodybuilding enthusiasts by providing personalized | T *
+- MyCity | 2018-2021 | developed as a civic engagement platform targeting city governments with the | B
+- Kaya.gs | 2010-2013 | conceived as a modern online platform dedicated to the classic board | N *
+- Melon USA | 2019-2022 | Food Delivery/Marketplace; Operational mismanagement and intense competition | B
+- InoVVorX | 2015-2019 | dynamic app development company specializing in offering both client-focused development services | B
+- Hawthorne Strategies | 2014-2018 | boutique consulting firm dedicated to fostering effective and impactful philanthropic engagements | B
+- Habitual | 2019-2021 | habit-tracking application designed to assist users in establishing and maintaining daily | T *
+- ExploreVR | 2015-2018 | create a centralized directory for the burgeoning virtual reality industry, aiming | N *
+- Cam.ly | 2014-2018 | startup that developed a WiFi-enabled camera system for home security. Its | L
+- Adleaf Technologies | 2015-2020 | startup focused on marrying software education with real-world application. They aimed | B
+- Sharkius | 2012-2015 | social gaming company focused on developing browser-based games designed to engage | B
+- WURA | 2015-2021 | on-demand video streaming platform specifically crafted to serve the nuanced demand | G *
+- The Punjab Kitchen | 2018-2020 | home-based venture initiated to serve a niche market yearning for authentic | B
+- Teacher Finder | 2015-2019 | digital marketplace designed to connect language learners directly with qualified tutors | P
+- NOX | 2016-2022 | innovative platform that aimed to streamline the nightlife experience by providing | L
+- KnowNet | 2019-2023 | education-oriented startup focused on creating a digital tutoring platform designed to | P
+- Gameslog | 2015-2018 | create a niche within the overcrowded gaming space by developing a | P
+- Vivalatina | 2014-2019 | French-based e-commerce startup that focused on importing and selling sterling silver | B
+- Ropero | 2017-2019 | create an e-commerce platform focused on t-shirts, attempting to simplify the | P
+- Phoenix | 2017-2020 | SaaS platform aimed at providing users with a secure method to | L *
+- Lockpick Entertainment | 2005-2011 | game studio uniquely focused on the development of massively multiplayer online | G
+- Gymlisted | 2018-2020 | online platform designed to connect fitness enthusiasts with private gyms, offering | P
+- Addressbin | 2019-2022 | startup that offered a streamlined solution for businesses and content creators | B
+- Community Coders | 2015-2019 | bridge the skills gap by providing high school students with real-world | B
+- Lernin Games | 2014-2020 | pioneering EdTech startup designed to harness the power of interactive and | L
+- The Nerd Cave | 2015-2018 | pioneering venture designed as a specialized retail and community space for | P
+- Fantastic House Buyers\UK | 2018-2020 | platform designed to revolutionize the property purchase process in the UK | B
+- Onepagetrip | 2016-2020 | innovative platform designed to revolutionize the travel planning experience by providing | P
+- Swipes | 2013-2018 | be an all-encompassing productivity tool offering workflow management and task prioritization | B
+- DotaHaven | 2016-2019 | designed to be the comprehensive content hub for Dota 2 enthusiasts | P
+- MotoBox | 2015-2019 | developed simple, WiFi-enabled OBD-II vehicle data loggers to capture and convey | N *
+- Lieferoo Germany | 2017-2022 | Industrials/Logistics; Inadequate marketing, internal disharmony | B
+- Birdy | 2014-2018 | financial technology company that aimed to make personal finance management straightforward | T *
+- Hot Barber | 2015-2019 | innovative platform aimed at revolutionizing the hairstyling industry by connecting hair | P
+- Gulp | 2015-2017 | innovative mobile application that sought to digitize the traditional inconvenience of | B
+- Zapstream | 2015-2018 | social live streaming platform that targeted the burgeoning interest in real-time | P
+- Taleship | 2018-2020 | social writing application founded by Sergio Mattei that aimed to revolutionize | P
+- Playdate | 2016-2018 | on-demand social networking app designed to facilitate spontaneous meet-ups by connecting | P
+- Phez | 2014-2016 | social media platform aimed at replicating the success of Reddit while | P
+- Legaats | 2017-2022 | digital platform crafted for the older generation to archive and share | P
+- BeehiveID | 2013-2016 | transform the online dating industry by deploying advanced analytics on social | B
+- Hashtag Pirate | 2016-2019 | SaaS platform designed to streamline the discovery of impactful Instagram hashtags | B
+- WantRemoteJob | 2018-2021 | niche job board designed specifically to cater to remote opportunities within | P
+- Tandem App | 2019-2022 | designed as a virtual office for remote teams, aiming to replicate | T *
+- Kopely | 2020-2022 | mobile application designed to alleviate stress by integrating evidence-based psychological and | T *
+- Jobridge | 2017-2020 | revolutionize the job board industry by integrating offline and online elements | B
+- Openmargin | 2011-2015 | Openmargin was a social reading platform that aimed to merge the | P
+- Flux | 2015-2018 | designed to resolve the growing issue of fragmented digital communication by | L
+- Eloquis | 2015-2019 | designed to enhance the personalization of mobile apps by leveraging advanced | B
+- Creator Growth Lab | 2018-2022 | provided Instagram influencers with tools to automate analytics and suggest engagement | B
+- Boston Apartment Hub | 2014-2017 | designed to create a centralized platform for apartment listings within the | P
+- Zor Technology | 2018-2020 | dynamic venture that aimed to capitalize on the globalization of consumer | B
+- Sport Draftr | 2017-2019 | dynamic UK-based Daily Fantasy Sports platform, aiming to capture the fervor | L
+- Reality Hunt | 2017-2020 | ambitious venture that combined both software and hardware to provide cutting-edge | U *
+- Mishra Motors | 2016-2020 | set out to redefine India's bustling transportation landscape by introducing a | L
+- Chowdy | 2015-2016 | tackle the high food costs in Toronto by facilitating a unique | P
+- Autto.in | 2016-2019 | innovative startup that sought to disrupt the traditional car servicing industry | B
+- Doohickey AI | -2026 | AI; Product-market fit, rapid AI changes | B
+- Chemovator | 2018-2025 | Chemicals; Corporate restructuring and cost-cutting | L
+- Trela | 2020-2026 | Online Grocery / Q-Commerce; Failed to close funding round; capital-intensive logistics | B
+- Entropy | 2022-2026 | Crypto Custody; Failed to reach venture-scale growth; returning capital | B
+- Parker | 2019-2026 | Fintech; Bankruptcy, acquisition talks failed | B
+- Prime 7 Bar & Restaurant | -2026 | Restaurant; Bankruptcy filing (Chapter 11) | B
+- Dunzo | 2014-2025 | Hyperlocal Delivery; Mounting debt, failed competition | L
+- BluSmart | 2019-2025 | EV Ride-Hailing; Founder fraud (SEBI probe), diverted loan funds | P
+- Hike | 2012-2025 | Messaging / Consumer Internet; Pivot to real-money gaming banned by India | P
+- Good Glamm Group | 2017-2025 | D2C Beauty / House of Brands; Cash crunch, failed refinancing, lenders forced brand-by-brand | B
+- Otipy | 2020-2025 | Agritech / Farm-to-Consumer; Quick-commerce killed the model; failed to close | B
+- Subtl.AI | -2025 | AI; Lack of focus, poor product-market fit | P
+- Monarch Tractor | 2018-2026 | AgTech / Electric Vehicles; Hardware unit economics, failed pivot to software | B
+- Sonex Aircraft | 1998-2026 | Aircraft Manufacturing; Severe drop-off in sales, bank pressure | B
+- Epic Lightning Fast Service LLC | -2025 | Logistics; Challenging market conditions | B
+- Hycan Auto | 2018-2025 | Electric Vehicles; Product misfires, unpaid severance, parent GAC pulled | L
+- Altigreen | 2013-2025 | Electric Vehicles / Commercial 3-Wheelers; Cash crunch, unpaid dues to vendors and | B
+- ANS Commerce | 2017-2025 | Enterprise Tech; Acquirer Flipkart wound up operations | B
+- Astra | 2016-2024 | Space Launch; SPAC value destruction; take-private at a tiny | B
+- Beepkart | 2020-2025 | Used Vehicle Marketplace / Two-Wheelers; Funding winter, unit economics, failed to raise | B
+- BharatAgri | 2017-2025 | Agritech / Farm Advisory; Failed to close $6-8M round; funding winter | B
+- Blip | 2024-2025 | Quick Commerce (Fashion); Lack of capital for expansion | B
+- CodeParrot | 2022-2025 | Developer Tools; High cash burn, lack of follow-on funding | B
+- NeuroPixel.AI | -2026 | Ecommerce AI; Cash crunch | L
+- Covrzy | -2026 | Insurtech; Cash crunch | B
+- Kiki | -2026 | Rental Platform; Unsustainable business economics | L
+- Ascend Elements | 2015-2026 | Battery Recycling / Cleantech; Chapter 11 amid EV demand slowdown and | B
+- The Next Web | 2006-2025 | Tech Media / Conferences; Parent FT wound down events/media business amid | L
+- The Browser Co. | 2019-2025 | Consumer Software / Web Browsers; Arc browser abandoned; sold to Atlassian after | L *
+- CaaStle | 2011-2025 | Fashion Rental / Retail Tech; Alleged $300M investor fraud by CEO, Chapter | L
+- PosiGen | 2011-2025 | Residential Solar; Chapter 11 amid high interest rates, tariff | B
+- Synapse Financial Technologies | 2014-2024 | Fintech / Banking-as-a-Service; Chapter 11 collapse; ~$85M in end-user deposits | L
+- Yotta Technologies | 2019-2024 | Fintech / Consumer Banking App; Deposits vanished after Synapse (BaaS provider) went | L
+- IO Biotech | 2014-2026 | Biotechnology; Filed for Chapter 7 bankruptcy | B
+- Lipella Pharmaceuticals | 2017-2026 | Biotechnology; Bankruptcy, inability to develop drug | B
+- Lipocine Inc. | -2026 | Biotechnology; Phase 3 trial failed primary endpoint | B
+- Moleculin Biotech Inc. | 2020-2025 | Biotechnology; Weak pipeline, funding contraction | B
+- Nine Square Therapeutics | 2020-2026 | Biotechnology and Pharmaceutical; Liquidity crisis, funding standstill | B
+- Nido Biosciences | 2020-2026 | Biotechnology; Drug failed Phase II clinical trial | B
+- Yupp | 2024-2026 | AI / Consumer; Growth stalled after novelty wore off; consumer | A *
+- Zeepay | 2014-2026 | Fintech / Mobile Money; Ghana central bank revoked e-money issuer licence | B
+- Gigbanc | 2022-2026 | Fintech / SMB Banking; Could not raise a follow-on round in | L
+- AstrumU | 2017-2025 | HR Tech / Workforce Intelligence; Ran out of capital before enterprise sales | B
+- Zeen (formerly Landing) | 2019-2025 | Consumer Social / Shopping; Never reached the scale required for a | P
+- Smashing | 2021-2025 | Consumer / Reading & News; Curation apps cannot compete with algorithmic feeds | A *
+- Haomo.AI | 2019-2025 | Autonomous Driving / EV; Parent Great Wall Motor cut funding after | L
+- Ample | 2014-2025 | CleanTech / EV Battery Swapping; Capital-intensive swap-station rollout outran a fleet-only revenue | B
+- JiviAI | 2023-2026 | AI / Healthcare; Ran out of runway before proving clinical | B
+- Miga Health | 2021-2025 | Digital Health / Cardiovascular; Virtual specialty care model couldn't clear payer | B
+- Joon Care | 2019-2025 | Digital Health / Youth Mental Health; Consolidation into larger virtual mental-health platform via | L
+- Kevala | 2018-2025 | Health Tech / Workforce Management; Sub-scale point solution absorbed by broader senior-care | L
+- Ribbon Health | 2016-2025 | Health Tech / Provider Data; API-only data infrastructure absorbed into vertical analytics | B
+- Onco | 2018-2024 | Health Tech / Cancer Care; Sub-scale patient acquisition led to a quiet | B
+- Kismet Health | 2020-2025 | Digital Health / Pediatric Telehealth; Acquired by Kooth for its telehealth platform | L
+- Satori Finance | 2022-2026 | Crypto / DeFi Perpetuals; Unable to capture liquidity share against Hyperliquid | L
+- Goldfinch Finance | 2020-2026 | Crypto / DeFi Credit; Real-world credit defaults exceeded protocol loss-absorption capacity | L
+- AscendEX | 2018-2026 | Crypto / Centralized Exchange; Liquidity crisis compounded by unexplained founder silence | L
+- Sophon | 2023-2026 | Crypto / Layer 2; zkSync-based L2 could not attract users or | L
+- PeopleCues | 2021-2026 | HR Tech / Employee Experience; Employee-experience SaaS could not survive the 2025-2026 | B
+- Mantle | 2023-2026 | SaaS / Shopify Ecosystem; AI-powered Shopify app tooling could not build | B
+- Talrop | 2019-2026 | EdTech / Tech Skills Training; AI-driven curriculum obsolescence and financial mismanagement | L
+- Wordsworth AI | 2023-2025 | AI / Marketing Automation; Six-figure revenue was not enough to justify | B
+- Pocket (Mozilla) | 2007-2025 | Consumer / Read-It-Later; Parent Mozilla sunset the acquired product amid | L *
+- Rewind AI | 2020-2025 | searched everything seen or heard on your Mac | L * (system recall features; earlier note in this project)
+- Picnic | 2016-2026 | Robotics / Food Automation; Food-service labor economics didn't justify $100k+ pizza-assembly | B
+- Cartwheel Robotics | 2021-2026 | Robotics / Humanoid; Ran out of capital before completing seed | B
+- Locus Robotics | 2014-2026 | Warehouse Robotics; Valuation pressure on hardware-heavy robotics | B
+- Lidya | 2016-2025 | Fintech / SMB Lending; Loan-book losses combined with FX collapse eroded | B
+- Okra | 2019-2025 | Fintech / Open Banking; Open-banking API infrastructure couldn't reach revenue scale | B
+- The Sandbox | 2011-2025 | Web3 / Metaverse; Metaverse user base collapsed; Animoca Brands absorbed | B
+- Ember Sword | 2018-2025 | Web3 Gaming; Crypto game economics collapsed; virtual land holders | L
+- Battlebound | 2021-2025 | Web3 Gaming; Blockchain-gaming category couldn't retain players between hype | B
+- Tatsumeeko: Lumina Fates | 2021-2025 | Web3 Gaming; Play-to-earn MMORPG couldn't build a Web2-quality game | L
+- Pedal & Post | 2013-2025 | Logistics / Cargo Bike Delivery; Loss of anchor Voi contract eliminated majority | B
+- Ami Colé | 2021-2025 | Beauty / D2C; D2C beauty economics collapsed under retail-competition and | B
+- 10Club | 2020-2025 | E-commerce / Thrasio-Style Aggregator; Thrasio playbook collapsed globally; India aggregators inherited | L
+- Areteia Therapeutics | 2022-2025 | Biotech / Respiratory; Phase 3 asthma studies terminated for insufficient | B
+- iTeos Therapeutics | 2011-2025 | Biotech / Oncology; GSK terminated TIGIT partnership after negative Phase | B
+- Mythic Therapeutics | 2018-2025 | Biotech / ADC Oncology; Bridge round failed; single ADC clinical trial | B
+- Inspirna | 2014-2025 | Biotech / Oncology; Failed to raise Phase 3 funding; folded | B
+- Sensei Biotherapeutics | 1999-2025 | Biotech / Immuno-Oncology; Dropped sole clinical program to conserve remaining | B
+- theGist | 2021-2025 | AI / Productivity; Product commoditized by native features in Slack | P
+- Dot (New Computer) | 2022-2025 | AI / Consumer Companion; Consumer AI companion market couldn't sustain subscription | A *
+- Chimoney | 2020-2026 | Fintech / Cross-Border Payments; Under-capitalized global payments infrastructure with weak distribution | B
+- Medial | 2023-2026 | Social Networking; Couldn't monetize a 500k-user social network before | B
+- Cruise (Robotaxi) | 2013-2024 | Autonomous Vehicles; Regulatory revocation, safety incident cover-up, and $2B+ | B
+- Volocopter | 2011-2024 | eVTOL / Air Mobility; Insolvency after failing to certify VoloCity before | B
+- Bench Accounting | 2012-2024 | SMB Fintech / Bookkeeping; Cash crunch and negative unit economics on | L
+- Invitae | 2010-2024 | Genomics / Diagnostics; Years of negative gross margins on genetic | B
+- Cano Health | 2009-2024 | Value-Based Primary Care; Chapter 11 after acquisition-led expansion left it | L
+- Nikola Corporation | 2015-2025 | Hydrogen Trucks / EVs; Chapter 11 after years of fraud fallout | B
+- Bowery Farming | 2015-2024 | Vertical Farming / AgTech; Chapter 7 liquidation after vertical-farm unit economics | B
+- Bird Global | 2017-2023 | Micromobility / Scooters; Chapter 11 after scooter unit economics, city | L
+- Compass | 2012-2022 | PropTech / Real Estate; Brokerage with software paint never earned tech | B
+- Bright Health | 2016-2023 | Health Insurance; Catastrophic underwriting losses; forced to sell core | L
+- Bitfront (LINE) | 2020-2023 | US-based cryptocurrency exchange launched in 2020 by LINE Corp, the Japanese | L
+- LeSports (LeEco Sports) | 2014-2018 | sports media and streaming arm of LeEco, China's ambitious tech conglomerate. | L
+- Kozmo.com | 1998-2001 | Delivery/Convenience; Free 1-Hour Delivery of $3 Items | L
+- Napster (1999) | 1999-2002 | Music/P2P; Legal Injunctions Killed Product | L *
+- Blockbuster | 1985-2010 | Retail/Entertainment; Disrupted by Netflix + Streaming | L *
+- Segway (2001-2020) | 1999-2020 | Personal Transportation; Hype vs Reality Gap | B
+- Byte / Clash | 2019-2023 | Social/Video; TikTok Owned the Category | P
+- GhostRuck / Zirx / others | 2013-2016 | On-Demand Parking/Delivery; On-Demand Boom Bust | P
+- Scoot Networks | 2011-2020 | Mobility/Scooter; Unit Economics + Acquisition Whiplash | P
+- Nikola Motors | 2015-2025 | EV/Trucking; Founder Fraud + Product Delays | B
+- Hampton Creek / JUST | 2011-2017 | FoodTech; Governance scandal and mass board resignation | L
+- OVO Mobile | 2015-2024 | Telecom/MVNO; MVNO margins can't survive UK price wars | L
+- Deliveroo Australia | 2015-2022 | Food Delivery; Third-place player exit in three-cornered market | P
+- Iron Ox | 2015-2023 | AgTech / Robotics; Robotic greenhouse capex could not beat commodity | B
+- Thrasio | 2018-2024 | E-commerce Aggregator; Bought Amazon brands at 2021 multiples, couldn't | L
+- Perch | 2019-2024 | E-commerce Aggregator; Aggregator model collapsed, sold to Razor Group | L
+- Purplebricks | 2012-2023 | PropTech / Real Estate; Flat-fee model couldn't cover marketing spend as | B
+- Shift Technologies | 2014-2023 | AutoTech / E-commerce; Used-car e-commerce economics broke, merger with CarLotz | P
+- Enjoy Technology | 2014-2022 | Retail Tech; Home-visit retail model unprofitable, Apple contract insufficient | L
+- Volta Charging | 2010-2023 | EV Charging; Ad-subsidized charging model unproven, sold to Shell | L
+- Character.AI (original) | 2021-2024 | AI / Consumer; Google hired founders and licensed tech; consumer | A *
+- Rally (Rally Rd) | 2016-2024 | Fintech / Fractional Investing; Fractional collectibles secondary market never had liquidity | B
+- Argo Blockchain (US Mining ops) | 2017-2022 | Crypto / Bitcoin Mining; Sold flagship Helios Texas facility to Galaxy | L
+- Compute North | 2017-2022 | Crypto / Data Center Hosting; Debt-financed data center build tripped when BTC | L
+- Google Glass (Consumer Edition) | 2013-2015 | AR / Consumer Hardware; Product-Market Fit & Privacy Backlash | L *
+- Instantq | 2009-2012 | startup focused on providing a queue management system for retail environments | B
+- Xberts | 2016-2019 | startup that sought to revolutionize the product testing and review industry | P
+- Elevenia | 2014-2022 | Indonesia's ambitious attempt at a homegrown e-commerce marketplace, launched as a | P
+- SmarterCookie | 2010-2013 | revolutionize the educational support landscape by providing an on-demand tutoring platform | P
+- Hello Tyro | 2018-2021 | designed to facilitate connections between students searching for internships and startups | P
+- Sage Care | 2016-2019 | healthcare startup focused on providing personalized home healthcare services for the | L *
+- LearningJar | 2010-2013 | revolutionize online education by creating an on-demand learning platform that allowed | P
+- WheelStreet | 2017-2020 | YC-backed startup that aimed to revolutionize urban transportation by providing a | B
+- SmartSite | 2016-2019 | revolutionize the construction industry by providing an on-demand platform for project | B
+- BHRD | 2018-2021 | revolutionize the finance and accounting sector by providing AI-driven insights and | B
+- BuildStream | 2019-2022 | disrupt the construction industry by creating an on-demand platform that connected | B
+- Seerslab | 2016-2019 | startup focused on enhancing social media interactions through augmented reality (AR) | P
+- Fetch | 2015-2018 | transportation service startup that aimed to offer a more convenient and | B
+- Encepheal Therapeutics | 2019-2022 | YC-backed startup focused on developing innovative therapeutics for neurological disorders. Their | B
+- Trident Bioscience | 2020-2023 | revolutionize the drug discovery and delivery process by leveraging cutting-edge biotechnology | B
+- Tastemaker | 2012-2015 | on-demand interior design service that aimed to democratize access to professional | P
+- Blockstamp | 2019-2022 | revolutionize the manufacturing industry by integrating blockchain technology into supply chain | B
+- Sparkboard | 2012-2015 | revolutionize the way teams collaborate on projects by providing a centralized | B
+- Mipos.dev | 2019-2022 | revolutionize the retail space by providing a highly customizable point-of-sale (POS) | B
+- DSK | 2010-2013 | also known as IK12, was an on-demand startup that aimed to | N *
+- ITT Tech | 1969-2016 | nical Institute was a for-profit technical education provider offering associate and | L
+- Lendsnap | 2016-2019 | fintech startup aimed at streamlining the mortgage lending process by automating | L
+- Proxino | 2011-2014 | revolutionize the web development landscape by providing real-time error detection and | B
+- Sesame | 2010-2013 | startup that aimed to provide on-demand secure access management for physical | B
+- Wall Street English | 2000-2021 | global English language learning franchise that positioned itself as a premium | L
+- Value Voting | 2017-2020 | revolutionize the way people engaged with political processes by creating a | P
+- Class Connect | 2010-2013 | education technology startup that aimed to revolutionize collaborative learning for K-12 | B
+- Safely Finance | 2019-2022 | revolutionize the home financing space by providing accessible and transparent personal | L
+- Job Alchemist | 2008-2011 | revolutionize the recruiting and talent acquisition industry by providing an on-demand | B
+- Gameday | 2017-2020 | YC-backed startup focused on revolutionizing the way fans interacted with live | G
+- jEugene | 2015-2018 | legal tech startup that aimed to streamline and automate the process | B
+- Light Table/Eve | 2012-2015 | Light Table was an innovative IDE designed to provide real-time feedback | B
+- MessageParty | 2010-2013 | social networking platform that aimed to create dynamic location-based chat rooms | P
+- RegistryLove | 2012-2015 | online platform aimed at revolutionizing the gift registry space by allowing | P
+- GAC Stellantis | 2010-2023 | massive joint venture between Guangzhou Automobile Group (GAC) and Stellantis (formerly | B
+- Looklive | 2016-2019 | platform designed to help users discover and purchase fashion and apparel | L *
+- Kenko Health | 2019-2024 | solve India's healthcare affordability crisis through a subscription-based health insurance alternative. | L
+- OneSmart Edu | 2008-2021 | cation was China's premium K-12 tutoring empire built on the promise | B
+- Passerine Aircraft | 2017-2020 | revolutionize short takeoff and landing (STOL) aircraft technology by developing a | B
+- Chesscademy | 2010-2013 | online platform designed to teach chess through interactive lessons and videos. | N *
+- SocialPicks | 2007-2010 | social networking platform designed to aggregate user-generated stock recommendations and performance | P
+- Muun | 2016-2020 | Software-as-a-Service platform specifically targeted towards the niche market of co-working space | B
+- Halolife | 2015-2018 | revolutionize the personal care and home services space by providing on-demand | P
+- Big Un | 2013-2018 | Australian digital media and marketing platform that positioned itself as a | B
+- Dashblock | 2019-2022 | startup that focused on transforming web pages into APIs with zero | B
+- Nextstore | 2020-2023 | YC-backed startup focusing on optimizing e-commerce marketing strategies. They aimed to | B
+- Pactero | 2017-2019 | financial technology platform dedicated to managing income share agreements (ISAs), which | L
+- ShopWith | 2018-2021 | marketing technology startup that aimed to revolutionize the ecommerce experience by | B
+- CoinTent | 2016-2019 | revolutionize content monetization by allowing publishers to charge micro-payments for individual | L
+- Viacycle | 2012-2015 | startup focused on revolutionizing urban transportation through a bike-sharing platform. Their | B
+- ROSS Intelligence | 2015-2018 | legal tech startup that sought to revolutionize the legal research process | A *
+- Graphite Docs | 2018-2020 | blockchain-based solution offering a privacy-centric alternative to Google Docs. It aimed | B
+- Alana | 2019-2022 | YC-backed startup focused on revolutionizing the recruiting and talent acquisition space. | B
+- Clip Health | 2016-2019 | on-demand startup focused on providing quick and accessible health diagnostic services | L *
+- Mylk Guys | 2018-2021 | YC-backed startup that aimed to revolutionize the grocery delivery space by | P
+- Uptrend | 2017-2022 | designed as a niche deal sourcing agency aimed at transforming the | B
+- Toki | 2020-2023 | advanced analytics platform focused on uncovering trend insights and providing detailed | B
+- Streamdal | 2020-2023 | Y Combinator-backed startup offering comprehensive real-time observability for streaming data pipelines. | B
+- Eleven Learning | 2010-2013 | revolutionize the educational content delivery system by providing on-demand access to | P
+- Metapacket | 2016-2019 | cybersecurity startup aiming to provide on-demand packet analysis and threat detection | B
+- Shout | 2014-2017 | on-demand startup that aimed to revolutionize home and personal services by | P
+- Jobspice | 2009-2012 | online tool designed to help users create professional-looking resumes quickly and | A *
+- HauteDay | 2014-2017 | YC-backed startup that aimed to redefine the way consumers engaged with | P
+- NewCo | 2018-2021 | entered the no-code education sector aiming to lower the barriers to | P
+- Wakemate | 2009-2012 | early entrant in the consumer electronics space, specifically targeting the sleep | T *
+- Canopy Labs | 2012-2015 | analytics-focused startup that aimed to provide businesses, especially in the media | B
+- Rentobo | 2011-2014 | platform designed to simplify the rental property management process for landlords | B
+- Kite DevTool | 2014-2024 | Kite was an AI-powered code completion engine that aimed to make | B
+- Opzi | 2010-2013 | YC-backed startup operating in the gaming sector, aiming to revolutionize the | B
+- Draft | 2011-2014 | cloud-based writing and editing tool aimed at improving the productivity of | A *
+- Picolab | 2010-2013 | on-demand startup focused on providing rapid prototyping solutions for small to | B
+- Claimspotting | 2008-2011 | revolutionize the gaming industry by providing a platform where gamers could | P
+- Mindori | 2016-2019 | startup focused on the ecommerce space, specifically targeting the artisanal and | P
+- Leaky | 2011-2014 | consumer finance startup aimed at simplifying personal budgeting for millennials through | B
+- Zhenai | 2005-2024 | China's pioneering online matchmaking platform, launched in 2005 when internet dating | P
+- Contrast | 2018-2021 | YC-backed startup aimed at revolutionizing the engineering, product, and design sectors | B
+- Geddit | 2010-2013 | on-demand platform that aimed to revolutionize the way users consumed and | U *
+- Dropleaf | 2017-2020 | subscription-based platform offering unlimited access to a curated collection of indie | G *
+- ClearMix | 2020-2023 | revolutionize the marketing landscape by providing an innovative platform for creating | B
+- Fit to Form | 2019-2022 | YC-backed startup that aimed to revolutionize the apparel and cosmetics industry | L *
+- RoboHR | 2009-2012 | revolutionize the recruitment industry by automating the hiring process through AI | B
+- Zigfu | 2011-2014 | revolutionize the human-computer interaction landscape by leveraging Kinect technology to develop | B
+- Covetly | 2017-2020 | provide a digital platform for collectors to manage, evaluate, and trade | P
+- Traversal Networks | 2015-2018 | technology startup focused on providing on-demand security solutions through a network | B
+- BrainNook | 2010-2013 | educational platform designed to engage young students through interactive games and | L
+- Ready For Zero | 2010-2013 | fintech startup dedicated to helping consumers manage and eliminate debt. The | L
+- Afrostream | 2015-2018 | subscription video-on-demand (SVOD) platform focused on streaming African, African-American, and African-Caribbean | G *
+- Bistrobot | 2015-2018 | revolutionize the food retail sector by automating sandwich-making with robots. Their | B
+- People & Pages | 2008-2011 | revolutionize the home and personal services industry by connecting consumers with | P
+- Splashup | 2007-2010 | social photo editing platform that aimed to provide users with advanced | L *
+- Singulution | 2015-2018 | developed an advanced point-of-sale (POS) and business management solution designed for | B
+- Monosi | 2020-2023 | YC-backed startup that aimed to streamline and enhance the workflow for | B
+- Watchsend | 2013-2016 | startup focused on providing user experience analytics by recording and analyzing | B
+- Yottio | 2014-2018 | mobile-first application designed to integrate consumer-generated video content directly into broadcast | P
+- Klarismo | 2015-2018 | revolutionize personal health diagnostics by offering detailed 3D body scans using | L *
+- ABBY | 2016-2020 | developed an analytics tool aimed at automating the documentation process for | B
+- OhLife | 2008-2011 | digital journaling platform designed to help users document their daily lives | T *
+- Intelligent | 2020-2023 | on-demand sales platform that aimed to revolutionize the way companies approached | B
+- Guggy | 2017-2020 | revolutionize the way users interacted on messaging platforms by converting text | A *
+- Picplum | 2011-2014 | Y Combinator-backed startup that aimed to simplify the process of printing | L *
+- Inokyo | 2018-2021 | startup that aimed to revolutionize the retail experience by creating cashier-less | L
+- Airo Health | 2016-2019 | revolutionize personal health management through a wearable device that tracked a | T *
+- DataNitro | 2012-2015 | startup that aimed to revolutionize the way Python programmers interacted with | B
+- numericcal, inc. | 2018-2021 | Numericcal, Inc. was a startup focused on providing an advanced analytics | B
+- Letter | 2020-2023 | revolutionize the banking and exchange industry by providing a seamless and | B
+- Muddy | 2019-2022 | productivity-focused platform aiming to streamline task management and communication for teams | B
+- Ansaro | 2017-2022 | developed a software as a service platform aimed at revolutionizing the | B
+- eduvee | 2010-2013 | Eduvee was an on-demand educational platform aimed at transforming the traditional | P
+- Nototo | 2020-2023 | YC-backed startup focused on revolutionizing productivity through a unique spatial note-taking | T *
+- Zergo | 2019-2022 | YC-backed startup focused on providing on-demand diagnostic services, aiming to streamline | L *
+- Habit Labs | 2010-2013 | leverage social and gamification elements to help users develop better habits | T *
+- Voly | 2021-2022 | Australian fintech startup that attempted to build a digital banking platform | L
+- Meta | 2013-2016 | pioneering startup in the Virtual and Augmented Reality space, focused on | B
+- RideAlong | 2017-2020 | YC-backed startup that sought to revolutionize the on-demand transportation sector by | P
+- CareLedger | 2015-2018 | streamline healthcare administration by providing a platform that digitized and simplified | B
+- Coco Controller | 2012-2015 | developed a customizable and programmable game controller aimed at providing a | N *
+- Robby Technologies | 2016-2019 | startup that aimed to revolutionize local delivery with autonomous ground robots. | B
+- Kivo | 2013-2016 | productivity-focused startup that aimed to solve the common problem of document | B
+- Opez | 2011-2014 | Y Combinator-backed startup that aimed to revolutionize the home and personal | P
+- GAC Mitsubishi Tech Unit | 2012-2024 | GAC Mitsubishi was a 50-50 joint venture between Guangzhou Automobile Group | B
+- REPitchbook | 2021-2022 | designed to transform the real estate sector by providing a Software | B
+- ClassroomIQ | 2010-2013 | platform designed to streamline the grading process for teachers by providing | B
+- Cellabus | 2010-2013 | on-demand educational technology platform that aimed to revolutionize how students accessed | B
+- Reploy | 2020-2023 | YC-backed startup focused on revolutionizing the infrastructure deployment process by offering | B
+- Blueboard SaaS | 2014-2024 | employee rewards and recognition platform that attempted to differentiate from traditional | B
+- Valiu | 2019-2022 | YC-backed fintech startup focused on providing cross-border remittance solutions for Latin | B
+- Greo | 2017-2020 | social media platform designed to facilitate meaningful conversations through video content. | P
+- Zenamins | 2014-2017 | on-demand subscription service that aimed to simplify vitamin intake by delivering | P
+- Qingqing Education | 2014-2021 | Chinese online K-12 tutoring platform founded in 2014 that attempted to | B
+- Markupwand | 2012-2015 | YC-backed startup that aimed to streamline the collaboration between designers and | B
+- User Hero | 2018-2021 | revolutionize user research by providing a platform that simplified the process | B
+- Fastpad | 2017-2020 | YC-backed startup designed to streamline and expedite the recruitment process by | B
+- Fig DevTool | 2020-2024 | Fig was a next-generation terminal tool that aimed to modernize the | B
+- Popcuts | 2008-2011 | media startup aimed at revolutionizing the music industry by allowing consumers | P
+- Mission 100% | 2010-2013 | revolutionize waste management and recycling through an on-demand service, connecting households | B
+- Shield Bio | 2016-2019 | revolutionize the diagnostics space by offering on-demand testing services that could | L *
+- CapWay | 2020-2023 | fintech startup that aimed to revolutionize consumer finance by addressing financial | L
+- TopMind | 2010-2013 | YC-backed startup that aimed to revolutionize the way people accessed expert | P
+- Tali | 2017-2019 | designed to revolutionize the archaic process of timekeeping in the legal | B
+- Team Voice | 2017-2020 | revolutionize HR processes by providing a SaaS platform designed to enhance | B
+- Haywheel | 2016-2019 | YC-backed startup that aimed to revolutionize the retail experience by providing | B
+- Teevox | 2010-2013 | revolutionize how users interacted with live streaming platforms, primarily focusing on | U *
+- Doblet | 2014-2017 | on-demand startup that provided portable phone chargers through a network of | P
+- TheGlobe.com | 1994-2008 | be your digital identity hub—a place where you could build a | P
+- Slinkset | 2008-2011 | social content aggregation platform that allowed users to create their own | P
+- Snapjoy | 2011-2014 | all your photos in one place | L *
+- Racer | 2020-2023 | on-demand food and beverage startup that aimed to revolutionize the speed | P
+- FreshConnect | 2015-2019 | innovative B2B online marketplace designed to revolutionize the procurement of fresh | B
+- CO2Stats | 2008-2011 | environmentally-focused startup that provided tools for websites to monitor and display | B
+- Precognate | 2008-2011 | revolutionize the gaming industry by providing predictive analytics tools for game | B
+- VideoNotes | 2010-2013 | revolutionize the way students and professionals took notes on video lectures | A *
+- Arc | 2012-2015 | hardware startup focused on developing consumer-friendly drones with advanced navigational capabilities. | B
+- Brave Care | 2019-2022 | redefine pediatric primary and urgent care by creating a tech-forward clinic | B
+- Dubjoy | 2011-2014 | startup focused on providing a platform for marketers to create dynamic | B
+- BrightLoop | 2010-2013 | revolutionize classroom management by creating a platform for teachers to track | B
+- Plurchase | 2009-2012 | revolutionize online shopping by integrating a social component into the e-commerce | P
+- Patron.ai | 2018-2021 | revolutionize the way software developers collaborate by introducing a game-based productivity | B
+- Testmunk | 2012-2015 | Y Combinator-backed startup that provided a mobile app testing platform. It | B
+- Purple Plate | 2018-2021 | YC-backed startup that aimed to revolutionize the Food and Beverage industry | P
+- Unfaze AI | 2020-2023 | revolutionize on-demand customer service through machine learning and artificial intelligence. By | P
+- Collections | 2012-2015 | on-demand service that aimed to streamline the process of organizing and | P
+- Pribbit | 2010-2013 | revolutionize online interaction by providing a platform for anonymous social connections. | P
+- Abundance Labs | 2016-2019 | revolutionize home and personal care through an on-demand service model. Their | P
+- Revel | 2019-2022 | social networking platform focused on fostering authentic connections through curated, small | P
+- HighlightCam | 2009-2012 | innovative startup aimed at revolutionizing video content creation by automating the | L *
+- Seva Coffee | 2015-2018 | on-demand startup that aimed to revolutionize the coffee experience by allowing | P
+- Koduco | 2010-2013 | YC-backed startup that aimed to revolutionize the gaming industry by creating | G
+- Adla | 2019-2022 | on-demand startup that sought to revolutionize the apparel and cosmetics space | P
+- Tailor | 2018-2022 | analytics platform dedicated to providing a robust set of A/B testing | B
+- Simmery | 2005-2008 | social networking platform launched during the early days of social media. | P
+- Sixa | 2016-2019 | revolutionize the way professionals accessed high-performance computing by offering a cloud-based | B
+- Slik | 2017-2020 | YC-backed startup focused on providing on-demand sales intelligence. The company aimed | B
+- Avo | 2018-2021 | YC-backed startup that aimed to revolutionize the home and personal goods | P
+- Snipd | 2008-2011 | innovative marketing startup that aimed to enhance the e-commerce experience by | B
+- Hutsy | 2019-2022 | revolutionize the real estate market by providing an on-demand platform for | P
+- NetClick Inc. | 2010-2013 | revolutionize the way users interacted with video content online by creating | P
+- Amulyte | 2013-2016 | technology startup focused on providing a comprehensive health and wellness solution | N *
+- VOIQ | 2015-2018 | YC-backed startup that aimed to revolutionize the sales process by providing | P
+- PayDragon | 2011-2014 | mobile application designed to streamline the process of ordering and paying | L
+- Zenbox | 2011-2014 | revolutionize the productivity sector by providing an all-in-one digital workspace that | B
+- UtilityScore (formerly Pando) | 2016-2019 | UtilityScore was a Y Combinator-backed startup that offered homeowners a personalized | A *
+- PlayReader | 2008-2011 | revolutionize the way children consumed literature by offering an on-demand digital | P
+- Jumpchat | 2006-2009 | social startup focused on providing an innovative video chat platform that | P
+- In Your Corner | 2014-2017 | digital health startup that aimed to provide accessible and affordable mental | L *
+- TomoGuides | 2012-2015 | media startup that provided a platform for creating and sharing multimedia | P
+- Butter Systems | 2013-2016 | retail-focused startup that aimed to revolutionize the in-restaurant experience by providing | L
+- Nonu | 2019-2022 | consumer health and wellness startup that aimed to revolutionize personalized health | L
+- Brushes | 2010-2013 | YC-backed startup focused on the creative industry, providing a platform for | B
+- Zhongke Chuangxin | 2014-2024 | Chinese state-backed technology venture launched in 2014 with $350M in funding | B
+- Prompt | 2019-2022 | Y Combinator-backed startup that aimed to revolutionize cloud infrastructure management by | B
+- Shoutfit | 2006-2009 | on-demand startup that aimed to revolutionize the apparel and cosmetics space | P
+- Lieferoo | 2017-2022 | transform the international logistics landscape between Pakistan and Germany by adopting | B
+- Namaste Business | 2019-2022 | YC-backed startup that aimed to revolutionize the retail sector by providing | B
+- Leada | 2015-2018 | educational technology startup that aimed to bridge the gap between data | P
+- Memo | 2020-2023 | revolutionize the way teams in engineering, product, and design communicated and | B
+- Selfycart | 2016-2019 | revolutionize the retail shopping experience by allowing customers to scan and | L
+- Cambridge Cancer Genomics | 2017-2020 | revolutionize cancer treatment by leveraging advanced genomic sequencing and machine learning | B
+- In Stock | 2020-2023 | revolutionize the retail space by providing real-time inventory management solutions for | B
+- Serica | 2015-2018 | fintech startup that aimed to revolutionize the banking and exchange sector | B
+- Thinkature | 2006-2009 | collaborative online whiteboard tool designed to facilitate real-time brainstorming and project | B
+- MotionThink | 2017-2019 | productivity tool startup aimed specifically at freelancers, focused on optimizing workflow | B
+- Tioki | 2010-2013 | create a professional network for educators, akin to a LinkedIn specifically | B
+- Goodly | 2018-2021 | Y Combinator-backed startup focused on providing employers with a platform to | B
+- Prayas Analytics | 2015-2018 | revolutionize the retail analytics space by providing in-depth insights into customer | B
+- SSovereign | 2009-2012 | startup focused on developing a novel therapeutic platform aimed at personalizing | B
+- Fuzzwich | 2007-2010 | online platform aimed at democratizing animation creation, targeting casual users and | L *
+- And Comfort | 2017-2020 | startup aimed at revolutionizing the plus-size women's apparel and cosmetics market | L
+- AskTina | 2017-2020 | developed a dynamic video chat widget aimed at transforming static expert | B
+- Sunfolding | 2017-2020 | developed innovative solar tracking technology designed to optimize the alignment of | B
+- Roomblocker | 2015-2018 | on-demand service designed to simplify the process of booking multiple hotel | P
+- Post.fm | 2010-2013 | media-focused startup that aimed to revolutionize how users curated and shared | P
+- Reble | 2007-2010 | revolutionize the way people interacted with digital content by providing a | L *
+- Frogmetrics | 2008-2011 | revolutionize customer feedback collection in the retail environment by providing a | L
+- StyleBee | 2015-2018 | on-demand beauty service that aimed to bridge the gap between busy | P
+- Eventloot | 2017-2019 | SaaS platform targeting wedding planning professionals with tools for client management | B
+- Lightwell | 2019-2022 | startup focused on providing a platform for interactive storytelling through a | B
+- GoComm | 2013-2016 | revolutionize workplace productivity by providing a streamlined communication platform that integrated | B
+- Delite | 2018-2022 | provided a SaaS platform aimed at simplifying wholesale ordering by integrating | B
+- StackMachine | 2013-2016 | Y Combinator-backed startup that aimed to revolutionize the way developers handled | B
+- Celery | 2012-2015 | pre-order and commerce platform designed to help businesses efficiently manage and | B
+- FileStack | 2012-2015 | service that provided developers with a powerful API to upload and | B
+- Tinker | 2014-2017 | startup focused on democratizing asset management by providing a platform where | L
+- buildspace | 2020-2023 | Buildspace was a platform designed to empower developers by offering hands-on | L
+- Whirl | 2014-2017 | revolutionize the retail experience by providing a mobile app that allowed | L
+- Jamglue | 2006-2009 | pioneering online music community centered around remix culture, enabling users to | P
+- Saida | 2015-2018 | innovative fintech startup focused on providing instant, unsecured credit to mobile | L
+- AdThrow | 2009-2012 | startup that aimed to revolutionize online advertising by dynamically placing advertisements | B
+- Watu | 2015-2019 | platform aimed at revolutionizing the temporary staffing industry by efficiently connecting | B
+- ReelSurfer | 2012-2015 | video editing platform that allowed users to easily clip and share | L *
+- Ixora | 2018-2021 | startup focused on leveraging Virtual and Augmented Reality (VR/AR) to create | P
+- iJigg/Top440 | 2007-2010 | social music discovery platform that allowed users to submit, share, and | P
+- Vulpine | 2014-2019 | Interactive was a social media and advertising agency that aimed to | B
+- Crohnology (by Healthy Labs) | 2012-2015 | Crohnology, developed by Healthy Labs, was a health-focused startup aimed at | P
+- Melon | 2019-2022 | startup that aimed to revolutionize the food delivery industry by offering | P
+- LeanMarket | 2012-2015 | YC-backed startup focused on providing small to medium-sized e-commerce businesses with | B
+- Buttercoin | 2013-2016 | Bitcoin exchange platform aimed at providing a secure and efficient means | B
+- Chirply | 2010-2013 | innovative on-demand platform designed to disrupt the traditional stationery and greeting | P
+- Overfit | 2020-2023 | consumer health and wellness startup that aimed to provide personalized fitness | T *
+- Alieo Games | 2010-2013 | gamification platform designed to enhance learning experiences for students through interactive | L
+- Flow | 2019-2022 | YC-backed startup that aimed to revolutionize the way companies handle their | B
+- Social Construct | 2017-2020 | revolutionize the construction industry by developing an innovative, tech-driven approach to | B
+- Audobox | 2013-2016 | startup focused on revolutionizing how engineering, product, and design teams share | B
+- Fixed | 2014-2017 | photo of a parking ticket, they contested it | A * (looked closer: near miss)
+- GigaBryte | 2010-2013 | on-demand platform that aimed to connect educational content creators with K-12 | B
+- Blendspace | 2010-2013 | platform designed to help teachers create digital lesson plans by curating | B
+- Bumpline | 2017-2020 | healthcare startup that aimed to streamline the patient referral system within | B
+- Quad | 2011-2014 | revolutionize the way students and educational institutions interacted by providing an | P
+- Sleek | 2019-2023 | fintech startup that aimed to modernize expense management and corporate card | L
+- Sixty | 2017-2020 | revolutionize the content creation process by offering a platform that integrated | B
+- Multis | 2019-2022 | fintech startup that aimed to revolutionize banking and exchange services for | B
+- Bountii | 2007-2010 | on-demand price comparison tool designed to help consumers find the best | L *
+- Picwing | 2008-2011 | social startup that aimed to simplify the process of sharing physical | L *
+- Preclusio | 2019-2022 | revolutionize the infrastructure management sector by providing on-demand, cloud-based solutions for | B
+- MarketBrief | 2011-2014 | revolutionize the consumer finance industry by providing real-time market data and | L
+- CoHive | 2015-2023 | tapped into Indonesia's explosive startup ecosystem growth (2015-2019) and the cultural | B
+- Parse.com | 2011-2017 | Parse was a Backend-as-a-Service (BaaS) platform that promised to eliminate backend | B
+- Atomized | 2020-2023 | revolutionize the infrastructure sector by providing an on-demand, scalable platform for | B
+- GTRACK Technologies | 2016-2019 | revolutionize the energy sector by providing real-time, on-demand tracking of energy | P
+- Unflow | 2019-2022 | YC-backed startup aimed at revolutionizing the digital product design and engineering | B
+- Bridgetech | 2021-2025 | Chinese healthcare technology venture backed by C-Bridge Capital with $140M in | B
+- Oico | 2020-2023 | YC-backed startup that aimed to revolutionize operations management by providing an | B
+- Upbeat | 2010-2013 | media startup focused on providing a platform for positive news content | P
+- ContestMachine | 2007-2010 | platform aimed at helping businesses create and manage online contests and | B
+- Elpha | 2019-2022 | career-focused platform designed to connect women with job opportunities, professional communities | P
+- Airshared | 2012-2015 | on-demand platform aimed at solving the inefficiencies in personal storage and | P
+- NudgePad | 2009-2012 | collaborative web development tool designed to simplify the process of building | B
+- Tensil | 2019-2022 | revolutionize the manufacturing industry by integrating robotics and AI to automate | B
+- Covela | 2019-2022 | tech-driven insurance startup that aimed to streamline the insurance purchasing and | B
+- Imgfave | 2012-2015 | media platform designed to curate and share images across a wide | P
+- ExceptionALLY | 2018-2021 | designed to assist parents and educators in managing and advancing the | A *
+- Ubiq | 2016-2019 | productivity-focused startup that aimed to enhance workplace efficiency by providing a | B
+- Sway Finance | 2016-2019 | revolutionize financial and accounting processes by providing an automated, AI-driven platform | B
+- Zanbazaar | 2006-2009 | revolutionize the home and personal services sector by providing an on-demand | P
+- StudyRoom | 2010-2013 | platform designed to facilitate peer-to-peer learning and collaboration among students. It | P *
+- PatientBank | 2016-2019 | gathered your medical records from every hospital | L * (looked closer: near miss)
+- InstaGrok | 2010-2013 | educational technology startup that attempted to revolutionize the way students and | A *
+- Storyboard | 2017-2020 | storytelling platform that aimed to revolutionize the way people create and | P
+- Adproval | 2012-2015 | create a streamlined platform to simplify influencer marketing by connecting bloggers | B
+- Hickory | 2015-2018 | revolutionize employee training within organizations by providing a dynamic platform that | B
+- Grid | 2012-2015 | on-demand service platform that sought to streamline the logistics of various | B
+- Modular Science | 2017-2020 | revolutionize agriculture by providing modular, scalable farming solutions that leveraged IoT | B
+- Xkit | 2018-2021 | streamline the integration of APIs for engineering, product, and design teams | B
+- Meetyu | 2007-2010 | innovative attempt to create a social networking platform that focused on | P
+- Passenger AI | 2018-2021 | revolutionize the ride-hailing industry by developing an AI-powered platform that optimized | B
+- Credictive | 2012-2015 | revolutionize the way engineering, product, and design teams collaborated by providing | B
+- MommaZoo | 2010-2013 | on-demand service platform designed to connect families with local babysitters and | B
+- Likebetter | 2006-2009 | YC-backed startup that aimed to gamify the process of self-improvement through | P
+- Penta Medical | 2018-2021 | developed a portable cold laser therapy device aimed at athletes and | N *
+- Fanchatter | 2009-2012 | platform designed to help brands and celebrities engage with their fans | P
+- Jinshang Intelligent | 2018-2024 | Chinese AI-powered supply chain and logistics optimization platform founded in 2018 | B
+- Shotput | 2015-2018 | startup operating in the logistics and supply chain sector, aiming to | B
+- FameGame | 2018-2021 | revolutionize the way emerging artists and influencers discovered and engaged with | P
+- Vernox | 2015-2018 | YC-backed startup that aimed to revolutionize the construction industry by offering | B
+- Profig | 2012-2015 | YC-backed startup that aimed to revolutionize operations management by providing on-demand | B
+- Corinthian | 1995-2015 | Colleges was a for-profit education conglomerate operating chains including Everest College | L
+- Eivod | 2007-2010 | Y Combinator-backed startup that aimed to revolutionize the engineering, product, and | P
+- Hello Chair | 2007-2010 | Y Combinator-backed startup that aimed to revolutionize the way people acquire | P
+- Metamanagement | 2020-2023 | YC-backed startup that aimed to revolutionize infrastructure management by providing an | B
+- Vapor | 2011-2014 | social networking platform that aimed to connect users through ephemeral content | P
+- Edusight | 2010-2013 | educational technology startup that focused on providing a digital platform for | B
+- Talkito | 2006-2009 | social networking platform designed to facilitate real-time voice conversations over the | P
+- Lume | 2020-2023 | YC-backed on-demand startup focused on providing hyper-local delivery services for niche | B
+- TutorCloud | 2010-2013 | on-demand tutoring platform that connected students with qualified tutors for a | B
+- LinkSure | 2013-2024 | operated WiFi Master Key (WiFi万能钥匙), a mobile app that crowdsourced WiFi | P
+- Dreamforge | 2012-2015 | platform designed to revolutionize the way engineering, product, and design teams | B
+- Team Apart | 2008-2011 | productivity-focused startup designed to enhance remote collaboration through a web-based platform | B
+- Qraved | 2013-2021 | Southeast Asia's ambitious answer to Yelp and OpenTable, launching in 2013 | L
+- WATERFX | 2017-2020 | pioneer in the climate sector, aiming to harness solar power to | B
+- Virtually | 2020-2023 | YC-backed startup that aimed to streamline the management and delivery of | B
+- Biographicon | 2007-2010 | revolutionize how personal biographies were created and shared by allowing individuals | P
+- Reduced Energy Microsystems | 2015-2018 | revolutionize the hardware sector by developing energy-efficient microchips specifically designed for | B
+- Reebeez | 2016-2019 | Y Combinator-backed startup focused on developing advanced consumer drones designed for | L
+- Hey Healthcare | 2019-2022 | YC-backed startup focused on providing on-demand healthcare services. The company aimed | L *
+- Infogami | 2005-2008 | enable users to easily create and manage rich, customized web pages | L *
+- LocalOn | 2013-2016 | startup focused on providing local businesses with digital tools and an | B
+- Ink | 2016-2017 | digital platform created to alleviate the cumbersome and often disorganized process | B
+- Goosebump | 2017-2020 | revolutionize how people share and discover experiences in real-time by leveraging | P
+- Parallel Universe | 2012-2015 | infrastructure startup that aimed to revolutionize the way software is executed | B
+- NextDrop | 2017-2020 | text message when tap water will come | U * (looked closer: trial showed little effect)
+- Hipset | 2012-2015 | revolutionize the way music enthusiasts discovered and engaged with artists, providing | L
+- The Buttermilk Company | 2018-2021 | revolutionize the traditional Indian meal preparation process by offering personalized, instant | L
+- Ixiplay | 2013-2016 | revolutionize the children's toy industry by integrating smart technology into traditional | L
+- iGrow | 2014-2024 | Indonesian agritech platform that connected urban investors with farmers, enabling crowdfunding | B
+- Wheelys Café | 2015-2018 | revolutionize the café experience by using mobile café carts to provide | L
+- Hiptype | 2012-2015 | data analytics platform designed specifically for book publishers to track reading | B
+- Glio | 2013-2016 | on-demand platform aiming to revolutionize the way consumers purchased apparel and | P
+- WebCake | 2013-2016 | YC-backed startup focused on streamlining the web design and development process | B
+- Anyvite | 2008-2011 | online invitation platform designed to simplify the process of planning events. | B
+- Odin | 2019-2022 | YC-backed startup that aimed to revolutionize the way content creators engage | P
+- Interstate | 2011-2014 | productivity-focused startup that aimed to streamline project management with a unique | B
+- SpringWit | 2014-2017 | consumer health and wellness startup that aimed to revolutionize personal health | L
+- Bluepad | 2020-2024 | solve the creator economy's monetization problem in India by building a | P
+- Framebase | 2012-2015 | Y Combinator-backed startup that provided a platform for developers to easily | B
+- GoScale | 2012-2015 | on-demand infrastructure startup, part of the Y Combinator S12 batch, that | B
+- Keychain Logistics | 2012-2015 | disrupt the freight and logistics industry by matching truck drivers with | B
+- MySee | 2004-2007 | pioneering peer-to-peer video streaming platform launched in China in 2004, attempting | P
+- Gantto | 2010-2013 | web-based project management tool that offered an intuitive Gantt chart interface | B
+- Answer.ky | 2010-2013 | on-demand question and answer service aimed at providing users with instant | A *
+- Grabb-It | 2018-2021 | startup that aimed to revolutionize the advertising space by turning car | B
+- Stackq | 2009-2012 | media startup focused on creating a collaborative platform for professionals in | P
+- RTCanary | 2020-2023 | revolutionize the virtual and augmented reality sector by providing on-demand immersive | B
+- Rume | 2020-2023 | social platform aiming to redefine virtual interactions by offering a more | P
+- MathChat | 2010-2013 | innovative edtech startup focused on facilitating collaborative problem-solving among students through | P
+- Scoutzie | 2012-2015 | design-focused marketplace that connected freelance designers with businesses in need of | P
+- Openbase | 2020-2023 | platform designed to help developers discover and evaluate open-source packages. It | B
+- Maderight | 2015-2018 | YC-backed startup focused on optimizing the supply chain and logistics processes | B
+- Ticket Stumbler | 2008-2011 | YC-backed startup that aimed to revolutionize the secondary ticket market by | P
+- Renown | 1902-2020 | 118-year-old Japanese apparel manufacturer and retailer that operated premium fashion brands | B
+- Caelum Health | 2017-2020 | revolutionize consumer health by providing personalized digital therapeutics solutions. These solutions | B
+- Assorted Bits | 2012-2015 | productivity-focused startup aiming to streamline how users manage and interact with | L *
+- Zage | 2021-2024 | on-demand startup that aimed to provide seamless access to skilled professionals | P
+- Youlicit | 2008-2011 | revolutionize the way users discover content online by providing a recommendation | L *
+- MicroEval | 2012-2015 | revolutionize the performance review process in Human Resources by providing an | B
+- PhoneSys | 2011-2014 | YC-backed startup that aimed to revolutionize telecommunication infrastructure by providing on-demand | B
+- Zeus | 2011-2014 | YC-backed startup that aimed to revolutionize the housing and real estate | P
+- Memamp | 2005-2008 | on-demand music streaming platform launched in the mid-2000s, aiming to revolutionize | L *
+- Socrative | 2010-2013 | on-demand educational platform designed to engage students in classrooms through real-time | B
+- Bediwin Information Services | 2013-2018 | designed to address the gap in IT management for small businesses | B
+- Pollground | 2006-2009 | early entrant into the social platform space, aiming to provide users | P
+- Mosaix.ai | 2016-2019 | on-demand transportation services startup that aimed to optimize fleet management using | B
+- Mayday | to 2024 | calendar that schedules your tasks for you | T *
+- Read.cv | to 2025 | profile and social network for designers | P *
+- Threads (team chat) | to 2024 | team chat | B *
+- Omnivore | to 2024 | free read-it-later app | L *
+- Flipgrid | to 2024 | classroom video replies | B *
+- Multi | to 2024 | pair programming on Mac | B *
+- Headroom | to 2023 | meeting video with notes | B *
+- Freehand | to 2023 | shared whiteboard | B *
+- Airplane | to 2024 | internal tools for developers | B *
+- TinyLetter | to 2024 | simple personal newsletters | L *
+- Okay | to 2023 | engineering dashboards | B *
+- Letter of 29 November 2022 (joined Dropbox) | to 2022 | name not stated in the letter; licences sold | B *
+- Lowkey | to 2021 | share game clips | G *
+- Threader | to 2021 | turned long tweet threads into articles | L *
+- atSpoke | to 2021 | help desk | B *
+- Brief | to 2021 | short finished news, written by people | L * (news digests)
+- Nuzzel | to 2021 | news your friends share | P *
+- Chartio | to 2021 | charts for business | B *
+- Breaker | to 2021 | social podcast app | P *
+- Raptr or Plays.tv | to 2016 | game clips | G *
+- Wake | to 2018 | design sharing for teams | B *
+- Dark Sky | to 2020 | rain to the minute at your spot | L *
+- Chroma Labs | to 2020 | photo and video story templates | L *
+- Tictail | to 2018 | small shops marketplace | P *
+- Wunderlist | to 2015 | to-do list | T *
+- Upthere | to 2017 | personal cloud storage | L *
+- Pursuit | to 2018 | game clips | G *
+- Stringify | to 2019 | link home devices and services | L *
+- Numeracy | to 2019 | SQL sheets | B *
+- Astro | to 2018 | mail with assistant | A *
+- Smyte | to 2018 | abuse filtering | B *
+- Reflect | to 2018 | data charts | B *
+- Code School | to 2015 | coding lessons | L *
+- buddybuild | to 2018 | app building service | B *
+- Evertoon | to 2017 | make cartoons from typed scripts | A *
+- 60dB | to 2017 | personal radio of short true stories | K * (candidate 1)
+- Runnable | to 2017 | container previews | B *
+- Stormpath | to 2017 | login service | B *
+- Zenbanx | to 2017 | multi-currency account | L *
+- Hackpad | to 2014 | shared notes | L *
+- Lemon Wallet | to 2017 | cards kept on phone | L *
+- Streetlife | to 2017 | UK neighbour network | P *
+- BandPage | to 2016 | musician pages | B *
+- ChangeTip | to 2016 | tips by message | P *
+- Yes, Inc. apps | to 2016 | small social apps | P *
+- Vessel | to 2016 | early access video | G *
+- Wagon | to 2016 | SQL editor | B *
+- Genee | to 2016 | assistant that arranged meetings | A *
+- Koubachi | to 2016 | sensor that told you how to water | L *
+- Instapaper | to 2016 | read later | L *
+- FlightCar | to 2016 | rent out your parked car | P *
+- Kifi | to 2016 | bookmarks and links library | L *
+- Zaption | to 2016 | interactive lesson video | B *
+- Zulip hosting | to 2016 | team chat | B *
+- Sweep | to 2016 | money forecast | T *
+- MetaMind | to 2016 | machine learning service | B *
+- Gibbon | to 2016 | playlists for learning | P *
+- Revolv | to 2016 | smart home hub | L *
+- Radiant Entertainment | to 2016 | games | G *
+- Poetica | to 2016 | editing drafts together | L *
+- Pie | to 2016 | work chat | B *
+- kimono | to 2016 | turn a web page into data | A *
+- Macaw | to 2016 | draw web pages by hand | B *
+- LiveMinutes | to 2015 | meetings | B *
+- Sosh | to 2015 | things to do near you | L *
+- Songza | to 2016 | music for what you are doing now | L *
+- Fly Labs | to 2015 | quick video editing on phone | L *
+- Bop.fm | to 2015 | one link for all music services | L *
+- Lapka | to 2015 | sensors for radiation, damp, breath | N *
+- Divshot | to 2015 | web hosting | B *
+- Seesaw | to 2013 | ask friends which one to pick | P *
+- Red Room | to 2014 | authors' network | P *
+- Endaga | to 2015 | village phone networks | B *
+- Oyster | to 2015 | books by subscription | L *
+- Timeful | to 2015 | calendar that finds time for habits | T *
+- Branch | to 2014 | hosted conversations | P *
+- Twice | to 2015 | sold your used clothes for you | L *
+- Tempo | to 2015 | calendar with context for each meeting | A *
+- Foodily | to 2015 | recipe search | A *
+- Nodejitsu | to 2015 | hosting | B *
+- Refresh | to 2015 | briefing on the person you will meet | A *
+- OnLive | to 2015 | games streaming | L *
+- blekko | to 2015 | search with less spam | L *
+- Stitch | to 2015 | data tool | B *
+- TheFind | to 2015 | shopping search | L *
+- Jilion | to 2013 | video player | B *
+- Amen | to 2015 | best and worst opinions | P *
+- Odysee | to 2015 | automatic photo backup | L *
+- ToonTube | to 2015 | cartoon videos | G *
+- Screenhero | to 2015 | screen sharing | B *
+- Pixelapse | to 2015 | version history for designers | B *
+- CloudOn | to 2015 | Office files on tablets | L *
+- Trovebox | to 2015 | photos you own | L *
+- Karotz | to 2015 | talking rabbit for the home | L *
+- MessageMe | to 2014 | messaging | P *
+- Bookpad | to 2014 | document viewer | B *
+- Qwiki | to 2014 | made films from your camera roll | L *
+- Zite | to 2015 | magazine that learned your taste | L *
+- StackLead | to 2014 | sales data | B *
+- Easel | to 2014 | web design tool | B *
+- Polar | to 2014 | quick polls | P *
+- doctape | to 2014 | file viewer and storage | L *
+- Predictive Edge | to 2014 | sales data | B *
+- Luminate | to 2014 | image ads | B *
+- Jetpac | to 2014 | city guides from public photos | L *
+- GoInstant | to 2014 | shared web sessions | B *
+- Icebergs | to 2014 | visual collections of ideas | L *
+- Propeller | to 2014 | app builder | B *
+- BookLamp | to 2014 | found books by how they read | A * (book suggestions on request)
+- Swell | to 2014 | personal talk radio for the commute | K * (candidate 1)
+- Xobni | to 2014 | search in your mail and contacts | L *
+- Assemblage | to 2014 | shared screens | B *
+- Svpply | to 2014 | shopping wish lists | P *
+- CryptoSeal | to 2014 | private network service | L *
+- Gidsy | to 2013 | local tours | P *
+- Spool | to 2012 | save video and pages offline | L *
+- Dispatch | to 2013 | team files | B *
+- Appetas | to 2014 | restaurant sites | B *
+- Blink | to 2014 | messages that vanish | P *
+- Loom | to 2014 | photo library on all devices | L *
+- SecondSync | to 2014 | TV audience data | B *
+- Ness | to 2014 | restaurants by your own taste | A *
+- Qik | to 2014 | video messages | L *
+- Vizify | to 2014 | portrait page from your posts | N *
+- StackMob | to 2013 | app back end | B *
+- Bright | to 2014 | job matching | B *
+- Anchor (Tomfoolery) | to 2014 | work chat | B *
+- Donna (Incredible Labs) | to 2014 | assistant that knew when to leave | A *
+- Cloud Party | to 2014 | virtual world | G *
+- Little Eye Labs | to 2014 | app testing | B *
+- Bump | to 2014 | touch phones to share | L *
+- Ptch | to 2014 | films from the photos on your phone | L *
+- Sold | to 2013 | photo of a thing, they sold it | L *
+- Manymoon | to 2011 | tasks for teams | T *
+- Bread | to 2013 | link ads | B *
+- cisimple | to 2013 | app testing | B *
+- 1000memories | to 2012 | family photos of the dead | L *
+- Rockmelt | to 2013 | social browser | L *
+- Wanderfly | to 2012 | travel ideas | A *
+- MyRedis | to 2013 | database hosting | B *
+- Soocial | to 2011 | contacts in one place | L *
+- Spindle | to 2013 | what is on near you now | L *
+- KitCam | to 2013 | camera with film effects | L *
+- Piictu | to 2013 | photo threads | P *
+- Storylane | to 2013 | write about yourself | P *
+- Lucky Sort | to 2013 | text trends | B *
+- Tasty Labs (Jig, Skills.to, Human.io) | to 2013 | ask people for what you need | P *
+- Clipboard | to 2013 | clip parts of web pages | L *
+- Loki Studios | to 2013 | location games | G *
+- MileWise | to 2013 | flights in money or points | L *
+- Astrid | to 2013 | to-do list with a voice | T *
+- Wavii | to 2013 | the web's news as short facts | L *
+- Upcoming | to 2013 | events | P *
+- We Are Hunted | to 2013 | music chart of the web | L *
+- Summify | to 2012 | five links a day from your feeds | L *
+- NabeWise | to 2013 | what neighbourhoods are like | L *
+- Punchd | to 2011 | loyalty cards on the phone | L *
+- Highlight, Roll and Shorts | to 2016 | who is near you; shared camera rolls | P *
+- Acrylic (Wallet, Pulp) | to 2012 | password safe and feed reader | L *
+- Hipster | to 2012 | local photo cards | P *
+- Jybe | to 2013 | recommendations | P *
+- Punchfork | to 2013 | recipes ranked by shares | L *
+- Needle (ITA) | to 2010 | data from web pages | B *
+- Picnik | to 2013 | friendly photo editing in browser | L *
+- GeoCities | to 2009 | homes for personal pages | L *
+- Slide | to 2011 | widgets | P *
+- Thinkfuse | to 2012 | status reports | B *
+- dodgeball | to 2009 | where friends are | P *
+- Jaiku | to 2012 | microblog | P *
+- Pownce | to 2008 | microblog | P *
+- Beluga | to 2011 | group chat | P *
+- Aardvark | to 2011 | ask a friend of a friend | P *
+- Oink | to 2012 | rate things | P *
+- Drop.io | to 2010 | private file drop | L *
+- Hot Potato | to 2010 | live event chat | P *
+- Stikkit and I Want Sandy | to 2008 | assistant by mail, reminders | A *
+- Posterous | to 2013 | blog by email | L *
+- Memolane | to 2013 | your posts as a timeline | T *

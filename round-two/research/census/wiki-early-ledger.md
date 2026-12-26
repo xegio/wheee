@@ -1,0 +1,1776 @@
+# Ledger: websites, apps and consumer software closed 1995 to 2012 (Wikipedia and Wikidata as a register)
+
+One line per row: name | years | what the register says it was | code. Codes are explained in wiki-early.md. A code of ? means the register gave no description and the row was not judged. Years come from Wikidata and the year categories. 'Undated' rows sit in the closure categories but carry no closing date in the data; some of them closed after 2012.
+
+## 1992
+
+- WordStar | 1978-1992 | word processor application | L
+- Erwise | 1992-1992 | multifont multiwindow web browser | L
+
+## 1993
+
+- WriteNow | 1985-1993 | word processor software | L
+
+## 1995
+
+- NewWave | 1988-1995 | software product released by Hewlett-Packard circa 1988 | L
+- Internet Chess Server | ?-1995 | the first chess server | B
+- The Internet Hunt | ?-1995 | monthly online game and search training tool | G
+- Calc602 | ?-1995 | spreadsheet software | L
+- Microsoft Reversi | ?-1995 | 1985 video game | G
+
+## 1996
+
+- Microsoft Bob | ?-1996 | discontinued interface software | U
+- Copland (operating system) | ?-1996 | operating system | B
+- EWorld | 1994-1996 | internet service provider | G
+- ChiWriter | ?-1996 | Chiwriter | L
+- Penet remailer | ?-1996 | pseudonymous remailer | P
+- W3Catalog | 1993-1996 | early web search engine | L
+- Pichilemu (newspaper) | ?-1996 | Chilean newspaper | G
+- Science Citation Index | ?-1996 | citation database (1964-1996) | B
+- ScriptX | 1990-1996 | discontinued development tool (1990-1996) | U
+- MBBS | ?-1996 | Norwegian bulletin board system | P
+- Udanax Gold | ?-1996 | hypertext system | N
+- New Arcade | ?-1996 | French disk magazine | G
+- After Dark | ?-1996 | fanzine et disk magazine publié par DarkSide Software | G
+
+## 1997
+
+- NCSA Mosaic | 1993-1997 | popular early web browser | L
+- NeXTSTEP | ?-1997 | object-oriented, Unix-like operating system by NeXT, ancestor of Apple | L
+- XBAND | ?-1997 | Online console gaming network | N
+- Aldus Persuasion | ?-1997 | Defunct presentation software sold by Adobe Systems | L
+- Book Stacks Unlimited | 1991-1997 | former online bookstore | G
+- SK8 (programming language) | ?-1997 | Software by Apple Computer | L
+- Kelstar | ?-1997 | register gives no description | ?
+- 日経MIX | ?-1997 | かつての日本のパソコン通信サービス | N
+
+## 1998
+
+- MacPaint | 1984-1998 | software | L
+- IBM PC DOS | ?-1998 | discontinued computer operating system | B
+- Sega Channel | ?-1998 | online game service | G
+- Viaweb | ?-1998 | defunct e-commerce store | L
+- Macromedia xRes | 1992-1998 | image editing software by Fauve Software | L
+- C-Net (BBS) | ?-1998 | bulletin board system software for Commodore 64 | P
+- Oracle Media Objects | ?-1998 | HyperCard clone (1989) | N
+- Q&A (Symantec) | ?-1998 | software | L
+- MTropolis | ?-1998 | authoring system for creating interactive multimedia products | B
+- Lotto-Million | ?-1998 | Russian game show | G
+- THEswissTHING | ?-1998 | register gives no description | ?
+- Big Blue Disk | ?-1998 | US magazine | G
+
+## 1999
+
+- Broadcast.com | 1995-1999 | Defunct internet streaming company | G
+- Dartmouth Time-Sharing System | ?-1999 | time-sharing operating system | B
+- Pathfinder (website) | 1994-1999 | Time Inc. website (1994-1999) | L
+- Avid Elastic Reality | ?-1999 | warping and morphing software application | L
+- QText | ?-1999 | 80's/90's Hebrew-English word processing application | L
+- Music Boulevard | 1995-1999 | retail music information and sales website | L
+- International Lyrics Server | 1997-1999 | register gives no description | U
+- Sezam | ?-1999 | former Yugoslav BBS | P
+- Imagine Radio | 1998-1999 | register gives no description | L
+- Future Gamer | 1998-1999 | website | G
+- Senrigan | ?-1999 | 田村健人が開発したロボット型のインターネット検索エンジン | L
+- Demon Roach Underground | ?-1999 | register gives no description | ?
+- SETNet | ?-1999 | bulletin board system in Southeast Europe | P
+- Napalm: Euroburn | ?-1999 | Canceled 2009 game for Amiga platform as sequel for | G
+- Total Entertainment Network | ?-1999 | mid-1990s online matchmaking service for PC video games | G
+- HotWired | 1994-1999 | first commercial online magazine | G
+- Grand Theft Auto 64 | ?-1999 | cancelled video game of the Grand Theft Auto series | G
+- Outlet | ?-1999 | French disk magazine | G
+
+## 2000
+
+- X.com (bank) | ?-2000 | defunct online bank | G
+- SixDegrees.com | 1997-2000 | defunct social network service | P
+- Pets.com | 1998-2000 | shopping website | G
+- Microsoft Bookshelf | 1987-2000 | software reference collection | A
+- Boo.com | 1998-2000 | website | G
+- Microsoft Vizact | ?-2000 | Program to create interactive documents | N
+- Super Mario 128 | ?-2000 | technology demonstrations and projects developed by Nintendo | B
+- Adobe PageMill | 1994-2000 | HTML editor software | L
+- Smallworld | ?-2000 | main component of geospatial processing programs suite | N
+- Pseudo.com | 1994-2000 | streaming content service | N
+- PlanetAll | 1996-2000 | defunct social networking site | P
+- AOLpress | 1994-2000 | HTML editor available from AOL | L
+- Pixelon | ?-2000 | scandal-ridden dot-com company | U
+- Freei | 1998-2000 | internet service provider | G
+- Harmony (toolkit) | ?-2000 | unfinished free software widget toolkit | B
+- ICraveTV | 1999-2000 | website | G
+- Stock Generation | 1998-2000 | defunct Ponzi scheme | N
+- GovWorks | ?-2000 | software Company | G
+- IBM Office/36 | 1983-2000 | application suite for IBM System/36 minicomputers | B
+- HomeGrocer | 1998-2000 | online supermarket business | L
+- Epidemic Marketing | 1999-2000 | dot-com company (1999–2000) | G
+- Jippii | 1999-2000 | extinct global mobile and web portal | G
+- Kibu.com | ?-2000 | American website for teenagers | G
+- Gostosa Home Page | ?-2000 | register gives no description | ?
+- EstDomains | ?-2000 | website hosting provider from Estonia | G
+- MyLackey.com | 1999-2000 | dot com company | B
+- Urbanfetch | 1999-2000 | online retail company | L
+- Realm of Thought | ?-2000 | register gives no description | ?
+- Mouseware | ?-2000 | utility software for Logitech mice | L
+- GopherDonna | ?-2000 | webservice for women's history | P
+- PHP 3 | ?-2000 | version of programming language | B
+- MouseWare M | ?-2000 | Classic Mac OS utility software for Logitech mice | L
+- Rivista elettronica di neuroscienze | ?-2000 | rivista elettronica italiana di neuroscienze (1998-2000) | N
+- Marvel CyberComics | ?-2000 | comic series made by Marvel | G
+- Classic Game Room | ?-2000 | video game review show | G
+- SegaSoft | 1995-2000 | video game developer | G
+- Fallout Extreme | ?-2000 | cancelled video game | G
+- Cybercomix | ?-2000 | Site brasileiro de webcomics | G
+- Satellaview | ?-2000 | add-on for the video game console Super Famicom | G
+
+## 2001
+
+- Napster | 1999-2001 | online music service | P
+- Windows 95 | ?-2001 | personal computer operating system by Microsoft | B
+- Windows 1.0 | ?-2001 | first version of Microsoft Windows desktop operating system by | B
+- Windows 2.0 | ?-2001 | 16-bit Microsoft Windows GUI-based operating environment | B
+- BeOS | ?-2001 | operating system designed for multimedia, personal desktop use, and | B
+- Aldus PageMaker | 1985-2001 | one of the first desktop publishing programs | L
+- Windows 3.0 | ?-2001 | third major release of Microsoft Windows | B
+- Windows 3.x | ?-2001 | released since 1990, is also known as Windows Version | B
+- Windows 3.1 | ?-2001 | series of 16-bit operating systems, produced by Microsoft for | B
+- Trojan Room coffee pot | ?-2001 | predecessor of the webcam | G
+- Microsoft Office 95 | ?-2001 | software | L
+- Infoseek | 1994-2001 | search engine | L
+- Webvan | 1996-2001 | Defunct ecommerce business | B
+- Daily Radar | ?-2001 | American website portal (1999–2001) | G
+- EToys.com | 1997-2001 | company | G
+- Kozmo.com | 1998-2001 | former online retailer and delivery service | G
+- Bert is Evil | 1997-2001 | website | P
+- The Beast (game) | 2001-2001 | alternate reality game (ARG) | G
+- Kaycee Nicole | ?-2001 | fictitious cancer-suffering teenager portrayed on the Internet by an | N
+- Byte Information Exchange | ?-2001 | American electronic bulletin board system | P
+- Beenz.com | 1998-2001 | website | G
+- PowWow (chat program) | 1994-2001 | Internet instant message and chat program | P
+- Egghead Software | 1984-2001 | technology company based in Bellevue WA, USA | G
+- Flooz.com | 1999-2001 | defunct website | G
+- Xoom (web hosting) | ?-2001 | Defunct free unlimited-space web hosting site | N
+- Women's WIRE | ?-2001 | internet service provider | G
+- Ready2shop.com | 1999-2001 | British dot-com fashion advice business | K?
+- Speedyclick.com | 1998-2001 | American entertainment website | G
+- The Useless Pages | 1994-2001 | Humorous website founded in 1994 | G
+- News.nl | 2000-2001 | 21st century Dutch newspaper | G
+- Automatic Media | ?-2001 | former web content site | N
+- DigitaOS | ?-2001 | operating system for digital cameras | B
+- Svenska CNN | ?-2001 | website | G
+- CNN Norway | ?-2001 | website | G
+- Punkrock.net | ?-2001 | online punk community | P
+- Segfault (website) | 1998-2001 | popular humor website (1998–2001) | G
+- Polski Infoseek | ?-2001 | first Polish web search engine | L
+- Avid Media Illusion | ?-2001 | digital nonlinear compositing software | B
+- Yahoo! Taiwan | ?-2001 | former Taiwanese website | L
+- Nation.1 | ?-2001 | register gives no description | ?
+- Internet Fair 2001 Japan | ?-2001 | register gives no description | ?
+- Mega | ?-2001 | Estonian website | G
+- SabineOS | ?-2001 | an operating system created by Rebecca Bettencourt | B
+- MightyWords.com | ?-2001 | self publishing company | G
+- Nupedia wiki | ?-2001 | precursor to Wikipedia | G
+
+## 2002
+
+- TrueType core fonts for the Web | ?-2002 | fonts supplied at one time by Microsoft for canonical | B
+- Audiogalaxy | ?-2002 | music web portal and file sharing service | P
+- SecurityFocus | ?-2002 | computer security news portal | G
+- Yahoo Auctions | 1998-2002 | Internet auction developed by Yahoo! brand | P
+- ChickClick | ?-2002 | American women's website | U
+- Adequacy.org | 2001-2002 | satirical, online news source | G
+- &RQ | ?-2002 | instant messaging software | P
+- Adobe PhotoDeluxe | 1996-2002 | software | L
+- GNU.FREE | ?-2002 | 一个自由的电子投票程序 | N
+- Mobile System GB | ?-2002 | Game Boy Color and Game Boy Advance networking service | G
+- ODiN | ?-2002 | Internet search engine | L
+- Dune Generations | ?-2002 | computerspel van Cryo Interactive | N
+- Q1060563 | ?-2002 | ungarische Zeitung | ?
+- Spermaharen | ?-2002 | website | G
+- InWind | ?-2002 | ex portale Web italiano, confluito in Libero | G
+- Infima BBS | ?-2002 | Czech BBS (1991-2002) | P
+- Dr. Genius | ?-2002 | interactive geometry package for GNOME 1.x. (merge of two | L
+- FrazierWall | ?-2002 | pare-feu en ligne de commande | N
+- Adobe Atmosphere Player | ?-2002 | online chat application that represented chat rooms as 3D | P
+- Cool Beans World | ?-2002 | website for webcomics | G
+- The Parking Lot Is Full | ?-2002 | webcomic | G
+
+## 2003
+
+- Nupedia | 2001-2003 | former free content online encyclopedia | G
+- Macromedia FreeHand | ?-2003 | Two-dimensional vector graphics editing application | L
+- Dreamarena | ?-2003 | online game service for the Dreamcast | G
+- Netoskop | ?-2003 | jedna z dwóch pierwszych polskich wyszukiwarek internetowych | L
+- Zelig | ?-2003 | worm e dialer | B
+- dimanche.ch | ?-2003 | site web | N
+- Billpoint | ?-2003 | Former money transfer service | N
+- Scheme Scribe | ?-2003 | functional programming language for authoring documents | B
+- Q135645609 | ?-2003 | former Czech web site | ?
+- Spank! | ?-2003 | a defunct website with video game reviews, news | G
+- gamingmaxx.com | ?-2003 | a defunct website with video game reviews | G
+
+## 2004
+
+- Red Hat Linux | ?-2004 | discontinued Linux distribution | B
+- Goatse.cx | 1999-2004 | Internet shock site displaying a man stretching his anus | U
+- HyperCard | ?-2004 | hypermedia system for Apple Macintosh and Apple IIGS computers | K?
+- Visual J++ | ?-2004 | Microsoft's discontinued implementation of Java | N
+- Office Assistant | ?-2004 | intelligent user interface for Microsoft Office that assisted users | U
+- Microsoft Office 97 | ?-2004 | 1997 software package | L
+- Suprnova.org | 2002-2004 | BitTorrent tracker | P
+- Adobe Atmosphere | ?-2004 | software platform for interacting with 3D computer graphics socially | U
+- The Hive (website) | 1997-2004 | website | P
+- Wireplay | ?-2004 | defunct online multiplayer gaming network | P
+- Ukonline | 2001-2004 | defunct web portal of the UK government | P
+- Precision Lightweight GPS Receiver | ?-2004 | US military handheld GPS system | N
+- Nutuge.com | ?-2004 | register gives no description | ?
+- GraphCalc | ?-2004 | register gives no description | L
+- PySol | ?-2004 | free software Solitaire collection | L
+- Audion (software) | ?-2004 | audio player software for macOS | L
+- Chemistry Preprint Server | ?-2004 | discontinued preprint server for chemistry | B
+- Quicken Basic 98 | ?-2004 | personal finance software | L
+- Adobe Atmosphere Plugin | ?-2004 | browser plugin for viewing 3D chat rooms | P
+- Jagainu-kun | ?-2004 | 2000 video game | G
+- Hackles | ?-2004 | webcomic (2001-2004) | G
+- gamerspulse.com | ?-2004 | a defunct website with video game reviews | G
+
+## 2005
+
+- Carnivore (software) | ?-2005 | electronic communication monitor used by the FBI | N
+- Insex | 1997-2005 | BDSM pornographic film production company | B
+- 20th Century Press Archives | ?-2005 | newspaper clippings archive | G
+- LokiTorrent | 2004-2005 | register gives no description | P
+- Audioscrobbler | ?-2005 | former social software service based on music listening statistics | P
+- TV Tome | ?-2005 | American website for television information that was later replaced | G
+- Chinese Public Opinion Surveillance Net | ?-2005 | defunct political website | G
+- Nando (media company) | 1993-2005 | register gives no description | ?
+- Lycoris Desktop/LX | ?-2005 | Linux distribution | B
+- Mindpixel | ?-2005 | Artificial intelligence project | A
+- 1000° | ?-2005 | website | G
+- The Romp (website) | 1999-2005 | Entertainment website | G
+- Speechbot | ?-2005 | register gives no description | K?
+- BuysUSA.com | 2002-2005 | register gives no description | ?
+- George Schlukbier | ?-2005 | American businessman | B
+- Ehoron.com | ?-2005 | register gives no description | ?
+- TooMunchFun | ?-2005 | American advergaming website | G
+- Yannan Web | ?-2005 | register gives no description | ?
+- Century China | ?-2005 | register gives no description | ?
+- Emulti | ?-2005 | Polish search engine | L
+- Chattown | ?-2005 | Danish chat site | P
+- COSIMIR | ?-2005 | 3-D simulation system | B
+- Games Of Gondor | ?-2005 | former flash game hosting website | G
+- Pandoramon | ?-2005 | monitoring software | B
+- PHP 5.0 | ?-2005 | version of programming language | B
+- cube-europe.com | ?-2005 | defunct website with GameCube game reviews | G
+- Call of Cthulhu: Destiny's End | ?-2005 | cancelled survival horror video game | G
+- Klingon Wikipedia | ?-2005 | former Klingon-language edition of Wikipedia | G
+
+## 2006
+
+- Windows 98 | ?-2006 | personal computer operating system by Microsoft | B
+- Windows Me | ?-2006 | personal computer operating system by Microsoft released in 2000 | B
+- Mozilla Application Suite | ?-2006 | discontinued Internet suite | L
+- Eudora (email client) | 1988-2006 | defunct email client | L
+- Google Answers | 2002-2006 | website (2002-2006) | A
+- Internacia Televido | ?-2006 | short-lived 24/7 television station in Esperanto | G
+- Ogrish.com | 2000-2006 | website | G
+- TeTeX | ?-2006 | unmaintained TeX software tooling | L
+- Electronic Text Corpus of Sumerian Literature | ?-2006 | Digital database of Sumerian texts | B
+- Cartoon Orbit | 2000-2006 | children's online gaming network | N
+- C-Store | 2005-2006 | database management system no longer maintained. | B
+- KMS (hypertext) | ?-2006 | hypertext system | N
+- Writely | ?-2006 | precursor of Google Docs (2005-2006) | L
+- Internet Underground Music Archive | 1993-2006 | online unsigned artists organization | G
+- Zeal (web) | ?-2006 | web directory | G
+- OpenDarwin | ?-2006 | A free operating system based on Darwin | B
+- Captain Copyright | ?-2006 | Cartoon character | N
+- Obidos (software) | ?-2006 | original page rendering engine used by Amazon.com | B
+- Windows 98 Second Edition | ?-2006 | operating system produced by Microsoft | B
+- Kids the Light of our Lives | ?-2006 | Internet forum dedicated to hosting child sex abuse content | P
+- Diary-X | ?-2006 | online journaling service | P
+- Blue Frog | ?-2006 | anti-spam software (defunct) | K?
+- Acorn Network Computer | ?-2006 | computer model launched in 1996 | N
+- Fairground Gaming | ?-2006 | online gaming company | G
+- Nowthatsfuckedup.com | 2004-2006 | controversial defunct website depicting corpses in kill zones in | G
+- BBC Local Video | ?-2006 | BBC television channel in the West Midlands | G
+- Aegean Sea (website) | ?-2006 | Chinese defunct website | G
+- Democracy and Freedom Web | ?-2006 | defunct Chinese online publication | N
+- Communist Party People Net | ?-2006 | Chinese website | G
+- China Worker Net | ?-2006 | Chinese website | G
+- EA Downloader | 2005-2006 | former Elecronic Arts software | L
+- Elvin (service) | ?-2006 | type of a Message Oriented Middleware | P
+- Gush | ?-2006 | Software | L
+- Tunezine | ?-2006 | Tunisian website | G
+- SciFan | ?-2006 | online database of science fiction and fantasy books | B
+- ZeD | ?-2006 | Canadian variety television program and website | G
+- Wikimedia Grants Wiki | ?-2006 | register gives no description | ?
+- GCJ Java plugin | ?-2006 | a plugin for the execution of applets in web | B
+- PHP 5.1 | ?-2006 | version of programming language | B
+- Diversity University | ?-2006 | 1993 video game | G
+- NinthWorld.com | ?-2006 | a LucasArts, Grim Fandango (1998 video game) fansite | G
+- gamerfeed | ?-2006 | a defunct website with video game reviews, news | G
+- xboxsolution.com | ?-2006 | a defunct website with Xbox video game reviews | G
+- totalgames.net | ?-2006 | defunct website with video game reviews, news | G
+- happypuppy.com | ?-2006 | a defunct website with video game reviews, news | G
+- Doctor Fun | ?-2006 | Early webcomic | G
+
+## 2007
+
+- Stinkers Bad Movie Awards | 1978-2007 | defunct annual awards show honoring the worst in film | G
+- Microsoft FrontPage | 1995-2007 | discontinued WYSIWYG HTML editor and Web site administration tool | L
+- Bomis | ?-2007 | former advertising website | B
+- AppleWorks | 1984-2007 | family of office suite software | L
+- Adobe ImageReady | 1998-2007 | bitmap graphics editor | L
+- Minimo | ?-2007 | mobile browser by Mozilla, last released in 2007 | L
+- Outpost Gallifrey | 1995-2007 | Fan Website for Doctor Who | G
+- Weekly World News | ?-2007 | American tabloid publication | G
+- Pocket PC 2000 | ?-2007 | version of the Windows Mobile operating system | B
+- Infinity Plus | ?-2007 | science fiction webzine active from 1997 to 2007 | G
+- Jajah | 2005-2007 | voIP provider | L
+- Unified Display Interface | ?-2007 | Digital video interface specification | P
+- Sherlock (software) | ?-2007 | defunct web search tool created by Apple | L
+- Macromedia Authorware | ?-2007 | IDE | B
+- Grid.org | 2001-2007 | register gives no description | ?
+- Oink's Pink Palace | 2004-2007 | defunct BitTorrent tracker and music sharing community website | P
+- AllOfMP3 | ?-2007 | Russian online music store | G
+- Fucked Company | ?-2007 | American website | G
+- Spam Prevention Early Warning System | ?-2007 | Former anti-spam blocklist service | N
+- Trustix | ?-2007 | Linux distribution | B
+- Valhalla88 | ?-2007 | neonazi and racist brazilian website | G
+- Yahoo Photos | ?-2007 | website | L
+- Think Secret | ?-2007 | 1998–2008 website specializing in Apple Inc. information | G
+- MyCoke | 2002-2007 | Online chat game | P
+- Progeny Componentized Linux | ?-2007 | defunct free operating system | B
+- Sunflow | ?-2007 | register gives no description | ?
+- GoTrump.com | 2006-2007 | former travel website | L
+- Zune Social | 2006-2007 | social networking website | P
+- TV Links | 2006-2007 | user contributed online video directory | G
+- World Chess Network | 1997-2007 | formerly a commercial Internet site on which to play | N
+- Hula (software) | ?-2007 | mail and calendar software | L
+- BBC Jam | 2006-2007 | former Online Educational Service | G
+- CBS Innertube | ?-2007 | broadband video channel | G
+- Chess Live | ?-2007 | Internet chess server | B
+- Foetry.com | ?-2007 | former Inspection Website to identify Fraudulent Practices in Poetry | G
+- Socialite Rank | ?-2007 | blog about New York socialites (2006–2007) | P
+- Server.com | 1996-2007 | Saas company (1996 - 2007) | G
+- LinuxExpres | ?-2007 | журнал о Linux | B
+- Multimap.com | ?-2007 | website | G
+- Singingfish | ?-2007 | search engine | L
+- UK Educational Evidence Portal | ?-2007 | online resource providing access to research in education and | N
+- EConozco | 2003-2007 | Spanish language social networking service | P
+- Yahoo Podcasts | ?-2007 | register gives no description | L
+- EA Link | 2006-2007 | former Elecronic Arts software | L
+- APTIS | ?-2007 | Ticket System | N
+- Mindquarry | ?-2007 | open-source collaborative software | P
+- Google Video Player | ?-2007 | register gives no description | L
+- Student NEWS | ?-2007 | register gives no description | ?
+- MacNytt | ?-2007 | Macintosh-oriented news site | G
+- magnet | ?-2007 | former Japanese blog service | P
+- BidPay | ?-2007 | defunct online auction payment service | P
+- Fametracker | ?-2007 | pop culture website (1999-2007) | G
+- Contrastant | ?-2007 | website | G
+- KLOAAK | ?-2007 | Estonian literary portal | G
+- Osiolki.net | ?-2007 | polski serwis internetowy | N
+- Old English Wikisource | ?-2007 | Wikisource language edition | N
+- Zhuang Wikiquote | ?-2007 | version linguistique de Wikiquote | N
+- TigerWiki | ?-2007 | register gives no description | ?
+- the quick brown fox | ?-2007 | installation artistique créée par Yannick Assogba et Jason Edward | N
+- HDRUG | ?-2007 | environment to develop logic grammars / parsers / generators | B
+- Le Domaine de Saladdin | ?-2007 | French TTRPG website | G
+- HL2World.com | ?-2007 | defunct internet forum | P
+- Toro (magazine) | 2003-2007 | Canadian magazine | G
+- Team Fortress 2: Brotherhood of Arms | ?-2007 | cancelled tactical shooter video game | G
+- Half-Life 2: Episode Three | ?-2007 | unreleased video game | G
+- Hiri Motu Wikipedia | ?-2007 | former Hiri Motu-language edition of Wikipedia, now found at | G
+- Kanuri Wikipedia | ?-2007 | former Kanuri-macrolanguage edition of Wikipedia, closed in 2007. Central | G
+- Kwanyama Wikipedia | ?-2007 | former Kwanyama-language edition of Wikipedia, now found at incubator:Wp/kj | G
+- Muscogee Wikipedia | ?-2007 | former Muscogee-language edition of Wikipedia, now found at incubator:Wp/mus | G
+- Choctaw Wikipedia | ?-2007 | former Choctaw-language edition of Wikipedia, now found at incubator:Wp/cho | G
+- Sichuan Yi Wikipedia | ?-2007 | former Nuosu-language edition of Wikipedia, now found at incubator:Wp/ii | G
+- Herero Wikipedia | ?-2007 | former Herero-language edition of Wikipedia, now found at incubator:Wp/hz | G
+- Siberian Wikipedia | ?-2007 | former Siberian-language edition of Wikipedia | G
+- Kirakira ♥ Idol Licca-chan | ?-2007 | 2006 arcade video game | G
+- Jazz Hot | ?-2007 | jazz magazine published in France | G
+- nlgaming.com | ?-2007 | a defunct website with video game reviews, news | G
+- gamebrink.com | ?-2007 | a defunct website with video game reviews | G
+- etoychest.org | ?-2007 | a defunct website with video game reviews, news | G
+- Bob and George | ?-2007 | sprite-based webcomic featuring MegaMan and ice cream | G
+
+## 2008
+
+- Netscape Navigator | 1994-2008 | web browser by Netscape released in 1994 | L
+- CNET | ?-2008 | American company; tech media website | G
+- StarOffice | ?-2008 | office productivity suite software | L
+- Deletionpedia | ?-2008 | website collecting deleted Wikipedia articles | G
+- Adobe GoLive | ?-2008 | WYSIWYG HTML editor and web site management application | L
+- IFilm | 1997-2008 | video sharing website | L
+- Google Lively | 2008-2008 | web-based virtual environment produced by Google | U
+- Pownce | 2007-2008 | free social networking and micro-blogging site | P
+- MSDE | 1999-2008 | relational database management system | B
+- The New York Sun | ?-2008 | New York City newspaper (2002-2008) | G
+- TheGlobe.com | 1994-2008 | early internet startup | P
+- Windows for Workgroups 3.11 | ?-2008 | 16-bit operating system produced by Microsoft | B
+- Windows Live Personalized Experience | 2005-2008 | formerly known as live.com | L
+- TorrentSpy | ?-2008 | BitTorrent indexing website | P
+- Wabi (software) | ?-2008 | product from Sun Microsystems that implements the Microsoft Windows | B
+- Gelato (software) | ?-2008 | GPU/CPU accelerated rendering system | B
+- JumpTV | 2000-2008 | register gives no description | ?
+- Crnogorska Enciklopedija | ?-2008 | register gives no description | G
+- Revolution Health Group | 2005-2008 | former US healthcare company | G
+- Yahoo Mash | 2007-2008 | social network service by Yahoo! | P
+- The Lifehouse Method | ?-2008 | defunct (in 2008) Internet site related to the Lifehouse | U
+- MacMinute | 2001-2008 | Apple Macintosh news and information website) | G
+- MyTalk | 2007-2008 | defunct datacasting channel in Australia | G
+- Aluka | ?-2008 | website | G
+- AOL Hometown | ?-2008 | former web hosting service | P
+- Biographicon | 2008-2008 | register gives no description | P
+- Music for Robots (website) | ?-2008 | mp3 blog | L
+- FlexWiki | ?-2008 | free wiki software from Microsoft | P
+- The Zimmer Twins | ?-2008 | children's website and animated television series | K?
+- GeoMobile | ?-2008 | former geolocation tool developed by belgish company NETiKA Internet | B
+- EGBRIDGE | ?-2008 | register gives no description | ?
+- Open-Files | ?-2008 | former website | G
+- Rimo | ?-2008 | YouTube video viewing service operated by Hatena | K?
+- Q11988857 | ?-2008 | register gives no description | ?
+- Q19392045 | ?-2008 | register gives no description | ?
+- Art-abstract | ?-2008 | Dutch artist collective | N
+- ABBAMAIL | ?-2008 | ABBA fan club | G
+- Hatena Map | ?-2008 | online map service operated by Hatena | L
+- Économie matin | ?-2008 | site d'information en ligne | N
+- Q12377474 | ?-2008 | Estonian web portal | ?
+- Haitian Creole Wikisource | ?-2008 | Wikisource language edition | N
+- Kannada Wikibooks | ?-2008 | version linguistique de Wikibooks | G
+- PHP 4 | ?-2008 | version of programming language | B
+- Q139955452 | ?-2008 | register gives no description | ?
+- Pizza-biyori | ?-2008 | defunct moe anthropomorphic character website of Pizza Hut | G
+- Sunets webbkatalog | ?-2008 | länkkatalog med svenska webbresurser från Sunet | N
+- Alemannic Wiktionary | ?-2008 | deleted edition of the free dictionary, now merged with | G
+- Alemannic Wikibooks | ?-2008 | deleted edition of Wikibooks, now merged with Alemannic Wikipedia | G
+- Alemannic Wikiquote | ?-2008 | deleted edition of Wikiquote, now merged with Alemannic Wikipedia | G
+- Afar Wikipedia | ?-2008 | former Afar-language edition of Wikipedia, now found at incubator:Wp/aa | G
+- Marshallese Wikipedia | ?-2008 | former Marshallese-language edition of Wikipedia, now found at incubator:Wp/mh | G
+- Caligrama | ?-2008 | Scientific journal published by Escola de Comunicações e Artes | G
+- gamebiz.com.au | ?-2008 | a defunct website with video game reviews, news | G
+- wham.canoe.ca | ?-2008 | a defunct website with video game reviews | G
+- cinescape.com -> mania.com | ?-2008 | a defunct website with video game reviews, news, also | G
+- psmonline.com | ?-2008 | a defunct magazine and website about PlayStation games | G
+- thewiire.com | ?-2008 | a defunct website with video game reviews, news | G
+- Casey and Andy | ?-2008 | webcomic series by Andy Weir | G
+
+## 2009
+
+- Encarta | 1993-2009 | 1993–2009 digital multimedia encyclopedia | L
+- GeoCities | 1994-2009 | defunct free web hosting service | P
+- Imeem | 2003-2009 | social media web site | P
+- Microsoft Office 2000 | ?-2009 | office suite by Microsoft | L
+- Yahoo 360° | 2005-2009 | Social network service | P
+- Wikia Search | 2008-2009 | defunct free and open-source web search engine by Wikia | L
+- Google Base | ?-2009 | database provided by Google containing various types of content | B
+- Macromedia HomeSite | ?-2009 | HTML editor owned by Adobe Systems. | B
+- MSN Groups | 1995-2009 | Legacy Social-Networking service provided by MSN | P
+- Seattle Post-Intelligencer | ?-2009 | newspaper in Seattle, Washington | G
+- Dodgeball (service) | 2000-2009 | company | P
+- Susning.nu | 2001-2009 | Swedish language wiki | P
+- Toonami Jetstream | 2006-2009 | American streaming website | G
+- Veropedia | 2007-2009 | Internet encyclopedia project | G
+- Predictor@home | ?-2009 | BOINC based volunteer computing project to predict protein structure | N
+- Sesam (search engine) | ?-2009 | Scandinavian internet search engine developed by Schivsted launched in | L
+- Furl | 2003-2009 | website | L
+- TOTSE | 1997-2009 | Internet forum (1989–2009) | P
+- RealArcade | ?-2009 | former game publisher run by RealNetworks | G
+- Fabchannel.com | 2000-2009 | register gives no description | ?
+- Location View | 2007-2009 | register gives no description | ?
+- ITV Local | 2005-2009 | former British broadband TV service | G
+- České filmové nebe | ?-2009 | Czech and Slovak film aggregate website | L
+- MSN Soapbox | ?-2009 | Internet video service | G
+- Google.by | 2009-2009 | localised site for Google Search in Belarus | N
+- System Commander | ?-2009 | graphical bootloader software by VCOM | L
+- Bix (website) | 2006-2009 | defunct contest website owned by Yahoo! | G
+- MyToons | ?-2009 | Defund online business | B
+- A21, Inc. | 2000-2009 | stock photography company | L
+- Ficlets | 2006-2009 | Defunct flash fiction website | P
+- Airhitch | 1969-2009 | system for hitchhiking on commercial airliners | T
+- Infinite Summer | ?-2009 | online book club–style project and challenge about reading the | P
+- BluegrassReport.org | ?-2009 | defunct blog that covered the Democratic Party of Kentucky | G
+- El Diario de Caracas | ?-2009 | Newspaper on Caracas State in Venezuela | G
+- Yahoo Briefcase | ?-2009 | free file-hosting service by Yahoo! (1999-2009) | L
+- My Web | 2005-2009 | social bookmarking website | L
+- PeggyOlson | 2008-2009 | Twitter account | N
+- Awkward Family Photos | ?-2009 | website featuring embarrassing and humorous photographs among family and | B
+- Brandenburgischer Bildungsserver | ?-2009 | ehemalige Informations-, Kommunikations- und Kooperationsplattform für an Bildungsfragen interessierte | N
+- Politinet | ?-2009 | register gives no description | ?
+- Q6877828 | ?-2009 | website | ?
+- Q11976631 | ?-2009 | register gives no description | ?
+- Flix.dk | ?-2009 | internet newspaper | G
+- Home Décor Products | ?-2009 | former online home improvement retailer | G
+- Ruckus Network | ?-2009 | former online music service | G
+- Blogebrity | ?-2009 | American website that ranked bloggers as celebrities (2005-2009) | G
+- Netpin | ?-2009 | System for identifying ownership of email addresses | L
+- XRuby | ?-2009 | Ruby to Java static compiler | B
+- Sega Splash! Golf | ?-2009 | 2008 online golf game | G
+- Wikimedia Quality Wiki | ?-2009 | Wikimedia special project | N
+- Water Cooler Games | ?-2009 | defunct website | L
+- Volkskrant OOG | ?-2009 | online art initiative by newspaper De Volkskrant | G
+- Duepuntozero | ?-2009 | Italian social network website (2004–2009) | P
+- Miss Papillon | ?-2009 | defunct Japanese online store and Internet forum dedicated to | P
+- Ask the White House | ?-2009 | former section of WhiteHouse.gov | N
+- Game60 | 2007-2009 | Video games broadcaster | G
+- The Match (TV programme) | 2007-2009 | UK TV show on video games | G
+- Trailblazers (TV series) | ?-2009 | Video games broadcaster | G
+- Xleague.tv | ?-2009 | Video games broadcaster | G
+- Games Night | ?-2009 | Video games broadcaster | G
+- 360voice | 2006-2009 | Video game social media company | G
+- GamerDNA | 2006-2009 | Video game social media company | G
+- Toki Pona Wikipedia (2004–2009) | ?-2009 | former Wikipedia language edition (2004–2009) | G
+- EZ2ON | ?-2009 | 2008 video game | G
+- Monopoly City Streets | ?-2009 | 2009 video game | G
+- Gunbound | ?-2009 | 2002 video game | G
+- pgnx.net | ?-2009 | a defunct website with video game reviews, news | G
+- Wikitruth | ?-2009 | MediaWiki based project to protest against Wikipedia | G
+- Better Days | ?-2009 | comic by Jay Naylorin | G
+- game-boyz.co.uk | ?-2009 | a defunct website with video game reviews | G
+- netjak.com | ?-2009 | a defunct website with video game reviews | G
+- Computerra | ?-2009 | Russian magazine and website dedicated to computer technology | G
+- State (magazine) | ?-2009 | Irish website and former monthly music magazine | G
+
+## 2010
+
+- Cuil | 2006-2010 | search engine | L
+- BBC Switch | ?-2010 | brand for BBC content aimed at UK teenagers | N
+- GOOG-411 | 2007-2010 | phone directory search service by Google | A
+- Windows Meeting Space | ?-2010 | peer-to-peer collaboration program developed by Microsoft | P
+- Adobe Media Player | 2007-2010 | discontinued desktop media player | L
+- Openmoko Linux | ?-2010 | mobile operating system developed by the Openmoko project | B
+- LunarStorm | 2000-2010 | website | P
+- Google Express | ?-2010 | same-day shopping service from Google | L
+- Google SearchWiki | 2008-2010 | Search engine feature | U
+- Vox (blogging platform) | ?-2010 | former Internet blogging service | P
+- LiveDaily | ?-2010 | entertainment site | G
+- G.ho.st | 2006-2010 | operating system | B
+- SR International – Radio Sweden | ?-2010 | international broadcasting station of Sweden | N
+- GarageBand.com | 1999-2010 | online community of independent musicians | P
+- Ananova | 2000-2010 | web-oriented news service | A
+- Trance.nu | 1999-2010 | website | G
+- Eudora OSE | ?-2010 | Open Source Edition of classic Eudora features on top | L
+- True/Slant | 2009-2010 | defunct American online newspaper | G
+- Whole Wheat Radio | 2002-2010 | former not-for-profit, listener-driven online community radio station | P
+- Twine (social network) | 2007-2010 | social web service for information storage, authoring and discovery | P
+- Lala (website) | ?-2010 | online music store | L
+- JournoList | ?-2010 | political discussion forum | P
+- Chuza! | ?-2010 | register gives no description | ?
+- Celebdaq | ?-2010 | Online celebrity stock exchange by the BBC | G
+- Thottbot | 2001-2010 | unofficial World of Warcraft plug-in and database website | B
+- SourceOECD | ?-2010 | former online library of the OECD | N
+- Microsoft Vine | ?-2010 | website | G
+- Playahead | 2000-2010 | Swedish social media | P
+- BookArmy | ?-2010 | closed HarperCollins book recommendation website | P
+- Backstage.bbc.co.uk | ?-2010 | BBC developer network | B
+- Kuvalauta | 2007-2010 | Former Finnish imageboard website | P
+- NinjaVideo | 2008-2010 | register gives no description | ?
+- Simpy | 2004-2010 | register gives no description | L
+- (Lil) Green Patch | ?-2010 | Facebook application | G
+- Disaboom | 2006-2010 | register gives no description | ?
+- Wesabe | 2005-2010 | finance website | T
+- Lime (test framework) | ?-2010 | unit testing and functional testing framework | B
+- GpsDrive | ?-2010 | software | L
+- Al@din | ?-2010 | website | G
+- Vieiros | ?-2010 | newspaper | G
+- Agency.com | ?-2010 | website | G
+- GetBack (website) | ?-2010 | social networking and multi-media website | P
+- Viewzi | 2006-2010 | Defunct American internet search engine company | L
+- Cramster.com | ?-2010 | educational website | G
+- HOSFU | 2003-2010 | Christian film company | G
+- It Came from Canada Archive | ?-2010 | register gives no description | ?
+- The Klaxon.com | 2009-2010 | online news organisation | G
+- Sportdaq | ?-2010 | register gives no description | ?
+- Zoombu | 2009-2010 | metasearch engine | L
+- NewsTilt | 2010-2010 | register gives no description | ?
+- Extension:Group Based Access Control | ?-2010 | archived MediaWiki extension | P
+- Hatena RSS | ?-2010 | RSS reader service operated by Hatena | L
+- Wilos | ?-2010 | a service orchestration tool that was abandoned in 2010 | B
+- Dekrim | ?-2010 | web based game | G
+- らじろぐ | ?-2010 | website | P
+- 楽天リンクス | ?-2010 | かつて楽天が運営していたSNSサービス | P
+- Q11852420 | ?-2010 | computerspel | ?
+- Q112620131 | ?-2010 | register gives no description | ?
+- Gnolia | ?-2010 | defunct social bookmarking website | L
+- Q131830121 | ?-2010 | register gives no description | ?
+- Q13130734 | ?-2010 | register gives no description | ?
+- Zhuang Wikibooks | ?-2010 | version linguistique de Wikibooks | G
+- Toki Pona Wiktionary | ?-2010 | closed Wikimedia project | N
+- Toki Pona Wikibooks | ?-2010 | closed Wikimedia project | N
+- Toki Pona Wikiquote | ?-2010 | closed Wikimedia project | N
+- Hatena World | ?-2010 | virtual world service operated by Hatena | P
+- TVETipedia | ?-2010 | vocational education wiki (2009-2015?) | P
+- BWToolkit | ?-2010 | register gives no description | ?
+- NIKKEI NET | ?-2010 | かつて存在した日本経済新聞の電子版 | N
+- Potomac Stages | ?-2010 | theatre review website (2001-2010) | G
+- Innsbrucker Frauenlexikon | ?-2010 | former online biographical encyclopedia about women from Innsbruck | B
+- Hatena Land | ?-2010 | social networking service for children operated by Hatena | P
+- Open Access News | ?-2010 | blog | G
+- Misato Katsuragi's Reporting Plan | 2009-2010 | 2009 video game | G
+- Pentacore | ?-2010 | 2004 video game | G
+- Moldovan Wikipedia | ?-2010 | Moldovan-language edition of Wikipedia existing between 2003 and 2010 | G
+- Ndonga Wikipedia | ?-2010 | former Ndonga-language edition of Wikipedia, now found at incubator:Wp/ng | G
+- Batoo | ?-2010 | video game series | G
+- Mainichi Issho | ?-2010 | 2006 video game | G
+- Premiere | ?-2010 | American film magazine published between 1987 and 2007/2010 | G
+- Stairway To Hell | ?-2010 | online database of video games | G
+- boomtown.net | ?-2010 | a defunct website with video game reviews, news | G
+- rewiredmind.com | ?-2010 | a defunct website with video game reviews | G
+- xe360.com | ?-2010 | a defunct website with Xbox video game reviews, news | G
+- Cahiers du centre de recherches historiques | ?-2010 | French semi-annual scientific journal | G
+- Polny poka | ?-2010 | Russian webcomic created by Alphyna | G
+- Safe Inside | ?-2010 | webcomic published by DC Comics (Zuda Comics) | G
+- wonderwallweb.com | ?-2010 | a defunct website with video game reviews | G
+- gamervision.com | ?-2010 | a defunct website with video game reviews, news | G
+- Foresight (magazine) | ?-2010 | Japanese news magazine | G
+- FPS Magazine | ?-2010 | magazine specializing in animation, with reviews of animated films | G
+- Wendy Pini's Masque of the Red Death | ?-2010 | wendy Pini's comic | G
+- User Friendly | ?-2010 | webcomic drawn by J. D. Frazer as Illiad | G
+- Wikipedia BUNGAKU 2018-10 | ?-2010 | register gives no description | G
+
+## 2011
+
+- OpenOffice.org | 2002-2011 | discontinued free software ofice suite | L
+- Flock (web browser) | 2005-2011 | web browser | P
+- Encyclopedia Dramatica | 2004-2011 | controversial, satirical and intentionally offensive wiki devoted to documenting | P
+- Knol | 2007-2011 | Google publishing project (2007–2011) | P
+- Google Buzz | 2010-2011 | social networking, microblogging and messaging tool | P
+- Windows Live Spaces | 2004-2011 | website | P
+- Gears (software) | 2007-2011 | Google software | L
+- Gobuntu | ?-2011 | Linux distribution | B
+- AlltheWeb | 1999-2011 | defunct search engine | L
+- Napster (pay service) | 1999-2011 | defunct paid online music service | L
+- Adobe Soundbooth | ?-2011 | Digital audio editor by Adobe Systems Incorporated for Windows | L
+- Final Cut Studio | ?-2011 | software | L
+- Front Row (software) | ?-2011 | software | L
+- Microsoft Office XP | ?-2011 | version of Microsoft Office suite | L
+- Google Sidewiki | 2009-2011 | web annotation tool | P
+- Rosetta (software) | ?-2011 | Apple, Inc. software for Mac OS X and macOS | L
+- Aardvark (search engine) | 2008-2011 | knowledge market | P
+- Google Blog Search | 2005-2011 | blog search engine | L
+- Revver | ?-2011 | American Video Website | P
+- Logic Studio | ?-2011 | software | L
+- Bolt (web browser) | ?-2011 | web browser | L
+- Google Directory | ?-2011 | discontinued web directory hosted by Google | L
+- Vidalia (software) | ?-2011 | graphical controller for the Tor software | B
+- Final Cut Express | ?-2011 | former offshoot of Final Cut Pro | L
+- OutRage! | ?-2011 | British advocacy group for LGBT+ rights | G
+- Info-14 | 1995-2011 | Neo-Nazi website | G
+- Forestle | 2008-2011 | website | L
+- Brazil R/S | ?-2011 | proprietary commercial plugin for 3D Studio Max and Autodesk | B
+- Doyles Room | ?-2011 | online poker room | G
+- ShockHound | 2008-2011 | register gives no description | P
+- Google Fast Flip | 2009-2011 | online news aggregator from Google | G
+- StartUp-Manager | ?-2011 | register gives no description | ?
+- Soundtrack Pro | ?-2011 | former music software from Apple Inc | L
+- Logic Express | ?-2011 | register gives no description | L
+- Zoome | 2008-2011 | former Japanese video hosting website | P
+- BarbieGirls.com | ?-2011 | online virtual world | P
+- TV no Tomo Channel | ?-2011 | Japan-exclusive downloadable Wii channel | G
+- NASA Star and Exoplanet Database | ?-2011 | Astronomical database | L
+- 2collab | ?-2011 | register gives no description | L
+- Raising Kaine | 2005-2011 | register gives no description | ?
+- Yahoo Buzz | 2008-2011 | community-based news article website | P
+- The Psycho Ex-Wife | 2007-2011 | register gives no description | ?
+- Boljoo | ?-2011 | instant messaging software | L
+- InstallJammer | ?-2011 | installer creator software | B
+- TVN Warszawa | ?-2011 | rete televisiva polacca | N
+- TGcom | 2001-2011 | Italian news Website | G
+- ExerciseTV | 2006-2011 | defunct | L
+- One Million Monkeys Typing | 2007-2011 | defunct collaborative writing website | P
+- Stampit | ?-2011 | Franking software by Deutsche Post AG, Germany | L
+- Xornal | ?-2011 | register gives no description | ?
+- Apurtu.org | ?-2011 | register gives no description | ?
+- Fflick | ?-2011 | defunct film website | G
+- Postopia | ?-2011 | American advergaming website | G
+- EA Download Manager | 2007-2011 | former Elecronic Arts software | L
+- EA Store | 2007-2011 | former Elecronic Arts online store | G
+- AlJazeera Jobs | ?-2011 | register gives no description | ?
+- Szukacz | ?-2011 | Polish internet search engine | L
+- Minna no Theater Wii | ?-2011 | 2009 WiiWare video-on-demand service software developed and published by | B
+- Alex eReader | ?-2011 | register gives no description | U
+- PEiD | ?-2011 | file signature analysis software | L
+- Saints Row: Total Control | ?-2011 | defunct Facebook browser game | L
+- Q1119130 | ?-2011 | website | ?
+- Azady.nl | ?-2011 | register gives no description | ?
+- LaPresse.ca | ?-2011 | web portal | G
+- Le Cafard cosmique | ?-2011 | site internet | N
+- Вебпланета | ?-2011 | website | G
+- Fråga biblioteket | ?-2011 | nedlagd webbplats | A
+- Myu | ?-2011 | former social networking service in Japan | P
+- Ultra Jump Egg | ?-2011 | register gives no description | ?
+- Forum Nokia | ?-2011 | former programmer website of Nokia | G
+- SKUM | ?-2011 | Danish radio community | P
+- St. Petersburgische Zeitung | ?-2011 | German-language online newspaper | G
+- Pixoff | ?-2011 | register gives no description | ?
+- Iraq the model | ?-2011 | blog, 2003-2011 | G
+- Kashless.org | ?-2011 | marketplace | P
+- Secretly Greatly | ?-2011 | webtoon by Hun | N
+- Google Tashkeel | ?-2011 | register gives no description | A
+- Google Sets | ?-2011 | register gives no description | A
+- The Great Migration | ?-2011 | exposition organisée par Jason Edward Lewis | N
+- PHP 5.2 | ?-2011 | version of programming language | B
+- Cinematical | ?-2011 | movie blog owned by Weblogs, Inc. | P
+- WinAjuda | ?-2011 | defunct Brazilian technology news site | G
+- PkStation | ?-2011 | Defunct Spanish Pokémon website | G
+- ItaliaOnLine | ?-2011 | ex azienda italiana, proprietaria dell'omonimo sito Web | N
+- TRsRockin | ?-2011 | (2000-2011) Pokémon fansite and cosplay website | G
+- Rare Books Image Database | ?-2011 | Rare Books Image Database hosted by National Diet Library | B
+- RedPint | ?-2011 | beer check-in service | P
+- The Sims Carnival | ?-2011 | series of online video game; online forum community | G
+- TAATU | ?-2011 | 2005 video game | G
+- Duke Nukem 3D: Reloaded | ?-2011 | cancelled video game | G
+- Macworld | ?-2011 | magazine and website dedicated to Apple products | G
+- Assassin's Creed: Lost Legacy | ?-2011 | cancelled video game for 3DS | G
+- Freeciv.net | ?-2011 | video game | G
+- Thai Wikinews | ?-2011 | Thai language edition of Wikinews | G
+- LKI | ?-2011 | Russian magazine and website dedicated to video games | G
+- FiringSquad | ?-2011 | a defunct website with video game reviews | G
+- Hello ACY | ?-2011 | Russian webcomic created by D.Van and SvartalF | G
+- AceGamez | ?-2011 | a defunct video games news and reviews website | G
+- gamer20.com | ?-2011 | website with video game reviews | G
+- videogametalk.com | ?-2011 | a defunct website with video game reviews, news | G
+- Digger (webcomic) | ?-2011 | webcomic series by Ursula Vernon | G
+- Bigorna | ?-2011 | Brazilian website about comics | G
+
+## 2012
+
+- Windows Live | ?-2012 | former brand name for Microsoft online services | N
+- Google Video | 2005-2012 | a video search engine from Google | L
+- Megaupload | 2005-2012 | former Hong Kong–based company | P
+- Kazaa | 2001-2012 | peer-to-peer file sharing application | P
+- Google Wave | 2009-2012 | software framework for real-time collaborative editing online | P
+- IChat | 2002-2012 | built-in instant messaging software application for Mac OS X | L
+- Joost | ?-2012 | Internet TV service | P
+- MobileMe | 2008-2012 | subscription-based collection of online services and software offered by | L
+- Ovi (Nokia) | ?-2012 | former Internet services by Nokia | G
+- Zune | ?-2012 | line of portable media players | L
+- .Mac | ?-2012 | subscription-based collection of online services and software offered by | L
+- Jaiku | 2006-2012 | company | P
+- IWeb | ?-2012 | deprecated web hosting service | L
+- Google Notebook | 2006-2012 | website | L
+- Picnik | 2005-2012 | photo editing service | L
+- Demonoid | 2003-2012 | BitTorrent website | P
+- ILike | 2006-2012 | register gives no description | P
+- Gowalla | 2007-2012 | American location-based social networking service | P
+- Atom.com | 1998-2012 | former on-line video producer, formerly AtomFilms | G
+- ITunes Ping | 2010-2012 | music-oriented social networking and recommender system service by Apple | P
+- Directgov | 2004-2012 | former UK government web portal | G
+- ZunZuneo | 2010-2012 | Cuban social network | P
+- Library.nu | 2004-2012 | website | L
+- Is Anyone Up? | 2010-2012 | defunct pornographic website | B
+- Google Insights for Search | 2008-2012 | service by Google | L
+- Zune software | ?-2012 | discontinued media management software | L
+- OpenFeint | ?-2012 | software | P
+- Google Health | ?-2012 | division of Google, dealing with personal health information | K?
+- Piczo | 2003-2012 | company | P
+- BTJunkie | 2005-2012 | defunct BitTorrent search engine | P
+- OpenGEU | ?-2012 | Linux distribution | B
+- Yahoo Widgets | ?-2012 | Discontinued application platform | P
+- Yahoo Meme | 2009-2012 | defunct website | G
+- FreeHAL | ?-2012 | BOINC based volunteer computing project | N
+- FileServe | ?-2012 | defunct file hosting service | P
+- Qaiku | 2009-2012 | micro-blogging and lifestreaming service | P
+- Grono.net | ?-2012 | Polish social networking website | P
+- WinPT | ?-2012 | frontend to the Gnu Privacy Guard for the Windows | N
+- CgeTV | 2010-2012 | television channel | G
+- The Farmer's Market | 2006-2012 | former Dark Web market | P
+- Wii no Ma | ?-2012 | video-on-demand service channel by Nintendo | T
+- Project.net | ?-2012 | oprogramowanie komputerowe do zarządzania projektami | N
+- PlayStation 2 online functionality | ?-2012 | online service for PlayStation 2 | N
+- Ya.com | 1999-2012 | Spanish Internet brand | N
+- Koders | 2000-2012 | source code search engine, active 2000-2012 | L
+- VWorker | ?-2012 | freelancing site | P
+- Lightbox.com | 2011-2012 | discontinued photoblogging platform | P
+- Togetherville | 2008-2012 | register gives no description | P
+- DailyBooth | 2009-2012 | company | P
+- DNSChanger | ?-2012 | computer malware | B
+- Lego Design byME | 2005-2012 | service offered by the Lego toy corporation | K?
+- Koprol | ?-2012 | Indonesian social networking service | P
+- Twick.it | ?-2012 | Online user-generated glossary | A
+- Perian | ?-2012 | open source QuickTime component | L
+- Sengoku Paradise | ?-2012 | television series | L
+- European Feminist Forum | 2007-2012 | Web-based dialogue space | P
+- Summify | 2009-2012 | defunct social news aggregator | K?
+- Zoopy | 2006-2012 | former online and mobile social media community | P
+- Jollo | ?-2012 | online translation website | A
+- Lendink | 2011-2012 | register gives no description | ?
+- Raditaz | ?-2012 | internet radio-streaming music service | L
+- Miner.hu | ?-2012 | register gives no description | ?
+- Nature Precedings | ?-2012 | preprint server | B
+- Thousand Parsec | ?-2012 | turn-based science fiction 4X game engine | G
+- WSO2 Mashup Server | ?-2012 | mashup platform | N
+- lamalla.cat | ?-2012 | register gives no description | ?
+- Myartspace | 2006-2012 | defunct social network site | P
+- SkillSlate | 2009-2012 | register gives no description | P
+- AOL Seed | 2009-2012 | open content submission website and platform where writers and | P
+- Trexy | 2003-2012 | Internet metasearch engine | L
+- An Fear Rua | ?-2012 | register gives no description | ?
+- CoComment | 2006-2012 | register gives no description | P
+- WELSH-L | ?-2012 | register gives no description | ?
+- NASA Image eXchange | ?-2012 | NASA meta-search engine of photographic digital images | U
+- Mario Kart: Source | ?-2012 | mod for Half-Life 2 | N
+- Q1057656 | ?-2012 | register gives no description | ?
+- Kreuz.net | ?-2012 | rechtsradikale kirchenbezogene Webseite | N
+- Splinder | ?-2012 | Italian blog platform (2001–2012) | G
+- FlexComixNEXT | ?-2012 | register gives no description | ?
+- gooホーム | ?-2012 | register gives no description | ?
+- ii2 | ?-2012 | former Finnish virtual community | P
+- Q11983944 | ?-2012 | register gives no description | ?
+- Q17761964 | ?-2012 | website | ?
+- GRK 782: Spectroscopy of molecular aggregates | ?-2012 | GEPRIS project | N
+- Q139973916 | ?-2012 | register gives no description | ?
+- Taiwan BBS | ?-2012 | website | G
+- Q12269137 | ?-2012 | register gives no description | ?
+- Zhuang Wiktionary | ?-2012 | edition of the free dictionary | N
+- Min Nan Wikibooks | ?-2012 | version linguistique de Wikibooks | G
+- MeeTimer | ?-2012 | Firefox addon for time-tracking | T
+- Paint by Letters | ?-2012 | minigame in Club Penguin | G
+- Apple TV (2nd generation) | ?-2012 | 2nd-generation Apple home media player | L
+- IEEE Online Conference on Green Communications, OnlineGreenComm 2012, September 25-28, 2012 | ?-2012 | academic conference | N
+- android-whereyougo | ?-2012 | Android client for Wherigo Geocaching game | L
+- OpenWIG | ?-2012 | alternate Wherigo player for JavaME phones | L
+- Safari | ?-2012 | discontinued web browser developed by Apple Inc for Microsoft | L
+- GPOAccess | ?-2012 | register gives no description | L
+- SoundUnwound | ?-2012 | online music metadata database | B
+- Hatena One | ?-2012 | social networking service operated by Hatena | P
+- Legacies of British Slave-ownership | ?-2012 | academic project of University College London | N
+- Un Univers intime, Paintings from the Frits Lugt Collection | ?-2012 | exhibition of paintings and prints at the Institut Néerlandais, | G
+- Ponibooru | ?-2012 | defunct MLP imageboard | P
+- Planet Half-Life | 1999-2012 | video game website dedicated to Half-Life | G
+- PaidContent | ?-2012 | defunct online news magazine | G
+- Modern Tales | 2002-2012 | Webcomic subscription service | G
+- Red Dead Redemption: Gunslingers | ?-2012 | 2010 video game | G
+- City of Heroes | ?-2012 | 2004 video game | G
+- Fallout Online | ?-2012 | cancelled video game | G
+- EverQuest Online Adventures | ?-2012 | 2003 video game | G
+- CrazyRacing AirRider | ?-2012 | 2009 video game | G
+- The Week | ?-2012 | weekly news magazine with editions in the United Kingdom | G
+- Xbox World Australia | ?-2012 | a defunct website with video game reviews, news | G
+
+## undated
+
+- AbsolutePunk | 2000-? | American music website | G
+- Symbian | 1998-? | mobile operating system | B
+- Television Without Pity | ?-? | former website | G
+- Zap2it | 2000-? | website | G
+- Public Documentation License | ?-? | discontinued free software ofice suite | L
+- Lotus 1-2-3 | 1983-? | software | L
+- Microsoft Edge Legacy | ?-? | web browser developed by Microsoft (2015–2020) | L
+- BuzzFeed News | 2011-? | news website | G
+- Microsoft Edge | 2020-? | Chromium-based Microsoft Edge since 2020 | L
+- Gawker | 2003-? | blog on celebrities and media, created 2002 | G
+- New Edge | ?-? | Chromium-based Microsoft Edge since 2020 | L
+- Reversi | ?-? | strategy board game | G
+- Abandonware | ?-? | product, typically software, ignored by its owner and manufacturer | L
+- Al Jazeera Media Network | 1996-? | Qatari international news public broadcaster | G
+- Microsoft Visio | ?-? | diagramming and vector graphics software application | B
+- Bebo | 2005-? | American social networking service | P
+- Outlook Express | ?-? | Microsoft e-mail client software | L
+- Google Now | 2012-? | intelligent personal assistant | A
+- Technorati | 2002-? | search engine and a publisher advertising platform | P
+- Parler | 2018-? | American alt-tech social networking service | P
+- Delicious (website) | 2003-? | social bookmarking web service | P
+- Al Jazeera Urdu | ?-? | Qatari international news public broadcaster | G
+- Al Jazeera Türk | 2014-? | Qatari international news public broadcaster | G
+- Al Jazeera Documentary Channel | 2007-? | Qatari international news public broadcaster | G
+- WorldWideWeb | ?-? | first web browser; renamed Nexus | L
+- Microsoft Works | 1988-? | productivity software suite | L
+- Examiner.com | 2006-? | former distributed creation news website | G
+- TrueCrypt | 2004-? | open source disk encryption software | L
+- ComicsAlliance | ?-? | website | G
+- Prodigy (online service) | 1984-? | online service that operated from 1984 to 2001 | N
+- Visual FoxPro | 1984-? | programming language | B
+- Google Duo | 2016-? | defunct video chat app by Google | L
+- Adobe Fireworks | ?-? | bitmap and vector graphics editor | L
+- KOffice | 2000-? | former office suite for the KDE Desktop Environment | L
+- Camino (web browser) | 2002-? | open source Web browser | L
+- Google Desktop | 2004-? | computer program | L
+- Microsoft Plus! | ?-? | software with additional tools and themes for historical Microsoft | K?
+- Songbird (software) | 2006-? | music player | L
+- Cokemachineglow | ?-? | Canadian music webzine | G
+- TeamXbox | 2000-? | gaming media website | G
+- Norton Commander | 1986-? | orthodox file manager | L
+- Autodesk Softimage | 1986-? | 3D computer graphics and animation programme | B
+- Windows Photo Gallery | ?-? | discontinued image organizer, photo editor and photo sharing program | L
+- Windows Media | ?-? | multimedia framework for Microsoft Windows | L
+- Google Labs | ?-? | Google experimental services | L
+- Skype for Business | ?-? | instant messaging client | L
+- Google Toolbar | ?-? | web browser toolbar for Internet Explorer by Google | L
+- Nvu | ?-? | HTML editor and web authoring module of the Mozilla | L
+- Yahoo Messenger | 1998-? | instant messenging protocol | L
+- ActiveSync | ?-? | mobile data synchronization software developed by Microsoft | B
+- Virtual DOS machine | ?-? | technology that allows running 16-bit/32-bit DOS and 16-bit Windows | N
+- Mozilla Sunbird | 2005-? | free software calendar application | T
+- IBM Lotus Symphony | 2007-? | office suite for Windows, Macintosh and Linux | L
+- Parrot virtual machine | ?-? | Virtual machine designed to run various dynamic programming languages | B
+- Wall of Sound (website) | ?-? | American music website | G
+- Empathy (software) | 2007-? | open source instant messaging and VoIP client | L
+- Meebo | 2005-? | instant messaging client | P
+- Google Checkout | 2006-? | 2006–2013 online payment processing service by Google | L
+- Microsoft Solitaire | 1989-? | card game that is included in Microsoft Windows | G
+- Netscape (web browser) | 1994-? | family of web browsers | L
+- Ekiga | ?-? | instant messaging client | P
+- MonoDevelop | ?-? | integrated development environment | B
+- The Dissolve | 2013-? | Defunct film website | G
+- The Awl | 2009-? | defunct website focused on news and culture | G
+- Windows Messenger | ?-? | instant messaging client | P
+- Netscape Communicator | ?-? | discontinued Internet suite | L
+- Macsyma | 1968-? | computer algebra system | N
+- TV by the Numbers | 2007-? | website | G
+- Google Goggles | 2010-? | downloadable image recognition application created by Google | L
+- Program Manager | ?-? | the shell of Windows 3.x and Windows NT 3.x | B
+- Galeon | 2001-? | GNOME 2 web browser | L
+- AMSN | ?-? | instant messaging client | L
+- Windows Desktop Gadgets | ?-? | discontinued widget engine for Microsoft Gadgets | L
+- Find My | ?-? | web service provided by Apple Inc. | L
+- OmniWeb | ?-? | web browser | L
+- Xfire | ?-? | Entertainment outlet covering gaming news as well as movies | P
+- Microsoft Expression Web | ?-? | Discontinued HTML editor by Microsoft | L
+- Internet Explorer for Mac | 1996-? | web browser for Apple computers developed by Microsoft from | L
+- Video for Windows | ?-? | video-playing suite introduced in Windows 3.1 | B
+- Amaya (web editor) | ?-? | web browser and web editor | L
+- KompoZer | ?-? | HTML editor and web authoring module of the Mozilla | L
+- Active Desktop | ?-? | feature of Microsoft Internet Explorer 4.0's optional Windows Desktop | L
+- Dubsmash | ?-? | video sharing social media service | L
+- DR-WebSpyder | ?-? | graphical web browser for DOS and Linux | B
+- IsoHunt | 2003-? | torrent index site closed 2013 | L
+- Microsoft Money | ?-? | personal finance management software program | T
+- Arachne (web browser) | 1996-? | web browser | L
+- Rotten.com | 1997-? | shock website active from 1996 to 2012 | G
+- Google Pay Send | 2011-? | mobile payment system developed by Google | B
+- DriveSpace | ?-? | disk compression utility | L
+- Fraps | 1999-? | screen recording and benchmark utility for Windows | L
+- Style.com | 2000-? | luxury e-commerce website | B
+- Next-Generation Secure Computing Base | ?-? | software architecture | L
+- HuffPost Live | 2012-? | broadcast network | L
+- Google Pack | ?-? | Google software | L
+- WinHelp | 1990-? | proprietary format for online help files that can be | B
+- Gizmo5 | 2005-? | peer-to-peer internet telephony and instant messaging software application | L
+- HijackThis | ?-? | free and open-source tool to detect malware and adware | L
+- Google Page Creator | ?-? | website creation and hosting service by Google | L
+- Backpage | 2004-? | former largest, online marketplace for buying and selling sex | P
+- Windows DVD Maker | ?-? | Movie maker for Windows Vista to Windows 8 | L
+- MacWrite | 1984-? | word processor application released along with the first Apple | L
+- IVillage | 1995-? | US business | P
+- TVShowsOnDVD.com | 2001-? | website | G
+- Display PostScript | ?-? | on-screen display system | P
+- Cedega (software) | ?-? | compatibility layer for running Windows software on Linux | B
+- BBM (software) | ?-? | Instant messaging softwareis:open | L
+- Microsoft Write | ?-? | Basic word processor formerly included with Microsoft Windows | L
+- Windows Photo Viewer | ?-? | image viewer included with the Windows NT family of | L
+- PartitionMagic | ?-? | utility software for hard disk drive partitioning | L
+- ROX Desktop | ?-? | desktop environment for X Window System | N
+- In the Loop with iVillage | ?-? | US television program | G
+- NoiseTrade | 2008-? | Online distribution platform | P
+- SQL Server Compact | ?-? | compact relational database by Microsoft | B
+- Microsoft Office Picture Manager | ?-? | image editing and image management program by Microsoft | L
+- Windows File Manager | ?-? | file manager bundled with Microsoft Windows in the 1990s | L
+- Find My iPhone | ?-? | device remote location app and service | L
+- Arora (web browser) | ?-? | web browser | L
+- Microsoft Reader | ?-? | application for reading e-books | L
+- Rockmelt | ?-? | chromium-based web browser | L
+- ViolaWWW | 1992-? | first to be popular web browser | L
+- Microsoft MapPoint | ?-? | mapping software | L
+- CERN httpd | ?-? | early web server | B
+- Quiet Internet Pager | 2005-? | third-party closed-source freeware multiprotocol IM client | B
+- Google Web Accelerator | ?-? | web accelerator produced by Google | L
+- Microsoft Home | ?-? | defunct line of software applications and personal hardware products | L
+- Adobe Flash Builder | ?-? | Integrated development environment | B
+- Windows Journal | ?-? | Windows notetaking application | L
+- Shiira | 2004-? | web browser | L
+- Freecode | ?-? | Website | B
+- DVD Shrink | ?-? | Optical disc authoring software | L
+- Microsoft Photo Editor | ?-? | raster graphics editor | L
+- Windows Anytime Upgrade | ?-? | discontinued service by Microsoft | N
+- PHP-GTK | ?-? | set of language bindings for PHP which allow GTK+ | B
+- Derive (computer algebra system) | ?-? | computer algebra system | L
+- Google Code Search | 2006-? | website | L
+- Adobe Director | ?-? | deprecated multimedia application authoring platform | B
+- Adobe Encore | ?-? | DVD authoring software tool | L
+- Adobe PageMaker | ?-? | one of the first desktop publishing programs | L
+- Line Mode Browser | 1990-? | Multi-platform command-line web browser | L
+- Amie Street | 2006-? | online music store from 2006-2010 | L
+- My Opera | 2001-? | register gives no description | P
+- Mozilla Composer | ?-? | HTML editor and web authoring module of the Mozilla | L
+- Adobe Muse | ?-? | Offline website builder developed by Adobe Systems | L
+- Adobe Contribute | ?-? | web publishing and website management tool by Adobe | G
+- Windows CardSpace | ?-? | discontinued identity selector app by Microsoft | L
+- The Outline (website) | 2016-? | news and culture website | G
+- MyDaughter | 2009-? | British parenting website | G
+- Hike Messenger | 2012-? | instant messaging app | P
+- LBRY | 2015-? | blockchain-based file-sharing and payment network | P
+- MuPAD | 1997-? | computer algebra system (CAS), originally developed by the MuPAD | B
+- Windows Ultimate Extras | ?-? | Optional features offered by Microsoft to users of the | N
+- HotJava | ?-? | Java-based web browser | L
+- Uzbl | ?-? | Free and open source web browser aiming to comply | L
+- AddThis | 2006-? | social bookmarking service | P
+- Mozilla Prism | ?-? | former free software entity | L
+- Time Cube | 1997-? | American conspiracy website | U
+- Photosynth | 2008-? | 3D modeling software | K?
+- 3D Movie Maker | 1995-? | movie making program by Microsoft | K?
+- Windows on Windows | ?-? | subsystem for 32-bit Windows for running 16-bit Windows programs | B
+- Windows Address Book | 1996-? | address book application used in Windows XP and before | L
+- Cello (web browser) | ?-? | web browser | L
+- QtParted | ?-? | open source software for Linux OS | L
+- Arena (web browser) | ?-? | web browser and web authoring tool for Unix | B
+- Netscape Navigator 9 | 2007-? | last version of the classic web browser, essentially rebranded | L
+- FunOrb | ?-? | online game website | G
+- Questia Online Library | 1998-? | Online research library. | L
+- GirlsDoPorn | ?-? | former American pornographic website | B
+- DVD Decrypter | ?-? | freeware | L
+- Stickam | 2005-? | live-streaming video website | P
+- Kazehakase | ?-? | web browser | L
+- MacDraw | 1984-? | raster-based drawing application released along with System 6 in | L
+- Tamarin (software) | ?-? | free software virtual machine | L
+- Stitcher | 2008-? | American media company | G
+- Find My Friends | ?-? | conflation of an application and service provided by Apple | L
+- Microsoft WebMatrix | ?-? | HTML editor, website builder, IDE and source control system | B
+- Briefcase (Microsoft Windows) | ?-? | special folder in Microsoft Windows | L
+- Microsoft Gadgets | ?-? | lightweight single-purpose applications | L
+- NTBackup | ?-? | command | L
+- Nightingale (software) | ?-? | open source audio player | L
+- Wiser.org | ?-? | register gives no description | ?
+- Norton Utilities | ?-? | Computer utility software | L
+- Firestarter (firewall) | ?-? | personal firewall tool | L
+- Google Friend Connect | ?-? | social networking site | P
+- ZygoteBody | 2010-? | 3D web application of the human body | L
+- WinG | 1994-? | application programming interface | B
+- Windows Easy Transfer | ?-? | specialized file transfer program developed by Microsoft | B
+- Aereo | 2012-? | technology company | L
+- MOG (online music) | ?-? | online music website | L
+- Xanga | 1999-? | blogging website | P
+- Instantbird | ?-? | cross-platform instant messaging client | L
+- FireChat | 2014-? | app enabling peer-to-peer communication between smartphones without an internet | P
+- Microsoft Mail | ?-? | several Microsoft email products | L
+- Voyager (web browser) | ?-? | web browser for Amiga | L
+- 1Up Network | ?-? | collection of podcasts hosted by 1UP.com | N
+- Quickoffice | ?-? | discontinued freeware proprietary productivity suite for mobile devices | L
+- Microsoft PhotoDraw | ?-? | Vector/raster graphics editing software | L
+- Windows SideShow | ?-? | technology developed by Microsoft | U
+- Windows Deployment Services | ?-? | server technology by Microsoft | B
+- Netscape Browser | 2005-? | internet browser | L
+- AOL Explorer | ?-? | discontinued web browser | L
+- Epinions | ?-? | Defunct general consumer review website | G
+- Revolution Muslim | ?-? | Islamic organization in New York City (2007–2010) | P
+- MultiFinder | 1987-? | multitasking extension for Classic Mac OS | L
+- WASTE | ?-? | instant messaging client | P
+- Ipchains | 1998-? | User-space portion of the Linux kernel packet filter code | B
+- GetRight | ?-? | download manager and BitTorrent client | L
+- NK.pl | ?-? | Polish social networking service | P
+- Kuro5hin | 1999-? | technology-related discussion website | P
+- MSAV | 1993-? | Antivirus program | L
+- Microsoft Word Viewer | ?-? | freeware program | L
+- Yo (app) | ?-? | Smartphone app | U
+- GreenBrowser | ?-? | Discontinued freeware web browser | L
+- Meerkat (app) | ?-? | live streaming mobile application | P
+- Ibibo | 2007-? | online travel organization, subsidiary of MakeMyTrip Limited | G
+- Google Optimize | ?-? | freemium tool offered by Google for website A/B testing | G
+- Web Platform Installer | ?-? | Discontinued installer software | B
+- Microsoft Comic Chat | 1996-? | graphic IRC client by Microsoft | K?
+- Microsoft Streets & Trips | ?-? | software | L
+- Conkeror | ?-? | web browser | L
+- Songza | 2007-? | free music streaming and recommendation service | L
+- Consumerist | 2005-? | Defunct consumer news blog | G
+- Seesmic | 2007-? | blog software | P
+- After Dark (software) | ?-? | computer screensaver software | K?
+- Cyberdog | 1996-? | discontinued Internet suite for Classic Mac OS | L
+- ConnectU | 2004-? | social networking website | P
+- Cloob | 2004-? | Persian-language social network | P
+- Meetro | ?-? | location-based multi-network social messenger | P
+- Microsoft Java Virtual Machine | ?-? | Discontinued Java virtual machine | N
+- Adobe Type Manager | ?-? | computer program for managing fonts | L
+- Netscape Messenger 9 | ?-? | last version of the classic web browser, essentially rebranded | L
+- Beonex Communicator | ?-? | Internet application suite | L
+- Classilla | ?-? | discontinued Internet suite for Power PC | L
+- Half.com | ?-? | eBay subsidiary closed in 2017 | P
+- Lik Sang | 1998-? | electronics distributor | N
+- Microsoft Expression Design | ?-? | vector and raster graphics editor | L
+- Internet Explorer for UNIX | ?-? | discontinued web browser by Microsoft for UNIX systems | L
+- Windows Desktop Update | ?-? | Optional feature included with Internet Explorer 4 | N
+- HyperACCESS | 1985-? | family of terminal emulation software by Hilgraeve | B
+- XB Browser | ?-? | web browser designed to run on both the Tor | L
+- AWeb | 1996-? | web browser for Amiga | L
+- Stage6 | 2006-? | video sharing website | P
+- Multiply (website) | 2004-? | social networking website | P
+- Mxit | 2007-? | defunct South African instant messaging platform | P
+- ChicagoNow | 2009-? | blogging website | P
+- Global Network Navigator | ?-? | website | G
+- Diskeeper | ?-? | hard-drive defragmentation program | L
+- Mobile 3D Graphics API | ?-? | Java API specification for 3D graphics, extending Java ME | B
+- XMule | ?-? | register gives no description | ?
+- Tout (company) | 2010-? | social networking service and microblogging service | P
+- Urchin (software) | ?-? | software | L
+- Microsoft BackOffice Server | ?-? | computer software package | L
+- MacWWW | ?-? | early minimalist web browser | L
+- Viewster | ?-? | Former video on demand service | G
+- Livemocha | 2007-? | defunct social networking service for language learning (2007-2016) | P
+- Google PowerMeter | ?-? | former software project by Google.org | L
+- Google Browser Sync | ?-? | Mozilla Firefox free extension released by Google | K?
+- FlashPaper | ?-? | Adobe Flash-based inline document viewer | N
+- Adobe OnLocation | ?-? | computer software for recording directly to a disk | L
+- Adobe LiveCycle | ?-? | server software product used to build applications that automate | B
+- Torch (web browser) | ?-? | web browser based on the Chromium web browser | L
+- Diapers.com | 2005-? | Online retailer | G
+- Worldchanging | 2003-? | nonprofit publisher | G
+- Keek | 2011-? | social networking website | P
+- Microsoft Personal Web Server | ?-? | web server software | B
+- Windows Marketplace | ?-? | Microsoft software delivery platform | L
+- TorChat | 2007-? | Anonymous instant messaging application | L
+- Netscape 6 | 2000-? | version 6 of the Netscape web browser | L
+- Shelfari | 2006-? | defunct social cataloging website for books | P
+- Lockerz | 2009-? | social commerce website | P
+- Microsoft AutoRoute | ?-? | software | L
+- The Hairpin | 2010-? | women's website in The Awl network | G
+- Icebox Animation | 2000-? | web television animation company | G
+- M (virtual assistant) | ?-? | discontinued virtual assistant by Facebook | A
+- PhantomJS | ?-? | headless browser | L
+- Microsoft Expression Encoder | ?-? | encoder | L
+- Adobe FreeHand | ?-? | Two-dimensional vector graphics editing application | L
+- Adobe Device Central | ?-? | software program by Adobe Systems released as part of | G
+- IBM WebExplorer | 1994-? | discontinued web browser for IBM OS/2 | L
+- DeepDotWeb | 2013-? | Darknet news website | G
+- Valleywag | 2006-? | gawker Media blog | G
+- Redwatch | ?-? | British website | G
+- Foinse | 1996-? | Irish language newspaper | G
+- PagePlus | ?-? | desktop publishing software | L
+- Phase One Media Pro | ?-? | digital asset management cataloging program | L
+- Vimperator | 2007-? | Firefox extension | N
+- MixBit | 2013-? | video sharing service | P
+- Google News & Weather | ?-? | discontinued news aggregator by Google | L
+- Google Fusion Tables | ?-? | data management web service | N
+- Windows File Protection | ?-? | Windows component that protects the critical system files from | B
+- Microsoft NetMeeting | ?-? | Discontinued videoconferencing software from | L
+- Origyn Web Browser | ?-? | discontinued web browser | L
+- Hello (social network) | 2016-? | online social network | P
+- Google Cloud Connect | ?-? | cloud computing plug-in for Microsoft Office | N
+- Scene7 | 1990-? | American software subsidiary | L
+- Imaging for Windows | ?-? | software product for scanning paper documents | L
+- Icebox.com | ?-? | web television animation company | G
+- Automatix (software) | ?-? | software tool | L
+- Gobe Software | ?-? | American software company (1997–2002) | G
+- Heello | ?-? | online social networking service | P
+- Wretch (website) | ?-? | former Taiwanese community website | P
+- Tvtag | 2010-? | social networking website and mobile app | P
+- Mobli | 2010-? | former social mobile photo and video-sharing website | P
+- Adobe Edge | ?-? | graphical development application | B
+- Cardfile | ?-? | personal information manager | T
+- Ghostzilla | ?-? | web browser | L
+- SalamWeb | ?-? | Muslim compliant web browser developed by Salam Web Technologies | B
+- Pornokitsch | ?-? | British \geek culture\ blog | G
+- IBM OfficeVision | ?-? | IBM mainframe application suite for email, calendar and word | B
+- Classic Shell | ?-? | software that restores several Windows user interface (Shell) features | L
+- Emojli | ?-? | Defunct mobile appliction | P
+- Bixee.com | ?-? | online travel organization, subsidiary of MakeMyTrip Limited | G
+- Google Sync | ?-? | File synchronization service from Google | L
+- Adobe Flash Catalyst | ?-? | register gives no description | B
+- Timberwolf (web browser) | 2010-? | port of the Firefox web browser to the AmigaOS | L
+- Comodo IceDragon | ?-? | web browser | L
+- Animal Crossing Plaza | 2013-? | a free to play application | L
+- Timeworks Publisher | 1987-? | Desktop publishing application | L
+- Zeus Web Server | ?-? | proprietary web server for UNIX-like operating systems | L
+- Win4Lin | ?-? | Discontinued Linux software | B
+- SuperPaint | ?-? | 1973 graphics program and framebuffer computer system | B
+- Dipdive | 2007-? | social network | P
+- Tez (software) | 2017-? | Google pay Tez contact now | N
+- Windows Maps | ?-? | web mapping client software | L
+- Microsoft Picture It! | 1996-? | software | L
+- Gollum browser | 2005-? | web Browser | L
+- MidasWWW | 1992-? | one of the first web browsers | L
+- EA App | 2022-? | software by Electronic Arts | L
+- Heat Street | 2016-? | former news, opinion, and commentary website | G
+- Microsoft Schedule+ | ?-? | several Microsoft email products | T
+- Direct cable connection | ?-? | feature of Microsoft Windows | N
+- TkWWW | 1992-? | web browser and editor | L
+- Duowei News | 1999-? | Chinese language news website based in New York City | G
+- Sonique (media player) | ?-? | freeware media player for Microsoft Windows | L
+- FFFFOUND! | 2007-? | social bookmarking web site | P
+- AVOS Systems | 2011-? | video sharing service | P
+- Raptr | ?-? | social-networking website and instant messenger | P
+- MyMFB | 2010-? | social networking website | P
+- Google Offers | 2011-? | former Google online service | N
+- Google Image Labeler | ?-? | feature in Google Images | N
+- Microsoft Office Accounting | ?-? | Defunct accounting software application from Microsoft | B
+- Microsoft Digital Image | ?-? | Raster graphics editor | L
+- Adobe Ultra | ?-? | vector-keying application | L
+- ActiveMovie | ?-? | obsolete Microsoft media player software | L
+- Gazelle (web browser) | ?-? | web browser | L
+- Mevio | 2004-? | American internet entertainment network | N
+- Mochi Media | 2005-? | games network | G
+- IBM ViaVoice | ?-? | speech recognition software | A
+- CherryOS | 2004-? | PowerPC G4 emulator | N
+- Tlen.pl | 2001-? | register gives no description | ?
+- AsianAve | 1997-? | social networking service | P
+- Bitstrips | 2007-? | defunct Canadian media and technology company | G
+- CD Player (Windows) | 1995-? | computer program | L
+- 3D Maze | ?-? | Windows screensaver | L
+- AMosaic | 1993-? | web browser port for Amiga computers | L
+- Exaro | 2011-? | British investigative journalism website established in 2011 | G
+- Windows Live Home | ?-? | Computer software | L
+- MuMATH | ?-? | computer Algebra Program | N
+- XDarwin | ?-? | register gives no description | ?
+- Facebook Paper | ?-? | defunct news portal, released 2014 | L
+- PGPfone | 1995-? | a secure voice telephony system | L
+- Sevenload | 2006-? | video service | G
+- Odigo Messenger | 1998-? | defunct social networking service | P
+- Microsoft Kaizala | ?-? | corporate mobile messaging (chat) app | P
+- Google Mashup Editor | ?-? | Online mashup creation service | N
+- Google Squared | ?-? | information retrieval program | A
+- Fine Artist | ?-? | raster graphics editor | L
+- CAPICOM | ?-? | activeX control created by Microsoft | N
+- Xombrero | ?-? | Xombrero is a discontinued web browser with a goal | L
+- Aniboom | 2006-? | Animation studio | G
+- Netcomics | 2005-? | American publishing company | G
+- Langmaker | ?-? | website | G
+- Tribe.net | 2003-? | social networking website | P
+- Active Channel | ?-? | Internet Explorer website viewing technology | G
+- Windows Messaging | ?-? | windows email client | L
+- Kylo (web browser) | ?-? | red hat raython | L
+- NetCaptor | ?-? | Internet Explorer program, 1997 to 2005 | L
+- TV Cream | ?-? | British television nostalgia website | G
+- Locast | 2018-? | defunct over-the-top streaming television service | G
+- Sidewalk.com | 1997-? | register gives no description | L
+- Polyvore | 2007-? | community-powered social commerce website | P
+- Connotea | ?-? | online reference management service | N
+- Adobe Streamline | 1989-? | software | L
+- NeoPlanet | ?-? | graphical web browser | L
+- QtWeb | ?-? | web browser | L
+- IBM Home Page Reader | ?-? | IBM web browser designed for the blind | N
+- Hotfile | ?-? | File hosting website | L
+- The Spot | ?-? | Early online episodic story (1995–1997) | G
+- TVGoHome | ?-? | website | G
+- Beme (app) | 2015-? | video messaging social network service created by Matt Hackett | P
+- Bump (application) | ?-? | discontinued file sharing app | L
+- SuperPaint (Macintosh) | 1986-? | 1986 graphics software for Apple Macintosh | L
+- Ultamatix | ?-? | install | N
+- XploRe | ?-? | Programming language | B
+- Perfect Writer | 1982-? | word processor computer program | L
+- Google Web Light | ?-? | service offered by Google | U
+- Creative Writer | 1993-? | Microsoft software | K?
+- Business Catalyst | ?-? | register gives no description | ?
+- The Jawa Report | 2004-? | blog and forum about terrorism committed by Islamists | P
+- Firefly (website) | 1995-? | social networking service | P
+- Duo Wei Times | ?-? | Chinese language news website based in New York City | G
+- Virtualtourist | 1999-? | free, travel-oriented community website | P
+- FIPS (computer program) | ?-? | DOS program for non-destructive splitting of File Allocation Table | N
+- Sonico.com | 2007-? | social networking service | P
+- Mugshot (website) | ?-? | former social networking website | P
+- Spotify Live | 2020-? | Audio based social networking service | P
+- Gogoyoko | 2007-? | register gives no description | ?
+- Surespot | 2012-? | instant messaging software | P
+- Google Moderator | ?-? | user feedback platform | P
+- Google Maps Navigation | ?-? | mobile app developed by Google that was later integrated | L
+- Microsoft Exchange Client | ?-? | the former companion client software for Exchange Server that | B
+- MS-DOS 7 | ?-? | version of MS-DOS operating system | B
+- Fluid (web browser) | ?-? | webKit2-based site-specific browser (SSB) for Mac OS X | L
+- Agora (web browser) | ?-? | email-based web browser designed for non-graphic terminals | L
+- AT&T Pogo | ?-? | web browser | L
+- MOSH (Nokia) | 2007-? | Nokia's content-sharing site | P
+- YouHaveDownloaded | ?-? | experimental web platform | P
+- MINCE | ?-? | early text editor for CP/M microcomputers | L
+- SMART Information Retrieval System | ?-? | information retrieval system | N
+- DiskDoubler | 1990-? | data compression utility software | L
+- MediaBrowser | ?-? | Web browser branding company | L
+- Larswm | ?-? | Tiling window manager software | L
+- Elfwood | 1996-? | online community and gallery dedicated to fantasy and science | P
+- MiGente.com | 2000-? | former social networking website | P
+- Migme | ?-? | defunct digital media company | G
+- Jiepang | 2010-? | Chinese social networking service | P
+- Gather.com | ?-? | defunct American social network website | P
+- MSN China | ?-? | Chinese Internet portal | G
+- Meez | 2006-? | social media network | P
+- Matchmaker.com | ?-? | internet dating service | P
+- Google Building Maker | ?-? | google Earth web application | L
+- TenFourFox | 2010-? | register gives no description | L
+- Is Anybody Down? | 2012-? | controversial pornography website | B
+- WarCry Network | 1999-? | website | G
+- Offbeatr | 2012-? | pornography website | B
+- PC-Talk | ?-? | software | L
+- Mod ruby | ?-? | Apache module | N
+- Alphatk | ?-? | text editor software | L
+- Quechup | ?-? | social networking site | P
+- Wreckamovie | ?-? | register gives no description | P
+- FitFinder | ?-? | former social networking site | P
+- Bolt (website) | 1996-? | social networking website | P
+- ECRUSH | 1999-? | American social networking websites (1999–2011) | P
+- Wallop | ?-? | social networking service | P
+- Bianca.com | 1994-? | defunct online community forum, established February 1994 | P
+- Upptalk | ?-? | proprietary voice-over-IP service and software application | L
+- Microsoft GIF Animator | 1996-? | historical computer software | L
+- Microsoft Cinemania | ?-? | film database released annually by Microsoft between 1992 and | B
+- Microsoft V-Chat | ?-? | Freeware 3D chat program | P
+- Adobe Presenter | 2008-? | Microsoft PowerPoint plug-in for converting PowerPoint slides into interactive | L
+- Adobe Ovation | ?-? | Microsoft PowerPoint plug-in for converting PowerPoint slides into interactive | B
+- ClipBook Viewer | ?-? | Windows software for viewing the clipboard | L
+- AirMosaic | 1994-? | web browser | L
+- Oregano (web browser) | 2000-? | web browser | L
+- Firefox Lite | ?-? | lightweight web browser for Android, by Mozilla | L
+- American Center for Voting Rights | 2005-? | American non-profit organisation | G
+- Islamophobia Watch | ?-? | website | G
+- Wonkblog | ?-? | defunct public policy blog | G
+- OggConvert | ?-? | tool for converting audio and video files | L
+- Qmodem | ?-? | terminal emulator | B
+- Norton SystemWorks | ?-? | PC tune-up utility | L
+- Muine | ?-? | C# audio player for the GNOME | L
+- OpenCD | ?-? | register gives no description | ?
+- X.desktop | ?-? | Early user interface built on the X Window System | N
+- Smolt (Linux) | ?-? | computer program | N
+- Application Enhancer | ?-? | product by Unsanity | N
+- Faves.com | 2004-? | former social bookmarking tool | P
+- Ezboard | ?-? | register gives no description | P
+- Mixx | ?-? | social media web site | L
+- Rentboy.com | 1996-? | Website | G
+- WeeWorld | 2000-? | game and messaging content company | P
+- Podsafe Music Network | ?-? | Internet music archive | G
+- Myspace IM | ?-? | discontinued instant messaging client for Myspace | P
+- Google Expeditions | ?-? | software by Google | L
+- Google Surveys | ?-? | business product by Google | B
+- Microsoft Download Manager | ?-? | computer programme | N
+- BootVis | ?-? | Microsoft computer application | L
+- Microsoft Diagnostics | ?-? | computer diagnostic program shipped with various versions of DOS | B
+- Adobe Fuse CC | ?-? | 3D computer graphics software | B
+- ZAC Browser | ?-? | web browser for people with autism spectrum disorder | N
+- Oracle PowerBrowser | ?-? | discontinued web browser developed by Oracle in 1996 | L
+- UdiWWW | ?-? | browser | L
+- SearchMe | 2005-? | Defunct visual web search engine | L
+- Askville | 2006-? | user-driven research site (2006-2013) | P
+- Map24 | ?-? | former website with road maps | L
+- Propeller.com | ?-? | social news aggregator by AOL-Netscape | P
+- Docstoc | 2007-? | defunct electronic document repository and online store | G
+- MessageMe | ?-? | Instant messaging software | P
+- Goom Radio | 2009-? | Internet radio streaming company | G
+- OUTeverywhere | ?-? | organization | G
+- Jelly (app) | 2013-? | app | L
+- 1mdc | ?-? | digital gold currency | P
+- BBM Enterprise | ?-? | BlackBerry instant messaging client | L
+- Quick View | ?-? | software | L
+- Tafiti | ?-? | discontinued animated search engine launched by Microsoft Corp | L
+- SlipKnot (web browser) | ?-? | web browser | L
+- FatWallet | 1999-? | comparison shopping website | G
+- Urbanspoon | ?-? | informational service | K?
+- BayFiles | 2011-? | File hosting service | L
+- TBD.com | 2009-? | former news web | G
+- ZipcodeZoo | 2004-? | online zoological encyclopedia | P
+- Virgin Digital | ?-? | online music store | G
+- Lexbase | 2014-? | Swedish website and database | B
+- Informationsdienst gegen Rechtsextremismus | ?-? | register gives no description | ?
+- Fight Hunger | ?-? | organization | G
+- 12ft | ?-? | website for de-Javascripting webpages | L
+- Open Source Cinema | ?-? | Canadian production website | G
+- Hoax Slayer | 2003-? | website critically analyzing urban legends | L
+- Yudit | ?-? | text editor | L
+- Ircle | ?-? | IRC client | L
+- Sourcetrail | ?-? | software visualization tool | L
+- IBox | ?-? | one of the first available Internet connection software packages | L
+- MacProject | 1984-? | project management and scheduling business application | T
+- Playfire | ?-? | gaming social network | P
+- Color Labs | 2010-? | former social photo and video broadcasting smartphone application, also | P
+- Ping.fm | ?-? | microblog social network | P
+- Highlight (application) | ?-? | social networking app | P
+- List of defunct social networking services | ?-? | Wikimedia list article | P
+- Tea Party Community | 2012-? | social networking and political networking website | P
+- Baidu Space | ?-? | online social networking service | P
+- Soup.io | 2007-? | microblogging site | P
+- Sputnik (JavaScript conformance test) | ?-? | conformity test for JavaScript implementations | N
+- Microsoft Tips | ?-? | application bundled with the Microsoft Windows operating system | L
+- Adobe Scout | ?-? | Software | L
+- Adobe Font Folio | ?-? | Collection of OpenType fonts | L
+- Deepnet Explorer | ?-? | web browser for Microsoft Windows | L
+- Redcore | 2018-? | a web browser that is claimed to have a | L
+- SpaceTime (software) | ?-? | 3D web browser | L
+- GiveForward.com | ?-? | Former inline fundraising tool | P
+- Whedonesque.com | 2002-? | a collaborative weblog devoted to the works of Joss | P
+- Eurasmus | 2014-? | register gives no description | ?
+- Falha de S. Paulo | ?-? | former Brazilian satire website, published 2010 | G
+- SceneOne | 2000-? | defunct television channel and website in the United Kingdom | G
+- Endless.com | 2006-? | American e-commerce website | B
+- Epitonic | 1999-? | music website | L
+- Whitehouse.com | ?-? | former adult entertainment website | L
+- Bestgore.com | ?-? | website | G
+- Conduit (software) | ?-? | synchronization application for GNOME | L
+- Sparrow (email client) | 2011-? | email client | L
+- Postbox (email client) | ?-? | desktop email client | L
+- ShapeShifter | ?-? | Mac OS X application enhancer | L
+- MacTerminal | ?-? | Apple’s terminal emulator on classic Mac OS | L
+- Madster | ?-? | file-sharing service | P
+- Winplot | 1985-? | plotting utility software | L
+- Unsanity | ?-? | macOS shareware software developer | P
+- Dazzle Draw | ?-? | raster graphics editor for Apple II computers | L
+- HotDog | ?-? | software | L
+- Ablo | ?-? | social networking service | P
+- Streetlife (website) | 2011-? | British social networking website | P
+- Amina – Chechen Republic Online | 1997-? | Chechen web portal | G
+- Mulu (company) | ?-? | social sharing website | P
+- Modlife | 2007-? | American internet services company | G
+- WeeMee | ?-? | game and messaging content company | P
+- Avatars United | ?-? | web community | P
+- Nettby | ?-? | Social networking websites | P
+- Stride (software) | ?-? | communication tool | L
+- Google Image Swirl | ?-? | image search enhancing tool | L
+- Socratic (Google) | 2013-? | educational technology company | A
+- Abaco (web browser) | ?-? | web browser | L
+- KidZui | 2006-? | a browser and company | K?
+- Steel (web browser) | ?-? | web browser | L
+- Netscape Navigator 2 | 1995-? | version 2.0 of the Netscape Navigator web browser | L
+- DSLReports | 1999-? | telecommunications information service | N
+- Arctic Deeply | ?-? | register gives no description | ?
+- Memepool | 1998-? | weblog | P
+- News Deeply | 2012-? | American online journalism and technology company | G
+- We Are Hunted | 2009-? | Software company | G
+- 123 Importados | ?-? | Brazilian fraudulent online store | G
+- Media Whores Online | 2000-? | defunct left-wing blog | G
+- Cute Overload | ?-? | register gives no description | G
+- ChipMixer | ?-? | cryptocurrency laundering service | N
+- WordMARC | ?-? | word processing software | L
+- WebSphere sMash | ?-? | register gives no description | ?
+- SPRING | ?-? | GIS and remote-sensing image-processing system with an object-oriented data-model | B
+- Claris Home Page | ?-? | One of the earliest true what-you-see-is-what-you-get HTML editors. | L
+- Snak | ?-? | IRC client | L
+- Locker (software) | ?-? | open source software package | L
+- Red Ryder (software) | ?-? | Red Ryder is a communications and terminal emulation software | L
+- Minnesota Internet Users Essential Tool | ?-? | Internet application suite | L
+- PIRCH (IRC client) | ?-? | shareware IRC client | L
+- IBM Lotus SmartSuite | ?-? | productivity software | L
+- MemeStreams | 2001-? | social networking website | P
+- WebChat Broadcasting System | ?-? | virtual community | P
+- Naymz | 2006-? | social networking platform | P
+- Tbh | 2017-? | anonymous social media app | P
+- Rupture (social networking) | 2006-? | social networking site for computer gamers | P
+- Yahoo Kickstart | ?-? | professional network from Yahoo! | P
+- Woo Media | ?-? | former social network | P
+- Werkenntwen | 2006-? | former German social networking site | P
+- Kiwibox | 1999-? | social network | P
+- Names Database | ?-? | defunct social networking site | P
+- Pebble (social network) | ?-? | social media platform | P
+- Nearby | 2010-? | US social networking service | P
+- La Nevera Roja | 2011-? | online food delivery platform | N
+- Microsoft Live Labs Listas | ?-? | register gives no description | T
+- Threedegrees | ?-? | register gives no description | P
+- Microsoft Dangerous Creatures | 1994-? | discontinued educational game by Microsoft Home | G
+- Adobe Authorware | ?-? | IDE | B
+- AMSD Ariadna | ?-? | register gives no description | ?
+- Microsoft Live Labs Deepfish | ?-? | register gives no description | ?
+- DailyTech | 2005-? | technology news website (defunct) | G
+- SoapCity | ?-? | soap opera website | G
+- Timmy Big Hands | 2000-? | register gives no description | ?
+- PVP Live | 2015-? | esports news and statistics database website | B
+- Hungarian Spectrum | ?-? | Hungarian daily blog | G
+- Rara.com | 2011-? | former UK-based music streaming service | L
+- IndexMaster | 1998-? | register gives no description | ?
+- CiaoWeb | 1999-? | Defunct Italian web portal | G
+- Thought Leader | ?-? | South African news and opinion platform | G
+- Tencent Dajia | ?-? | former opinion blog by Tencent | G
+- Vinismo | 2007-? | a project to create a guide of all wine | N
+- The Toast (website) | 2013-? | American anthology, humor and feminist writing website | G
+- Fathom.com | ?-? | defunct online learning website developed by Columbia University | B
+- Cycleswap | ?-? | Dutch bike-sharing platform | N
+- Zuula | ?-? | web metasearch engine | L
+- Ripple (charitable organisation) | 2007-? | organization | G
+- 20/20 (spreadsheet software) | ?-? | spreadsheet program which was developed by Access Technology Inc. | L
+- Double Tools for DoubleSpace | ?-? | register gives no description | L
+- Norton AntiBot | ?-? | Cybersecurity software | L
+- Live.ly | ?-? | Chinese live-streaming service, now TikTok | P
+- IdeaPlane | ?-? | an enterprise social network for companies in regulated industries. | P
+- Blippy | 2009-? | company | P
+- Lifeknot | ?-? | social media network | P
+- Makeoutclub.com | 1999-? | social networking service (1999–2017) | P
+- Couple (app) | ?-? | mobile app | P
+- Audimated | 2010-? | register gives no description | ?
+- Eyegroove | ?-? | American video-focused social network | P
+- Quicksales | 2005-? | Defunct Australian auction website | P
+- Chaos.com | ?-? | Former Australian online retailer | G
+- Gold Age | ?-? | defunct digital currency exchange | N
+- BebaPay | 2013-? | Electronic ticketing platform | N
+- DirectX Media | ?-? | Microsoft Windows multimedia-related APIs | N
+- Microsoft Liquid Motion | ?-? | software to create Java animations | L
+- Argo (web browser) | ?-? | Internet browser | L
+- MacWeb | 1994-? | Mac OS web browser (1994-1996) | L
+- Putfile | 2004-? | free file hosting service, 2004 to 2009 | L
+- Groovera | 2003-? | radio station | G
+- Fringepedia | 2008-? | online wiki encyclopedia | P
+- Mideast Dig | ?-? | non-profit news website | G
+- Videogum | ?-? | Pop culture Blog | G
+- Deathswitch | ?-? | register gives no description | L
+- GreenCine Daily | 2003-? | register gives no description | ?
+- School of Everything | 2008-? | register gives no description | P
+- AskMoses.com | ?-? | Defunct Jewish knowledge website | G
+- Our First Time | ?-? | internet hoax | G
+- TakeLessons | ?-? | online marketplace for learning lessons | P
+- CliqueMusic | ?-? | Brazilian music web portal | G
+- Musicovery | ?-? | interactive webradio service | L
+- Transformation Story Archive | 1995-? | web site archiving amateur fiction | N
+- Save Toby | ?-? | register gives no description | G
+- PayDirect | 2000-? | Former money transfer service | N
+- Hell.com | 1995-? | website for web designers and artists | G
+- Lebanonwire | 1999-? | defunct Lebanese online newspaper | G
+- CyberRebate | 1998-? | defunct online retailer | G
+- Mp3skull | 2010-? | mp3 download base which crawls mp3 files from the | L
+- National Institute for Environmental eScience | 2002-? | website | G
+- Diplomacy Monitor | ?-? | register gives no description | ?
+- Sulli Deals | ?-? | 2021 Indian app harassing Muslim women | L
+- BarrysWorld | 1998-? | register gives no description | ?
+- Digital Archaeology (exhibition) | ?-? | Internet exhibition | G
+- GNU Oleo | 1992-? | spreadsheet program | L
+- Mks vir | ?-? | Polish antivirus software | L
+- MacPublisher | 1984-? | desktop publishing software | L
+- LightningPaint | ?-? | grayscale bitmap graphics editor for Apple Macintosh personal computers | L
+- FreePBX Distro | ?-? | software system | P
+- Blip.pl | 2007-? | company | P
+- Koofers | 2008-? | American IT company | P
+- Flirtomatic | 2005-? | UK business | P
+- SkillPages | 2011-? | social platform for finding skilled people | P
+- Experience Project | ?-? | Online social network | P
+- HD share | 2008-? | dot-com company | G
+- Eons.com | 2006-? | former social networking website | P
+- DontStayIn | ?-? | social networking website | P
+- NutshellMail | 2008-? | social network aggregation service | K?
+- Focus.com | 2005-? | business social networking platform | P
+- Capazoo | 2006-? | Former social network | P
+- Starbright World | ?-? | Online community for chronically ill children | N
+- Surfbook | ?-? | social networking service | P
+- Amunzi | 2012-? | African based Social networking Service | P
+- Fetion | ?-? | Instant messaging software | P
+- System Policy Editor | ?-? | Discontinued Windows administration tool | N
+- Microsoft Music Central | ?-? | CD-ROM music encyclopedia by Microsoft Home | G
+- Adobe BrowserLab | ?-? | register gives no description | ?
+- Charon (web browser) | ?-? | web browser | L
+- BuyWithMe | 2009-? | American online retailer | G
+- Geekologie | 2006-? | website | G
+- Weather Zombie | 2010-? | register gives no description | ?
+- Saveup | ?-? | register gives no description | T
+- BNN Breaking | ?-? | Hong-Kong based news channel | G
+- Milblogging.com | ?-? | web portal for military blogs (founded 2005) | G
+- Consensus (website) | ?-? | website | G
+- Universal Typeface Experiment | ?-? | website to crowdsource a typeface | G
+- Interfax-Religion | ?-? | Russian religious news service | G
+- Purple Skirt | 1999-? | online store | G
+- Argüman | 2014-? | Free python software for argument trees (semantic maps) | L
+- MEETin | 2003-? | web-based social community | P
+- Netdisaster | 2005-? | prank website | G
+- Sci-Mate | ?-? | register gives no description | ?
+- Mirsky's Worst of the Web | 1995-? | former website | G
+- ThisAV | 2009-? | pornographic website | B
+- WikiProfessional | ?-? | register gives no description | ?
+- FullPaint | ?-? | Apple art program | L
+- NLOGIT | ?-? | register gives no description | ?
+- MacHTTP | ?-? | register gives no description | ?
+- IBM Unica NetInsight | 1996-? | register gives no description | ?
+- NewsWatcher | ?-? | register gives no description | L
+- Yahoo Livetext | ?-? | video messaging app | P
+- Family Computer Emulator | ?-? | nintendo Entertainment System emulator | N
+- OMNIWRITER | ?-? | word processor | L
+- IdeaList | ?-? | register gives no description | T
+- CA-Cricket Presents | ?-? | presentation software program | L
+- Spire (social networking service) | 2010-? | dot-com company | P
+- StockPickr | ?-? | register gives no description | ?
+- SodaHead.com | 2007-? | polling technology provider | P
+- Grouper social club | 2011-? | American, online trip-planning service | P
+- PicoSpan | 1982-? | register gives no description | ?
+- 1000Memories | 2010-? | company | G
+- Essembly | ?-? | former social networking website | P
+- Students Circle Network | 2010-? | register gives no description | P
+- ScientificMatch.com | 2007-? | register gives no description | P
+- Anonplus | ?-? | social networking platform | P
+- Where I've Been | 2007-? | social networking application | P
+- Natter (social network) | ?-? | defunct microblogging social network | P
+- AirDine | 2016-? | register gives no description | P
+- NetMind | 1996-? | register gives no description | K?
+- Google Schemer | ?-? | discontinued Google service | P
+- Creative Writer 2 | ?-? | computer-based word processing program | K?
+- RichCopy | ?-? | file copy utility | L
+- AmiZilla | ?-? | register gives no description | ?
+- Swiftweasel | ?-? | fork of Mozilla Firefox for Linux | L
+- Son of the Bronx | 2011-? | register gives no description | ?
+- Brainbench | 1998-? | online education company | G
+- ParoleWatch | ?-? | register gives no description | ?
+- Gay and Lesbian Information Bureau | ?-? | register gives no description | ?
+- Urtak | 2008-? | former Public Opinion Website | P
+- Esuvee | ?-? | register gives no description | ?
+- Alt.culture | ?-? | online encyclopedia of youth culture | G
+- The Internet Pilot to Physics | ?-? | historical website | G
+- CapFriendly | 2015-? | Canadian hockey website | G
+- Dunkindonuts.org | 1997-? | Website | L
+- ChessCube | ?-? | online chess community | P
+- Society for Preventing Parents from Naming Their Children Jennifer | 1996-? | Satirical website | G
+- Spinlister | ?-? | website and Mobile App | P
+- QOOP | ?-? | defunct web services company in California, USA | G
+- AppleJack | ?-? | command-line interface for Mac OS X | L
+- Mint (web analytics software) | ?-? | web analytics software | L
+- TrueCrypt version history | ?-? | Wikimedia list article | N
+- Sones GraphDB | ?-? | former graph database by German company sones GmbH | B
+- Registrar (software) | ?-? | software | L
+- Lettrs | ?-? | register gives no description | ?
+- Lucifox | 2013-? | e-book reading and management software | L
+- Unica NetTracker | ?-? | register gives no description | ?
+- AskSam | ?-? | desktop database software | L
+- FaceGlat | ?-? | Haredi Jewish social networking service | P
+- Boredat | ?-? | internet message board | P
+- Cybermentors | ?-? | Peer mentoring service | P
+- Cake Financial | 2006-? | financial services social network | P
+- Foodily.com | ?-? | register gives no description | L
+- ImaHima | ?-? | register gives no description | P
+- TravBuddy.com | 2005-? | register gives no description | P
+- Planet Cancer | ?-? | Defunct online community for young adults with cancer | P
+- Amen (website) | 2011-? | social networking service | P
+- Taltopia | 2007-? | online artistic community | P
+- Netropolitan Club | ?-? | American social network | P
+- Itsmy | ?-? | Mobile gaming network with global user base | P
+- Ouibox | 2006-? | register gives no description | ?
+- ScuttlePad | 2010-? | business | P
+- Juvenation | ?-? | register gives no description | P
+- Makeoutclub | ?-? | register gives no description | P
+- AyosDito.ph | 2009-? | register gives no description | P
+- Ex.plode.us | 2007-? | Former internet search engine | L
+- List of defunct instant messaging platforms | ?-? | Wikimedia list article | P
+- San Francisco Municipal Wireless | ?-? | register gives no description | ?
+- Reply (Google) | ?-? | app by Area 120, Google's experimental workshop | L
+- Microsoft Art Gallery | 1993-? | educational and interactive guide for the London National Gallery | N
+- Microsoft adCenter Analytics | ?-? | register gives no description | ?
+- Microsoft Ancient Lands | 1994-? | multimedia software | L
+- Fresco (web browser) | ?-? | proprietary, embedded web browser produced by ANT Software Limited | L
+- EveryBlock | ?-? | network of news websites | K?
+- Showstash | ?-? | file sharing website | P
+- Global Electronic Music Marketplace | 1994-? | former online music market | G
+- TheFeature | 2000-? | register gives no description | ?
+- Planet Soho | 2010-? | register gives no description | ?
+- Ms Sparky | ?-? | United States-based blog | G
+- BT MyDonate | 2011-? | fundraising service provided by BT Group | N
+- Carpooling.com | 2001-? | register gives no description | P
+- Science.tv | ?-? | video-uploading website focused on science-based topics | G
+- Flirtboat | 2000-? | dating game website | P
+- Weblo | ?-? | register gives no description | ?
+- Tech Support Comedy | ?-? | web-based community for tech support workers | P
+- Firstpex | ?-? | register gives no description | P
+- GroupPrice | ?-? | register gives no description | P
+- New Century Network | 1995-? | news aggregator website | G
+- Keyhole (Internet forum) | ?-? | closed Chinese forum | P
+- SharedCopy | 2007-? | SharedCopy was a tool developed by Choon Keat, allowing | K?
+- StarWipe | 2015-? | organization | G
+- Christchurch Recovery Map | ?-? | register gives no description | ?
+- NotScripts | ?-? | register gives no description | L
+- WordUp (program) | ?-? | word processor program for Atari ST computers | L
+- Maatkit | ?-? | open source database tools | B
+- GIFBuilder | ?-? | free GIF image editing software | L
+- Chiron FS | ?-? | register gives no description | ?
+- Butler SQL | ?-? | register gives no description | ?
+- Gooey (software) | ?-? | Internet chat service | P
+- Starmatic | ?-? | Photo sharing and filtering app | L
+- Knetwit | 2007-? | social networking and study aid website | P
+- MyVetwork | 2008-? | online community serving the US military | P
+- MetroMates | ?-? | register gives no description | ?
+- Classical Lounge | ?-? | social network for classical music enthusiasts | P
+- Mivasocial | ?-? | social network platform | P
+- Yookos | 2011-? | Nigerian online social networking service | P
+- PLUN.ASIA | 2010-? | Vietnamese gay social networking service | P
+- Music Mogul | 2008-? | register gives no description | P
+- Lost Zombies | ?-? | social network | P
+- Talkbiznow | 2008-? | business networking site | P
+- Goodwizz | 2010-? | register gives no description | P
+- Cancer In Common | 2012-? | online social network | P
+- LinkExpats | ?-? | register gives no description | P
+- Krrb | 2010-? | Classified advertising website | P
+- The Fashion (website) | 2013-? | former website and discovery platform | G
+- CyberThrill | ?-? | Online gambling company | G
+- San Francisco Digital Inclusion Strategy | ?-? | register gives no description | ?
+- Google Gesture Search | ?-? | software | L
+- Zo (bot) | ?-? | artificial intelligence chatbot developed by Microsoft | A
+- Microsoft Multimedia Viewer | ?-? | multimedia authoring tool by Microsoft | B
+- Microsoft Sort | ?-? | Early software utility from Microsoft | L
+- BusJunction | 2009-? | American ticketing website | G
+- Holiday Watchdog | 2003-? | travel website | G
+- Office Pirates | ?-? | website focused on satirical humor | G
+- Constitutional Forum | ?-? | Defunct constitutional reform website | G
+- Face-pic | ?-? | defunct social networking site | P
+- SSNDOB | ?-? | criminal marketplace | P
+- VPNLab | ?-? | criminal VPN service | N
+- Queer Lala Times | ?-? | online publication in China, 2013–2016 | N
+- VisiPics | ?-? | Windows software for duplicate image search | L
+- Cricket Paint | ?-? | raster graphics editors | L
+- Looloo | ?-? | defunct review and place discovery app | P
+- Daily Jolt | ?-? | register gives no description | ?
+- Foodie.fm | ?-? | defunct Finnish online shopping service | P
+- Kactoos | ?-? | defunct social network service and group buying site | P
+- Currensee | 2008-? | American financial services company | G
+- Trusera | 2007-? | seattle-based health-focused social networking platform (2007–2009) | P
+- Fling (social network) | ?-? | social media service | P
+- Brightstorm | 2008-? | online learning platform for teenagers | L
+- Find Your FaceMate | 2011-? | American dating website | P
+- HitBliss | 2008-? | register gives no description | ?
+- HowTo.tv | ?-? | instructional video website | L
+- Book Drum | 2009-? | wiki of books | P
+- Moblyng | ?-? | register gives no description | ?
+- JuiceCaster | ?-? | website | G
+- Sputnik and Pogrom | ?-? | socio-political online publication | N
+- Coco.gg | ?-? | chat website | P
+- Alt.sex.bondage | ?-? | register gives no description | ?
+- Mercury Center | ?-? | register gives no description | ?
+- Election.com | ?-? | register gives no description | ?
+- Metababy | ?-? | register gives no description | ?
+- ShadowCrew | ?-? | register gives no description | ?
+- Intute | ?-? | register gives no description | ?
+- Word Magazine | 1995-? | influential online magazine, active from 1995-2000 | G
+- Serializer.net | ?-? | webcomic subscription service | G
+- Moviepilot | 2012-? | American online entertainment magazine, powered by fans (German community | G
+- Addicted to Noise | 1995-? | Former American online music magazine | G
+- Inkblazers | ?-? | international comic platform | G
+- Virtual Magic Kingdom | 2005-? | 2005 video game | G
+- Crispy Gamer | 2008-? | American video game website | G
+- Arcana Jayne | ?-? | Webcomic subscription service | G
+- AniWave | ?-? | former anime-focused piracy file streaming site | G
+- CDisplay | ?-? | Comic book archive | G
+- ComicSpace | ?-? | social network and webcomic hosting service | G
+- Maguss | ?-? | 2018 video game | G
+- DGamer | 2008-? | Discontinued online video game service | G
+- Worm Game | ?-? | 2023 video game | G
+- Microsoft Entertainment Pack | 1989-? | set of video games | G
+- Hover! | 1995-? | 1995 video game published by Microsoft | G
+- InkBall | 2004-? | 2004 video game | G
+- Full Tilt! Pinball | 1995-? | pinball video game | G
+- Suck.com | 1995-? | online magazine | G
+- Inside.com | ?-? | former website and trade magazine | G
+- Pictures for Sad Children | 2007-? | webcomic | G
+- Sugarscape.com | ?-? | British magazine | G
+- Bin Weevils | ?-? | online and offline video game | G
+
+## Added by hand from the 1,135 software companies and dot-com firms
+
+This category was read by eye from the register's descriptions; nearly all of it is trade software. Only firms with a product for ordinary people are listed. Years marked in this section are from the register where given and otherwise from general knowledge, so treat them as inference.
+
+- AllAdvantage | 1999-2001 | paid people for watching adverts while browsing | U
+- ChaCha (search engine) | 2006-2016 | human guides answered questions by text | A
+- MoodLogic | 1998-2008 | mixed your own music files by mood | K?
+- Musicmatch Jukebox | 1997-2007 | music player with automatic mixes | L
+- SearchFox | 2005-2006 | news reader that learned what you read | L
+- SurfWatch | 1995-? | filtered the web for children | L
+- LifeLock | 2005-2017 | identity theft watch | L
+- Computer.com | 1999-2000 | computer help for beginners | A
+- HotBot | 1996-? | search engine | L
+- Excite (web portal) | 1994-? | portal with personal start page | L
+- Go.com | 1998-? | portal | L
+- Spinner (website) | 1996-? | internet radio with many channels | L
+- Xmarks Sync | 2006-2018 | kept bookmarks the same everywhere | L
+- Up4Sale | 1997-? | auctions | P
+- Letgo | 2015-2020 | sell things nearby | P
+- Clixtr | 2009-? | photo sharing at events | P
+- Didiom | 2005-? | played your home music on your phone | L
+- Ivi, Inc. | 2007-2011 | live television online | L
+- Pixorial | 2007-2014 | turned home film into shareable video | L
+- Mint Bills | 2007-2016 | bill payments and reminders | T
+- Shopkick | 2009-? | points for walking into shops | U
+- GhostTunes | 2014-? | music shop | L
+- Clinkle | 2011-2015 | phone payments | U
+- Gryphon Software | 1992-? | turned one picture into another | L
+- Voyager Company | 1984-1997 | discs of books, art and music | G
+- The Blue Ribbon SoundWorks | ?-1995 | software that wrote accompaniment for you | A
+- Living Videotext | 1983-1987 | outliners for thinking on screen | L
+- Berkeley Softworks | 1985-2003 | GEOS desktop for small computers | B
+- DeLorme | 1976-2016 | road atlas software and satellite messenger | L
+- Yuku | 2005-? | hosted forums | P
+- Chomp (search engine) | 2009-2012 | search for apps | L
+- Retina-X Studios | ?-2018 | phone spying software | U
+- RetailMeNot | 2010-? | shopping codes | L
+- SoftKey | ?-1996 | discs for home use | G
+- DotComGuy | 2000-2001 | man who lived online for a year | G

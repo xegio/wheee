@@ -1,0 +1,541 @@
+# Ledger: discs and consoles
+
+One line per row: name | years | what it did | code. Codes: B trade only, P needs other people, L lives on, A assistant or phone does it, U unwanted, T list or tracker, N narrow, G game or content, K keep, K? unsure. Triage is the researcher's own judgement from the register's title and data (tag: inference), with no search per row. Rows are chosen as described in discs-consoles.md. Counts are at the foot. "2005-2011 (DS)" means the exact year was not matched automatically.
+
+## Microsoft Home (Wikipedia list, complete except the pure games)
+
+- Encarta | 1993-2009 | multimedia encyclopedia | L
+- Encarta Africana | 1999-2001 | encyclopedia of Black history | G
+- Bookshelf | 1987-2000 | dictionary, atlas, quotations on one disc | A
+- Cinemania | 1994-1997 | film guide with clips | L
+- Automap Streets Plus | 1995-2013 | street maps and routing | L
+- Automap Road Atlas | 1995-2013 | trip planning maps | L
+- AutoRoute Express | 1995-2013 | route planner | L
+- Music Central | 1996-1997 | album guide | L
+- Complete Baseball | 1994-1995 | baseball reference | L
+- Complete NBA Basketball | 1994-1996 | basketball reference | L
+- Complete Gardening | 1996 | plant finder and garden how-to | A
+- Reader's Digest Complete Do-It-Yourself Guide | 1996 | home repair how-to with estimates | A
+- Oceans | 1995 | exploration of the sea | G
+- 500 Nations | 1995 | Native American history | G
+- World of Flight | 1995 | history of aircraft | G
+- Ancient Lands | 1994 | ancient history exploration | G
+- Dinosaurs | 1993 | dinosaur exploration | G
+- Dangerous Creatures | 1994 | wildlife exploration | G
+- Dogs | 1995 | breeds and which dog suits you | A
+- Musical Instruments | 1992 | hear and compare every instrument | G
+- Isaac Asimov's The Ultimate Robot | 1993 | stories plus build a robot | G
+- Art Gallery | 1994 | National Gallery on a disc | L
+- Wine Guide | 1995 | wine reference and advice | L
+- Julia Child: Home Cooking with Master Chefs | 1995 | recipes with video demonstrations | L
+- The Ultimate Frank Lloyd Wright | 1994 | walk through buildings | G
+- Composer Collection | 1995 | guided listening box set | K
+- Multimedia Mozart: The Dissonant Quartet | 1992-1995 | commentary in step with the music | K
+- Multimedia Beethoven: The Ninth Symphony | 1992-1995 | commentary in step with the music | K
+- Multimedia Schubert: The Trout Quintet | 1992-1995 | commentary in step with the music | K
+- Multimedia Stravinsky: The Rite of Spring | 1992-1995 | commentary in step with the music | K
+- Multimedia Strauss: Three Tone Poems | 1992-1995 | commentary in step with the music | K
+- The Magic School Bus series | 1994-2000 | science exploration for children | G
+- Creative Writer | 1993-1996 | playful word processor for children | L
+- Fine Artist | 1993 | drawing program for children | L
+- Ghostwriter Mysteries | 1995 | story starters for Creative Writer | G
+- P.J.'s Reading Adventures | 1995 | three storybooks | G
+- 3D Movie Maker | 1995 | direct ready-made 3D actors in a film | K?
+- Nickelodeon 3D Movie Maker | 1996 | same, cartoon characters | K?
+- Explorapedia | 1995 | children's encyclopedia | G
+- Plus! for Kids | 1995 | desktop themes and paint | U
+- My Personal Tutor | 1997 | preschool lessons | L
+- ActiMates | 1997 | talking toys tied to PC and TV | N
+- Microsoft Bob | 1995 | rooms instead of desktop | U
+- Great Greetings for Bob | 1995 | greeting cards | U
+- Microsoft Money | 1991-2009 | personal finance | T
+- Publisher | 1991-2026 | home desktop publishing | L
+- Greetings Workshop | 1996-2002 | make greeting cards | L
+- Picture It! | 1996-2007 | guided photo editing | L
+- Home Publishing | 1999-2000 | cards and crafts | L
+- Works | 1987-2009 | small office suite | L
+- Scenes | 1994 | screen savers and wallpaper | G
+- SoundBits | 1992-1994 | sound schemes | G
+
+## Broderbund and The Learning Company productivity and creative titles (Wikipedia lists; the 60-odd games counted G in bulk, not listed)
+
+- The Print Shop | 1984-2020s | banners, cards, signs | L
+- Calendar Creator | 1995-2010s | print calendars | L
+- Banner Mania | 1989 | banners | L
+- Dazzle Draw | 1984 | paint program | L
+- Fantavision | 1985 | tweened animation for beginners | L
+- Animate | 1987 | animation | L
+- The Music Shop | 1985 | music notation | L
+- Science Toolkit | 1985 | home measurement with probes | K?
+- The Toy Shop | 1986 | print and build working paper machines | K?
+- The Amazing Writing Machine | 1995 | writing for children | L
+- Kid Pix | 1989-2018 | noisy drawing for children | L
+- Orly's Draw-A-Story | 1996 | your drawings appear in the story | K?
+- Write, Camera, Action! | 1996 | edit a film script | G
+- Living Books | 1992-2000 | animated storybooks | G
+- Family Tree Maker | 1989- | genealogy | L
+- 3D Home Architect | 1993-2010s | draw your house and walk through | L
+- Mavis Beacon Teaches Typing | 1987-2020 | typing tutor | L
+- Reader Rabbit series | 1984-2010s | early reading | L
+- ClueFinders series | 1998-2002 | school subjects as mystery | G
+- Learn to Speak series (Spanish, French, English) | 1990s-2000s | language course with speech check | L
+- Storybook Weaver | 1990-2004 | picture storybook maker | L
+- American Greetings CreataCard | 1996-2010s | cards | L
+- PrintMaster | 1985- | cards and signs | L
+- Zoombinis | 1996- | logic puzzles | G
+
+## Voyager Company (Wikipedia article)
+
+- CD Companion to Beethoven Symphony No. 9 | 1989 | commentary in step with a CD | K
+- CD Companion to The Rite of Spring | 1990 | commentary in step with a CD | K
+- Expanded Books series | 1992-1996 | books on screen with notes and links | L
+- A Hard Day's Night | 1993 | film, script and essay together | K?
+- The Complete Maus | 1994 | comic with sketches and interviews | G
+- Poetry in Motion | 1992 | poets performing beside the text | G
+- Who Built America? | 1993 | history with original documents | G
+- Puppet Motel | 1995 | art piece | G
+- Amanda Stories | 1991 | wordless stories | G
+- First Person: Marvin Minsky | 1994 | talk to an author's ideas | A
+- I Photograph to Remember | 1991 | narrated family photo story | K?
+- Baseball's Greatest Hits | 1994 | clips | G
+
+## PC Data home-education charts printed in a children's trade magazine (two of eighteen monthly charts opened: 20 rows, those not listed above)
+
+- JumpStart series | 1994-2023 | grade by grade lessons | L
+- Disney's Animated StoryBook series | 1994-1998 | storybooks | G
+- Disney's Ready to Read With Pooh | 1997 | early reading | L
+- Tonka Construction | 1996 | toy building site | G
+- Disney's Print Studio | 1996 | print crafts | L
+- Disney Activity Centers | 1994-1998 | mini games | G
+- Scientific American Library: The Planets | 1993 | planets | G
+- eMedia Guitar Method | 1994- | guitar lessons | L
+- Correct Grammar | 1988-1997 | grammar checker | L
+- The Ultimate Human Body | 1994-1998 | tour of the body | L
+- A.D.A.M. The Inside Story | 1993-2000 | peel away the body in layers | L
+- ClarisWorks for Kids | 1997 | office suite for children | L
+- Chronicle of the 20th Century | 1996 | newspaper-style history | G
+
+## CD-ROM collection at the Internet Archive (home titles from the 5,000 most downloaded discs; number = downloads)
+
+- Bryce 3D | 1990s-2000s (66589 downloads) | landscape generator for beginners | L
+- Windows Movie Maker | 1990s-2000s (112530 downloads) | simple film editing | L
+- SonicStage | 1990s-2000s (86031 downloads) | music transfer for MiniDisc | N
+- The Museum of Anything Goes | 1990s-2000s (52381 downloads) | surreal museum | G
+- Encyclopaedia Britannica discs | 1990s-2000s (53620 downloads) | encyclopedia | L
+- iPhoto Plus 4 | 1990s-2000s (44500 downloads) | photo editing | L
+- Ulead Photo Express | 1990s-2000s (43294 downloads) | photo projects | L
+- Paint Shop Pro | 1990s-2000s (41456 downloads) | photo editing | L
+- MTV Music Generator | 1990s-2000s (34400 downloads) | build songs from samples on a console | L
+- Music 2000 | 1990s-2000s (20844 downloads) | build songs from samples on a console | L
+- PBS Kids Play! | 1990s-2000s (27626 downloads) | preschool games | L
+- Sound Forge Audio Studio | 1990s-2000s (25679 downloads) | audio editing | L
+- Kala Vedic Astrology | 1990s-2000s (19097 downloads) | astrology charts | L
+- Petz 5 (Dogz and Catz) | 1990s-2000s (17728 downloads) | pets living on the desktop | K?
+- MGI PhotoSuite | 1990s-2000s (17696 downloads) | photo projects | L
+- Willy Werkel (Mulle Meck) series | 1990s-2000s (14752 downloads) | build cars from scrap parts | G
+- DK My Amazing Human Body | 1990s-2000s (14570 downloads) | body for children | G
+- Adobe PhotoDeluxe Home | 1990s-2000s (14296 downloads) | step-by-step photo fixes | L
+- Avery DesignPro | 1990s-2000s (15015 downloads) | labels | L
+- ArcSoft PhotoImpression | 1990s-2000s (15902 downloads) | photo projects | L
+- 3D World Atlas (DK) | 1990s-2000s (12930 downloads) | globe atlas | L
+- Grolier Multimedia Encyclopedia | 1990s-2000s (12409 downloads) | encyclopedia | L
+- Acid Music | 1990s-2000s (11643 downloads) | loop music | L
+- Print Artist | 1990s-2000s (10482 downloads) | cards | L
+- Type to Learn | 1990s-2000s (10458 downloads) | typing | L
+- Kai's Power Goo | 1990s-2000s (10123 downloads) | smear faces for fun | L
+- Ultimate Deck & Landscape | 1990s-2000s (10026 downloads) | garden and deck design | L
+- Magix Music Maker | 1990s-2000s (9699 downloads) | loop music | L
+- Xplora1 Peter Gabriel's Secret World | 1990s-2000s (8723 downloads) | musician's world | G
+- Peter Gabriel EVE | 1990s-2000s (7351 downloads) | music and art puzzle | G
+- Akira Gomi photo discs | 1990s-2000s (14756 downloads) | photographs | G
+- 3-D Body Adventure | 1990s-2000s (8851 downloads) | body tour | G
+- Handwriting Fonts | 1990s-2000s (8758 downloads) | fonts like handwriting | L
+- Chessmaster 9000 | 1990s-2000s (8955 downloads) | chess with teaching | L
+- DK Eyewitness series | 1990s-2000s (8589 downloads) | picture reference | G
+- Crayola Art Studio | 1990s-2000s (8269 downloads) | drawing | L
+- Guitar Pro 5 | 1990s-2000s (8152 downloads) | tablature player | L
+- Mario Teaches Typing | 1990s-2000s (8116 downloads) | typing | L
+- Trudy's Time and Place House | 1990s-2000s (8677 downloads) | clocks and maps for children | G
+- Millie's Math House | 1990s-2000s (6651 downloads) | early maths | G
+- Sammy's Science House | 1990s-2000s (6254 downloads) | early science | G
+- Bailey's Book House | 1990s-2000s (6378 downloads) | early reading | G
+- Logos Bible Software | 1990s-2000s (7721 downloads) | bible study | L
+- Art Attack! CD-ROM | 1990s-2000s (7678 downloads) | craft projects | L
+- The Way Things Work (Macaulay) | not in slice | how machines work | G
+- How Things Work in Busytown | 1990s-2000s (7517 downloads) | play at work | G
+- The Complete Dancing Baby | 1990s-2000s (7455 downloads) | screen saver | G
+- VideoStudio | 1990s-2000s (7278 downloads) | film editing | L
+- Zane Home Library | 1990s-2000s (6775 downloads) | reference bundle | G
+- Corel Print House | 1990s-2000s (6655 downloads) | cards | L
+- Ray Dream Studio | 1990s-2000s (6441 downloads) | 3D modelling | L
+- Quicken Deluxe | 1990s-2000s (6417 downloads) | personal finance | T
+- The Human Body (1994) | 1990s-2000s (6304 downloads) | anatomy | L
+- Guitar for Dummies Companion | 1990s-2000s (6237 downloads) | lessons | L
+- Roxio PhotoSuite 5 | 1990s-2000s (6179 downloads) | photos | L
+- Baby Einstein: Baby Newton | 1990s-2000s (6030 downloads) | baby games | U
+- Windows Draw 6 | 1990s-2000s (6047 downloads) | drawing | L
+- iLumina Gold | 1990s-2000s (5997 downloads) | bible with video | N
+- expressIt Label Maker | 1990s-2000s (5969 downloads) | disc labels | N
+- Family Encyclopedia | 1990s-2000s (5915 downloads) | encyclopedia | L
+- Streets & Trips 2011 | 1990s-2000s (5779 downloads) | routing and trip maps | L
+- Kai's SuperGoo | 1990s-2000s (5713 downloads) | face morphing | L
+- Quilt Design Wizard | 1990s-2000s (5629 downloads) | quilt planning | N
+- Virtual Computer Pets | 1990s-2000s (5613 downloads) | desktop pets | G
+- Music Central 97 | 1990s-2000s (5571 downloads) | album guide | L
+- Cosmi Cooking Academy 2 | 1990s-2000s (5558 downloads) | recipes with video | L
+- My First Amazing World Explorer | 1990s-2000s (5418 downloads) | geography for children | G
+- JumpStart Artist | 1990s-2000s (5393 downloads) | art for children | G
+- Crazy Crafts | 1990s-2000s (5375 downloads) | craft patterns | L
+- Memorex CD LabelMaker | 1990s-2000s (5234 downloads) | labels | N
+- The Ultimate Bible Reference Library | 1990s-2000s (5214 downloads) | bible | L
+- Create & Draw in Elmo's World | 1990s-2000s (5118 downloads) | drawing | L
+- Deluxe Paint V | 1990s-2000s (5051 downloads) | paint | L
+- Body Language | 1990s-2000s (4809 downloads) | anatomy or gesture, unclear | G
+- Forever Growing Garden | 1990s-2000s (4709 downloads) | plant and watch flowers | G
+- Home Design 3D | 1990s-2000s (4890 downloads) | house design | L
+- 3D Atlas '98 | 1990s-2000s (4648 downloads) | atlas | L
+- Someone's in the Kitchen! | 1990s-2000s (4551 downloads) | cooking for children | G
+- 3D Landscape 2 Deluxe | 1990s-2000s (4553 downloads) | design a garden and see it grow older | K?
+- The Bible Collection Deluxe | 1990s-2000s (4547 downloads) | bible | L
+- All The Right Type | 1990s-2000s (4532 downloads) | typing | L
+- Hallmark Card Studio | 1990s-2000s (4458 downloads) | cards | L
+- Paint 'n Play Pony | 1990s-2000s (4417 downloads) | colouring | G
+- Sierra Architect 3D | 1990s-2000s (4305 downloads) | house design | L
+- MusicMatch Jukebox | 1990s-2000s (4289 downloads) | music library | L
+- Encarta World Atlas | 1990s-2000s (4240 downloads) | atlas | L
+- Labels Unlimited | 1990s-2000s (4238 downloads) | labels | L
+- Stedman's Electronic Medical Dictionary | 1990s-2000s (4126 downloads) | medical terms | A
+- Ultimate Spin Doctor | 1990s-2000s (4138 downloads) | puzzle | G
+- BodyWorks 6 | 1990s-2000s (4074 downloads) | anatomy atlas | L
+- Kid Keys | 1990s-2000s (4030 downloads) | typing for children | L
+- Slam Dunk Typing | 1990s-2000s (4041 downloads) | typing | L
+- Blockbuster's Guide to Movies & Videos | 1990s-2000s (4011 downloads) | film guide | L
+- Elmo's Art Workshop | 1990s-2000s (3892 downloads) | drawing | L
+- Home Depot Home Improvement 1-2-3 | 1990s-2000s (3873 downloads) | repair how-to | A
+- Majestic Chess | 1990s-2000s (3845 downloads) | chess lessons | L
+- Multimedia Cats | 1990s-2000s (3834 downloads) | breeds | G
+- Microsoft Home Essentials | 1990s-2000s (3825 downloads) | bundle | L
+- Zune software | 1990s-2000s (3703 downloads) | player software | L
+- Making Music (Subotnick) | 1990s-2000s (3590 downloads) | children compose by painting sound | L
+- eMedia Guitar Method (disc) | 1990s-2000s (3120 downloads) | guitar lessons | L
+- Home Depot 3D Home Designer | 1990s-2000s (3187 downloads) | house design | L
+- Dr. Schueler's Home Medical Advisor | 1990s-2000s (3077 downloads) | symptom questions and answers | A
+- Backtracks | 1990s-2000s (2894 downloads) | music quiz | G
+- Memoirs (shareware) | not in slice | write your life story by prompts | L
+
+## Remembered from reviews, not found in the slices above (marked so)
+
+- Cosmopolitan Virtual Makeover | 1997-2000 | try hairstyles on your photo | L
+- Echo Lake (Delrina) | 1995 | family stories kept in a lake house | L
+- MasterCook | 1991- | recipes | L
+- Johnny Castaway | 1992 | story that unfolds on the idle screen | G
+- After Dark | 1989-1998 | screen savers | G
+- The Miracle Piano Teaching System | 1990 | keyboard listens and teaches | L
+- The Journey to Wild Divine | 2003-2010s | calm yourself to move through a world | K?
+- Photo Story 3 | 2004-2010s | narrated photo film in five steps | L
+- Talkman (PSP) | 2005 | talking phrase translator | L
+- Homestar Portable (PSP) | 2006 | planetarium | L
+- EyeToy: Kinetic (PS2) | 2005 | camera fitness trainer | K?
+
+## Nintendo DS, lifestyle, training and learning titles (Wikipedia list of 3,235 DS titles, filtered by word; DS)
+
+- Brain Age | 2005 (DS) | five minutes of brain exercise a day | L
+- Brain Age 2 | 2005 (DS) | five minutes of brain exercise a day | L
+- Big Brain Academy | 2005 (DS) | brain quiz | L
+- Brain Assist | 2007 (DS) | brain quiz | G
+- Brain Boost | 2005 (DS) | brain quiz | G
+- Brain Challenge | 2008 (DS) | brain quiz | L
+- Brain Voyage | 2008 (DS) | puzzles | G
+- Asterix Brain Trainer | 2008 (DS) | brain quiz | G
+- Mind Quiz: Your Brain Coach | 2006 (DS) | brain quiz | L
+- Left Brain Right Brain | 2007 (DS) | train the weaker hand | U
+- Flash Focus | 2007 (DS) | train eyes for speed and field of view | K?
+- Atama ga Yoku Naru: The Me no Training | 2006 (DS) | eye training | U
+- Me de Unou o Kitaeru: DS Sokudoku Jutsu | 2006 (DS) | speed reading drills | L
+- Mimi de Unou o Kitaeru | 2007 (DS) | fast listening drills | U
+- Arasuji de Kitaeru Sokumimi no Susume DS | 2007 (DS) | listen to stories at speed | L
+- Face Training | 2007 (DS) | facial exercise watched by a camera | K?
+- DS Bimoji Training | 2008 (DS) | improve your handwriting | K
+- Enpitsu de Oku no Hosomichi DS | 2007 (DS) | trace a classic in fine handwriting | K?
+- Kokoro ni Shimiru: Mouhitsu de Kaku | 2006 (DS) | brush calligraphy copying | N
+- Nazotte Oboeru Otona no Kanji Renshuu | 2006 (DS) | trace kanji | L
+- Art Academy | 2010 (DS) | step by step painting course | K
+- Let's Draw! | 2008 (DS) | drawing for children | L
+- Let's Mangaka DS Style | 2010 (DS) | draw comics | L
+- Paint By DS | 2006 (DS) | paint by numbers | L
+- Crafting Mama | 2010 (DS) | craft game | G
+- Minagara Oreru DS Origami | 2007 (DS) | folding steps beside you | L
+- Personal Trainer: Cooking | 2008 (DS) | speaks each recipe step, answers voice | K
+- Shaberu! DS Oryouri Navi | 2005-2011 (DS) | speaks each recipe step, answers voice | K
+- Shaberu! DS Oryouri Navi: Marugoto Teikoku Hotel | 2005-2011 (DS) | same, hotel recipes | K
+- America's Test Kitchen: Let's Get Cooking | 2010 (DS) | recipes read aloud | A
+- Kenkou Ouen Recipe 1000: DS Kondate Zenshuu | 2006 (DS) | menus for health limits | A
+- 1000 Cooking Recipes from Elle a Table | 2010 (DS) | recipes | L
+- What's Cooking? with Jamie Oliver | 2008 (DS) | recipes and game | U
+- My Healthy Cooking Coach | 2009 (DS) | recipes | A
+- Oishinbo: DS Recipe Shuu | 2007 (DS) | recipes from a comic | L
+- Kantan! Tanoshii! Okashi Navi DS | 2008 (DS) | baking recipes | L
+- Kouchan no Shiawase! Kantan! Oryouri Recipe! | 2008 (DS) | blogger's recipes | L
+- Chubaw Desuyo! Kyoushou Recipe Shuu | 2007 (DS) | television recipes | L
+- Koharu no DS Uchigohan | 2007 (DS) | recipes with balance guide | A
+- Bartender DS | 2007 (DS) | cocktail recipes | A
+- Kururin Doughnuts: Okashi Recipe | 2007 (DS) | baking | G
+- Mori no Cafeteria DS | 2008 (DS) | cafe recipes | G
+- Personal Trainer: Walking | 2008 (DS) | step meter with charts | L
+- Duke Saraie no Kenkou Walking Navi | 2007 (DS) | walking style lessons | K?
+- Active Health with Carol Vorderman | 2009 (DS) | exercise and food diary | T
+- Let's Yoga | 2007 (DS) | yoga poses explained | L
+- Quick Yoga Training | 2008 (DS) | yoga | L
+- Jillian Michaels' Fitness Ultimatum 2010 | 2009 (DS) | exercise | L
+- Kado-Chan Shiki Doko Demo Kin Trai-Navi | 2007 (DS) | muscle training anywhere | L
+- Hiromichi Oniisan no Oyako Taisou Navi | 2008 (DS) | gymnastics for parent and child | L
+- Anata Dake no Private Lesson - DS de Hajimeru Tipness | 2007 (DS) | gym's body plan | L
+- fit For Fun | 2010 (DS) | exercise plan | L
+- RakuRaku Shiatsu (Kazoku Minna de) | 2005-2011 (DS) | find pressure points on body | K?
+- Boshi Techou DS with Aka-chan Massage | 2010 (DS) | mother's record, baby massage | T
+- Der Gesundheitscoach | 2010 (DS) | daily wellbeing | A
+- Brigitte: Ernaehrungs Coach | 2010 (DS) | diet coach | L
+- Food Coach | 2009 (DS) | diet coach | L
+- My Weight Loss Coach | 2008 (DS) | small daily challenges with step meter | L
+- My Stop Smoking Coach: Allen Carr's EasyWay | 2008 (DS) | stop smoking sessions | L
+- Shokera Renai Otona no Tame no Metabo Dassutsu | 2007 (DS) | weight loss | U
+- Tokutei! Metabo Juku | 2008 (DS) | weight loss | U
+- Itsumademo DEBU to Omounayo: DS Recording Diet | 2005-2011 (DS) | food record | T
+- Kyou Kara DS Calorie Navi | 2007 (DS) | calorie record | T
+- Kenkou Kentei | 2007 (DS) | health quiz | G
+- Katei no Igaku: DS de Kitaeru Shokuzai Kenkou | 2007 (DS) | food and health quiz | A
+- Kaigo Navi DS | 2011 (DS) | guide to caring for the elderly | A
+- Saeki Chizu Shiki Yumemihada: Dream Skincare | 2007 (DS) | skin care lessons | L
+- Project Beauty (Shiseido) | 2005-2011 (DS) | make-up lessons with camera | L
+- Mainichi Kokorobics DS | 2005-2011 (DS) | daily mood exercises by a psychiatrist | L
+- Kokoro Scan | 2005-2011 (DS) | guesses emotion from voice | K?
+- EQ Trainer DS: Dekiru Otona no Communication Jutsu | 2007 (DS) | train tact and communication | K?
+- Biz Nouryoku DS Series | 2007 (DS) | manners and charm | B
+- Taitsu-Kun: Sawayaka Manners | 2005-2011 (DS) | office manners | B
+- Ashita Tsukaeru DS Business Manner | 2005-2011 (DS) | office manners | B
+- Josei no Hinkakujuku DS | 2008 (DS) | graceful behaviour lessons | N
+- Otona Ryoku Kentei | 2007 (DS) | test your grown-up tact | K?
+- Otona no Onnaryoku Kentei | 2007 (DS) | same, women | U
+- Common Sense Training (Otona no Joushiki Ryoku) | 2005-2011 (DS) | test what an adult should know | A
+- Shiranai Mamade wa Son o Suru (Nikkei) | 2005-2011 (DS) | money things you lose by not knowing | A
+- Morinaga Takurou no Okane no Shin Joushiki | 2008 (DS) | money sense | A
+- Itouke no Urawaza DS | 2008 (DS) | household tricks | A
+- Mouichido Tsuueru: The Otona no Shougakkou | 2006 (DS) | primary school again for adults | L
+- Gakken DS: Kindaichi Sensei no Nihongo Lesson | 2005-2011 (DS) | correct your Japanese | A
+- Mitamekara Yomigaeru: Otona no Kikonashi Training | 2008 (DS) | dress well lessons | A
+- Minna de Jibun no Setsumeisho | 2008 (DS) | blood type personality | G
+- DS Uranai Seikatsu | 2007 (DS) | fortune telling | L
+- Fujimori Midori no Let's Tarot | 2007 (DS) | tarot | L
+- Mainichi Kokoro (Utsukita Mahiro) | 2005-2011 (DS) | luck advice | G
+- Doko Demo Raku Raku! DS Kakeibo | 2006 (DS) | household accounts | T
+- Ganbaru Watashi no Kakei Diary | 2007 (DS) | household accounts | T
+- ESSE Shikkari Kakeibo DS | 2007 (DS) | household accounts | T
+- My DoItAll | 2010 (DS) | personal organizer | T
+- Mainichi ga Tanoshii! Happy Techou | 2005-2011 (DS) | diary | T
+- My Secret Diary | 2008 (DS) | locked diary | T
+- Pocket Book: My Personal Diary | 2008 (DS) | locked diary | T
+- Teku Teku Nikki | 2005-2011 (DS) | steps with a pet | L
+- Hoshizora Navi | 2009 (DS) | point at the sky, see star names | L
+- Gardening Guide | 2009 (DS) | garden advice | A
+- Hana Saku DS Gardening Life | 2007 (DS) | garden | G
+- Yachou Daizukan | 2005-2011 (DS) | bird guide | L
+- Mushi Zokan DS | 2005-2011 (DS) | insect guide | L
+- Snoopy no Aiken DS | 2009 (DS) | understand your dog | A
+- 100 Classic Books | 2007 (DS) | library on a card | L
+- DS Bungaku Zenshuu | 2007 (DS) | Japanese classics library | L
+- Ichido wa Yonde de Okitai Nihon Bungaku 100-Sen | 2007 (DS) | Japanese classics | L
+- Saitou Takashi no DS de Yomu Sanshoku Ball-Pen | 2007 (DS) | read closely with three colours | K?
+- Eibun Tadoku DS | 2009 (DS) | graded reading in English | L
+- Harlequin Selection | 2005-2011 (DS) | romance novels | L
+- Minna de Shitendo DS: Genji Monogatari | 2008 (DS) | perform classics aloud | G
+- Kodomo no Tame no Yomi Kikase: Ehon de Asobou | 2006 (DS) | read picture books together | G
+- DS de Classic Kiite Mimasenka? | 2007 (DS) | introduction to classical listening | K
+- KORG DS-10 | 2008 (DS) | pocket synthesizer | N
+- KORG M01 | 2010 (DS) | pocket workstation | N
+- Rhythm 'n Notes | 2007 (DS) | ear training | L
+- Easy Piano | 2009 (DS) | clip-on keyboard lessons | U
+- Daigasso! Band Brothers | 2004 (DS) | play any song as a band part | G
+- Jaka Jaka Music! | 2010 (DS) | strum chords | N
+- Maestro! Jump in Music | 2009 (DS) | rhythm game | G
+- Tanoshii Ongaku no Jikan Desu (Nodame) | 2005-2011 (DS) | music lesson game | G
+- English Training (Eigo ga Nigate na Otona) | 2006 (DS) | dictation for rusty adults | L
+- Practise English! | 2007 (DS) | dictation | L
+- Eigo de Tabisuru: Little Charo | 2011 (DS) | English through a dog's story | L
+- Eigo o Taberu Fushigi na Ikimono Marsh | 2007 (DS) | creature that eats English words | K?
+- ALC no 10-Punkan Eigo Master | 2007 (DS) | ten-minute English | L
+- Kikitan (Eitango Target 1000) | 2005-2011 (DS) | vocabulary | L
+- TOEIC Test DS Training | 2007 (DS) | exam practice | L
+- Eiken DS Training | 2007 (DS) | exam practice | L
+- Bae Yong-joon to Manabu Kankokugo DS | 2009 (DS) | Korean with an actor | L
+- Gakken Hangul Sanmai DS | 2009 (DS) | Korean | L
+- My French Coach | 2007 (DS) | French | L
+- My Spanish Coach | 2007 (DS) | Spanish | L
+- My Chinese Coach | 2008 (DS) | Chinese | L
+- My Japanese Coach | 2008 (DS) | Japanese | L
+- Mind Your Language series | 2005-2011 (DS) | languages | L
+- Spanish for Everyone | 2007 (DS) | Spanish | U
+- My Word Coach | 2007 (DS) | vocabulary | L
+- My Fun Facts Coach | 2008 (DS) | a fact a day | L
+- My SAT Coach | 2008 (DS) | exam practice | L
+- Tabi no Yubisashi Kaiwachou DS | 2006 (DS) | point at pictures to talk abroad | L
+- Chikyuu no Arukikata DS series | 2007 (DS) | travel guides | L
+- Petit Fute - Travel and Play | 2008 (DS) | travel guide | L
+- Travel Coach: Europe | 2008 (DS) | travel phrases and guide | L
+- DS Motte Tabi ni Deyo: Kyoto | 2008 (DS) | Kyoto guide | L
+- Kanji Sonomama DS Rakubiki Jiten | 2006 (DS) | write a kanji to look it up | L
+- DS Rakubiki Jiten | 2005 (DS) | dictionary | L
+- 200-Mannin no KanKen | 2006 (DS) | kanji exam | L
+- Imi made Wakaru Otona no Jukugo Renshuu | 2009 (DS) | idioms | L
+- Nandoku Kanji DS | 2008 (DS) | hard kanji quiz | G
+- Kanji Kentei (official) | 2005-2011 (DS) | kanji exam | L
+- Professor Kageyama's Maths Training | 2005-2011 (DS) | hundred-cell arithmetic | L
+- Personal Trainer: Math | 2007 (DS) | arithmetic | L
+- Indo Shiki Keisan Drill DS | 2008 (DS) | Indian arithmetic | L
+- Soroban DS | 2007 (DS) | abacus | L
+- Maths Made Simple | 2008 (DS) | maths for adults | L
+- Suuken DS | 2005-2011 (DS) | maths exam | L
+- My Reading Tutor | 2010 (DS) | reading | L
+- Dr Gotouchi Kentei DS | 2005-2011 (DS) | local knowledge quiz | G
+- Edo Bunka Rekishi Kentei | 2008 (DS) | Edo history quiz | G
+- Tetsudou Kentei DS | 2008 (DS) | railway quiz | G
+- Driving Theory Training | 2008 (DS) | licence theory | L
+- Kabutore! (stock trainer) | 2005-2011 (DS) | practise share trading | L
+- Manepa FX Training | 2005-2011 (DS) | practise currency trading | N
+- Spiegel Online: Karriere Coach | 2009 (DS) | career test | A
+- Spiegel Online: Life Coach | 2009 (DS) | life test | A
+- Maru Goukaku licence exam series | 2005-2011 (DS) | professional exams | B
+- LEC de Ukaru licence exam series | 2005-2011 (DS) | professional exams | B
+- Medica Shuppan nurse series | 2005-2011 (DS) | nursing skills | B
+- Keiba Navi: Uma no Suke | 2006 (DS) | horse betting | N
+- Bridge Training | 2009 (DS) | bridge lessons | L
+- Chessmaster: The Art of Learning | 2007 (DS) | chess lessons | L
+- Learn Chess | 2009 (DS) | chess | L
+- Zenses Zen Garden | 2010 (DS) | calming games | G
+- Aquarium By DS | 2008 (DS) | aquarium | G
+- Nintendogs | 2005 (DS) | raise a puppy that hears its name | G
+- Style Savvy | 2008 (DS) | run a clothes shop | G
+- My Dress-Up | 2008 (DS) | fashion | G
+- My Make-Up | 2008 (DS) | make-up | L
+- Matsuda Tadanori Onsen Kyouju | 2005-2011 (DS) | hot spring guide | L
+- Shokusai Roman Katei de Dekiru! Chomeiten | 2005-2011 (DS) | restaurant recipes at home | L
+- Jinsei 8-Man-7000-Kai no Shokuji | 2007 (DS) | eat well lessons | A
+- Mommy Talk DS | 2010 (DS) | baby talk guide | U
+- Sukusuku Kosodate (Kaiichi Otto) | 2005-2011 (DS) | child-rearing hints | A
+- My Virtual Tutor: Reading series | 2005-2011 (DS) | reading for infants | L
+- Denjirou Sensei no Fushigi na Jikkenshitsu | 2008 (DS) | kitchen science experiments | A
+- Smart Kid's / Smart Girl's series | 2005-2011 (DS) | mini games | G
+- Adi, Nathan, Cornelsen, Duden, Tivola school series | 2005-2011 (DS) | school practice (about 45 cartridges) | L
+- Benesse, Gakken, IE school series | 2005-2011 (DS) | school practice (about 40 cartridges) | L
+- Ubisoft Imagine series | 2005-2011 (DS) | role-play games for girls (about 25) | G
+
+## DSiWare and WiiWare (Wikipedia lists: 459 WiiWare rows and the DSiWare list; the rest are games, counted G in bulk)
+
+- Flipnote Studio | 2008-2018 | draw flip-book films | L
+- Brain Age Express series | 2008- | brain exercise | L
+- Art of Ink | 2009- | calligraphy strokes | N
+- Beauty Academy | 2010- | make-up game | G
+- Music on: Learning Piano | 2009- | piano | L
+- Music on: Playing Piano | 2009- | piano | L
+- New English Training: Learning with Tempo | 2009- | English dictation | L
+- 4 Travellers: Play French / Spanish | 2010- | language games | L
+- Play & Learn Chinese / Spanish | 2010- | language games | L
+- Doodle Fit | 2010- | puzzle | G
+- Photo Dojo | 2010- | photograph yourself into a fighting game | K?
+- Animal Boxing and Glow Artisan etc. | 2009- | games | G
+- Bonsai Barber | 2009-2019 | trim plants | G
+- Fireplacing | 2009-2019 | fireplace on the television | L
+- My Planetarium | 2010-2019 | star sky | L
+- My Aquarium | 2008-2019 | aquarium | L
+- Physio Fun: Balance Training | 2009-2019 | balance exercise on the board | K?
+- Physio Fun: Pelvic Floor Training | 2009-2019 | pelvic floor exercise on the board | N
+- Karaoke Joysound | 2008-2019 | karaoke | L
+- Learning with The PooYoos | 2008-2019 | preschool | G
+- Successfully Learning series | 2010-2019 | school practice | L
+- Paint Splash | 2009-2019 | drawing | G
+
+## Wii discs and channels
+
+- Wii Fit | 2007-2010s | weighs and balances you, then exercises | K
+- Wii Fit Plus | 2009-2010s | same, routines | K
+- EA Sports Active | 2009-2012 | thirty-day workout | L
+- Wii Music | 2008 | make music with no wrong notes | K?
+- Just Dance series | 2009- | dance along | L
+- Zumba Fitness | 2010- | dance fitness | L
+- Wii Sports | 2006 | sports for anyone | G
+- Big Brain Academy: Wii Degree | 2007 | brain quiz | L
+- Kiki Trick | 2012 | hear words through noise | K?
+- Everybody Votes Channel | 2007-2013 | daily poll | P
+- Check Mii Out Channel | 2007-2013 | show and judge avatars | P
+- Photo Channel | 2006- | photo play on the television | L
+- Forecast and News Channels | 2006-2013 | weather and news on a globe | L
+- Wii no Ma | 2009-2012 | family videos and living room | P
+- Wii Speak | 2008-2014 | room voice chat | P
+- My Fitness Coach | 2008 | exercise plan by questions | L
+- Yoga Wii | 2009 | yoga | L
+- Wii Vitality Sensor | announced 2009, never sold | pulse sensor to relax | K?
+
+## Kinect (Wikipedia article, Fun Labs list and general knowledge)
+
+- Kinect Me | 2011 | scan yourself into an avatar | L
+- Build a Buddy | 2011 | scan a toy and it comes alive | K?
+- Kinect Googly Eyes | 2011 | scan an object and move it with your body | K?
+- Bobble Head | 2011 | scan a bobble head | U
+- Avatar Kinect | 2011-2014 | chat show by avatar | P
+- Kinect Sparkler | 2011 | draw light in the air | U
+- Air Band | 2011 | play air instruments | G
+- Mutation Station | 2011 | mutate on screen | U
+- Musical Feet | 2011 | floor piano | G
+- I Am Super! | 2012 | become a hero | U
+- Kinect Rush: Snapshot | 2012 | scan yourself into a film character | G
+- Your Shape: Fitness Evolved | 2010-2012 | exercise with a coach who sees you | K
+- Nike+ Kinect Training | 2012-2016 | tests your body, corrects form, plans | K
+- Dance Central | 2010- | dance with body scoring | L
+- Deepak Chopra's Leela | 2011 | breath and movement meditation | L
+- Kinect Sesame Street TV | 2012 | television that answers the child | N
+- Kinect Nat Geo TV | 2012 | television that answers the child | N
+- Self-Defense Training Camp | 2011 | self-defence | U
+- Xbox Fitness | 2013-2017 | exercise videos that score you | K
+- Kinect voice commands | 2010-2019 | tell the television what to do | L
+- Fantastic Pets | 2011 | pet in your room | G
+
+## PlayStation Home and other PlayStation non-games
+
+- PlayStation Home | 2008-2015 | shared 3D world | P
+- Life with PlayStation | 2008-2012 | globe with weather, news, Folding@home | U
+- VidZone | 2009-2016 | music videos | L
+- SingStar | 2004-2020 | sing with scoring | L
+- EyePet | 2009 | pet in your room through the camera | G
+- PlayTV | 2008-2010s | record television | L
+- Wonderbook: Book of Spells | 2012 | paper book that comes alive | U
+
+## Counts
+
+473 rows: A 29, B 6, G 98, K 19, K? 28, L 236, N 17, P 6, T 13, U 21
+
+## The 19 K rows and 28 K? rows after a closer look
+
+Checked on the web:
+
+- Voyager, Microsoft and DS guided-listening titles (9 K rows) | candidate 1
+- DS Bimoji Training | candidate 2
+- Personal Trainer: Cooking; Shaberu! DS Oryouri Navi; Imperial Hotel edition | to A: assistants and voice cooking apps read steps aloud and answer hands-free
+- Art Academy | to L: Simply Draw has 879,129 ratings in the US Apple store
+- Your Shape; Nike+ Kinect Training; Xbox Fitness | to L in part: camera coaches exist in phone apps and on Peloton machines; near miss
+- 3D Landscape 2 Deluxe | to L: iScape has 28,863 ratings
+
+Settled by judgement only, no search:
+
+- Wii Fit; Wii Fit Plus | near miss: console exercise lives on, the board does not
+- 3D Movie Maker (two editions); Orly's Draw-A-Story; Build a Buddy; Kinect Googly Eyes; Photo Dojo; The Toy Shop | to N or G: mainly for children, and picture-to-video tools do the trick
+- Science Toolkit | to L: free phone sensor apps
+- A Hard Day's Night | kept as a never-done lead
+- I Photograph to Remember | to L: phone film makers
+- Petz 5 | to G
+- Flash Focus; Face Training; Duke Saraie walking; Shiatsu; Physio Fun: Balance | to N: benefit unproven or small group
+- Enpitsu de Oku no Hosomichi | folded into candidate 2
+- Kokoro Scan; EQ Trainer; Otona Ryoku Kentei | to U
+- Three-colour close reading | to N
+- Eigo Marsh | to L: language apps
+- Wii Music | to L: song makers
+- Kiki Trick | to N
+- Wild Divine; Wii Vitality Sensor; EyeToy: Kinetic | to L: watch and phone breathing and exercise apps

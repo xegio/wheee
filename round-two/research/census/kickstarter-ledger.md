@@ -1,0 +1,1460 @@
+# Ledger: Kickstarter and Indiegogo, the most-backed software and software-valued gadgets
+
+One line per row: name | year of the campaign, number of backers (Kickstarter) or money raised (Indiegogo), state | the project's own words, cut to twelve | code.
+
+Codes: B business, developers or one trade. P needs other people. L lives on. A an assistant or the phone does it. U unwanted. T list, planner, tracker. N narrow. G game, media, course, book. K keep, K? looked at closer. One code is added because this register needs it: **X = a physical object whose value is not software** (pillows, belts, chargers), so it is outside the question. A code is the researcher's judgement from the row's own words (inference), not a finding, and no search was made per row. "succ" means funded, not delivered. Years are the year the campaign opened.
+
+
+Rows: 1440. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 39, T 35, A 1. About 60 Indiegogo rows are the same product as a Kickstarter row and are counted twice.
+
+## A. Kickstarter apps, software and web: the 330 with the most backers (330 rows)
+
+- Bring Reading Rainbow Back for Every Child, Everywhere! | 2014, 105857 backers, succ | Bring Reading Rainbow’s library of interactive books & video field trips to | G
+- Font Awesome 5 | 2016, 35550 backers, succ | Font Awesome makes it easy to add vector icons and social logos | B
+- 4Privacy App | 2021, 13052 backers, succ | The 4Privacy app helps you privately communicate and securely organize your important | L
+- 1 Second Everyday App | 2012, 11281 backers, succ | Imagine a movie that includes every day of the rest of your | L
+- Light Table | 2012, 7317 backers, succ | Light Table is a new kind of IDE - a reactive work | B
+- Next Keyboard - The Perfect Keyboard for iPhone | 2014, 6586 backers, succ | A keyboard that puts more power at your fingertips with super fast | L
+- Decentralize the web with Diaspora | 2010, 6479 backers, succ | Fully Funded! Diaspora will be an open source personal web server to | P
+- Ghost: Just a Blogging Platform | 2013, 5236 backers, succ | An open source blogging platform which makes writing pleasurable and publishing simple. | L
+- Flag・free photo prints - forever! | 2016, 5120 backers, succ | An app that delivers 20 free photo prints a month, with no | L
+- MovieSwap, Join us to #FreeTheMovies (Canceled) | 2016, 4829 backers, canc | MovieSwap is the first universal movie library, totally powered by the crowd, | P
+- Pillowfort.io: A Better Social Media Platform | 2018, 4476 backers, succ | A blogging platform providing users with better tools for communication and control | P
+- Fluent Forever, The App: Learn to *Think* in Any Language | 2017, 4434 backers, succ | Why learn to translate, when you can build fluency instead? Announcing the | L
+- SHADOW / Community of Dreamers | 2013, 3784 backers, succ | SHADOW is a mobile application that helps you remember and record your | K?
+- The Complete Android M Developer Course with Android Studio | 2015, 3517 backers, succ | An online course to teach anyone how to code by building real | G
+- Gmail for Mac: Finally, Gmail is a true desktop email client | 2014, 3444 backers, succ | A Revolution for Gmail on the Desktop, and the most seamlessly fluid | L
+- Next Generation LiveCode (Open Source) | 2013, 3342 backers, succ | Everyone in the world can code. Let’s start now! | B
+- The TV Tropes Revitalization Project | 2014, 3109 backers, succ | The best website on the Internet (tvtropes.org) is becoming more awesome! New | G
+- VLC for the new Windows 8 User Experience ("Metro") | 2012, 3080 backers, succ | VLC for Windows 8. A native app, fully featured and fully open | L
+- Lavabit's Dark Mail Initiative | 2013, 2976 backers, succ | The goal is to cleanup and release the source code that was | B
+- memoryOS: Drastically Improve Your Memory the Fun Way! | 2021, 2862 backers, succ | AI-powered memory improvement gamified app, co-developed by 2X World Memory Champion | T
+- Twitterrific for Mac: Project Phoenix | 2017, 2852 backers, succ | Twitterrific for Mac was the very first Twitter client, but it has | L
+- HabitRPG | 2013, 2817 backers, succ | Habit tracker app which treats your goals like a Role Playing Game. | T
+- Planet X3 for MS-DOS | 2018, 2548 backers, succ | Planet X3 is a MS-DOS sequel to the popular Planet X2 that | G
+- Xiki: The Command Revolution | 2014, 2490 backers, succ | Xiki brings the power of shell commands to everyone, and gives advanced | B
+- WeBuyBlack.com Expanding To Include Service-Based Businesses | 2016, 2487 backers, succ | After countless pleas from our community, WeBuyBlack will now expand to include | P
+- Rewritten add-ons for Mozilla Thunderbird's next release | 2020, 2343 backers, succ | Thunderbird is changing, and add-ons must change with it | L
+- Project Mushroom | 2022, 2343 backers, succ | A community platform for justice and action on an overheating planet. | P
+- Dwell Scripture Listening App | 2018, 2262 backers, succ | We're building a beautiful mobile app to help you cultivate a habit | L
+- J.A.E.S.A : Next Generation Artificial Intelligence | 2014, 2253 backers, succ | A true next generation AI with the ability to think, learn, adapt | A
+- Seedtime: The Fastest Way to Plan Your Garden Ever | 2021, 2212 backers, succ | Visualize exactly when to seed, transplant, or harvest anything in your garden | T
+- The Disaster Prediction App | 2016, 2208 backers, succ | The Disaster App can send notifications of high-risk times for earthquakes, tropical | U
+- Devslopes - ANYONE Can Learn to Code | 2016, 2149 backers, succ | Devslopes is the world's most effective and affordable platform to learn how | L
+- DRYP - an app that keeps your plants alive & happy | 2018, 2083 backers, succ | DRYP tells you when to water your plants\r \r AND helps you | L
+- ValeVPN: Groundbreaking Cloud VPN Service. | 2022, 2083 backers, succ | Fast, dedicated, and secure. Create one-time-use security servers with one button! | L
+- Learn Python VISUALLY (3) | 2014, 2035 backers, succ | Beautifully ILLUSTRATED Book that teaches Python programming through Metaphors, Quizzes and Exercises. | G
+- Practical Python: Learn programming for the real world! | 2012, 2007 backers, succ | An e-book to teach programming through hands-on, interesting examples that are useful | G
+- It's Magit! The magical Git client | 2017, 1987 backers, succ | Magit is a Git user interface focused on efficient and intuitive work-flows, | B
+- PlantSnap: Identify Plants with an App | 2016, 1947 backers, succ | Join us in creating the PlantSnap mobile app! Snap a photo of | L
+- Complete iOS 8 Developer Course Using Swift - No Mac Needed! | 2014, 1866 backers, succ | An online course to teach anyone how to code by building real | G
+- Fluent Forever: Foreign Language Pronunciation Trainers | 2013, 1858 backers, succ | A software package that will train your ears to hear the pronunciation | L
+- The VC App: The World’s Best Data Storytelling in One Place | 2022, 1836 backers, succ | Explore thousands of data-driven visualizations, infographics, charts, and videos from Visual Capitalist | G
+- Casemates: a wine community site with direct vineyard deals | 2017, 1829 backers, succ | The founder of Woot & co-founders of Wine.Woot are back together for | P
+- Openbook / Privacy-friendly, fun & honest social network. | 2018, 1788 backers, succ | We are a team of information security experts, engineers, designers and activists | P
+- The Return of Upcoming.org | 2014, 1787 backers, succ | Launched in 2003 and "sunsetted" last year, Upcoming.org was the original art | P
+- Glo Bible - The Bible App with Everything at Your Fingertips | 2015, 1761 backers, succ | Help support the development of the future of Bible software by backing | L
+- PERSONALS: A text-based dating & community app for queers | 2018, 1736 backers, succ | For LBTQIA+, gender non conforming, non-binary and lesbians. More than a dating | P
+- APPLE WATCH How to Make a Freaking iPhone App - iOS 8 Swift | 2014, 1731 backers, succ | *APPLE WATCH* Learn how to make iOS 8 iPhone and iPad apps | G
+- Prototypo / Streamlining font creation | 2014, 1670 backers, succ | Prototypo is an open-source online typeface editor: start shaping a complete typeface | B
+- YOGA : TIME / The best way to practice yoga | 2015, 1620 backers, succ | YogaTime.tv gives you an instant access to inspiring yoga classes online that | L
+- OpenFarm: Learn to Grow Anything | 2014, 1605 backers, succ | Help us build the Wikipedia for farming and gardening! | P
+- BackCountry Navigator XE: Outdoor GPS on iOS & Android | 2017, 1556 backers, succ | No cell coverage? No worries… The easy way to navigate your outdoor | L
+- TripSaver: The Ultimate Travel Budgeting App | 2013, 1555 backers, succ | Get the travel app that helps track your spending and shows you | L
+- Aloe App: Gentle self-care reminders from yourself | 2017, 1538 backers, succ | Remembering to take care of yourself isn't always easy. We want to | T
+- OpenCV For Beginners | 2021, 1522 backers, succ | Learn to build exciting Computer Vision applications with OpenCV and start your | G
+- eelo, a mobile OS and web-services, in the public interest | 2017, 1464 backers, succ | eelo is creating a desirable, privacy-enabled and open source mobile operating system, | L
+- OpenShot Video Editor for Windows, Mac, and Linux | 2013, 1463 backers, succ | The time has come for a cross-platform version of OpenShot Video Editor, | L
+- Infoactive - Drop live data into interactive infographics | 2013, 1448 backers, succ | Create mobile-friendly, dynamic infographics. Transform data into beautiful stories to analyze and | B
+- Real Python: Advanced Web Development, featuring Django 1.6 | 2013, 1446 backers, succ | Learn advanced web development through hands-on, interesting examples with the power of | G
+- The Classic Daily Deal Site | 2014, 1413 backers, succ | The creators of the daily deal are bringing back the simple concept, | G
+- The Apollo 11 Virtual Reality Experience - Education VR | 2015, 1407 backers, succ | Using Virtual Reality you will become Neil Armstrong on what is the | G
+- CASH Music Platform | 2012, 1366 backers, succ | We're building a totally free platform of tools for artists and labels | B
+- Python 101 - Programming from Start to Finish | 2014, 1348 backers, succ | Python 101 - from beginner to expert | G
+- Membus Tour: creating the world's first video dictionary | 2015, 1300 backers, succ | A European bus tour to create a video dictionary of 100,000 native | P
+- Edge Up Sports: Fantasy Football Can Be Fun Again! | 2015, 1296 backers, succ | We're building the world's most robust sports insights platform for the NFL, | N
+- Complete Excel, Python and Machine Learning eDegree for All | 2020, 1260 backers, succ | Excel programming, fundamentals, VBA, Python, machine learning, Amazon Honeycode and more. | G
+- Learn to Program iOS and OS X with Apple Swift | 2014, 1259 backers, succ | An e-book and website to teach Swift-- Apple’s new programming language designed | G
+- Pixabay Mobile App | 2016, 1251 backers, succ | The Pixabay App brings the amazing images and functionality of the Pixabay | L
+- Autism Village / Easily Find Autism Friendly Places | 2015, 1236 backers, succ | Help us to make stretch goals for Android and tablets for a | P
+- Krita 2016: Let's Make Text and Vector Art Awesome! | 2016, 1215 backers, succ | Krita is the free and open source painting application used by artists | L
+- Real Python for Web Development, featuring web2py | 2013, 1212 backers, succ | This course (ebook, exercises, videos) teaches Python Web Programming in a practical, | G
+- Simple Bracket | 2013, 1211 backers, succ | Simple Bracket is an iPhone app for filling in college basketball tournament | P
+- NoFlo Development Environment | 2013, 1205 backers, succ | Designing a new way to build software & manage complexity - a | B
+- Dark Sky - Weather Prediction, Reinvented | 2011, 1203 backers, succ | Down-to-the-minute weather prediction for your exact location. Accompanied by stunning high-resolution radar | L
+- Off-Grid Simulation Designer App: The Land Lab Simulator | 2023, 1178 backers, succ | We are proving you can live off-grid affordably, sustainably, & independently. Our | N
+- Lignite Collection for Pebble - Quality Watchfaces and Apps | 2015, 1176 backers, succ | A collection of premium watchfaces and apps for Pebble and Pebble Time, | N
+- HeavyM, bring projection to another level ! | 2015, 1176 backers, succ | Let's imagine projection mapping into the hand of all the creative people. | N
+- The Sparkle Stories App: Children’s Audio Anytime, Anywhere | 2015, 1174 backers, succ | The Sparkle App allows families to easily search for a particular story | G
+- Math For Games - Game Development Fundamentals | 2019, 1174 backers, succ | A online series teaching math with game development. Foundations of physics, procedural | G
+- AllGo - An Accessibility App for Plus-Size People | 2018, 1137 backers, succ | AllGo is a review platform for users to rate the comfort & | P
+- Dyslexie Font: Improving Reading for Dyslexics | 2016, 1131 backers, succ | Dyslexie Font makes reading more accessible. Now, introducing 3 new tools to | L
+- EPUBReader for future Firefox | 2017, 1115 backers, succ | Continue reading ebooks in Firefox with Add-on EPUBReader. Rewrite needed, otherwise stops | L
+- How to Make a Freaking iPhone App - iOS 9 Adventure Swift 2 | 2015, 1111 backers, succ | An exciting class teaching you how to make iPhone apps using Apple's | G
+- Webhook | 2014, 1079 backers, succ | Webhook is the easiest way to build a custom CMS for your | B
+- Android Complete! | 2012, 1073 backers, succ | A complete, practical, engaging, and interactive course covering everything you need to | G
+- Warrior Distress APP for Veterans and Soldiers | 2016, 1049 backers, succ | Using app technology to stop the 22 veterans a day suicide epidemic. | P
+- Chocolatey: The Alternative Windows Store - Like Yum/Apt-Get | 2014, 1044 backers, succ | The world needs an alternative Windows Store. Chocolatey is thriving as that | B
+- Next generation website for CG artists | 2014, 1009 backers, fail | From the developers of cghub.com a new, improved website for CG industry | P
+- Interactive Python tutorials | 2015, 1009 backers, succ | The Beautiful New Way to Learn Python Programming. Learn by Doing. Drag | G
+- Goodnight Lad: Augmented Reality Children's Book | 2015, 1003 backers, succ | A charming augmented reality children's book. Let's explore hidden worlds together! | G
+- MyMiniReport - Visual battle Report ! | 2019, 969 backers, succ | Mobile app for miniature players to create Great visual battle reports. Quick, | N
+- Pianu: A New Way to Play Piano | 2015, 967 backers, succ | The fun of Guitar Hero combined with a real musical instrument. Pianu | L
+- Krita: free paint app - let's make it faster than Photoshop! | 2015, 965 backers, succ | Krita is the free and open source digital painting program used by | L
+- git-annex assistant: Like DropBox, but with your own cloud | 2012, 951 backers, succ | Manage, share, and sync your large files with the power of git | L
+- Mobile Machine Learning: The Complete Masterclass | 2018, 911 backers, succ | Build projects and apps driven by machine learning for Android in this | G
+- Learn Python VISUALLY | 2014, 900 backers, succ | Interactive eBook that teaches Python programming through Metaphors, Quizzes and Game-like Exercises. | G
+- WeBuyBlack.com: The Largest Market Place for Black Sellers | 2015, 873 backers, succ | WeBuyBlack.com is an online marketplace for all African American sellers to display | P
+- Wenlin ABC Cantonese Dictionary Website (ed. Robert Bauer) | 2016, 868 backers, succ | Access Cantonese headwords in Hanzi or Jyutping; English glosses; character, word, or | N
+- REFORESTUM: Place and grow your own forest in real life! | 2017, 865 backers, succ | Did you ever want to plant a tree to help make the | N
+- Cinema Grade: Evolutionary Color Grading on Windows | 2020, 865 backers, succ | Get the proven plugin that helps filmmakers achieve "Big Budget" looks through | B
+- MyTransHealth: A Healthcare Website for the Trans Community | 2015, 859 backers, succ | MyTransHealth is a FREE website that connects the transgender community with qualified | P
+- 4TFY - An Affordable VPN For All | 2017, 850 backers, succ | Lifetime VPN access for just US$89 (AU$119)? 4TFY is an easy-to-use, cost-effective | L
+- The Plugged App: Empowering Black Communities w/Media & Tech | 2021, 840 backers, succ | Plugged is a Black-led start-up helping Black creatives and innovators find jobs/opportunities | P
+- Transit App for iOS 6 and Beyond | 2012, 838 backers, succ | Help us put transit directions back on the iPhone! | L
+- WRIO Keyboard | 2015, 836 backers, succ | A keyboard for fast, precise and intelligent writing on your mobile device | L
+- Habit Zen | 2016, 834 backers, succ | A habit app from Zen Habits that will create personal habit formulas | T
+- Advanced Python Videos by Socratica | 2019, 833 backers, succ | 20 Advanced Lessons in Python Programming | G
+- iA Writer: A focused writing app for Windows | 2018, 823 backers, succ | iA Writer removes distractions. Giving you a calm, focused, writing space, so | L
+- Warblr: an app that recognises birds from their song | 2014, 819 backers, fail | Warblr is an audio recognition app for birdsong. We're using tech to | L
+- Secret Sauce: The Ultimate Growth Hacking & Marketing Guide | 2016, 812 backers, succ | A step-by-step tutorial guide teaching you methods for getting users, traffic, and | G
+- Novacut Pro Video Editor | 2011, 802 backers, succ | Heartbroken? Fill the void with a pro editor built for HDSLR storytellers. | L
+- OpenWorm: A Digital Organism In Your Browser | 2014, 799 backers, succ | OpenWorm is building the first complete simulation of an entire organism and | N
+- Python Jumpstart by Building 10 Apps [video course] | 2016, 796 backers, succ | Learning programming the fun way: Become a Python developer by building 10 | G
+- Hypothes.is - Taking peer review to the Internet. | 2011, 791 backers, succ | An open-source Internet platform to crowdsource peer-review on information everywhere. | P
+- weMORI: An App to Regenerate the Earth / 地球を再生するアプリ | 2020, 788 backers, succ | With weMORI you can fund high-impact, community-driven forest projects from all over | P
+- The Complete Apple Watch Developer Course - Learn To Code | 2014, 780 backers, succ | Learn to build real apps for Apple Watch. Make wearable software using | G
+- LIBRARY FOR ALL: a digital library for the developing world | 2013, 763 backers, succ | Unlocking knowledge to those living in poverty by providing access to ebooks | N
+- brew test-bot | 2013, 755 backers, succ | An automated review and testing system for the Homebrew OS X package | B
+- FIXD: Your car is talking to you, are you listening? | 2014, 750 backers, succ | FIXD helps you better understand your vehicle by translating check engine lights | L
+- Projects in Node.JS - Learn Node.js By Building 10 Projects | 2015, 749 backers, succ | A Complete Guide to Master JavaScript Server Programming and its frameworks including | G
+- rails.app | 2012, 739 backers, succ | Let's make Rails on OS X easy again! "Install this .app. Good | B
+- ArmorVPN: The easiest way to use a VPN & protect privacy | 2017, 735 backers, succ | ArmorVPN makes it as easy as possible to use a VPN, so | L
+- Let's Add a Million Missing Words to the Dictionary | 2015, 726 backers, succ | Let's give a million missing words their rightful places in the dictionary. | G
+- Other World Mapper – Map design software | 2014, 724 backers, succ | Allows RPG gamers, authors and developers to create detailed fantasy maps quickly | N
+- Instrument Bible: Learn to Play Any Instrument 🎹 | 2019, 719 backers, succ | A new app for music education. Instrument Bible is a virtual fingering | N
+- The Jolly Roger Telephone Co. | 2016, 718 backers, fail | Tired of telemarketers? Now you can turn the tables on them with | L
+- Symbolicons Pro: Your friendly, versatile, go-to icon set. | 2017, 709 backers, succ | Over 6,000 thoughtfully designed icons that are perfect for UI design, website | B
+- RPG Academy - From Zero to Creating Games | 2018, 709 backers, succ | World's first on-demand curriculum to teach ANYONE how to code and build | G
+- Little Hackers: Learning to Code for Early Readers | 2021, 709 backers, succ | A fun, interactive experience that uses a workbook and augmented reality to | L
+- Learn Game Programming (codeschool.org) | 2012, 702 backers, succ | Learn game programming from a video series for novice programmers and non-game | G
+- Trsst: a distributed secure blog platform for the open web | 2013, 701 backers, succ | Looks and feels like Twitter but built for the open web: encrypted | P
+- Pattarina - Schnittmuster-App / Sewing pattern transfer app | 2019, 698 backers, succ | Schnittmuster nie mehr drucken, kleben oder abpausen / No printing and taping | N
+- myBivy | 2015, 694 backers, succ | MyBivy helps our nation's protectors sleep at night through intensive body tracking, | N
+- Reader: Dragging science publications into the 21st century | 2015, 692 backers, succ | Transcend the page and navigate research with deep context and collaboration. | N
+- Krita: open source digital painting / Accelerate Development | 2014, 690 backers, succ | Krita: Eight hours to go! Get the special reward! Pro open source | L
+- FRICKbits: your data is now art on your iphone | 2014, 681 backers, succ | It’s your life, take back your data and turn it into art. | K?
+- Learn WordPress! | 2013, 678 backers, succ | A complete, intuitive, and easy to follow course on WordPress, Web Design, | G
+- Explore Campaign Finance | 2015, 678 backers, succ | A groundbreaking visualization of who gives money to federal politicians. | G
+- Junto - A New Breed Of Social Media | 2019, 678 backers, succ | Our goal is to inspire authenticity and expression in its purest form. | P
+- Barrett Brown's Pursuance Project | 2018, 677 backers, succ | We're building encrypted software to amplify the efforts of activists, journalists, & | P
+- The Most Comprehensive Book on Multiplayer Game Development | 2016, 674 backers, succ | Want to write The Next Big MOG? This book will help you | G
+- Build Your Own Airbnb with Ruby on Rails & React Native | 2017, 665 backers, succ | A Programming Project for Startups & Entrepreneurs. Learn how to build YOUR | G
+- Symfony 5: The Fast Track | 2019, 663 backers, succ | A step by step book about writing applications with Symfony 5 | G
+- Everydisk – Easily access all your computers, from anywhere. | 2013, 655 backers, succ | An app for Mac or PC that gives you full, direct access | L
+- Bee Health Guru - a smartphone app for beekeepers | 2019, 653 backers, succ | The Bee Health Guru: Helping Beekeepers Keep Healthy Bees. A smartphone app | N
+- RapidSOS One-Touch-911 | 2015, 647 backers, succ | Award-winning technology to bring 911 to the 21st Century, with one touch | L
+- ModernSam 🎲 RPG app for focus, growth, and self-care | 2022, 640 backers, succ | Step into the immersive fantasy self-care journey of a lifetime | T
+- Explore with Imray – share your sailing story | 2021, 639 backers, succ | A digital library of cruising information plus a social space to tell | N
+- Python 201: Intermediate Python | 2016, 637 backers, succ | I'm writing a Python programming book that covers intermediate level Python techniques | G
+- The Joy of jQuery | 2013, 635 backers, succ | An intuitive, fun, and easy to follow e-book that teaches the basics | G
+- Zero Codes Last Edition - DIY App Builder for Everyone | 2020, 632 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- KNIT&NOTE | 2023, 631 backers, succ | Everything you need for knitting and crochet in one beautiful app | N
+- Azimuth Climate Data Backup Project | 2016, 627 backers, succ | We're backing up US government databases on climate change and the environment | N
+- MINSKY: Reforming economics with visual monetary modeling | 2013, 620 backers, succ | Computer program for building & visually simulating dynamic, monetary economic models. A | N
+- Akira, The Linux Design Tool | 2019, 616 backers, fail | UX/UI Design application for Linux | B
+- James Burke Connections App | 2016, 607 backers, fail | James Burke is renowned for his ability to find intriguing connections among | K?
+- Impakt: One-Click Ethical Shopper | 2017, 602 backers, succ | The Impakt Browser Extension uses public data and news articles to align | K?
+- Customatic - Make Windows 10 look and work the way you want. | 2016, 600 backers, succ | We're adding many long-requested features to Windows ranging from its appearance and | L
+- Shout Around! - The Essential Convention App | 2017, 598 backers, succ | We are revolutionizing the convention going experience, changing the way people make | P
+- Tickle: Learn to Code to make iPhone+iPad Apps and Games | 2014, 594 backers, succ | Programming that's as fun and easy as playing with LEGOs! Learn to | L
+- The Joy of PHP Programming (e-book and course) | 2012, 584 backers, succ | An e-book with files to teach PHP programming through a series of | G
+- SketchChair: Furniture Designed by You | 2011, 584 backers, succ | An open-source tool that allows anyone to design and build their own | K?
+- Quickstarter: File Stapler - a handy desktop tool | 2018, 581 backers, succ | A tiny open source digital tool that staples files together, to help | N
+- Heart Disease Prevention In A Smartphone App / Cardiia | 2017, 579 backers, succ | Detecting cardiac diseases with a simple smartphone, without the need for external | K?
+- Litterati - A Mobile App to Track & Reduce Litter | 2017, 574 backers, succ | We're designing a mobile app that identifies, maps, and collects the litter | P
+- GNUstep Project | 2013, 572 backers, fail | GNUstep is a free software project which seeks to implement the Cocoa | B
+- Learn Mobile Game Development by Building 15 Games | 2015, 572 backers, succ | Hands-on online course to learn iOS and Android Game Development from total | G
+- HeartMob | 2015, 572 backers, succ | HeartMob is a platform that provides real-time support to individuals experiencing online | P
+- Ameelio: The Free Prison Communications Platform | 2020, 571 backers, succ | Disrupting a captive industry to reconnect the incarcerated with their loved ones | N
+- Local Food App | 2019, 571 backers, succ | A direct-sales App for small farmers globally / Consumer local pocket food | P
+- The New and Improved Flask Mega-Tutorial | 2017, 569 backers, succ | I'm writing a revised and updated version of the Flask Mega-Tutorial for | G
+- Protect Your Content Anywhere on the Web: Privly | 2012, 565 backers, succ | Privly allows you to seamlessly view and post encrypted content on any | P
+- Beelinguapp: Learn any Language! | 2016, 559 backers, succ | An audiobook app that shows texts in two different languages side by | L
+- Tynker: Let Any Child Create Mobile Games | 2015, 557 backers, succ | A platform for kids of all ages to design and build interactive | L
+- CropSwap - Trade Fruits and Vegetables Hyper-locally. | 2017, 556 backers, succ | App to trade homegrown, perfectly ripe heirloom fruits and vegetables in our | P
+- Python for Entrepreneurs [ video course ] | 2016, 555 backers, succ | Building an online business is about more than just the product. This | G
+- A mobile app for the celiac & gluten-free communities | 2019, 545 backers, succ | Dine safely. Locate gluten-free beer. Connect with each other. Discover new recipes. | P
+- Black and Mobile: The Culture Delivered | 2019, 543 backers, fail | A delivery service that provides advanced technology to Black-Owned restaurants so anyone | P
+- Kickstarter Gold: Social Media Zero by 1 Second Everyday | 2017, 539 backers, fail | Be the first to get our new subscription service and help us | P
+- Timebound: The App That Makes Time Travel Possible | 2017, 536 backers, succ | Live through the most important events in history — in real time! | K?
+- Official Black Wall Street App: Your Guide to Buying Black | 2016, 536 backers, succ | The OBWS App: Search for local Black businesses with ease while connecting | P
+- New Color Scheme Designer | 2012, 529 backers, fail | Amazing tool helping people find best color combinations, 10 yrs online. Our | B
+- New Drag n' Drop Mobile App Creator | 2016, 525 backers, succ | Our platform will let you create awesome mobile apps for iOS, Android | L
+- CodeScty - Like Schoolhouse Rock for Computer Science | 2019, 524 backers, succ | CodeScty uses original hip hop music & videos to teach foundational computer | G
+- Ignition: A Social Retro Gaming OS for the Raspberry Pi | 2014, 523 backers, succ | Ignition is a Social Retro Gaming "OS" for the Pi with features | N
+- apngasm - FOSS Animated PNG tools and APNG standardization | 2013, 522 backers, succ | Animated PNG could have been a standard more than 10 years ago | B
+- SIRCLES / Caring = Sharing ❤ | 2019, 521 backers, succ | Sircles is Yelp meets Facebook for recommendations. No reviews, means nothing negative... | P
+- Factr, the ethical social network. Focus on what matters. | 2019, 513 backers, succ | Ready to escape Facebook? Cast a vote for a safer, saner alternative: | P
+- Schema Migrations for Django | 2013, 507 backers, succ | A new, flexible and modern migrations system built into Django. | B
+- Let’s Grrrow Sidewalk Dog! #backthepack | 2015, 505 backers, fail | Sidewalk Dog is the #1 resource for MN dog lovers & a | N
+- Make iPhone apps + Apple Watch apps with Swift for iOS 8 | 2014, 502 backers, succ | Swift iPhone App Course Bundle - Learn how to make iPhone and | G
+- Ditch the Dork | 2012, 500 backers, succ | An eBook and PHP programming course for creating websites and applications without | G
+- My Homemaking Mentor - Online Training Academy | 2016, 497 backers, succ | A brand new online training academy that gives you all of the | N
+- RoboKiller App - Stop Telemarketing Robocalls. Forever. | 2015, 496 backers, fail | Join Team RoboKiller, winners of the FTC's Robocalls: Humanity Strikes Back contest. | L
+- walkzee - A free platform to find & walk local shelter dogs! | 2015, 494 backers, succ | walkzee is the 1st free online platform connecting shelter dogs in need | P
+- Python 101 2nd Edition | 2020, 494 backers, succ | Learn the Python programming language from front to back | G
+- Professional iOS Development - Advance Skills, Get a Job | 2016, 492 backers, succ | The world's first advanced iOS development course with the goal of helping | G
+- Hapi VPN - Lifetime VPN | 2023, 489 backers, succ | Hapi VPN: the next-gen mobile VPN app for secure, private internet access | L
+- Apocalypse Survival Training: an audio fitness adventure app | 2014, 488 backers, succ | We're here to make your workout WAY more entertaining with the first | L
+- Deep Learning With TensorFlow & Keras | 2022, 486 backers, succ | Go from beginner to mastery in Neural Networks with OpenCV’s new course | G
+- EXPLR - Smart Content for Curious Kids | 2021, 485 backers, succ | We create and present videos online to educate, inspire, and empower young | G
+- Change Dyslexia: Combatir dislexia con ciencia y tecnología | 2016, 483 backers, succ | Dos Apps basadas en investigación científica para detectar y apoyar el tratamiento | N
+- FlyInside FSX | 2015, 479 backers, succ | FlyInside places you inside the cockpit of your favorite airplanes and lets | N
+- Complete course: Clone AirBnb with Rails, Bootstrap, jQuery | 2015, 478 backers, succ | A Complete Course teaching how to clone AirBnb in 4 weeks with | G
+- Zero Codes Infinity - DIY App Builder for Everyone | 2021, 470 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- Lib-Ray: Non-DRM Open-Standards HD Video Format | 2012, 467 backers, succ | A free software fixed media format for HD video, based on open | N
+- PebbUp! - Colorful watchfaces for Pebble Time | 2015, 467 backers, succ | New colorful watchfaces for the new Pebble Time every month | N
+- Learn Angular 2 Development By Building 10 Apps | 2016, 467 backers, succ | Learn Angular 2 Development By Building Projects - is a online course | G
+- Brick-A-Pic - Turn an Image into Lego® Bricks | 2014, 464 backers, fail | Convert photos, logos and other images into a LEGO® brick mosaic with | L
+- dizmo, a new revolutionary user interface | 2014, 464 backers, succ | dizmo is a new versatile UI giving you access to an unlimited | U
+- Keep Fish Ranger running and develop new features | 2018, 463 backers, succ | Keep Fish Ranger operating for another 12 months and build new features | B
+- Astonishing Power of High Performance JS, Without Headache | 2015, 462 backers, succ | Stop struggling to code front-end the hard way. React.js is performing fast | G
+- Durandal 2014 | 2013, 460 backers, fail | An open source JavaScript library for creating apps with elegant, clean code. | B
+- Zero Codes - DIY Mobile App Builder 2023 Ed. | 2023, 460 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- XIRKL Social Network | 2015, 458 backers, succ | Finally, a social network that works for its members, not advertisers, so | P
+- SoundJaw - iPad 1 and 2 Sound Booster (iPhone compatible) | 2011, 455 backers, succ | A small device that clips onto your iPad, increasing the volume output. | X
+- Live Positive App from BillionClicks.org | 2014, 455 backers, succ | Positive thinking is key to happiness, creativity, and success. This app promotes | U
+- Learn Python through Nursery Rhymes & Fairy Tales | 2021, 455 backers, succ | Classic stories you know and love- translated into Python code! A fun | G
+- Automating Excel with Python | 2021, 454 backers, succ | Processing Spreadsheets with OpenPyXL and Python | G
+- Create GUI Applications with Python / wxPython | 2019, 451 backers, succ | Learn wxPython by creating simple applications. You will also learn how to | G
+- The Nuclear Fusion App | 2023, 448 backers, succ | A community-building app helping individuals and families find, build, and sustain their | P
+- ActionVFX: Explosion and Fire Effects for your Movies | 2015, 446 backers, succ | Make your film projects stand out with our new line of realistic | B
+- Momentum Planner | 2022, 445 backers, succ | Meet Momentum, the planner app that puts your goals, projects, and schedules | T
+- Zero Codes AI - DIY Mobile App Builder | 2023, 444 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- Python Mini-Degree - 12 Courses to Learn and Master Python | 2017, 441 backers, succ | From Zero to Expert. Learn Computer Vision, Machine Learning, Game Development and | G
+- Data Science Mini-Degree 📈 Learn Python and Data Analysis | 2018, 441 backers, succ | 🔥 Go From Beginner to Data Scientist - Learn Python, SQL Databases, | G
+- Django REST framework 3 | 2014, 440 backers, succ | Awesome Web APIs with Django REST framework 3. | B
+- Virtual Reality Toolkit - VRTK version 4 and beyond | 2017, 439 backers, fail | VRTK is a productive VR Toolkit for making it easy and quick | B
+- RogerVoice Phone engaging the world with the hard-of-hearing | 2014, 438 backers, succ | An app to allow the deaf to phone. The 1st mobile app | L
+- Amikumu: the app to use languages with people near you | 2016, 429 backers, succ | Find and contact people nearby who speak a specific language. / Trovu | P
+- Allwinner VPU support in the official Linux kernel | 2018, 428 backers, succ | Developing and upstreaming complete Linux support for the Allwinner VPU, for hardware | B
+- How to Make a Freaking Apple Watch App - Using Swift iOS 8 | 2014, 427 backers, succ | Learn how to make Apple Watch apps with WatchKit. The beginners course | G
+- Cheerfully Given - Christian Gifts - UK Marketplace Website | 2017, 426 backers, succ | A community-focused marketplace website for design-led Christian gifts from some of the | P
+- Reportlab: PDF Processing with Python | 2018, 425 backers, succ | Learn how to create PDFs using the popular Python programming language and | G
+- Trak Taag Tracker with 80 Year Battery + SOS / Video Button | 2016, 420 backers, succ | Micro Remind & Find Bluetooth Tracker with built-in battery and 1 button | L
+- Speak your new language from Day 1 with Magiclingua | 2019, 420 backers, succ | The first language learning app built for your tongue, not your thumb! | L
+- Rype: Learn Any New Language By SPEAKING It On Day 1 | 2019, 419 backers, succ | Why use fingers when you can speak any language with confidence. | L
+- OpenPhoto, a photo service for your S3 or Dropbox account | 2011, 414 backers, succ | A cloud based open source photo sharing service where you own and | L
+- The Joy of Bootstrap | 2014, 413 backers, succ | Finally, a book as awesome as Bootstrap itself. From the best-selling author | G
+- Awaken: Meditation for Breaking Free From Social Programming | 2017, 411 backers, succ | A transformative meditation app that will both reveal and reprogram your societal | G
+- Learn Real World Machine Learning By Building Projects | 2018, 410 backers, succ | Get started with Machine Learning in no time by learning ML Algorithms | G
+- mymizu：日本からプラごみ問題を無くそう！Your solution to plastic pollution! | 2019, 410 backers, succ | ペットボトルの使用を削減することをミッションにした、 無料で給水できる場所を全国で簡単に探せるサービス。mymizu connects people to free water refill spots across Japan & | P
+- JS Git | 2013, 405 backers, succ | A JavaScript library that allows browsers and other restricted JS environments to | B
+- Warrior Distress APP for Soldiers and Veterans | 2016, 405 backers, fail | Using app technology to stop the 22 veterans a day suicide epidemic. | P
+- The Complete iOS 9 Developer Course - Build 21 iPhone Apps | 2015, 400 backers, succ | An online course to teach you how to code by building iPhone | G
+- Halos and Sins / An Adult Game App to Improve your Sex Life | 2022, 400 backers, succ | Build trust by communicating your deepest desires, explore your sexual personality and | N
+- PiPlay | 2014, 395 backers, succ | The Raspberry Pi Emulation & Gaming Distro | N
+- Modulz—The next step in visual coding | 2018, 394 backers, succ | The visual code editor for designing and building digital products—without writing code. | B
+- Codemurai - App to Learn Programming | 2016, 392 backers, succ | Learn to create games, websites, iOS and Android apps with interactive mobile | L
+- 2020 THE SEMI MODULAR BEAT-MACHINE | 2016, 389 backers, succ | 2020 is a next generation semi modular beat-machine standalone software for beat | N
+- Image Processing with Python | 2021, 383 backers, succ | Learn how to process images using the Python programming language! | G
+- Learn JavaScript VISUALLY (anyone can learn to code) | 2014, 382 backers, succ | It's a beautifully illustrated book that teaches JavaScript fundamentals through Metaphors, Analogies | G
+- Projects in Angular.Js – Learn Angular.Js With 10 Projects | 2015, 382 backers, succ | Learn Angular.Js step by step through the process of building 10 different | G
+- High Performance Django | 2014, 381 backers, succ | Level up your Django skills! Learn how to build and deploy fast, | G
+- Campfire Blaze - Writing Software for Storytellers | 2019, 378 backers, succ | Create and interweave characters, locations, maps, and plotlines into a seamless narrative | L
+- FLUX: Music that is never the same twice | 2014, 374 backers, succ | FLUX is an innovative new app by Adrian Belew that blends music | G
+- The Complete Virtual Reality Game Development Course | 2016, 373 backers, succ | Enroll in the world's most comprehensive online course on VR game development | G
+- A Song A Day: For those too busy to discover new music | 2015, 371 backers, fail | A hand-picked song based on your tastes delivered to your inbox daily. | L
+- The Yes Men Present: The Yes Lab for Creative Activism | 2011, 370 backers, succ | The Yes Men are launching The Yes Lab so activist groups and | N
+- Octalysis Prime - the Gamified Learning Journey | 2016, 370 backers, succ | The Gamified Learning Journey to learn Yu-Kai Chou's latest research in Behavioral | G
+- Rocketboard (Canceled) | 2014, 369 backers, canc | Turn any writing surface into digital streaming and sharing. Powered by the | L
+- WildHelp | 2013, 369 backers, succ | Find help for an injured animal, fast! This app will connect users | P
+- Mutual - The LDS Dating App | 2017, 369 backers, succ | Mutual makes it easier for LDS singles to meet and date. | P
+- reVillager: A Platform for Village Making | 2023, 369 backers, succ | A Tool Kit for Building Real Life Connection, Trust, and Belonging. Because | P
+- TRIBUTE: The Most Meaningful Gift On Earth | 2014, 366 backers, succ | Tribute makes it easy to build beautiful, collaborative video montages that celebrate | P
+- Joy of Angular: A beginner's guide to single page web apps | 2016, 365 backers, succ | Kickstart your understanding of AngularJS, from the best-selling author of The Joy | G
+- Leaf | 2015, 363 backers, succ | Increase your computer's processing speed with our innovative software system and HyperDrive | U
+- StarScribe Astrology Journal | 2023, 363 backers, succ | Your stars, your story. All in one place. A new astrology app | N
+- Arachne: Rapid Web Development for Clojure | 2016, 361 backers, succ | Arachne is a full, highly modular web development framework for Clojure emphasizing | B
+- Zero Code Apps Reloaded - DIY app builder, apps made by you! | 2019, 360 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- Hollaback! | 2010, 356 backers, succ | Hollaback! is a movement dedicated to ending street harassment and assault using | P
+- Art of Memory Software - Learn More in Less Time | 2016, 356 backers, succ | Innovative software that combines ancient techniques with modern technology to revolutionize learning. | L
+- Seeding Inquiry Learning: Online Course in VTS for Teachers | 2017, 356 backers, succ | Help PreK-12 teachers build all students' critical thinking, language, and social skills | G
+- Facets Kids - An App with Smart Films for Smart Kids | 2014, 352 backers, succ | Films have the power to inspire creativity in children, and Facets Kids | L
+- Tap - Unlock Your Mac With Multi-touch And Pattern | 2016, 352 backers, succ | Unlock your Mac with Multi-touch and pattern using Trackpad. | L
+- The Hip-Hop Word Count: A Searchable Rap Almanac | 2010, 349 backers, succ | The Hip-Hop Word Count is a searchable ethnographic database built from the | G
+- Software Craftsmanship Calendar 2016 | 2015, 348 backers, succ | A motivational calendar every software developer will appreciate. | G
+- Joan of Sparc - Empowered and Free! Revolutionary App | 2018, 348 backers, succ | An online community and personal development platform that is changing the paradigm | P
+- Thorium Core Cloud Desktop | 2013, 347 backers, fail | Thorium Core is a commercial distribution of ReactOS, the Open Source Windows | L
+- Branch – vote locally with confidence | 2020, 347 backers, succ | A free, nonpartisan website that informs you on state and local elections. | L
+- LUMINATE APP | 2022, 347 backers, succ | Spreading Light Through Sound | U
+- Metafact. Fact-checking powered by science. | 2019, 343 backers, succ | A new model to help you find the truth. You ask a | P
+- Bootkik: The Revolutionary Business Training App | 2017, 342 backers, succ | AI-driven app delivers college-level business training. Scientifically proven to teach you faster. | B
+- GPS-powered travelopedia | 2017, 341 backers, succ | Thousands of captivating travel articles equipped with navigation technology will turn your | L
+- Lignite Music Player for iOS, Pebble, Apple Watch & iPad | 2016, 339 backers, succ | The only good looking music app in portrait- AND landscape mode! Gesture-driven | L
+- Firestorm: An Open Source forum in Phoenix from ElixirSips | 2016, 338 backers, succ | A Phoenix-based forum and comment system, built from scratch in screencasts, plus | B
+- Improved PostgreSQL support in Django | 2014, 334 backers, succ | Supporting a wider range of awesome PostgreSQL features in Django - including | B
+- wxPython Cookbook | 2016, 334 backers, succ | Learn neat tips and tricks about the wxPython GUI toolkit | G
+- Spitfire Athlete Pro: Strength Training App for Women | 2015, 332 backers, succ | The ultimate strength training app for women by women. | L
+- Shut-App! | 2016, 332 backers, succ | Take a stand. In the face of ignorance and bigotry - don't | U
+- Full-Stack Web Development Mini-Degree | 2018, 331 backers, succ | From Zero to Full-Stack Engineer. Build Web Apps with HTML5, JavaScript, NodeJS, | G
+- School Square: Helping Kids Succeed | 2017, 328 backers, succ | School Square is an online platform that registers, vets, connects, and schedules | P
+- Bk Yoga Club/ Women Owned Body Positive Yoga Studio & App | 2019, 327 backers, succ | Redefining what healthy looks like by creating an online library of yoga | L
+- THE BISCOTTE KNITTING PATTERNS APP | 2016, 326 backers, succ | The Biscotte Knitting Pattern App will generate custom and printable knitting pattern | N
+- MakeVR: 3D Modeling and Printing for Everyone (Canceled) | 2014, 324 backers, canc | The world’s most accessible 3D modeling system for 3D printing, built around | N
+- SQL Programming, the easy way (e-book,iBook and course) | 2012, 324 backers, succ | An e-book, iBook and course that helps to learn, understand and master | G
+- Social Media is broken. Kohort is here to fix it. | 2018, 323 backers, succ | Kohort is a private and secure social network guided by a commitment | P
+- Pride 2.0 - The Next Wave of Freedom for LGBTQ people. | 2014, 322 backers, succ | Pride 2.0 assists LGBTQ people in establishing fantastic self-esteem, health, wealth, and | N
+- Hello Web App: Intermediate Concepts | 2015, 319 backers, succ | Take your web app to the next level. Learn how to add | G
+- Awesome F# Course | 2015, 318 backers, succ | F# made even more awesome! No prior knowledge needed to dive into | G
+- Build your on-demand startup for jobs and freelancers | 2019, 318 backers, succ | Learn how to build your on-demand startup with Rails 6 in 4 | G
+- Learn to Code - Create iOS 10 Apps With Swift 3 | 2016, 317 backers, succ | I'm creating an online course to teach people how to make iPhone | G
+- BeeScanning | 2017, 317 backers, succ | Varroa mites kills bees! BeeScanning reveals the parasite. Tells beekeeper to treat. | N
+- Hallow - Guided prayer and meditation mobile app | 2018, 316 backers, succ | Hallow is a guide to renewing your faith & finding peace through | L
+- the breast express | 2017, 315 backers, succ | pumpspotting is going cross-country to support & show up for breastfeeding moms | P
+- Team Trainiac Triathlon Training Platform | 2018, 315 backers, succ | Finally, an affordable triathlon coaching platform supporting triathletes in their training, connecting | N
+- Glide - Beautifully Simple, Professional App Creation | 2015, 313 backers, succ | Create stunning mobile apps simply by placing text, images and movies in | B
+- Python for Science and Engineering | 2014, 311 backers, succ | Learn how Python is used in modern engineering applications, like image and | G
+- GeoGebra for tablets (iPad and Android) | 2012, 310 backers, succ | GeoGebra on tablets. With your help, it is possible. Dynamic mathematics meets | L
+- The Bike Index: Let's Stop Bike Theft, Together | 2013, 309 backers, succ | We've created an open source bike registry to fight bike theft and | P
+- MindCotine: First-Ever VR Program to Beat Nicotine Addiction | 2017, 308 backers, succ | A mobile app that combines Virtual Reality, Mindfulness, Coping-Skills training and Biofeedback | N
+- Zero Codes Recharged - DIY app builder, apps made by you! | 2020, 308 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- The perFIcT Fitness App | 2016, 306 backers, succ | A fitness app that finds the perFIcT program for you. Achieving fitness | L
+- Detective Dot - Adventure stories for a fairer world | 2015, 306 backers, succ | Adventure stories for kids starring Detective Dot, an 8 year old coder | G
+- The Salty Soldier Website and Mobile App (Iphone+Android) | 2016, 305 backers, succ | A Social Media Website Designed by Veterans, for Veterans. Completely Uncensored, No | P
+- Phantom Open Emoji | 2013, 304 backers, succ | A completely free and open set of emoji that anybody can use | B
+- Wall Street Coder: Anybody Can Learn to Code and Trade | 2019, 304 backers, succ | Learn complete Python trading and coding from scratch. Become an expert in | G
+- MashMe - Become an animated character | 2015, 301 backers, fail | Become an animated character, chat with your friends or create amazing animated | L
+- ScalaQuest - a game to learn Scala | 2017, 301 backers, succ | An online game to learn Scala. Battle Goblins and Wizards and face | G
+- Platonic App - Do what you want, with who you want | 2019, 301 backers, succ | We use the friends you have, to find the ones you need. | P
+- Square Panda Phonics System 2.0 for Kids Learning to Read | 2018, 300 backers, succ | An Award-Winning and STEM.org certified Learning System! Grounded in cognitive developmental research | L
+- XikiHub: The Social Command Line | 2017, 300 backers, fail | Are you a command line user? User-contributed awesome user interfaces for commands! | B
+- Modkit.io - The Internet of Everything for Everyone | 2016, 299 backers, canc | Modkit.io is an event driven and multi-threaded programming language for the Internet | B
+- Jupyter Notebook 101 | 2018, 299 backers, succ | Learn everything you need to know to use Jupyter Notebooks effectively. | G
+- The dating app to not waste time. | 2020, 299 backers, succ | Bridging the massive gap between traditional matchmakers and existing time-consuming dating apps. | P
+- Webcloak: Advanced Web Security and Online Privacy | 2014, 296 backers, succ | Webcloak is an advanced USB stick that allows you to anonymously browse | L
+- TurboVote makes it easy to vote from home | 2010, 295 backers, succ | TurboVote makes it easy to vote from home and sends text and | L
+- Learn 5 Best Mobile Development Frameworks | 2017, 295 backers, succ | Learn 5 Best Mobile Development Frameworks (Ionic, PhoneGap, React Native, JQM and | G
+- How To Create A Successful App Business | 2014, 293 backers, succ | EVERYTHING you need to create a successful App Business. Including, what to | G
+- On Top: Sexuality Education Platform | 2019, 293 backers, succ | Empowering, Comprehensive, Evidence Based, Holistic, Shame-Free, Straight Forward Sex Education. | L
+- Learn Web Development - A Visual and Interactive Course | 2015, 292 backers, succ | Create your own web apps with Ruby on Rails. Learn by doing | G
+
+## B. Kickstarter apps, software and web, places 331 to 833, after a word filter took out courses, social networks, marketplaces, games and religious apps (330 rows)
+
+- Qc musique | 2020, 292 backers, succ | Plateforme web de diffusion musicale ''Responsable'' 100% québécoise, redonnant les bénéfices directement | G
+- Untranslatable: A Multilingual Urban Dictionary. | 2019, 292 backers, succ | A multilingual dictionary, that doesn't just tell you what something means, but | L
+- edshelf - Socially curated directory of education technology | 2014, 290 backers, succ | A socially curated directory of websites, mobile apps, desktop programs, and electronic | L
+- A New Global UFO Database | 2014, 290 backers, fail | The Mutual UFO Network has designed a new system to capture UFO | P
+- Mount Dream: Test Your $1,000,000 Idea For Just $100! | 2014, 287 backers, succ | Get feedback on your business idea from your target audience before you | P
+- Resist, Persist, Fight. BuyBlue. | 2017, 286 backers, succ | Are you tired of corporations using your money against you and the | L
+- xpression camera: breaking the mold of virtual communication | 2021, 286 backers, succ | Boldly reimagine your onscreen likeness in real time while using Zoom, Twitch, | L
+- The connected body suit that watches over your horse 24/7 | 2016, 285 backers, succ | Equisense Care is a connected body suit which enables the rider to | N
+- Digital death prep in 30mins Whenn® | 2023, 284 backers, succ | Help next of kin find your accounts after death. Share utilities, insurers, | N
+- Judo Math: Making a Difference | 2015, 282 backers, succ | Bring Judo Math's innovative program online, providing kids and teachers the resources | G
+- Zero Codes Ypsilon - DIY App Builder for Everyone | 2022, 279 backers, succ | With our tool anyone is able to create incredible apps and now | L
+- StoryTribe: The Storyboarding App | 2023, 278 backers, succ | StoryTribe is a web-based storyboarding application that will help you make a | L
+- Make a Better CoffeeScript Compiler | 2012, 277 backers, succ | Rewrite the CoffeeScript compiler with proper compiler design principles and a focus | B
+- Save Sitegeist | 2014, 277 backers, fail | We want to save Sitegeist, an app that presents local information visually. | U
+- Marvelous Machines: Augmented Reality Children's Book | 2016, 274 backers, succ | A fun augmented reality children's book. Let's explore hidden worlds together! | G
+- Bycle — iPhone bike mount+app that integrates map+video. | 2016, 274 backers, fail | The first bike mount that allows you to use your iPhone's GPS | N
+- Tiny Souls App - Teach your child to be courageous & kind! | 2022, 274 backers, succ | Instil upstanding values like kindness, patience & courage by using Tiny Souls | L
+- #SaveTheData - Digital Open Source Data Visualization | 2019, 270 backers, succ | Accessible for everyone - even non-techs | L
+- Live Streaming App for iPhone & Broadcaster Software Mac/PC | 2017, 263 backers, succ | Create amazing Facebook live videos. Broadcast live to YouTube and more. Free | L
+- Online Training: Make Apps and Sites Accessible to All | 2014, 262 backers, fail | Help us create online training to make the web accessible to people | G
+- FairBear: Motivate, empower and teach children with one App! | 2016, 261 backers, fail | FairBear takes the current parenting model step ahead with exclusive fair reward | T
+- Talky — The First Truly Simple Video Chat | 2015, 260 backers, fail | Simple video chat and screensharing for groups. Oh, and we’re open sourcing | P
+- Miramir - New Social Ecosystem for Change | 2016, 259 backers, succ | A new alternative social ecosystem and portal to unite those who care | P
+- Scratchbac: The Proximity-based Social App | 2021, 259 backers, succ | Meaningful Interactions & Resource Sharing Near You | P
+- MATCHOLOGY: Wedding submissions made simple | 2017, 254 backers, succ | Matchology is a powerful new tool that saves you time by matching | B
+- Home To Home™ | 2020, 251 backers, fail | An online program for pet rehoming that keeps animals in loving homes. | P
+- APOYA AL AUTO ELÉCTRICO MEXICANO | 2021, 251 backers, succ | Prototipo Eléctrico Formula SAE de la UNAM | G
+- COSIGN - The Lifestyle App that Pays! | 2014, 250 backers, succ | COSIGN empowers you to turn your photo into a shoppable post on | P
+- Blossm - The Plant Swapping App | 2021, 249 backers, succ | A mobile app that connects you to friends, neighbors and communities through | P
+- Squawk Squad - Global Change Education Product | 2020, 247 backers, succ | "Think Global, Act Local": raising a nation of kaitiaki through environmental learning | G
+- Trickits App | 2014, 246 backers, succ | Get kids to go outside with the Trickits App, a creative adventure | G
+- Fixers Collective | 2010, 244 backers, succ | Fixers’ Collective is a social experiment in improvisational fixing and mending. The | P
+- Mapping with Drones | 2014, 243 backers, succ | We are bringing mapping to the masses. Our site will provide users | B
+- Hip Money App & The FU Movement | 2016, 243 backers, succ | An app that helps people better their financial futures, while saying FU | P
+- Have Santa Text Your Child This Christmas! | 2015, 243 backers, succ | Santa needs your help! | L
+- COMBY - Share the Music | 2019, 242 backers, fail | Simply create a party with all your friends, let everybody add songs | P
+- MxRP - Mixed Roleplay | 2020, 237 backers, succ | A roleplay site for fandom and original content. | P
+- Optonaut - 3D Panoramas with your Smartphone | 2015, 235 backers, fail | Optonaut lets you record Virtual Reality panoramas using just your smartphone in | L
+- Help Yappy.im grow - Android SMS from computer or tablet | 2016, 235 backers, succ | Help grow the user-base of www.Yappy.im | P
+- Innovation Women: Technical & Entrepreneurial Speakers | 2014, 235 backers, succ | More visibility for entrepreneurial & technical women. For event managers - less | G
+- Apothewell: Your Family Medication Companion | 2022, 234 backers, succ | An easy to use app that helps you manage your parents and | N
+- Civitist — En app du kan forbedre din by med | 2019, 230 backers, fail | Magasinet KBH udvikler en ambitiøs smartphone-app som du kan bruge til at | P
+- Jaspr - An app to bring cash-free trade to the digital world | 2017, 229 backers, succ | Jaspr makes finding great trades easy, fast, and fun, helping you save | P
+- Bokeh: Private, ad-free, and user-funded photo sharing | 2019, 229 backers, succ | An Instagram alternative to share photos with friends and family privately, see | P
+- Spriter 2: Alchemist | 2020, 229 backers, fail | A Powerful Procedural 2D Animation and Content Creation Expansion Suite | B
+- Cybersecurity E-Degree | 2020, 229 backers, succ | Master the concepts of White Hat Hacking, Penetration Testing, Cloud & Network | G
+- PIVOTtheWorld | 2015, 228 backers, succ | PIVOT is an app that lets you see what a place looked | K?
+- Cyber Shield | 2018, 228 backers, succ | Development of a sandbox for everyone: secure surfing and e-mailing / Entwicklung | L
+- KeepAppy: the App that puts wellness in your pocket! | 2019, 228 backers, succ | KeepAppy is a multi-featured preventative wellness toolkit that empowers users to take | L
+- MyBookTable 3 | 2016, 227 backers, succ | The #1 WordPress Bookstore Plugin is about to get even better. | B
+- QUOUCH. Couch-surfing for queer people and women. | 2023, 227 backers, succ | It's finally here: Sleep on other queer peoples couches around the world. | P
+- YaCyPi - Turnkey Raspberry Pi based Internet Search Engine | 2014, 226 backers, succ | YaCyPi will be a turnkey solution for the Raspberry Pi to turn | N
+- MyBookTable WordPress Bookstore Plugin | 2013, 224 backers, succ | A WordPress Plugin to help authors sell more books and make affiliate | B
+- Orcasound - Listen for whales | 2017, 224 backers, succ | A new app for hearing ocean sounds, both live and recorded. Listen | N
+- WeCO - The Collaborative Network For Change Makers | 2016, 224 backers, fail | Own Your Gift. Find Your Tribe. Live Your Purpose. | P
+- Prepps – A Mobile App That is Empowering Students | 2021, 224 backers, succ | Digitally connecting students with a wider range of colleges. Increasing opportunities for | G
+- The Virtuals™: High Tech Heroes To Engage & Inspire Kids | 2014, 222 backers, succ | Through the magical technology of augmented reality (AR), 3D superheroes inspire kids | P
+- Postalpix / We Are Over 100% FUNDED! | 2017, 222 backers, succ | Thank you to all of our BACKERS, from California to New York, | L
+- CrystalEyes App - Identifying Crystals with a Snap | 2021, 222 backers, succ | Crystal Identification App | N
+- Gone West - Sustainable Travel for Everyone | 2017, 221 backers, succ | Book your flights, accommodation and activities with us and we'll plant trees | P
+- Caring Men Global Mobile App | 2023, 221 backers, fail | Educating Men When Cancer Strikes The Family | G
+- Automated Medical Record for Patients and Doctors | 2015, 217 backers, succ | The POEM Record is an automated app that retrieves and processes your | L
+- LAST ALERT - Find Your iPhone \\ iPod (Even when it's dead) | 2012, 216 backers, succ | LAST ALERT is an iOS app I'd like to develop that will | L
+- BoardSeat - Who's On Your Board? | 2015, 216 backers, fail | Because you don’t have all the answers. And everyone, at any stage | P
+- TravelerBuddy │hassle-free travel | 2016, 214 backers, succ | TravelerBuddy is an elegantly designed, innovative and intuitive travel-management-tool by and for | B
+- PoolScout - The Future of Pool Safety | 2023, 214 backers, succ | Keep Your Toddlers, Pets and Family Safe with Real Time AI-driven Alerts | N
+- PMR Street | 2016, 213 backers, succ | PMR Street, l'application GPS dédiée aux personnes à mobilité réduite. PMR Street, | P
+- Wristruments for Guitar | 2020, 213 backers, succ | Guitar right from your smartwatch. | L
+- Credit Union Match | 2015, 212 backers, succ | Helping consumers find the best credit union for them. | P
+- Kitchen Appetite: unlocking the magic of great meals | 2019, 212 backers, succ | A new mobile app that uses the camera on your phone to | L
+- TiM: More life, less paperwork. | 2016, 211 backers, succ | Let TiM fill out your Startwork Packet for you. A software solution | B
+- Save time, Save Money, Create Gorgeous PowerPoint Slides | 2020, 210 backers, succ | SHARPSLIDE: The secret to creating gorgeous, professional presentations, created by one of | B
+- What's your Future Anything? Join our Tutoring Revolution. | 2016, 207 backers, succ | We believe that every young person deserves an equal opportunity to become | G
+- Planit - Day planning so simple, even your mom will use it! | 2013, 206 backers, fail | Planit is a planner app for the iPhone that is super minimal, | T
+- Kalabox. Advanced Web Tools for the People. | 2014, 206 backers, succ | Advanced web tools now belong to the people, through Kalabox, an integrated | B
+- /Crowdring, a mobile organising tool | 2013, 206 backers, succ | What if people around the world could sign a petition for free | P
+- Footballinclusive: Where Football Fans Unite | 2016, 206 backers, fail | Footballinclusive is the first user-generated football encyclopedia. Created for the fans, by | P
+- Personalized Health & Nutrition Coach Powered by Your DNA | 2018, 206 backers, succ | A revolutionary new approach to highly personalized health, nutrition & wellness for | L
+- illumu – The App for Life | 2020, 205 backers, succ | illumu helps you attain, sustain, or enhance emotional wellbeing | P
+- Personal Values Assessment | 2019, 204 backers, succ | An online assessment to help you explore your personal values. Based on | L
+- 100 enhancements to SuiteCRM in 400 days - open source | 2014, 203 backers, fail | SuiteCRM is the world's best open source CRM application. We plan to | B
+- MyAgriscapePro: Growing Food ~ Made Easy | 2015, 203 backers, succ | MyAgriscapePro makes growing food easy. An innovative Micro-Climate garden planning tool, custom-fit | T
+- ▌▀▐▐GLI.TC/H 2112!?▐▐▀▌▌▐▀▀▄▄▀DIT.a▀▀▀Do▄it2gatherAGAI▀NN▀▀▀ | 2012, 202 backers, succ | GLI.TC/H is a free & open event celebrating g͟͏l̨í̵͠t̸̕͡c̸͞h̴̨͜e͏͏͏͏̛͟s̛͟͠! Artists, educators and | G
+- Improve your posture effortlessly with Brightday Software | 2019, 200 backers, succ | No Gadgets. First ever AI-based posture software. Replace pain & fatigue with | L
+- Bounce House / E-commerce for services | 2020, 200 backers, succ | Easily sell 1:1 sessions and group classes online. | B
+- Cents - Debt elimination mobile app for IOS and Android | 2017, 197 backers, fail | Cents is a mobile app that rounds up debit/credit card purchases to | L
+- Turtle Friend - A Conservation App Invented by Kids | 2015, 196 backers, succ | A free app invented by 8-year-olds to watch, track, and protect sea | P
+- Raspberry Pi Network Configurator – PiConfig | 2015, 195 backers, succ | The ultimate network configuration tool for your Raspberry Pi© | B
+- qutebrowser v1.0 with per-domain settings | 2017, 195 backers, succ | qutebrowser is a keyboard-focused web browser. With this Kickstarter, I want to | L
+- Barry Tales Mobile | 2017, 195 backers, fail | Barry Tales Mobile will allow you to enroll at Bearhouse College. You | G
+- Simply Tripreports | 2018, 195 backers, fail | A web database for flight review videos and written flight reports. \r | P
+- Giddy Music App | 2020, 195 backers, fail | Giddy is a unique streaming app that brings your favorite music and | P
+- Kikori App / Supporting Teachers this Fall | 2020, 195 backers, fail | Hundreds of experiential & social emotional learning activities for student well-being & | G
+- Fasetto - Sharing files instantly anywhere online or offline | 2013, 194 backers, succ | Share all file types across all devices/platforms instantly without additional hardware/software, and | L
+- Kidokey • safe and distraction-free wi-fi box for kids | 2014, 194 backers, fail | Kidokey is a wi-fi box that empowers kids to explore the Internet | L
+- Operator, a News Reader that Circumvents Internet Censorship | 2013, 192 backers, fail | RSS news reader which uses the Dust blocking-resistant protocol engine to deliver | L
+- Type1D App for Diabetes Management | 2015, 191 backers, succ | The only comprehensive app that lets you team-manage type 1 diabetes. | P
+- BreatheAware / The Power Within You | 2014, 191 backers, succ | Next generation health and human performance technology for breathing, posture and mindfulness | T
+- Thankband: Tracking Acts of Kindness | 2017, 191 backers, succ | Thankband lets you track the story of your random acts of kindness | P
+- dashingDev | 2020, 190 backers, succ | a card deck that guides programmers | B
+- VGC Illustration: the drawing app of the future | 2021, 190 backers, succ | Vector graphics software... reinvented! Featuring shared boundaries between paths, n-way joins, sculpting | G
+- TEDDY FOOD: A new way to make homeless pets happy. | 2017, 189 backers, fail | Feed homeless animals online, see the results on video streaming, and get | P
+- Portland Afoot: The App! | 2012, 188 backers, succ | We've shot past our goal! Now we just want everyone to be | N
+- assist-Mi - The revolutionary disability access app | 2015, 187 backers, succ | Real-time assistance for the disabled user on the go. This is a | P
+- Linute: making later happen now | 2015, 187 backers, succ | Linute: your new favorite mobile app. see what your friends & places | P
+- Inclusive Toolkit: tools for iOS & OS X app accessibility | 2015, 184 backers, succ | The Inclusive Toolkit is a set of tools to help iOS & | B
+- RAD Basic: a 100% compatible Visual Basic 6 solution | 2021, 184 backers, fail | Load your vbp without migration and continue working with your VB6 projects. | B
+- Nothing But Net | 2014, 183 backers, succ | Nothing But Net will bring basketball back to the neighbourhood by hanging | G
+- Open Source Bug Tracking | 2012, 183 backers, succ | BugKick - Free, open, and simple bug tracking. | B
+- From Idea to App Store - A Complete Guide from an  Insider | 2016, 183 backers, succ | Turn your app idea into reality without the technical know-how. An online | G
+- Lumenate: The Psychedelic Meditation App | 2020, 183 backers, fail | Fall effortlessly into a calming and immersive journey of self-discovery, neurologically guided | G
+- Pictodon Character Portrait Designer | 2015, 181 backers, fail | Make great-looking custom portraits of your own original characters. | L
+- Create your own AI bots: Lead the Next GPT AI Revolution | 2023, 181 backers, succ | Everything you need to build AI bots including fine tuning on your | B
+- UNO - The Science of Archery | 2014, 180 backers, fail | With the UNO iPhone archery app archers around the world save millions | P
+- CoinTent: Sustainable Ad-Free Web (Canceled) | 2016, 180 backers, canc | Enjoy the entire web ad-free while supporting the sites you love. | N
+- Regular Expressions Magnet Collection & Guide | 2020, 180 backers, succ | A collection of fridge magnets featuring common regular expressions + a guide | G
+- NYC Type | 2012, 179 backers, succ | NYC Type tells the ongoing story of New York City through the | P
+- Thriver+: An App to Design and Live Your Best Life | 2020, 179 backers, succ | Don’t just listen to the world’s most inspiring people... turn their life | T
+- Linux Mastery: The Complete Linux Training Program | 2021, 179 backers, succ | The Complete Linux Training Program to Master Cloud, DevOps, and Software Development | B
+- Newsvoice: Crowdsourced election coverage to unify the world | 2020, 178 backers, succ | Free independent news app with dashboards for everything around the U.S. elections. | P
+- Champions Keep Score | 2021, 178 backers, succ | A Jiu Jitsu Tracking App brought to you by @studentofbjj | T
+- GESTURES: Most Intuitive Gesture-based Camera App iPhone/iOS | 2013, 177 backers, succ | Capture your beautiful moments in life effortlessly using simple gestures without clutter | L
+- MiiRyde - The App That Connects You with a Designated Driver | 2015, 177 backers, canc | Get home safely in your own vehicle. MiiRyde makes designated drivers affordable, | P
+- StoryPress: Human History, Told through Personal Stories | 2013, 176 backers, succ | Integrate photos and music into StoryPress, a free app that helps people | L
+- The Bucketlist App | 2014, 176 backers, succ | Your goals made possible. Be inspired by 400,000 plus success stories, and | L
+- ZenyPass, simplify and secure your online life. | 2016, 176 backers, succ | Are you struggling with your passwords? ZenyPass is an open source application, | L
+- The Billion Seconds Institute: A Collective Learning Network | 2021, 175 backers, succ | Join the long-term initiative that wants to help you expand the ways | G
+- Casablanca.AI: Your Virtual Webcam | 2023, 175 backers, succ | Experience authentic video calls with real eye contact. | L
+- CooMo Travel | 2016, 174 backers, succ | The first Social Interactive Traveling site where users can build their personalized | P
+- Pursuit App | 2022, 174 backers, succ | We make healthy home cooking a habit. | L
+- StorySnap: Your voice, their stories... in a snap! | 2015, 173 backers, fail | The easy way to be present for story time anytime, wherever you | L
+- New Boost Note | 2019, 173 backers, succ | The open-source markdown editor loved by more than 600k developers. | B
+- Secular Women Work Conference | 2015, 172 backers, succ | We are proud to introduce the Secular Women Work conference, a conference | G
+- CrowdLobby: Giving Everyday Americans Access to Lobbyists | 2018, 172 backers, succ | We combine many small contributions to hire professional lobbyists on behalf of | P
+- DiveViz: App for Underwater Visibility and Dive Conditions | 2020, 172 backers, fail | All the info you need to plan your dive! Local reports from | P
+- Authorized DEVO Synthesizer and Robot Maker App , DEVOBOTS | 2012, 170 backers, succ | DEVOBOTS: is a DEVO Synthesizer featuring unreleased DEVO sounds coupled with a | G
+- GreenAdvisor - The TripAdvisor for the environment | 2015, 170 backers, fail | The GreenAdvisor app will empower consumers to pressure businesses and institutions to | P
+- BlocksCAD: Easy 3D CAD for Kids & Adults, Open-Sourced | 2014, 169 backers, fail | BlocksCAD, specifically designed for STEM education, makes 3D printing easy and fun | L
+- makeena - earn cash for shopping healthy & sustainable! | 2014, 169 backers, succ | A hip, new shopping app that saves you $ while helping you | L
+- #INFRA - Make Infrared Photography Great Again! | 2016, 169 backers, succ | World's First Infrared Photography App. Transform your images from drab to fab! | L
+- Paddle: The Future Of Music | 2020, 169 backers, succ | Spotify is for discovering music. Paddle is for sharing the music you | P
+- Goto Browser - The modern way to browse the World Wide Web | 2015, 168 backers, succ | An innovation in web browsing developed by 2 teenagers with a vision | L
+- Baby Book: Record Milestones, Organize Photos & Print Books! | 2014, 167 backers, fail | Make exquisite, printed baby books documenting your child’s milestones and showcasing her | L
+- SkyGuru for Android: Real-Time In-Flight Assistance | 2017, 167 backers, succ | SkyGuru draws on professional aviation data to explain what is going on | K?
+- TravelArk: Travel Blog Archive | 2017, 167 backers, succ | TravelArk is intended to be a long term online archive of Travel | P
+- Nourish: the 1st wellbeing app created by mothers 4 mothers | 2018, 167 backers, succ | Help us launch the Nourish app and revolutionise motherhood. A 'go-to' resource | L
+- Open Hardware Needs a SourceForge of its Own | 2011, 166 backers, succ | ODE is a web-based engineering project management system to facilitate the design | B
+- get the same press releases reporters get! (Suspended) | 2015, 166 backers, susp | revolutionary search engine gets you the same press releases reporters get, at | N
+- Prolifiko: kickstart and continue your writing | 2017, 166 backers, fail | Make 2017 the year you write. Prolifiko is a digital productivity coach | L
+- OuiRun, the Social Running App! | 2018, 166 backers, succ | OuiRun is the first mobile app to find running buddies and group | P
+- Looksery: Real-Time Face Transformation Filters for Mobile | 2014, 164 backers, succ | Our mission is to make your everyday communication fun and exciting. Surprise | G
+- Netup: Speed Up Mobile Internet | 2014, 164 backers, fail | The first Android app that makes Internet on your mobile device faster | L
+- Take Back Your Data with voyURL | 2010, 163 backers, succ | We're raising money to build VOYURL because we believe that people should | L
+- MOCAFI | 2016, 163 backers, succ | Unify with Mocafi: Financial Empowerment for Everyone. The mobile answer for the | P
+- +1 Math: The U.S. Has a Math Crisis. You Can Help. | 2015, 161 backers, succ | Developed by educators, technovators and gamers, +1 Math improves math ability, confidence | L
+- CLI for MySQL/MariaDB | 2015, 161 backers, succ | Client for MySQL/MariaDB with Auto-Completion and Syntax Highlighting. (Not affiliated with Oracle). | B
+- PanoPainter - Paint and Animate in 360 | 2018, 161 backers, fail | An innovative 360 and VR software that helps you create immersive panoramic | N
+- Griffin & Sabine: The Interactive Trilogy, by Nick Bantock | 2015, 160 backers, fail | The international best-selling phenomenon of mystery and intrigue is coming to your | G
+- Cloverleaf: Built on the Powerful Open Source RISC OS | 2020, 160 backers, fail | An alternative operating system for PC-lovers built on the powerful RISC OS | B
+- Know Your Numbers | 2014, 159 backers, succ | Helping you memorize your most important contacts' phone numbers. | L
+- Menu and Hours: An iPhone App | 2011, 159 backers, succ | All the information you want about restaurants (menus, hours, contact info) with | L
+- Komae - What could you do with FREE babysitting? | 2015, 159 backers, succ | Komae is a social app giving you the tools you need to | P
+- Fast Type - The World's Smartest and Easiest Keyboard | 2014, 159 backers, fail | Fast Type simplifies the keyboard to only 6 buttons, it has gesture | L
+- VPNGhost / Complete Anonymity / Privacy is your human right | 2015, 159 backers, succ | Do you want american netflix? Are you tired of blocked websites? Do | G
+- Can JRiver Media Center Replace Windows Media Center? | 2015, 158 backers, fail | This already powerful program for TV recording will add support for the | L
+- Zombie Map App | 2014, 157 backers, fail | An app that enables everyone to upload their short Zombie films to | P
+- BALLSTAR | 2015, 157 backers, succ | BALLSTAR is a social database for basketball information and statistics | P
+- Fast Type - The World's Smartest Keyboard now for iPhone | 2015, 156 backers, canc | A new keyboard that makes it faster to type with just 6 | L
+- BudgetPlan - Budget Like a Boss! | 2016, 155 backers, succ | Create a budget based on your paydays. See what you need to | P
+- Dollar Dollar Bill — Bringing Transparency to CA Elections | 2016, 155 backers, succ | California campaign finance information is very difficult for most to access and | P
+- FitterYOU - Jede Minute fitter - Personal Performance-Matte | 2018, 155 backers, succ | Durch die FitterYOU-App in Verbindung mit der FitterYOU-Matte wird jede Trainingseinheit zu | L
+- Spectroscopy Ninja: providing optical spectroscopy software | 2016, 154 backers, fail | 10,000 academics use it for spectral data analysis. Free of charge. All | B
+- Voice Kite: Photo & Voice Legacy Preservation System | 2014, 154 backers, succ | Voice Kite allows you to create your digital legacy and permanently share | U
+- Goodnight Lad (Augmented Reality Children's Book) | 2014, 153 backers, fail | A children's book with a magical twist. Point your phone at a | G
+- blook : kickstart a revolution in writing | 2014, 153 backers, fail | From novice to novelist, blook is a social space for people to | P
+- Rails Composer with Rails Tutorials | 2015, 152 backers, succ | Help us take Rails Composer to the next level and get top | B
+- The Kudos Credits | 2015, 152 backers, succ | A database specifically catered to people working in the Entertainment Industry. Give | P
+- FractalFrog - Video Content Optimizer | 2021, 152 backers, succ | FractalFrog changes how you manage, upload, synchronize, and back up your video | B
+- PreShow - I’m Dying But This Project Doesn’t Have To… | 2014, 151 backers, fail | PreShow is a revolutionary new software that will change the way you | L
+- Novlr. Novel writing. Simply. | 2014, 151 backers, fail | Letting you focus on the writing, Novlr is accessible anywhere, constantly saved | L
+- Apple Mac Pin Set + WWDC 2021 Bonus | 2021, 151 backers, succ | An enamel pin set commemorating the history of Apple's Mac interface & | G
+- Amis by Arras Health: A Comprehensive Mental Health App | 2023, 151 backers, fail | 1 in 4 people are reporting a mental health condition & waiting | L
+- VAYTUS: music streaming indie lovers deserve. | 2014, 150 backers, succ | Vaytus is a curated music streaming service for indie music fans, indie | G
+- Ely™ App - Child Safety Recall Alerts on your Mobile Device | 2014, 149 backers, fail | Ely™ is a Must-Have for Every Parent, Grandparent, Nanny, and Childcare Professional. | L
+- Common Cycle | 2010, 149 backers, succ | Our mobile repair stand empowers cyclists by providing free access to tools, | G
+- GivTree: Revolutionise Charity | 2014, 149 backers, succ | Engrave your name in the future of digital charity fundraising, where a | P
+- Help Move LbNA to a New Home | 2015, 149 backers, succ | The current low-cost hosting provider has been having reliability issues with their | N
+- POCKET REVOLUTION APP | 2017, 149 backers, fail | Help launch the ultimate all-in-one app for the Resistance activists.\r \r Stay | P
+- Oddstreak: Customizable Profitable Sportsbet Picking Service | 2017, 149 backers, fail | The World's First Customizable Picking Service. Cheaper and More Flexible than any | P
+- LET'S SAIL AROUND THE WORLD !! | 2009, 148 backers, succ | I've got the boat, and I've got the plan. Help me get | G
+- 1000 BEES (Canceled) | 2014, 148 backers, canc | 1000 Bees is an app for your iPhone and iPad, that showcases | G
+- The Hawaii Project: Find your Perfect Book | 2015, 148 backers, fail | We find great books you'd never find on your own. Do Good | L
+- Open Source Bug Tracking | 2012, 147 backers, fail | BugKick - Free, open, and simple bug tracking. | P
+- Sofilia: Conversational Software | 2014, 147 backers, fail | We've got your J.A.R.V.I.S. right here. | L
+- AmpuTeach | 2014, 147 backers, succ | Inspired by the many amputee veterans and the increasing visibility of civilian | G
+- Slate: Easily Visualise Spreadsheets | 2013, 145 backers, fail | Slate allows you to visualise the structure of a spreadsheet in a | B
+- Grassroots mapping the Gulf oil spill with balloons and kites | 2010, 145 backers, succ | We're hitting the beaches and hitching boat rides to make aerial images | G
+- ModMath: iPad App for kids w/ Dyslexia, Dysgraphia & ADHD | 2015, 145 backers, succ | ModMath is a free iPad App that helps kids with dysgraphia and | L
+- The Olmose App - Reuse technology for your security | 2016, 144 backers, canc | Repurpose your unused smartphone and turn it into a high-tech security Guardian | L
+- Your Secret Sauce | 2017, 144 backers, succ | Encouraging childhood literacy and creativity. Bringing together kids from all over the | G
+- ME | 2019, 143 backers, fail | ME is a safety first social networking app that connects people in | P
+- Leebre.org - Liberate fiction with free, social publishing | 2012, 142 backers, succ | Let authors automatically format their book, support causes, and get noticed. Foster | B
+- Alpha Zoo mobile app / Unlock 26 alphabet-loving beasties! | 2013, 142 backers, succ | Welcome to the weird and wonderful Alpha Zoo – a fun-packed new | G
+- The Akimbo App - Train Your Mind | 2019, 142 backers, succ | Why just cope with life, when you can thrive instead? | L
+- TheSapience.com - Mastery & Love Of Math For All | 2020, 142 backers, fail | Let's​ help the world love​ and master math through our proven mental | G
+- Free distributed video editor | 2010, 141 backers, fail | Help us build a free video editor with distributed workflow, storage, and | B
+- NumLock: OS X App to Enable Number Lock on Mac Keyboards | 2013, 141 backers, succ | Enable Number Lock (NumLock) on your MacBook or Apple Wireless Keyboard | L
+- REDtext Theater App: Stay Connected; Be Invisible | 2019, 141 backers, fail | We believe that you should have the freedom to respond to critical | N
+- Guide Pro // Mobile App To Simplify Mountain Bike Adventures | 2015, 140 backers, succ | Finding a great ride in a new place is hard enough. We're | L
+- Teachur - Bachelor's Degrees for $1000 | 2016, 140 backers, succ | An accredited Bachelor's Degree for $1000. Because $130,000 just doesn't make sense. | G
+- Lacona - Natural Language Commands for your Mac | 2015, 140 backers, fail | The most natural way to get things done on your computer. Just | L
+- WIFI GRATUIT POUR TOUS A METZ | 2016, 140 backers, succ | Metz, une ville branchée ? En offrant le WIFI Gratuit à tous, | P
+- Healthy PlanEat: Healthy & sustainable food from local farms | 2020, 140 backers, fail | An app to re-energize the connection between communities and local farms so | P
+- Invented: Bring Your Ideas to Life | 2015, 139 backers, succ | A digital magazine app that teaches you how to create technology that | G
+- Paper4Everyone - Write, Show, Share | 2015, 139 backers, fail | Paper4Everyone is the first digital pen&paper solution for agile teams. Share your | B
+- Dadoof - The Mobile App to Care For All Your Memories | 2015, 139 backers, succ | Dadoof™ the patent-pending Storyline™ to care for your memories. Unlike social media, | L
+- IUSO - Giving people inspiration on what to do on the daily | 2017, 139 backers, fail | An app that mixes adventure and meeting new people. By supporting IUSO, | P
+- The AXS Map Mapathon project | 2015, 138 backers, fail | AXS Map Mapathons is a crowdsourcing tool that allows users to blitz | P
+- Simpla: An alternative to the CMS | 2015, 138 backers, succ | Drop-in dynamic content, with new editable HTML elements you can use anywhere. | B
+- UK Christian Chart | 2015, 138 backers, succ | The future home of the UK Christian Chart, video interviews & reviews, | P
+- Avennu.com: Space for Everyone | 2015, 138 backers, succ | Avennu is an online directory and booking system for creative spaces. List | P
+- LATCH: Live and Relive the Appalachian Trail | 2016, 138 backers, fail | Latch allows users to live and relive their Appalachian Trail experiences through | N
+- Cloud Computing E-Degree | 2020, 138 backers, succ | Become a Cloud Computing Professional and master the concepts of Computation, Container, | B
+- Dog Trainer In Your Pocket | 2016, 137 backers, fail | A practical, easy to use dog training app, developed by experts with | L
+- Follow My Vote's Parallel Presidential Election Experience | 2016, 137 backers, succ | In November, we are hosting a mock election in parallel to the | P
+- Bullseye - personalized college advising on web & mobile | 2019, 137 backers, succ | Bullseye connects high school students with top college alumni and personalized technology | P
+- The Agenda. App | 2020, 137 backers, succ | Turning the MAGIC of The Agenda. Period Planner digital, where Period Planning | T
+- MyBookProgress | 2015, 136 backers, succ | Let readers know about your upcoming book while growing your list and | B
+- The Poly Life on Android | 2016, 136 backers, fail | The Poly Life is the first app designed to help poly people | T
+- AI Mastery for Students (& Parents) | 2023, 136 backers, succ | 17 Essential AI Lessons - Crafted by AI Experts & Delivered On | G
+- QR Scanner Rewards App: Get Rewarded Everyday | 2018, 135 backers, succ | Finally an app that rewards you for your daily purchase. Collect awesome | N
+- create kick-ass mobile apps on your smartphone: adsy | 2013, 134 backers, succ | "Now, everyone can create beautiful mobile apps, right on their smartphone. This | B
+- Paperplane: Send Augmented Reality messages to your friends! | 2017, 134 backers, succ | Paperplane is a messaging app. Take your smartphone and surprise your friends | P
+- Open Source Sciter Engine | 2020, 134 backers, fail | Embeddable HTML/CSS/Script Engine for Desktop, Mobile and IoT Software Applications. | T
+- SipSnapp Rips Thru Menus to Get You Beer/Wine Ratings | 2014, 133 backers, canc | SipSnapp is a mobile app you use to snap a picture of | L
+- Put Messages In Their Place With TiLoTag! | 2014, 133 backers, succ | TiLoTag will change how we leave messages and memories for future generations. | U
+- The Social Way To Get A Job. Making Employment Human | 2015, 133 backers, succ | Businesses are struggling to recruit digital talent Jobhop helps by connecting great | P
+- 12Bar for iPad: Create and Share Chord Charts and Set Lists | 2014, 132 backers, succ | Create and share lyrics, charts and sets with your band and friends. | L
+- MakerBeam: An Open Source Building Kit | 2009, 132 backers, succ | Is it the Erector Set of the Internet Age? Or is it | B
+- Adore Your Walls | 2015, 132 backers, succ | Adore Your Walls is an online art advisory service that helps people | B
+- The Bar Surge App / Real-time info on Bars and Restaurants | 2019, 132 backers, succ | Make going out easy by seeing exactly what a bar or restaurant | P
+- iRescue - YOU Could Save a Life --- What could be cooler? | 2014, 131 backers, succ | iRescue™ is a smartphone app which will help locate people after a | L
+- For Keeps | 2015, 131 backers, fail | Free mobile app for preserving your most cherished memories by creating full-featured | L
+- SheStarts: Help Women Start & Grow their Businesses | 2016, 131 backers, succ | SheStarts is working to create a world where women-led companies are valued | P
+- AIDS Memorial Quilt Mobile Web App | 2012, 130 backers, fail | The AIDS Quilt Touch Mobile Web App enables people to browse images, | G
+- Human Atlas 360: A Body Of Reference For Everyone | 2014, 130 backers, fail | Anatomy for Sculptors' Human Atlas 360 is Augmented Reality Interactive Anatomy App | G
+- Calculist | 2016, 130 backers, succ | Calculist is an open-source thinking tool. It's sort of like a spreadsheet | B
+- PerlDancer Book | 2015, 129 backers, fail | PerlDancer is an open-source project for writing web applications. The core team | B
+- Unlogo - The Corporate Identity Media Filter | 2010, 128 backers, succ | Back by popular demand! Unlogo is a web service that eliminates logos | K?
+- PickAsso, l'application de votre association | 2015, 128 backers, succ | PickAsso aide les associations à animer leur communauté grâce à une application | P
+- A digital library to build incredible post-military careers | 2016, 128 backers, succ | The only thing standing between veterans and their next great mission is | G
+- LP Writer - Intelligent Writing Software for Everyone | 2013, 127 backers, fail | Simple way to manage knowledge and information as well as increase productivity. | B
+- Burst Your Filter Bubble With Read Across The Aisle | 2017, 127 backers, succ | Discover the news that's been algorithmically hidden from your social media news | U
+- Safe rideshare service for children (Kiddie Commute) | 2019, 127 backers, fail | Changing the way that children travel - one trip at a time. | P
+- Dovetail: Voice to the People | 2011, 126 backers, fail | Dovetail is a free smartphone app for texting people physically near you, | P
+- iheart poetics : a visual poetry app for iPhone | 2011, 126 backers, succ | An application enabling the creation and sharing of interactive visual poems that | G
+- Irish Speed Vans Application | 2016, 126 backers, fail | Funding For Irish Speedvan and Checkpoint Locations Application for iOS, Android and | N
+- Waterfall Social | 2019, 126 backers, succ | A social media site focused on creators. | P
+- CulSire (Kul-Sire) ~ Where Culture Meets Desire | 2014, 125 backers, succ | An explosion of Urban Lifestyle! We ARE THE HUB for connecting you | P
+- The Ballet Physique Streaming Studio: Online Barre Classes | 2018, 125 backers, succ | Our barre workouts will transform you into the strongest, most exquisite version | G
+- Ergon Training | 2019, 125 backers, succ | The Ultimate Companion App for the Concept2 Ergs - Row, Bike and | P
+- Tastyeasy - The Restaurant Menu Translator App (Canceled) | 2014, 123 backers, canc | Tastyeasy™ will remove the language barrier and empower you to control your | L
+- Cognitive Language Machine- Language Comprehension Toolbox | 2014, 123 backers, succ | Cognitive Language Machine is a project for open education- using Natural Language | B
+- Pixelmash: Easily Create Pixel Art From Photos Or Sketches | 2017, 123 backers, fail | Pixelmash is a new tool for making pixel art easily from photos, | L
+- Blomsterbørsen | 2021, 123 backers, succ | Disrupting the Flower Industry through local, pesticide-free and climate friendly flower-trade | B
+- Chess Peeps -- Chess comes to life! | 2012, 122 backers, fail | Chess Software Featuring Animated Chess Pieces with Attitudes (and Anxieties) | G
+- Cyber-Sentinelle, votre Protection Rapprochée sur Internet | 2016, 122 backers, succ | "Même pour le simple envol d'un papillon tout le ciel est nécessaire." | N
+- Vino Veritas The Perfect Tool to Quality Wine & Experiences | 2016, 122 backers, fail | The Wine App & Guide to easily select Quality wine to suit | G
+- Rails Composer for Rails 5.1 | 2017, 122 backers, succ | Help us update a favorite tool of Rails developers and get professional | B
+- TraceFree - The Very First Virtual Private Browser | 2018, 122 backers, succ | TraceFree is a browser specifically built for privacy that runs in the | L
+- Bold Xchange | 2019, 122 backers, succ | We're making it easier to buy black. An online shop featuring quality | B
+- storieChild: technology + art = your child's storybook | 2015, 121 backers, canc | A storybook for your child in 15 minutes, exclusively through Kickstarter (pre-sales, | L
+- CalmChild: meditations to cope with fear and anxiety | 2017, 121 backers, succ | Developed by a child psychologist, CalmChild teaches children meditations to help cope | G
+- BehaviorFlow / A full-featured app for autism education | 2020, 121 backers, fail | Helping students, teachers, and families find flow in autism education with modern, | P
+- Breakup Workout | 2020, 121 backers, succ | Combining Science and Bodybuilding | N
+- Caring Men Global Mobile App. | 2023, 121 backers, fail | Educating Men When Cancer Strikes The Family | N
+- Gitchain | 2014, 120 backers, succ | Decentralized, peer-to-peer Git repositories aka "Git meets Bitcoin" | B
+- The Open Source Fandom Chat client version 4.13 | 2013, 120 backers, succ | The OSFC improves an existing software client for better stability, new features, | B
+- Didactique 2.0: Find the best tutors and teachers! | 2015, 120 backers, succ | We make private tutoring accessible and affordable for everyone! | P
+- Kizuna- Protect your conversations with confidence | 2020, 120 backers, fail | A distributed, peer-to-peer, non-profit messaging application that prioritizes privacy, security, and user-centricity. | P
+- Mindtree: Meditation made motivating | 2020, 120 backers, succ | The meditation app that plants a REAL TREE for every week you | L
+- WomenTech Global Conference 2020 | 2020, 120 backers, succ | A Mission to Unite 100 000 Women in Tech to Discuss Things | G
+- Jetty, the travel planning app your crew will actually use | 2023, 120 backers, succ | Not your average trip planning app. Let’s Jetty is your type A | L
+- Hubcap: A GitHub client for Mac OS X | 2010, 119 backers, succ | With your support, he will create an app that allows you to | B
+- Student IDeals: Get more when you go out! | 2014, 119 backers, succ | Our app connects students with businesses around campus. Discover great places. Save | P
+- HowMyDoin: The future of feedback. | 2014, 118 backers, succ | Do you really know how you are doing? Meaningful and continuous feedback | P
+- MVMNT APP / What value can you add to the lives of others? | 2017, 118 backers, succ | / Download the app / Get the daily challenge / Make a | T
+- Lucid Dreamer - Carpe Noctem | 2013, 117 backers, fail | The first step to controlling a dream is realizing you are actually | N
+- EXTRAORDINARY: Making the world a better place (free app!) | 2014, 117 backers, succ | STAFF PICK: Every time you eat out, go shopping or do something | P
+- PlantSnap: The App that Identifies Plants in an Instant | 2016, 117 backers, fail | Join us in creating the PlantSnap mobile app! Snap a photo of | L
+- Music Gateway - Empowering Creatives Everywhere | 2017, 117 backers, fail | We’re on a mission to develop the first 360 solution for creative | B
+- LEVEL: Bringing internet cafes to underserved communities | 2014, 116 backers, succ | $10,000 will help us purchase the latest computers and equipment for our | G
+- Ciclogreen: the app that rewards you for cycling. | 2017, 116 backers, succ | Discover the app that rewards you with incredible gifts and discounts for | P
+- Youpendo: What if you could make someone's day, every day? | 2019, 116 backers, succ | Youpendo is an app that allows you to send and receive heartwarming | P
+- Talaysay Tours App: Stanley Park | 2023, 116 backers, succ | Indigenous Oral History Meets Technology | G
+- Graffmap: discover and share street art | 2014, 115 backers, succ | Graffmap lets you upload your pictures of street art on a map | P
+- LDS Mission Prep App: a mormon missionary preparation tool | 2015, 115 backers, succ | Friends nominate friends to complete challenges, post their experiences, engage in motivating | P
+- Explore AgoRa: Connecting Education to The Real World! | 2019, 115 backers, succ | A gamified interactive educational mobile application that incorporates real-life objects into learning | T
+- You Matter App | 2015, 114 backers, succ | YouMatter is an app that allows you to send prepopulated micro-phrases to | P
+- TargetScan App for Android | 2015, 114 backers, succ | Score your targets and analyse the shooting group just by taking a | N
+- Saiku Reporting - Interactive Report Designer | 2015, 114 backers, succ | Building adhoc reporting into Saiku Analytics for Open Source report design and | B
+- mRPG - Second Edition | 2021, 114 backers, fail | We're taking a step further on making mRPG a place where people | U
+- Campo Mexicano | 2018, 113 backers, succ | Creemos que el campo es el futuro de México, por eso estamos | B
+- The Getty-Dubay App: Handwriting Success for Real Life | 2020, 113 backers, succ | Make your tablet and stylus your tools to better handwriting. | L
+- Ballot Buddy: A voter guide app | 2020, 113 backers, succ | We believe giving voters the right tools can close the gap in | L
+- Fictify - A Writing Tool That Prods, Praises And Trash-Talks | 2012, 112 backers, succ | The writing tool that prods, pushes, praises, and trash-talks. | L
+- Nutrition Positive: Nutrition Tracker for the Body Positive | 2015, 112 backers, fail | Goal: design an app that tracks and encourages healthy nutrition without the | T
+- RoundOut - The Social Giving App | 2015, 112 backers, succ | RoundOut is the first mobile app that allows you to donate to | P
+- RunningTrax, Breakthrough App for Training Runners | 2015, 112 backers, succ | RunningTrax is a technological breakthrough, the first app providing automated, personalized running | T
+- ENLI - Augmented Reality Based on GPS and Computer Vision | 2014, 112 backers, fail | Apps for designing a house or any environment that combines augmented reality, | N
+- Puppy Mama Social Media Web App | 2017, 112 backers, fail | Like us, you love your dog. With the Puppy Mama Web App, | P
+- TreeTime: Planting Sustainable Happiness | 2020, 112 backers, succ | A non-profit app to plant and view robust trees in NZ via | P
+- MORE JACQUES COUSTEAU, LESS HUCK FINN | 2010, 111 backers, succ | Help me get the gear needed to keep me safe round-the-world! | G
+- Kakaxi: Experience the story behind your food. | 2015, 111 backers, succ | KAKAXI is a new social networking service that connects farmers and consumers. | P
+- Aprendoaprogramar: Programación para niñ@s | 2015, 111 backers, succ | Queremos enseñar a niños y niñas sus primeros pasos en programación de | G
+- Data Science Foundational Program - 4 Courses and Ebooks | 2018, 111 backers, succ | Data Science Foundational Program that incorporates everything from beginner-level concepts to Real-World | B
+- 23hrs // A Better World Starts With You | 2015, 110 backers, succ | Encouraging and Inspiring teenagers to become positive leaders and contributors to their | P
+- hopshack | 2014, 109 backers, succ | A mobile encyclopedia for discovering and learning about craft beer and breweries. | L
+- FurzAid: Animal Rescue App | 2018, 109 backers, succ | We are developing an app that makes it much easier to take | P
+- TELL - a storytelling app for families | 2019, 109 backers, succ | Narrate and share stories with the kids you love. Treasure them forever. | P
+- Email 5: Open Standards Email powered by Web3 | 2023, 109 backers, succ | A transformative, secure, fully private email experience in a decentralized, spam-free, based-on-rewards | P
+- The Wisdom Gym - For Mens Mental Health | 2023, 109 backers, fail | Workout Your Life with The Wisdom Gym / Mental & Emotional Fitness | G
+- grafi : Communicating Can Be Personal Again | 2013, 108 backers, fail | grafí̱, from the Greek for script, will enable you to email, text | L
+- The Moa is back! NZ's 1st Virtual Bird Park in Otorohanga | 2014, 108 backers, succ | The Otorohanga Kiwi House and Native Bird Park is bringing the NZ | G
+- Moviesandbox - an open-source 3D animation tool | 2011, 108 backers, succ | Moviesandbox is an Open-Source, Real-Time 3D Animation tool. It allows you to | B
+- SecureSelfies: Biometric protection for your personal data | 2014, 108 backers, canc | Putting the power to secure your photos and other personal data in | L
+- benobe - Turn Interests, Passions & Purpose into Paychecks | 2015, 108 backers, succ | We empower people to make smarter career decisions for more successful lives. | U
+- sciNote - Open Source Scientific Notebook | 2015, 108 backers, succ | Organize your scientific data and safely store it in one place. | B
+- Music Jotter: Music Notation Software, Compose Music Online | 2022, 108 backers, live | Compose music online or on your desktop computer. Beautiful graphics & great | L
+- speakEZ: Redefining 'Social Media' | 2022, 108 backers, succ | Bringing people together | P
+
+## C. Kickstarter gadgets and hardware whose words point to software or sensing: the 580 with the most backers (580 rows)
+
+- Pebble: E-Paper Watch for iPhone and Android | 2012, 68929 backers, succ | Pebble is a customizable watch. Download new watchfaces, use sports and fitness | L
+- Pebble 2, Time 2 + All-New Pebble Core | 2016, 57894 backers, live | Two affordable, heart rate-enabled smartwatches and a hackable, 3G wearable for phone-free | L
+- Flipper Zero — Tamagochi for Hackers | 2020, 37987 backers, succ | Open source multi-tool device for researching and pentesting radio protocols, access control | N
+- The Everlast Notebook | 2016, 28138 backers, succ | A smart paper-and-pen notebook that's endlessly reusable? That's not magic. It's the | L
+- ZeTime: World's first smartwatch with hands over touchscreen | 2017, 26828 backers, succ | Proudly designed in Switzerland, the perfect always-on smartwatch blending classic design and | L
+- Liberty+: The First Zero-Compromise Total-Wireless Earphones | 2017, 25412 backers, succ | Graphene-Enhanced Sound / Exceptional Comfort & Fit / Unbreakable Bluetooth / 48Hr | L
+- POWERUP DART - App Controlled Paper Airplane. With Tricks. | 2017, 24066 backers, succ | Loop, flip and barrel roll with tiny smart paper airplanes designed to | N
+- Passion Planner: The One Place for All Your Thoughts | 2014, 23626 backers, succ | An appointment calendar, goal setting guide, journal, sketchbook, gratitude log & personal | T
+- Bird Buddy: A Smart Bird Feeder | 2020, 22925 backers, succ | Bird Buddy notifies you of feathered visitors, captures their photos and organizes | L
+- PowerUp 3.0 - Smartphone Controlled Paper Airplane | 2013, 21412 backers, succ | PowerUp 3.0 turns your self-made paper airplane into a smartphone-controlled flying machine | N
+- Arsenal 2, the Intelligent Camera Assistant | 2020, 21339 backers, succ | Smarter than ever, Arsenal 2 uses AI to help you take amazing | N
+- Sense: Know More. Sleep Better. | 2014, 19349 backers, succ | Sense is a simple system that tracks your sleep behavior, monitors the | L
+- Ticwatch S & E: A Truly Optimized Smartwatch | 2017, 19251 backers, succ | Powered by Android Wear™. Compatible with Android™ and iOS. | L
+- Sleeper Hold - A travel pillow that actually works! | 2023, 17843 backers, succ | We love to travel but we HATE "bobblehead," so we invented the | X
+- The Dash – Wireless Smart In Ear Headphones | 2014, 15998 backers, succ | World's First Wireless Smart In Ear Headphones. 1000 Songs. Performance Tracking. Body | L
+- Arsenal, the intelligent camera assistant | 2017, 15766 backers, succ | Unlock the potential of your DSLR or mirrorless camera and capture amazing | N
+- SMART BELT 2.0 - The Most Crowdfunded Accessory In History! | 2018, 14071 backers, succ | See why 15.000 people backed the 1.0 last year! The biggest leap | X
+- Kano: A computer anyone can make | 2013, 13387 backers, succ | A computer and coding kit for all ages, all over the world. | L
+- UPRIGHT GO / Fix Your Screen-slouch, Correct Your Posture | 2017, 13350 backers, succ | Easily correct your screen-slouch with a tiny habit-forming wearable. Train, track and | K?
+- ChopBox: World's First Smart Cutting Board With 10 Features | 2019, 13015 backers, succ | Kills germs, weighs your food and more! Sustainable. Replaceable parts. Super easy | X
+- SCiO: Your Sixth Sense. A Pocket Molecular Sensor For All ! | 2014, 12958 backers, succ | Scan materials or physical objects. Get instant relevant information to your smartphone. | K?
+- Lima: the brain of your devices | 2013, 12840 backers, succ | Lima makes your computer bigger. Make your devices one. Keep your content | L
+- POWERUP 4.0 / Smartphone Controlled Paper Airplane | 2019, 12804 backers, succ | The best POWERUP yet with an onboard flight computer, autopilot, gyro accelerometer, | N
+- Pulse - Your Camera, Upgraded. | 2015, 12626 backers, succ | Stills. Timelapse. Video. Complete control of your DSLR or Mirrorless camera from | N
+- T1 Tomahawk / Professional Digital Tape Measure | 2022, 11274 backers, succ | A jobsite ready digital tape measure with integrated e-paper measuring list, laser | N
+- Rocketbook Wave: Cloud Connected Microwavable Notebook | 2016, 10992 backers, succ | Combine the freedom of pen and paper with the utility of the | L
+- Bagel: The World's Smartest Tape Measure | 2016, 10766 backers, succ | Bagel is a digital tape measure that helps you measure, organize, and | N
+- Smart Herb Garden by Click & Grow | 2013, 10477 backers, succ | High technology meets your house plants. This smart garden lets everyone grow | X
+- World's First Bacteria Killing Robot | 2018, 10474 backers, succ | Patent-pending Smart Robot is Pocket-sized and ready for travel. Meet your new | X
+- Radiant Urban Sling - Quick Access, Expandable, Versatile | 2019, 10312 backers, succ | It's going to be your daily companion for years to come, so | X
+- Bird Buddy: The Summer of Birds | 2023, 10134 backers, succ | A Smart Hummingbird Feeder & Smart Bird Bath that identify and capture | L
+- Ticwatch 2: The Most Interactive Smartwatch | 2016, 9955 backers, succ | The Most Interactive Smartwatch. Intuitive Interaction. Lifestyle Convenience. Unique Ticwear OS. Innovative | L
+- ForeverPen™ 🖊 Writing Without Limits | 2021, 9838 backers, succ | Ever needed a pen and couldn’t find one? This one is made | X
+- The Nifty MiniDrive | 2012, 9805 backers, succ | An easy to use device that allows anyone to quickly and simply | X
+- LIFX: The Light Bulb Reinvented | 2012, 9236 backers, succ | LIFX is a WiFi enabled, multi-color, energy efficient LED light bulb that | L
+- The BASICS Notebook: Simplify and Improve Your Life | 2015, 9100 backers, succ | All-in-one notebook with a 12 or 6 month planner, lined paper, sketchbook, | T
+- Knocki: Make Any Surface Smart | 2016, 8897 backers, succ | Knocki is a smart device that gives you control of your favorite | K?
+- Smart Parka - The World's First Complete Winter Coat | 2016, 8805 backers, succ | A winter coat with built-in gloves, scarf, length extension, hat pouch and | X
+- G-RO: Revolutionary Carry-on Luggage | 2015, 8744 backers, succ | The world's best carry-on luggage - its patented "all-terrain" wheels change EVERYTHING! | X
+- The ultimate sleep sanctuary: Kokoon EEG headphones | 2015, 8489 backers, succ | Sleep better with the world's first sleep sensing EEG headphones. Perfect peace | L
+- AKITA / Instant Privacy for Smart Homes | 2017, 8456 backers, succ | Protect your home from IoT invasions and hacks with Akita, the IoT | L
+- GoCube / The Classic Puzzle Reinvented | 2018, 8425 backers, succ | An incredible smart connected cube with tracking and whole new way to | N
+- Vector by Anki: A giant roll forward for robot kind. | 2018, 8293 backers, succ | Vector is the answer to our sci-fi dreams. He’s a home robot | K?
+- Haxson - Smart AirFan With 20 Features For Your Bed | 2021, 8116 backers, succ | Stylish Cooling, Heating, Purifying, And More In One Spot, For Any Spot | X
+- Halo Back: World's First Smart Screen Protector | 2015, 8018 backers, succ | Halo Back helps you handle your iPhone with a single hand. | X
+- HidrateMe Smart Water Bottle | 2015, 8015 backers, succ | HidrateMe, a smart water bottle that syncs to your phone to track | T
+- OpenCV AI Kit - Lite (and Tiny) | 2021, 7988 backers, succ | Spatial AI Made Easy, Tiny and Affordable - From the Biggest Name | B
+- Wipebook | 2013, 7978 backers, succ | Generate amazing ideas with our reusable whiteboard notebook! | X
+- NuraTrue Pro - Wireless Earbuds With Lossless Audio | 2022, 7960 backers, succ | Redefining the standard for wireless earbuds. Audiophile-quality music over Bluetooth® with our | X
+- Support Team USA in the Giant Robot Duel! | 2015, 7857 backers, succ | We need your help to create the giant combat robot America deserves. | G
+- Meet Loona - The most Intelligent Petbot | 2022, 7811 backers, succ | She's so playful and affectionate you'll forget she's a robot. | L
+- Nura: Headphones that learn and adapt to your unique hearing | 2016, 7730 backers, succ | Headphones with in-ear and over-ear design that automatically tune to your unique | L
+- CarrGenie: Redefined Wireless Carplay & Android Auto Adapter | 2022, 7609 backers, succ | USB Plug & Play / Wireless CarPlay & Android Auto / Android | L
+- PLAUD NOTE: ChatGPT Empowered AI Voice Recorder | 2023, 7564 backers, succ | One-Press Recording｜Transcription & Summary｜Powered by ChatGPT｜30-Hour Continuous Recording｜64GB Storage｜Snap with MagSafe｜Free App | L
+- OBDLink MX WiFi: A Wireless Gateway to Vehicle OBD Networks | 2014, 7523 backers, succ | Turn your smart phone, tablet, or PC into a sophisticated diagnostic scan | L
+- LVL – The First Wearable Hydration Monitor | 2016, 7501 backers, succ | LVL is a wearable hydration monitor that gives you the complete picture | K?
+- DREO ChefMaker Combi Fryer | 2023, 7358 backers, succ | Revolutionize your cooking with our smart algorithms and precise temperature systems. Cook | X
+- Passport III: All-in-One 65W Adapter for Home & Travel | 2022, 7296 backers, succ | Charges 6 Devices / 4 USB-C Ports / GaN Tech / 200 | X
+- Vi. The First True Artificial Intelligence Personal Trainer | 2016, 7257 backers, succ | Meet Vi, an AI personal trainer who lives in biosensing earphones. She | K?
+- Smart Belt Ultimate | 2020, 7090 backers, succ | The Most Funded Accessory in History 3 years in a row! 4 | X
+- Prepd Colors - The World's Best Lunchbox | 2018, 6993 backers, succ | Bold, Colorful and Smart to Make Taking Lunch Easy and Enjoyable | X
+- StoneTether - The Smallest Tracking Device at Long Range | 2014, 6927 backers, succ | Ever Lose Your Keys, Worry About Losing Sight of Your Children, or | L
+- Blink: Wire-Free HD Home Monitoring & Alert System | 2014, 6879 backers, succ | Blink: the first ultra-affordable, totally wire-free smart HD home monitoring and alert | L
+- HEAVYS / Headphones Engineered For Heavy Metal | 2022, 6819 backers, succ | Metal-loud headphones with 2 frequency ranges and 4 drivers so you can | X
+- Mendi: Real Brain Training - Anytime, Anywhere. | 2020, 6748 backers, succ | Strengthen your brain for improved mental well-being, performance & overall health. | U
+- Foldio2, “BIGGER & SMARTER” | 2014, 6729 backers, succ | Foldio is the first pop-up studio for your smartphone. It becomes bigger | X
+- OpenCV AI Kit | 2020, 6564 backers, succ | A tiny, powerful, open source Spatial AI system | B
+- Cubetto - Hands on coding for ages 3 and up | 2016, 6553 backers, succ | A playful programming language you can touch. Montessori approved, and LOGO Turtle | L
+- Intelligent Security / Camera Cover - Webcam Privacy Cover | 2017, 6514 backers, succ | The world's thinnest, most ergonomic and seamless mechanical webcam privacy cover. Privacy, | X
+- Barner 2.0 / The Ultimate Computer Glasses | 2018, 6472 backers, succ | High quality eyewear to protect your eyes from Blue Light providing you | X
+- Scout: The Tiny AI-powered Autonomous Mobile Robot for home | 2021, 6446 backers, succ | Tiny in size but with huge intelligent power, Scout is the World's | L
+- MetaFly / A New Flying Experience. | 2019, 6437 backers, succ | An absolutely unique biomimetic controllable creature. Forget about drones, it's time to | N
+- Vinci 2.0-World's First Standalone Smart Wireless Headphones | 2017, 6364 backers, succ | Leave your phone behind. Music, calls, and fitness trackers all-in-one.Voice-controlled AI.15,000 skills | L
+- CheerTok: All-in-one Pocket Touchpad for Any Smart Devices | 2022, 6300 backers, succ | AirMouse+Touchpad+Presenter+Shortcut Generator. This iPod-sized touchpad controls all your smart devices wirelessly! | L
+- Pivo. Get Insanely Creative GIFs, Photos & Videos. | 2018, 6236 backers, succ | Sensationalize your smartphone photography with a genius little pod ⚡️ 360° / | L
+- Sevenhugs Smart Remote: The First Remote for Everything | 2016, 6178 backers, succ | Magically control all your favorite devices and so much more. Smart Remote’s | K?
+- Brixo - Building Blocks Meet Electricity and IoT | 2016, 6171 backers, succ | Brixo building blocks bring your designs to life with electronic sensors, motors | L
+- Backbone: The world's FIRST complete smart posture support! | 2016, 6146 backers, succ | Perfect posture effortlessly: Backbone aligns & supports your posture, notifies you whenever | K?
+- RaceMouse: The Most Powerful Travel Mouse with Laser Pointer | 2020, 6106 backers, succ | Full-function mouse, touchpad and presenter for Mac, Windows, iPad, Tablet, Smartphone and | X
+- NEEO - The Thinking Remote | 2015, 6081 backers, succ | NEEO is a smart home automation system. It’s the simplest way to | K?
+- SMART BELT UNIVERSAL | 2021, 6059 backers, succ | A MOST INNOVATIVE BELT & THE MOST CROWDFUNDED ACCESSORY EVER! 32 Micro | X
+- Qmote: The Water-Resistant Internet Remote for Smartphones | 2015, 5999 backers, succ | Qmote is an intuitive, single-button remote control which lets you perform actions | L
+- Flag - the app that prints and mails your photos for free. | 2014, 5989 backers, succ | Flag is a phone and tablet app that prints your photos and | L
+- Magpie: the smartest, truly global GPS tracker around | 2017, 5984 backers, succ | Magpie is smart GPS technology that keeps you connected to the people | L
+- iFramix- Bring Old iPads Back to Life | 2023, 5906 backers, succ | Turn old iPads into digital photo frames/home cameras /clocks and more, with | L
+- RippleBuds: Noise Blocking Earbuds with an In-Ear Microphone | 2016, 5834 backers, succ | Small, powerful audiophile earbuds with an in-ear microphone that excludes ambient noise | X
+- TYLT VÜ Pulse for Pebble Time™ | 2016, 5814 backers, succ | Seamlessly turn your Pebble Time into a true fitness tracker with heart | N
+- SNOOZ: Sound. Sleep. | 2015, 5799 backers, succ | With a real fan inside, SNOOZ is an ultra-portable sound conditioner that | L
+- SES PRO -Smart Motion Control Electric Screwdriver | 2021, 5780 backers, succ | Smart Motion Control/Smart Torque Force/OLED Display/34 bits/5 Modes/CVT /15*136mm/52g | X
+- SofabatonX1-Most Versatile Universal ALL-IN-ONE Smart Remote | 2021, 5769 backers, succ | Ultra-universal remote control for all your entertainment and home devices. Eliminate clutter | L
+- Ozlo Sleepbuds®: The next-gen, streaming, sensing Sleepbuds® | 2023, 5747 backers, succ | A comfortable, noise-masking headphone engineered to help you fall asleep faster, stay | L
+- SmartThings: Make Your World Smarter | 2012, 5694 backers, succ | Adding intelligence to everyday things in your world, so that your life | L
+- WakaWaka Power: the Best Compact Solar Power Station & Light | 2012, 5622 backers, succ | Super efficient Personal Solar Power Station to charge your iPad, iPhone or | X
+- NORTH DRINKWARE : Mt. Hood, The Oregon Pint Glass | 2015, 5620 backers, succ | North Drinkware designs and produces handmade glasses for drinking craft beer. Made | X
+- Scanbox - Turn your iPhone into a portable scanner | 2012, 5585 backers, succ | Easy to use, affordable & super portable. Scanbox allows you to use | L
+- Bonjour / Smart Alarm Clock with Artificial Intelligence | 2016, 5576 backers, succ | Your alarm clock is now a personal assistant. By learning about your | K?
+- FlowMotion Smartphone Stabilizer / The End of Shaky Videos | 2016, 5508 backers, succ | FlowMotion ONE - Capture smooth cinematic videos with your smartphone. Auto-follow tracking, | X
+- GoChess: The Most Powerful Chess Board Ever Invented | 2023, 5492 backers, succ | Experience the Magic with Self-moving pieces / Real-time coaching / Online play | L
+- Chineasy: The easiest way to learn Chinese | 2013, 5475 backers, succ | Chineasy: A bright and engaging illustrated methodology for learning Chinese through fun | L
+- Reinventing The Lightest Luxury Smart Glasses - Lance 2.0 | 2018, 5400 backers, succ | The first luxury glasses combining the finest materials and design with the | X
+- Sunrise Smart Pillow: The Future of Sleep & Wake Technology | 2017, 5399 backers, succ | The Sunrise Smart Pillow tracks your sleep, wakes you with light, streams | L
+- Hush Iced: The Awesome Cooling and Sleep-Inducing Blanket | 2019, 5394 backers, succ | Achieve a deeper sleep and reduce your anxiety with Hush’s new cool-to-the-touch, | X
+- The AirBolt®: GPS - Global Tracking Like it Was Meant to Be | 2020, 5388 backers, succ | World's Smallest GPS, LTE-M and NB-IoT tracker lasting up to 12 months | L
+- A Smarter Cap for nuud, the natural alternative to deodorant | 2020, 5385 backers, succ | nuud is an all-natural, effective anti-odorant cream; this smarter cap will turn | X
+- Chipolo - Bluetooth Item Finder for iPhone and Android | 2013, 5329 backers, succ | Chipolo is a Bluetooth enabled item finder and thermometer for your iPhone | L
+- Capture Camera Clip System | 2011, 5258 backers, succ | A device that allows your camera to be rigidly secured to your | X
+- Galileo. Your iOS in Motion. | 2012, 5227 backers, succ | Galileo is an iOS-controlled, robotic motion platform for iPhones and iPod Touches. | N
+- Beeline Velo 2: Better cycling routes, navigation & tracking | 2021, 5193 backers, succ | Easily plan, navigate and track great cycle routes built on feedback from | L
+- Ring : Shortcut Everything. | 2014, 5161 backers, succ | Wearable Input Device that lets you control anything. Gesture control, text transmission, | U
+- Try iOS: iPhone App Development Course | 2012, 5157 backers, succ | Learn how to build iPhone apps by watching videos and coding in | L
+- PockeTool 2.0 / An EDC Tool that supports all your needs | 2020, 5142 backers, succ | Made for handling everything, your daily companion easy up your life, also | X
+- Tidbyt: The Retro Display from the Future | 2021, 5106 backers, succ | Tidbyt is a lo-fi smart display that gives you weather, stocks, transit, | L
+- SMART BELT 3.0 - THE MOST FUNDED ACCESSORY IN HISTORY | 2019, 5086 backers, live | See why 36.000 people have backed our Smart Belt, now at 3.0 | X
+- NightBuds - smart earbuds for better sleep and relaxation | 2020, 5079 backers, succ | Experience immersive, intelligent audio to help you improve and enjoy your sleep | L
+- VITURE One - Game & Stream Anywhere, Anytime | 2022, 5069 backers, succ | PS, Xbox, PC Remote Play / Switch & Steam Deck support / | L
+- Flic 2: The Perfect Button - Control anything with a push | 2019, 5046 backers, succ | You don’t talk to it, you don’t swipe it, you don’t unlock | L
+- Analog: The simplest productivity system | 2020, 5039 backers, succ | A physical companion for your digital tools | T
+- Computer Engineering for Babies Book | 2021, 5002 backers, succ | An interactive board book to learn the basics of computer engineering. | G
+- Nuzzle / The Pillow Reimagined | 2020, 4976 backers, succ | One pillow for every sleeping position. With Nano-coil and astronaut-inspired tech, you | X
+- WOOLLIP Travel Pillow: Smart pillow for smart travelers! | 2016, 4918 backers, succ | Woollip is an innovative frontal travel pillow that will allow you to | X
+- Roadie 2 and Roadie Bass Automatic Instrument Tuners | 2017, 4741 backers, succ | Fully standalone, vibration detection to tune in the noisiest environments and compatible | N
+- Eilik - A little Companion Bot with Endless Fun | 2021, 4738 backers, succ | Eilik is an interactive desktop companion robot with emotion and personality. A | L
+- SHRU - The intelligent cat companion | 2013, 4693 backers, succ | This is not just another cat toy. Shru is a cat companion. | X
+- Hex: A copter that anyone can fly! | 2013, 4670 backers, succ | Hex is the world's first personalized smartphone controlled nanocopter that lets you | N
+- The Reusable Notebook, Now Upgraded | 2021, 4648 backers, succ | The last notebook you'll ever need... Now in a modular hardcover design. | L
+- CamBuddy Pro: World's First Do-It-All DSLR Smart Controller | 2016, 4645 backers, succ | WiFi-enabled DSLR remote with live-view, time-lapse, four built-in triggering sensors, and shoot | N
+- The See-Everything Smart Lock / eufy Video Smart Lock | 2022, 4602 backers, succ | 3-in-1 Combination / 2K Resolution Camera / 0.3s Fingerprint Recognition Smart Lock | L
+- PocketScan | 2014, 4586 backers, succ | PocketScan, the world's smallest wireless scanner! | L
+- Rigiet: The Most Advanced Stabilizer for Your Phone & GoPro | 2017, 4581 backers, succ | Smooth videos, auto-track, motion time-lapse, panorama, long-exposure & more...Capture Your Life With | X
+- EMBRACE+, a smart piece of wearable technology | 2013, 4474 backers, succ | The EMBRACE+ keeps you informed, while your smartphone stays in your pocket | U
+- EMOTIV INSIGHT: Optimize your brain fitness & performance | 2013, 4459 backers, succ | A sleek, multi-channel, wireless headset that monitors your brain activity and translates | U
+- Onion Omega: Build Hardware with JavaScript, Python, PHP | 2015, 4459 backers, succ | Tiny dev board with Linux & WiFi. Create cool things with REST | B
+- Hush / The World's First Smart Earplugs | 2014, 4415 backers, succ | Wireless noise masking earplugs that block out the world while still letting | L
+- Wishbone: The World's Smallest Smart Thermometer | 2015, 4400 backers, succ | Wishbone is the world's smallest and easiest-to-use smart thermometer. It can accurately | L
+- Omate TrueSmart: Water-resistant standalone Smartwatch 2.0 | 2013, 4378 backers, succ | Omate® TrueSmart™ truly standalone water-resistant smartwatch, works independently from and with all | L
+- PLAYBULB candle - Color LED Flameless Candle with Mobile App | 2014, 4372 backers, succ | With PLAYBULB X free App, PLAYBULB candle is a smart LED candle | U
+- Scribit - Turn your wall into an interactive canvas | 2018, 4352 backers, succ | Scribit is a write & erase robot that allows you to draw | U
+- Wicked Ball - Your Pet's First Automatic Companion | 2019, 4321 backers, succ | A 100% automatic ball to keep your pets company all day | X
+- Foldio360 – A smart turntable to create stunning 360 images | 2016, 4296 backers, succ | Create your own unique 3D blog with the Foldio360 and a smartphone! | B
+- Spark Notebook: a place for your life plans and great ideas | 2014, 4253 backers, succ | A notebook, planner and journal that combines form and function, giving you | T
+- Beeline Moto / smart navigation for motorcycles, made simple | 2018, 4234 backers, succ | Beautifully simple navigation, route planning and tracking for motorbikes, giving you the | N
+- B&B PURE: customizable headphones that adjust to you | 2018, 4227 backers, succ | The innovative and customizable headphone that adjusts to your unique hearing profile | L
+- DUO: The on-the-go dual screen laptop monitor | 2018, 4145 backers, succ | Boost your productivity and allow for efficient multitasking with DUO’s simple-to-use, lightweight | X
+- CarbonFit – The Clear and Smart Rectangular Wiper Revolution | 2023, 4142 backers, succ | For sharper, cleaner wiping. Achieve glass like never before with our front | X
+- SMART BELT - Kevlar® Core Indestructible & Micro Adjustment | 2017, 4110 backers, live | The most Advanced Construction Ever of any belt. Indestructible with patented technology, | X
+- XY - The secure iOS/Android Bluetooth tracking tag | 2014, 4091 backers, succ | XY is the most stylish, convenient, and affordable Bluetooth Tracking tag. For | L
+- VIVA Recharge: Travel Mug Reinvented | 2020, 4034 backers, succ | Patented Steep Control. Leak-Proof. Makes Tea or Coffee Hot or Iced — | X
+- BedJet v2: Sleep inducing climate control just for your Bed | 2015, 4023 backers, succ | Hack your body's natural sleep biorhythms with intelligent bed cooling & warming | X
+- Nebula Capsule II: World’s First Android TV™ Pocket Cinema | 2018, 4018 backers, succ | 720p HD Picture / 100% Brighter / Bigger & Better Sound / | L
+- miniFCU - FlightSim Autopilot Module made by Airbus Captains | 2023, 4017 backers, succ | Elevate your flight sim experience with the most affordable and authentic autopilot | N
+- Mycestro™, The Next Generation 3D Mouse | 2013, 4010 backers, succ | Mycestro™ is a 3D mouse that fits on the index finger and | U
+- Flic Twist: The Wireless Dial for your Smart Home | 2021, 3986 backers, succ | Intuitive control of lights, music, and more without voice or apps. Made | L
+- Twine : Listen to your world, talk to the Internet | 2011, 3966 backers, succ | A wireless square with sensors and a simple web app to set | K?
+- iBand+: EEG headband that helps you Sleep and Dream! | 2016, 3958 backers, succ | Experience lucid dreams - Improve sleep with music that intelligently adjusts to | U
+- DUEX Lite & DUEX Plus: Portable dual-screen laptop monitors | 2021, 3956 backers, succ | DUEX has upgraded: Smaller size meets a larger screen with lighter weight, | X
+- myIDkey: Passwords at the tip of your finger | 2013, 3927 backers, succ | myIDkey is a voice-activated, fingerprint secure Bluetooth / USB Drive that displays | L
+- Monument 2: Smart photo storage and organization | 2020, 3899 backers, succ | The next generation smart photo storage and organization that protects your privacy. | L
+- Mindset: smart headphones that improve your concentration | 2017, 3829 backers, succ | Become your most productive self with Mindset: EEG headphones that coach you | U
+- NATEDE: the Most Amazing Smart Natural Air Purifier | 2018, 3821 backers, succ | NATEDE by Clairy, combines the power of Nature and Technology with the | X
+- Kiwi 3 - OBD Car to Smartphone Interface Reinvented | 2015, 3801 backers, succ | Transform your smart phone, tablet, smart watch, or PC into an engine | L
+- BioLite BaseCamp Stove / Turn Fire into Electricity | 2014, 3783 backers, succ | We heard you, it's here: advanced off-grid cooking and charging for groups, | X
+- Lance Air - Your Everyday Smart Luxury Glasses | 2021, 3782 backers, succ | No margins, no harmful blue light, no eye-strain. We’ve created timeless, light | X
+- SwitchBot Curtain, make your curtains smart in seconds | 2019, 3753 backers, succ | Automate your existing curtains. Support Alexa, Google Home, and Siri. The affordable | L
+- Square Off NEO & SWAP / Board Games Powered by Robotics & AI | 2019, 3753 backers, succ | Play off screen with two globally connected, automated, affordable boards with multiple | L
+- Dride 4K / Next gen connected dashcam | 2021, 3748 backers, succ | 4K, remotely accessible, heat resistant, radar based motion detection, GPS, 4G LTE, | L
+- Pale Blue: Lithium Polymer USB Rechargeable Smart Batteries | 2019, 3736 backers, succ | The high performance, convenient, and sustainable means to ditching disposable batteries. | X
+- Tundra Tracker | 2021, 3736 backers, succ | A Smaller, Sleeker, Better solution for Full Body Tracking in SteamVR | N
+- Foxshot - Small Camera, Water-resistant Polychrome 1080P HD | 2017, 3719 backers, succ | Foxshot, a small water-resistant camera that can be attached to any surface. | X
+- Algobrix / The Ultimate Coding Learning Game | 2017, 3696 backers, succ | The most exciting and comprehensive code learning game for kids 5-13. Learning | L
+- Shelfy: The Solution to Food Waste | 2022, 3684 backers, succ | A Smart Device designed to make your Food Last Longer and help | X
+- MaxStone : iPhone your Camera | 2013, 3674 backers, succ | A wireless remote that lets you control your DSLR camera through your | N
+- SONOFF NSPanel Smart Scene Wall Switch | 2021, 3663 backers, succ | Seamlessly control your home appliances—from lights to temperature through HMI panel, smart | L
+- Mila: A smarter, more thoughtful air purifier | 2019, 3636 backers, succ | The first purifier that makes maintaining your home’s air quality as intuitive | L
+- Oladance Wearable Stereo: Epic Sound. Open Earbuds | 2021, 3632 backers, succ | Patented Open-Ear Design/Comfortable Fit/Reduce Hearing Loss/16.2mm Dynamic Drivers/Nothing In Your Ears/ Up | X
+- LOONCUP – The world's first SMART menstrual cup. | 2015, 3631 backers, succ | Take back control with the world's first SMART menstrual cup. Measure, Analyze, | N
+- Footloose: Next-Gen Automatic & Health-Tracking Cat Potty | 2018, 3600 backers, succ | Robust Self-Cleaning Litter Box ▪ Health Data ▪ A.I. Powered ▪ Cat-Centric | L
+- Philips x Kokoon Sleep Headphones | 2023, 3582 backers, succ | The ultimate sleep earbuds are here - start your journey to better | L
+- NeoRuler - Rule the Scales | 2023, 3567 backers, succ | A smart ruler satisfies all your desktop measuring demands with infinite customizable | X
+- YoCam: The Smallest Waterproof Camera For All Your Needs | 2015, 3537 backers, succ | The smallest waterproof camera that integrate the functions of GoPro, DropCam, Lifelogging | L
+- The Lomography Smartphone Film Scanner | 2013, 3534 backers, succ | The Smartphone Film Scanner Offers You a New Way to Instantly Scan | N
+- Structure Sensor: Capture the World in 3D | 2013, 3515 backers, succ | Scan objects and rooms in 3D, play augmented reality games, and develop | L
+- HALO BACK: World's 1st Smart Screen Protector, for iPhone | 2016, 3476 backers, succ | Add an invisible back button to iPhone &Help one-hand operation. NEW gen | X
+- Space Elevator Science - Climb to the Sky - A Tethered Tower | 2012, 3468 backers, succ | It’s Space Elevator research! Smart robots climbing 2 km straight up. The | G
+- Iris smart ring / Elevate style. Embrace self-awareness. | 2023, 3465 backers, succ | Join the Movement for Universal Access to Cutting-Edge Healthcare. | L
+- Wynd - The smartest air purifier for your personal space | 2016, 3456 backers, succ | Wynd monitors and cleans the air as needed. It’s portable, so you | X
+- Sphero RVR – The go anywhere, do anything programmable robot | 2019, 3453 backers, succ | Drive, program, and customize out of the box. Make, build, and expand | N
+- SMART BELT | 2023, 3439 backers, succ | A leap in comfort with 32 Fine Adjustments with Italian Top Grain | X
+- Instacube: A Living Canvas for your Instagram Photos | 2012, 3434 backers, succ | Liberating Instagram photos from your smart device, Instacube feeds your favorite images | L
+- Titan Pocket – The Smallest QWERTY Android 11 Smartphone | 2021, 3425 backers, succ | Remember the good old times when phones are small and QWERTY? All | N
+- iblazr 2 - The Most Versatile LED Flash for iOS, Android. | 2015, 3421 backers, succ | The World’s Most Ultimate Wireless Flash for iPhone, iPad, Androids and Digital | X
+- Tunatutu: The InstantIce™ Cooling Comforter for This Summer | 2022, 3418 backers, succ | Achieve a deeper sleep and reduce your anxiety with Tunatutu's new cool-to-the-touch | X
+- Drinkie: Your pet’s favorite self-cleaning water dispenser | 2021, 3410 backers, succ | Clean your pet’s water dish 100% remotely and hassle-free. Smart app. 5-day | X
+- Dash Cam Omni: 360° Rotating Vehicle Security Guard | 2022, 3397 backers, succ | 360° Full View / AI Motion Detection / Superb Night Vision / | L
+- Cubetto - Coding without screens for kids aged 3 and up | 2017, 3373 backers, succ | A hands on programming language for girls and boys aged 3 and | L
+- Sentien Audio — Your New Superpower. | 2021, 3333 backers, succ | The open-ear headset that merges offline and online realities. Smart glasses for | U
+- C&C THE BOTTLE CUTTER | 2014, 3327 backers, succ | Designed to cut any diameter glass bottle super easy, fast and precisely | X
+- GearEye - The Ultimate Gear Management System | 2016, 3313 backers, succ | Organize and track your gear. Make sure you always have what you | N
+- Canairi® - Fresh Air Monitor™ | 2022, 3299 backers, succ | A CO2 monitor designed to improve the indoor air quality of your | L
+- YAMEIDA / The world's smallest smart water flosser | 2019, 3284 backers, succ | Intelligent and compact water flosser that could completely replace dental floss and | X
+- The first plug & play privacy solution for ALL your devices. | 2016, 3244 backers, succ | eBlocker is a smart device that anonymizes your online behavior. It stops | L
+- Sleep Shepherd Blue: A Sleep Tracker that HELPS You Sleep | 2016, 3233 backers, succ | The Sleep Shepherd Blue uses brainwave sensors and binaural beats in a | U
+- Narsehole Bidet: How To Win In The Bathroom Every Time. | 2020, 3232 backers, succ | Water powered bidet attachment, dual nozzle spray and pressure control, for a | X
+- TEMPEST: A revolutionary personal weather system | 2019, 3227 backers, succ | A cutting-edge weather station and AI-powered app provide you a better forecast. | L
+- KeyWe : THE SMARTEST LOCK EVER! | 2018, 3226 backers, succ | Smart Lock Redefined. | L
+- Draft Top - Turning beer cans into pint glasses | 2015, 3199 backers, succ | The bar tool designed to safely remove the top of aluminum beverage | X
+- The Pocket TV: Makes any TV a Smart TV | 2012, 3164 backers, succ | The Pocket TV is a thumb-size micro-computer that connects to the HDMI | L
+- Wynd Halo + Home Purifier: Keep your home’s air healthy | 2018, 3150 backers, succ | The world's smartest air monitor meets the most powerful purifier in its | L
+- Midnight Slice: The Ergonomic Food Slicer | 2021, 3138 backers, succ | We Redesigned the Pizza Cutter to Cut ALL FOODS. Find Out What | X
+- PolarSeal Heated Tops | 2017, 3125 backers, succ | Warmth at the touch of a button. Superlight, smart heated tops for | X
+- Vesta Multi-faceted Thermoregulating Pillow | 2021, 3118 backers, succ | A dual-sided, thermoregulating pillow that supports a variety of sleep positions | X
+- Keyport Modular Multi-Tools: Keys • Tools • Smart Tech | 2016, 3116 backers, succ | Two next gen all-metal modular Keyports + Bluetooth low energy locator & | X
+- MyYogaPro - A revolutionary way to learn and practice yoga | 2013, 3108 backers, succ | MyYogaPro changes the way you practice yoga at home by making your | L
+- ProPoint™ Mouse & Presenter. PC/Mac/iPad, office or travel. | 2018, 3091 backers, succ | Ergonomic wireless mouse & presenter. Award-winning pen grip design & tilt gestures. | X
+- PebbleBee - The Most Affordable iOS/Android Bluetooth Device | 2014, 3083 backers, succ | Support the Pebble Bee. The most affordable, secure and feature rich Bluetooth | L
+- Fjorden: Faster camera controls, now on your iPhone. | 2021, 3083 backers, succ | Never miss the decisive moment. For any shooting situation, Fjorden gives you | N
+- HYPNOS : THE WORLD'S BEST SLEEP HOODIE | 2015, 3044 backers, succ | The Hypnos Hoodie: an everyday hoodie that inflates for sleep (and support) | X
+- TileRec - World's Slimmest Voice-Activated Recorder | 2020, 3041 backers, succ | Practical, Tiny & Subtle. TileRec is much more than just the slimmest | L
+- BeeLine - smart navigation for bicycles, made simple | 2015, 3038 backers, succ | BeeLine is a stripped back, intuitive, navigation device designed to put the | L
+- FARO by UNIT 1: A Sleek, Visibility-First Smart Helmet | 2020, 3029 backers, succ | A smart helmet that delivers style, safety and comfort with a state-of-the-art | X
+- EcoFlow R600 - World's Fastest Charging Power Station | 2020, 3019 backers, succ | Modular Design for Increased Capacity; 600W Smart Inverter; Chainable AC Power; From | X
+- The Thermometer: Smaller. Instant. Smarter. ThermBot.ai | 2020, 3016 backers, succ | At home or on the go, ThermBot delivers instant temperature readings with | X
+- VEZO 360 - The First 4K 360˚ Smart Dash Cam | 2019, 3005 backers, succ | Protect your car and everyone in it with the first 4K 360˚ | L
+- Muzo - Your Personal Zone Creator with Noise Blocking Tech. | 2016, 2984 backers, succ | Escape from the world & Set your mood. Meet Muzo. A Premium | K?
+- Big Ocean Bottle - The Smart Bottle That Cleans Our Oceans | 2021, 2903 backers, succ | The water bottle that directly funds ocean plastic collection. NFC-enabled with companion | T
+- Stemoscope, Listen to the Sound of Life | 2019, 2901 backers, succ | A smart, connected wireless stethoscope that lets you hear the hidden sounds | N
+- Mover Erase - Mini Whiteboard on the Palm | 2020, 2884 backers, succ | Washable, Reusable Silicon whiteboard with patented magnetic design. Making the workspace in | X
+- SOWATCH | 2016, 2875 backers, succ | The world’s first autonomous smartwatch that tracks cardiovascular health, blood pressure and | L
+- Memoto Lifelogging Camera | 2012, 2871 backers, succ | A tiny, automatic camera and app that gives you a searchable and | K?
+- NASA Perseverance AI-powered Mars Rover kit | 2023, 2871 backers, succ | A collection of DIY electronic kits, including a programmable Space Rover, the | N
+- FOCI 2 - Work Smart with the most Powerful Productivity Tech | 2021, 2866 backers, succ | It’s not how hard you work. A better productivity tool to Power | T
+- TOSY: Smart Golf Disc & 360 LED Flying Disc & Boomerang | 2021, 2857 backers, succ | 9-Axis Motion Tracking / AI. Analysis / 3D Simulation / GPS / | N
+- Here Active Listening - Change The Way You Hear The World | 2015, 2855 backers, succ | Use two wireless buds and a smartphone app to control what you | K?
+- Xenxo S-Ring - The World's Smartest Smart Wearable | 2018, 2849 backers, succ | Reimagine what a wearable can do. Bluetooth call, File storage, Music Control, | U
+- Auron - Self-Cleaning Water Purifying UV-C Smart Bottle | 2021, 2849 backers, succ | Purify and clean water effortlessly with Auron with the power of UV-C. | X
+- WAVES Nx – 3D AUDIO ON ANY HEADPHONES | 2016, 2847 backers, succ | Waves Nx is the first application to bring personalized 3D sound to | L
+- Nerdwax : It Keeps Your Glasses Up! | 2014, 2839 backers, succ | Nerdwax is a beeswax based blend of All Natural and Certified Organic | X
+- TourBox Elite:The Ultimate Bluetooth Controller for Creators | 2021, 2827 backers, succ | Delivers an intuitive editing experience and accelerates your workflow.#photographers#illustrators #video/audio editors#designers | B
+- ThermGo: The Most Portable Thermometer For Mobile Devices | 2020, 2799 backers, succ | Non-Contact Measurement / Instant Temperature Reading / Multi-User Friendly / Childcare Support | X
+- HeadpOp Focus: World's 1st Smart Pore Sebum Suction Device! | 2021, 2796 backers, succ | “FOCUS MODE” runs evenly like a pulse to remove blackheads (without damage), | X
+- Glow: The First Smart Headphones with Laser Light | 2015, 2795 backers, succ | Using lasers, dual balanced armature drivers, and smartphone integration, Glow is the | U
+- JAKEMY - All Metal M-screwdriver and Mini E-screwdriver Kit | 2023, 2791 backers, succ | Metal EDC Handle / Smart 3 Torque Electric Screw Driver / OLED | X
+- iMpulse Game Controller & Key Finder: Pocket Accessory | 2012, 2788 backers, succ | iMpulse is the SMALLEST wireless controller for mobile devices - it's also | N
+- The Color Notebook | 2017, 2779 backers, succ | Magically connected drawing book that’s endlessly reusable. | X
+- Pagaré NFC Payment Smartstraps for Pebble Smartwatches | 2016, 2777 backers, succ | The coolest, easiest way to pay at millions of retailers using your | L
+- FitOn: World's 1st Blood Oxygen Saturation Smartwatch | 2017, 2774 backers, succ | FitOn is The World's First and The Most Affordable Blood Oxygen Saturation | L
+- EQUA Smart Water Bottle with integrated smart glow reminders | 2018, 2772 backers, succ | A healthy lifestyle reminder and hydration habit builder with motion sensor tech | T
+- Macaw: The Code-Savvy Web Design Tool | 2013, 2752 backers, succ | The next generation web design tool. Powered by the world's most intelligent | B
+- DozBox: The Healthy Sleep Box with MagSafe | 2023, 2741 backers, succ | Charging yourself and your devices when sleeping. | X
+- Melon: A Headband and Mobile App to Measure Your Focus | 2013, 2723 backers, succ | Gain insight into how your mind works by tracking your focus during | U
+- Vion: Auto-Detection l Bluetooth l Smartphone App Multimeter | 2018, 2716 backers, succ | The simplest multimeter for the everyday person equipped with automatic detection, Bluetooth | N
+- Equiso Smart TV - Make your dumb tv... smart. | 2012, 2703 backers, succ | Turn any TV into a Smart TV. Android 4.0. Control it with | L
+- UNLEASHED '22: Timelapse, Long Exposure, Remote & Geotagging | 2021, 2684 backers, succ | The tiny Unleashed Bluetooth module on your camera's side + our user-friendly | N
+- BOLTZ Cutter- The First True Cordless Ultrasonic Cutter | 2023, 2680 backers, succ | True Cordless / 40,000 Vibrations Per Sec / Sensor + / Twist | X
+- MARBOLOUS / 360° Design Marble Track | 2022, 2667 backers, succ | Your childlike fascination in a grown-up design. We've reinvented the classic marble | X
+- Thinkcar OBD II: The Intelligent Solution to Car Diagnostics | 2019, 2656 backers, succ | The world’s smallest and most powerful diagnostic tool. Simple, innovative, and intuitive | L
+- Fingerbot Plus: The ultimate robot to automate everything | 2021, 2655 backers, succ | Make your traditional buttons and switches smart. Controlled through App, voice, automation, | L
+- Sideclick: Streamline Your Streaming Experience | 2015, 2651 backers, succ | Snap Sideclick onto your streaming remote and control your TV, sound, and | X
+- DreamScreen - Smart LED backlighting for any HDMI TV! | 2016, 2641 backers, succ | DreamScreen enhances TV, Movies, & Video Games by stretching the size, softening | L
+- Hypershell: 1 Horsepower Exoskeleton for Everyday Adventure | 2023, 2638 backers, succ | 1 Horsepower Output / 30KG Weight Offset / 25KM Long Range / | L
+- Life Lite - Your Everyday Light for any Lifestyle | 2016, 2632 backers, succ | Smart, Bluetooth Controlled, Pocket-Sized Lifestyle Light for iPhone, Android, DSLR, GoPro or | X
+- emberlight: turn any light into a smart light. | 2014, 2621 backers, succ | Mold your lights around your life. Control any dimmable bulb with your | L
+- Sideclick: Streamline Your Streaming Experience | 2015, 2620 backers, fail | Snap Sideclick onto your streaming remote and control your TV, sound, and | X
+- TRIO: The on-the-go dual & triple screen laptop monitor | 2019, 2599 backers, succ | This upgraded monitor is lighter, more compact and offers up to THREE | X
+- Letterforms Dry Erase Notebook | 2014, 2587 backers, succ | REUSABLE DRY ERASE NOTEBOOK. Do you doodle,scribble,take notes in the old fashioned | X
+- LUCI™, Advanced Lucid Dream Inducer (Canceled) | 2013, 2569 backers, canc | Go to sleep with Luci™, the world's first lucid dream inducer that | U
+- Muku Shuttr - first ever mobile shutter for iPhone & Android | 2013, 2567 backers, succ | Muku Shuttr - World's Slimmest Remote Camera Control for iPhone, iPad, Samsung | L
+- ZipBag / No More Plastic Bags. Lifetime Warranty. | 2019, 2561 backers, succ | Toxic-free replacement for plastic bags & lunch bags. Leftover tracking & temperature | X
+- Blockchain A-Z™: Learn How To Build Your Own Blockchain | 2018, 2557 backers, succ | How to easily build your first Blockchain application and harness the power | G
+- HUDWAY CAST. Keep your eyes on the road! | 2017, 2552 backers, succ | A head-up display (HUD) for your car to get directions, receive calls, | L
+- Freedrum 2: Our Next Virtual Drum Kit | 2020, 2551 backers, succ | An instrument and app that will teach you to drum along to | N
+- MIOPS MOBILE: The World's Most Versatile Camera Remote | 2016, 2548 backers, succ | Leave the control of your camera to your smartphone with dozens of | N
+- VH-80A : Auto Calibration Dual Laser Distance Meter | 2023, 2511 backers, succ | New Era of Distance Measurement / Highest Accuracy with Auto-Calibration Feature / | X
+- RuuviTag - Open-Source Bluetooth Sensor Beacon | 2016, 2478 backers, succ | Next-gen 100% open-source sensor beacon platform designed especially for makers, developers and | B
+- Soundbrenner Core: The 4-in-1 Smart Music Tool | 2018, 2477 backers, succ | Vibrating Metronome, Magnetic Tuner, Decibel Meter, Watch - your fundamental music tools | N
+- Ebo, The Smart Robot Companion for Your Cat | 2019, 2467 backers, succ | Love, Care, and Always Be There with Ebo, the Next Generation Cat | L
+- Sequent Elektron - The Smart Self-Charging Watch | 2021, 2450 backers, succ | Smartwatch Powered by Gravity | L
+- ThunderMag: The World's First Thunderbolt3 & 100W MagSafe | 2019, 2446 backers, succ | ThunderMag the sleekest & the world’s fastest magnetic adaptor, a Thunderbolt3 40Gb/s | X
+- imitone: Mind to Melody | 2014, 2433 backers, succ | Compose music with your voice, or any instrument, live. Works with all | K?
+- A leather belt to last a lifetime—two if you count the cow's | 2014, 2431 backers, succ | Probably the longest lasting leather belt you will ever find, and quite | X
+- CircuitMess Batmobile™ - a DIY AI-powered smart robot car | 2021, 2427 backers, succ | A STEM kit that will teach you about autonomous driving, and machine | L
+- Lance X / The Eyewear Evolution / Functional / Modular | 2023, 2424 backers, succ | Created, based on 1000+ feature requests / 10+ features implemented from your | X
+- Flo: the smarter way to check temperature | 2016, 2414 backers, succ | Bluetooth non-contact thermometer that is fast and easy to use. Create beautiful | X
+- Snore Circle - Smart Anti-Snoring Eye Mask | 2017, 2402 backers, succ | The most effective solution to stop the snoring and make you sleep | L
+- iSketchnote: from pen and paper to your iPad! | 2013, 2395 backers, succ | iSketchnote is a smart iPad cover that integrates a new digitizing technology | L
+- Talkase: the must-have accessory for a mobile lifestyle. | 2014, 2393 backers, succ | Talkase is a sleek and slim mini GSM mobile phone. It's the | X
+- FIRE & BONE: Tiny, Digitally Captured, Metal Animal Skulls | 2013, 2391 backers, succ | Miniature animal skull replicas, reproduced in high detail using 3D scanning, 3D | X
+- RICHYN - The Smart Towel Holder | 2020, 2391 backers, succ | This smart towel holder provides a secure grip to your towels to | X
+- STEM System: The Best Way to Interact with Virtual Worlds | 2013, 2383 backers, succ | Wireless, modular motion tracking system for the most natural and intuitive interaction | N
+- OURA ring. Improve sleep. Perform better. | 2015, 2383 backers, succ | OURA is a revolutionary ring-sized wellness computer that helps you sleep and | L
+- SkyValet / Innovative Smart Luggage with Shark Wheels | 2019, 2374 backers, succ | The most advanced airline approved luggage you'll ever own. Featuring - Shark | X
+- Looking Glass Go | 2023, 2365 backers, succ | Your first portable holographic display for spatial memories. | U
+- FlyKly Smart Wheel | 2013, 2358 backers, succ | Lightweight and highly efficient all-in-one design pedal assist that fits on practically | N
+- Edyn: Welcome to the connected garden. | 2014, 2336 backers, succ | Edyn is a smart garden system that monitors and tracks environmental conditions, | N
+- Hackaball - A computer you can throw | 2015, 2312 backers, succ | Hackaball is a smart and responsive ball that children can program to | L
+- SPARK: Master iPhone Photography - Snapshots to Masterpieces | 2023, 2302 backers, succ | The ultimate tool for iPhone camera control. Experience DSLR-like buttons, lightning, crowd | N
+- Jax Sheets / The First Bed Sheets Engineered For Men | 2019, 2289 backers, succ | Bed sheets engineered to meet men's sleep needs | X
+- Buhel Tech Sunglasses + Headphones: No Earphones Or Wires! | 2015, 2283 backers, succ | BUHEL SG05 Bluetooth Bone Conduction Glasses Communicate With Smartphones, Electronic Devices, Tablets, | L
+- TOUCH TIME: Digital Watch with Touch Screen | 2012, 2278 backers, succ | Next generation digital watch with a touch screen, Smartphone-like watch apps, "always | L
+- XPUMP / TURN ANY SOUND SOURCE INTO A HOME THEATER EXPERIENCE | 2016, 2278 backers, succ | XPUMP unleashes immersive sound with the touch of your fingertips. Hear the | X
+- StormTag - A Bluetooth Weather Station. On Your Keyring. | 2014, 2268 backers, succ | Sensors on StormTag Store a Year of Temperature, Barometric Pressure, Humidity, UV | L
+- BodyPedia: Most Powerful & Portable Body Composition Scale | 2022, 2261 backers, succ | BodyPedia is the World’s Most Precise Body Composition Analyzer. For Welling-being and | L
+- WRENCHit - Turning Smart | 2016, 2249 backers, succ | Still all-in-one and ingenious. A reinvented spanner with easy-cycling and interchangeable wrenches. | X
+- Mycroft Mark II: The Open Voice Assistant | 2018, 2245 backers, succ | The open answer to Amazon Echo and Google Home. Mycroft brings you | L
+- N2 – Writing experience as a pen with digital convenience | 2014, 2243 backers, succ | Neo smartpen N2 is a smartpen that writes on paper but also | L
+- Aimicat, The Automatic Kitty Litter Cleaning Companion | 2020, 2242 backers, succ | Tidy and Hygienic Smart Litter Box for Your Furry Friends | X
+- PUMPIT: A Handheld & Cordless Smart Auto Tire Inflator | 2020, 2237 backers, succ | An ultra portable, powerful pump that inflates cars, bikes, balls & more | X
+- FLEX: Smart Camera Gadget for Creative Photography | 2020, 2225 backers, succ | The Easiest Way of Taking Creative Photos | N
+- kGoal Smart Kegel Trainer | 2014, 2221 backers, succ | kGoal is an interactive training system for pelvic floor exercise. | N
+- LaMetric - Customizable Smart Ticker for Life and Business | 2014, 2215 backers, succ | Hackable, real-time smart display: receive and act on notifications, tasks, workout timers, | L
+- TEMPMi – The World’s Smallest Tritium Keychain Thermometer | 2021, 2201 backers, succ | Contactless Measurement / Compact / Tritium / App Tracking / Measure for | X
+- Wokpad: Your Personal Working Assistant | 2023, 2201 backers, succ | 5-in-1 Versatility｜Voice-Activated Recording｜Touchpad Mouse｜1000mAh｜Recorder 1536Kbps｜Multi-System Compatibility | L
+- Firefly - An Advanced Situational Awareness Wireless Earbuds | 2018, 2198 backers, succ | Exceptional Fast Charge / Situational Awareness / Bluetooth 5.0 / Graphene Sound | X
+- BedJet 3: Sleep inducing climate control just for your bed | 2018, 2190 backers, succ | Hack your body's natural sleep biorhythms with intelligent bed cooling & warming | X
+- Smart Rope | 2015, 2180 backers, succ | The Evolution of a Classic. Smart Rope is an LED-embedded jump rope | N
+- The World's First Super-Soft Ear Muff for Sleeping | 2013, 2174 backers, succ | The Hibermate sleep mask is a super-comfortable, luxury eye mask with removable | X
+- Gauss - Redefining Eye Protection for the Digital Age | 2015, 2174 backers, succ | Gauss glasses protect your eyes in front of screens and outside with | X
+- iControlPad 2 - The open source controller | 2012, 2168 backers, succ | Open source controller for any device. | N
+- Sensorwake Trio: Smell-Based Alarm Clock to Improve Your Day | 2018, 2151 backers, succ | Next-Gen Scent-Based Alarm Clock Activates Three Senses: Smell, Sight & Sound. Named | X
+- Mighty Mug - The Mug That Won't Fall | 2014, 2149 backers, succ | Mighty Mug grips to your desk when knocked into but lifts naturally. | X
+- The Cubes : The World's First Geometric Structure Pillow | 2018, 2149 backers, succ | No more pillow hunting! With 70 cubes in one pillow, a good | X
+- The Smart Garden: Your solution for better food. | 2016, 2145 backers, succ | Meet the future of food. This Smart Garden grows fresh food for | X
+- Kerv – the world’s first contactless payment ring | 2015, 2142 backers, succ | Pay with a single gesture – anywhere in the world that accepts | L
+- Pictar Pro / DSLR Your Smartphone. | 2018, 2131 backers, succ | The new Pictar Pro doesn’t just make your phone feel like a | X
+- Neuroon Open Sleep Tracker: Wake Up Feeling Energized | 2017, 2125 backers, succ | Neuroon Open is a wearable that wakes you up feeling energized, improves | L
+- Ultrahuman Ring / Decode Your Metabolism | 2022, 2113 backers, succ | Metabolic Health Tracking Ring | L
+- NECKAIR: Portable Neck Muscle Massager and Warmer | 2020, 2111 backers, succ | 10 adjustable massage levels / Far infrared warmer / Pack down small | X
+- Heatbag - Smart natural heat release | 2020, 2109 backers, succ | Your warm huggable companion | X
+- QOOLA Pro - Revamped Wearable Air Conditioner | 2023, 2109 backers, succ | - 20°F Skin Cooling / (ICS+) Cooling Technology / Pain Reliever / | X
+- Eyez™ by ZionEyez HD Video Recording Glasses for Facebook | 2011, 2106 backers, succ | Eyez™ by ZionEyez are HD video recording glasses designed to share your | L
+- THRiVE: Turn Food Waste into Ready-to-Use Compost Easily | 2021, 2105 backers, succ | 2.5H Super Fast Processing Time / Multi Recyclable Waste Options / Intelligent | X
+- Snowl: The Mouse Reimagined | 2020, 2098 backers, succ | 3 versatile modes with Bluetooth, Gesture Machine Learning & 9DoF for intuitive | U
+- Ovomote:The Infinitely Customizable Universal Remote | 2022, 2094 backers, succ | A powerful and intuitive way to control all the digital devices in | L
+- ZEEQ Smart Pillow: Stream Music, Stop Snoring, Sleep Smarter | 2016, 2087 backers, succ | The super comfy pillow that plays your music, monitors and reacts to | L
+- ORII - The Fastest Way to Send Messages Without a Screen | 2017, 2082 backers, succ | A sleek smart ring that sends and reads text messages instantaneously without | U
+- PulseBand A6 - Healthy Living: One pulse at a time | 2016, 2075 backers, succ | PulseBand A6, the ultimate smart band for an affordable price. Healthy Living | L
+- The Customizable Smart Band that Lights Up Your Night | 2016, 2071 backers, succ | Millions of colors and Light Effects respond to music and movement. Connect | T
+- Commit30 Planner: Small Steps = Big Results! | 2015, 2065 backers, succ | A daily planner & goal-setting notebook designed to help you commit to | T
+- Petoi Bittle: A Palm-sized Robot Dog for STEM and Fun | 2020, 2052 backers, succ | Bring down the technical and cost barriers of dynamic quadruped robot to | N
+- Lightpack 2 - Ultimate Light Orchestra For Your Living Room | 2016, 2051 backers, succ | Smart lighting for your living room that improves movie and gaming experience | N
+- Noki: The smart doorlock for Europe | 2015, 2038 backers, succ | Noki is the first smart doorlock for Europe. It opens your door | L
+- mVoice G2: World's First "Watch" with Voice & Full Display | 2017, 2034 backers, succ | Martian, a smartwatch with analog hands & time markers Initiate Calls & | L
+- SunnySide: Solar-Powered Self Heating/Cooling Lunchbox | 2022, 2033 backers, succ | The smart lunch box that preserves your meal at its ideal temperature | X
+- IRL Glasses - Glasses that Block Screens | 2018, 2030 backers, succ | Glasses that allow you to live IRL (In Real Life) and see | K?
+- Rotio® Compass - The most intuitive design tool | 2018, 2030 backers, succ | For greater control and more accurate linework. | X
+- Mogics Light - A Revolutionary Multi-functional Light | 2014, 2027 backers, succ | Waterproof; can FLOAT & SINK. 3 Modes: Normal Light, Signal Light, Breathing | X
+- GOMI: The Interactive Smart Ball for Your Pets | 2019, 2019 backers, succ | The world's premier smart pet toy that provides dogs and cats with | L
+- The World’s #1 Smart Jump Starter | 2020, 2017 backers, succ | An essential winter purchase, helping you and your family to start dead | X
+- Point: A softer take on home security. | 2014, 2005 backers, succ | Point is a smart house sitter. It listens to the sounds of | K?
+- CircuitMess STEM Box | 2020, 2001 backers, succ | Learn the skills of the future with electronic projects delivered to your | G
+- Mutrics GB-30: Ultra Slim Smart Audio Glasses For Gamers | 2020, 1979 backers, succ | Virtual 5.1 immersive audio / Open-ear NFSS / Anti-blue light / Iconic | L
+- Alpha™ Pillow 2: Aqua Cooling Membrane | 2021, 1972 backers, succ | ❄️ Pure Silver Tech to self-clean, Air Cells, Aqua Gel, germ defense, | X
+- Neurio: Home Intelligence | 2013, 1967 backers, succ | A revolutionary new technology that makes an ordinary home smart. Learn what's | K?
+- Scribble - A Revolutionary Pen That Draws In Any Color | 2014, 1959 backers, canc | The Scribble is a revolutionary pen that can scan colors from any | U
+- Light | 2012, 1949 backers, fail | Beautiful, intelligent, connected light. Open hardware, open software, endless possibilities for play | L
+- Astro: Time-Lapse + Motion Control | 2012, 1946 backers, succ | The most intuitive, compact and simple intervalometer + motion control for timelapse | N
+- YOUMO - Your Smart Modular Power Strip | 2016, 1945 backers, succ | Multi-power charging that is smarter, stylish and designed for you. | X
+- NeuroOn: World's first sleep mask for polyphasic sleep | 2013, 1944 backers, succ | Ever wished there were more hours in the day? Introducing the NeuroOn | U
+- NEO - Worlds most Powerful Friction Free Bikelight | 2015, 1940 backers, succ | NEO - No batteries, no friction & no extra magnets - just | X
+- Element Light: The world's smartest and most modular light. | 2019, 1934 backers, succ | Hover control, voice control, music reactive, motion reactive, modular display, and much | X
+- Micro Python: Python for microcontrollers | 2013, 1931 backers, succ | The Python language made lean and fast to run on microcontrollers. For | B
+- 30° Ruler: The Most Innovative You Can Find. Yes, A Ruler! | 2021, 1930 backers, succ | A laser engraved, aerospace aluminium ruler set at a practical 30° angle | X
+- Specdrums: Music at Your Fingertips | 2017, 1921 backers, succ | App-connected rings that turn color into sound, making the world your sound | N
+- Nimb: A Smart Ring That Helps You Feel Safe And Sound | 2016, 1918 backers, succ | Nimb is a ring with a concealed button that notifies family, friends, | L
+- AppSeed - Turn sketches into functioning prototypes fast | 2013, 1915 backers, succ | An app that automates going from sketch to functioning prototype with computer | B
+- Flip! The World’s Most Intuitive Smart Stylus | 2016, 1911 backers, succ | Meet the stylus that works like the pencil you grew up with. | X
+- KAMMOK™: no longer bound to the ground | 2011, 1909 backers, succ | The KAMMOK™ is a new, light-weight camping hammock (or as the cool | X
+- Narwal: World's First Self-Cleaning Robot Mop & Vacuum | 2019, 1905 backers, succ | Mopping & Vacuuming 2-in-1 / Automatic Mop Cleaning / Deep Cleaning / | L
+- Pico - Craft Beer at Home | 2015, 1898 backers, succ | Brew your own fresh, personalized craft beer using professional equipment and ingredients | N
+- Lief / Smart patch that fights stress | 2016, 1895 backers, succ | Stay calm and focused by learning to control your body's natural stress | L
+- SheReadsTruth Bible+Devotional App | 2014, 1892 backers, succ | We're building a beautiful, accessible, feature-rich Bible app for the SheReadsTruth community | L
+- Puck.js - the ground-breaking bluetooth beacon | 2016, 1887 backers, succ | An Open Source JavaScript microcontroller you can program wirelessly - perfect for | B
+- ZimaBoard Single Board Server for Creators | 2021, 1880 backers, succ | Personal NAS / Software Router / VPN / Media Server / Smart | L
+- LITO, the Redefined Walkie-Talkie. Sleek, Versatile&Wearable | 2023, 1879 backers, succ | 14mm Ultra-thin / Ring Controller / Action Camera Accessory & BlueTooth Earbuds | N
+- Ellum Solar • Light Different | 2016, 1877 backers, succ | Smarter lights, powered by the light of day. | X
+- Wipebook 3 / The reusable whiteboard notebook | 2014, 1876 backers, succ | Brainstorm, take notes, iterate, plan, collaborate and generate great ideas in an | X
+- MakerBliss: Smart Heat Press with Zero Hassle | 2023, 1873 backers, succ | MakerBliss combines smart heat press features with user-friendly design to take on | X
+- Root - A robot to teach coding | 2016, 1871 backers, succ | Born at Harvard University, Root drives on walls (or tables) to make | L
+- N64 Nintendo 64 Wireless Controller - Next Gen | 2020, 1870 backers, succ | Retro Fighters Next Generation Wireless Controller for Nintendo 64 | N
+- KRUVE CREATE - Three Spout Latte Art Pitcher | 2023, 1870 backers, succ | Elevate your latte art with more control and new possibilities | X
+- Stealth: Get Ripped Abs by Playing Games on your Smartphone | 2016, 1858 backers, succ | Stealth turns your body into a joystick letting you control fun mobile | N
+- Elesense Computer Monitor Light Bar | 2021, 1852 backers, succ | Asymmetrical Design / Auto Dimming / 2.4GHz Wireless Controller / No Screen | X
+- NOVI / The Most Advanced & Affordable Aluminum Smart Luggage | 2019, 1835 backers, succ | NOVI is a smart suitcase that you can afford. | X
+- NANO GARDEN / From seed to plant in a tiny smart garden | 2021, 1829 backers, succ | The easiest and most stylish way to grow plants at home! Plug | X
+- SwitchBot Blind Tilt, solar-powered retrofit smart blinds. | 2022, 1825 backers, succ | Simple Setup / Solar Powered / Compatible with Alexa, Google Home and | L
+- Porfee: Precise Blackhead vacuum with camera & app | 2020, 1820 backers, succ | Meet your new addiction - Blackhead vacuum remover with a 10x zoom | X
+- Essential Mask Brace / Secure your loose-fitting mask. | 2020, 1820 backers, succ | Designed by a former Apple mechanical engineer to help secure surgical masks | X
+- Sleepout: The Sleep-Improving Portable Blackout Curtain | 2021, 1819 backers, succ | A patented, portable OEKO-TEX® 100% blackout curtain that blocks light bleeds and | X
+- EyeQue VisionCheck 2: Smartphone Vision Test | 2020, 1817 backers, succ | A BETTER WAY to check your vision. Get personalized results for new | K?
+- TourBox - The Game Changer for Photoshop and Lightroom | 2018, 1810 backers, succ | An advanced controller with customized creative inputs to simplify and optimize control | B
+- Delux Designer - The Perfect Assistant for Designers | 2018, 1806 backers, succ | Customizable shortcut keys, command sequences and multifunctional dial. Increase efficiency of designers | B
+- The Popsmith Popper: Reimagining Popcorn | 2023, 1800 backers, succ | A modern stovetop popcorn popper that elevates snacking at home to a | X
+- Genius Pack Supercharged: A Smarter Carry On Luggage | 2019, 1797 backers, succ | 100% Polycarbonate Shell / 2 USB Ports / Airline-Approved PowerPack / Interior | X
+- LUNATIK Epik for Apple Watch | 2015, 1796 backers, succ | Transform your Apple Watch (42mm) into a ruggedly refined wearable companion. | X
+- MIXXTAPE - The Cassette Reinvented | 2017, 1795 backers, succ | Bluetooth music player that looks (and plays) like a cassette tape. Includes | X
+- Bed Pillow / Adaptive ergonomics to improve your sleep | 2022, 1788 backers, live | Innovative design and high-quality materials for a proper rest in any position | X
+- New Leveraxe - The Smart Axe | 2015, 1784 backers, succ | The oldest tool known to mankind - reimagined, reinvented, reborn. | X
+- Hydrade / Solar-Powered Double Wall Smart Bottle! | 2019, 1781 backers, succ | Hydrade's smart solar-powered insulated bottle recommends hydration levels, monitors intake, & donates | T
+- Rokid Air, Portable AR Glasses with Voice Control AI | 2021, 1781 backers, succ | Voice control, gesture control and myopia friendly, Rokid Air enhances your AR | L
+- ChameleonMini - A Versatile NFC Card Emulator, and more... | 2016, 1778 backers, succ | A freely programmable, standalone tool for NFC security analysis: emulate & clone | N
+- Konnected Alarm Panel: Revive Your Wired Alarm System | 2017, 1777 backers, succ | Connect your existing wired alarm system to a smart home security system | L
+- Thimble: Learn & Build Electronics w/ Monthly Delivered Kits | 2015, 1776 backers, succ | Create fun, electronic devices each month with guided tutorials and helpful community; | G
+- MIOPS: Smartphone Controllable High Speed Camera Trigger | 2014, 1773 backers, succ | MIOPS starts a new era in high speed photography with the flexibility | N
+- Alpha Pillow 3D: Cloud Sleep | 2023, 1773 backers, succ | 3D Diamond Structure, 3 Axis Comfort, Ice Cooling Air-Cells, Acne and Odor | X
+- NINJA SPHERE: Next Generation Control of Your Environment | 2013, 1772 backers, succ | Next generation control of your environment with accurate in-home location data and | U
+- MetaWatch STRATA: the Smartwatch for the iPhone 4S & Android | 2012, 1767 backers, succ | HANDS FREEDOM™ starts here. Connect with phone apps to see calls, SMS, | L
+- Petcube — stay closer to your pet | 2013, 1758 backers, succ | Watch, talk and play laser games with your furry friends through the | L
+- MUSGUARD: A removable, rollable bicycle fender | 2013, 1756 backers, succ | Smart and elegant solution for protecting your back when riding on wet | X
+- Deus Ex Aria - Bluetooth Wearable Gesture Controller | 2015, 1756 backers, succ | BioSignal Control For Your Android Wear or Pebble Smartwatch! Deus Ex Aria | U
+- NFC Ring 2016 Range. One Smart Ring. Unlimited Possibilities | 2015, 1746 backers, succ | The NFC Ring can be used to unlock doors, mobile devices, transfer | L
+- The Back Pedal : A smarter back pain device | 2019, 1745 backers, succ | Designed by a Doctor of Physical Therapy to Realign, Strengthen, and Stabilize | X
+- BLUEVER Hello X2: Turn Any Monitor Into A Touch Screen | 2020, 1742 backers, succ | Work w/ desktop & notebook monitors from 10 to 27 inches / | X
+- Heisenberg H1 Pro All-in-One Robot Mower with Vision AI | 2023, 1741 backers, succ | Virtual Boundary / Obstacle Avoidance / Edge Trimmer / Leaf Blower / | L
+- Weighitz: Weigh Smarter | 2016, 1737 backers, succ | Weighitz are miniature smart scales designed to weigh anything in the home. | X
+- ALL Controller / Universal & Fully Customizable | 2017, 1734 backers, succ | The world's first universal and fully customizable game controller. | N
+- Smart Sleepwear to help you Sleep Better / Mondgo | 2021, 1730 backers, succ | Cool to the touch / Soft and Silky / 100% Plant Based | X
+- OolaPlanner: Ultimate planner to track your OolaLife goals | 2018, 1721 backers, succ | Planner's unique design consolidates your Oola goals and action steps like no | T
+- Path-22｜The Interchangeable Coin-Sized Compass | 2023, 1721 backers, succ | Compact and Mighty - Your Reliable Path Finder. Crafted from Solid Brass | X
+- Secure Deliveries Made Easy with SmartDrop | 2020, 1718 backers, succ | Anti Package Theft / 5 Ways to Open / Delivery Notification & | L
+- Dot : The Physical Push Notification | 2016, 1714 backers, succ | Dot uses precise location tracking to make your smartphone’s notifications highly contextual. | K?
+- QooCam: World’s First interchangeable 4K 360° & 3D Camera | 2018, 1714 backers, succ | QooCam can shoot 4k 360° VR & 3D 180° video and photo. | N
+- Gameband: The First Smartwatch for Gamers | 2017, 1708 backers, succ | A powerful Smartwatch with a built-in upgradable MicroSD drive, gaming design and | N
+- Sonnet: World's Most Advanced Off-Grid Mobile Mesh Network | 2017, 1708 backers, succ | Send text messages, voice recordings, images, and GPS locations on your phone | L
+- Hello Coding 3.0 - Anyone Can Learn to Code in 99 Days | 2021, 1705 backers, succ | Master coding by building 99 projects in 99 days. Learn to build | G
+- Pivo Pod X: Your pocket-sized cameraman | 2021, 1703 backers, succ | Capture, share, play. Your way. Auto Tracking, Cinematic AI, Composition AI, Auto | L
+- WigWag: Scan it. Control it. Rule it. Share it. | 2013, 1694 backers, succ | Make your environment listen, react & talk to you: Deploy sensors in | L
+- AnyMote Home + Your Phone = The Ultimate Universal Remote | 2014, 1692 backers, succ | AnyMote turns your smartphone into the next generation universal remote! Control and | K?
+- Espruino: JavaScript for Things | 2013, 1692 backers, succ | The world's first JavaScript microcontroller for beginners or experts, now Open Source. | B
+- Little Sophia by Hanson Robotics | 2019, 1687 backers, succ | Introducing Little Sophia, Sophia the Robot's little sister, and a new kind | L
+- Dullo: Cervical Pillow for Zero-Gravity Neck & Spinal Relief | 2019, 1686 backers, live | Deep sleep made possible for all by our pillow's crater hole, ergonomic | X
+- NOLO: VR Motion Tracking for Mobile and SteamVR Play | 2017, 1683 backers, succ | $99 Only. 6 DoF Motion Tracking System. Front-facing Room Scale. Low Latency. | N
+- Findster Duo - The 1st GPS Pet Tracker Free of Monthly Fees! | 2016, 1681 backers, succ | Findster Duo tracks your pets’ location using GPS with no data fees, | L
+- Clicbot / Your New Favorite Educational Robot | 2020, 1678 backers, succ | Fall in love with a fun and smart robot that teaches your | L
+- Novo - the smartest radiator valve | 2017, 1677 backers, succ | Novo gives you control of your heating. Our innovative technology and clever | L
+- FootRester™ / 3-in-1 Under Desk Foot Relief / by VILNO | 2023, 1675 backers, succ | Adjustable VILNO Footrest & Footstool with Massage Rollers and Memory Foam Pillow | X
+- Shoka Bell: The Ultimate City Cycling Tool | 2016, 1673 backers, succ | Be heard, be seen, be secure, find your way with Shoka Bell, | X
+- Ecomo: The World’s First Bottle That Tests & Filters Water | 2016, 1667 backers, succ | Shake to test, twist to filter: A Smart Bottle that helps you | N
+- Iota: Never lose sight of what's important. | 2014, 1657 backers, succ | The smallest, longest-lasting GPS tracker in the world. But it does WAY | L
+- Delux Seeker: Ergonomic Vertical Mouse with OLED Screen | 2021, 1648 backers, succ | Full Spectrum Light Vertical Mouse with Display Screen & Customizable Controls for | X
+- dTAPE Smart Laser Distance Meter | 2016, 1642 backers, succ | SMART DIGITAL TAPE,TOUCH NEW ERA | N
+- WT2 Real-time Earphone Translator | 2017, 1640 backers, succ | World's first 1+2 earphone translator for face-to-face bilingual conversations. Translate languages in | L
+- EyeQue PDCheck, The Fastest & Easiest way to get your PD | 2019, 1639 backers, succ | Get your pupillary distance (PD) in a matter of seconds. Extremely accurate | L
+- Nuimo: Seamless Smart Home Interface | 2015, 1637 backers, succ | Nuimo is a universal controller for the internet of things. Control your | L
+- Public Lab DIY Spectrometry Kit | 2012, 1633 backers, succ | This DIY kit helps analyze materials and contaminants. We need your help | N
+- AirBolt: The Truly Smart Travel Lock. | 2015, 1633 backers, succ | This is not the first smart lock for your luggage. This is | L
+- CA7CH Lightbox | 2014, 1631 backers, succ | Designed for smart phones, Lightbox lets you snap pictures & stream video: | X
+- ZING / Intelligent Night Light | 2017, 1629 backers, succ | Beautiful. Fun. Useful. You've never seen a night light like this. Works | X
+- 2015 CES Best, First Domestic Robot That Tracks Intruders! | 2014, 1627 backers, succ | Winner of the 2015 CES Best of Innovation for its amazing ability | L
+- Smart Hour - The First Affordable Hybrid Smartwatch | 2017, 1627 backers, succ | An everyday water-resistant minimalist smartwatch. Track your steps, sleep, alarms and receive | L
+- TRINITY Audio Engineering - High end in-ear headphones | 2015, 1624 backers, succ | Hi-end in-ear monitors for the average consumer. Built to audiophile standards using | X
+- Swiftpoint GT: World's 1st Mouse with Natural Touch Gestures | 2014, 1618 backers, succ | A portable powerhouse unleashing the power of touch in Windows 7, 8 | X
+- LUMOback: The Smart Posture Sensor | 2012, 1614 backers, succ | Revolutionary posture sensor and mobile app. Your mom will never nag you | K?
+- AirFoams Pro: Memory Foam Ear Tips for AirPods Pro | 2020, 1614 backers, succ | Stays in your ears. Reduces noise. No silicone ear tip pain. | X
+- Pupsule: World's Only 11-in-1 Solution To Clean Up Dog Poop | 2021, 1614 backers, succ | Pick up and store your dog's waste while on-the-go. No touch, no | X
+- The Modular All-In-1 Desktop Robot Arm For Everyone | 2019, 1613 backers, succ | 0.05mm high repeatability at an affordable price. Turn your desktop into a | N
+- SLIMLINE : NEXT GENERATION SMART PHONE PROTECTION | 2012, 1611 backers, succ | Maximum Protection with Minimum Dimension for your Iphone 5. "Protection Simplified!" | X
+- tado° Cooling - Intelligent AC control | 2014, 1601 backers, succ | tado° Cooling turns any AC unit into a smart device: Auto-off, precooling, | L
+- Spark: Upgrade your lights with Wi-Fi and apps | 2012, 1601 backers, fail | Spark is a simple product that connects your lights to the internet | L
+- AirFoams Pro Active 2.0 Ear Tips for AirPods Pro | 2020, 1595 backers, succ | Combining our previous Kickstarter's AirFoams Pro Memory Foam Tips with the durability | X
+- Aurora: The Self-Cleaning Weighted Blanket For Better Sleep | 2019, 1592 backers, succ | Snuggle the stress away while copper-infused fabrics cleanses | X
+- FreeWavz: Smart Earphones with Built-in Fitness Monitoring | 2014, 1591 backers, succ | FreeWavz provide complete freedom from wires, have a naturally perfect fit and | L
+- SketchyNotebook | 2014, 1588 backers, succ | The Most Versatile Notebook & Sketchbook Ever! No matter you're drawing, writing | X
+- A Smart Robot For Your Pet - VARRAM | 2018, 1588 backers, succ | A friendly, pet robot with a mobile application to keep your pet | L
+- Spectrum – Total On-the-Go Body Relief | 2020, 1583 backers, succ | Ultra-lightweight and pocket-sized, Spectrum is the best companion for on-the-go massage therapy. | X
+- Virtuali-Tee: The Ultimate Way to Learn About the Body! | 2016, 1581 backers, succ | Kids switch on when you bring a subject to life. For just | L
+- Companion: Most Advanced 2 Person Emergency Survival System | 2019, 1581 backers, succ | Designed to sustain two people during the first 72 hours of any | X
+- MOSS - The Dynamic Robot Construction Kit | 2013, 1578 backers, succ | Build your own robots with MOSS! Simple, fun, magnetic robot construction kits. | L
+- AIPER Seagull 3000: Wall-Climbing Cordless Pool Cleaner | 2022, 1575 backers, succ | Trusted By 200,000 Users｜Intelligent Path Planning / App Control ｜Triple-Drive Motors / | L
+- EBO, Your Smart & Interactive Family Companion Robot | 2021, 1572 backers, succ | A mobile, self-charging, family-friendly robotic companion that allows you to connect with | L
+- ChefsTemp: The Next Generation Wireless Meat Thermometer | 2023, 1572 backers, succ | WiFi & Bluetooth / Dual Display / Zirconia Material / Rechargeable/ Dual | L
+- Stompy: The Giant, Rideable Walking Robot | 2012, 1571 backers, succ | Meet Stompy: An open-source, 18ft wide, 4,000 pound, 6-legged hydraulic robot that | G
+- Neomow X: The Ultimate LiDAR SLAM Robot Lawn Mower | 2023, 1570 backers, succ | LiDAR SLAM Navigation / No Perimeter Wire / Intelligent Obstacle Avoidance / | L
+- Haloband: Control your smartphone with simple wrist move! | 2013, 1568 backers, succ | Haloband is a wearable device you can customize. Get your NFC smartphone | L
+- tinyTesla: the Little Singing Tesla Coil Anyone Can Build | 2014, 1568 backers, succ | Learn electronics, shoot lightning, and play music using electricity with tinyTesla! Also | N
+- Nemuix. World's Thinnest Reading Light. | 2019, 1568 backers, succ | Minimalist Designed light that functions as a Reading Light and Bookmark. Low | X
+- TOKIT Omni Cook: Your Smart Home Chef | 2021, 1566 backers, succ | Meet your kitchen assistant: an all-in-one kitchen appliance that prepares your meals | L
+- Unitree Pump: Motor-Powered All-in-One Smart Pocket Gym | 2022, 1562 backers, succ | Quantify Resistance/ 700g Weight/ Eccentric&Concentric Available/ Arcade Style Games / One for | N
+- Align for better video calls with the iContact Camera Pro | 2023, 1555 backers, succ | A webcam for more engaging, effective, and memorable video calls. | X
+- Circular™ Smart Ring / Sleep, Energy, Performance. Evolved. | 2020, 1554 backers, succ | 24/7 activity, sleep, and wellness monitoring with personalized recommendations, smart & silent | L
+- Adore World's Smartest A.I. Powered Scale | 2017, 1552 backers, succ | Get the complete picture of how your body is doing anytime with | L
+- Meld: A Perfect Meal Every Time | 2015, 1550 backers, succ | Meld upgrades your existing cookware and stove with automatic temperature control so | N
+- UNLEASHED - Full Control Over Your DSLR From Your Smartphone | 2016, 1548 backers, succ | A beautifully designed tiny Bluetooth module, packed with features: Fully control your | N
+- PID-Controlled Espresso Machine | 2011, 1546 backers, succ | A home espresso machine that provides commercial quality temperature and pressure consistency | N
+- Spot - The coolest HD smart home camera EVER | 2015, 1546 backers, succ | Finally, a smart home security camera with easy installation that can recognize | L
+- Tech Belt™ - A better fit every time | 2023, 1545 backers, succ | The belt that opens with a button press. Tougher than Steel. Made | X
+- dokiWatch: The World's Most Advanced Smartwatch For Kids | 2016, 1538 backers, succ | The first-ever smartwatch for kids to feature video calling. All-in-one wearable phone, | L
+- COR PUMP: ULTIMATE SMART PUMP FOR KITE SURFER & SUP RIDER | 2022, 1529 backers, succ | Travel Size / 0-15 PSI / Pump Time Cut by 50% / | X
+- 50-Dollar Follow Focus | 2012, 1527 backers, succ | The 50-Dollar Follow Focus gives you precise, repeatable control over your lenses. | X
+- The Travel Journal | 2018, 1523 backers, succ | The WANDRD Travel Journal is the perfect tool to help you plan, | X
+- Welle: Turn Any Surface Into A Smart Interface | 2017, 1515 backers, succ | Handwriting recognition with embedded Sonar. Instantly control any device anywhere with custom-defined | U
+- InkCase Plus: E Ink screen for Android phone | 2014, 1513 backers, succ | InkCase Plus is an always on E Ink second screen; uses sports/fitness | U
+- SensorWake - Wake Up Happy with the Smell-Based Alarm Clock | 2015, 1504 backers, succ | The world's first olfactory alarm clock, invented to make your mornings happy | X
+- Luma: A SmartLamp for the 21st Century. | 2014, 1501 backers, succ | Luma: Charge your device, listen to music, make a call and set | X
+- EMBRACE+, smart notification bracelet for iPhone and Android | 2013, 1498 backers, fail | Customize notifications for incoming calls, texts, social media apps and more with | U
+- Winston: Take Back Control of Your Online Privacy | 2019, 1496 backers, succ | A plug-n-play hardware filter that reclaims your use of the Internet on | L
+- Infinity Planner / More than Just a Planner | 2020, 1487 backers, succ | Weekly & Monthly Planner / Habit Tracker / Mind Map / Kanban | T
+- NORM 1 - The smartwatch that's not a smartwatch | 2022, 1487 backers, live | Stunning feature packed minimalistic smartwatch, with hidden OLED dispaly. Combine functionality and | L
+- SnapJet: Turn your smartphone into a polaroid film printer! | 2014, 1486 backers, succ | A high quality open-source photo printer that seamlessly interfaces with smartphones. No | L
+- Magnic Light iC - Intelligent Contactless Bicycle Dynamo | 2013, 1485 backers, succ | Magnic Light iC: The intelligent successor of the revolutionary Magnic Light dynamo- | X
+- DreamScreen HD & 4K - Smart TV Backlighting for any HDMI TV! | 2017, 1470 backers, succ | DreamScreen enhances TV, Movies, & Video Games by stretching the size, softening | L
+- Computer Vision A-Z™: Learn OpenCV and Cutting Edge AI | 2017, 1469 backers, succ | Become a Wizard of all the latest Computer Vision tools that exist | G
+- Macchina: The Ultimate Tool for Taking Control of Your Car! | 2017, 1463 backers, succ | Learn about the inner workings of your ride and customize it with | N
+- Botanium Vega - Simplified Indoor Gardening | 2020, 1463 backers, succ | Grow edible greens easier. Featuring a long-lasting water tank, large growing space, | X
+- FIRE & BONE 2: Tiny, Digitally Captured, Metal Animal Skulls | 2014, 1458 backers, succ | Miniature animal skull replicas, reproduced in high detail using 3D scanning, 3D | X
+- Sprimo Personal Air Monitor | 2017, 1456 backers, succ | See What You Breathe -- with this tiny Air Quality Detector for | L
+- MEAZOR - The Future of Measure | 2021, 1452 backers, succ | Your new companion for all measurements - A multifunctional digital measuring tool | N
+- CorSense: Optimize health and fitness without 24/7 wearables | 2017, 1451 backers, succ | In just 2 minutes per day, monitor and optimize health, performance, and | L
+- TALO - A smart toothbrush that fits & cleans in seconds | 2020, 1449 backers, succ | The first self-brushing toothbrush, cleans teeth individually with game changing half mouth | X
+- Espruino Pico: JavaScript on a USB Stick | 2014, 1448 backers, succ | Control Electronics quickly and easily with a USB key that runs JavaScript | B
+- UDOO BOLT: Raising the Maker World to the Next Level | 2018, 1447 backers, succ | Almost twice as fast as the MacBook Pro 13", for VR, AR, | B
+- nuka ETERNAL STATIONERY | 2019, 1447 backers, live | Fully rewritable and waterproof notebook. Eternal metal pencil. | X
+- Mr.Ghost: iPhone EMF Detector | 2012, 1439 backers, succ | Fancy yourself a ghost hunter? Mr.Ghost plugs directly into your mic port | N
+- Plugaway: Your Smart Home on Your Smart Phone | 2013, 1433 backers, succ | The affordable and personal smart home. Your style. Your brand. Your app | L
+- PhonePad: Turn ANY smartphone into a tablet | 2020, 1432 backers, succ | The world’s first portable monitor that works with ALL smartphones and computers | L
+- Hugl: The Giant, Cooling and Sleep-Inducing Body Pillow | 2023, 1430 backers, succ | Sleep better with Hugl, the ultimate body pillow engineered to relieve tension | X
+- Aurora: The Dream-Enhancing Headband | 2013, 1428 backers, succ | The Aurora headband plays lights and sounds for lucid dreaming with a | U
+- Woobo: The Talking Robot Inspiring Curious Kids to Explore | 2017, 1425 backers, succ | A smart educational companion who answers questions and\r inspires kids to learn | L
+- Lumin8 l 4' Waterproof, App Controlled LED for Photo & Video | 2020, 1421 backers, succ | Easily Light and Create Beautiful Content Wherever Your Journey Takes You. | X
+- SiTa-X: All-in-one swing exerciser Sita-X with motion sensor | 2020, 1421 backers, succ | Practicing or playing the game, there is a function that can identify | N
+- ClickStick: The World's First Smart Eco-friendly Deodorant | 2014, 1420 backers, succ | Join the deodorant save club! Save 90% of plastic waste while spending | X
+- Foobler: A Smarter Puzzle Feeder for Your Dog | 2013, 1415 backers, succ | A self-reloading puzzle feeder for your dog with a real bell that | X
+- Birddy Smart Bird House: A Breakthrough in Avian Observation | 2023, 1414 backers, succ | Bird Identification / Live Streaming / Time-Lapse / Instant Notifications / Bird | L
+- Retro Styled Modular IPS Display for old and new systems | 2022, 1402 backers, succ | Stylish monitor platform supporting modern IPS displays and modular inputs for all | X
+- MOFLIN / An AI Pet Robot with Emotional Capabilities | 2020, 1396 backers, succ | Always together. An AI Pet Robot that’s just like a real animal. | L
+- runScribe: Wearable for the Data-Driven Athlete | 2014, 1394 backers, succ | runScribe provides a 3D view of how you run. With your support, | N
+- NUIA eyeCharm: Kinect® to eye tracking | 2013, 1390 backers, succ | Experience the fascination of controlling your computer directly with your eyes! | L
+- Hooke: Wireless 3D Audio Headphones | 2014, 1385 backers, succ | Bluetooth headphones with a twist - listen to your favorite music AND | N
+- ScratchJr: Coding for Young Kids | 2014, 1384 backers, succ | Coding is the new literacy. With ScratchJr, young children (ages 5-7) learn | L
+- Little Robot Friends | 2013, 1382 backers, succ | Little Robot Friends are cute, smart, and customizable robots - each with | L
+- Pebblebee Stone: The Smart Wireless Shortcut Button | 2015, 1382 backers, succ | A new remote control for your smart phone and home - text | L
+- Hercules - The World's Smallest Camera Motion Control System | 2015, 1382 backers, succ | The Hercules is a patent pending, motion controlled camera system that works | N
+- Fingerbot, Control All Devices Remotely Through Voice or App | 2019, 1381 backers, succ | Make all traditional devices remotely controlled. Supports Alexa, Google Home, Siri and | L
+- HUSKYLENS – An Easy-to-use, Powerful AI Camera | 2019, 1376 backers, succ | HUSKYLENS is an easy-to-use AI vision sensor which can learn a new | B
+- Robotics Construction Kit by Geeek Club | 2019, 1372 backers, succ | Have fun while learning hardware and electrical engineering skills and building robots | L
+- Smart Broom with 4-Blade Quadruple Clean Power : BROOMBI | 2021, 1372 backers, succ | A Broom Better Than a Vacuum. World’s First Silicone Broom with 4-Blade | X
+- Find My Car Smarter | 2011, 1367 backers, succ | Can't remember where you parked your car? Don't worry! Your iPhone 4S | L
+- Hello Coding: Anyone Can Learn to Code | 2017, 1367 backers, succ | Learn web, app, and game development with our online courses. | G
+- ALPHA - the Holy Grail of Heart Rate (Look Ma, no hands!) | 2012, 1366 backers, succ | Alpha is the world's first strapless, continuous heart rate watch that is | L
+- ATOMS Express Toys | 2012, 1362 backers, succ | ATOMS are a system of plug-n-play sensors, motors and logic blocks for | L
+- BiTool: Best Integrated Tool to ease your daily life | 2015, 1362 backers, succ | A smart and compact ratchet with magnet for convenient assembling and easy | X
+- A BetterBook, a Notebook, But Better | 2020, 1362 backers, succ | Betterbook is a better notebook to work and study with, and an | X
+- Quench - A unique voice for your plant | 2021, 1362 backers, succ | Quench takes the guesswork out of plant care by telling you when | N
+- Mu tag: World's smallest loss prevention device. | 2017, 1360 backers, succ | We have created an intelligent flexible chip (Mu tag) integrated within an | L
+- Zauberfaden Floss - Great floss meets smart packaging | 2018, 1358 backers, succ | Zauberfaden is a vegan floss in a biodegradable packaging - made with | X
+- FRESKO V8- Affordable & Hands-Free 5 In 1 Food Vacuum Sealer | 2020, 1348 backers, succ | Embrace Modern Healthy Living With Beautifully Crafted FRESKO. Intuitive Hands-Free Touch Control | X
+- AQUA+ / World's Most Powerful Wireless Headphone Amplifier | 2017, 1346 backers, succ | Hear the difference with 32 bits! Redefining wireless for you with the | X
+- Bangle.js: the hackable Smart Watch | 2019, 1345 backers, succ | An open source, AI-enabled smart watch that can be easily customised | N
+- Olly: Mimics Natural Sunlight to Boost & Relax Your Brain | 2020, 1341 backers, succ | 👍Boost your energy👍Digital Caffeine👍Faster boost than coffee👍Sleep Well👍No Side effect👍Portable sunlight | X
+- Schedge: The Smarter Way to Replace Your Windshield Wiper | 2020, 1340 backers, succ | STOP replacing, START refilling. SAVE time, money & the earth with Schedge. | X
+- Notion: Be home, even when you're not. | 2014, 1338 backers, succ | Notion is a home intelligence system that uses a small, smart, multi-function | L
+- AI Courses by OpenCV.org | 2019, 1338 backers, succ | Learn everything about Computer Vision and Deep Learning with OpenCV and PyTorch. | G
+- VIITA TITAN HRV - Redefining Smartwatches | 2018, 1336 backers, succ | Titanium, ceramic, sapphire glass – All materials which you would want for | L
+- The Matrix Pillow, Self-adjusts to Any Sleep Position | 2020, 1334 backers, succ | Eliminates snoring, relieves muscle strain and helps you sleep better. The ultimate | X
+- The Skip 1s Universal Remote Control by Flirc | 2022, 1326 backers, succ | The Skip 1s is the easiest universal remote available! Take control of | L
+- Nuvoe - Upgrade your bottle with water purification | 2020, 1320 backers, succ | Freshen your drinking water & clean your bottle all day long with | X
+- GOOVIS LITE: Crystal Clear Giant Screen Personal 3D Cinema | 2020, 1319 backers, succ | Vivid Display Quality/Dual 2K Micro-OLED/53 PPD & 4523PPI/Distortion <1.5%/600“ Giant Screen/Eye Strain | L
+- Purple® Pet Bed: Scientific Comfort for Your Furry Friend | 2018, 1316 backers, succ | Replace that lumpy, ugly, smelly chew toy of a cushion with a | X
+- SwitchBot S10. The most automated floor cleaning robot. | 2023, 1316 backers, succ | World's 1st Plumbing Connected Water Refill Station / Auto-empty Station / 5 | L
+- The TAP by ARMORZ intelligent screen protector for iPhone 6S | 2015, 1309 backers, succ | The world’s most intelligent tempered glass screen protector for iPhone 6 and | X
+- Ube WiFi Connected Smart Light Dimmer | 2013, 1308 backers, succ | Control your lights from your smart phone - While you're home or | L
+- Znie Lite: The Silent Sleep Device That Soothes The Brain | 2023, 1306 backers, succ | Bedtime routines begin with the brain: No sound, smell, body-accessories, or apps. | U
+- Jaha: The Most Affordable Fitness Band That Motivates You | 2014, 1305 backers, succ | Be a part of the "Fitness For All" revolution with a fun, | L
+- Minim: Pocket-sized Wireless Instrument for Music Creation | 2015, 1304 backers, succ | Expressively control your favorite music creation apps & software. Make music anywhere | N
+- GripBeats: Turn Your Hands Into A Musical Instrument! | 2019, 1304 backers, succ | Learn the art of making music through your hands' movements and touch | N
+- Mstick : One Source Multi Use Smart LED Light | 2015, 1301 backers, succ | Mstick is multi-functional smart LED stick light operated with modular app. | X
+- AVALON Bluelight - The Best Eco-Friendly Bluelight Glasses | 2020, 1298 backers, succ | Block harmful blue light emission with our Eco-Friendly Bluelight collection. Stylish and | X
+- World’s 1st Earphones that save your hearing & your music! | 2014, 1296 backers, succ | A legend in sound has done it again - ADEL the world’s | X
+- Domio Pro - a game changer in helmet audio & communication | 2018, 1295 backers, succ | The wireless Domio Pro mounts to any helmet and transforms it into | N
+- Cubetto Super Series - Coding Adventures in the Savannah | 2018, 1293 backers, succ | A hands-on programming language for girls and boys aged 3 and up. | L
+- Mohu Channels: Personal Channel Guide Makes TV Smarter! | 2014, 1284 backers, succ | Create your own TV Channel Guide as a mash-up of streaming apps, | L
+- SBrick - Smart way to control all your LEGO® Creations | 2014, 1284 backers, succ | SmartBrick is the next level in remote controlling your LEGO®. Build more, | N
+- Voltaire Smart Grinder + Ever Cup Travel Mug | 2016, 1284 backers, succ | Voltaire: a portable, high-performance coffee grinder that monitors bean freshness. Ever Cup: | X
+- TileRec 2.0 World's Slimmest Voice Recorder, Now Even Better | 2023, 1284 backers, succ | The Practical, Tiny, and Subtle Mini Voice Recorder with 64GB of Storage, | L
+- DR!FT - first drift racing simulation right on your desk! | 2016, 1282 backers, succ | The world’s first model car that performs with the same driving dynamics | N
+- blau, smart solutions for digital nomads | 2019, 1282 backers, succ | The world's first collection of portable organizers attachable to your devices. | X
+- Yaw2 - Motion Simulator and Smart Chair | 2021, 1282 backers, succ | The next generation motion simulator and smart chair for gaming, working and | N
+- Clairy: The Most Amazing Natural Air Purifier | 2016, 1281 backers, succ | Clairy combines the power of nature and technology with the beauty of | X
+- Lance Signature - Finest Visual Experience With Smart Lenses | 2022, 1280 backers, succ | Remarkable designs are achieved when function and aesthetics find common grounds and | X
+- Remix: A laptop experience on a big Android tablet. | 2015, 1278 backers, succ | Remix provides a smart Android productivity & communication experience. Create content easily | L
+- Taposé: Bringing the Courier to the iPad | 2011, 1274 backers, succ | Taposé brings the once hyped Courier to the iPad. The ingenious split | L
+- HAPIfork: eat slowly, feel better | 2013, 1268 backers, succ | HAPIfork Is the Smart Fork That Helps You Eat Healthier, Eat Slower | K?
+
+## D. Indiegogo, the 200 that raised the most money and whose words point to software or sensing (200 rows)
+
+- ZeTime: hybrid smartwatch with hands over screen | 2017, $6556k | Proudly designed in Switzerland, the perfect smartwatch blending classic design and smart | L
+- Meet the Pilot: Smart Earpiece Language Translator | 2016, $4426k | A world without language barriers: The Pilot is an earpiece which translates | K?
+- EP500&EP500Pro - The New Era of Home Backup Power | 2021, $4314k | 5100Wh LiFePO4/Up to 2400W MPPT Solar/Seamless UPS/240V Split Phase/6000+ Cycles/App & OTA | X
+- Creality CR-Scan Lizard - An Excellent 3D Scanner | 2022, $4286k | 0.05 mm Ultra-high Accuracy / Affordable Scanning / 3D Printing Exclusive / | N
+- T1 Tomahawk - Professional Digital Tape Measure | 2022, $4031k | A jobsite ready digital tape measure with integrated e-paper measuring list & | N
+- Micro Drone 3.0: Flight in the Palm of Your Hand | 2015, $3615k | It’s small, smart and streams HD footage to your phone, that’s just | N
+- Lumos Ultra - The New Standard In Bike Helmets | 2020, $3544k | Integrated LED lighting, turn signals, and smart features to keep you safe | X
+- Urtopia Carbon Electric Bike - New Urban Utopia | 2021, $3531k | Full carbon/30 lbs.(14 kg)/Smartbar/Torque sensor/Built-in radar & gyroscope/Gates™ carbon belt | X
+- Arsenal, the intelligent camera assistant | 2017, $3338k | Unlock the potential of your DSLR or mirrorless camera and capture amazing | N
+- Shine Ultra - Next Gen Portable & Powerful Scanner | 2019, $3311k | 13 Full-sized Megapixels, 340DPI, Patented 'Curve-flatten' Technology, Scan A Book In 10 | L
+- Mendi: Real Brain Training - Anytime, Anywhere. | 2020, $3278k | Train your brain naturally with Mendi. | U
+- Light Phone 2 | 2018, $3222k | A simple 4G phone with e-ink, messaging & other essential tools—a phone | L
+- Bird Buddy: The Summer of Birds | 2023, $3219k | A Smart Hummingbird Feeder & Smart Bird Bath that identify and capture | L
+- SpeedX Leopard - first ever smart aero road bike | 2016, $3164k | The only smart aero road bike with the ability to help you | N
+- Vinpok Split - Best On-the-go Touch Screen Monitor | 2018, $3075k | Triple monitor solution / presentation mode / compatibility with consoles / turn | X
+- Volterman - The World’s Most Powerful Wallet | 2017, $2950k | Built-in Powerbank, Distance Alarm, Global GPS Tracking, Worldwide WiFi Hotspot, Anti-Thief Camera. | U
+- GAMMA: All-Season Graphene Infused Heated Jacket | 2021, $2932k | The ultimate heated jacket: Graphene-infused, lightweight, waterproof, with 10 smart pockets! | X
+- TicPods Free: most interactive wireless earbuds | 2018, $2844k | Designed for life on the move, TicPods Free ensures your audio is | L
+- Polaris - Smart Electric Tripod Head | 2021, $2841k | Smart Electric Tripod Head, Remote Controller, Wireless DSLR Preview & Configuration. | N
+- The Everlast Notebook | 2017, $2766k | One smart, reusable notebook to last the rest of your life? That's | L
+- Air: Acoustically Stunning Wireless Headphones | 2016, $2757k | Audiophile Hi-Fi Sound , Bluetooth 4.2, Single Button Control, In-Ear Mic with | X
+- The Perfect Health Monitoring Cat Litter by Luuup | 2018, $2724k | Ease of use and peace of mind delivered; change the way you | L
+- Smart Parka - MASSIVE Pre-Order Sale | 2016, $2579k | A winter coat with built-in gloves, scarf, length extension, hat pouch and | X
+- Gemini PDA Android & Linux keyboard mobile device | 2017, $2568k | Bringing the keyboard personal digital assistant into the 21st century. Type and | N
+- Haxson-Smart AirFan With 20 Features For Your Bed | 2021, $2495k | Stylish Cooling, Heating, Purifying, And More In One Spot, For Any Spot | X
+- Scribit - Turn your wall into a wonderwall | 2018, $2427k | Scribit is the write & erase robot that allows you to draw | U
+- Ozlo Sleepbuds: The Next-Generation Sleepbuds | 2023, $2354k | Perfectly comfy in every ear, (not earbuds, Sleepbuds®) help you fall asleep | L
+- Pocket 3: A Modular and Full-featured Handheld PC | 2021, $2303k | Modular I/O Ports, 1195G7 CPU, 16GB Memory, 1TB Disk Space, Supports Serial | N
+- Olive Pro: 2-in-1 Hearing Aids & Bluetooth Earbuds | 2020, $2286k | Enhanced Hearing for Sounds, Music and Conversations. Affordable Hearing for All. | L
+- DWARF II Smart Telescope, Astro&Nature Photography | 2022, $2242k | Smartphone Control / AI-Powered Object Tracking / One-Click GOTO / Gigapixel Panorama | N
+- Smartwatch Powered by You - MATRIX PowerWatch 2 | 2019, $2233k | The world's most powerful smartwatch you never have to charge. Pre-order today | L
+- Sobro Smart Side Table | 2018, $2220k | Simplify your life with Wireless Charging, a Cooler Drawer, Bluetooth speakers, App | X
+- Sgnl - Make Phone Calls with Your Fingertip | 2016, $2214k | Sgnl is the smart strap that enables you to make calls by | U
+- SMOVE: Smartphone Stabilizers & PowerBank in One | 2016, $2213k | Intelligent stabilizers for your smartphone or action camera, easily portable with pro | X
+- ChopBox: Smart Cutting Board With 10 Features | 2019, $2213k | This cutting board kills germs, weighs your food and more! Sustainable design, | X
+- Amazfit X Curved Smartwatch: Bow to the Future | 2020, $2023k | Curved screen smartwatch with 24/7 heart tracking | L
+- BodyBoss 2.0: 1st Home Gym You Can Take Anywhere | 2016, $1990k | Simulate thousands of dollars worth of gym equipment in one concept. Pair | X
+- CleanseBot - World's First Bacteria Killing Robot | 2019, $1947k | Patent-pending Smart Robot is Pocket-sized and ready for travel. Meet your new | X
+- Airing: the first hoseless, maskless, micro-CPAP | 2015, $1946k | Our mission: a breakthrough technology to treat sleep apnea that people will | K?
+- PLAUD NOTE: ChatGPT Empowered AI Voice Recorder | 2023, $1929k | One-Press Recording｜Transcription & Summary｜Powered by ChatGPT｜Free PLAUD App | L
+- VEZO 360 - The First 4K 360 Degree Smart Dash Cam | 2019, $1923k | Protect your car and everyone in it with a 4K 360˚ dash | L
+- Nura: Headphones as unique as your hearing | 2016, $1918k | Pre-order now at nuraphone.com | L
+- Nireeka. The Most Affordable Smart eBike | 2018, $1917k | Lightweight carbon fiber frame, with smart features, powerful electric motor and affordable! | X
+- Bagel: The World's Smartest Tape Measure | 2016, $1911k | Bagel is a smart tape measure that helps you measure, organize, and | N
+- Muzo - State of the Art Vibration Monitoring Sys. | 2016, $1867k | Turns almost everything into an acoustic environment with its own speed of | K?
+- NeoRhythm. Breakthrough in brain science. | 2019, $1859k | Sleep better, de-stress and boost energy with this next-generation gesture-controlled headband. | U
+- SMART BELT 2.0 - The Most Crowdfunded Accessory | 2018, $1855k | See why 14.000 people backed The Smart Belt 2.0! | L
+- Ulo: Interactive home monitoring Owl | 2019, $1839k | Ulo is a cute robo-pet owl interacting with you through eye expressions. | L
+- Aura: Speeds & Simplifies ALL Your Scanning Needs | 2018, $1828k | Scan anything from books and documents to objects in high quality in | L
+- Hover X1: Pocket-Sized Self-Flying Camera | 2023, $1807k | Fly Hands Free/Palm Takeoff / Intelligent Flight Paths / Triple Stabilization / | L
+- LynQ: Location Tracking Even When Cell Phones Fail | 2018, $1773k | Real-time distance & direction, globally under open sky. No Phones, Maps, Networks | L
+- HYPHEN: The Gold Standard of Wireless Earbuds | 2018, $1761k | Touch Control. Wireless Charging. Powerful Bass. Bluetooth 5. | X
+- PetSnowy: The Innovative Self-Cleaning Litter Box | 2023, $1758k | Odor Free • Self-Sealing • No Litter Tracking • Safety Sensors • | L
+- Pivo. Get Insanely Creative GIFs, Photos & Videos. | 2019, $1751k | Upgrade your smartphone photography with a genius tiny pod ⚡️ 360°/ Auto-Tracking | L
+- Fluent Forever App: THINK In Any New Language | 2017, $1700k | From bestselling book to most crowdfunded app ever. Try it free: www.fluent-forever.app | L
+- Novabot - Revolutionary Autonomous Lawn Care Robot | 2021, $1696k | No Perimeter Cable｜Visual Detection｜Multi-zone Cut｜Mow up to 1/2 acre / 45% Slope｜Security | L
+- GigaDrive: World’s Fastest External SSD | 2021, $1673k | with 2,800MB/s transfer speeds ⚡ and heat control technology. | X
+- Scanadu Scout | 2013, $1661k | Scanadu Scout | K?
+- Smartwatch Powered by You - MATRIX PowerWatch | 2016, $1645k | The World's First Smartwatch You Never Have to Charge | L
+- LIVALL PikaBoost: E-bike Conversion Kit | 2022, $1645k | 30 seconds tool-free installation. Fits all bike. Intelligent assistance. Sold at an | X
+- Sobro - A Cooler Coffee Table | 2017, $1626k | Designed with refrigerator, Bluetooth speakers, LED lights, charging ports, touch control and | X
+- TRIO: Portable dual & triple screen laptop monitor | 2019, $1626k | Our upgraded monitor offers up to THREE screens to boost productivity and | X
+- ATOM: A pocket-sized 3-axis smartphone gimbal | 2018, $1599k | Super portable, wireless charging, 310g payload, mic jack, one-key switch, zoom and | X
+- Fiido X - 130KM Folding Electric Bike | 2021, $1579k | The future starts here: Magnesium Alloy Frame｜Torque Sensor / Removable Battery | X
+- Brixo - Building Blocks Meet Electricity and IoT | 2016, $1560k | Brixo building blocks bring your designs to life with electronic sensors, motors | L
+- SmartHalo 2 - Make Your Bike Smarter | 2019, $1526k | The next generation of the award-winning, minimalist smart biking device you love. | N
+- Dride 4K - Next gen connected dashcam | 2021, $1522k | 4K, heat resistant, radar based motion detection, GPS, 4G LTE, dual cam, | L
+- DUEX: The on-the-go dual screen laptop monitor | 2018, $1518k | Boost productivity & ability to multitask with DUEX’s simple-to-use, lightweight and sleek | X
+- VELIA smart ring - ex Iris | 2023, $1511k | The sleekest & smartest ring ever created. Elevate style. Embrace self-awareness. | L
+- KREYOS: The ONLY Smartwatch With Voice & Gesture Control | 2013, $1502k | Mobilize Your Life with the Kreyos Meteor! Works with iPhone, Android and | L
+- Dreame T20 Cordless Vacuum Cleaner | 2020, $1499k | Dreame's most powerful, intelligent vacuum with 50% more powerful suction than last | X
+- Pro1 X Smartphone Functionality, Choice & Control | 2020, $1498k | A keyboard smartphone purposely designed for functionality, running Android, Lineage or Ubuntu. | N
+- The Lampster - A Lamp with Attitude | 2016, $1490k | The most powerful desk lamp, with 120 LEDs, controlled by mobile and | X
+- SMART BELT 3.0 - THE MOST FUNDED ACCESSORY | 2019, $1471k | See why 36.000 people have backed our Smart Belt, now at 3.0 | X
+- Amazfit ZenBuds: Fit Right, Sleep Tight | 2020, $1471k | The super lightweight sleeping earbuds with noise-blocking design, soothing sounds, sleep monitoring | L
+- Firewalla Gold: Multi-Gigabit Cyber Security | 2019, $1469k | Next-generation smart firewall for home and business, that's simple to use, powerful | L
+- niostem: Reverse Hair Loss in 6 months | 2023, $1468k | First smart wearable to stop hair loss and regrow hair without side-effects | X
+- Loomo: Mini Transporter Meets Robot Sidekick | 2018, $1463k | AI powered Segway with smooth ride, auto-follow, obstacle-avoidance, playful personality & much | U
+- Sesame Smart Lock: Grant Door Access via an App | 2018, $1456k | Installs in 3 seconds. No tools needed. History logs and notification are | L
+- Rotrics - The Modular All-In-One Desktop Robot Arm | 2019, $1426k | The most versatile robot arm with interchangeable modules, easily do laser cutting | N
+- Square Off NEO & SWAP: Smart Automated Board Games | 2019, $1420k | AI enabled board games with self-moving pieces which come with multiple games | L
+- iBand: EEG headband that helps you Sleep & Dream! | 2016, $1409k | Experience lucid dreams - Improve sleep with music - Wake up refreshed, | U
+- Alpha 2, the First Humanoid Robot for the Family! | 2015, $1407k | Alpha 2, the World's First Humanoid Robot for the Family. Intelligent, Interactive | L
+- Ovis: 1st AI-Powered Suitcase Following by Side | 2018, $1398k | All Airlines Friendly / Auto Follow / World's Top Manufacturer / Charge | U
+- HEAVYS - Headphones Engineered For Heavy Metal | 2022, $1388k | Metal-loud headphones, 2 frequency ranges, 4 drivers so you can hear metal | X
+- PUP Scan : the world's fastest pocket scanner | 2016, $1377k | Receipts, books, contracts, pictures… PUP Scan allows you to scan, store and | L
+- Knocki: Make Any Surface Smart | 2016, $1373k | Knocki gives you control of your favorite functions through the surfaces around | K?
+- Ring One : The most advanced Smart Ring for you | 2023, $1319k | 24*7 Health Tracking / On-the-go payments / Smart charging case | L
+- Rocketbook Wave: Cloud-Ready Microwavable Notebook | 2015, $1314k | Combine the freedom of pen and paper with the utility of the | L
+- TAIHE Gemini, Most Affordable On-the-go Monitor. | 2019, $1306k | 15.6" FHD touchscreen or 4K UHD screen / Built-in battery / Kickstand | X
+- Monument 2: Smart photo storage and organization | 2020, $1297k | The next generation smart photo storage and organization that protects your privacy. | L
+- Vinci - First Smart Headphones with AI | 2016, $1297k | Voice-controlled headphones and personal AI, with smart noise cancelling and immersive 3D | L
+- ROIDMI EVA: Self-Cleaning & Emptying Robot Vacuum | 2021, $1293k | Self-Cleaning & Emptying/Mopping & Vacuuming 2 in 1/12N Pressurized Mopping/Super 3200Pa Suction | L
+- The See-Everything Lock eufy Video Smart Lock | 2022, $1277k | 2K Resolution Camera / 0.3s Fingerprint Recognition Smart Lock / Dual Motion | L
+- Nuzzle: The Pillow Reimagined | 2020, $1253k | With Nano-coil and astronaut-inspired tech, you can now totally customize your sleep. | X
+- Cubiio X: Portable CNC Robot for Makers | 2023, $1238k | Big workspace. Big projects. Smart design saves space. Wood, metal, acrylic, etc. | N
+- EIGHT: Sleep Tracker & Smart Bed Cover | 2015, $1231k | A mattress cover that tracks your sleep, warms up the bed, and | L
+- Shrooly: grow mushrooms you can't find anywhere | 2022, $1222k | Amazing taste. Freshly harvested. With every health benefit. | X
+- GOkey: Battery-Memory-Remote. All on your keyring | 2014, $1216k | Boost your phone battery, use it as a cable, store your data, | X
+- Timekettle WT2 Edge: 1st 2-Way Translation Earbuds | 2021, $1212k | The most leading AI translation earbuds with smart noise reduction and bi-directional | L
+- Olive Max: OTC Hearing Aid Earbud & Tinnitus App | 2022, $1197k | Enhanced Hearing For Clearer Conversations. Crisp Sound & Music. For Mild to | L
+- Scout: The Tiny AI-powered Autonomous Mobile Robot | 2021, $1192k | Tiny but with huge intelligent power, Scout is an AI robot that | L
+- Mindset: smart headphones that improve your focus | 2017, $1189k | Mindset's EEG headphones coach you to reach deeper levels of concentration. Audio | U
+- Smartduvet: Dual-Zone Temp Self-Making Bed | 2017, $1183k | Convert your Existing Bed into a Dual-Zone Climate-Controlled Self-Making Bed. | X
+- Hush Iced: The Cooling and Sleep-Inducing Blanket | 2019, $1177k | Achieve a deeper sleep and reduce anxiety with Hush’s new light, cool-to-the-touch | X
+- Rokid Air, AR Glasses with Voice Control AI | 2021, $1170k | Compatible with All Devices/Myopia Friendly/Sleek design/Super Lightweight/Affordable for EVERYONE | L
+- Shelfy: The Solution to Food Waste | 2022, $1168k | A smart device designed to make your food last longer and help | X
+- DUEX Lite & DUEX Plus: Portable laptop monitors | 2021, $1145k | DUEX has upgraded: Smaller size meets a larger screen with lighter weight, | X
+- Robot Dragonfly - Micro Aerial Vehicle | 2012, $1140k | Palm-sized robot that can fly like a bird and hover like an | N
+- EORA 3D - High-Precision 3D Scanning | 2016, $1139k | A fundamentally new way to capture the world in 3D. | N
+- Penna - Typewriter style Retro Bluetooth Keyboard | 2017, $1136k | 2Types of keycaps developed exclusively , Cherry switch, Multi-pairing, Macro, All O/S | X
+- OBSBOT Tail Air: AI-Powered PTZ Streaming Camera | 2023, $1132k | Expand your video shooting to the next level with AI power and | B
+- PETKIT PURA MAX: The Self-cleaning Cat Litter Box | 2021, $1126k | The self-cleaning litter box monitors your cat's health, eliminates odors & auto-cleans | L
+- U-Bolt Pro: The Ultimate 6 in 1 Smart DeadBolt | 2019, $1120k | True Keyless & Phoneless Entry. Manage & Control Access From Anywhere. | L
+- Evapolar 2: Smart Personal Air Conditioner | 2017, $1119k | Cools, humidifies and cleans the air creating your local perfect microclimate. | X
+- ET24 Pro - Incomparable Professional Book Scanner | 2022, $1114k | 24 Megapixels, 320 DPI, Sidelight, Laser Curve-Flatten Tech, OCR, HDMI Port, Scan | B
+- NuFlo - Soundproof ANC Wireless Earbuds | 2019, $1113k | Active Noise Cancellation / Bluetooth 5.0 / Superior Sound Quality / Water | X
+- AirCard - Find your wallet. Always. | 2023, $1109k | Apple Find My worldwide tracking - Digital Business Card - 2.2mm thin | L
+- Feiyu Pocket 3: Cordless Detachable Gimbal Camera | 2023, $1109k | 3-Axis Stabilizer / 4K60fps Footage/ Magnetic Attach Anywhere / Fast AI Tracking | X
+- ONEXPLAYER 2 Pro-The Most Powerful 3-in-1 Handheld | 2022, $1079k | AMD 7840U / LPDDR5x 7500MHz Memory / Large Capacity Memory and SSD | N
+- Reinkstone R1, The True Color DES E-Paper Tablet | 2021, $1069k | The most paper-like reading & writing experience / Ultra-long battery life / | L
+- YoCam: The Smartest, Lightest Waterproof Camera. | 2016, $1058k | Intelligently designed to pack a lot of hardware and software into a | L
+- BedJet 3: Sleep inducing climate control for beds | 2018, $1058k | Hack your body's sleep biorhythms with intelligent bed cooling & warming and | X
+- Vmate:Palm-sized gimbal camera with all your needs | 2019, $1047k | Mini 3-axis, 4k/60fps, rotatable lens, wireless preview and remote control with phone | X
+- The Drift W1: Experience Segway's New Age E-Skates | 2018, $1044k | The Coolest E-skates Ever/Easy to Learn/ Fun to Master/ Works Well Indoor | X
+- EVO Planner: The First Personalized Flow System | 2018, $1036k | A customized planner and app designed for your unique Brain Type | T
+- SwitchBot Curtain - make curtains smart in seconds | 2019, $1023k | Affordable retrofit solution to automate your existing curtains. Supports Alexa, Google Home, | L
+- LOVE - The World's First Intelligent Turntable | 2017, $1019k | LOVE redefines & simplifies the way music lovers interact with vinyl through | N
+- Funcl Wireless Headphones: Affordable Awesomeness | 2018, $1013k | Starting at $49, Funcl W1 & Funcl AI are the Bluetooth 5.0 | X
+- AiT Smart One - the GameChanger smart desk | 2020, $990k | The Ultimate Fully Customizable, App-Controlled, Height-Adjustable Smart Desk | X
+- AKITA- Instant Wifi Privacy for Smart Home Devices | 2018, $988k | Protect your WiFi Cameras & Devices from Invasions and Hacks. Meet AKITA | L
+- AURA by UNIT 1: next-gen Hybrid Smart Helmet | 2023, $986k | E-bike certified safety with integrated lights, turn signals, brake lights, Mips & | X
+- HYPHEN 2 - Changing the Game of Wireless Earbuds | 2020, $971k | Stunning Audio / Endless Battery / Full Touch Control / APNC / | X
+- amofit S : Wearable for Sleep and Healthy Aging | 2022, $970k | Biohacking Vagus Nerve and Autonomic Nervous SystemㅣWearable device for SLEEP, STRESS & | L
+- NightBuds - smart earbuds for better sleep | 2020, $965k | Experience sleep like never before - intelligent audio to help you improve | L
+- WUUK: The World’s Most Advanced Smart Doorbell | 2019, $963k | SD storage / Easy install / Motion alerts / 980ft Wifi Range | L
+- B&B PURE: customized headphones that adjust to you | 2018, $962k | The innovative and customizable headphone that adjusts to your unique hearing profile. | L
+- SkyValet Luggage: Smart Luggage with Shark Wheels | 2019, $961k | The most advanced airline approved luggage with Shark Wheels, a Wireless Charger, | X
+- Bonjour - The Smart Alarm Clock with Voice Command | 2016, $954k | Friendly. Helpful. Smart. Bonjour is your personal assistant to make the most | K?
+- Sentien Audio - Your New Superpower. | 2021, $944k | The open-ear headset that merges offline and online realities. Smart glasses for | U
+- PaMu: Waterproof Wireless Earbuds -Never fall out! | 2018, $938k | Hi-Fi Sound/Auto-connects/Touch Control/In-Ear Mic/Waterproof/Portable Charging Pod/Never falls out | X
+- Wynd Halo & Purifier: Keep your home’s air healthy | 2019, $929k | The world's smartest air monitor meets the most powerful purifier in its | L
+- DUEX Max: The must-have dual-screen laptop monitor | 2022, $921k | 14" FHD 1080P / Smaller magnet system / Lighter and slimmer / | X
+- Vinci 2.0-World's First Standalone Smart Headphone | 2018, $916k | Music, calls, and fitness trackers all-in-one. Voice AI. 15,000 skills w/Alexa. Noise | L
+- N-Tech: World’s First All-In-One Portable Smart 4K | 2018, $912k | Wireless, stackable, smart 4K projector. Swivel 360°, powerful sound, built-in storage, 3D | X
+- Olive: Next-Gen Hearing Aid with a Social Mission | 2016, $908k | The Olive is an "affordable hearing for all" hearing solution. | L
+- The AirBolt GPS | 2020, $907k | World's Smallest GPS, LTE-M and NB-IoT tracker lasting up to 12 months | L
+- World’s Smallest Cardiovascular Tester - iCARE! | 2021, $907k | Reads your key 15 bio-signs easily, also can track Blood Pressure, ECG, | L
+- Wunder360 S1: FIRST 3D Scanning & 360 AI Camera | 2018, $903k | Easy 3D Scanning / In-Camera 360 Stitching / Create Virtual Tour / | N
+- ChouBox: The Ultimate Automatic Litter Box | 2022, $897k | 188in2 Biggest entry / 610in3 Waste Drawer/Vertical Seal Path/ 7 Safety Sensors | L
+- Sens.ai: Make Your Brain Sharper, Faster, Better | 2021, $896k | Supercharge Your Brain for Calm, Focused Performance. Now available at www.sens.ai/pre-order | U
+- FLOATTI - The World's First SUPER SUITCASE | 2016, $895k | The ULTIMATE TRAVEL COMPANION - offering stress-free traveling with 7 features | X
+- CZUR scanner : build your own digital library | 2015, $885k | Let CZUR scanner help to build your private digital library with an | L
+- Flic Twist: The Wireless Dial for your Smart Home | 2021, $878k | Intuitive control of lights, music, and more without voice or apps. Made | L
+- LUMZAG: The Smart Bag Packed With 7 Cool Features | 2018, $877k | Inside Light, Missing Item Reminder, Open Alert, Wireless Charger, Global WiFi, GPS | X
+- The Space Safe - The first real smart safe | 2021, $876k | The most advanced safe that doesnt look like a safe; WiFi, App, | X
+- JMGO O1 Pro- Ultra-short Throw Smart LED Projector | 2021, $875k | 100" FHD in 9 Inches｜Auto Correction｜Dual Speakers Tuned by Dynaudio｜Co-engineered with Leica | X
+- Firewalla Purple: Gigabit Cyber Security | 2021, $856k | Next-generation smart firewall for home and work, that's simple to use, powerful | L
+- Reinventing The Lightest Luxury Smart Glasses | 2019, $855k | The first luxury glasses combining the finest materials and design with the | X
+- QuietOn Sleep-World's most powerful snoring killer | 2018, $852k | Active Noise Cancellation, 20-Hour Battery, Superior Comfort, Sleep/Hear modes, Super Lightweight | X
+- Bubble Hotels - Sleep Under the Stars in Style | 2020, $829k | The ultimate, nature-immersive hotel experience in the desert of Joshua Tree, CA. | X
+- Lepow DualViews: The Most Flexible Dual Monitors | 2023, $825k | Portable Design / Portrait Mode / Touchscreen / 14 & 15.6" Screens | X
+- Seven & Me: Make Coffee Espresso at Home in 3 Mins | 2020, $825k | Quick & Easy Homebrew / One-Click Control / 5 Programmed Modes / | X
+- Rigiet: The Most Advanced Smartphone Stabilizer | 2017, $823k | Smooth videos, auto-track, motion time-lapse, panorama, long-exposure & more... | X
+- HUENIT - AI Camera & Modular Robot Arm | 2022, $823k | HUENIT is a modular robot arm designed to utilize AI, 3D, laser, | N
+- HILU: Natural Thermoregulating Sleep Blanket | 2022, $823k | Sleep better with the only pure graphene blanket that always keeps you | X
+- Lumina 4K Webcam: Look Great On Every Call With AI | 2021, $822k | Taking 5+ calls a day? You've never looked better on camera with | L
+- Soundbrenner Core: The 4-in-1 Smart Music Tool | 2018, $822k | Vibrating Metronome, Magnetic Tuner, Decibel Meter, Watch-your essential music tools always with | N
+- Bittle: A Palm-sized Robot Dog for STEM and Fun | 2020, $822k | Bring down the technical and cost barriers of dynamic quadruped robot to | N
+- Flic 2 the Perfect Button. Push to control your... | 2019, $817k | You don’t talk to it, you don’t swipe it… just push a | L
+- Lumin8 Full Spectrum | 2020, $811k | 4 Ft RGB, App Controlled, Waterproof Tube Light | X
+- SMART BELT UNIVERSAL | 2021, $805k | THE MOST CROWDFUNDED ACCESSORY EVER! 32 Micro Adjustments with Italian Leather & | X
+- Philips Sleep Headphones with Kokoon | 2023, $804k | The ultimate sleep earbuds are here - start your journey to better | L
+- UniLid: One Lid. Fits All. Lifetime Warranty. | 2018, $802k | Universal lid that fits all shapes & sizes with food tracking. | X
+- Voyager | 2017, $793k | Independent smart light solution with animation engine, built-in battery and waterproof enclosure | X
+- Travelmate: a Fully Autonomous Suitcase and Robot | 2016, $788k | A revolutionary self moving suitcase and robot companion. It can follow you | U
+- Modobag: World's First Motorized, Rideable Luggage | 2016, $786k | The carry-on smart luggage that gets people to their destination 3x faster | X
+- Companion: Most Advanced 2 Person Survival System | 2019, $784k | Designed to sustain 2 people in any emergency. Adaptable, compact, and ready | X
+- NuDock: Apple Watch & iPhone Power Station Lamp | 2015, $781k | Elegantly designed iPhone & Apple Watch Charging Dock + Smart LED Lamp | X
+- 70mai A800: Dual-vision 4K Dash Cam for 24h Guard | 2020, $781k | Night Vision / Up to 4K / ADAS / Parking Surveillance / | L
+- KOWOLL M28E: 3D LiDAR SLAM & RTK Robot Lawn Mower | 2023, $778k | Pioneer of 3D LiDAR solution robot lawnmower, but we are far beyond | L
+- Timekettle M2: 1st Offline Translation Earbuds | 2020, $776k | Speak and translate completely offline. And it sounds spectacular playing music! | L
+- Beam. The light socket powered smart projector | 2016, $770k | The smart projector that assists you in your daily activities, controlled with | U
+- Bebird: Smart Visual Ear Cleaning Rod | 2020, $760k | High-Definition / Accurate / Magnetic / Silica Gel / Easy Use | L
+- SND RAY - The Best HiFi Bone Conduction Sunglasses | 2020, $758k | The world’s highest fidelity bone conduction glasses — listen to music & | X
+- Domio Pro: a game changer in helmet audio & comms | 2018, $756k | Domio Pro transforms any helmet into a surround sound audio and voice | N
+- Smart Belt Ultimate | 2020, $756k | The Most Funded Accessory in History 3 years in a row! 4 | X
+- Barner 2.0: The Ultimate Computer Glasses | 2018, $752k | High quality and stylish eyewear to protect your eyes from Blue Light | X
+- Syfer - One Device. Complete Network Protection. | 2018, $748k | PERFECT FOR 'WORK FROM HOME' - SMART VPN ROUTER & FIREWALL - | L
+- Xebec Snap: Monitors Instantly Snap to Your Laptop | 2023, $747k | 13.3" Full-HD Screens / Portrait and Landscape Mode / Integrated Cables / | X
+- lofree: typewriter inspired mechanical keyboard | 2017, $744k | A typewriter inspired wireless mechanical keyboard built for everyone. | X
+- Ultraloq - Fingerprint, Fob & Bluetooth Smart Lock | 2017, $741k | With 3 ways to unlock & remote access, UL1 is a secure, | L
+- TourBox Elite, Best Bluetooth Editing Controller | 2021, $736k | Delivers an intuitive editing experience and accelerates your workflow. | B
+- Xenxo S-Ring - The World's Smartest Smart Wearable | 2018, $733k | Bluetooth call, Data storage, Music Control, NFC payment & much more in | U
+- Norm Glasses: Normal Looking AR Smart Glasses | 2019, $725k | AR Smart Glasses with voice recognition, speakers, camera and display; head-up & | L
+- memoryOS: Greatly Improve Your Memory the Fun Way! | 2021, $714k | AI-powered memory improvement gamified app, co-developed by 2X World Memory Champion | T
+- Paperlike Color: World First Color E-ink Monitor | 2023, $713k | 25.3-inch Color E-ink Screen. 3K HD. Higher Reflectivity. DASUNG Turbo Refresh Tech. | N
+- Kaibo Flex:The Next Gen Bone Conduction Headphones | 2022, $707k | Open-ear / Stereo Sound Quality / Smart Touch / Quick Charging / | X
+- BladeX, The Slimmest On-the-Go Monitor. | 2019, $705k | Slim, lightweight, touchscreen. BladeX is a super portable monitor to double your | X
+- ADO Air: The Best Ultra-light Folding E-Bike | 2023, $695k | 16 KG / Maintenance-Free Carbon Belt / Torque Sensor / Hydraulic Disc | X

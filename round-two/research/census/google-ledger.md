@@ -1,0 +1,441 @@
+# Ledger: everything Google closed
+
+One line per row: name | years | what it did | code. The codes are B (business or trade), P (needs other people), L (lives on), A (an assistant or the phone does it), U (unwanted), T (tracker or list), N (narrow), G (game or pure content), K (keep), K? (unsure).
+
+Triage was made from the register's own description and the researcher's general knowledge, with no search per row. So every code is **inference** unless the notes file says more. The third column of part 1 is the register's own sentence, cut short by a script. In parts 2 to 5 the descriptions are the researcher's, and a question mark stands where the source gave no year. Two rows there hold several small products each. The codes K and K? are the triage verdict, before the closer look; none of the eleven survived it (see google.md).
+
+Rows coded: 419. Counts: L 157, B 105, P 70, N 31, A 19, U 16, G 7, K 6, K? 5, T 3.
+
+## Part 1. The Killed by Google data file, all 312 rows
+
+- Google Gemini (CLI and Code Assist) | 2025-2026 | Google Gemini CLI and consumer-level versions of Gemini Code | B
+- Chromecast | 2013-2024 | line of digital media players that allowed users to | L
+- VPN by Google One | 2020-2024 | virtual private network service that provided users encrypted transit | L
+- YouTube Stories | 2017-2023 | creators to post temporary videos that would expire after | P
+- Google Album Archive | 2016-2023 | platform that allowed users to access and manage their | L
+- Google Domains | 2014-2023 | domain name registrar operated by Google | B
+- Jacquard | 2014-2023 | small tag to make it easier and more intuitive | U
+- Google Surveys | 2012-2022 | business product by Google aimed at facilitating customized market | B
+- Google Code Competitions | 2003-2023 | competitive programming competitions open to programmers around the world | B
+- Google Stadia | 2019-2023 | cloud gaming service combining a WiFi gaming controller and | G
+- Google Duo | 2016-2022 | video calling app that allowed people to call someone | P
+- Android Auto for phone screens | 2019-2022 | app that allowed the screen of the phone to | K
+- Google My Business (app) | 2018-2022 | app that allowed businesses to manage their Google Maps | B
+- Cameos on Google | 2018-2022 | celebrities and other public figures to record video responses | P
+- YouTube Go | 2017-2022 | app aimed at making YouTube easier to access on | L
+- Google Contributor | 2014-2020 | program run by Google that allowed users in the | P
+- Google Maps Coordinate | 2012-2016 | service for managing mobile workforces with the help of | B
+- Fitbit Coach | 2013-2021 | video-based bodyweight workout app that used AI to personalize | L
+- Fitstar Yoga | 2014-2021 | video-based yoga app that created unique yoga sessions based | L
+- Google OnHub | 2015-2023 | series of residential wireless routers manufactured by Asus and | L
+- Chatbase | 2017-2021 | Analytics platform for Google's Dialogflow chatbot & others, started | B
+- DropCam | 2009-2024 | line of Wi-Fi video streaming cameras acquired by Google | L
+- Google Toolbar | 2000-2021 | web browser toolbar that provided a search box in | L
+- Google My Maps | 2014-2021 | Android application that enabled users to create custom maps | L
+- Zync Render | 2014-2021 | cloud render platform for animation and visual effects | B
+- Google Commerce Search | 2009-2012 | enterprise search service that powered online retail stores and | B
+- Google Shopping Mobile App | 2019-2021 | The Google Shopping Mobile App, which had absorbed Google | L
+- Google Play Movies & TV | 2011-2021 | app used to view purchased and rented media and | L
+- Google Public Alerts | 2012-2021 | online notification service owned by Google.org that sends safety | L
+- Google Go Links | 2010-2021 | URL shortening service. It also supported custom domain for | B
+- Tilt Brush | 2016-2021 | room-scale 3D-painting virtual-reality application available from Google, originally developed | N
+- Android Things | 2015-2022 | Android-based embedded operating system (originally named Brillo) aimed to | B
+- YouTube VR (SteamVR) | 2017-2020 | you to easily find and watch 360 videos and | N
+- Measure | 2016-2021 | take measurements of everyday objects with their device's camera | L
+- Google Crisis Map | 2011-2021 | website that allowed to create, publish, and share maps | N
+- Pigeon Transit | 2018-2020 | transit app that used crowdsourced information about delays, crowded | P
+- Enhanced 404 Pages | 2008-2020 | JavaScript library that added suggested URLs and a search | B
+- YouTube Streams | 2006-2010 | watch a YouTube video together while chatting about the | P
+- Password Checkup extension | 2019-2020 | warning to users if they were using a username | L
+- Google Photos Print | 2020-2020 | subscription service that automatically selected the best ten photos | K?
+- Google Play Music | 2011-2020 | music and podcast streaming service, and online music locker | L
+- Shoelace | 2019-2020 | app used to find group activities with others who | P
+- Neighbourly | 2018-2020 | mobile app designed to help you learn about your | P
+- Material Theme Editor | 2018-2020 | plugin for Sketch App which allowed you to create | B
+- Google Station | 2015-2020 | service that gave partners an easy set of tools | B
+- One Today | 2013-2020 | app that allowed users to donate $1 to different | P
+- App Maker | 2016-2021 | tool that allowed its users to build and deploy | B
+- SoundStage | 2016-2018 | virtual reality music sandbox built specifically for room-scale VR | N
+- Google Cloud Print | 2010-2020 | 'print from anywhere;' to print from web, desktop, or | L
+- Google Spotlight Stories | 2013-2019 | app and content studio project which created immersive stories | G
+- Datally | 2017-2019 | smart app by Google that helped you save, manage | L
+- Google Specialized Search | 1997-2011 | search across a limited index of the web for | N
+- Google Clips | 2017-2019 | miniature clip-on camera that could automatically capture interesting or | U
+- Google Daydream | 2016-2019 | virtual reality platform and set of hardware devices that | U
+- Google Bulletin | 2018-2019 | hyperlocal news service where users could post news from | P
+- Touring Bird | 2018-2019 | Area 120 incubator project which helped users compare prices | A
+- YouTube Leanback | 2010-2019 | optimized version of YouTube used for television web browsers | L
+- YouTube for Nintendo 3DS | 2013-2019 | stream YouTube videos on the portable gaming console | N
+- Hire by Google | 2017-2020 | applicant tracking system to help small to medium businesses | B
+- Google Correlate | 2011-2019 | service that provided users information about how strongly the | N
+- YouTube Messages | 2017-2019 | direct messaging feature that allowed users to share and | P
+- Follow Your World | 2011-2019 | register points of interest on Google Maps and receive | N
+- Blog Compass | 2018-2019 | blog management tool that integrated with WordPress and Blogger | B
+- Google Radio Automation | 2007-2009 | hardware and software service used by radio operators to | B
+- Google Cardboard | 2014-2021 | low-cost, virtual reality (VR) platform named after its folded | L
+- YouTube Video Editor | 2010-2017 | web-based tool for editing, merging, and adding special effects | L
+- Revolv | 2012-2016 | monitoring and control system that allowed users to control | L
+- Chromecast Audio | 2015-2019 | device that allowed users to stream audio from any | L
+- Google Allo | 2016-2019 | instant messaging mobile app for Android, iOS, and Web | P
+- CallJoy | 2019-2020 | Area 120 project that provided phone automation for small-to-medium | B
+- Google Blog Search API | 2005-2015 | way to search blogs utilizing Google | B
+- Google Real-Time Search | 2009-2011 | live search results from Twitter, Facebook, and news websites | L
+- Inbox by Gmail | 2015-2019 | improve email through several key features | L
+- Sparrow | 2011-2012 | email client for OS X and iOS. Google acquired | L
+- Google Answers | 2002-2006 | online knowledge market | P
+- Google Deskbar | 2003-2006 | small inset window on the Windows toolbar and allowed | L
+- Writely | 2005-2006 | Web-based word processor | L
+- Google Click-to-Call | 2004-2007 | user to speak directly over the phone to businesses | L
+- Google Reader | 2005-2013 | RSS/Atom feed aggregator | L
+- Google Wave | 2009-2012 | online communication and collaborative real-time editor tool | P
+- Google Notebook | 2008-2011 | save and organize clips of information while conducting research | L
+- Web Hosting in Google Drive | 2012-2016 | publish live websites by uploading HTML, CSS, and other | L
+- Encrypted Search | 2010-2018 | users with anonymous internet searching | L
+- Google Goggles | 2010-2018 | used for searches based on pictures taken by handheld | L
+- iGoogle | 2005-2013 | customizable Ajax-based start page or personal web portal | L
+- Google Spaces | 2016-2017 | app for group discussions and messaging | P
+- Google Map Maker | 2008-2017 | mapping and map editing service where users were able | P
+- Trendalyzer | 2007-2017 | data trend viewing platform | B
+- Picasa | 2002-2015 | image organizer and image viewer for organizing and editing | K
+- Google Code | 2005-2016 | service that provided revision control, an issue tracker, and | B
+- Google Swiffy | 2011-2016 | web-based tool that converted SWF files to HTML5 | B
+- Panoramio | 2005-2016 | geo-location tagging and photo sharing product | P
+- Google Helpouts | 2013-2015 | online collaboration service where users could share their expertise | P
+- Google Moderator | 2008-2015 | service that used crowdsourcing to rank user-submitted questions, suggestions | P
+- Google Questions and Answers | 2007-2014 | free knowledge market that allowed users to collaboratively find | P
+- Orkut | 2004-2014 | social network designed to help users meet new and | P
+- Quickoffice | 2013-2014 | productivity suite for mobile devices which allowed the viewing | L
+- Google Notifier | 2005-2014 | Google Notifier alerted users to new emails on their | L
+- Meebo | 2005-2012 | browser-based instant messaging application which supported multiple IM services | P
+- Google Chart API | 2007-2012 | interactive Web service that created graphical charts from user-supplied | B
+- Google Mini | 2007-2012 | smaller version of the Google Search Appliance | B
+- Google Search Appliance | 2002-2018 | rack-mounted device that provided document indexing functionality | B
+- Google URL Shortener | 2009-2019 | URL shortening service | L
+- Google Buzz | 2010-2011 | social networking, microblogging and messaging tool that integrated with | P
+- Google Desktop | 2008-2011 | local searches of a user's emails, computer files, music | K
+- Google Chrome Apps | 2010-2022 | hosted or packaged web applications that ran on the | B
+- Google Public Service Search | 2002-2006 | governmental, non-profit and academic organizational search results without ads | B
+- Google Video Marketplace | 2006-2007 | service that included a store where videos could be | L
+- Google Browser Sync | 2006-2008 | Firefox extension that synced information like passwords and browsing | L
+- Google Lively | 2008-2008 | web-based virtual environment that provided a new way to | P
+- Hello | 2002-2008 | service by Picasa that let users share pictures "like | P
+- SearchMash | 2006-2008 | experimental, non-branded search engine that Google used to be | L
+- Dodgeball | 2003-2009 | location-based social network where users texted their location to | P
+- Google Mashup Editor | 2007-2009 | online web mashup creation service with publishing, syntax highlighting | B
+- Google Ride Finder | 2005-2009 | service that used GPS data to pinpoint and map | P
+- Google Health | 2008-2012 | personal health information centralization service that provided users a | L
+- Postini | 1999-2012 | e-mail, Web security, and archiving service that filtered e-mail | B
+- Marratech e-meetings | 1998-2010 | Swedish company that made software for e-meetings (e.g., web | B
+- Google SearchWiki | 2008-2010 | Google Search feature which allowed logged-in users to annotate | U
+- GOOG-411 | 2007-2010 | telephone service that provided a speech-recognition-based business directory search | A
+- Tour Builder | 2013-2021 | create and share interactive tours inside Google Earth with | N
+- Google Base | 2005-2010 | database provided by Google into which any user can | P
+- Google Labs | 2002-2011 | technology playground used by Google to demonstrate and test | U
+- Google PowerMeter | 2009-2011 | software project of Google's philanthropic arm that helped consumers | T
+- Google+ | 2011-2019 | Internet-based social network | P
+- Google Schemer | 2011-2014 | Google service for sharing and discovering things to do | P
+- Google Latitude | 2009-2013 | location-aware feature of Google Maps, a successor to an | P
+- Picnik | 2007-2013 | online photo editing service that allowed users to edit | L
+- Google Showtimes | 2005-2016 | standalone movie search result page | L
+- Bump! | 2009-2014 | iOS and Android mobile app that enabled smartphone users | P
+- Google Nexus | 2010-2016 | Google's line of flagship Android phones, tablets, and accessories | L
+- Jaiku | 2006-2012 | social networking, micro-blogging and lifestreaming service comparable to Twitter | P
+- Knol | 2008-2012 | Google project that aimed to include user-written articles on | P
+- Google Play Edition | 2013-2015 | series of Android smartphones and tablets sold by Google | L
+- Google Compare | 2015-2016 | consumers to compare several offers ranging from insurance, mortgage | L
+- Gizmo5 | 2009-2011 | VOIP communications network and a proprietary freeware soft phone | L
+- Google Code Search | 2006-2012 | free beta product which allowed users to search for | B
+- SlickLogin | 2013-2014 | Israeli start-up company which developed sound-based password alternatives, was | P
+- Google Page Creator | 2006-2008 | website creation and hosting service that allowed users to | L
+- Project Tango | 2014-2017 | API for augmented reality apps that was killed and | B
+- Fabric | 2014-2020 | platform that helped mobile teams build better apps, understand | B
+- Nexus Q | 2012-2013 | digital media player that allowed users with Android devices | L
+- Google Catalogs | 2011-2015 | shopping application that delivered the virtual catalogs of large | L
+- Google Hotpot | 2010-2011 | local recommendation engine that allowed people to rate restaurants | P
+- Google Sidewiki | 2009-2011 | browser sidebar tool that allowed users to contribute information | P
+- AdSense for Feeds | 2008-2012 | RSS-based service for AdSense that allowed publishers to advertise | B
+- Aardvark | 2009-2011 | social search service that connected users live with friends | P
+- Google Shared Stuff | 2007-2009 | web page sharing system that allowed users to bookmark | P
+- Zeitgeist | 2001-2007 | weekly, monthly, and yearly snapshot in time of what | L
+- Project Ara | 2013-2016 | modular smartphone project under development by Google | U
+- Google Talk | 2005-2013 | messaging service for both text and voice using XMPP | P
+- BebaPay | 2013-2015 | form of electronic ticketing platform in Nairobi, Kenya that | P
+- Google Fast Flip | 2009-2011 | online news aggregator, something of a high tech microfiche | K?
+- Google Web Accelerator | 2005-2008 | client-side software that increased the load speed of web | L
+- Reply | 2018-2018 | mobile app that let users insert Smart Replies (pre-defined | A
+- Google Squared | 2009-2011 | information extraction and relationship extraction product that compiled structured | A
+- Google Glass Explorer Edition | 2013-2015 | wearable computer with an optical head-mounted display and camera | L
+- BufferBox | 2012-2014 | Canadian startup that provided consumers 24/7 convenience of picking | L
+- Grand Central | 2005-2009 | Voice over IP service that was acquired by Google | L
+- Nexus Player | 2014-2016 | digital media player that allowed users to play music | L
+- Google Listen | 2009-2012 | Android application that let you search, subscribe, download, and | L
+- Google Directory | 2000-2011 | Internet website directory organized into 14 main categories that | L
+- Gears | 2007-2011 | utility software that aimed to create more powerful web | B
+- Building Maker | 2009-2013 | create 3D models of buildings for Google Earth on | N
+- Google Dictionary | 2009-2011 | standalone online dictionary service | L
+- Google Friend Connect | 2008-2012 | free social networking site from 2008 to 2012 | B
+- Glass OS | 2013-2017 | version of Google's Android operating system designed for Google | L
+- Tez | 2017-2018 | mobile payments service by Google, targeted at users in | P
+- Google Offers | 2011-2014 | service offering discounts and coupons. Initially, it was a | P
+- MyTracks | 2009-2016 | GPS tracking application for Android which allowed users to | L
+- Pie | 2013-2016 | work-centric group chat website and app comparable to Slack | B
+- Google Portfolios | 2006-2017 | feature available in Google Finance to track personal financial | L
+- Google Site Search | 2008-2018 | service that enabled any website to add a custom | B
+- Google Currents | 2011-2013 | social magazine app by Google, which was replaced by | L
+- BumpTop | 2008-2010 | skeuomorphic desktop environment app that simulates the normal behavior | K?
+- Google Checkout | 2006-2013 | online payment processing service that aimed to simplify the | L
+- Google Pack | 2006-2011 | collection of software tools offered by Google to download | L
+- Timeful | 2012-2015 | iOS to-do list and calendar application, developed to reinvent | T
+- Google Rebang | 2007-2011 | Zeitgeist-like service centered on providing service to a Chinese | N
+- Slide | 2005-2012 | photo sharing software for social networking services such as | P
+- Real Estate On Google Maps | 2009-2011 | find places for sale or rent in an area | L
+- Needlebase | 2011-2012 | point-and-click tool for extracting, sorting and visualizing data from | B
+- Google Cloud Connect | 2008-2013 | free cloud computing plugin for multiple versions of Microsoft | B
+- Google SMS | 2004-2013 | you text questions- including weather, sports scores, word definitions | A
+- Google News & Weather | 2016-2018 | news aggregator application available on the Android and iOS | L
+- Google Script Converter | 2009-2011 | online transliteration tool for transliteration (script conversion) between Hindi | A
+- Google Video | 2005-2012 | free video hosting service from Google, similar to YouTube | L
+- ZygoteBody | 2010-2011 | web application by Zygote Media Group that rendered manipulable | L
+- On2 Flix Cloud | 2008-2009 | high-capacity online video encoding service | B
+- Noop Programming Language | 2009-2011 | project by Google engineers Alex Eagle and Christian Gruber | B
+- Google Maps Engine | 2013-2016 | online tool for map creation. It enabled you to | B
+- Save to Google Chrome Extension | 2016-2018 | you to quickly save a page link with image | L
+- Google Flu Vaccine Finder | 2009-2012 | maps mash-up that showed nearby vaccination places across the | L
+- Google One Pass | 2011-2012 | online store developed by Google for media publishers looking | B
+- Google Image Swirl | 2009-2011 | enhancement to the image search tool that came out | A
+- Google Hands Free | 2016-2017 | mobile payment system that allowed users to pay their | P
+- Freebase | 2007-2016 | large collaborative knowledge base consisting of structured data composed | B
+- Wildfire Interactive | 2012-2014 | social marketing application that enabled businesses to create, optimize | B
+- Google Now | 2012-2016 | feature of Google Search that offered predictive cards with | L
+- Google Flu Trends | 2008-2015 | service attempting to make accurate predictions about flu activity | U
+- Google Insights for Search | 2008-2012 | service used to provide data about terms people searched | L
+- Send to Phone | 2006-2008 | add-on to send links and other information from Firefox | L
+- Urchin | 2005-2012 | web statistics analysis program developed by Urchin Software Corporation | B
+- Chromebook Pixel | 2013-2017 | first-of-its-kind laptop built by Google that ran Chrome OS | L
+- Google Video Player | 2006-2007 | The Google Video Player plays back files in Google's | L
+- qpx-express-API | 2010-2018 | A service that Google developed for long-tail travel clients | B
+- Songza | 2007-2016 | free music streaming service that would recommend its users' | L
+- Google Chrome Frame | 2010-2014 | plugin for Internet Explorer that allowed web pages to | B
+- Apture | 2007-2011 | service that allowed publishers and bloggers to link and | B
+- fflick | 2010-2011 | review, information, and news website that used information from | A
+- Google TV | 2010-2014 | smart TV platform that integrated Android and Chrome to | L
+- Google Refine | 2010-2012 | standalone desktop application for data cleanup and transformation to | B
+- Google Fusion Tables | 2009-2019 | web service for data management that provided a means | B
+- Google Web APIs | 2002-2009 | free SOAP service for doing Google searches so that | B
+- Google Sets | 2002-2011 | Google Sets generates a list of items when users | A
+- Android @ Home | 2011-2015 | user’s device to discover, connect, and communicate with devices | L
+- Pixate | 2012-2016 | platform for creating sophisticated animations and interactions, and refining | B
+- Google Earth Browser Plug-in | 2008-2015 | developers to embed Google Earth into web pages and | B
+- Google Toolbar for Firefox | 2005-2009 | Google Toolbar for Firefox | L
+- Google Notification Widget (Mr. Jingles) | 2015-2019 | Mr. Jingles (aka Google Notification Widget) displayed alerts and | L
+- YouTube Video Annotations | 2008-2019 | video creators to add interactive commentary to their videos | N
+- Google Nearby Notifications | 2015-2018 | proximity marketing tool using Bluetooth beacons and location-based data | B
+- Google Audio Ads | 2008-2009 | advertisers to run campaigns on AM/FM radio stations in | B
+- Word Lens | 2010-2015 | Word Lens translated text in real time on images | L
+- Google Cloud Messaging (GCM) | 2012-2019 | notification service that enabled developers to send messages between | B
+- Google Realtime API | 2013-2019 | ways to synchronize resources between devices. It operated on | B
+- Data Saver Extension for Chrome | 2015-2019 | extension for Chrome that routed web pages through Google | L
+- Google Trader | 2010-2013 | classifieds service run by Google in Ghana, Uganda, Kenya | P
+- Works with Nest API | 2014-2019 | API that allowed external services to access and control | B
+- Google Jump | 2015-2019 | cloud-based VR media solution that enabled 3D-360 media production | B
+- reCAPTCHA Mailhide | 2010-2018 | mask their email address behind a captcha to prevent | L
+- YouTube Gaming | 2015-2019 | video gaming-oriented service and app for videos and live | L
+- Google Trips | 2016-2019 | mobile app that allowed users to plan for upcoming | L
+- Areo | 2017-2019 | mobile app that allowed users in Bangalore, Mumbai, Delhi | P
+- Hangouts on Air | 2011-2019 | host a multi-user video call while recording and streaming | P
+- Google Translator Toolkit | 2009-2019 | web application which allowed translators to edit and manage | B
+- G Suite Training | 2013-2019 | interactive and video-based training for 20 Google G Suite | B
+- uWeave | 2015-2016 | implementation of the Weave protocol intended for use on | B
+- Google Wallet Card | 2013-2016 | prepaid debit card that let users pay for things | L
+- AngularJS | 2010-2021 | JavaScript open-source front-end web framework based on MVC pattern | B
+- Field Trip | 2012-2019 | mobile app that acted as a virtual tour guide | K
+- Focals by North | 2019-2020 | custom-built smart glasses product with a transparent, holographic display | L
+- Dragonfly | 2018-2019 | search engine designed to be compatible with China's state | U
+- Google Related | 2011-2012 | introduced to be an experimental navigation assistant launched to | L
+- Google Fiber TV | 2012-2020 | IPTV service that was bundled with Google Fiber | L
+- Message Center | 2013-2019 | web console where Gmail users could view and manage | L
+- Google Play Newsstand | 2013-2018 | news aggregator and digital newsstand service | L
+- Together | 2015-2016 | watch face for Android Wear that let two users | P
+- Punchd | 2011-2013 | digital loyalty card app and service targeted towards small | P
+- Androidify | 2011-2020 | create a custom Android avatar for themselves and others | G
+- Trusted Contacts | 2016-2020 | app that allowed users to share their location and | P
+- Gesture Search | 2010-2017 | search contacts, applications, settings, music, and bookmark on their | N
+- Nest Secure | 2017-2020 | security system with an alarm, keypad, and motion sensor | L
+- Expeditions | 2015-2021 | program for providing virtual reality experiences to school classrooms | N
+- Science Journal | 2016-2020 | mobile app that helped you run science experiments with | L
+- Tour Creator | 2018-2021 | build immersive, 360° guided tours that could be viewed | N
+- Game Builder | 2019-2019 | multiplayer 3D game environment for creating new games without | N
+- Poly | 2017-2021 | distribution platform for creators to share 3D objects | P
+- Google Home Max | 2017-2020 | large, stereo smart speaker with two tweeters and subwoofers | L
+- Timely | 2013-2021 | Android application providing an alarm, stopwatch, and timer functionality | L
+- Loon | 2014-2021 | service to provide internet access via an array of | U
+- Swift for TensorFlow | 2018-2021 | next-generation platform for machine learning with a focus on | B
+- Google Bookmarks | 2005-2021 | private web-based bookmarking service not integrated with any other | L
+- Material Gallery | 2018-2021 | collaboration tool for UI designers, optimized for Google's Material | B
+- G Suite (Legacy Free Edition) | 2006-2022 | free tier offering some of the services included in | L
+- Backup and Sync | 2017-2021 | desktop software tool for Windows and macOS that allowed | L
+- Streams | 2017-2021 | "clinician support app" which aimed to improve clinical decision-making | B
+- YouTube Originals | 2016-2022 | variety of original content including scripted series, educational videos | G
+- Your News Update | 2019-2021 | service that offered an audio digest of a mix | A
+- Google Pinyin IME | 2007-2018 | input method that allowed users on multiple operating systems | L
+- VR180 Creator | 2018-2021 | edit video taken on 180-degree and 360-degree devices on | N
+- Google Sites (Classic) | 2008-2021 | build and edit websites and wiki portals for private | L
+- Playground AR | 2017-2020 | place virtual characters and objects in augmented reality via | G
+- Personal Blocklist | 2011-2019 | Chrome Web Extension by Google that allowed users to | L
+- AdSense (mobile app) | 2013-2019 | manage their AdSense accounts in a native app for | B
+- YouTube for PS Vita | 2012-2015 | native YouTube browsing and viewing application for the PS | N
+- Posts on Google | 2012-2021 | notable individuals with knowledge graph panels to author specific | P
+- YouTube Community Contributions | 2016-2020 | contribute translations for video titles or submit descriptions, closed | P
+- Google Currents (2019) | 2019-2023 | service that provided social media features similar to Google+ | B
+- Google Assistant Snapshot | 2018-2022 | successor to Google Now that provided predictive cards with | A
+- Google Cloud Prediction API | 2010-2018 | PaaS for machine learning (ML) functionality to help developers | B
+- Conversational Actions | 2016-2023 | Conversational Actions extended the functionality of Google Assistant by | B
+- Kormo Jobs | 2019-2022 | app that allowed users in primarily India, Indonesia, and | P
+- Google Hangouts | 2013-2022 | cross-platform instant messaging service | P
+- Google Cloud IoT Core | 2018-2023 | managed service designed to let customers securely connect, manage | B
+- Threadit | 2021-2022 | tool for recording and sharing short videos | P
+- Duplex on the Web | 2019-2022 | Google Assistant technology that automated tasks on the web | A
+- Polymer | 2015-2021 | open-source JS library for web components | B
+- Build with Chrome | 2014-2017 | collaboration between Chrome and the LEGO Group that allowed | L
+- Google Street View (standalone app) | 2010-2023 | Android and iOS app that enabled people to get | L
+- Google Optimize | 2012-2023 | web analytics and testing tool that allowed users to | B
+- Grasshopper | 2018-2023 | free mobile and web app for aspiring programmers that | A
+- Pixel Pass | 2021-2023 | program that allowed users to pay a monthly charge | L
+- Google Podcasts | 2018-2024 | podcast hosting platform and an Android podcast listening app | L
+- Google Jamboard | 2016-2024 | web app, native whiteboard app, and standalone whiteboard hardware | L
+- Google Cache | 2000-2024 | tool to view cached/older versions of a website. It | L
+- Keen | 2020-2024 | Pinterest-style platform with ML recommendations | P
+- Tables by A120 | 2020-2025 | collaborative database platform and competitor to Airtable, focused on | B
+- Dark Web Reports | 2023-2026 | dark web scanner that searched for personal info leaks | L
+- Tenor API | 2015-2026 | used for searching up and sharing GIFs in Tenor's | B
+- Doppl | 2025-2026 | early experimental AI app launched by Google Labs in | L
+- Firebase Studio | 2024-2027 | agentic, cloud-based development environment that gives you powerful tools | B
+- Socratic | 2013-2024 | free educational app that helped students with homework by | A
+- Glass Enterprise Edition | 2017-2023 | head-up display for enterprise customers | B
+- Steam for Chromebooks | 2022-2026 | beta initiative that allowed users to install and run | N
+- YouTube for Wii | 2012-2022 | app that let Wii and Wii U users stream | N
+- Pixel Studio | 2024-2026 | quickly generate AI images using a prompt and provided | L
+- Google Earth Pro | 2001-2027 | desktop app that gave users access to Google Earth | L
+- ChromeOS | 2011-2034 | operating system that powered Chromebooks, Chromeboxes, tablets, and other | L
+- Google Jules | 2025-2026 | asynchronous, cloud-based AI coding agent that worked on tasks | B
+- Firebase Test Lab | 2016-2027 | cloud-based testing service for running automated tests on emulated | B
+- Android Instant Apps | 2017-2025 | feature that let users run parts of Android apps | L
+
+## Part 2. Rows only in Wikipedia's list of discontinued Google products
+
+- Google Assistant | 2016-2026 | spoken helper on phones and speakers | L
+- Firebase Dynamic Links | 2016-2025 | short links for app makers | B
+- Stack | 2021-2024 | photographed papers, named, sorted and read them | K?
+- Google Mars | 2006-2024 | map of Mars in the browser | L
+- Google Moon | 2005-2024 | map of the Moon in the browser | L
+- Google Sky | 2007-2024 | map of the night sky in the browser | L
+- Google Pay (US app) | 2018-2024 | paying and sending money | L
+- People Cards | 2020-2024 | make your own card in search results | P
+- Google Earth View | 2014-2024 | satellite photographs as wallpaper | G
+- Gmail basic HTML view | 2004-2024 | light Gmail for slow connections | L
+- Universal Analytics | 2012-2023 | website visitor statistics | B
+- Google Now Launcher | 2013-2023 | Android home screen | L
+- Google Tasks canvas | 2018-2019 | full-screen task list | T
+- Google Native Client | 2011-2019 | ran native code in the browser | B
+- Blogger Web Comments | 2005-? | showed what blogs said about the open page | P
+- City Tours | 2009-2011 | made a day's walking route in a city | A
+- Dashboard Widgets for Mac | 2006-? | small Gmail and Blogger windows | L
+- Joga Bonito | 2006-2008 | football social network | P
+- Google Local | 2004-2005 | local listings, became Maps | L
+- MK-14 | 2006-2009 | server for radio stations | B
+- Google Music Trends | 2006-? | chart of what users were playing | P
+- Google Personalized Search | 2004-2005 | results shaped by your interests | L
+- Photos Screensaver | 2006-2011 | screensaver of your own pictures | L
+- Google Spreadsheets | 2006 | web spreadsheet, became Docs | L
+- University Search | 2002-? | search within university sites | N
+- U.S. Government Search | 1999-2011 | search within government sites | N
+- Google Voice Search by telephone | 2002-? | ask a search by phone call | A
+- Google X home page | 2005 | dock-style search page, one day | U
+- Accessible Search | 2006-? | ranked simple pages first for blind users | N
+- Quick Search Box | 2009-? | one box for apps and the web on a Mac | L
+- Visigami | ?-? | picture search as a screensaver | U
+- Google Wi-Fi VPN client | 2006-? | safe use of the city Wi-Fi | L
+- Global Market Finder | 2010-2018 | keyword demand by country | B
+- Google Contact Lens | 2014-2018 | blood sugar from tears | N
+- Free Search | ?-2017 | search box for your own website | B
+- Google Maps for PS Vita | 2012-2015 | maps on a games console | N
+- Google Feed API | 2007-2016 | read feeds from JavaScript | B
+- Google Earth Enterprise | 2006-2015 | Earth for organisations | B
+- Speak To Tweet | 2011-? | post by phone call during a shutdown | N
+- Google discussion search | ?-2014 | results only from forums | L
+- YouTube My Speed | 2010-2014 | your video speed against neighbours | L
+- Google Calendar Sync | 2008-2013 | Outlook and Google calendar together | L
+- Picasa Web Albums Uploader | 2006-2012 | send pictures from a Mac | L
+- Google Apps Standard Edition | 2006-2012 | free office tools for a domain | L
+- Google TV Ads | 2007-2012 | buy television adverts | B
+- Google China Music (Yinyue) | 2009-2012 | free legal songs in China | L
+- Google Website Optimizer | 2006-2012 | page testing | B
+- Google China directory | ?-2011 | list of sites for Chinese users | L
+- Living Stories | 2009-2010 | one page per running news story, new parts marked | K
+- Google Catalogs (first) | 2001-2009 | search in scanned shop catalogues | L
+- Related Links | 2006-2007 | links box for website owners | B
+- Google Blog Search | 2005-2011 | search only in blogs | N
+
+## Part 3. Google Labs experiments of 2002 to 2011 not already above (names from the Labs reports read, and from recall)
+
+- Google Glossary | 2002-? | definition of any term | L
+- Google Viewer | 2002-? | results as a slide show | U
+- Google WebQuotes | 2002-? | what other sites say about a site | A
+- Google Compute | 2002-2005 | lent spare computer time to science | N
+- Google Suggest | 2004-2008 | finishes your search while you type | L
+- Google Transit Trip Planner | 2005-2007 | public transport routes | L
+- Froogle and Froogle Wireless | 2002-2007 | product price search | L
+- Google Audio Indexing | 2008-? | search spoken words inside videos, jump there | A
+- In Quotes | 2008-? | politicians' quotes side by side | N
+- Google News Timeline | 2009-2011 | news laid out on a calendar | U
+- Similar Images | 2009 | more pictures like this one | L
+- Google Follow Finder | 2010-? | whom to follow on Twitter | P
+- Browser Size | 2009-2012 | what part of a page visitors see | B
+- Google Shopper | 2010-? | point camera at product, get prices | L
+- Google Scribe | 2010-2011 | finishes your sentences as you write | L
+- Google Talk Guru | 2010-2011 | chat robot for simple facts | A
+- Breadcrumb | 2010-2011 | make small mobile lessons | B
+- Sputnik | 2009-2011 | JavaScript test suite | B
+- App Inventor | 2010-2011 | make a phone app from blocks | L
+- Shared Spaces | 2009-2011 | small shared rooms with gadgets | P
+- Google Transliterate | 2009-2011 | type Indian scripts with Latin keys | L
+- Bookmarks Lists | 2010-2011 | share lists of bookmarks | P
+- Google News Badges | 2011-2012 | medals for reading news | U
+- Google Image Labeler | 2006-2011 | game to label pictures | P
+- Subscribed Links | 2006-2011 | site owners add special results | B
+- Accessible View | ?-? | step through results by keyboard | N
+- Google Art Project | 2011- | museum pictures, became Arts and Culture | L
+
+## Part 4. Area 120 (from Wikipedia, press and recall; the incubator is said to have had over 200 ideas, most never named)
+
+- Aloud | 2022-2023 | dubs a maker's video in another language | L
+- GameSnacks | 2020- | small web games | G
+- Byteboard | 2019-2021 | job interviews for programmers | B
+- Orion Wifi | 2020-? | shops sell Wi-Fi to phone companies | B
+- Shoploop | 2020-? | short product videos | P
+- Tangi | 2020-? | one-minute how-to videos | P
+- AdVR | 2017-? | adverts in virtual reality | B
+- AdLingo | 2018-? | chat adverts | B
+- Rivet | 2019-2020 | child reads aloud, app helps with hard words | L
+- Uptime | 2017-2018 | watch YouTube with friends | P
+- Supersonic | 2016-? | voice messages turned into text and emoji | P
+- Appointments / Advice / Avera and similar early ideas | 2016-2017 | tests that were barely described | U
+- Museletter | 2021-? | sell a newsletter from Drive | B
+- Qaya | 2022-? | shop front for video makers | B
+- Checks | 2022- | app privacy rules for developers | B
+- Liist | 2022 (bought) | save places seen in videos | L
+
+## Part 5. Gmail Labs, YouTube's TestTube and small Google experiments (from recall; no full list was found)
+
+- Mail Goggles | 2008-2012? | sums to solve before late-night mail goes out | K
+- Email Addict | 2008-? | locks you out of Gmail for fifteen minutes | L
+- Forgotten Attachment Detector | 2008- | warns when the attachment is missing | L
+- Undo Send | 2009- | takes back a message within seconds | L
+- Got the Wrong Bob? and Don't Forget Bob | 2009- | warns of a wrong or missing person | L
+- Sender Time Zone | 2009-? | shows if it is night where they are | L
+- YouTube Audio Preview | 2008-? | reads your comment aloud before you post | K?
+- Paper Phone | 2019-? | prints the day on one sheet of paper | U
+- Post Box, Unlock Clock, We Flip, Morph, Desert Island, Envelope | 2019-? | ways to use the phone less | L
+- Motion Stills | 2016-? | steadies moving pictures | L
+- Toontastic 3D | 2017-? | child makes a cartoon by moving and talking | N
+- Google Primer | 2014-? | short marketing lessons | B

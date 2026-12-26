@@ -1,0 +1,810 @@
+# Ledger: what the other large consumer companies closed
+
+One line per row: name | years | what it did | code. Codes are the project's own (B business, P needs other people, L lives on, A assistant or phone does it, U unwanted, T tracker or reminder, N narrow, G game or content, K keep, K? looked at more closely).
+
+Rows: 761. Codes: L 245, B 222, P 150, G 58, N 25, U 21, A 16, K? 13, T 9, K 2.
+
+Some rows join several small products of the same kind, so the number of products is higher than the number of rows. The register pages rarely give years; years without a source page are **from the researcher's memory (reported)** and may be off by one. Xoopit was first coded L and changed to K after a closer look. Rows were judged from the register's own words, without a search per row. What became of each K? row is in `meta-yahoo-others.md`.
+
+## Yahoo: services listed as closed (Wikipedia list and category)
+
+- Rivals.com | to 2025 | college sports recruiting sites | G
+- My Yahoo | 1996-2024 | own start page of feeds and widgets | L
+- Yahoo 360 | 2005-2009 | social network and blog host | P
+- Yahoo Accessibility Lab | to about 2014 | better web access for disabled people | B
+- AdInterax | 2006 | online advertising | B
+- Yahoo Answers | 2005-2021 | people answer each other's questions | P
+- APT from Yahoo | 2008 | advertising platform | B
+- Arthas.com | 2000 | shop payment system | B
+- Astrid | 2008-2013 | task list with nudges | T
+- Ask Yahoo | to 2006 | editors answer one reader question a day | G
+- Yahoo Assistant (3721) | to about 2010 | browser helper blocking pop-ups | L
+- Yahoo Autos | to 2016 | car buying content | L
+- Yahoo Avatars | to 2013 | cartoon self for chat | L
+- Yahoo Aviate | 2013-2018 | home screen that changes with place and time | L
+- Yahoo Axis | 2012-2013 | browser with visual search previews | U
+- Babel Fish | 1997-2012 | translate web text | L
+- Bix | 2006-2009 | make and join contests | P
+- blo.gs | 2005-2009 | directory of blogs | G
+- Yahoo Briefcase | 1999-2009 | free online file storage | L
+- Yahoo Buzz | 2008-2011 | voted news stories | P
+- MyBlogLog | 2007-2011 | see who reads your blog | P
+- Yahoo China | to 2013 | local portal | G
+- Y!Connect | to about 2012 | comment with Yahoo account | B
+- Delicious | 2003-2017 | shared web bookmarks | L
+- Yahoo Directory | 1994-2014 | hand-made catalogue of the web | L
+- Fire Eagle | 2008-2013 | share location with other services | P
+- FoxyTunes | 2004-2013 | music controls inside the browser | L
+- Yahoo Gallery | to 2009 | directory of developer apps | B
+- Yahoo Games | 1998-2016 | board and card games | G
+- GeoCities | 1994-2009 | free home pages | L
+- GeoPlanet | to 2016 | place-name service for developers | B
+- Yahoo Go | 2006-2010 | Yahoo services on old phones | L
+- Yahoo Green | 2007-2012 | environment tips | G
+- Yahoo Greetings | to about 2009 | e-cards | L
+- Yahoo Groups / eGroups / ONElist | 1998-2020 | mailing lists and discussion boards | P
+- Yahoo Homes | to about 2015 | house prices and news | L
+- Yahoo HotJobs | to 2011 | job adverts | P
+- IntoNow | 2011-2014 | phone names the TV show it hears | U
+- Yahoo Indonesia | 2010- | local portal | G
+- Jumpcut | 2006-2009 | edit video in the browser | L
+- Kelkoo | 2004-2008 (sold) | price comparison | L
+- Yahoo Korea | 1997-2012 | local portal | G
+- Koprol | 2009-2012 | location-based social network | P
+- Yahoo Kickstart | 2007-2008 | professional network for students | P
+- Yahoo Kids / Yahooligans | 1996-2013 | children's portal with safe links | G
+- Yahoo Live | 2008 | broadcast yourself live | P
+- Maktoob | 2009-2022 | Arabic portal and mail | P
+- Yahoo Maps | 2002-2015 | maps and routes | L
+- Yahoo Mash | 2007-2008 | profiles that friends edit | P
+- Yahoo Media Player | to about 2014 | desktop music player | L
+- Yahoo Meme | 2009-2012 | short posts | P
+- Yahoo Messenger | 1998-2018 | instant messages | P
+- Yahoo Mobile | 2020-2021 | phone carrier | B
+- Yahoo Movies | 1998- | film listings | G
+- Yahoo Music | 2001-2018 | radio, videos, artist news | L
+- Yahoo Music Unlimited / Jukebox | 2005-2008 | music subscription | L
+- Yahoo Next | 2005- | test ground for new ideas | B
+- Yahoo OMG | 2007-2014 | celebrity news | G
+- OneSearch | 2020- | private search engine | L
+- Panama | 2007- | advertising system | B
+- Yahoo Personals | to 2010 | dating | P
+- Yahoo Philippines | 2006- | local portal | G
+- Yahoo Photos | 2000-2007 | online photo albums | L
+- Yahoo Pipes | 2007-2015 | mix and filter web feeds by drawing | K?
+- Yahoo Podcasts | 2005-2007 | podcast search | L
+- Yahoo Profiles / Pulse | to about 2013 | member directory | P
+- Yahoo Publisher Network | 2005-2010 | adverts for site owners | B
+- RocketMail | 1996-2013 | web mail | L
+- Yahoo Screen / Video | 2006-2016 | web video | G
+- Yahoo Labs | to 2016 | research arm | B
+- Yahoo Search BOSS | 2008-2016 | search for developers | B
+- SearchMonkey | 2008-2010 | richer search results for site owners | B
+- Shine | 2008-2014 | women's magazine | G
+- Site Explorer | 2005-2011 | see your site in the index | B
+- Yahoo Small Business | to 2021 | shops and hosting | B
+- Yahoo Smart TV | 2009-2018 | TV widgets | L
+- Smush.it | to 2015 | shrink image files | B
+- Yahoo Tech | 2014-2016 | gadget advice | G
+- Yahoo Transliteration | 2008- | type in Indian scripts | L
+- Yahoo Travel | to 2016 | book travel | L
+- Upcoming | 2003-2013 | what is on near you, from people you follow | K?
+- Yahoo Widgets / Konfabulator | 2003-2012 | small programs on the desktop | L
+- Yahoo Web Analytics | 2008-2012 | visitor statistics | B
+- Wretch | 1999-2013 | Taiwanese blogs and albums | P
+- Yahoo Voice / Dialpad | to 2013 | internet phone calls | L
+- Yahoo Voices / Associated Content | 2005-2014 | paid articles by anyone | P
+- The All-Seeing Eye | 2001- | find game servers | G
+- AlltheWeb | 1999-2011 | search engine | L
+- Yahoo Auctions (US) | 1998-2007 | auctions | P
+- Broadcast.com | 1995-2002 | web radio | L
+- Yahoo Cricket | to about 2017 | cricket scores | G
+- EvntLive | 2013 | live concert video | G
+- Go90 | 2015-2018 | free phone video | G
+- Inktomi | to 2003 | search supplier | B
+- Yahoo Internet Life | 1996-2002 | magazine | G
+- Yahoo Livetext | 2015-2016 | silent live video chat | P
+- Musicmatch Jukebox | 1998-2007 | organise and play own music | L
+- My Web | 2005-2009 | saved, full-text searchable copies of pages you kept | K?
+- Yahoo News Underground | - | news show | G
+- Oddpost | 2002-2004 | web mail that feels like a program | L
+- PayDirect | 2000-2004 | send money by mail | P
+- Richard Bangs Adventures | 2005- | travel series | G
+- Rollyo | 2005- | own search engine over chosen sites | U
+- The 9 on Yahoo | 2006-2008 | daily video of nine web finds | G
+- Viaweb | 1995- | build a shop | B
+- Webjay | 2004-2007 | share music playlists | P
+- Yahoo New Zealand | - | local portal | G
+- Yahoo News Digest | 2014-2017 | a finished news edition twice a day, then "done" | K
+- Yahoo Radar | 2016 | travel helper in messages | A
+- Yahoo Captain | 2017 | family reminder robot by text message | T
+- Yahoo Time Capsule | 2006 | one-off time capsule | G
+- Yahoo Desktop Search | 2004- | find files on own computer | L
+- Yahoo Glue / Search Pad | 2008-2009 | search page mixes; notes while searching | A
+
+## Yahoo: bought companies (consumer ones closed, plus the rest)
+
+- Net Controls | 1997 | web search | B
+- Four11 | 1997 | white pages and mail | L
+- Classic Games | 1998 | online games | G
+- Sportasy | 1998 | fantasy sport | G
+- Webcal | 1998 | web calendar | L
+- Yoyodyne | 1998 | marketing by contests | B
+- Hyperparallel | 1998 | data analysis | B
+- Encompass | 1999 | internet access | B
+- Online Anywhere | 1999 | web pages for small devices | L
+- MyQuest | 2000 | internet provider | B
+- VivaSmart | 2000 | product comparison | L
+- Kimo | 2000 | Taiwan portal | G
+- Sold.com.au | 2001 | auctions | P
+- LAUNCH Media | 2001 | music videos and radio | L
+- Overture | 2003 | search adverts | B
+- Stata Labs (Bloomba) | 2004 | mail program with instant full search | L
+- WUF Networks | 2004 | music on phones | L
+- Verdisoft | 2005 | sync for phones | L
+- Stadeon | 2005 | online games | G
+- Ludicorp (Flickr) | 2005 | photo sharing, still alive | L
+- TeRespondo | 2005 | adverts | B
+- Whereonearth | 2005 | place data | B
+- SearchFox | 2006 | bookmark search | L
+- Meedio | 2006 | television recorder on a computer | L
+- Kenet Works | 2006 | phone community | P
+- Right Media | 2007 | adverts | B
+- BlueLithium | 2007 | adverts | B
+- BuzzTracker | 2007 | news trends | G
+- Zimbra | 2007 | office mail | B
+- Maven Networks | 2008 | video adverts | B
+- Inquisitor | 2008 | instant search in Safari | L
+- Xoopit | 2008-2009 (Gmail version) | every photo and file buried in your mail, shown | K
+- Citizen Sports | 2010 | sports chatter | P
+- Dapper | 2010 | adverts from page data | B
+- Spreets | 2011 | daily deals | P
+- Interclick | 2011 | adverts | B
+- Stamped | 2012 | put a stamp on favourite things | P
+- OnTheAir | 2012 | live video chat shows | P
+- Snip.it | 2013 | collect articles | P
+- Alike | 2013 | places like the ones you like | A
+- Jybe | 2013 | recommendations from friends | P
+- Summly | 2012-2013 | article summaries on the phone | A
+- GoPollGo | 2013 | instant polls | P
+- MileWise | 2011-2013 | flights priced in your own miles | N
+- Loki Studios | 2013 | location game | G
+- Tumblr | 2013 | blogs, alive | L
+- PlayerScale | 2013 | game back end | B
+- GhostBird | 2013 | photo filters | L
+- Rondee | 2013 | free conference calls | L
+- Bignoggins | 2013 | fantasy sport | G
+- Qwiki | 2011-2014 | makes a film from your photos by itself | L
+- Xobni | 2008-2014 | who is this person, from your own mail | L
+- Ztelic | 2013 | social statistics | B
+- Lexity | 2013 | shop statistics | B
+- Rockmelt | 2010-2013 | social browser | P
+- IQ Engines | 2013 | name what is in a photo | L
+- Hitpost | 2013 | sports photos | G
+- Bread | 2013 | adverts | B
+- LookFlow | 2013 | image recognition | B
+- SkyPhrase | 2013 | ask data in plain words | A
+- Ptch | 2012-2013 | short photo films | L
+- Quik.io | 2013 | stream own files to any device | L
+- PeerCDN | 2013 | content network | B
+- SPARQ | 2014 | phone adverts | B
+- Cloud Party | 2014 | virtual world | P
+- Tomfoolery | 2014 | office chat | B
+- Donna (Incredible Labs) | 2012-2014 | tells you when to leave, dials your calls | A
+- Wander / Days | 2014 | share a day in photos | P
+- Distill | 2014 | hiring | B
+- Vizify | 2011-2014 | turns your posts into a picture biography | K?
+- Blink | 2013-2014 | vanishing messages | P
+- PhotoDrive | 2014 | photo management | L
+- RayV | 2014 | video platform | B
+- Flurry | 2014 | app statistics | B
+- ClarityRay | 2014 | advert security | B
+- Luminate | 2014 | adverts in pictures | B
+- Bookpad | 2014 | view documents | B
+- MessageMe | 2013-2014 | messages | P
+- BrightRoll | 2014 | video adverts | B
+- Cooliris | 2006-2014 | fly along a wall of pictures | L
+- Media Group One | 2014 | adverts | B
+- Polyvore | 2007-2018 | make outfit pictures | P
+- The Factual | 2016-2022 | scores how trustworthy a news article is | K?
+- Wagr | 2023 | sports bets | G
+- Commonstock | 2023 | share trades | P
+- StrictlyVC | 2023 | newsletter | B
+- Artifact | 2023-2024 | news app that learns you | L
+
+## AOL: bought and former services
+
+- Redgate | 1994 | multimedia maker | B
+- BookLink | 1994 | web browser | L
+- NaviSoft | 1994 | web server | B
+- Advanced Network and Services | 1995 | network | B
+- Medior | 1995 | design | B
+- WAIS | 1995 | search technology | B
+- WebCrawler | 1995 | search engine | L
+- Ubique / Virtual Places | 1995 | chat while visiting web pages together | P
+- Johnson-Grace | 1996 | picture compression | B
+- ImagiNation Network | 1996 | online games | G
+- Global Network Navigator | 1996 | early web portal | G
+- CompuServe | 1997 | online service | L
+- Personal Library Software | 1998 | search | B
+- Mirabilis ICQ | 1998-2024 | messages | P
+- Netscape | 1998-2008 | browser | L
+- When.com | 1999 | web calendar | L
+- Moviefone telephone line | 1989-2014 | ring for cinema times | L
+- Nullsoft Winamp | 1997- | music player | L
+- Spinner | 1999 | web radio | L
+- Gateway.net | 1999 | internet access | B
+- Tegic T9 | 1999 | predictive typing | L
+- MapQuest | 1999 | maps, alive | L
+- Quack.com / AOLbyPhone | 2000- | ring a number and hear mail, news, weather | A
+- iAmaze | 2000 | slides in the browser | L
+- InfoInterActive Internet Call Manager | 2001- | see who rings while you are online | L
+- Obongo | 2001 | fills forms and stores cards | L
+- eVoice | 2001- | voicemail for home | L
+- Singingfish | 2003-2007 | search for sound and video | L
+- Advertising.com | 2004 | adverts | B
+- MailBlocks | 2003-2004 | unknown senders must prove they are human | L
+- Xdrive | 2005-2009 | online storage | L
+- Wildseed | 2005 | phone skins | U
+- Weblogs Inc | 2005 | blogs | G
+- MusicNow | 2005-2007 | music shop | L
+- Truveo | 2006- | video search | L
+- Lightningcast | 2006 | adverts | B
+- Userplane | 2006 | chat for sites | B
+- GameDaily | 2006 | game news | G
+- Relegence | 2006 | finance news feed | B
+- Third Screen Media | 2007 | adverts | B
+- Adtech | 2007 | adverts | B
+- Tacoda | 2007 | adverts | B
+- Yedda | 2007 | questions and answers | P
+- Quigo | 2007 | adverts | B
+- buy.at | 2008 | affiliate links | B
+- Bebo | 2005-2013 | social network | P
+- Emurse | 2006- | make and send a CV | L
+- Sphere | 2008 | related articles | B
+- Socialthing | 2008 | all social feeds in one | P
+- Patch | 2009 | local news | G
+- Going | 2009 | local nights out | P
+- MMAFighting | 2009 | sport news | G
+- StudioNow | 2010 | video production | B
+- Rally Up | 2010 | share location with real friends | P
+- 5Min | 2010 | short how-to videos | L
+- TechCrunch | 2010 | news | G
+- Thing Labs / Brizzly | 2010- | Twitter reader that explains trends | P
+- Unblab | 2010 | sorts important mail first | L
+- Pictela | 2010 | adverts | B
+- About.me | 2010 | one-page profile, alive | L
+- GoViral | 2011 | video adverts | B
+- Huffington Post | 2011 | news | G
+- Outside.in | 2011 | news by neighbourhood | G
+- Hipster | 2012 | postcards of where you are | P
+- Buysight | 2012 | adverts | B
+- gdgt | 2009-2013 | gadget reviews by owners | P
+- Adap.tv | 2013 | adverts | B
+- Gravity | 2014 | adverts | B
+- Convertro | 2014 | adverts | B
+- Precision Demand | 2014 | adverts | B
+- Vidible | 2014 | video exchange | B
+- Velos | 2015 | prediction | B
+- Millennial Media | 2015 | adverts | B
+- Ashe Avenue | 2015 | web shop | B
+- Kanvas | 2015 | decorate photos and videos | L
+- AlephD | 2016 | publisher statistics | B
+- RYOT | 2016 | news films | G
+- AIM | 1997-2017 | messages | P
+- Alto | 2012-2017 | mail sorted into stacks and trip cards | L
+- AOL Reader | 2013-2018 | feeds | L
+- AOL Hometown | to 2008 | free home pages | L
+- AOL Pictures | to 2008 | photo albums | L
+- AOL Editions | 2011-2012 | a daily magazine on the iPad made for you | K?
+- AOL dial-up | 1991-2025 | internet by telephone | N
+- AOL Toolbar and Desktop | to 2020s | browser and mail in one | L
+
+## Twitter and X: bought, closed and dependent services
+
+- Summize | 2008 | search posts | L
+- Values of n (Stikkit, Sandy) | 2006-2008 | secretary by mail that remembers and reminds | T
+- Mixer Labs | 2009 | place data | B
+- Tweetie | 2010 | Twitter reader | P
+- Cloudhopper | 2010 | text-message plumbing | B
+- Smallthought (Trendly, Dabble DB) | 2005-2011 | make a database without knowing how | A
+- Fluther | 2010 | questions and answers | P
+- TweetDeck | 2008- | many columns of posts | P
+- AdGrok | 2011 | adverts | B
+- BackType | 2011 | social statistics | B
+- Bagcheck | 2011 | lists of things you own and like | P
+- Julpan | 2011 | search | B
+- Whisper Systems | 2011 | private calls, became Signal | L
+- Summify | 2010-2012 | five stories a day from people you follow | P
+- Dasient | 2012 | web security | B
+- Posterous | 2008-2013 | blog by sending a mail | L
+- Hotspots.io | 2012 | statistics | B
+- RestEngine | 2012 | marketing mail | B
+- Nclud | 2012 | design firm | B
+- Clutch.io | 2012 | app tests | B
+- Vine | 2013-2017 | six-second films | P
+- Cabana | 2012 | make phone apps without code | A
+- Crashlytics | 2013 | crash reports | B
+- Bluefin Labs | 2013 | TV statistics | B
+- We Are Hunted | 2007-2013 | chart of new songs being talked about | L
+- Ubalo | 2013 | computing | B
+- Lucky Sort | 2013 | text statistics | B
+- Spindle | 2011-2013 | what shops nearby are offering right now | K?
+- Locomatix | 2013 | place data | B
+- Marakana | 2013 | training | B
+- Trendrr | 2013 | TV statistics | B
+- MoPub | 2013 | adverts | B
+- Mesagraph | 2014 | TV statistics | B
+- SecondSync | 2014 | TV statistics | B
+- Cover | 2013-2014 | lock screen with the right apps for the place | L
+- Gnip | 2014 | data sales | B
+- Namo Media | 2014 | adverts | B
+- TapCommerce | 2014 | adverts | B
+- SnappyTV | 2014 | clip live video | B
+- CardSpring | 2014 | payments | B
+- Madbits | 2014 | image recognition | B
+- Mitro | 2014 | shared passwords | L
+- TwitPic | 2008-2014 | pictures for posts | P
+- ZipDial | 2015 | marketing by missed calls | B
+- Niche | 2015 | adverts | B
+- Periscope | 2015-2021 | watch live from anywhere | P
+- TenXer | 2015 | team statistics | B
+- TellApart | 2015 | adverts | B
+- Whetlab | 2015 | machine learning | B
+- Fastlane | 2015 | developer tool | B
+- ZeroPush | 2015 | developer tool | B
+- Peer | 2016 | staff feedback | B
+- Magic Pony | 2016 | sharper video | B
+- Yes Inc | 2016 | friends apps | P
+- Smyte | 2018 | spam filter | B
+- Highly | 2014-2019 | highlight and share web text | P
+- Fabula | 2019 | spotting false news | B
+- Aiden | 2019 | marketing | B
+- Chroma Labs | 2020 | story decorations | L
+- CrossInstall | 2020 | adverts | B
+- Squad | 2020 | share screens with friends | P
+- Breaker | 2016-2021 | podcasts with friends' picks | P
+- Ueno | 2021 | agency | B
+- DriveScale | 2021 | storage | B
+- Revue | 2021-2023 | newsletters | B
+- Scroll | 2020-2021 | many news sites without adverts for one fee | P
+- Sphere | 2021 | group chat | P
+- Threader | 2017-2021 | threads as one readable page | P
+- OpenBack | 2021 | notifications | B
+- Laskie | 2023 | hiring | B
+- Nuzzel | 2012-2021 | the stories your contacts share | P
+- BackTweets | - | link search | P
+- Favstar | 2009-2018 | best-liked posts | P
+- fflick | 2010-2011 | film opinions from posts | P
+- ManageFlitter | 2010-2018 | tidy who you follow | P
+- Meerkat | 2015-2016 | live video | P
+- Politwoops | 2010- | politicians' deleted posts | G
+- Samaritans Radar | 2014 | warns when a friend sounds low | P
+- Seesmic | 2007-2012 | posts and video | P
+- Speak To Tweet | 2011 | post by phone call | P
+- Storify | 2010-2018 | make a story from posts | B
+- Topsy | 2008-2015 | search all posts | P
+- Twackle | - | sports posts | P
+- Tweetbot | 2011-2023 | Twitter reader | P
+- Twitoaster | - | conversation threads | P
+- Twitscoop | - | trend cloud | P
+- TwitterCounter | 2008-2018 | follower numbers | P
+- Twitterfall | 2009- | falling posts | P
+- Twitterrific | 2007-2023 | Twitter reader | P
+- Hotot | - | Twitter reader | P
+- Lanyrd | 2010-2017 | conferences people attend | P
+- Indigenous Tweets | 2011- | posts in small languages | N
+- Twitter Music | 2013-2014 | music from people followed | P
+- Twitter Moments, Fleets, Dashboard, Engage | to 2022 | parts of the network | P
+
+## Meta and Facebook: bought companies
+
+- Parakey | 2007 | web desktop | L
+- ConnectU | 2008 | social network | P
+- FriendFeed | 2007-2015 | all friends' activity | P
+- Octazen | 2010 | contact import | B
+- Divvyshot | 2009-2010 | pool photos of one event | P
+- ShareGrove | 2010 | private group talk | P
+- Zenbe | 2010 | mail and lists | L
+- Nextstop | 2009-2010 | short tips on places | P
+- Chai Labs | 2010 | page builder | B
+- Hot Potato | 2009-2010 | talk around one event | P
+- Drop.io | 2007-2010 | private drop box with a phone number | L
+- Rel8tion | 2011 | phone adverts | B
+- Beluga | 2010-2011 | group messages | P
+- Snaptu | 2011 | apps for cheap phones | L
+- RecRec | 2011 | computer vision | B
+- Daytum | 2008- | count anything in your life | T
+- Sofa | 2011 | Mac programs | B
+- MailRank | 2011 | sorts mail by importance | L
+- Push Pop Press | 2011 | touchable books | B
+- Friend.ly | 2011 | meet by questions | P
+- Strobe | 2011 | app tools | B
+- Gowalla | 2009-2012 | check in at places | P
+- Caffeinatedmind | 2012 | big files | B
+- Tagtile | 2012 | shop loyalty by phone | B
+- Glancee | 2012 | people near you with shared interests | P
+- Lightbox | 2011-2012 | phone photo journal | L
+- Karma | 2012-2013 | send a gift from the phone | L
+- Face.com / Klik | 2009-2012 | names faces in photos | L
+- Spool | 2011-2012 | save any page or video to see offline | L
+- Acrylic (Pulp, Wallet) | 2008-2012 | reader and safe for the Mac | L
+- Threadsy | 2012 | mail and social in one | P
+- Atlas | 2013 | adverts | B
+- osmeta | 2013 | system software | B
+- Storylane | 2012-2013 | tell your stories | P
+- Hot Studio | 2013 | design | B
+- Spaceport | 2013 | game tools | B
+- Parse | 2011-2017 | back end for apps | B
+- Monoidics | 2013 | code checks | B
+- Jibbigo | 2009-2013 | speech translator that works offline | L
+- Onavo Extend / Count | 2011-2019 | shrink and measure phone data | N
+- SportStream | 2013 | sports talk | P
+- Little Eye Labs | 2014 | app tests | B
+- Branch / Potluck | 2012-2014 | dinner-table talk online | P
+- Ascenta | 2014 | drones | B
+- Salorix | 2014 | marketing | B
+- Moves (ProtoGeo) | 2013-2018 | diary of your day by itself, places and steps | K?
+- PrivateCore | 2014 | server security | B
+- LiveRail | 2014 | adverts | B
+- WaveGroup Sound | 2014 | sound studio | B
+- Wit.ai | 2015 | speech for developers | B
+- Quickfire | 2015 | video plumbing | B
+- TheFind | 2006-2015 | find a product in all shops | L
+- Surreal Vision | 2015 | computer vision | B
+- Pebbles | 2015 | hand tracking | B
+- Endaga | 2015 | village phone networks | B
+- MSQRD | 2015-2020 | live face masks | L
+- Two Big Ears | 2016 | sound tools | B
+- Nascent Objects | 2016 | gadget prototypes | B
+- CrowdTangle | 2016-2024 | what spreads on social media | B
+- Faciometrics | 2016 | face expression | B
+- Ozlo | 2016-2017 | assistant that explains its answers | A
+- Fayteq | 2017 | remove things from video | L
+- tbh | 2017-2018 | anonymous compliments at school | P
+- Confirm | 2018 | check identity papers | B
+- Bloomsbury AI | 2018 | reading machine | B
+- Redkix | 2018 | mail as chat | B
+- Vidpresso | 2018 | live video graphics | B
+- Dreambit | 2016 | see yourself with other hair or in other places | L
+- Chainspace | 2019 | chain technology | B
+- GrokStyle | 2016-2019 | name the furniture in a photo | L
+- Servicefriend | 2019 | customer chat | B
+- CTRL-labs | 2019 | wrist band control | B
+- Packagd | 2019 | shopping videos | G
+- Atlas ML | 2019 | research papers | B
+- PlayGiga | 2019 | game streaming | G
+- Scape | 2020 | place by camera | B
+- Giphy | 2020 | moving pictures, alive | L
+- Mapillary | 2020 | street pictures, alive | L
+- Lemnis | 2020 | optics | B
+- Kustomer | 2020 | customer service | B
+- Unit 2 Games | 2021 | build games | G
+- AI.Reverie | 2021 | training data | B
+- Within Supernatural | 2021- | fitness in a headset | N
+- Accusonus | 2013-2022 | one-knob repair of bad sound | L
+- Presize | 2019-2022 | clothes size from a phone video | B
+- Lofelt | 2022 | touch effects | B
+- Play AI | 2025 | voices | B
+- WaveForms | 2025 | voice | B
+- Limitless / Rewind | 2022-2025 | searchable memory of all you heard and saw | K?
+- Oculus game studios (Beat, Sanzaru, Ready at Dawn, Downpour, BigBox, Twisted Pixel, Armature, Camouflaj) | 2019-2022 | headset games | G
+
+## Meta and Facebook: own closed apps and features
+
+- Facebook Notes | 2006-2020 | long posts | L
+- Facebook Places / Deals | 2010-2011 | check in and offers | P
+- Facebook Questions | 2010-2012 | polls and answers | P
+- Facebook Paper | 2014-2016 | the feed as a beautiful magazine | P
+- Facebook Moments | 2015-2019 | swap photos of friends by face | P
+- Facebook Gaming app | 2020-2022 | watch games | G
+- Facebook Podcasts | 2021-2022 | podcasts | L
+- Facebook Credits / Gifts | 2009-2014 | in-game money, gifts | B
+- Graph Search | 2013-2019 | ask in plain words about friends' posts | P
+- Listen with Friends | 2012- | hear music together | P
+- Facebook Phone / Home | 2013 | home screen with friends' photos | U
+- Say Thanks | 2014- | film of thanks to a friend | P
+- Ticker | 2011-2017 | live line of activity | P
+- Facebook Email | 2010-2014 | mail address | U
+- FBML | 2006-2012 | page language | B
+- Facebook Lite site | 2009-2010 | simple page | U
+- Facebook Beacon | 2007-2009 | told friends what you bought | U
+- Facebook Instant Articles | 2015-2023 | fast news pages | B
+- Slingshot | 2014-2015 | send a photo to unlock one | P
+- Rooms | 2014-2015 | anonymous topic rooms | P
+- Riff | 2015 | chain films with friends | P
+- Hello | 2015-2018 | who is calling, from Facebook | L
+- Notify | 2015-2016 | notifications from chosen stations | U
+- Mentions | 2014- | for famous people | N
+- Lifestage | 2016-2017 | school profiles in video | P
+- Facebook M | 2015-2018 | people and software do any errand you ask | A
+- Lasso | 2018-2020 | short films | P
+- Watch Party | 2018-2021 | see video together | P
+- Nearby Friends | 2014-2022 | friends on a map | P
+- Facebook Local / Events app | 2016- | what is on and where friends go | P
+- Facebook Spaces | 2017-2019 | headset meetings | P
+- Portal and Story Time | 2018-2022 | video frame that follows you; tales for far grandchildren | P
+- Study, Research apps | 2016-2021 | paid watching of phone use | B
+- Novi / Diem | 2021-2022 | money transfer | P
+- Campus, Neighborhoods, Live Audio | 2020-2022 | groups | P
+- Spark AR | 2017-2025 | make face effects | B
+- Instagram Hyperlapse | 2014-2022 | steady speeded-up film from the hand | L
+- Instagram Boomerang, Layout | 2015-2022 | short loops, collages | L
+- IGTV, Direct, Bolt, Threads (first) | 2014-2022 | messages and video | P
+- WhatsApp for old phones | to 2025 | messages | P
+- Hobbi | 2020 | photo steps of your project | U
+- CatchUp | 2020- | tells friends you can talk | P
+- Forecast | 2020-2021 | crowd predictions | P
+- Venue | 2020-2021 | talk during sports | P
+- Tuned | 2020-2022 | private space for couples | P
+- Collab | 2020-2022 | music in three layers with others | P
+- BARS | 2021-2023 | make a rap with rhyme help | N
+- Aux | 2019 | be the DJ | P
+- Whale | 2019 | joke pictures | L
+- Bump (NPE) | 2019 | chat with strangers | P
+- Kit | 2020 | message close friends from watch | P
+- E.gg | 2020-2021 | collage pages | N
+- Super, Hotline, Sparked, Move | 2020-2023 | paid live, audio, dating, dance | P
+- Wirehog | 2004-2006 | swap files with friends | P
+- Safety Check | 2014- | tell friends you are safe, alive | P
+- Facebook Find Wi-Fi | 2017- | open Wi-Fi near you | L
+- SuperPoke, Green Patch, FameLeague, BranchOut, BandPage, Social Reader, Blendr, Spleak, Shopcade, Get Satisfaction, Coke Facial Profiler | 2007-2014 | programs living on Facebook | P
+- INQ1 / INQ Mobile | 2008-2013 | cheap phone with messages in one list | L
+
+## Snap
+
+- Scan | 2011- | read codes | L
+- Zenly | 2015-2023 | friends on a live map | P
+- Snap Camera | 2018-2023 | face effects in any video call | L
+- Spectacles (first) | 2016-2019 | glasses that film | L
+- Pixy | 2022 | small flying camera | N
+- Snapcash | 2014-2018 | send money | P
+- Seene | 2013-2016 | solid pictures from a phone | N
+- Voisey | 2018-2022 | make a song over a beat | L
+- Snap games and Originals | 2018-2023 | games, shows | G
+- Dancing Hot Dog | 2017 | effect | G
+
+## Dropbox
+
+- Mailbox | 2013-2015 | empty the in-box by swiping | L
+- Carousel | 2014-2016 | all your photos in one long line | L
+- Audiogalaxy | 1998-2013 | hear your home music anywhere | L
+- Snapjoy | 2011-2013 | gathers photos | L
+- Endorse | 2012-2013 | money back coupons | L
+- Loom | 2013-2014 | photo space | L
+- Hackpad | 2011-2017 | write together | L
+- Bubbli | 2014 | step inside a round photo | N
+- CloudOn | 2012-2015 | Office files on a tablet | L
+- Clementine | 2015 | office calls | B
+- Command E | 2021 | search all your work accounts | B
+- Boxcryptor | 2011-2023 | locks cloud files with your own key | L
+- TapEngage | 2012 | adverts | B
+- Dropbox Passwords | 2020-2025 | password safe | L
+- Dropbox Vault, Capture, Backup, Shop | 2020-2026 | storage extras, screen notes | L
+- Dropbox Photos / Public folder | 2008-2017 | share a file as a web page | L
+
+## Evernote
+
+- Skitch (most systems) | 2007-2016 | arrows and words on pictures | L
+- Clearly | 2011-2016 | removes clutter from articles | L
+- Evernote Hello | 2011-2015 | remember the people you meet, with faces | K?
+- Evernote Peek | 2011-2015 | study cards under the tablet cover | U
+- Evernote Food | 2011-2015 | remember meals | T
+- Penultimate | 2010- | handwriting, alive | L
+- Scannable | 2015- | scan paper, alive | L
+- Evernote for Pebble | 2013-2016 | notes on a watch | L
+- Evernote Market | 2013-2016 | shop for bags | G
+- Evernote Context | 2014-2016 | shows related articles while writing | U
+- Evernote Work Chat | 2014-2020s | chat in notes | U
+
+## Mozilla
+
+- Orbit | 2024-2025 | summaries of pages and films in the browser | L
+- Pocket | 2007-2025 | read it later | L
+- Fakespot | 2016-2025 | finds false product reviews | K?
+- Community Pastebin | to 2025 | share text | B
+- Mozilla Social | 2023-2024 | social server | P
+- Lockwise | 2018-2021 | passwords | L
+- Mozilla IRC | to 2020 | chat | P
+- Firefox Send | 2017-2020 | private file by link | L
+- Firefox Notes | 2017-2020 | notes in the browser | L
+- X-Ray Goggles | 2012-2019 | change any web page to learn | N
+- Thimble | 2012-2019 | learn to write pages | N
+- Lightbeam | 2012-2019 | picture of who follows you on the web | U
+- SpiderNode, Positron, XULRunner, Venkman, Shumway, Tilt | to 2019 | developer tools | B
+- Persona | 2011-2016 | one sign-in | P
+- Firefox OS | 2013-2016 | phone system | U
+- Firefox Hello | 2014-2016 | video call by link | L
+- Appmaker | 2013-2015 | make a phone app without code | A
+- Popcorn Maker | 2012-2015 | films with live web pieces in them | N
+- Camino, Minimo, Firefox Lite, Firefox Reality, Classilla | to 2022 | browsers | L
+- Ubiquity | 2008-2012 | type what you want done on any page | A
+- Firefox Voice | 2019-2021 | say what you want the browser to do | A
+- Raindrop | 2009-2011 | all messages, people first | L
+- Prism | 2007-2011 | web page as a program | L
+- Sunbird | 2005-2010 | calendar | L
+- Mozilla Suite, ChatZilla, Composer, Grendel, Xena | to 2006 | browser suite | L
+- Bonsai, ElectricalFire, Mariner, Skywriter | to 2011 | developer tools | B
+- Deep Fake Detector | 2024-2025 | is this text made by a machine | L
+- Mozilla Location Service | 2013-2024 | place from radio masts | B
+- Webmaker | 2012-2016 | make web things on a phone | N
+- Hubs | 2018-2024 | meeting rooms in the browser | P
+- WebThings | 2017-2020 | home control without a cloud | L
+- Snooze Tabs | 2017-2018 | a tab goes away and comes back when you say | T
+- Min Vid | 2016-2018 | small floating film | L
+- Voice Fill | 2017-2018 | speak into search boxes | L
+- Price Wise | 2018-2019 | tells when a price drops | L
+- Email Tabs | 2018-2019 | send open pages by mail | U
+- Side View | 2018-2019 | two pages side by side | L
+- Page Shot | 2016-2018 | screenshot, now part of the browser | L
+- Tab Center, Activity Stream, Pulse, No More 404s, Universal Search | 2016-2018 | browser trials | L
+- Firefox Color, Themes Editor | 2018- | own colours, alive | L
+- Panorama tab groups | 2010-2016 | sort tabs in groups, back in 2025 | L
+- Cliqz trial | 2017 | private search suggestions | U
+- Snowl, Geode, Personas, Bespin, F1 | 2008-2011 | lab trials | L
+
+## Adobe (list of discontinued products)
+
+- Animator / Animate | to 2026 | animation tool | B
+- Acrobat Approval, Capture, Elements, InProduction, Messenger | to 2000s | office documents | B
+- Comp | 2015- | sketch a page layout | B
+- Design Collection | 1999 | bundle | B
+- ActiveShare | 1999-2003 | share photos | L
+- Graphics Server | 2001- | picture server | B
+- Atmosphere | 2001-2004 | walk through 3D web places | U
+- Authorware, Director, Shockwave, Central | to 2019 | multimedia authoring | B
+- BrowserLab | 2009-2013 | test pages | B
+- Collage | 2011- | collage on tablet | L
+- Contribute | 2002-2017 | edit a web site without knowing how | L
+- Cool Edit Pro | to 2003 | edit sound | L
+- Creative Mark | - | unclear | B
+- Debut | 2011- | show designs on a tablet | B
+- Device Central, Dimensions, Displaytalk, Dreamweaver Extension, Drive, DS Community Edition | to 2012 | designers' tools | B
+- DV Rack / OnLocation | 2004-2011 | film recording helper | B
+- Edge tools | 2011-2015 | web tools | B
+- Encore | to 2013 | make DVDs | B
+- Extreme | 1996 | print technology | B
+- Fireworks | 1998-2013 | web pictures | B
+- Flash Catalyst, Media Encoder, Builder, Scout | to 2016 | Flash tools | B
+- FlashPaper | 2003-2008 | documents in the browser | L
+- Flash Player | 1996-2020 | plays animations and games | L
+- Form Manager, FrameMaker XML Author | - | office forms | B
+- FreeHand | 1988-2007 | drawing | B
+- Fuse | 2014-2020 | make 3D people | N
+- GoLive, HomeSite, PageMill | to 2008 | web page makers | L
+- HomePublisher | 1990s | flyers and cards at home | L
+- Ideas | 2010- | sketch pad | L
+- Illustrator Line, ImageReady, ImageStyler, LiveMotion | to 2007 | picture tools | B
+- InContext Editing, JRun, LaserTalk, Media Gateway | - | web tools | B
+- LeanPrint | 2011-2014 | prints documents on fewer sheets with less ink | B
+- Media Player | 2007-2010 | television shows on the desktop | L
+- Muse | 2012-2020 | web page without code | L
+- NetAverages | 2010- | web statistics | B
+- Ovation | 2006- | makes slides handsome by itself | L
+- PageMaker | 1985-2004 | page layout | L
+- PDF JobReady, PDF Scan | - | printing | B
+- Persuasion | 1987-1997 | slides | L
+- PhoneGap Build, Developer | to 2020 | app tools | B
+- PhotoDeluxe | 1996-2002 | picture fixing led step by step for beginners | L
+- Photoshop Album | 2003-2007 | sort and find own photos | L
+- Prelude | 2012-2021 | film logging | B
+- Premiere Clip | 2015-2019 | quick phone films | L
+- Premiere Express | 2007- | edit in the browser | L
+- Premiere LE | 1990s | films for beginners | L
+- PressReady, PressWise | 1990s | printing | B
+- Preview CC, Proto | to 2016 | design trials | B
+- Publish, Social | - | marketing | B
+- Revel | 2011-2016 | private family photos everywhere | L
+- RoboInfo, RoboPDF, RoboSourceControl, Secure Content Servers | - | help files | B
+- Soundbooth | 2007-2011 | simple sound cleaning | L
+- SpeedGrade | to 2017 | film colour | B
+- Studio, Stock Photos | to 2008 | design resources | B
+- Story | 2010-2019 | film scripts | N
+- Streamline | 1989-2005 | scan into lines | L
+- SVG Viewer | to 2009 | browser part | B
+- Type Manager, Type on Call | to 2005 | fonts | B
+- Ultra | 2004-2008 | change the background of a film | L
+- Version Cue | 2003-2010 | file versions | B
+- Visual Communicator / Vlog It | 2002- | be a news presenter with a rolling script | L
+- Voco (never released) | 2016 | change recorded speech by typing | L
+- Aero | 2019-2025 | place 3D things in a room | N
+- Brackets, Business Catalyst, Wallaby | to 2021 | web tools | B
+
+## Nokia services
+
+- Club Nokia, Nokia Game, Noknok.tv, Conversations, Discussions | to 2014 | fan sites | G
+- Mobile Web Server | 2006-2010 | a web site living on your phone | N
+- MOSH | 2007-2009 | share phone files | P
+- Nokia Accessibility | 2012-2014 | screen reading, bigger contact tiles | L
+- Nokia Browser, Xpress | 2005-2014 | smaller web pages | L
+- Nokia Car App | 2013-2014 | big buttons for driving | L
+- Nokia Conference | 2009-2015 | one touch joins the meeting call | L
+- Business Center | 2006- | office mail | B
+- Download!, Catalogs, Ovi Store | 2003-2015 | app shop | L
+- Nokia Life (Life Tools) | 2009-2013 | farm, health and exam tips by text | A
+- Lifeblog | 2004-2008 | your messages, photos and film as one dated diary | K?
+- Nokia Mail and Chat | 2008-2012 | mail and messages | L
+- MixRadio | 2011-2016 | one touch, music without sign-up | L
+- Motion Data, Motion Monitor | 2013-2015 | steps | T
+- Network monitor | 1990s | radio details | N
+- Nokia Sensor | 2005-2010 | find people nearby by Bluetooth | P
+- Sports Tracker | 2004-, alive | records runs | L
+- Nokia Sync, Suite, PC Suite | to 2014 | copy the phone | L
+- Ovi Contacts, Calendar, Files, Share, Player, Music Store | 2007-2012 | web services | L
+- Plazes, Dopplr | 2004-2013 | where friends are and travel | P
+- Smart Messaging, OTA bitmap | 1997- | picture messages | L
+- Twango | 2004-2009 | share media | P
+- WidSets | 2006-2009 | small programs on the phone | L
+- Camera, Smart Shoot, Refocus, Panorama, Creative Studio, Glam Me | 2011-2015 | better and mended photos | L
+- Cinemagraph | 2012-2015 | photo in which one thing moves | L
+- PhotoBeamer | 2012-2016 | throw a photo to any screen by a code | K?
+- Play To, Video Upload, Video Tuner, Trimmer, Director | 2009-2015 | play and cut films | L
+- Storyteller | 2013-2015 | photos grouped as trips on a map | L
+- HERE City Lens, JobLens, Internships Lens | 2012-2015 | hold the phone up, see what is where | L
+- Point and Find | 2009-2011 | point the camera, get facts | L
+- HERE Transit, Drive, Map Creator | 2011-2015 | routes, alive elsewhere | L
+- Trapster | 2007-2014 | speed traps by drivers | P
+- Data Gathering, Education Delivery, Mobile Mathematics | 2008-2014 | aid work and schools | B
+- Climate Mission, Modern Mayor, N-Gage | 2003-2010 | games | G
+- Nokia Situations | 2010-2012 | phone notices where you are and sets itself | L
+- Nokia Bots | 2010-2012 | phone learns your habits: alarm, silence, shortcuts | L
+- Sleeping Screen | 2010-2012 | clock on the sleeping screen | L
+- Swype for Symbian | 2010- | slide to type | L
+- Wellness Diary | 2006-2010 | health notes | T
+
+## Samsung (SammyGuru list and others)
+
+- Quick Measure | 2019-2026 | measure things with the camera | L
+- AR Doodle | 2019-2026 | draw in the air | N
+- Deco Pic | 2019-2027 | stickers in the camera | L
+- PENUP for Windows | 2024-2027 | drawing community | P
+- Samsung Sound | 2026-2027 | speaker control | L
+- S Note, Memo, Scrapbook | 2011-2027 | notes and clippings | L
+- Quick Share private sharing | 2020- | file that expires | L
+- Samsung News, Daily, Free, upday | 2015-2026 | news feed | L
+- SmartThings Tracker | 2018-2026 | find things | L
+- Daily+ on TVs | 2022-2026 | app page | L
+- OneDrive in Gallery | 2019-2026 | photo copy | L
+- Vascular Load | 2025-2026 | strain on arteries from the watch | N
+- Samsung Messages | to 2026 | texts | L
+- Samsung Max | 2018-2026 | saves phone data, guards Wi-Fi | N
+- Galaxy Store and apps for Tizen watches | to 2025 | watch apps | L
+- DeX for PC, Linux on DeX, SideSync | 2013-2025 | phone on a computer screen | L
+- S Pen remote | 2018-2025 | pen as camera button | U
+- Bixby Quick Commands | 2017-2025 | one phrase does many things | L
+- Tizen Store | to 2021 | app shop | L
+- Samsung Cloud gallery | 2016-2021 | photo copy | L
+- SmartThings Classic, Hub, ADT | to 2021 | home control | L
+- Smart View | to 2020 | phone to TV | L
+- Samsung XR, VR Video | 2014-2020 | headset films | N
+- S Voice | 2012-2020 | voice helper | A
+- Game Tuner, Recorder, PlayGalaxy Link | to 2020 | games help | G
+- Samsung Link / AllShare | 2010-2016 | play home files anywhere | L
+- Milk Music, Milk Video | 2014-2016 | radio, short films | L
+- Samsung Wallet (first) | 2013-2015 | tickets and cards | L
+- ChatON | 2011-2015 | messages | P
+- Music Hub, Video Hub, Books, WatchON | 2011-2014 | media shops, TV guide | L
+- S Translator | 2013-2020 | speech translation | L
+- Story Album | 2013-2015 | photo book made on the phone | L
+- Group Play | 2013-2015 | many phones play one song | P
+- Smart Pause, Air Gesture | 2013-2016 | look away and the film stops | U
+
+## Sony
+
+- SonicStage, Connect, Media Go, Music Center | 2004-2020s | music for players | L
+- SensMe Channels | 2007-2015 | sorts your own music by mood and hour | L
+- PostPet | 1997- | a pet carries your mail | P
+- TrackID | 2006-2017 | names the song | L
+- Lifelog | 2014-2020 | log of steps, music, photos | T
+- Sony Sketch | 2015-2019 | draw and share | L
+- Movie Creator | 2014-2019 | films made from your clips | L
+- PlayMemories Online / Home | 2012-2025 | photo store | L
+- PlayMemories Camera Apps | 2012-2025 | programs inside the camera | N
+- Reader, Reader Store | 2006-2014 | e-books | L
+- Small Apps | 2012-2018 | floating mini programs | L
+- Xperia Ear, Ear Duo | 2016-2020 | helper in the ear | L
+- Dash | 2010-2017 | bedside screen of small programs | L
+- Rolly | 2007-2010 | music egg that dances | U
+- Video Unlimited, PlayStation Vue, Crackle | 2010-2020 | films and TV | G
+- LiveArea, Life with PlayStation | 2008-2012 | globe with weather and news | G
+- VAIO programs (Giga Pocket, PictureGear) | 1997-2014 | TV and photos | L

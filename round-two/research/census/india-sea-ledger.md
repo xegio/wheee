@@ -1,0 +1,731 @@
+# Ledger: India and South-East Asia, closed consumer apps and services
+
+One line per row: name | years | what it did | code. The codes are B (business or trade), P (needs other people), L (lives on), A (an assistant or the phone does it), U (unwanted), T (tracker, list, planner or reminder), N (narrow), G (game, media or pure content), K (kept for a closer look), K? (unsure, looked at again).
+
+Triage was made from what each register says and from the researcher's general knowledge, with no search per row. So every code is **inference** unless the notes file (india-sea.md) says more. The years in parts 5 and 6, and some in parts 2 to 4, are from memory where the register gave none, and may be a year out. Where a row is a home delivery, taxi or shop service, L means that a larger service does the same job today. A star marks a row that was later opened up; the notes say what was found.
+
+Rows coded: 706. Counts: B 73, P 114, L 386, A 14, U 25, T 4, N 7, G 77, K 1, K? 5.
+
+## Part 1. Inc42 and Nucleus42, the first 100 of 500 closed Indian start-ups (two posters, read as images; years are the launch year)
+
+- Amber Wellness | 2015 | massage and beauty at home | L
+- FranklyMe | 2014-2016 | short video answers from celebrities | P
+- Purple Squirrel | 2013-2016 | industrial visits for engineering students | N
+- Klozee | 2015 | renting clothes | L
+- Flashdoor | 2015 | laundry collected from home | L
+- AutoRaja | 2013 | calling an auto-rickshaw | L
+- Mealhopper | 2015 | cooked meals delivered | L
+- ZuperMeal | 2015-2016 | home-cooked meals from neighbours | P
+- MadPiggy | 2015 | finding deals nearby | L
+- AAGAAR | 2014 | groceries delivered | L
+- Gopeppers | 2012 | groceries delivered | L
+- EazyMeals | 2015 | meals delivered | L
+- Tooler | 2015 | laundry collected from home | L
+- GetNow | 2013 | local delivery | L
+- Zimply | 2014 | furniture shop with room previews | L
+- Delivree King | 2015 | parcels for shops | B
+- Foodyn | 2015 | food ordering | L
+- MovinCart | 2015-2016 | ask for anything by chat, brought to you | L
+- Chefensa | 2012 | chef-made meals | L
+- BiteClub | 2014-2016 | meals from home chefs | L
+- Intelligent Interfaces | 2015-2016 | data services for government, never launched | B
+- Murmur App | 2011-2016 | anonymous local posts and content | P
+- Spoonfed | 2015 | meals delivered | L
+- Tushky | 2011-2016 | booking weekend activities | L
+- iTiffin | 2013-2016 | calorie-counted meal subscription | L
+- Zeppery | 2013-2016 | order ahead, skip the queue at restaurants | L
+- Groctail | 2015 | groceries delivered | L
+- AUTOnCAB | 2014 | calling an auto-rickshaw | L
+- Znapin | 2013 | meeting people with a shared interest | P
+- Done By None | 2012-2015 | women's fashion shop | L
+- Langhar | 2013-2015 | home food from neighbours | P
+- TalentPad | 2014-2015 | employers bid for candidates | B
+- Eatlo | 2014-2015 | meals delivered | L
+- AdMagnet | 2008-2015 | advertising network | B
+- Dazo | 2014-2015 | daily menu of meals by app | L
+- Lumos | 2014-2015 | light switches that learn your habits | L
+- EasyKhaana | 2015 | food ordering | L
+- VeggyKart | 2015 | vegetables delivered | L
+- Oditty | 2015 | social network | P
+- Omnikart | 2014 | online shop | L
+- DoorMint | 2014-2016 | laundry and home services | L
+- Fashionara | 2012-2016 | fashion shop | L
+- Localbanya | 2012-2015 | groceries delivered | L
+- GoZoomo | 2014-2016 | used cars, inspected, between owners | P
+- Tradus | 2009-2015 | online marketplace | L
+- AppSurfer | 2012-2016 | try an app in the browser before installing | B
+- GrocShop | 2014-2016 | groceries delivered | L
+- ClassVerse | 2015-2016 | one pass for many gyms | L
+- Zippon | 2015-2016 | parcels for shops | B
+- Trevo | 2015 | shared rides to work | P
+- Zobtree | 2013-2015 | jobs through friends | P
+- BagsKart, JewelsKart and WatchKart | 2011-2015 | online shops for bags, jewels, watches | L
+- Hexkart | 2015 | groceries delivered | L
+- Medist | 2013 | medicines delivered | L
+- Curis App | 2015 | health app | L
+- Hungry Bells | 2014 | food delivery | L
+- Instafresh | 2014 | fresh food delivered | L
+- Mealaunty | 2015 | home-cooked meals | L
+- Mealme | 2015 | meals delivered | L
+- Pot Joy | 2015 | meals delivered | L
+- Cartmeal | 2015 | groceries delivered | L
+- Chefcy | 2015 | meals delivered | L
+- DudeGenie | 2015 | ask for anything by chat | A
+- Gshop7 | 2013 | groceries delivered | L
+- Home-Kitch | 2014 | home-cooked meals | L
+- Khaana On The Go | 2014 | meals on train journeys | L
+- KliqApp | 2015 | social network | P
+- LataHun | 2015 | local delivery | L
+- Supertiffin | 2014 | lunch boxes | L
+- Tiffinwale | 2014 | lunch boxes | L
+- Triooly | 2015 | food ordering | L
+- 10Tiffins | 2014 | lunch boxes | L
+- 99Deliveries | 2015 | local delivery | L
+- Aagayaa | 2014 | ask for anything, brought to you | L
+- Bhejjo | 2015 | send a parcel across town | L
+- CarryOver | 2015 | parcels | L
+- Dekhodaily | 2015 | groceries delivered | L
+- DelyBoy | 2015 | local delivery | L
+- FoodMangao | 2011 | food ordering | L
+- Foodylite | 2014 | light meals delivered | L
+- Pickmeals | 2013 | meals delivered | L
+- Ready2pick | 2015 | parcels | L
+- TummTumm | 2014 | food ordering | L
+- WishRider | 2015 | errands across town | L
+- BulBul | 2015 | beauty at home | L
+- HelloShoppy | 2015 | local delivery | L
+- JoMaange | 2012 | ask for anything, brought to you | L
+- QuickBasket | 2014 | groceries delivered | L
+- StockUpp | 2015 | groceries delivered | L
+- BigBakery | 2014 | cakes delivered | L
+- LocaLegs | 2015 | errands across town | L
+- Nearbuystuff | 2014 | groceries delivered | L
+- Oyewaiter | 2014 | food ordering | L
+- OrderSnack | 2012-2015 | regional snacks by post | L
+- Placious | 2015 | finding friends nearby | P
+- Rob A Shop | 2012 | deals | L
+- Noshky | 2015 | meals delivered | L
+- Mywolet | 2014 | mobile wallet | L
+- Tathastu | 2015 | ask for anything by chat | A
+- Grocit | 2011 | groceries delivered | L
+
+## Part 2. Inc42 yearly lists of closures, 2015 to 2026
+
+- Cardback | 2013-2017 | told you which of your cards saves most | K? *
+- Stayzilla | 2005-2017 | booking homestays | L
+- Eatonomist | 2015-2017 | healthy meals | L
+- Taskbob | 2014-2017 | cleaners and repairers at home | L
+- Fabfurnish | 2012-2017 | furniture shop | L
+- Finomena | 2015-2017 | small loans without a credit history | L
+- HotelsAroundYou | 2013-2017 | same-day hotel rooms | L
+- InksEdge | 2010-2017 | designer greeting cards and invitations | L
+- Overcart | 2012-2017 | returned and refurbished goods | L
+- Prophesee | 2014-2017 | brand analytics | B
+- Roder | 2014-2017 | one-way taxis between cities | L
+- Roomstonite | 2014-2017 | last-minute hotel rooms | L
+- Shopo | 2015-2017 | selling to one another, no commission | P
+- Splitkart | 2015-2017 | splitting bills between friends | P
+- Turant Delivery | 2015-2017 | parcels for shops | B
+- Yumist | 2014-2017 | plain home-style meals delivered | L
+- Kaaryah | 2014-2017 | western office wear in 18 sizes | L
+- Cube26 | 2012-2017 | gesture and camera software for phones | A
+- EatFresh | 2015-2017 | meals delivered | L
+- Karma Recycling | 2013-2017 | sell your old phone | L
+- Tolexo | 2014-2017 | industrial supplies | B
+- Trucksumo | 2015-2016 | hire a small lorry | L
+- Flipkart Nearby | 2015-2016 | groceries from local shops | L
+- Ola Cafe | 2015-2016 | food by taxi drivers | L
+- Ola Store | 2015-2016 | groceries | L
+- PepperTap | 2014-2016 | groceries in two hours | L
+- Helpchat | 2015-2016 | people answer any request by chat | A *
+- Askme | 2010-2016 | local directory and shopping | L
+- Just Buy Live | 2015-2018 | goods for small shops | B
+- Shotang | 2013-2018 | goods for small shops | B
+- PortDesk | 2015-2018 | shipping desk | B
+- Zebpay India | 2014-2018 | crypto exchange (came back later) | L
+- BabyBerry | 2014-2018 | child's vaccination and growth record | T
+- Mr Needs | 2015-2018 | daily milk and staples | L
+- Tazzo Technologies | 2015-2018 | scooters for hire | L
+- Ezytruk | 2014-2018 | lorries for shops | B
+- Wydr | 2015-2018 | wholesale market | B
+- Monkeybox | 2015-2018 | healthy school lunches delivered | L
+- eBay India | 2004-2018 | buying and selling | L
+- Ofo India | 2017-2018 | shared bicycles | L
+- Tapzo | 2016-2018 | 35 apps inside one app | U
+- Holachef | 2014-2018 | chef-made meals | L
+- Wooplr | 2013-2019 | fashion tips and shopping from friends | P
+- Buttercups | 2014-2019 | bras fitted by questionnaire | L
+- Doodhwala | 2015-2019 | milk at the door each morning | L
+- Koinex | 2017-2019 | crypto exchange | L
+- Cryptokart | 2018-2019 | crypto exchange | L
+- Coinome | 2017-2019 | crypto exchange | L
+- Russsh | 2012-2019 | someone runs your errands and queues for you | L
+- Doctalk | 2016-2019 | messages and prescriptions with your own doctor | P
+- Homigo | 2015-2019 | managed shared flats | L
+- Tinmen | 2014-2019 | office lunches | L
+- Loanmeet | 2015-2019 | loans to small shops | B
+- Zopnow | 2011-2019 | groceries | L
+- Wunder India | 2017-2019 | shared rides to work | P
+- Zomato Infinity Dining | 2019-2019 | eat all you like at set price | L
+- Anar | 2020-2023 | network for small traders | B
+- Belora Cosmetics | 2019-2023 | make-up brand | L
+- Bluepad | 2020-2023 | writing in Indian languages | P
+- ConnectedH | 2017-2023 | records for diagnostic laboratories | B
+- DUX Education | 2020-2023 | tutoring | L
+- Fantok | 2022-2023 | money games about celebrities | G
+- Fipola | 2016-2023 | meat and fish delivered | L
+- Friyey | 2021-2023 | parties and drinking companions | P
+- FrontRow | 2020-2023 | lessons in cricket and singing from stars | L
+- OSlash | 2020-2023 | short links for offices | B
+- Pillow | 2021-2023 | saving in crypto | U
+- Quizy | 2021-2023 | money quiz games | G
+- Tiki (India) | 2021-2023 | short videos | P
+- Vah Vah! | 2020-2023 | courses for beauticians | B
+- Bluelearn | 2021-2024 | student community | P
+- GoldPe | 2022-2024 | saving in gold by small sums | L
+- Greenikk | 2020-2024 | services for banana farmers | N
+- InsurStaq.ai | 2023-2024 | assistant for insurance firms | B
+- Investmint | 2021-2024 | trading signals | N
+- Kenko | 2019-2024 | health plan that pays everyday bills | N
+- Koo | 2020-2024 | short posts in Indian languages | P
+- Muvin | 2020-2024 | payment card for teenagers | L
+- My Tirth India | 2020-2024 | pilgrimage bookings | L
+- Nintee | 2022-2024 | coach that nudges you into habits | T
+- Stoa | 2020-2024 | business school online | N
+- Toplyne | 2021-2024 | sales software | B
+- Altigreen | 2013-2025 | electric three-wheelers | B
+- ANS Commerce | 2017-2025 | shop software | B
+- Astra | 2023-2025 | sales assistant | B
+- Beepkart | 2020-2025 | used motorbikes | L
+- BharatAgri | 2017-2025 | advice for farmers by app | N
+- Blip | 2024-2025 | clothes in thirty minutes | L
+- BluSmart | 2019-2025 | electric taxis that never cancel | L
+- CodeParrot | 2022-2025 | code from designs | B
+- CrickPe | 2023-2025 | fantasy cricket | G
+- Genwise | 2023-2025 | phone help, club and payments for the old | K? *
+- Hike Messenger | 2012-2021 | messages, stickers, works without internet | P
+- Hike Rush | 2021-2025 | small games for money | G
+- leap.club | 2020-2025 | network for professional women | P
+- Log9 | 2015-2025 | fast-charging batteries | B
+- Niro | 2021-2025 | loans inside other apps | B
+- O'Be Cocktail | 2020-2025 | cocktails to mix at home | L
+- Ohm Mobility | 2020-2025 | loans for electric vehicles | B
+- Otipy | 2020-2025 | vegetables from the farm by morning | L
+- Plus Gold | 2022-2025 | saving in gold | L
+- subtl.ai | 2020-2025 | search inside company papers | B
+- Wherehouse.io | 2021-2025 | warehouses | B
+- Zing | 2024-2025 | food in ten minutes | L
+- Zoplar | 2021-2025 | medical equipment | B
+- 0xPPL | 2022-2026 | social network for crypto | P
+- Alle | 2023-2026 | stylist by chat, dresses your own photo | K? *
+- CapMint | 2021-2026 | investment app | L
+- Covrzy | 2021-2026 | insurance for small firms | B
+- DevDham | 2021-2026 | temple rites and prayers by phone | L
+- Jivi AI | 2023-2026 | answers health questions | A
+- Juleo | 2022-2026 | dating with checked identities | P
+- Klydo | 2025-2026 | quick fashion delivery | L
+- Medial | 2022-2026 | network for founders | P
+- NeuroPixel.AI | 2020-2026 | model photos for shops | B
+- PicSee | 2023-2026 | friends' photos of you, sent to you | P
+- Punch | 2022-2026 | options trading | N
+- Pync | 2025-2026 | maids in ten minutes | L
+- Rocket | 2025-2026 | shop software | B
+- Satvacart | 2014-2026 | organic groceries | L
+- The Ayurveda Co | 2021-2026 | ayurvedic creams | L
+
+## Part 3. IdeaProof failure records for India, Indonesia and Singapore; Failory; Tech in Asia's 20 failures of 2015; Vulcan Post on Malaysia
+
+- Byju's | 2011-2025 | school lessons by video | L
+- Unacademy | 2015-2024 | exam lessons, shrunk not dead | L
+- Vedantu | 2014-2023 | live tutoring, shrunk not dead | L
+- WhiteHat Jr | 2018-2023 | coding lessons for children | U
+- OYO Rooms | 2013-2022 | cheap hotels, alive | L
+- BitConnect | 2016-2018 | crypto fraud | U
+- Udaan | 2016-2024 | goods for small shops | B
+- Snapdeal | 2010-2022 | shopping, shrunk not dead | L
+- Meesho | 2015-2023 | shopping, alive | L
+- Paytm Mall | 2017-2023 | shopping | L
+- BharatPe | 2018-2023 | payments for shops | B
+- Cure.fit | 2016-2023 | gyms, food and calm in one app | L
+- Grofers | 2013-2022 | groceries, now Blinkit | L
+- Rivigo | 2014-2024 | lorries | B
+- Zilingo | 2015-2023 | fashion supply | B
+- Good Glamm Group | 2017-2025 | beauty brands | L
+- Dunzo | 2014-2025 | someone fetches or delivers anything | L
+- Bounce | 2014-2023 | shared scooters | L
+- ShopClues | 2011-2020 | cheap unbranded goods | L
+- Housing.com | 2012-2016 | flats on a map, alive | L
+- ZestMoney | 2015-2023 | pay later | L
+- PayMate | 2006-2025 | payments for firms | B
+- GoMechanic | 2016-2023 | car servicing at a known price | L
+- Portea Medical | 2013-2023 | nurses at home | L
+- Vogo | 2016-2023 | shared scooters | L
+- ShopX India | 2015-2022 | goods for small shops | B
+- Trell | 2016-2024 | videos with shopping | P
+- Limeroad | 2012-2025 | fashion scrapbook and shop | L
+- Fanclash | 2020-2024 | fantasy games | G
+- CommonFloor | 2007-2016 | flats and residents' groups | L
+- 10Club | 2020-2025 | buys small brands | B
+- RupeeRedee | 2018-2025 | small loans | L
+- TinyOwl | 2014-2016 | food ordering | L
+- FreshMenu | 2014-2022 | new menu each day, delivered | L
+- Lido Learning | 2019-2022 | tutoring | L
+- Dukaan | 2020-2024 | open a shop from your phone | B
+- Mishra Motors | 2016-2020 | electric motorbikes | L
+- SchoolGennie | 2012-2016 | software for schools | B
+- Adleaf Technologies | 2014-2016 | advertising screens | B
+- Autto.in | 2014-2016 | auto-rickshaws | L
+- FreshConnect | 2015-2017 | vegetables | L
+- InoVVorX | 2014-2018 | smart home parts | L
+- Jobridge | 2015-2017 | jobs for workers | P
+- The Punjab Kitchen | 2014-2016 | meals delivered | L
+- Cogxio | 2011-2016 | dating | P
+- DateIITians | 2014-2016 | dating for graduates | P
+- Inclov | 2014-2019 | matchmaking for disabled people | P
+- Melotic | 2014-2015 | digital coin exchange | L
+- eXiche | 2014-2015 | car washed where it stands | L
+- Kleora | 2012-2015 | women sell to one another | P
+- Beauty Treats | 2012-2015 | monthly box of cosmetics | L
+- Abraresto | 2012-2015 | restaurant booking and reviews | L
+- Alikolo | 2014-2015 | online shop | L
+- Valadoo | 2010-2015 | tours in Indonesia | L
+- Paraplou | 2011-2015 | fashion shop | L
+- Kirim | 2008-2015 | parcels | L
+- Everything.me | 2011-2015 | home screen that changed by need | K? *
+- KotaGames | 2008-2015 | browser games | G
+- Lamido | 2013-2015 | marketplace | L
+- SuperDeals (Singtel) | 2011-2015 | daily deals | L
+- Molome | 2010-2015 | stickers on photos, shared | P
+- Beyeu | 2010-2015 | baby goods | L
+- Pluang | 2019-2023 | investing, alive | L
+- Ula | 2020-2023 | goods for small shops | B
+- Sirclo | 2013-2023 | shop software | B
+- TaniHub | 2016-2023 | vegetables from farms | L
+- iGrow | 2014-2024 | lend to a farm | U
+- Pegipegi | 2012-2023 | travel booking | L
+- Elevenia | 2014-2022 | marketplace | L
+- Investree | 2015-2024 | loans to firms | B
+- Zenius | 2004-2024 | school lessons by video | L
+- Fabelio | 2015-2022 | furniture | L
+- UangTeman | 2014-2022 | small loans | L
+- Qraved | 2013-2021 | restaurant guide | L
+- Stoqo | 2017-2020 | food for restaurants | B
+- Halofina | 2018-2023 | money plans | T
+- Rumah.com | 2011-2023 | houses for sale and rent | L
+- Airy Rooms | 2015-2020 | cheap hotels | L
+- Creator Growth Lab | 2021-2022 | help for creators | B
+- Profitabilly | 2019-2021 | project software | B
+- Hooq | 2015-2020 | films and series | L
+- Honestbee | 2015-2019 | groceries and errands | L
+- MFine | 2017-2023 | doctor by app | L
+- AscendEX | 2018-2026 | crypto exchange | L
+- Hodlnaut | 2019-2022 | crypto interest | U
+- iPrice | 2014-2023 | compared prices across shops | L
+- Zen Rooms | 2015-2022 | cheap hotels | L
+- Vouch | 2016-2023 | hotel software | B
+- Tatsumeeko | 2021-2025 | game | G
+- Three Arrows Capital | 2012-2022 | hedge fund | B
+- Smooshie Juice | 2015-2022 | juice bars | L
+- Root Remedies | 2017-2022 | natural remedies shop | L
+- Jujumello | 2017-2022 | children's clothes | L
+- Kaodim | 2014-2022 | quotes from plumbers and cleaners | L
+- Fit Rebel | 2019-2022 | exercise at home | L
+- FashionValet | 2010-2022 | fashion shop | L
+
+## Part 4. Indonesian lists (CNBC Indonesia, Katadata, Republika, detikFinance, detikInet)
+
+- JD.ID | 2015-2023 | online shop | L
+- Sorabel | 2014-2020 | fast fashion shop | L
+- CoHive | 2015-2023 | shared offices | B
+- RateS | 2016-2023 | selling to friends | B
+- GoToko | 2020-2023 | goods for small shops | B
+- DishServe | 2020-2023 | kitchens for hire | B
+- Lummo | 2019-2023 | shop software | B
+- Fastkey | 2014-2024 | new flats for agents | B
+- Blanja.com | 2014-2020 | marketplace | L
+- Qlapa | 2015-2019 | handmade goods from craftsmen | P
+- MatahariMall.com | 2015-2018 | online shop | L
+- Rakuten Belanja Online | 2011-2016 | marketplace | L
+- Uber in South-East Asia | 2013-2018 | taxis | L
+- Call Jack | 2010-2015 | motorbike taxi with a meter | L
+- OjekKoe | 2015-2017 | motorbike taxi | L
+- TopJek | 2015-2017 | motorbike taxi with chat | L
+- LadyJek | 2015-2017 | motorbike taxi, women drivers | L
+- Ojesy | 2015-2017 | motorbike taxi, women and children | L
+- Blujek | 2015-2016 | motorbike taxi | L
+- OMJEK | 2018-2021 | motorbike taxi in one town | L
+- Ojek Argo | 2015-2017 | motorbike taxi without an account | L
+- Bangjek | 2017-2020 | motorbike taxi | L
+- Geocities | 1994-2019 | home pages for anyone | L
+- Path | 2010-2018 | sharing with close friends only | P
+- Yahoo Messenger | 1998-2018 | chat | P
+- Google+ | 2011-2019 | social network | P
+- Google Allo | 2016-2019 | chat with an assistant inside | P
+- ChatAja | 2020-2021 | Indonesian chat | P
+- MPWR by Indosat | 2021-2023 | phone plan run by an app | L
+- Live.On by XL | 2020-2024 | phone plan run by an app | L
+- XL Tunai | 2012-2018 | phone wallet | L
+- Mola | 2019-2024 | sport and films | G
+- CIAYO Comics | 2016-2020 | local web comics | G
+
+## Part 5. Side apps of the large companies, and telecom services people paid for (the TRAI paper of 2008, news lists, and the researcher's own knowledge of the region)
+
+- Google Neighbourly | 2018-2020 | ask neighbours a question | P
+- Google Datally | 2017-2019 | showed and blocked mobile data use | L
+- Google Triangle | 2017-2018 | data saver for the Philippines | L
+- YouTube Smart Offline | 2016-2020 | download videos at night cheaply | L
+- Google SMS Channels | 2008-2014 | news and jokes by text message, India | G
+- Google SMS Search | 2004-2013 | answers by text message | L
+- Google Free Zone | 2012-2015 | search and mail without data charge | L
+- Google Station | 2015-2020 | free wifi in railway stations | L
+- Google Kormo Jobs | 2018-2023 | entry-level jobs | P
+- Google Areo | 2017-2020 | meals and home repairs in one app | L
+- Google Map Maker | 2008-2017 | draw your own streets | P
+- Google Tez | 2017-2018 | payments by sound, now Google Pay | L
+- Facebook Free Basics India | 2015-2016 | some websites free | L
+- Microsoft SMS Organizer | 2017-2026 | sorted texts on the phone, silenced adverts | K *
+- Microsoft Kaizala | 2017-2023 | chat for work groups | B
+- Microsoft Sprightly | 2016-2018 | leaflets for small shops | B
+- Yahoo Koprol | 2009-2012 | who is here, Indonesia | P
+- Nokia Life Tools | 2009-2013 | crop prices, English and health by text | K? *
+- Hike Direct | 2015-2021 | messages between phones without internet | P
+- Hike Total | 2018-2019 | cheap phone with free services | L
+- Wynk Music | 2014-2024 | music | L
+- Airtel One Touch Internet | 2014-2016 | first steps on the internet | U
+- JioCinema | 2016-2025 | films and sport, merged | L
+- JioChat | 2015-2024 | chat | P
+- Jio Health Hub | 2017-2023 | reports and doctor by app | L
+- JioSecurity | 2016-2021 | antivirus | U
+- JioMags | 2016-2020 | magazines | G
+- Flipkart Flyte | 2012-2013 | buy songs one by one | L
+- Flipkart Ping | 2015-2016 | chat while shopping | U
+- Flipkart 2GUD | 2018-2021 | refurbished goods | L
+- Flipkart Image Search | 2015-2017 | find goods from a photo | L
+- Myntra app-only shop | 2015-2016 | closed its website, then reopened | U
+- Jabong | 2012-2020 | fashion shop | L
+- Paytm Inbox | 2017-2020 | chat inside a wallet | U
+- Paytm Postpaid | 2018-2024 | pay later | L
+- Freecharge Chat and Pay | 2015-2017 | chat to pay | U
+- Ola Play | 2016-2021 | screen in the taxi | U
+- Ola Share | 2015-2020 | shared taxi | L
+- Ola Dash | 2021-2022 | groceries | L
+- Uber Eats India | 2017-2020 | food delivery | L
+- Swiggy Genie | 2020-2025 | someone fetches or delivers anything | L
+- Swiggy Supr Daily | 2015-2022 | milk and staples before breakfast | L
+- Swiggy Pyng | 2025-2025 | booking experts | L
+- Swiggy Snacc | 2025-2026 | snacks in ten minutes | L
+- Zomato Everyday | 2023-2025 | plain home-style meals | L
+- Zomato Legends | 2022-2024 | famous dishes from other cities | L
+- Zomato Quick | 2025-2025 | food in ten minutes | L
+- Shopee India | 2021-2022 | shopping | L
+- Uber Moto Philippines | 2016-2018 | motorbike taxi | L
+- GoLife GoMassage | 2015-2020 | masseur at home | L *
+- GoLife GoClean | 2015-2020 | cleaner at home | L *
+- GoLife GoAuto | 2016-2020 | car wash and service at home | L
+- GoLife GoGlam | 2015-2020 | beautician at home | L
+- GoLife GoFix | 2017-2020 | repairs at home | L
+- GoLife GoDaily and GoLaundry | 2019-2020 | water, staples, laundry | L
+- GoFood Festival | 2018-2020 | food courts | L
+- GoBox | 2015-2024 | hire a lorry | L
+- GoPlay | 2019-2023 | series and live shows | G
+- GoGames | 2019-2023 | buying game credit | G
+- GoInvestasi | 2019-2024 | gold and investing | L
+- Gojek Vietnam | 2018-2024 | taxis and food | L
+- Gojek Thailand (GET) | 2019-2021 | taxis and food | L
+- GrabHitch | 2015-2023 | shared rides | P
+- GrabShare | 2016-2020 | shared taxi | L
+- GrabCycle | 2018-2019 | shared bicycles | L
+- GrabWheels | 2019-2020 | electric scooters | L
+- GrabKitchen | 2018-2022 | shared kitchens | B
+- GrabInvest | 2020-2024 | small savings from rides | L
+- GrabMart dark shops | 2020-2022 | groceries | L
+- Traveloka Eats | 2018-2022 | restaurant vouchers and delivery | L
+- Traveloka Mart | 2022-2022 | groceries | L
+- Bukalapak marketplace | 2010-2025 | buying and selling | L
+- BBM consumer | 2005-2019 | chat | P
+- Koprol-era Kaskus chat | 2008-2015 | chat | P
+- YesBoss | 2015-2016 | people answer any request by text, Indonesia | A
+- Haptik consumer app | 2014-2019 | people, then software, do small tasks | A *
+- Niki.ai | 2015-2021 | pay bills by talking in Hindi | A
+- Akosha | 2010-2014 | took your complaint to the company | A *
+- Google Assistant phone line India | 2019-2022 | ask by plain phone call | A
+- Culture Alley Hello English | 2014-2022 | English for Indian languages | L
+- Utter | 2014-2017 | English lessons by chat with teachers | A
+- BBC Janala | 2009-2017 | English lessons by phone call, Bangladesh | L
+- Walnut | 2014-2022 | money diary made from bank texts | T
+- True Balance recharge | 2014-2019 | read your phone balance and packs | L
+- mCent | 2013-2020 | phone credit for trying apps | U
+- Ladooo | 2014-2017 | phone credit for trying apps | U
+- SMSGyan 55444 (Innoz) | 2008-2015 | search and Wikipedia by text message | L
+- ZipDial | 2010-2016 | missed call to hear from a brand | B
+- Bubbly | 2010-2014 | voice posts from stars and friends | P
+- SMS GupShup groups | 2007-2013 | text one message to a group | P
+- Holaa! caller ID | 2014-2017 | who is calling | L
+- Truemessenger | 2015-2017 | junk filter for texts, folded into Truecaller | L
+- Dhingana | 2007-2014 | Indian songs | G
+- Babajob | 2007-2017 | jobs for maids and drivers by phone | P
+- Traffline | 2011-2018 | traffic jams on Indian roads | L
+- Shuttl | 2015-2021 | bus seat to the office | P
+- Vodafone M-Pesa India | 2013-2019 | money by phone | L
+- Chikka | 2000-2018 | free texts between computer and phone | P
+- Spinnr | 2013-2018 | music, Philippines | L
+- Sulit.com.ph | 2006-2014 | small adverts | P
+- Multiply | 2004-2013 | photo albums, blogs and shops | P
+- Friendster | 2002-2015 | social network, later games | P
+- iflix original service | 2015-2020 | films, sold on | L
+- dimsum | 2016-2021 | Asian series | G
+- LINE TV Thailand | 2014-2021 | series | G
+- Robinhood Thailand | 2020-2024 | food delivery without commission, resold | L
+- Foodpanda Thailand | 2012-2025 | food delivery | L
+- Baemin Vietnam | 2019-2023 | food delivery | L
+- Loship | 2017-2023 | deliveries, Vietnam | L
+- Adayroi | 2015-2019 | online shop, Vietnam | L
+- Lotte.vn | 2016-2020 | online shop, Vietnam | L
+- Zing Me | 2009-2019 | social network, Vietnam | P
+- Zing Deal | 2010-2013 | daily deals, Vietnam | L
+- Tamtay.vn | 2007-2017 | social network, Vietnam | P
+- Yahoo 360 Vietnam | 2005-2009 | blogs | P
+- Gothere.sg | 2008-2023 | best way across Singapore | L
+- Beeline SG | 2015-2022 | ask for a bus route | P
+- Subscriber alert: missed call text | 2004- | text for calls missed while switched off | L
+- Call manager announcement | 2005-2016 | told callers why you cannot answer | L *
+- Paid voicemail in India | 1999-2015 | leave a message | L
+- Voice SMS | 2006-2016 | record a message, send for one rupee | L
+- Copy Tune and caller tunes | 2004- | song instead of ringing | G
+- Horoscope by text | 2004-2015 | daily horoscope | G
+- Live talk to astrologer | 2005-2016 | astrologer by premium call | L
+- Cricket score alerts by text | 2003-2015 | scores | L
+- Joke of the day by text | 2003-2015 | jokes | G
+- Train and flight status by text | 2005-2016 | status on demand | L
+- Stock price by text | 2004-2014 | prices | L
+- Movie times by text | 2005-2013 | cinema times | L
+- Mobile chat and dating by text | 2003-2014 | chat with strangers | P
+- Reliance R-World | 2003-2013 | menu of small services on cheap phones | L
+- Push to talk by Tata Indicom | 2005-2012 | walkie-talkie calls | L
+- Indian telegram service | 1850-2013 | telegrams | L
+- Telkom Flexi | 2003-2014 | cheap home-zone phone | L
+- Dompetku by Indosat | 2008-2017 | phone wallet | L
+- T-Cash by Telkomsel | 2007-2019 | phone wallet, now LinkAja | L
+- Awaaz.com | 2018-2023 | podcasts in Hindi | G
+- Vokal | 2017-2024 | spoken answers in Indian languages | P
+- WeFit | 2016-2020 | one pass for many gyms, Vietnam | L
+- Leflair | 2015-2020 | brand goods in flash sales, Vietnam | L
+- Propzy | 2015-2022 | homes bought and sold, Vietnam | L
+- GNN Express | 2006-2018 | parcels, Vietnam | B
+- Fi Money | 2019-2026 | bank app with saving rules | L
+
+## Part 6. The three Indian government orders of 2020 that switched off apps while people were using them (PIB lists). Dead in India only
+
+- TikTok | to 2020 (India) | people, chat or short video | P
+- Shareit | to 2020 (India) | sending files between phones nearby | L
+- Kwai | to 2020 (India) | people, chat or short video | P
+- UC Browser | to 2020 (India) | web browser or file manager | L
+- Baidu map | to 2020 (India) | search, launcher or small phone tool | L
+- Shein | to 2020 (India) | shopping or paying | L
+- Clash of Kings | to 2020 (India) | game | G
+- DU battery saver | to 2020 (India) | phone cleaner or security, mostly show | U
+- Helo | to 2020 (India) | people, chat or short video | P
+- Likee | to 2020 (India) | people, chat or short video | P
+- YouCam makeup | to 2020 (India) | camera, photo editing or gallery | L
+- Mi Community | to 2020 (India) | people, chat or short video | P
+- CM Browers | to 2020 (India) | game | G
+- Virus Cleaner | to 2020 (India) | phone cleaner or security, mostly show | U
+- APUS Browser | to 2020 (India) | web browser or file manager | L
+- ROMWE | to 2020 (India) | shopping or paying | L
+- Club Factory | to 2020 (India) | shopping or paying | L
+- Newsdog | to 2020 (India) | news or reading | G
+- Beutry Plus | to 2020 (India) | camera, photo editing or gallery | L
+- WeChat | to 2020 (India) | people, chat or short video | P
+- UC News | to 2020 (India) | news or reading | G
+- QQ Mail | to 2020 (India) | work, mail or office tool | B
+- Weibo | to 2020 (India) | people, chat or short video | P
+- Xender | to 2020 (India) | sending files between phones nearby | L
+- QQ Music | to 2020 (India) | playing or editing music and video | L
+- QQ Newsfeed | to 2020 (India) | news or reading | G
+- Bigo Live | to 2020 (India) | people, chat or short video | P
+- SelfieCity | to 2020 (India) | camera, photo editing or gallery | L
+- Mail Master | to 2020 (India) | work, mail or office tool | B
+- Parallel Space | to 2020 (India) | hiding, locking or doubling apps | L
+- Mi Video Call | to 2020 (India) | people, chat or short video | P
+- WeSync | to 2020 (India) | people, chat or short video | P
+- ES File Explorer | to 2020 (India) | web browser or file manager | L
+- Viva Video | to 2020 (India) | playing or editing music and video | L
+- Meitu | to 2020 (India) | camera, photo editing or gallery | L
+- Vigo Video | to 2020 (India) | people, chat or short video | P
+- New Video Status | to 2020 (India) | playing or editing music and video | L
+- DU Recorder | to 2020 (India) | playing or editing music and video | L
+- Vault- Hide | to 2020 (India) | hiding, locking or doubling apps | L
+- Cache Cleaner DU App studio | to 2020 (India) | phone cleaner or security, mostly show | U
+- DU Cleaner | to 2020 (India) | phone cleaner or security, mostly show | U
+- DU Browser | to 2020 (India) | web browser or file manager | L
+- Hago Play With New Friends | to 2020 (India) | game | G
+- Cam Scanner | to 2020 (India) | scanning papers or cards with the camera | L
+- Clean Master | to 2020 (India) | phone cleaner or security, mostly show | U
+- Wonder Camera | to 2020 (India) | camera, photo editing or gallery | L
+- Photo Wonder | to 2020 (India) | camera, photo editing or gallery | L
+- QQ Player | to 2020 (India) | playing or editing music and video | L
+- We Meet | to 2020 (India) | work, mail or office tool | B
+- Sweet Selfie | to 2020 (India) | camera, photo editing or gallery | L
+- Baidu Translate | to 2020 (India) | translation or a dictionary | A
+- Vmate | to 2020 (India) | people, chat or short video | P
+- QQ International | to 2020 (India) | people, chat or short video | P
+- QQ Security Center | to 2020 (India) | phone cleaner or security, mostly show | U
+- QQ Launcher | to 2020 (India) | search, launcher or small phone tool | L
+- U Video | to 2020 (India) | playing or editing music and video | L
+- V fly Status Video | to 2020 (India) | playing or editing music and video | L
+- Mobile Legends | to 2020 (India) | game | G
+- DU Privacy | to 2020 (India) | hiding, locking or doubling apps | L
+- APUS Launcher Pro- Theme, Live Wallpapers, Smart | to 2020 (India) | people, chat or short video | P
+- APUS Launcher -Theme, Call Show, Wallpaper, HideApps | to 2020 (India) | hiding, locking or doubling apps | L
+- APUS Security -Antivirus, Phone security, Cleaner | to 2020 (India) | phone cleaner or security, mostly show | U
+- APUS Turbo Cleaner 2020- Junk Cleaner, Anti-Virus | to 2020 (India) | phone cleaner or security, mostly show | U
+- APUS Flashlight-Free & Bright | to 2020 (India) | search, launcher or small phone tool | L
+- Cut Cut | to 2020 (India) | camera, photo editing or gallery | L
+- Baidu | to 2020 (India) | search, launcher or small phone tool | L
+- Baidu Express Edition | to 2020 (India) | search, launcher or small phone tool | L
+- FaceU | to 2020 (India) | camera, photo editing or gallery | L
+- ShareSave by Xiaomi: Latest gadgets, amazing deals | to 2020 (India) | sending files between phones nearby | L
+- CamCard | to 2020 (India) | scanning papers or cards with the camera | L
+- CamCard Business | to 2020 (India) | scanning papers or cards with the camera | L
+- CamCard for Salesforce | to 2020 (India) | scanning papers or cards with the camera | L
+- CamOCR | to 2020 (India) | scanning papers or cards with the camera | L
+- InNote | to 2020 (India) | work, mail or office tool | B
+- VooV Meeting | to 2020 (India) | playing or editing music and video | L
+- Super Clean | to 2020 (India) | phone cleaner or security, mostly show | U
+- WeChat reading | to 2020 (India) | people, chat or short video | P
+- Government WeChat | to 2020 (India) | people, chat or short video | P
+- Small Q brush | to 2020 (India) | search, launcher or small phone tool | L
+- Tencent Weiyun | to 2020 (India) | work, mail or office tool | B
+- Pitu | to 2020 (India) | camera, photo editing or gallery | L
+- WeChat Work | to 2020 (India) | people, chat or short video | P
+- Cyber Hunter | to 2020 (India) | game | G
+- Cyber Hunter Lite | to 2020 (India) | game | G
+- Knives Out-No rules, just fight! | to 2020 (India) | game | G
+- Super Mecha Champions | to 2020 (India) | game | G
+- LifeAfter | to 2020 (India) | game | G
+- Dawn of Isles | to 2020 (India) | game | G
+- Ludo World-Ludo Superstar | to 2020 (India) | game | G
+- Chess Rush | to 2020 (India) | game | G
+- PUBG MOBILE Nordic Map: Livik | to 2020 (India) | game | G
+- PUBG MOBILE LITE | to 2020 (India) | game | G
+- Rise of Kingdoms: Lost Crusade | to 2020 (India) | game | G
+- Art of Conquest: Dark Horizon | to 2020 (India) | game | G
+- Dank Tanks | to 2020 (India) | game | G
+- Warpath | to 2020 (India) | game | G
+- Game of Sultans | to 2020 (India) | game | G
+- Gallery Vault | to 2020 (India) | hiding, locking or doubling apps | L
+- Smart AppLock (App Protect) | to 2020 (India) | hiding, locking or doubling apps | L
+- Message Lock (SMS Lock)-Gallery Vault Developer Team | to 2020 (India) | hiding, locking or doubling apps | L
+- Hide App-Hide Application Icon | to 2020 (India) | hiding, locking or doubling apps | L
+- AppLock | to 2020 (India) | hiding, locking or doubling apps | L
+- AppLock Lite | to 2020 (India) | hiding, locking or doubling apps | L
+- Dual Space | to 2020 (India) | hiding, locking or doubling apps | L
+- ZAKZAK Pro | to 2020 (India) | people, chat or short video | P
+- ZAKZAK LIVE: live-streaming & video chat app | to 2020 (India) | people, chat or short video | P
+- Music | to 2020 (India) | playing or editing music and video | L
+- Music Player | to 2020 (India) | playing or editing music and video | L
+- HD Camera Selfie Beauty Camera | to 2020 (India) | camera, photo editing or gallery | L
+- Cleaner | to 2020 (India) | phone cleaner or security, mostly show | U
+- Web Browser & Fast Explorer | to 2020 (India) | web browser or file manager | L
+- Video Player All Format for Android | to 2020 (India) | playing or editing music and video | L
+- Photo Gallery HD & Editor | to 2020 (India) | camera, photo editing or gallery | L
+- Photo Gallery & Album | to 2020 (India) | camera, photo editing or gallery | L
+- HD Camera | to 2020 (India) | camera, photo editing or gallery | L
+- HD Camera Pro & Selfie Camera | to 2020 (India) | camera, photo editing or gallery | L
+- Gallery HD | to 2020 (India) | game | G
+- Web Browser | to 2020 (India) | web browser or file manager | L
+- Video Player | to 2020 (India) | playing or editing music and video | L
+- Lamour Love All Over The World | to 2020 (India) | people, chat or short video | P
+- Amour- video chat & call all over the world. | to 2020 (India) | people, chat or short video | P
+- MV Master | to 2020 (India) | playing or editing music and video | L
+- APUS Message Center-Intelligent management | to 2020 (India) | search, launcher or small phone tool | L
+- LivU Meet new people & Video chat with strangers | to 2020 (India) | people, chat or short video | P
+- Carrom Friends : Carrom Board & Pool Game- | to 2020 (India) | game | G
+- Ludo All Star- Play Online Ludo Game & Board Games | to 2020 (India) | game | G
+- Bike Racing : Moto Traffic Rider Bike Racing Games | to 2020 (India) | game | G
+- Rangers Of Oblivion : Online Action MMO RPG Game | to 2020 (India) | game | G
+- Z Camera | to 2020 (India) | camera, photo editing or gallery | L
+- GO SMS Pro | to 2020 (India) | search, launcher or small phone tool | L
+- U-Dictionary: Oxford Dictionary Free Now Translate | to 2020 (India) | translation or a dictionary | A
+- Ulike | to 2020 (India) | camera, photo editing or gallery | L
+- Tantan | to 2020 (India) | people, chat or short video | P
+- MICO Chat: New Friends Banaen aur Live Chat karen | to 2020 (India) | people, chat or short video | P
+- Kitty Live | to 2020 (India) | people, chat or short video | P
+- Malay Social Dating App to Date & Meet Singles | to 2020 (India) | people, chat or short video | P
+- Alipay | to 2020 (India) | shopping or paying | L
+- AlipayHK | to 2020 (India) | shopping or paying | L
+- Mobile Taobao | to 2020 (India) | shopping or paying | L
+- Youku | to 2020 (India) | playing or editing music and video | L
+- Road of Kings- Endless Glory | to 2020 (India) | game | G
+- Sina News | to 2020 (India) | news or reading | G
+- Netease News | to 2020 (India) | news or reading | G
+- Penguin FM | to 2020 (India) | playing or editing music and video | L
+- Murderous Pursuits | to 2020 (India) | game | G
+- Tencent Watchlist (Tencent Technology | to 2020 (India) | game | G
+- Learn Chinese AI-Super Chinese | to 2020 (India) | translation or a dictionary | A
+- HUYA LIVE | to 2020 (India) | people, chat or short video | P
+- Little Q Album | to 2020 (India) | camera, photo editing or gallery | L
+- Fighting Landlords | to 2020 (India) | game | G
+- Hi Meitu | to 2020 (India) | camera, photo editing or gallery | L
+- Mobile Legends: Pocket | to 2020 (India) | game | G
+- VPN for TikTok | to 2020 (India) | people, chat or short video | P
+- Penguin E-sports Live assistant | to 2020 (India) | people, chat or short video | P
+- Buy Cars-offer everything you need, special offers and low p | to 2020 (India) | shopping or paying | L
+- iPick | to 2020 (India) | shopping or paying | L
+- Beauty Camera Plus | to 2020 (India) | camera, photo editing or gallery | L
+- Parallel Space Lite | to 2020 (India) | hiding, locking or doubling apps | L
+- "Chief Almighty: First Thunder BC | to 2020 (India) | game | G
+- MARVEL Super War NetEase Games | to 2020 (India) | game | G
+- AFK Arena | to 2020 (India) | game | G
+- Creative Destruction NetEase Games | to 2020 (India) | game | G
+- Crusaders of Light NetEase Games | to 2020 (India) | game | G
+- Mafia City Yotta Games | to 2020 (India) | game | G
+- Onmyoji NetEase Games | to 2020 (India) | game | G
+- Ride Out Heroes NetEase Games | to 2020 (India) | game | G
+- Yimeng Jianghu-Chu Liuxiang has been fully upgraded | to 2020 (India) | game | G
+- Legend: Rising Empire NetEase Games | to 2020 (India) | game | G
+- Arena of Valor: 5v5 Arena Games | to 2020 (India) | game | G
+- Soul Hunters | to 2020 (India) | people, chat or short video | P
+- Rules of Survival | to 2020 (India) | game | G
+- (Release ID: 1650669) | to 2020 (India) | game | G
+- Visitor Counter : 78199 | to 2020 (India) | game | G
+- Read this release in: | to 2020 (India) | game | G
+- Urdu | to 2020 (India) | game | G
+- AliExpress | to 2020 (India) | shopping or paying | L
+- Alipay Cashier | to 2020 (India) | work, mail or office tool | B
+- Lalamove India | to 2020 (India) | people, chat or short video | P
+- Drive with Lalamove India | to 2020 (India) | work, mail or office tool | B
+- Snack Video | to 2020 (India) | people, chat or short video | P
+- Soul- Follow the soul to find you | to 2020 (India) | people, chat or short video | P
+- Chinese Social | to 2020 (India) | people, chat or short video | P
+- Date in Asia | to 2020 (India) | people, chat or short video | P
+- WeDate-Dating App | to 2020 (India) | people, chat or short video | P
+- Free dating app-Singol, start your date! | to 2020 (India) | people, chat or short video | P
+- Adore App | to 2020 (India) | people, chat or short video | P
+- TrulyChinese | to 2020 (India) | people, chat or short video | P
+- TrulyAsian | to 2020 (India) | people, chat or short video | P
+- ChinaLove: dating app for Chinese singles | to 2020 (India) | people, chat or short video | P
+- DateMyAge: Chat, Meet, Date Mature Singles Online | to 2020 (India) | people, chat or short video | P
+- AsianDate: find Asian singles | to 2020 (India) | people, chat or short video | P
+- FlirtWish: chat with singles | to 2020 (India) | people, chat or short video | P
+- Guys Only Dating: Gay Chat | to 2020 (India) | people, chat or short video | P
+- Tubit: Live Streams | to 2020 (India) | people, chat or short video | P
+- WeWorkChina | to 2020 (India) | people, chat or short video | P
+- First Love Live- super hot live beauties live online | to 2020 (India) | people, chat or short video | P
+- Rela | to 2020 (India) | people, chat or short video | P
+- Cashier Wallet | to 2020 (India) | work, mail or office tool | B
+- MangoTV | to 2020 (India) | playing or editing music and video | L
+- MGTV-HunanTV official TV APP | to 2020 (India) | playing or editing music and video | L
+- WeTV | to 2020 (India) | playing or editing music and video | L
+- WeTV Lite | to 2020 (India) | playing or editing music and video | L
+- Lucky Live-Live Video Streaming App | to 2020 (India) | people, chat or short video | P
+- Taobao Live | to 2020 (India) | people, chat or short video | P
+- DingTalk | to 2020 (India) | work, mail or office tool | B
+- Identity V | to 2020 (India) | game | G
+- Isoland 2: Ashes of Time | to 2020 (India) | game | G
+- BoxStar (Early Access) | to 2020 (India) | game | G
+- Heroes Evolved | to 2020 (India) | game | G
+- Happy Fish | to 2020 (India) | game | G
+- Jellipop Match-Decorate your dream island！ | to 2020 (India) | game | G
+- Munchkin Match: magic home building | to 2020 (India) | work, mail or office tool | B
+- Conquista Online II | to 2020 (India) | game | G

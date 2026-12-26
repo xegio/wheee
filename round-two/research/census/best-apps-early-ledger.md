@@ -1,0 +1,928 @@
+# Best apps and sites of 2007 to 2014: ledger
+
+One line per row: name | years | what it did | code. Codes are the project's (B, P, L, A, U, T, N, G, K; K? = unsure, looked at closer).
+Source tag in brackets: T07 to T11 = TIME best websites of that year; TA11 = TIME 50 best iPhone apps 2011; A10 to A14 = Apple's yearly "best of"; C07 to C13 = Crunchies winners and nominees for that year; M09 = Macworld App Gems 2009; E11 = Best App Ever 2010 awards (given January 2011); P10 = PCWorld 112 best free downloads 2010; P12 = PCWorld super apps 2012; G13 = Google Play best of 2013; TC12, TC13 = TechCrunch best apps; AT13 = AddictiveTips 100 best of 2013; ADC = Google's Android Developer Challenge top 50, 2008.
+Triage is from the register's own text and the researcher's general knowledge, with no search per row. Closing years marked "?" are unchecked memory. "now" = still working as far as the researcher knows.
+Games and pure publications are grouped at the end, one name per line, to keep them short.
+
+Rows: 911. Final counts after digging: L 419, G 207, P 118, N 48, T 41, B 31, A 24, U 20, K 2, near miss 1.
+Rows first marked K or K?: 9 (TripKick, Home Inventory, Yapta, StumbleUpon, PaperKarma, Delicious Library, Backupify, Lazarus, PrivacyFix).
+
+## Tools and sites
+
+- GasBuddy | 2000-now | finds the cheapest petrol nearby [T08,P12] | L
+- Howcast | 2008-? | how-to videos [T08,T11] | L
+- iliketotallyloveit.com | 2007-? | users share and vote on things to buy [T08] | P
+- Omiru | 2005-? | everyday fashion advice blog [T08] | G
+- PsychCentral | 1995-now | mental health information [T08] | G
+- TripKick | 2008-2010 | says which hotel room to ask for, by number [T08] | K
+- Wikitravel | 2003-now | travel guide anyone edits [T08] | L
+- Yahoo! Answers | 2005-2021 | strangers answer your question [T08] | P
+- Zeer | 2007-2010? | food label facts and ratings for groceries [T08] | L
+- Rate My Professors | 1999-now | students rate teachers [T08] | P
+- The Nest | 2004-? | advice site for newlyweds [T08] | G
+- Geni | 2007-now | shared family tree [T08] | L
+- MapJack | 2007-? | street-level photo maps [T08] | L
+- Mint | 2007-2024 | shows all your money in one place [T08,T09,T10,TA11,A12] | L
+- NexTag | 1999-? | compares shop prices [T08] | L
+- Nymbler | 2007-? | suggests baby names like ones you like [T08] | A
+- Picnik | 2005-2013 | edits photos in the browser [T08] | L
+- Pixelgirl Presents | 1999-? | free wallpapers and icons [T08] | G
+- SearchMe | 2008-2009 | search results as page pictures to flip [T08] | U
+- TinyURL | 2002-now | shortens web addresses [T08] | L
+- Mobaganda | 2008-? | send party invitations with web pictures [T08] | L
+- Urban Dictionary | 1999-now | slang dictionary [T08] | L
+- Hulu | 2007-now | TV programmes online [T08,T09,C07] | L
+- Imeem | 2004-2009 | free music and playlists with friends [T08,C08] | L
+- ffffound | 2007-2017 | image bookmarking by invited users [T08] | P
+- Lookybook | 2007-2010? | read whole picture books free on screen [T08] | L
+- Someecards | 2007-now | sarcastic e-cards [T08] | L
+- WebSudoku | 2005-now | sudoku [T08] | G
+- CarbonRally | 2007-? | carbon-saving challenges with others [T08] | P
+- COLOURlovers | 2005-now | colour palettes shared by designers [T08] | N
+- Digital Vaults | 2008-? | browse the US National Archives [T08] | G
+- FreeRice | 2007-now | quiz that donates rice [T08,T11] | L
+- HypeBeast | 2005-now | streetwear blog [T08] | G
+- Kiva | 2005-now | small loans to people in poor countries [T08,T09,C08] | P
+- Open Source Food | 2006-? | home cooks share recipes [T08] | P
+- Petfinder | 1996-now | finds pets to adopt [T08] | L
+- WikiSky | 2006-? | zoomable map of the night sky [T08] | L
+- Wotartist | 2007 | make a picture in the style of a painter [T07] | L
+- PhotonHead | 2000s | simulators that teach camera settings [T07] | N
+- CellSwapper | 2006-2011? | hand your phone contract to a stranger [T07] | P
+- Glimpse | 2006-? | fashion search [T07] | L
+- Chow | 2006-2017? | food magazine and forum [T07] | G
+- DonorsChoose | 2000-now | fund a teacher's request [T07] | P
+- Ideal Bite | 2005-2010? | daily green living tip by e-mail [T07] | G
+- Etsy | 2005-now | handmade goods market [T07,T10] | P
+- Paper Toys | 2000s | print-and-fold paper models [T07] | G
+- Mpire | 2005-2009? | price history and trends for goods on eBay [T07] | L
+- Redfin | 2004-now | homes for sale on a map [T07,T09] | L
+- Yapta | 2007-2019 | watches your fare after you buy, gets the drop back [T07] | K? -> L (dug: today's assistants and claim services spot fare drops)
+- Funny Or Die | 2007-now | comedy videos [T07] | G
+- Last.fm | 2002-now | music suggestions from what you play [T07,T09] | L
+- Lala | 2006-2010 | plays your own music from the web [T07,C08] | L
+- White City Stories | 2007 | audio stories for a place [T07] | G
+- DriverTV | 2007-? | videos about new cars [T07] | G
+- ExpertVillage | 2005-2008? | how-to videos [T07] | L
+- Joost | 2007-2012 | internet television [T07] | L
+- Odeo | 2005-2010? | podcast finder [T07] | L
+- Blinkx | 2004-2014? | video search [T07] | L
+- Veoh | 2005-now | video site [T07] | L
+- Mii Station | 2007 | make a Wii face from a description [T07] | N
+- ING Direct | 2000-2012 | online savings bank [T07] | L
+- OpenSecrets | 1996-now | who gives money to politicians [T07] | G
+- NowPublic | 2005-2013 | citizen news [T07] | P
+- Ecofoot | 2000s | quiz on your ecological footprint [T07] | U
+- I'm Too Young For This | 2007-now | support for young adults with cancer [T07] | N
+- Stockpickr | 2007-? | share stock portfolios [T07] | P
+- FAFSA4caster | 2007-2021 | estimates student aid [T07] | L
+- Newsvine | 2006-2017 | news chosen by readers [T07] | P
+- SimpleWeather | 2000s | forecast in a dozen words [T07] | L
+- StumbleUpon | 2001-2018 | one button takes you to a page you may like [T07,C10,C11] | K? -> L (not dug; endless feeds do it)
+- Hitchsters | 2006-? | share a taxi to the airport [T07] | P
+- bix | 2006-2009 | online talent contests [T07] | P
+- FatSecret | 2007-now | food diary [T07] | T
+- Prosper | 2006-now | loans between people [T07] | P
+- Mozy | 2005-2019 | backs up your computer online [T07] | L
+- Weebly | 2006-now | build a web site by dragging [T07] | L
+- Netvibes | 2005-2025? | personal start page [T07,C07] | L
+- Wetpaint | 2005-2013? | group wikis [T07] | P
+- GrandCentral | 2005-2009 | one phone number for all your phones [T07] | L
+- Zoho | 2005-now | office programs online [T07,C07] | B
+- ThinkFree | 2000-? | office programs online [T07] | L
+- Ajax13 | 2006-2008? | office programs in the browser [T07] | L
+- California Coastline | 2002-now | photographs of the whole coast [T09] | G
+- Delicious | 2003-2017 | keep and share bookmarks [T09] | L
+- MetaFilter | 1999-now | discussion [T09] | P
+- popurls | 2006-? | one page of headlines from everywhere [T09] | L
+- Academic Earth | 2009-? | university lectures on video [T09] | L
+- Wolfram Alpha | 2009-now | works out answers to factual questions [T09] | L
+- Fora TV | 2005-? | talks and debates on video [T09] | L
+- Craiglook | 2008-? | better search for Craigslist [T09] | L
+- Shop Goodwill | 1999-now | charity auctions [T09] | L
+- PropertyShark | 2003-now | records on any US building [T09] | L
+- Internet Archive | 1996-now | old web pages [T09] | L
+- ConsumerSearch | 2000-? | digest of product reviews [T09] | A
+- Pollster | 2006-? | averages of polls [T09] | G
+- Pandora | 2005-now | radio built from a song you like [T09,TA11,C10] | L
+- Musicovery | 2006-? | pick a mood on a map, get music [T09] | L
+- Supercook | 2008-now | recipes from what is in your kitchen [T09] | L
+- Visuwords | 2007-now | words drawn as a web of meanings [T09] | N
+- CouchSurfing | 2004-now | sleep at a stranger's home [T09] | P
+- NameVoyager | 2005-now | names rising and falling since 1880 [T09] | L
+- TripIt | 2006-now | trip plan from forwarded e-mails [T09] | L
+- Aardvark | 2008-2011 | asks the friend who would know [T09,C09] | P
+- drop.io | 2007-2010 | private place to pass files, no sign-up [T09] | L
+- Issuu | 2006-now | magazines as flip pages [T09] | L
+- Photosynth | 2008-2017 | turns many photos into a place to walk in [T09] | L
+- OMGPOP | 2006-2013 | small games with others [T09] | G
+- WorldWideTelescope | 2008-now | sky from real telescopes [T09] | L
+- Fonolo | 2009-2011? | gets through phone menus for you (consumer side) [T09,P10] | L
+- Get High Now | 2009-? | illusions and sounds that alter your senses [T09] | N
+- Know Your Meme | 2008-now | explains internet jokes [T09] | L
+- Movieclips | 2009-now | short film scenes [T10] | L
+- Grooveshark | 2006-2015 | any song, free, without licences [T10,P10] | L
+- MOG | 2005-2014 | music subscription [T10,TA11,C09] | L
+- Labuat | 2009 | paint with a song [T10] | G
+- Sports-Reference | 2000-now | sports statistics [T10] | N
+- Rotoworld | 1997-now | fantasy sports news [T10] | G
+- Yardbarker | 2006-now | sports blogs [T10] | G
+- Citizen Sports | 2009-2010 | sports scores inside social networks [T10] | L
+- Wikinvest | 2006-2014? | wiki and portfolio view for investors [T10] | L
+- StockMapper | 2008-? | picture of the stock market [T10] | N
+- Springpad | 2008-2014 | notebook that knew what you saved [T10,TA11] | L
+- Wakerupper | 2007-? | a phone call to wake or remind you [T10] | A
+- Groupon | 2008-now | daily deals [T10,C10] | P
+- Gilt Groupe | 2007-now | flash sales [T10,C11] | L
+- Rent the Runway | 2009-now | hires out dresses [T10] | L
+- Stay.com | 2009-? | make your own printed city guide [T10] | A
+- SeatGuru | 2001-2025 | which aeroplane seats are good or bad [T10] | L
+- Keas | 2009-? | health plans from your data, then office contests [T10] | U
+- Mayo Clinic | 1995-now | health information [T10] | L
+- Walk Jog Run | 2005-? | draw a running route, get the distance [T10] | L
+- Exercise TV | 2006-2011? | exercise videos [T10] | L
+- Fit by Fun | 1999-now | German fitness site [T10] | G
+- Gowalla | 2007-2012 | check in to places with friends [T10,C09,C10] | P
+- Foodspotting | 2010-2018? | photos of dishes near you, not restaurants [T10] | P
+- StockTwits | 2008-now | traders chat [T10] | P
+- Livemocha | 2007-2016 | language lessons with native speakers' corrections [T10] | P
+- Chegg | 2005-now | hires out textbooks [T10] | L
+- Read Print | 2005-? | free classic books online [T10] | L
+- Babble | 2006-2018? | parenting magazine [T10] | G
+- 8tracks | 2008-now | playlists made by people [T11] | L
+- My Damn Channel | 2007-? | comedy videos [T11] | G
+- Turntable.fm | 2011-now, with a gap | take turns as disc jockey with others [T11,C11] | P
+- CafeMom | 2006-? | mothers' community [T11] | P
+- Dear Photograph | 2011-? | old photo held up in the same place [T11] | G
+- Proust | 2011-2013? | questions that draw out family stories [T11] | L
+- Wonderopolis | 2010-now | a question for children each day [T11] | G
+- GetHuman | 2006-now | shortest way to a human at a company [T11] | L
+- Instapaper | 2008-now | save an article to read later [T11,TA11,M09,C10] | L
+- Techmeme | 2005-now | technology headlines [T11,C07] | L
+- Evernote | 2008-now | notes [T11,C08,C11] | L
+- join.me | 2010-now | show your screen to others [T11] | B
+- LearnVest | 2009-2018? | money planning for women [T11] | L
+- Gogobot (Trip.com) | 2010-2019? | travel tips from friends [T11,C10] | P
+- Hipmunk | 2010-2020 | flights sorted by how painful they are [T11] | L
+- Polyvore | 2007-2018 | make outfits from shop pictures [T11,C13] | P
+- Retrevo | 2006-? | says buy now or wait, for gadgets [T11] | A
+- CalorieKing | 1996-now | food values [T11] | L
+- HealthGrades | 1998-now | rates doctors [T11] | L
+- MapMyRun | 2005-now | running routes [T11] | L
+- Klout | 2008-2018 | scores your influence [T11] | U
+- Storify | 2010-2018 | tells a story from social posts [T11] | B
+- OnLive | 2010-2015 | plays games from a server [T11,C11] | L
+- Smarthistory | 2005-now | art history [T11] | G
+- Starfall | 2002-now | teaches reading [T11] | L
+- Wurdle | 2008-? | word game [TA11] | G
+- Kayak | 2004-now | compares flights [TA11] | L
+- Word Lens | 2010-2015 | translates signs inside the camera view [TA11,E11,C10] | L
+- Hopstop | 2005-2015 | public transport directions [TA11] | L
+- AroundMe | 2008-now | what is nearby [TA11] | L
+- Zipcar | 2000-now | hire a car by the hour [TA11] | L
+- Mixology | 2009-? | drinks from what is in your cupboard [TA11] | A
+- ShopSavvy | 2008-now | scan a barcode, see prices [TA11,E11,C08] | L
+- Bloom | 2008-now | tap to make endless calm music [TA11] | L
+- ColorSplash | 2009-? | keep one colour, rest black and white [TA11] | L
+- Pulse News | 2010-2015 | picture grid of news [TA11,C10,P12] | L
+- AIM | 1997-2017 | instant messages [TA11] | P
+- Bump | 2009-2014 | knock phones together to swap things [TA11,C10,P12] | L
+- Epicurious | 1995-now | recipes [TA11] | L
+- Lose It! | 2008-now | food diary [TA11,A13] | T
+- Hipstamatic | 2009-now | old-camera look [A10,E11] | L
+- Flipboard | 2010-now | your feeds as a magazine [A10,C10] | L
+- Snapseed | 2011-now | photo editor [A11] | L
+- CameraBag 2 | 2012-now | photo looks [A12] | L
+- Tweetbot | 2011-2023 | better Twitter app [A12] | P
+- Clear | 2012-now | gesture to-do list [A12] | T
+- Things | 2007-now | to-do list [A12] | T
+- QuickView | 2012-? | Mac utility for files [A12] | N
+- Living Earth HD | 2012-now | live globe and clock [A12] | L
+- Snapheal | 2012-2022? | removes objects from photos [A12] | L
+- Coda 2 | 2012-2020 | web coding [A12] | B
+- Pocket | 2007-2025 | save things for later [A12,P10,P12] | L
+- CrazyTalk 7 | 2012-? | makes a photo talk [A12] | A
+- Gemini | 2012-now | finds duplicate files [A12] | L
+- Cobook | 2012-2015? | address book that fills itself [A12] | L
+- Diptic | 2010-? | photo collages [A12] | L
+- Sandvox | 2006-? | Mac web site maker [A12] | L
+- Redshift | 1993-now | planetarium [A12] | N
+- Flutter | 2012-2014? | wave at the computer to pause music [A12] | U
+- Action Movie FX | 2011-? | adds explosions to your video [A12] | L
+- Paper by FiftyThree | 2012-now | sketchbook [A12,C12] | L
+- Figure | 2012-now, unattended | makes beats by sliding fingers [A12] | L
+- Panna | 2012-? | video cooking lessons [A12] | L
+- Nigella Quick Collection | 2012-? | recipes [A12] | G
+- Photoshop Touch | 2012-2015 | photo editor for tablets [A12] | L
+- vjay | 2012-? | mixes videos live [A12] | N
+- iTunes U | 2007-2021 | university lectures [A12] | L
+- Barefoot World Atlas | 2012-now | globe for children [A12] | G
+- Readability | 2009-2016 | cleans a page for reading [A12] | L
+- Layover Guide | 2012-? | what to do between flights [A12] | A
+- Madefire | 2012-2021 | moving comics [A12] | G
+- zeebox / Beamly | 2011-? | chat about the television programme [A12] | P
+- Unstuck | 2011-? | questions that get you past a problem [A12] | A
+- HotelTonight | 2011-now | rooms for tonight [A12] | L
+- PaperKarma | 2012-now | photograph junk mail to stop it [A12] | K? -> L (dug: alive, 1.1K US ratings)
+- TaskRabbit | 2008-now | hire help [A12,C11] | P
+- Square Wallet | 2011-2014 | pay by saying your name [A12] | P
+- Magic | 2012-? | photo app [A12] | L
+- Vyclone | 2012-2016? | joins everyone's clips of one event [A12,TC12] | P
+- Fuzel | 2012-? | collages [A12] | L
+- iPhoto for iOS | 2012-2014 | photo editor [A12] | L
+- Cinemagram | 2012-? | part photo, part moving picture [A12] | L
+- Game Your Video | 2011-? | video effects [A12] | L
+- GroupShot | 2012-? | best faces from several group photos [A12] | L
+- Prismatic | 2012-2015 | news feed that learns [A12,C12] | L
+- Any.do | 2011-now | to-do list [A12,P12] | T
+- Summly | 2011-2013 | short summaries of news [A12] | A
+- Weathercube | 2012-? | weather by gestures [A12] | L
+- Discover: Snapguide | 2012-? | how-to guides by users [A12] | P
+- Ness | 2011-2014 | guesses how you would rate a restaurant [A12] | L
+- Highlight | 2012-2016? | tells you who is near [A12,TC12] | P
+- Pose | 2011-? | share outfits [A12] | P
+- Showyou | 2011-2015 | videos from friends [A12,TC12] | L
+- Songza | 2010-2016 | music for what you are doing now [A12,TC12] | L
+- iTranslate Voice | 2012-now | speak, hear it translated [A12] | L
+- Griftly | 2012-? | hidden gem, purpose not stated in the list [A12] | N
+- Chefs Feed | 2011-? | where chefs eat [A12] | L
+- VSCO Cam | 2012-now | photo looks [A13,C13,A14] | L
+- Endless Alphabet | 2013-now | words for small children [A13] | L
+- Mextures | 2013-now | photo textures [A13] | L
+- Repix | 2013-? | paint effects on photos [A13,AT13] | L
+- Rhonna Designs | 2013-now | text and shapes on photos [A13] | L
+- Tangent | 2013-? | shapes on photos [A13] | L
+- Afterlight | 2012-now | photo editor [A13] | L
+- Facetune | 2013-now | retouches faces [A13] | L
+- Toca Hair Salon Me | 2013-now | play [A13] | G
+- Vine | 2013-2017 | six-second videos [A13,TC13] | P
+- Snapchat | 2011-now | vanishing messages [A13,C13] | P
+- Spark Camera | 2013-? | short films with music [A13] | L
+- Cameo | 2013-2019? | short films [A13] | L
+- Directr | 2012-2015? | tells you which shots to film, makes the film [A13] | L
+- Moves | 2013-2018 | notes where you went, by itself [A13] | T
+- ARGUS | 2013-? | step and health tracker [A13] | T
+- Nike+ Move | 2013-? | step points [A13] | U
+- Touchfit | 2013-? | training plans [A13] | L
+- MyFitnessPal | 2005-now | food diary [A13] | T
+- 7 Minute Workout | 2013-now | short exercise [A13] | L
+- Heads Up! | 2013-now | party guessing game [A13] | G
+- Circa News | 2012-2015 | follow a story, see only what is new [A13,G13] | L
+- Umano | 2012-2015 | people read articles aloud [A13,G13] | L
+- NowThis | 2012-now | short news videos [A13] | G
+- IFTTT | 2010-now | joins services together [A13,AT13] | L
+- Notability | 2010-now | notes [A13,A14] | L
+- Vesper | 2013-2016 | notes [A13] | L
+- Gneo | 2013-? | to-do list [A13] | T
+- Launch Center Pro | 2012-? | shortcuts [A13] | L
+- Disney Animated | 2013-2015? | how Disney films are made, by hand [A13] | G
+- WWF Together | 2013-? | animals [A13] | G
+- Traktor DJ | 2013-now | disc jockey tool [A13] | L
+- Winston Show | 2013-? | interactive show for children [A13] | G
+- La Luna | 2012-? | story book [A13] | G
+- The Human Body | 2013-now | body for children [A13] | L
+- Whole Pantry | 2013-2015 | recipes; maker's cancer story was false [A13,G13] | G
+- Basil | 2012-? | recipe box [A13] | L
+- Duolingo | 2012-now | languages [A13,TC13] | L
+- Sky Guide | 2013-now | night sky [A13] | L
+- Lumosity | 2007-now | brain games [A13] | L
+- Poems by Heart | 2013-? | game that makes you learn poems and record them [A13] | N
+- MyScript Calculator | 2013-now | write a sum, get the answer [A13] | L
+- Talkboard | 2013-? | shared whiteboard [A13] | B
+- Morning | 2013-? | dashboard for the morning [A13] | A
+- Quip | 2013-now | shared documents [A13] | B
+- Editorial | 2013-? | writing tool [A13] | N
+- Concepts | 2012-now | drawing [A13] | L
+- FitStar | 2013-2023? | trainer that adapts [A13] | L
+- Runtastic Six Pack | 2013-now | exercises [A13,G13] | L
+- Wunderlist | 2010-2020 | to-do list [A13,G13] | T
+- Essential Anatomy | 2012-now | anatomy [A13] | N
+- 1Password | 2006-now | passwords [A13,A14] | L
+- DaisyDisk | 2009-now | what fills your disk [A13] | L
+- StockTouch | 2011-? | picture of the market [A13] | N
+- Ember | 2013-? | screenshot library [A13] | N
+- 2Do | 2009-now | to-do list [A13,E11] | T
+- The Elements | 2010-now | periodic table [A13] | G
+- NoteSuite | 2013-2014? | notes and tasks [A13] | T
+- Acorn 4 | 2007-now | image editor [A13] | L
+- Delicious Library 3 | 2004-2024 | scans your books and films onto a shelf [A13] | K? -> T (dug: a catalogue; loved; folded into Home Inventory candidate)
+- Ulysses III | 2003-now | writing [A13] | L
+- Home Inventory (now Under My Roof) | 2008?-now | list of what you own, for insurance [A13] | K (the idea; this product lives with few users)
+- Kaleidoscope | 2010-now | compares files [A13] | B
+- Napkin | 2013-? | marks up pictures [A13] | L
+- ReadKit | 2012-now | reading feeds [A13] | L
+- Intensify | 2013-? | photo editor [A13] | L
+- Simplenote | 2008-now | notes [A13] | L
+- Elevate | 2014-now | brain training [A14] | L
+- Hyperlapse | 2014-2022? | smooth speeded-up video [A14] | L
+- Storehouse | 2014-2016 | photo stories [A14] | L
+- Affinity Designer | 2014-now | drawing [A14] | L
+- Yahoo News Digest | 2014-2017 | news twice a day, with an end [A14] | L
+- SwiftKey | 2010-now | keyboard that guesses [A14] | L
+- Camera+ | 2010-now | camera [A14,E11] | L
+- Toca Lab | 2014-now | play science [A14] | G
+- 120 Sports | 2014-2017? | sports video [A14] | G
+- Camu | 2014-? | camera and chat [A14] | L
+- Spring | 2014-2018? | shopping [A14] | L
+- Peak | 2014-now | brain games [A14] | L
+- Nighty Night Circus | 2014-now | bedtime story [A14] | G
+- Yummly | 2009-2024 | recipes to your taste [A14] | L
+- Waterlogue | 2013-now | photo to watercolour [A14] | L
+- Human | 2013-? | thirty minutes of moving a day [A14] | T
+- Steller | 2014-now | photo stories [A14] | P
+- TeleStory | 2013-? | children make TV shows [A14] | G
+- Network TV | 2014 | purpose not clear from the list [A14] | G
+- Litely | 2014-? | subtle photo filters [A14] | L
+- Star Walk 2 | 2014-now | night sky [A14] | L
+- Cinamatic | 2013-? | short filtered films [A14] | L
+- Health Mate | 2009-now | scales and watch data [A14] | T
+- Paper by Facebook | 2014-2016 | Facebook as a magazine [A14] | P
+- Pixelmator | 2007-now | image editor [A14] | L
+- NYT Cooking | 2014-now | recipes [A14] | L
+- Replay Video Editor | 2014-2016 | makes a film from your clips [A14] | L
+- Hanx Writer | 2014-? | typewriter sounds [A14] | N
+- Adobe Voice | 2014-2022? | talk, and it makes an animated film [A14] | L
+- GoldieBlox | 2014-? | build a story for girls [A14] | G
+- Makr | 2014-? | make cards and invitations [A14] | L
+- Molecules | 2014-now | chemistry [A14] | G
+- Auxy | 2014-now | beats [A14] | N
+- Slice Fractions | 2014-now | fractions for children [A14] | L
+- Yahoo Weather | 2013-? | weather with photos [A14,C13] | L
+- Incredible Numbers | 2014-? | mathematics [A14] | G
+- Post-it Plus | 2014-now | photographs sticky notes [A14] | L
+- Cinemagraph Pro | 2014-now | part-moving pictures [A14] | N
+- Deliveries | 2005-now | follows parcels [A14] | L
+- Calcbot | 2010-? | calculator [A14] | L
+- Shazam | 2002-now | names the song [A14] | L
+- Reeder 2 | 2009-now | reading feeds [A14,E11] | L
+- Tonality | 2014-? | black and white photos [A14] | L
+- PCalc | 1992-now | calculator [A14] | L
+- Desk | 2014-? | blog writing [A14] | N
+- Getty Images Stream | 2014-? | pictures [A14] | G
+- Paprika | 2010-now | keeps recipes [A14] | L
+- Quicken 2015 | 1983-now | accounts [A14] | T
+- Meebo | 2005-2012 | all chat services in one web page [C07,C08] | P
+- SmugMug | 2002-now | photo site [C07] | L
+- Earthmine | 2006-2012 | measures the street in pictures [C07] | B
+- Zazzle | 2005-now | print on goods [C07] | L
+- Digg | 2004-now, reborn | readers vote on news [C07,TC13] | P
+- Get Satisfaction | 2007-2015? | customer help forum [C08] | B
+- Google Reader | 2005-2013 | reads all your sites in one place [C08] | L
+- Minted | 2007-now | stationery [C08] | L
+- Windows Live Mesh | 2008-2013 | same files on all computers [C08] | L
+- Swype | 2008-2018 | type by sliding [C08,C10] | L
+- Yahoo BOSS | 2008-2016 | search for developers [C08] | B
+- Animoto | 2006-now | film from photos and music [C08,C09] | L
+- Cooliris | 2006-2014 | wall of pictures to fly along [C08] | L
+- FriendFeed | 2007-2015 | everything friends post [C08] | P
+- Infectious | 2007-? | art for cars [C08] | N
+- SlideRocket | 2006-2013? | slides online [C08] | B
+- 12seconds.tv | 2008-2010 | twelve-second videos [C08] | P
+- Akoha | 2008-2011 | game of kind acts [C08] | P
+- CO2Stats | 2008-? | makes web sites greener [C08] | B
+- GoodGuide | 2008-2020 | health, green and social score for products [C08] | L
+- eBuddy | 2003-? | chat on phones [C08] | P
+- Fotonauts / Fotopedia | 2008-2014 | photo encyclopaedia [C08,C10,C11] | G
+- Wuala | 2008-2015 | encrypted online storage [C08] | L
+- ChaCha | 2006-2016 | text a question, a person answers [C08] | A
+- Posterous | 2008-2013 | blog by sending an e-mail [C08,C09] | L
+- Qik | 2006-2016 | live video from the phone [C08] | L
+- Skyfire | 2008-2014? | browser that plays Flash [C08] | L
+- Truphone | 2006-now | cheap calls abroad [C08] | L
+- Google Mobile App | 2008-now | search by voice [C08,M09] | L
+- Ocarina | 2008-now, unattended | blow into the phone to play it [C08] | G
+- Tapulous | 2008-2010 | music games [C08] | G
+- Bing | 2009-now | search [C09] | L
+- Backblaze | 2007-now | backup [C09] | L
+- Google Wave | 2009-2012 | shared live conversation [C09] | U
+- Dropbox | 2008-now | same files everywhere [C09,C11] | L
+- Yelp | 2004-now | reviews of places [C09] | L
+- Brizzly | 2009-2012? | better Twitter reader [C09,P10] | P
+- DailyBooth | 2009-2012 | a photo of yourself each day [C09,C10] | P
+- SocialVibe | 2007-? | sponsors give to charity through you [C09] | P
+- Shoes of Prey | 2009-2019 | design your own shoes [C09] | N
+- Tinychat | 2009-now | video chat rooms [C09,P10] | P
+- Foursquare | 2009-2025? | check in, find places [C09,C10] | P
+- Google Voice | 2009-now | one number [C09] | L
+- Tonchidot (Sekai Camera) | 2009-2014 | notes hung in the air at places [C09] | P
+- Jolicloud | 2009-2016? | light system for netbooks [C09] | L
+- TweetDeck | 2008-now | many Twitter columns [C09] | B
+- I Am T-Pain | 2009-? | sings back in tune [C09] | L
+- Clicker | 2009-2011? | where to watch any programme [C09,P10] | L
+- Threadsy | 2009-2012? | all messages in one box [C09] | L
+- Hunch | 2009-2014? | asks questions, then decides for you [C09,C10] | A
+- Milo | 2008-2013? | is it in stock in a shop near me [C09] | L
+- Greplin / Cue | 2010-2013 | searches all your accounts at once [C10] | A
+- Rdio | 2010-2015 | music subscription [C10] | L
+- Ujam | 2010-now | hum a tune, get a song [C10] | L
+- GroupMe | 2010-now | group messages [C10,P12] | P
+- Blippy | 2009-2011 | shares what you bought [C10] | U
+- Jetsetter | 2009-now | hotel sales [C10] | L
+- ShopKick | 2010-now | rewards for walking into shops [C10] | L
+- Chomp | 2010-2012 | search for apps [C10] | L
+- Hashable | 2010-2012 | notes whom you met [C10] | U
+- SimpleGeo | 2009-2012 | places for developers [C10] | B
+- Blekko | 2010-2015 | search with slashtags [C10] | U
+- Qwiki | 2010-2014 | short spoken films on any subject [C10] | A
+- 1000memories | 2010-2013? | pages for family who died, old photos [C10] | L
+- about.me | 2009-now | one page about you [C10] | L
+- Easel | 2010-? | web design [C10] | B
+- Fast Society | 2010-2012? | group chat for one night [C10] | P
+- Beluga | 2010-2011 | group messages [C10] | P
+- Soluto | 2010-2016? | shows what slows your computer and fixes it [C10] | N
+- ViKi | 2008-now | programmes subtitled by fans [C10] | P
+- Path 2.0 | 2010-2018 | small private network [C11] | P
+- Google+ | 2011-2019 | social network [C11] | P
+- Fab | 2011-2015? | design sales [C11] | L
+- Birchbox | 2010-now | beauty samples by post [C11] | L
+- Lot18 | 2010-? | wine sales [C11] | L
+- Grindr | 2009-now | meeting [C11] | P
+- RunKeeper | 2008-now | running log [C11,P10] | T
+- djay | 2006-now | disc jockey tool [C11] | L
+- Gojee | 2010-2014? | recipes from what you have and crave [C11] | L
+- Orchestra | 2011-2013 | shared to-do list [C11] | T
+- Onesheet | 2011-2013? | web page for bands [C11] | B
+- Lytro | 2012-2018 | focus the photo afterwards [C11] | L
+- Siri | 2010-now | assistant [C11] | L
+- Exec | 2012-2014 | person to run errands [C12] | P
+- Karma (gifts) | 2012-2013 | send a gift from the phone [C12] | L
+- Zulily | 2010-2023 | sales for mothers [C12] | L
+- Postmates | 2011-now | delivery [C12] | P
+- Mailbox | 2013-2016 | swipe your e-mail to empty [C13,AT13] | L
+- Wanelo | 2012-now | shopping picked by users [C13] | P
+- Whisper | 2012-? | anonymous secrets [C13] | P
+- Lulu | 2013-2016? | women rate men [C13] | P
+- QuizUp | 2013-2021 | quiz against others [C13,TC13] | G
+- Exposure | 2013-now | photo stories [C13] | L
+- Homejoy | 2012-2015 | cleaners [C13] | P
+- Glow | 2013-now | fertility tracker [C13] | T
+- BeeJive IM | 2008-? | all chats in one app [M09] | P
+- Best Camera | 2009-2011? | three taps to a shared photo [M09] | L
+- Boxcar | 2009-2013? | alerts for services without them [M09] | L
+- Brushes | 2008-2014? | painting [M09] | L
+- CNN Mobile | 2009-now | news [M09] | G
+- Eucalyptus | 2009-? | beautiful reader for free classics [M09] | L
+- iBird Explorer | 2008-now | bird guide [M09] | N
+- MLB At Bat | 2008-now | baseball [M09] | G
+- Pocket Universe | 2009-now | night sky [M09] | L
+- Postage | 2009-? | photo postcards [M09] | L
+- RedLaser | 2009-2015 | scan a barcode, find a lower price [M09] | L
+- Navigon | 2009-2018 | satellite navigation without data [E11] | L
+- Waze | 2008-now | driving with others' warnings [E11,C13] | L
+- TextNow | 2009-now | free text messages [E11] | L
+- Stitcher | 2008-2023 | podcasts [E11,TC12] | L
+- Where To? | 2008-now | places nearby on a dial [E11] | L
+- FlightTrack Pro | 2008-2018? | follows a flight [E11] | L
+- Todo for iPad | 2010-now | to-do list [E11] | T
+- NanoStudio | 2010-now | music studio [E11] | N
+- MorphWiz | 2010-? | instrument [E11] | N
+- Filterstorm | 2010-? | photo editor [E11] | L
+- SketchBook Pro | 2009-now | drawing [E11,A12] | L
+- iBooks | 2010-now | books [E11] | L
+- Articles | 2009-2013? | nicer Wikipedia [E11] | L
+- Math Bingo | 2010-now | sums [E11] | G
+- Grimm's Rapunzel | 2010-? | pop-up book [E11] | G
+- inClass | 2010-? | student timetable [E11] | T
+- iStudiez Pro | 2009-now | student timetable [E11] | T
+- iRewardChart | 2010-? | reward chart for children [E11] | T
+- AudioTag | 2009-now | names a song from a file [P10] | L
+- Buddha Machine Wall | 2008-? | calm loops [P10] | L
+- Myna / Aviary | 2007-2018 | editing sound and photos in the browser [P10,G13] | L
+- Speakershare | 2010 | use another computer's speakers [P10] | L
+- TunesBag | 2008-2013? | your music from any browser [P10] | L
+- Backupify | 2009-2013 for people | keeps a copy of your online accounts [P10] | K? -> N (dug: 170,000 users, would not pay)
+- Comodo Time Machine | 2009-? | turns the computer back in time [P10] | L
+- Macrium Reflect Free | 2006-2024 | copies the whole disk [P10] | L
+- SDExplorer | 2008-? | SkyDrive as a folder [P10] | L
+- SpiderOak | 2007-now | encrypted backup [P10] | L
+- SyncToy | 2005-2021? | keeps folders equal [P10] | L
+- CeeVee | 2009-? | online CV [P10] | L
+- Lazarus | 2008-2017? | brings back what you typed into a form [P10] | K? -> near miss (dug: copies exist, 135 to 3,000 users)
+- MailBrowser | 2010-? | finds Gmail attachments and contacts [P10] | L
+- MyBrainshark | 2009-? | talk over slides by phone [P10] | B
+- PDF to Word | 2008-now | converts files [P10] | L
+- MiNeeds | 2009-? | tradesmen bid for your job [P10] | P
+- BumpTop | 2009-2010 | desk with real piles [P10] | U
+- DeskHedron | 2009-? | 3D desktops [P10] | U
+- Fences | 2009-now | groups desktop icons [P10] | L
+- Krento | 2009-? | round launcher [P10] | U
+- Rainmeter | 2001-now | desktop gadgets [P10] | L
+- BlueRetriever | 2010 | finds lost gadgets [P10] | L
+- Connectify | 2009-now | laptop as Wi-Fi point [P10] | L
+- OverMyMinutes | 2009-? | warns before you pass your phone minutes [P10] | U
+- Xpenser | 2008-? | expenses [P10] | T
+- Easy Poster Printer | 2009-? | prints big from small sheets [P10] | N
+- Golden Hour Calculator | 2008-now | best light for photos [P10] | N
+- Paint.NET | 2004-now | image editor [P10] | L
+- Shrink Pic | 2005-? | shrinks pictures as you send them [P10] | L
+- Ecofont | 2008-? | letters with holes, less ink [P10] | U
+- Everything | 2006-now | finds any file at once [P10] | L
+- iCurrent | 2009-2010? | news to your taste [P10] | L
+- Liaise | 2009-2011? | finds promises in your e-mail [P10] | B
+- MakeSomeTime | 2009-? | invoices [P10] | B
+- ScreenToaster | 2008-2010 | records the screen in the browser [P10] | L
+- Tom's Planner | 2009-now | Gantt charts [P10] | B
+- KeePass | 2003-now | passwords [P10] | L
+- Web of Trust | 2007-now | rates web sites [P10] | L
+- BudgetSketch | 2009-? | budget [P10] | T
+- DailyBurn | 2007-now | exercise log, then videos [P10] | T
+- Habitforge | 2008-? | habit reminders [P10] | T
+- Learn10 | 2008-? | ten foreign words a day [P10] | L
+- FacePAD | 2008-? | downloads Facebook albums [P10] | L
+- FriendShopper | 2009-? | shop online together [P10] | P
+- OutSync | 2008-? | friends' pictures into Outlook contacts [P10] | L
+- Better Paste | 2009-? | pastes without formatting [P10] | L
+- FixWin | 2010-now | repairs Windows faults [P10] | L
+- Ketarin | 2009-now | updates programs [P10] | N
+- TeraCopy | 2007-now | faster copying [P10] | L
+- WizMouse | 2009-now | scrolls the window under the pointer [P10] | L
+- Belvedere | 2008-? | tidies files by rules [P10] | N
+- Cache My Work | 2010-? | reopens programs after a restart [P10] | L
+- Ninite | 2009-now | installs all your programs [P10] | L
+- PhraseExpress | 2004-now | short text becomes long [P10] | L
+- RescueTime | 2008-now | how you spent your day [P10] | T
+- Boxee | 2008-2012 | internet video on the television [P10,C10] | L
+- doubleTwist | 2008-now | media player [P10,P12] | L
+- Jinni | 2009-2015? | finds films by mood and plot [P10] | A
+- Libox | 2010-2012? | private sharing of big files [P10] | L
+- ShowMeWhatsWrong | 2010-? | films what is wrong on a relative's computer [P10] | N
+- AfterFocus | 2012-? | blurs the background [P12] | L
+- Assistant (Speaktoit) | 2011-2016 | assistant [P12] | A
+- Banjo | 2011-2020 | who is near [P12] | P
+- GoodReader | 2009-now | reads files [P12] | L
+- K-9 Mail | 2008-now | mail [P12] | L
+- Lookout | 2007-now | phone security [P12] | L
+- OneReceipt | 2012-2014? | keeps receipts [P12] | T
+- SayHi Translate | 2011-2024? | spoken translation [P12] | L
+- Schemer | 2011-2014 | things to do and people to do them with [P12] | P
+- Smart Tools | 2010-now | ruler, compass, level [P12] | L
+- We Heart It | 2008-now | pictures [G13] | P
+- theScore | 1997-now | sport [G13] | G
+- Magisto | 2011-now | makes films by itself [G13] | L
+- 500px | 2009-now | photographs [G13] | P
+- SigFig | 2012-now | looks after investments [G13] | L
+- TuneIn | 2002-now | radio [G13] | L
+- Camera Awesome | 2012-2020? | camera [TC12] | L
+- Slices for Twitter | 2011-2013? | sorts Twitter [TC12] | P
+- Viggle | 2012-2016 | points for watching television [TC12] | U
+- Brewster | 2012-2015? | address book from all networks [TC12] | L
+- NextDraft | 2012-now | daily news letter [TC12] | G
+- Atlas by Collins | 2012-? | atlas [TC12] | L
+- Crackle | 2007-now | free films [TC12] | L
+- Zinio | 2001-now | magazines [TC12] | L
+- Cover | 2013-2014 | lock screen with the right apps [TC13] | L
+- Seene | 2013-2017? | photos with depth [TC13] | L
+- NewsBlur | 2010-now | reading feeds [TC13] | L
+- Cycloramic | 2012-? | phone spins by itself for a panorama [TC13] | U
+- BillGuard | 2010-2017 | spots unfair charges on your card [TC13] | L
+- Oyster | 2013-2016 | books by subscription [TC13] | L
+- Heyday | 2013-2015? | journal that writes itself [TC13] | T
+- Timehop | 2011-now | your posts on this day [TC13] | L
+- Agent | 2012-? | phone acts by itself at night, in the car [TC13] | L
+- Sunrise | 2013-2016 | calendar [TC13] | T
+- Tempo | 2013-2015 | calendar that gathers facts [TC13] | A
+- PicsArt | 2011-now | photo editor [AT13] | L
+- Anything After | 2012-? | is there a scene after the credits [AT13] | A
+- Cute CUT | 2013-now | video editor [AT13] | L
+- TimeShutter | 2012-? | same photo again and again over time [AT13] | N
+- NewsWhip | 2011-now | what news spreads [AT13] | B
+- Coast | 2013-2017? | browser by gestures [AT13] | L
+- TinPlayer | 2013-? | music player [AT13] | L
+- Chaos Control | 2012-now | tasks [AT13] | T
+- GrouPlay | 2013-? | guests vote on the music [AT13] | P
+- Xbox Music | 2012-2017 | music [AT13] | L
+- AVG PrivacyFix | 2012-2022? | finds and fixes your privacy settings [AT13] | K? -> A (dug: assistants that work the browser can do it when asked)
+- TLDR Reader | 2013-? | summaries [AT13] | A
+- EQuala | 2013-? | radio by users [AT13] | P
+- doctape | 2012-2014 | all your files in one place [AT13] | L
+- Chronos | 2013-? | log of your day from where you go [AT13] | T
+- Edit & Share | 2013-? | scans notes [AT13] | L
+- THX tune-up | 2013-now | sets up your television and speakers [AT13] | N
+- OneContact | 2013-? | tidies contacts [AT13] | L
+- Player of the Match | 2013-? | fans rate players [AT13] | P
+- Event Book | 2013-? | calendar [AT13] | T
+- Meow | 2013-? | picture chat [AT13] | P
+- Beauty Box Photo | 2013-? | make-up on a photo [AT13] | L
+- Split Lens 2 | 2013-? | clones yourself in a photo [AT13] | L
+- myMail | 2013-now | mail [AT13] | L
+- Cloze | 2012-now | all contacts and messages [AT13] | B
+- ProxToMe | 2013-? | passes files nearby [AT13] | L
+- Mokriya Craigslist | 2012-? | Craigslist app [AT13] | L
+- Wave Cam | 2013-? | takes the photo when you wave [AT13] | L
+- Field Trip | 2012-2019 | tells you about places as you pass [AT13] | L
+- Blux Lens | 2013-? | one phone fires another's camera [AT13] | L
+- Reebok Fitness | 2013-? | training plans [AT13] | L
+- Instructables | 2005-now | how to make things [AT13] | L
+- Webnote | 2013-? | browser for sharing pieces [AT13] | L
+- Path Input | 2013-? | typing by sliding [AT13] | L
+- Karma (Reddit) | 2013-? | Reddit app [AT13] | P
+- mosaic.io | 2013-? | several devices make one big screen [AT13] | N
+- Text Camera | 2013-? | words on photos [AT13] | L
+- LookAway Player | 2013-? | film stops when you look away [AT13] | U
+- Twitter #music | 2013-2014 | songs people tweet [AT13] | U
+- DJay Crossfader | 2013-2018? | tilt the phone to mix two songs [AT13] | L
+- Osito | 2013-2014? | tells you things before you ask [AT13] | A
+- OpenSignal | 2010-now | phone signal map [AT13] | L
+- External Flash | 2013-? | friends' phones as flashes [AT13] | P
+- VisiTouch | 2013-? | Visio on the phone [AT13] | B
+- AppShopper Social | 2013-? | apps friends use [AT13] | P
+- Socl | 2012-2017 | network by Microsoft [AT13] | P
+- Onavo Protect | 2013-2019 | VPN that watched you [AT13] | L
+- Splitr | 2013-? | a different song in each ear [AT13] | N
+- Everplay | 2012-2018? | shares game recordings [AT13] | P
+- YACReader | 2013-now | comics reader [AT13] | N
+- Tilt Racer | 2013-? | phone as steering wheel [AT13] | N
+- groopic | 2013-? | puts the photographer into the picture [AT13] | L
+- Hangouts | 2013-2022 | messages [AT13] | P
+- Oggl | 2013-2016? | Hipstamatic with sharing [AT13] | P
+- Apps Notifier | 2013-? | watches app prices [AT13] | N
+- myQuests | 2013-? | to-do list [AT13] | T
+- Legato | 2013-? | what to play from your own music [AT13] | L
+- Drive Awake | 2013-? | alarm when your eyes close at the wheel [AT13] | L
+- Glide | 2013-2024? | video messages [AT13] | P
+- SntapCamera | 2013-? | camera without buttons, by gestures [AT13] | L
+- Mentor | 2013-? | pushes you to do put-off things [AT13] | T
+- Recordium | 2013-? | voice recorder with marks [AT13] | L
+- MixBit | 2013-2018? | join other people's clips [AT13] | P
+- ThingLink | 2010-now | links on pictures [AT13] | B
+- Snaptee | 2013-? | photo to T-shirt [AT13] | L
+- Adobe Kuler | 2006-now | colours from the camera [AT13] | N
+- Musyc | 2013-? | music with bouncing shapes [AT13] | G
+- Boxer | 2013-2016 for people | mail [AT13] | L
+- Filedrop | 2013-? | sends files nearby [AT13] | L
+- Office Mobile | 2013-now | Office on the phone [AT13] | L
+- Minutely | 2013-2014? | weather by the minute [AT13] | L
+- Sleep Genius | 2013-? | music for falling asleep [AT13] | L
+- Eventiles | 2013-? | sorts photos into events [AT13] | L
+- TuneMob | 2013-? | many phones play one song together [AT13] | P
+- Narrato | 2013-2016? | journal that fills itself [AT13] | T
+- DuckDuckGo | 2008-now | private search [AT13,T11] | L
+- Wibbitz | 2011-2022? | news turned into short films [AT13] | B
+- TouchCast | 2013-? | film with live web pages in it [AT13] | B
+- Cal (Any.do) | 2013-2017? | calendar [AT13] | T
+- Secret.li | 2012-? | Facebook photos that vanish [AT13] | P
+- Grid | 2013-? | tables with pictures [AT13] | B
+- layrs | 2013-? | photo layers [AT13] | L
+- AndroidScan / CompareEverywhere | 2008-? | scan, compare shops [ADC] | L
+- Beetaun | 2008 | places tagged by users [ADC] | P
+- BioWallet | 2008 | unlock by iris [ADC] | L
+- BreadCrumbz | 2008-2010? | directions made of photographs [ADC] | L
+- CallACab | 2008 | calls a taxi to where you are [ADC] | L
+- City Slikkers | 2008 | game in the street [ADC] | G
+- Commandro | 2008 | where friends are [ADC] | P
+- Cooking Capsules | 2008-? | short cooking films with shopping list [ADC] | L
+- Diggin | 2008 | reads Digg [ADC] | P
+- Dyno | 2008 | measures your car [ADC] | N
+- e-ventr | 2008 | plans a party with friends [ADC] | P
+- Eco2go / ecoRio | 2008-? | carbon from your journeys [ADC] | U
+- Em-Radar | 2008 | storm warnings [ADC] | L
+- fingerprint | 2008 | not described in the list [ADC] | N
+- FreeFamilyWatch | 2008 | where your family is [ADC] | L
+- goCart | 2008-? | scan, find the best price [ADC] | L
+- GolfPlay | 2008 | golf distances [ADC] | N
+- gWalk | 2008 | walking tour that fits your time [ADC] | A
+- HandWx | 2008 | weather for pilots and others [ADC] | N
+- IMEasy | 2008 | chat [ADC] | P
+- Jigsaw | 2008 | puzzle [ADC] | G
+- JOYity | 2008 | games in the street [ADC] | P
+- LifeAware | 2008 | where people are [ADC] | P
+- Locale | 2008-? | phone changes itself by place [ADC] | L
+- Life360 (LReady) | 2008-now | family in an emergency [ADC] | L
+- Marvin | 2008 | not described in the list [ADC] | N
+- Mobeedo | 2008 | facts about where you stand [ADC] | A
+- Multiple Facets IM | 2008 | chat [ADC] | P
+- MyCloset | 2008 | your clothes, photographed [ADC] | L
+- PedNav | 2008 | day plan on foot and by bus [ADC] | L
+- Phonebook 2.0 | 2008 | contacts with their news [ADC] | L
+- PicSay | 2008-? | words on photos [ADC] | L
+- PiggyBack | 2008 | share car journeys [ADC] | P
+- Pocket Journey | 2008 | spoken stories about where you stand [ADC] | L
+- Safety Net | 2008 | calls for help after a crash [ADC] | L
+- SocialMonster | 2008 | friends [ADC] | P
+- SplashPlay | 2008 | learn guitar with lights [ADC] | N
+- Sustain | 2008 | tells you to call friends [ADC] | T
+- SynchroSpot | 2008 | starts things by place [ADC] | L
+- Talkplay | 2008 | voice clips to friends [ADC] | P
+- Teradesk | 2008 | not described in the list [ADC] | N
+- TuneWiki | 2007-2013 | words of the song as it plays [ADC] | L
+- Wikitude | 2008-now | facts over the camera view [ADC] | L
+- Writing Pad (ShapeWriter) | 2008-2010 | typing by sliding [ADC] | L
+
+## Large living services, publications and games
+
+G12 = Google Play best of 2012.
+
+- Afrigadget | 2007-2014 list | African inventions blog [T08] | G
+- AskMen | 2007-2014 list | men's magazine [T08] | G
+- ConcreteLoop | 2007-2014 list | celebrity blog [T08] | G
+- Health.com | 2007-2014 list | health magazine [T08] | G
+- PopSugar | 2007-2014 list | celebrity and shopping magazine [T08] | G
+- ProFootballTalk | 2007-2014 list | American football news [T08] | G
+- Serious Eats | 2007-2014 list | food writing [T08,T10] | G
+- Cylinder Preservation Project | 2007-2014 list | old wax-cylinder recordings [T08] | G
+- Kongregate | 2007-2014 list | browser games [T08,T10] | G
+- Penny Arcade | 2007-2014 list | comic about games [T08] | G
+- Gaia Online | 2007-2014 list | virtual world for teenagers [T08] | P
+- Apartment Therapy | 2007-2014 list | home decoration blog [T08] | G
+- Net-a-Porter | 2007-2014 list | designer clothes shop [T08] | L
+- Star Wars mash-up site | 2007-2014 list | edit film scenes [T07] | G
+- YouTube You Choose 08 | 2007-2014 list | election videos [T07] | G
+- Polling Report | 2007-2014 list | opinion polls [T07] | G
+- LinkedIn | 2007-2014 list | work contacts [T07,T10,P12] | P
+- Tumblr | 2007-2014 list | blogs [T07,T10,C12] | P
+- Twitter | 2007-2014 list | short messages [T07,T09,TA11,C07] | P
+- Flickr | 2007-2014 list | photo sharing [T09] | L
+- Skype | 2007-2014 list | calls and video [T09,TA11] | P
+- Boing Boing | 2007-2014 list | blog [T09] | G
+- OpenTable | 2007-2014 list | books restaurant tables [T09,TA11] | L
+- Google | 2007-2014 list | search [T09] | L
+- YouTube | 2007-2014 list | videos [T09] | L
+- Vimeo | 2007-2014 list | videos [T09,T10] | L
+- Amazon | 2007-2014 list | shop [T09,TA11] | L
+- Netflix | 2007-2014 list | films [T09,TA11,C10] | L
+- Wikipedia | 2007-2014 list | encyclopaedia [T09,TA11] | L
+- Metacritic | 2007-2014 list | averages of reviews [T09] | L
+- Facebook | 2007-2014 list | network [T09,TA11,M09,C07] | P
+- Spotify | 2007-2014 list | music [T09,C09,C11] | L
+- Total Pro Sports | 2007-2014 list | sports blog [T10] | G
+- The Guardian | 2007-2014 list | newspaper [T10] | G
+- The Onion | 2007-2014 list | satire [T10] | G
+- The Daily Beast | 2007-2014 list | news [T10] | G
+- National Geographic | 2007-2014 list | magazine and parks app [T10,A12] | G
+- WikiLeaks | 2007-2014 list | leaked documents [T10] | G
+- Cactus Squid | 2007-2014 list | browser games [T10] | G
+- Pogo | 2007-2014 list | browser games [T10] | G
+- Newgrounds | 2007-2014 list | browser games [T10] | G
+- Games.com | 2007-2014 list | browser games [T10] | G
+- MIT OpenCourseWare | 2007-2014 list | university courses [T10] | L
+- TED | 2007-2014 list | talks [T10,G12] | G
+- Design Mom | 2007-2014 list | blog [T10] | G
+- Sesame Street | 2007-2014 list | children's videos [T10] | G
+- HBO GO | 2007-2014 list | programmes [T11] | L
+- Bleacher Report | 2007-2014 list | sport [T11] | G
+- Grantland | 2007-2014 list | sports writing, closed 2015 [T11] | G
+- Jayski's Silly Season Site | 2007-2014 list | motor racing news [T11] | G
+- Onion Sports Network | 2007-2014 list | satire [T11] | G
+- SB Nation | 2007-2014 list | sports blogs [T11] | G
+- Big Think | 2007-2014 list | ideas videos [T11] | G
+- ScienceDaily | 2007-2014 list | science news [T11] | G
+- Kickstarter | 2007-2014 list | backs projects [T11,C11,C13] | P
+- Airbnb | 2007-2014 list | rooms from people [T11,A12,C10] | P
+- Summer Tomato | 2007-2014 list | food advice blog [T11] | G
+- Zen Habits | 2007-2014 list | blog [T11] | G
+- Pinterest | 2007-2014 list | picture boards [T11,C11,C12] | L
+- Quora | 2007-2014 list | questions and answers [T11,C10] | P
+- The Escapist | 2007-2014 list | games magazine [T11] | G
+- Giant Bomb | 2007-2014 list | games site [T11] | G
+- Touch Arcade | 2007-2014 list | games news [T11] | G
+- Retrocade | 2007-2014 list | old arcade games [T11] | G
+- Khan Academy | 2007-2014 list | lessons [T11,C11,TC12] | L
+- Open Yale Courses | 2007-2014 list | university courses [T11] | L
+- Google Earth | 2007-2014 list | the globe [TA11] | L
+- Weather Channel | 2007-2014 list | weather [TA11,ADC] | L
+- PayPal | 2007-2014 list | payments [TA11] | L
+- WebMD | 2007-2014 list | health facts [TA11] | L
+- SoundHound | 2007-2014 list | names the song, even hummed [TA11] | L
+- Photoshop Express | 2007-2014 list | photo editor [TA11] | L
+- Instagram | 2007-2014 list | photo sharing [TA11,A11,C10] | P
+- IMDb | 2007-2014 list | film facts [TA11,E11] | L
+- ESPN ScoreCenter | 2007-2014 list | scores [TA11] | G
+- Kindle | 2007-2014 list | books [TA11,C09] | L
+- Uber | 2007-2014 list | cars [A12,A14,C10] | P
+- Yahoo | 2007-2014 list | portal app [A13] | L
+- BuzzFeed | 2007-2014 list | news and quizzes [A13,A14,C12] | G
+- NYT Now | 2007-2014 list | short New York Times, closed 2016 [A14] | G
+- Slack | 2007-2014 list | work chat [A14] | B
+- Sketch | 2007-2014 list | design tool [A12,A14] | B
+- Microsoft Word for iPad | 2007-2014 list | writing [A14] | L
+- OneNote | 2007-2014 list | notes [A14] | L
+- OmniFocus 2 | 2007-2014 list | to-do list [A13,A14] | T
+- OmniPlan | 2007-2014 list | project plans [A13] | B
+- iA Writer | 2007-2014 list | writing [A12,A14] | L
+- Lightroom | 2007-2014 list | photo editor [A12] | L
+- DocuSign Ink | 2007-2014 list | sign documents [A12] | L
+- SkyDrive / Google Drive | 2007-2014 list | files [P12] | L
+- Google Maps | 2007-2014 list | maps [C10,C12,TC12] | L
+- Google Chrome | 2007-2014 list | browser [C08] | L
+- Opera Mini | 2007-2014 list | light browser [P12] | L
+- Adobe Reader | 2007-2014 list | reads documents [P12] | L
+- Business Calendar | 2007-2014 list | calendar [P12] | T
+- Alarm Clock Ultra | 2007-2014 list | alarm [P12] | L
+- mSecure | 2007-2014 list | passwords [P12] | L
+- 1Weather | 2007-2014 list | weather [P12] | L
+- Friendcaster | 2007-2014 list | Facebook app [P12] | P
+- Zappos | 2007-2014 list | shoes [G12] | L
+- Expedia | 2007-2014 list | travel [G12] | L
+- Tinder | 2007-2014 list | meeting [TC13,C13] | P
+- Reuters | 2007-2014 list | news [AT13] | G
+- BBC Sport | 2007-2014 list | sport [AT13] | G
+- FIFA | 2007-2014 list | football news [AT13] | G
+- Basecamp | 2007-2014 list | projects at work [AT13] | B
+- VLC | 2007-2014 list | plays any film [AT13] | L
+- Codecademy | 2007-2014 list | teaches programming [C11,C12] | L
+- Coursera | 2007-2014 list | courses [C12] | L
+- Imgur | 2007-2014 list | picture host [C11,C13] | L
+- Reddit | 2007-2014 list | discussion [C12] | P
+- Medium | 2007-2014 list | writing [C12] | P
+- WhatsApp | 2007-2014 list | messages [C12,C13] | P
+- SoundCloud | 2007-2014 list | sounds [C11,C12] | P
+- Scrabble | 2007-2014 list | game | G
+- Angry Birds | 2007-2014 list | game | G
+- Plants vs. Zombies | 2007-2014 list | game | G
+- Doodle Jump | 2007-2014 list | game | G
+- Fruit Ninja | 2007-2014 list | game | G
+- Cut the Rope | 2007-2014 list | game | G
+- Pictureka | 2007-2014 list | game | G
+- GeoDefense Swarm | 2007-2014 list | game | G
+- Osmos | 2007-2014 list | game | G
+- Tiny Tower | 2007-2014 list | game | G
+- Dead Space for iPad | 2007-2014 list | game | G
+- Rayman Jungle Run | 2007-2014 list | game | G
+- The Room | 2007-2014 list | game | G
+- Waking Mars | 2007-2014 list | game | G
+- Letterpress | 2007-2014 list | game | G
+- LIMBO | 2007-2014 list | game | G
+- Bastion | 2007-2014 list | game | G
+- Dungeon Defenders | 2007-2014 list | game | G
+- Trine 2 | 2007-2014 list | game | G
+- Sky Gamblers | 2007-2014 list | game | G
+- Cubemen | 2007-2014 list | game | G
+- Pocket Planes | 2007-2014 list | game | G
+- Battle Nations (shut 2016?) | 2007-2014 list | game | G
+- SpellTower | 2007-2014 list | game | G
+- Botanicula | 2007-2014 list | game | G
+- Amnesia | 2007-2014 list | game | G
+- Catapult King | 2007-2014 list | game | G
+- Tiny Wings | 2007-2014 list | game | G
+- Shark Dash | 2007-2014 list | game | G
+- Outwitters | 2007-2014 list | game | G
+- Beat Sneak Bandit | 2007-2014 list | game | G
+- Ski Safari | 2007-2014 list | game | G
+- Punch Quest | 2007-2014 list | game | G
+- Agent Dash | 2007-2014 list | game | G
+- Granny Smith | 2007-2014 list | game | G
+- CSR Racing | 2007-2014 list | game | G
+- Happy Street | 2007-2014 list | game | G
+- Clash of Clans | 2007-2014 list | game | G
+- Dead Trigger | 2007-2014 list | game | G
+- Eufloria HD | 2007-2014 list | game | G
+- Triple Town | 2007-2014 list | game | G
+- Nihilumbra | 2007-2014 list | game | G
+- Gasketball | 2007-2014 list | game | G
+- Incoboto | 2007-2014 list | game | G
+- Hero Academy | 2007-2014 list | game | G
+- Puzzle Craft | 2007-2014 list | game | G
+- The World Ends with You | 2007-2014 list | game | G
+- Ridiculous Fishing | 2007-2014 list | game | G
+- Device 6 | 2007-2014 list | game | G
+- Oceanhorn | 2007-2014 list | game | G
+- rymdkapsel | 2007-2014 list | game | G
+- Kingdom Rush Frontiers | 2007-2014 list | game | G
+- Infinity Blade (pulled 2018) | 2007-2014 list | game | G
+- Impossible Road | 2007-2014 list | game | G
+- Duet | 2007-2014 list | game | G
+- Boson X | 2007-2014 list | game | G
+- Terraria | 2007-2014 list | game | G
+- The Blockheads | 2007-2014 list | game | G
+- Survivalcraft | 2007-2014 list | game | G
+- Minecraft Pocket Edition | 2007-2014 list | game | G
+- Asphalt 8 | 2007-2014 list | game | G
+- Real Racing | 2007-2014 list | game | G
+- Badland | 2007-2014 list | game | G
+- Frozen Synapse | 2007-2014 list | game | G
+- Clumsy Ninja | 2007-2014 list | game | G
+- Tiny Thief | 2007-2014 list | game | G
+- Robot Unicorn Attack 2 | 2007-2014 list | game | G
+- Threes | 2007-2014 list | game | G
+- Leo's Fortune | 2007-2014 list | game | G
+- Monument Valley | 2007-2014 list | game | G
+- Hearthstone | 2007-2014 list | game | G
+- Hitman GO | 2007-2014 list | game | G
+- Battleheart Legacy | 2007-2014 list | game | G
+- Smash Hit | 2007-2014 list | game | G
+- 80 Days | 2007-2014 list | game | G
+- FTL | 2007-2014 list | game | G
+- Vainglory | 2007-2014 list | game | G
+- World of Tanks Blitz | 2007-2014 list | game | G
+- Thomas Was Alone | 2007-2014 list | game | G
+- Broken Age | 2007-2014 list | game | G
+- Transistor | 2007-2014 list | game | G
+- Flight Control (pulled 2015) | 2007-2014 list | game | G
+- Ramp Champ | 2007-2014 list | game | G
+- Real Soccer 2010 | 2007-2014 list | game | G
+- Rolando 2 | 2007-2014 list | game | G
+- Canabalt | 2007-2014 list | game | G
+- FarmVille | 2007-2014 list | game | G
+- CityVille | 2007-2014 list | game | G
+- Tap Tap Revenge | 2007-2014 list | game | G
+- Jetpack Joyride | 2007-2014 list | game | G
+- Trucks and Skulls | 2007-2014 list | game | G
+- Carcassonne | 2007-2014 list | game | G
+- Pocket Legends | 2007-2014 list | game | G
+- Zen Bound 2 | 2007-2014 list | game | G
+- Words With Friends | 2007-2014 list | game | G
+- Draw Something | 2007-2014 list | game | G
+- Dots | 2007-2014 list | game | G
+- DragonVale | 2007-2014 list | game | G
+- Candy Crush Saga | 2007-2014 list | game | G

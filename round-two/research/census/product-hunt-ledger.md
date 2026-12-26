@@ -1,0 +1,2364 @@
+# Product Hunt ledger (2014 to 2022 consumer launches)
+
+One line per row: name | year of launch | what it did, from the launch's own tagline | code. An x after the year means a public dataset's website check of about May 2024 found the launch's own site down (2015 to 2019 only, and the check is noisy). Votes are in brackets.
+
+Codes: B business or one trade; P needs other people; L something with many users does the job; A an assistant or the phone does it when asked; U unwanted; T list, planner, tracker or reminder; N narrow; G game, media or content; K keep; K? unsure.
+
+Most codes are the researcher's judgement from the tagline and general knowledge, with no search per row. Codes changed after a closer look are listed in product-hunt.md, not here.
+
+Counts: A 67, B 362, G 208, K 16, K? 23, L 1029, N 299, P 192, T 77, U 33. Total 2306.
+
+
+## Part 1. The 125 most-voted consumer launches of each year, 2014 to 2022
+
+
+### 2014
+
+- f.lux | 2014 (6406) | f.lux is makes the color of your computer's display adapt to the... | L
+- Inbox by Google | 2014 (3757) | (register gives no description; judged by name) | K
+- Noizio | 2014 (3068) | Noizio is an ambient sound equalizer that helps you relax and increase... | L
+- Duet Display | 2014 (2776) | Multitask and increase your productivity with Duet Display. Ex-Apple engineers have built... | L
+- Stock Up | 2014 (2310) | (register gives no description; judged by name) | B
+- Evernote Web - Oct 2014 | 2014 (2199) | (register gives no description; judged by name) | L
+- Evernote Web - October 2014 version | 2014 (2173) | (register gives no description; judged by name) | L
+- Bartender | 2014 (1865) | (register gives no description; judged by name) | L
+- Grammarly for Chrome | 2014 (1725) | (register gives no description; judged by name) | L
+- Final | 2014 (1720) | Final eliminates the hassle associated with a cancelled card, fraud, or theft.... | L
+- Writefull | 2014 (1622) | (register gives no description; judged by name) | L
+- Hyperlapse | 2014 (1571) | (register gives no description; judged by name) | L
+- Headspace 2.0 | 2014 (1563) | (register gives no description; judged by name) | L
+- Charlie | 2014 (1561) | (register gives no description; judged by name) | B
+- Spectacle | 2014 (1542) | Move and resize windows with ease. Spectacle provides window control with simple... | L
+- Recordit | 2014 (1446) | (register gives no description; judged by name) | L
+- Robinhood for iOS | 2014 (1427) | Robinhood for iOS is a brand-new app with expansive research and discovery... | L
+- ROBINHOOD FOR IOS | 2014 (1405) | Robinhood for iOS is a brand-new app with expansive research and discovery... | L
+- Pixate | 2014 (1370) | (register gives no description; judged by name) | B
+- OneTab | 2014 (1366) | Save up to 95% memory and reduce tab clutter in Google Chrome.... | L
+- 7 Minute Workout | 2014 (1326) | 7 Minute Workout is is exactly what the name implies, offering 12... | L
+- Coupons at Checkout | 2014 (1262) | (register gives no description; judged by name) | L
+- Caffeine | 2014 (1197) | Caffeine is a tiny menu bar app for Mac that prevents your... | L
+- Point | 2014 (1191) | (register gives no description; judged by name) | L
+- Grammarly | 2014 (1172) | Grammarly solves all of your typo problems in a second. | L
+- Petit Hacks | 2014 (1147) | (register gives no description; judged by name) | B
+- All The Free Stock | 2014 (1134) | (register gives no description; judged by name) | B
+- Apple Watch | 2014 (1124) | (register gives no description; judged by name) | L
+- Sunrise for Mac | 2014 (1037) | (register gives no description; judged by name) | L
+- ReadMe | 2014 (1008) | (register gives no description; judged by name) | B
+- Echo by Amazon | 2014 (1007) | (register gives no description; judged by name) | L
+- Hendo Hoverboard | 2014 (926) | While the Hendo hoverboard is primarily intended to be human-driven, the technology... | N
+- Nomad List 1.0 | 2014 (891) | (register gives no description; judged by name) | L
+- Joker | 2014 (876) | (register gives no description; judged by name) | U
+- Spruce | 2014 (844) | (register gives no description; judged by name) | U
+- Highbrow | 2014 (822) | Highbrow is a learning platform that delivers bite-sized courses straight to people's... | L
+- Freebbble | 2014 (820) | (register gives no description; judged by name) | B
+- Ikea Bekant Standing Desk | 2014 (815) | Ikea Bekant Standing Desk is a motorized standing desk from Ikea. | L
+- Panda 4 | 2014 (814) | (register gives no description; judged by name) | B
+- RescueTime | 2014 (811) | (register gives no description; judged by name) | L
+- Digit | 2014 (801) | (register gives no description; judged by name) | L
+- Mail to Self | 2014 (796) | (register gives no description; judged by name) | L
+- TermsFeed | 2014 (790) | (register gives no description; judged by name) | B
+- Mailbox for Mac (Beta) | 2014 (784) | (register gives no description; judged by name) | L
+- Ethan | 2014 (783) | (register gives no description; judged by name) | U
+- Alfred | 2014 (758) | (register gives no description; judged by name) | L
+- Status | 2014 (746) | (register gives no description; judged by name) | U
+- Flipboard 3.0 | 2014 (745) | (register gives no description; judged by name) | L
+- Hemingway | 2014 (740) | (register gives no description; judged by name) | L
+- The Stocks | 2014 (734) | (register gives no description; judged by name) | B
+- Ulysses III | 2014 (730) | Ulysses provides a pleasant, focused writing experience combined with effective document management,... | L
+- AppStop | 2014 (728) | (register gives no description; judged by name) | N
+- Serendipity by Spotify | 2014 (727) | (register gives no description; judged by name) | G
+- The Great Suspender | 2014 (725) | The Great Suspender is a lightweight chrome extension to help reduce chrome's... | L
+- Google Analytics for iOS | 2014 (713) | (register gives no description; judged by name) | B
+- Product Psychology | 2014 (706) | (register gives no description; judged by name) | B
+- Party with a Local | 2014 (706) | Party with a Local is an app that connects people who want... | P
+- Skypicker | 2014 (704) | (register gives no description; judged by name) | L
+- Google Maps 4.0 | 2014 (702) | (register gives no description; judged by name) | L
+- cmd.fm | 2014 (686) | (register gives no description; judged by name) | G
+- Make App Icon | 2014 (685) | (register gives no description; judged by name) | B
+- ';--have i been pwned? | 2014 (684) | Have I Been Pwned? will inform you if one of your accounts... | L
+- Bond | 2014 (677) | (register gives no description; judged by name) | T
+- Coffee and Power | 2014 (672) | (register gives no description; judged by name) | P
+- Breakout List | 2014 (668) | (register gives no description; judged by name) | B
+- Hocus Focus | 2014 (666) | (register gives no description; judged by name) | N
+- Rocketboard | 2014 (663) | (register gives no description; judged by name) | B
+- Taco | 2014 (658) | (register gives no description; judged by name) | T
+- Navdy | 2014 (649) | Navdy is an innovative head-up display for your car. It makes your... | L
+- Boomerang for Gmail | 2014 (648) | (register gives no description; judged by name) | L
+- Plastc Card | 2014 (647) | (register gives no description; judged by name) | L
+- Overcast | 2014 (641) | (register gives no description; judged by name) | L
+- Clearbit | 2014 (636) | (register gives no description; judged by name) | B
+- Skyscanner | 2014 (628) | (register gives no description; judged by name) | L
+- Partytime | 2014 (612) | (register gives no description; judged by name) | U
+- Remote Year | 2014 (609) | Remote Year brings together groups of inspiring professionals to travel, live, and... | N
+- Reserve | 2014 (609) | (register gives no description; judged by name) | L
+- Lifta Desk Organizer | 2014 (608) | (register gives no description; judged by name) | L
+- MoviePanda | 2014 (604) | (register gives no description; judged by name) | G
+- Norbert | 2014 (604) | (register gives no description; judged by name) | B
+- Font Awesome | 2014 (600) | (register gives no description; judged by name) | B
+- Latergramme | 2014 (589) | (register gives no description; judged by name) | B
+- Minipresso | 2014 (589) | (register gives no description; judged by name) | L
+- Closed Club | 2014 (589) | (register gives no description; judged by name) | B
+- Nibbly | 2014 (588) | (register gives no description; judged by name) | U
+- Hipcamp.com | 2014 (588) | Discover and book tent camping, RV parks, cabins, treehouses, and glamping. | L
+- Nordic Appeal | 2014 (587) | (register gives no description; judged by name) | G
+- Hacker Typer | 2014 (587) | (register gives no description; judged by name) | G
+- Tab Snooze | 2014 (584) | (register gives no description; judged by name) | L
+- Apple Pay | 2014 (583) | (register gives no description; judged by name) | L
+- Hive | 2014 (583) | (register gives no description; judged by name) | U
+- Hipcamp | 2014 (581) | (register gives no description; judged by name) | L
+- The Complete iOS 8 Course | 2014 (578) | (register gives no description; judged by name) | B
+- Drop | 2014 (575) | (register gives no description; judged by name) | U
+- Cosmos Browser | 2014 (570) | (register gives no description; judged by name) | N
+- BetaList | 2014 (568) | (register gives no description; judged by name) | B
+- Jawbone UP3 | 2014 (565) | (register gives no description; judged by name) | L
+- User Onboarding | 2014 (554) | (register gives no description; judged by name) | B
+- Monitorbook | 2014 (554) | (register gives no description; judged by name) | L
+- One Month iOS | 2014 (550) | (register gives no description; judged by name) | B
+- iPhone 6 | 2014 (545) | (register gives no description; judged by name) | L
+- Chart.js | 2014 (542) | (register gives no description; judged by name) | B
+- Karma Go | 2014 (542) | (register gives no description; judged by name) | L
+- OfficeFetish | 2014 (540) | (register gives no description; judged by name) | G
+- Ask Me Anything | 2014 (536) | (register gives no description; judged by name) | P
+- Dashlane Password Changer | 2014 (535) | (register gives no description; judged by name) | K
+- VSCO Cam 4.0 | 2014 (531) | (register gives no description; judged by name) | L
+- Minbox 3 | 2014 (531) | (register gives no description; judged by name) | L
+- Tally | 2014 (530) | (register gives no description; judged by name) | B
+- TestFlight (iOS app) | 2014 (530) | (register gives no description; judged by name) | B
+- SweetAlert | 2014 (528) | (register gives no description; judged by name) | B
+- Traction (Book) | 2014 (526) | (register gives no description; judged by name) | B
+- Pocket Casts | 2014 (525) | (register gives no description; judged by name) | L
+- SumoMe.com | 2014 (518) | (register gives no description; judged by name) | B
+- Tunity | 2014 (517) | Tunity is a free app that allows users to sync their mobile... | K
+- Donger List | 2014 (513) | (register gives no description; judged by name) | G
+- Pushbullet | 2014 (512) | (register gives no description; judged by name) | L
+- Flic | 2014 (511) | (register gives no description; judged by name) | L
+- Primer | 2014 (509) | (register gives no description; judged by name) | B
+- Localize | 2014 (508) | (register gives no description; judged by name) | B
+- Adaptive Backgrounds | 2014 (506) | (register gives no description; judged by name) | B
+- Impossibility! | 2014 (505) | (register gives no description; judged by name) | G
+- The Useless Web | 2014 (504) | (register gives no description; judged by name) | G
+- Foursquare 8.0 | 2014 (504) | (register gives no description; judged by name) | P
+- The Interview | 2014 (503) | (register gives no description; judged by name) | G
+
+### 2015
+
+- CheatSheet | 2015 x (8331) | View Mac keyboard shortcuts in the current application | L
+- Polymail | 2015 (5858) | A simple, beautiful, and powerful email client for Mac | L
+- Browser Popcorn | 2015 x (4366) | Popcorn Time in your browser. Stream movies for free. | G
+- Brain.fm | 2015 (4272) | Music for the brain to improve focus, meditation & sleep | L
+- Medium 2.0 | 2015 (4206) | A new look, app, and features to move thinking forward | L
+- Tesla Powerwall | 2015 x (3818) | Tesla home battery | L
+- Periscope | 2015 (3550) | Explore the world through someone else's eyes | P
+- Boxy | 2015 x (3371) | Inbox by Gmail, finally on your Mac | L
+- Helium | 2015 x (3371) | A floating browser window for your Mac | L
+- Nebia Shower | 2015 (3176) | Better shower, 70% less water | L
+- Nomad List 2.0 | 2015 (3081) | Find the best cities to live and work remotely | L
+- Be My Eyes | 2015 (2770) | Lend your eyes to the blind | L
+- Lily | 2015 x (2750) | A drone with a camera that follows you. Throw it in the... | L
+- Raspberry Pi Zero | 2015 x (2611) | The $5 computer | N
+- Documentary Addict | 2015 (2605) | Largest and best curated collection of documentaries | G
+- Tesla Model X | 2015 x (2544) | Tesla's latest, wicked fast, electric SUV | L
+- Sunrise Meet | 2015 (2357) | The fastest way to schedule a one-to-one meeting | B
+- Plan | 2015 (2311) | A beautiful organizer that integrates into your calendar | T
+- Motion AI | 2015 (2185) | Easily build chatbots to do anything, on any platform! | B
+- M | 2015 (2185) | A personal assistant built inside Facebook Messenger | A
+- WLPPR | 2015 x (2119) | Beautiful mobile wallpapers made from satellite imagery | G
+- Serendipity | 2015 (1961) | Get introduced to someone awesome, every month. | P
+- Bedazzle | 2015 x (1949) | Add rich text to your Tweets | N
+- Tribe 1.0 | 2015 x (1885) | Walkie-talkie re-invented | P
+- How Much To Make An App | 2015 (1878) | *Easily* calculate the cost of a mobile app | B
+- $Cashtags by Square | 2015 (1863) | Get paid via $cashtags for things you do online or in person | L
+- CleanMyMac 3 | 2015 (1856) | Clean, optimize, and maintain your Mac. | L
+- Pocket Listen | 2015 x (1850) | Reading is hard. Listen to articles instead. | L
+- Google Photos | 2015 (1801) | Automatic backup and unlimited storage for all your photos | L
+- Wonder | 2015 (1744) | Your personal research assistant | A
+- Gallery Doctor 2.0 | 2015 x (1741) | Instantly identify the bad & similar photos on your phone | L
+- Jukedeck 2.0 | 2015 x (1739) | Create unique, royalty-free music for your videos, using AI | L
+- Tim Ferriss Experiment | 2015 (1729) | Tim Ferriss' new digital series "Mythbusters meets Jackass" | G
+- Amazon Dash Button | 2015 (1725) | Place it. Press it. Get it. | L
+- eero | 2015 (1715) | Blanket your home in fast, reliable WiFi | L
+- Leanflix | 2015 (1710) | Find the best movies on Netflix, iTunes, Amazon & more | L
+- Twitter Polls | 2015 (1699) | Polls embedded in tweets | P
+- Skuawk Public Domain Photos | 2015 (1669) | A large collection of free and artistically loud photos | G
+- Ship Your Enemies Glitter | 2015 (1663) | Send glitter to the people that deserve it | G
+- Notion | 2015 (1653) | Artificial intelligence-powered email. | L
+- Facebook Messenger | 2015 (1595) | Facebook's standalone Messenger for the web | L
+- Aerial | 2015 (1594) | A beautiful aerial screensaver for your Mac | L
+- SafeDrive | 2015 (1592) | Get rewarded for NOT texting while driving | U
+- Meerkat | 2015 x (1589) | Tweet live video in one click | P
+- Numi | 2015 (1573) | A beautiful calculator app for Mac | L
+- Spark | 2015 (1569) | A smart, fast and free email client for iPhone | L
+- Automatic | 2015 x (1566) | Turn your car into a smart car | L
+- Mac Buyer's Guide | 2015 (1530) | Recommendation on when to buy Apple products | L
+- Launchfeed | 2015 x (1522) | See every product's launch, everywhere. | B
+- Apple TV | 2015 (1514) | New Apple TV running tvOS | L
+- Hemingway Editor 2.0 | 2015 (1502) | An editor that makes your writing bold and clear | L
+- HBO NOW | 2015 x (1496) | Stream HBO online | L
+- Simply Piano | 2015 (1467) | Fast and fun way to learn piano | L
+- Revue | 2015 x (1459) | Easily create an engaging, gorgeous, weekly digest | B
+- Fit Men Cook | 2015 (1453) | Cook once, eat healthy all week. | G
+- Reality Editor | 2015 (1450) | MIT's new app lets you program any object | N
+- MacBook 12" | 2015 (1436) | The new 12" MacBook with a retina display | L
+- 2015 Best Nine | 2015 (1422) | Your best nine Instagram pics from 2015 | L
+- Uncover | 2015 (1415) | Laser cut and customize your MacBook backlight | N
+- PayPal.Me | 2015 (1403) | Request money using your own personalized URL. | L
+- Fantastical 2 for Mac | 2015 (1402) | The calendar app you won't be able to live without | L
+- Throttle | 2015 (1396) | Stop giving out your email address | L
+- beme | 2015 x (1394) | Share video, honestly. A new app by Casey Neistat. | P
+- Netflix Party | 2015 (1378) | Synchronize Netflix playback with friends remotely | L
+- Yeloha | 2015 (1368) | Airbnb for solar power | P
+- Endurance | 2015 (1354) | A small app that boosts your Mac's battery by 20% | L
+- Paperspace | 2015 (1352) | Low cost, fast computer you can access from any web browser | B
+- Instagram 7.5 | 2015 (1333) | Instagram, now with portrait and landscape photos/video | L
+- Letterspace | 2015 x (1317) | A simple note-taking app on iOS & Mac | T
+- Refind | 2015 (1316) | Worth your attention | L
+- Lingvist | 2015 (1314) | Take your language skills to the next level | L
+- Drop to GIF | 2015 (1298) | Super simple movie to GIF conversion | L
+- Padbury Clock Screensaver | 2015 x (1287) | Minimal screensaver for Mac | G
+- EverBlock | 2015 (1273) | Life-sized LEGO's. Blocks to build nearly anything. | N
+- Popcorn Time In Your Browser | 2015 (1268) | Watch movies instantly on the web for free | G
+- Kung Fury | 2015 (1260) | An epic 80s-themed Kung Fu action movie | G
+- Operator | 2015 x (1258) | Looking for something? Make a request and we'll find it. | A
+- Layout by Instagram | 2015 (1254) | Combine multiple photos into a single image | L
+- Desk Hunt | 2015 (1252) | The most inspirational desks and people behind them | G
+- cubic.fm | 2015 (1235) | Save any music you run across, stream all on the same player | L
+- Super | 2015 (1223) | Home ownership, reinvented | L
+- Handwriting.io | 2015 x (1202) | Real handwriting without the pen – no robots, all software | B
+- linkmoji | 2015 (1184) | The emoji URL shortener (.ws) | G
+- Teleport | 2015 x (1180) | Bring your friends to you via Uber | U
+- Unroll.Me for iOS | 2015 (1180) | Unsubscribe from emails with a single swipe | L
+- Messenger Platform | 2015 (1177) | Build apps on top of Facebook Messenger | B
+- Momentary Ink | 2015 (1175) | 100% realistic, custom temporary tattoos | L
+- Airbnb Experiences | 2015 (1172) | Airbnb expands beyond rentals - now hosting Experiences | L
+- Twin Strangers | 2015 (1168) | Find your lookalike from anywhere in the world | P
+- Genius Beta | 2015 (1166) | Annotate the Internet | L
+- Fareness | 2015 (1159) | Discover the lowest airfare for flexible flyers | L
+- Corner | 2015 x (1146) | The fastest way to book flights on your phone | L
+- Dark Sky 5 | 2015 x (1144) | Weather app that predicts if it will rain or snow (and more) | L
+- hike.io | 2015 x (1142) | Find beautiful hikes | L
+- Flatbook | 2015 x (1140) | We pay your rent while you're away, guaranteed. | P
+- Density for iOS | 2015 (1139) | See how busy popular places are in real time. | N
+- Slash Keyboard | 2015 (1133) | A smart iOS keyboard for sharing contacts, GIFs, videos, & … | L
+- Google's Star Wars | 2015 x (1132) | Choose your side of the Force to transform your Google | G
+- Minimums | 2015 (1122) | Most interesting possessions of the most interesting people | G
+- Trim | 2015 (1119) | Manage and cancel your paid subscriptions | L
+- Noisli 2.0 | 2015 (1116) | Improve focus and boost your productivity with ambient noise | L
+- Apple Music | 2015 (1115) | All the ways you love music. All in one place. | L
+- Taylor | 2015 x (1110) | Your personal travel assistant that tells you where to go | A
+- Roger | 2015 (1109) | Talk with your favorite people, walkie-talkie style | P
+- Project Fi | 2015 (1101) | Google's new wireless service | L
+- Google Calendar | 2015 (1096) | Spend less time managing your day, now on iOS | L
+- Luka | 2015 (1094) | A.I. recommending restaurants in SF in a chat interface | A
+- Medium | 2015 (1090) | Everyone's stories, now w/ an inline editor, tags & stream | L
+- BB-8 Droid by Sphero | 2015 (1070) | This is the Droid™ you're looking for | N
+- Google Hangouts | 2015 (1065) | New web app for Google Hangouts cross-device messaging app | L
+- Pebble Time | 2015 x (1047) | New pebble smartwatch (prelaunch) | L
+- HoverCards | 2015 (1047) | Get more content. Open fewer tabs. | U
+- Peel for iPhone 6s | 2015 x (1035) | Peel's super thin case, now for iPhone 6s | L
+- Pexels Videos | 2015 x (1034) | Completely free HD videos you can use everywhere | L
+- Peace | 2015 x (1032) | Speed up web browsing by blocking ads & trackers on iOS 9 | L
+- Google Tone | 2015 (1030) | Exchange URLs with nearby computers (using sound) | K?
+- TelePromptor | 2015 x (1016) | An online teleprompter to make you a better public speaker | L
+- BUSH | 2015 (1011) | Snoop Dogg's latest album, produced by Pharrell | G
+- Volley 2.0 | 2015 x (1007) | A friendly place for helping others | P
+- Graava | 2015 (1006) | The first ever camera that automatically edits its own video | L
+- SmartDesk | 2015 x (994) | The most affordable premium standing desk | L
+- Detox for Facebook | 2015 x (993) | Replace your Facebook feed with PH, HN, DN and more. | L
+- Click and Grow | 2015 (992) | A smart planter for growing herbs and spices | L
+- Spotify Year in Music | 2015 x (991) | Explore your 2015 on Spotify | L
+- PR Stack | 2015 (990) | All the tools you need for PR in one place. | B
+
+### 2016
+
+- Amazon Go | 2016 (7007) | Amazon stores with no lines or checkout | L
+- Prisma | 2016 (6844) | AI that turns your photos into artwork in seconds | L
+- Hardbound | 2016 x (6525) | Stories for curious minds | G
+- Spectacles | 2016 (6160) | Embedded camera sunglasses by Snapchat | L
+- Polymail iOS | 2016 (4950) | Simple, beautiful, powerful email for iOS | L
+- PhotoScan by Google | 2016 (4481) | Photos from the past, meet scanner from the future | L
+- Google Duo | 2016 (4458) | One-to-one video calling. Google's FaceTime competitor. | L
+- Netflix Offline | 2016 (4332) | Watch Netflix anytime without an internet connection | L
+- Unsplash 4.0 | 2016 (4294) | Free (do whatever you want) high-res photos | L
+- Pixabay 2.0 | 2016 x (4147) | Over 1,1 mio free high quality photos and videos | L
+- Privacy.com | 2016 (4095) | Get a new virtual card for every transaction | L
+- Gboard by Google | 2016 (4072) | Google Search, GIFs, emojis & more—right from your keyboard | L
+- Spark for Mac | 2016 (3937) | Beautiful and intelligent email app | L
+- Tribe 2.0 | 2016 x (3707) | Introducing Augmented Messaging™ | P
+- Surface Studio | 2016 x (3641) | A brilliant screen for your ideas, from Microsoft | L
+- AccessURL | 2016 (3371) | Share access to accounts without sending a username/password | N
+- Project Infinite by Dropbox | 2016 (3161) | Access all the files on Dropbox without having to sync | L
+- MacBook Pro | 2016 (3137) | The new MacBook Pro with TouchBar and more | L
+- Pixel by Google | 2016 (3011) | Google's new phones, Pixel and Pixel XL | L
+- Nintendo Classic Mini | 2016 (2910) | The NES is back... but it's mini! | L
+- Bear | 2016 (2895) | A beautiful, flexible writing app for notes and prose | L
+- Google Trips | 2016 (2881) | Exploring the world with all your travel info in one place | K
+- Compressify | 2016 (2686) | Compress video files by 20-60% | L
+- Google Home | 2016 (2640) | Google's Alexa competitor, an in-home voice assistant | L
+- Oristand | 2016 x (2604) | A super affordable, portable standing desk | L
+- Houseparty | 2016 x (2599) | Bringing empathy to online communication | P
+- Instagram 8 | 2016 (2557) | A new look for Instagram | L
+- Truebill | 2016 (2412) | Find your paid subscriptions and cancel with one click | L
+- Airtable 2.0 | 2016 (2399) | Beyond the spreadsheet | B
+- Boomerang Respondable | 2016 (2390) | Write perfect emails with Artificial Intelligence | L
+- Lacona | 2016 (2361) | Fast, simple, powerful keyboard-driven commands for Mac | L
+- Alfred 3 | 2016 (2335) | The Mac's best launcher just got a whole lot better | L
+- Instagram Stories | 2016 x (2298) | Share moments of your day | L
+- Spotify Release Radar | 2016 x (2264) | A personalized playlist of the newest releases, every Friday | L
+- The New Uber Rider App | 2016 x (2154) | Where to? See upfront fares & estimated arrival times | L
+- Ava | 2016 (2152) | Making conversations accessible for the deaf | L
+- Self-Driving Uber | 2016 x (2105) | The world’s first Self-Driving Ubers | L
+- BotList | 2016 (2069) | An app store for bots | B
+- Instagram Live Video | 2016 x (2045) | Broadcast live video to your Instagram Stories | P
+- WALTR 2 | 2016 (2040) | Transfer any content to your iOS device without iTunes | L
+- Air Bonsai | 2016 x (2025) | Levitating Bonsai Trees | G
+- Reddit App | 2016 x (1996) | The official app for Android & iOS. Meow. | L
+- Telegraph | 2016 (1984) | Telegram's answer to Medium | L
+- Deseat.me | 2016 x (1979) | Delete yourself from the internet | K
+- macOS Sierra | 2016 x (1974) | All new OS for your Mac | L
+- Kin Calendar | 2016 (1946) | The simple and connected calendar | T
+- Peach | 2016 (1940) | Keep up with friends and be yourself | P
+- Whale | 2016 x (1937) | Video Q&A with influencers and experts | P
+- CONV. | 2016 x (1932) | Convert YouTube video to MP3, GIF or MP4 | L
+- Snapbots | 2016 x (1867) | Vending machines that dispense Spectacles | N
+- LinkedIn Salary | 2016 (1833) | Discover your earning potential | L
+- Autonomous Sit-to-Stand Desk | 2016 x (1818) | $299 Electric height adjustable standing desk w/ memory pad | L
+- Register to Vote | 2016 x (1815) | Register to vote in 30 seconds by scanning your ID | N
+- Quartz for iPhone | 2016 x (1803) | An ongoing conversation about the news | L
+- The Multiply Pill | 2016 (1798) | Program a custom supplement pill for your health + energy. | N
+- OK Google | 2016 (1793) | Explore over 150 Google Now voice commands in one place | L
+- Airmail 3 | 2016 (1789) | A simple, beautiful email client for Mac and iOS | L
+- The Wall Farm by Click & Grow | 2016 (1786) | The easiest way to grow fresh food indoors sustainably | L
+- Fast.com | 2016 (1772) | Internet speed test, powered by Netflix | L
+- Manual 2.0 | 2016 (1749) | A manual camera for iOS now with RAW images in DNG format | L
+- Tinycards by Duolingo | 2016 (1704) | The future of learning with flashcards, by Duolingo | L
+- ECLIPSE | 2016 x (1677) | Say goodbye to messy cables | L
+- iPhone 7 | 2016 x (1657) | Apple's new iPhone 7 and 7+ | L
+- Pebble 2, Time 2 + All-New Pebble Core | 2016 x (1644) | Two new heart-rate enabled smartwatches + 3G wearable | L
+- Jamboard (Pre-Launch) | 2016 (1621) | Google's new 4K digital whiteboard | B
+- Roam | 2016 (1615) | The first global co-living subscription | N
+- Play (for Medium) | 2016 x (1614) | Listen to Medium Stories with a Chrome Extension | L
+- HacBook Elite | 2016 x (1612) | Fully functional Macintosh for 1/3 the price. | N
+- Twitter Live | 2016 x (1592) | Twitter replaces TV. Watch live events and tweet w/ friend. | P
+- Productivity Tools by Dropbox | 2016 (1576) | Scan, share, collaborate & provide feedback on your ideas | L
+- Places to Work | 2016 x (1546) | See 10,000+ places to work from near you | N
+- QRATES | 2016 (1545) | Vinyl on demand - press your own music onto vinyl | N
+- Snapchat Memories | 2016 x (1543) | Save and search for snaps on Snapchat | L
+- Canary Mail | 2016 (1542) | Easy, elegant email for Mac | L
+- Spotify Daily Mix | 2016 x (1537) | The music you love, minus the effort. Just for you. | L
+- Bobby | 2016 (1533) | Keep track of your subscriptions | L
+- Remedy | 2016 (1508) | Elite doctors at your fingertips. Made affordable by AI. | L
+- Findo | 2016 x (1500) | Your smart search assistant across personal cloud | L
+- Channelkit 2.0 | 2016 (1497) | File your pile into a tidy visual knowledge base | L
+- Background | 2016 x (1491) | Full screen photos from Unsplash for your iPhone | G
+- Gmail 5.0 | 2016 (1485) | A facelift for Gmail on iOS | L
+- BreakSafe Magnetic USB-C Power Cable | 2016 x (1466) | Griffin's safe charging solution for the new MacBook Pro | L
+- Basetrip | 2016 (1465) | All the travel information you need about any country | A
+- Allo and Duo | 2016 (1446) | Google’s new smart messaging and video calling apps | L
+- Moment 3.0 | 2016 x (1433) | Track what apps you use the most on iOS | L
+- Tor Browser 6.0 | 2016 (1428) | Browse the internet anonymously | L
+- Raspberry Pi 3 | 2016 x (1418) | 3nd generation with faster processor, wireless and Bluetooth | N
+- Electric Objects | 2016 x (1406) | Discover and display 15,000 artworks in your home or office | L
+- botwick | 2016 (1392) | Build your own SMS-based text bot | B
+- Pathwright 2 | 2016 x (1387) | A beautiful, personal web app for teaching people anything. | B
+- Overkill | 2016 (1337) | Instantly kill iTunes once it launches | N
+- Leaf | 2016 (1314) | Plug-n'-plant automatic cannabis home grow system | N
+- Namestormy | 2016 (1314) | Weird & wonderful domain alternatives for your project | B
+- Amazon Lex | 2016 (1304) | Build conversational voice & text interfaces | B
+- Mavic Pro | 2016 (1298) | A foldable 4K drone by DJI that fits in your hand | L
+- Expresso | 2016 (1296) | A little tool to improve your writing | L
+- Chatfuel for Messenger | 2016 (1287) | The intuitive bot builder with AI navigation | B
+- Sound Control | 2016 (1277) | App-specific volume control | L
+- Tesla Solar Roof | 2016 x (1277) | Invisible roof tiles that power your home | L
+- Tesla Summon | 2016 x (1270) | Autonomously park & summon Tesla from phone, outside car. | L
+- Pomodoro Time | 2016 x (1265) | Simple Pomodoro timer in your Mac's menu bar | T
+- Visual Beat | 2016 (1258) | Interactive music video | G
+- CUJO | 2016 (1255) | (register gives no description; judged by name) | L
+- Chatfuel | 2016 (1249) | Create chatbots to engage with your audience on messengers | B
+- Adobe Voice 2.0 | 2016 (1221) | Make stunning explainer videos – in minutes. Now on iPhone. | L
+- Panama Papers Map | 2016 (1214) | Panama Papers broken down by country. | G
+- Hop | 2016 x (1207) | The new face of email is fast, elegant, powerful, expressive | L
+- Luka 2.0 | 2016 x (1205) | Messaging app with AI-powered bots | A
+- Muscle Wiki | 2016 x (1199) | Understand your body, simplify your workouts | L
+- Netflix VR | 2016 x (1189) | Like you're in your living room... but you're not. | L
+- Echo Dot by Amazon | 2016 (1184) | Amazon's latest additions to the Echo family. | L
+- Capsule.ai | 2016 (1171) | Remember everywhere you've been | K?
+- Nike HyperAdapt 1.0 | 2016 (1170) | Self-lacing running shoes | L
+- WhatsApp Desktop | 2016 (1169) | WhatsApp, now on your desktop | L
+- Nerdify Bot | 2016 (1169) | First AI-powered tutor bot for Facebook Messenger | A
+- Ghost for Facebook | 2016 (1168) | Productivity app that keeps you invisible on Facebook chat. | N
+- Beme 1.0 | 2016 (1159) | Capture real moments from the world around you | P
+- Google Wifi | 2016 (1158) | A new kind of Wi-Fi system from Google | L
+- Google Photos 2.0 | 2016 (1148) | Free storage & automatic organization for all your memories | L
+- Apple AirPods | 2016 (1140) | Wireless earphones from Apple | L
+- Airbnb Live There | 2016 (1133) | Don’t go there. Live there. | L
+- Idea Hunt | 2016 (1121) | Solve specific challenges for your favorite products | B
+- Telegram Bot Platform 2.0 | 2016 (1119) | A new era of messaging | B
+- Visabot | 2016 (1117) | I help immigrants make America great again! | N
+- Black | 2016 x (1114) | A wallpaper series using shapes and lights. | G
+
+### 2017
+
+- AutoDraw | 2017 (6951) | Autocorrect for drawing, by Google | L
+- Coda | 2017 (5553) | It's a new day for docs | B
+- Firefox Quantum | 2017 (4745) | The newest, fastest version of Firefox yet. | L
+- Not Hotdog | 2017 x (4109) | An app that shows if your food is a hotdog | G
+- iPhone X | 2017 (4093) | Apple’s most advanced iPhone yet with a 5.8" OLED display | L
+- Jamboard | 2017 (4014) | It's like a whiteboard, but waaay better. From Google. | B
+- New Google Calendar | 2017 (3962) | Google is launching a new look + new features for Calendar | L
+- Spotify.me | 2017 (3900) | Beautiful analytics on your Spotify listening habits | L
+- Tesla Semi | 2017 x (3854) | The safest, and most comfortable truck ever made | B
+- Nomad List 3.0 | 2017 (3663) | Find the best place to live, work, and play | L
+- Opera Neon | 2017 (3560) | A concept of tomorrow’s web browser you can play with today. | L
+- DropUnited | 2017 (3248) | Chrome extension removes United from your flight search | U
+- Medium 3.0 | 2017 (2951) | Next step of an exciting new phase and the Partners Program | L
+- AirMeasure | 2017 (2828) | The ultimate augmented reality measuring toolkit | L
+- The New Headspace | 2017 x (2555) | Learn to meditate and live mindfully | L
+- Trello Desktop for Mac | 2017 x (2522) | Get More Done Without Distractions | T
+- Telegram 4.0 | 2017 (2502) | The best messenger for every platform | L
+- Essential | 2017 x (2446) | New phone and 360 camera by Andy Rubin | L
+- YouTube TV | 2017 (2444) | YouTube takes on the cable TV providers | L
+- Google Earth | 2017 (2346) | The new Google Earth | L
+- GIPHY Says | 2017 x (2311) | Giphy's new camera app turns your words into GIFs! | L
+- AirMeasure | 2017 (2303) | Turn your phone into a ruler with the power of AR | L
+- Your Time Capsule by Spotify | 2017 x (2262) | Throw it back with nostalgic tracks picked just for you. | L
+- Petal | 2017 (2253) | A simple, no-fee credit card | L
+- Hoodmaps | 2017 (2223) | Crowdsourced neighborhood maps to navigate a city | L
+- Sick Day Box | 2017 x (2203) | Everything you need to survive a sick day in one kit. | N
+- extensions.af | 2017 x (2183) | A site to find the dopest Chrome extensions out there | B
+- Nuage Email | 2017 x (2134) | Create a custom address linked to your Gmail | L
+- Onion Browser | 2017 (2127) | A Tor browser for iOS. Browse the web anonymously. | L
+- Amazon Chime | 2017 (2113) | Frustration-free video calls. Amazon's Skype competitor. | B
+- Paper Signals by Google | 2017 (2110) | Build-it-yourself objects that you control with your voice. | N
+- Uber Movement | 2017 (2106) | Access to anonymized data from over 2 billion Uber trips | B
+- gofccyourself.com | 2017 x (2043) | Urge the FCC to keep strong Title II Net Neutrality rules | N
+- Nomad Gear | 2017 (2042) | The best gear for digital nomads as voted by you | N
+- Adobe Scan | 2017 x (1944) | Adobe's free scan app with text recognition superpowers | L
+- Visual Biographies | 2017 x (1942) | Timelines of amazing lives for visual learners | G
+- Poly by Google | 2017 x (1937) | Explore the world of 3D | B
+- Sky torrents | 2017 (1924) | Privacy-focused, ad-free, non-tracking torrent search engine | G
+- Descript | 2017 (1871) | Text-based audio editor and automated transcription | L
+- Steps | 2017 x (1857) | Beat social anxiety with small challenges | K?
+- Pinterest Lens | 2017 x (1794) | Shazam for objects in the real world | L
+- Clips by Apple | 2017 (1729) | A new iOS app for making and sharing fun social videos | L
+- Fin | 2017 x (1698) | A new kind of assistant that runs in the cloud | A
+- Flymble | 2017 x (1695) | Book a flight for 1/10 of the cost upfront. | L
+- Pi Charging | 2017 x (1673) | The world's first contactless, wireless charger. | L
+- Uber Elevate | 2017 x (1656) | The future of on-demand urban air transportation by UBER | N
+- The Grammarly Keyboard for iOS | 2017 (1640) | Grammarly launches new iOS keyboard for better writing | L
+- Tetra | 2017 (1624) | Automatic note taker for phone calls | L
+- TextingStory | 2017 (1616) | Start a text conversation online and with the help of TextingStory create... | L
+- New Google Assistant | 2017 (1586) | From Google Home to your phone, including Google Lens | L
+- Medium Membership | 2017 (1554) | $5/month for an ad-free experience with premium content | L
+- Outflow 3.0 | 2017 (1553) | An app to keep track of all your subscriptions | L
+- Android 8.0 Oreo | 2017 (1546) | Smarter, faster, more powerful and sweeter than ever | L
+- Amazon Comprehend | 2017 (1529) | Discover insights and relationships in text | B
+- Facebook Spaces | 2017 (1487) | Facebook's social Virtual Reality platform is here! | P
+- Quora Video | 2017 (1431) | Experimental beta of native support for video on Quora | L
+- Amazon AR view | 2017 (1431) | Try products in your home before you buy them | L
+- Amazon Prime Rewards Card | 2017 (1426) | Get 5% cashback on all Amazon purchases | L
+- Google Voice | 2017 (1426) | Ringing in 2017 | L
+- Send by Firefox | 2017 (1415) | Share large files online, encrypted for free | L
+- Made With ARKit | 2017 x (1394) | Hand-picked curation of the coolest stuff made with ARKit | B
+- Watch by Facebook | 2017 (1384) | "Facebook TV" has arrived. A new platform for shows. | L
+- Magic Spreadsheet | 2017 (1379) | Human workforce and AI plugged into your Google Spreadsheets | B
+- Robinhood for Web | 2017 x (1374) | Robinhood launches new web product, passes 3M users | L
+- Fact Check by Google | 2017 (1372) | Google fights fake news in search with 'fact check' | L
+- Messenger Platform 2.0 | 2017 x (1369) | Discovery, chat extensions, and richer experiences | B
+- Progress | 2017 (1369) | See your body change over time | T
+- Ecoisme 2.0 | 2017 (1364) | A smart energy monitor for your home appliances | L
+- Your 2017 Wrapped by Spotify | 2017 x (1359) | Relive all the music you discovered and loved in 2017. | L
+- Snap Map | 2017 (1327) | A whole new way to explore the world, by Snapchat | P
+- Lilium | 2017 (1326) | The world’s first electric vertical take-⁠off / landing jet | N
+- Snap Art | 2017 x (1319) | Snap's augmented reality platform | G
+- Highlight | 2017 x (1313) | "Highlight" physical books through conductive pages | N
+- Whale 1.0 | 2017 x (1310) | Video Q&A w/ influencers + experts Now w/ comments! | P
+- Gone | 2017 (1289) | An ephemeral to-do list | T
+- Nokia 3310 | 2017 x (1277) | A modern classic reimagined | L
+- Medium Series | 2017 (1262) | A new type of story on Medium | L
+- Microsoft Surface Laptop | 2017 x (1256) | Microsoft's answer to the MacBook Air | L
+- Idea Generator | 2017 x (1250) | Level up the quantity and quality of your ideation sessions. | B
+- 1Password 7.0 for iOS | 2017 (1245) | Secure password manager and digital wallet. | L
+- Scoop | 2017 x (1243) | Watch soon-to-release movies and provide feedback. | P
+- Cool Cousin | 2017 x (1210) | Shaking up the travel world with good old human connection | P
+- Square Register | 2017 (1206) | A fully integrated point of sale (POS) system | B
+- Plotagraph | 2017 x (1204) | Animate your static photographs in an intuitive way | L
+- Get Free Fucking WiFi | 2017 (1203) | Find the best fucking WiFi just around the corner. | L
+- Bliss | 2017 x (1201) | Fly anywhere for $0 upfront | L
+- Honeydue | 2017 (1185) | The simplest way to manage money, together | L
+- Bobby 2.0 | 2017 x (1181) | Keep track of your subscriptions | L
+- Snappr Photo Analyzer | 2017 (1180) | AI that tells you if your profile pic is actually any good | L
+- Track Trump | 2017 (1176) | Track Trump's first 100 Days | G
+- Seeing AI | 2017 (1174) | Talking camera for the blind, by Microsoft | L
+- Notebook for Mac | 2017 (1169) | The beautifully simple note-taking app from Zoho. Now on Mac | L
+- Will Robots Take My Job? | 2017 (1161) | Find out how susceptible is your job to computerization | G
+- Morning Recovery | 2017 (1161) | Helps detox and counter the negative effects of alcohol | N
+- peek | 2017 (1157) | Hyperlocal live stream platform | P
+- Consulting Stash | 2017 x (1156) | Discover 150+ carefully curated resources for consultants | B
+- Flipboard 4.0 | 2017 (1153) | Personalize deeper with smart magazines | L
+- 6 Minute intro to AI | 2017 x (1153) | A good looking introduction to everything AI | G
+- Amazon Key | 2017 (1152) | An in-home security camera and smart lock | L
+- Puppr | 2017 (1144) | Teach your dog new tricks with the Puppr dog training app! | L
+- Care by Volvo | 2017 (1140) | Have your own car, without the hassles of car ownership | N
+- Mixmax Calendar | 2017 (1132) | The fastest way to schedule meetings with anyone, anywhere | B
+- Echo Show | 2017 (1131) | Amazon Echo now has a screen | L
+- iMac Pro | 2017 (1130) | The most powerful iMac ever made | L
+- Google Pixel 2 | 2017 (1125) | Ask more of your phone. | L
+- Suggestions from M | 2017 (1125) | Facebook Messenger AI assistant now open to everyone in US | A
+- Ten Years Ago | 2017 x (1119) | See what was happening on the Internet ten years ago | U
+- Jammy Guitar | 2017 x (1117) | Portable steel string digital guitar made to play anywhere | N
+- Dreem | 2017 x (1114) | A solution that acts on your brain to enhance sleep. | L
+- Twitter Threads | 2017 (1113) | Twitter introduces a built-in Tweetstorm feature | L
+- Converse | 2017 (1112) | Turn your iPhone into a translation device | L
+- Prisma Labs | 2017 x (1107) | Build more Intelligent apps with the power of deep learning | B
+- Miimo | 2017 (1106) | Robot lawn mower, by Honda. | L
+- Floating Cloud | 2017 (1098) | A magnetically levitating ambient lamp. | N
+- DoNotPay 2.0 | 2017 (1091) | The world's first robot lawyer expands to 1,000 legal areas | L
+- Sony Digital Paper | 2017 (1078) | Reinventing paper. Sony's e-ink tablet. | L
+- New Google Photos | 2017 (1071) | Shared suggestions, libraries and photo books | L
+- Google ARCore | 2017 (1071) | Google Augmented Reality SDK | B
+- My Time Zone | 2017 x (1059) | Automatic time zone conversion tool | L
+- Google Maps Timeline | 2017 (1058) | Rediscover all places you've been by exploring your timeline | L
+- Apple HomePod | 2017 (1056) | The new home entertainment system by Apple | L
+- Swiipe News | 2017 x (1052) | A different take on viewing the headlines by a 14-year-old | L
+- vu | 2017 (1044) | Dead simple Instagram client for Mac | L
+- reMarkable | 2017 (1041) | The paper tablet for people who prefer paper. | L
+- Mac App Advisor by Setapp | 2017 (1033) | Leverages AI to launch the Setapp recommendation system | L
+
+### 2018
+
+- New Gmail | 2018 x (3662) | The new version of Gmail web | L
+- CleanMyMac X | 2018 (2984) | Keep your Mac clean, fast, and secure in two clicks. | L
+- Pages | 2018 (2943) | The best web pages around | B
+- TransferWise Debit Card | 2018 (2479) | A bright green card to save you money when you pay abroad | L
+- BuzzFeed Reviews | 2018 (2423) | The best things at 3 price points. A Wirecutter competitor. | L
+- Ghost 2.0 | 2018 (2370) | New editor, more power, more flexibility | B
+- Google News | 2018 (2045) | An all-new Google News powered by AI | L
+- Courseroot | 2018 x (2032) | Biggest online course database on the web | L
+- #twinning | 2018 x (1924) | Snap a selfie and see your celebrity look-alike | G
+- Donut Dog | 2018 x (1916) | Feed your focus, starve distractions! | T
+- Typeform 2.0 | 2018 (1885) | Build beautiful conversational forms, surveys and more | B
+- Intel Vaunt | 2018 (1826) | Smart Glasses that look normal | L
+- Notion for Android | 2018 (1773) | The all-in-one workspace - notes, tasks, wikis, & databases | L
+- Google Tasks for Mobile | 2018 (1655) | Any task, any goal. Get things done. | T
+- Die With Me | 2018 (1644) | Chat with strangers when you have less than 5% battery | P
+- Make OS X Great Again | 2018 (1638) | Fix the things that make OS X annoying | L
+- OneSoil Map | 2018 (1619) | Fields and crops detected by machines | B
+- StopAd PRO | 2018 x (1595) | The ultimate ad blocker for Windows and Mac. | L
+- Graphite | 2018 (1535) | Decentralized and encrypted alternative to Google docs | L
+- Visa List 1.0 | 2018 x (1449) | Know where you can travel with your passport tension free | A
+- Gemini Photos | 2018 (1423) | Clean up your Camera Roll | L
+- Have I Been Sold? | 2018 (1394) | Check if your email address was sold without permission | N
+- Blurt | 2018 (1381) | Writing tool optimized for productivity and focus | L
+- Focals by North | 2018 x (1360) | Glasses with a holographic display only you can see | L
+- EverCam | 2018 x (1319) | The wirefree security cam with 365-day battery life | L
+- Left | 2018 (1305) | A minimalist multi-platform text editor | L
+- Effortless | 2018 (1302) | Stay focused and beat procrastination on your Mac. | T
+- History Search | 2018 (1289) | Your filesystem for the web | K?
+- Google Arts & Culture | 2018 (1263) | Take a selfie and see which historical artwork you resemble | L
+- Facehub | 2018 x (1257) | AI for real time face-to-face swap on iPhone | L
+- Wanna Nails | 2018 (1240) | First AR nail polish try-on | L
+- Studddent | 2018 x (1238) | Curated list of online discounts for students | L
+- The F*cking Weather | 2018 x (1224) | A weather app for people who hate weather apps. | L
+- Nomadpick | 2018 (1204) | 200+ resources & tools for Digital Nomads & Travelers | N
+- Financial Independence Calculator | 2018 x (1177) | How early can you retire if you move to another place? | N
+- Measure | 2018 x (1168) | Measure anything with your phone. Made by Google. | L
+- Space Grey Accessories, from Apple | 2018 (1158) | Keyboard, mouse, and trackpad in the best color ⌨ | N
+- Square for Restaurants | 2018 (1088) | Full service at full speed | B
+- AirBar | 2018 x (1084) | Connect to your AirPods in a click | L
+- Fireflies.ai for Meetings | 2018 (1084) | Record, transcribe and search your calls | B
+- No Lick Music | 2018 x (1072) | Five no copyright tracks every week. Unsplash for music. | B
+- DuckDuckGo Privacy App & Extension | 2018 (1035) | Privacy, simplified. Available on all major platforms. | L
+- everyday | 2018 (1027) | Simple and beautiful habit tracker for iOS, Android and Web | T
+- SearchCam | 2018 (1027) | CTRL+F for real world | K?
+- Robinhood Checking & Savings | 2018 x (1017) | Earn 3% on your money. Pay no fees. | L
+- Customized Travel Poster | 2018 (1017) | A personalized map to remember a special trip | N
+- Weava for Desktop | 2018 (1003) | Organize your research and notes beautifully | L
+- IRL Glasses | 2018 x (1001) | Live IRL (In Real Life) and see everything except screens | N
+- Curie | 2018 (974) | Your personal posture trainer at work | L
+- Spectacles v2 | 2018 x (959) | Sunglasses that capture your world, the way you see it. | L
+- MacBook Alarm | 2018 (958) | Laptop Theft Protection | N
+- Emoji Builder | 2018 (954) | Create your own emoji in no time | L
+- Berkanan | 2018 (948) | Chat with people nearby. Even offline, on an . | P
+- DomainWatch | 2018 x (939) | Domain Monitoring Made Easy | B
+- Must 2.0 | 2018 (938) | Social network for movie hunters | P
+- Snap Visual Search | 2018 (937) | Search for products and buy from Amazon via Snap's camera | L
+- Airbnb Plus | 2018 (934) | All the comforts of home, plus more. | L
+- SliceCharge | 2018 x (920) | Slimmest 3 in 1 Apple device wireless charger | L
+- DJI Mavic Air | 2018 (911) | Built to go wherever adventure takes you | L
+- Spend Bill Gates' Money | 2018 x (907) | Find out what and all you can buy with Bill's money | G
+- Just a Line | 2018 (893) | Make simple drawings in AR, by Google | G
+- AI Cheatsheet | 2018 (892) | A tool to help you ace AI basics | B
+- Reflect Step I: Face Swap | 2018 (875) | AI-powered face swap | L
+- Facebook Clear History | 2018 (867) | Delete data that Facebook has collected on you | L
+- VIDEOASK by Typeform | 2018 (858) | A ridiculously simple way to get feedback | B
+- Neighbourly by Google | 2018 x (853) | Your neighbourhood questions, answered | P
+- Weekendflights | 2018 (847) | Find the cheapest weekend flights with one click | L
+- Domainz.io | 2018 (840) | Premium domains, for not so premium prices | B
+- Masterworks | 2018 (834) | Invest in the world’s most valuable paintings. | N
+- Burner Mail | 2018 (834) | Stop giving away your personal information | L
+- Uber Bike | 2018 (828) | On-demand electric bikes for commuting and exploring | L
+- Wysa | 2018 (826) | Your 4 am friend and life coach in an anonymous AI bot | L
+- Nomad Flights | 2018 x (824) | Cheap flight alerts for digital nomads | L
+- Openmind | 2018 (814) | Learn faster with 1-on-1 mentoring from an expert | P
+- RemoteList | 2018 x (810) | Curating job boards for digital nomads. | B
+- Flash | 2018 x (809) | A speed reading web app | L
+- Flowlingo | 2018 (809) | Get fluent in a language through content immersion | K?
+- Cake Browser | 2018 x (808) | The world's first swipeable mobile web browser. | U
+- Calendly for Chrome | 2018 (807) | Schedule meetings without leaving your inbox | B
+- Wyze Cam | 2018 (807) | $20 security cam - more intelligent, echo support, & IFTTT | L
+- Covve | 2018 (806) | Your AI-powered contacts assistant | N
+- Luminar 3 | 2018 (805) | Photo editing app with AI built in | L
+- Lumen | 2018 (804) | Hack your metabolism & lose weight | N
+- The Unarchiver 4.0 | 2018 x (799) | Open any archive in seconds | L
+- Grids 5.0 | 2018 (797) | Experience Instagram in beautiful ways on desktop | L
+- The History of Everything | 2018 x (796) | Explore events from the BigBang to the birth of the Internet | G
+- Surface Hub 2 | 2018 (796) | Meet Surface Hub 2, the future of collaboration | B
+- Google Earth Studio | 2018 (796) | Let the world tell your story | B
+- Bunk | 2018 (796) | 100% wireless, hot-swappable smartphone battery | N
+- Mozilla Facebook Container | 2018 (793) | Take control of all your Facebook data | L
+- Darkdocs | 2018 x (786) | Dark mode for Google Docs | L
+- LINER 5 | 2018 (785) | The best web highlighter just got better | L
+- Digital Socrates | 2018 (783) | Questions to train your mind. | G
+- Smartians | 2018 (781) | Build your own smart home | N
+- Watch Your Hack | 2018 (777) | A manual to protect yourself against hackers | G
+- XPRESSO | 2018 x (776) | Your own all-purpose animated avatar | L
+- Pennywise | 2018 (775) | Desktop application to open anything in a floating window | L
+- Mute Intercom | 2018 x (771) | Mute annoying sounds from Intercom | B
+- Service for Hotels | 2018 x (771) | We monitor your hotel rate and if it drops, rebook you. | K?
+- Where’s Waldo? | 2018 (767) | Find him in Google Maps | G
+- June.ai | 2018 (762) | A communication hub that replaces email | U
+- Storybeat | 2018 (762) | Add music to your stories | L
+- Camma | 2018 x (754) | Add notes to real objects with powerful computer vision | K?
+- Pathrise | 2018 (752) | Career coaching for students, free until you get a job | B
+- Visible | 2018 (750) | It's phone service. In an app. | L
+- Paste for iOS | 2018 (749) | Cloud clipboard time machine for Mac and iOS | L
+- Notepad by ClickUp | 2018 (748) | Capture Ideas and Action Items with Notepad | T
+- The Beanbag Reinvented | 2018 (745) | A modular beanbag for stress, anxiety and all day relaxation | N
+- Ski Resort List | 2018 (737) | Find the best ski resorts for you | N
+- JUMP | 2018 (726) | Electrified, dockless bike rentals | L
+- Lensa | 2018 x (721) | AI powered photo editing app | L
+- ICON Home | 2018 (713) | 3D printed housing in 24 hours | N
+- The Peel Super Thin Wireless Charger | 2018 x (702) | A beautifully simple wireless charger for iPhone and Android | L
+- Searchable GDPR | 2018 (701) | Easily search in the official GDPR text thanks to Algolia | B
+- Uber Health | 2018 x (699) | Cost-efficient, reliable transportation for patients | B
+- Create A Signature | 2018 (698) | Simplest way to customize a professional email signature | B
+- Timetaco | 2018 (690) | Create your own countdowns, as easy as 3, 2, 1 | T
+- Couch Potato | 2018 x (690) | The world’s first sit-tracker | T
+- How HTTPS Works | 2018 (690) | We want to tail you how HTTPS works. In a comic. | B
+- Unspiration | 2018 (676) | Products for pessimists | G
+- Tonal | 2018 (674) | Machine learning digital gym + personal training built in | L
+- Packr | 2018 (671) | A simple, easy to use packing list for each trip | T
+- Gumshoe | 2018 (667) | The first shoe made from chewing gum | N
+- Pocket 7.0 | 2018 (662) | Save and read news, articles, & videos that fuel your mind | L
+- Where is Starman? | 2018 (661) | Track the whereabouts of Elon's Roadster in space | G
+
+### 2019
+
+- Feather 3.0 | 2019 (6891) | Furniture that changes with you. | N
+- This Person Does Not Exist | 2019 (2527) | Computer generated people - refresh to get a new one | G
+- 2019 Wrapped by Spotify | 2019 (2291) | The songs you loved most this year, all wrapped up. | L
+- Raspberry Pi 4 | 2019 x (2165) | Your new desktop computer from $35 | N
+- Bookipi | 2019 (1938) | Clean, simple way to save money with an app | B
+- remove.bg for Photoshop | 2019 (1877) | Remove the background of any image 100% automatically | B
+- Golden | 2019 x (1837) | Mapping human knowledge with AI | U
+- Netflix Hangouts | 2019 (1757) | Watch Netflix at work by faking a conference call | G
+- Bounce | 2019 (1735) | Store your bags/luggage in local hotels & shops | L
+- Fuzion | 2019 (1707) | Create stunning portraits and visuals from your iPhone | L
+- Snapboard | 2019 (1689) | An editable/hackable dashboard - unlimited & free | B
+- Clockwise | 2019 (1597) | Making your calendar work for you. | B
+- Blink | 2019 x (1584) | Strengthen your eyesight with eye tracking | N
+- Cocoon | 2019 (1566) | A private app for the most important people in your life | P
+- SoMo | 2019 x (1526) | One stop transportation shop | L
+- Omni Calculator 2.0 | 2019 (1479) | Your life in 777 free calculators | L
+- Onyx | 2019 x (1430) | The fitness app that watches you | K
+- Notion 2.3 | 2019 (1425) | Notions big update, now with Evernote import and web clipper | L
+- Tesla Model Y | 2019 x (1384) | The new SUV by Tesla starting at $39K | L
+- Norm | 2019 (1347) | A solid-stone desk with built-in tech to get more done | N
+- Lazy | 2019 (1331) | Keyboard-driven commands to manage your surroundings directly from your mac. Meet the... | L
+- 1.1.1.1 Warp | 2019 (1327) | Free VPN by Cloudflare for iOS and Android | L
+- AirPods Pro | 2019 (1303) | New AirPods with active noise cancellation | L
+- Wanna Kicks | 2019 (1194) | Try on and shop footwear in AR! | L
+- SwiftCV | 2019 (1182) | Create beautiful & responsive web resumes in minutes | B
+- Visa List 2.0 | 2019 x (1180) | Find travel freedom & explore the world with your passport | A
+- Rent the Backyard | 2019 (1129) | Get an apartment in your backyard at no cost to you | N
+- Gooroo | 2019 (1104) | Tutoring subscription featuring personalized matching | N
+- AirPods 2.0 | 2019 (1087) | Now with 50% more talk time, hands-free Siri, and more | L
+- Zero Width Shortener | 2019 (1083) | Shorten URLs with zero-width characters | G
+- Dclouds | 2019 (1061) | Blockchain-based alternative to iCloud. | U
+- Leave Me Alone 2.0 | 2019 (1051) | Easily unsubscribe from unwanted emails | L
+- Flotato | 2019 (1046) | Instantly create native, light Mac apps for any web app | L
+- What to Eat in | 2019 (1043) | Discover what real locals eat all around the world | A
+- Tempo | 2019 (1040) | The email client that helps you focus | L
+- MacMenuBar | 2019 (1031) | A curated directory of 200+ Mac menu bar apps | G
+- The Product Person | 2019 x (1026) | 100+ curated articles to 10x your product skills | B
+- Budget Meal Planner | 2019 (1023) | Eat for $5 a Day | A
+- Dwellito 2.0 | 2019 (1016) | Browse and buy modular homes shipped within weeks | N
+- SideNotes | 2019 (1008) | Clean notes with superpowers on the side of your monitor | L
+- Spotify Stations | 2019 x (998) | Easily create stations for all the music you love | L
+- Weekendr | 2019 (996) | Curated Friday to Sunday roundtrip flight emails under $300 | L
+- MacBook Pro 16" | 2019 (994) | The most powerful MacBook with a new keyboard | L
+- Bethevalley | 2019 (970) | Don’t just watch Silicon Valley, be the Valley. | G
+- NightOwl | 2019 (969) | Easily toggle your Macs Dark Mode with this menubar app. | L
+- Nokia 2720 Flip | 2019 x (939) | The classic flip is back with 4G | L
+- Loom PRO | 2019 (937) | Supercharge the way you communicate with quick videos. | L
+- Zenia | 2019 x (919) | Your AI virtual yoga assistant | K
+- Guard | 2019 x (918) | An AI that reads privacy policies for you | K?
+- Notion Charts | 2019 (908) | Generate embeddable charts, beautifully optimized for Notion | B
+- AnyTrans for Android | 2019 (903) | Best Android manager to manage all your data and files | L
+- Moises | 2019 (895) | Separate audio tracks using state-of-the-art AI algorithm | L
+- DPTH | 2019 (894) | Get a 3D photo from any picture using AI | L
+- BentenSound | 2019 x (893) | Free stock music for your videos. Unsplash for music. | B
+- Handl | 2019 (883) | Turn paper documents into structured data | B
+- TLDR This | 2019 x (865) | Automatically summarize any article or webpage in a click. | A
+- Focusmate | 2019 x (849) | Distraction-free productivity via virtual coworking | P
+- Toast | 2019 (838) | Browser Tab Organizer | L
+- Polydust | 2019 x (836) | 3D polygon modeling finally meets iPad | N
+- Trove | 2019 (819) | Privacy-focused bookmark manager to save anything from web | L
+- Liquid Focus | 2019 (812) | Safe, clean, and effective smart drink for focus | N
+- Multi Email Forward by cloudHQ 2.0 | 2019 (812) | Automate forwarding all your Gmail emails to another email | L
+- 1.1.1.1 + WARP | 2019 (808) | The free app that makes your Internet faster. | L
+- Whereby | 2019 (805) | Freedom to work from anywhere. | L
+- Hacker Feed | 2019 x (798) | Modern iOS app for reading Hacker News | N
+- Mubert 3.0 | 2019 (795) | Radio for Generation Z | L
+- Mochi | 2019 (789) | Take notes in markdown, review them with spaced repetition | L
+- Direct Flights | 2019 (785) | Explore all non-stop flights from any airport | L
+- Airbnb Adventures | 2019 (781) | Hosted journeys to extraordinary places | L
+- Apple Music Web App | 2019 (772) | Apple Music is now available to stream on the web | L
+- Backtrack | 2019 x (772) | Record audio from the past | K?
+- PDF.to | 2019 (772) | PDF to Word, PDF to Excel, PDF to JPG, & Compress PDF | L
+- StepShot Guides PRO | 2019 x (771) | Create guides and video tutorials with no hassle | B
+- WorkspacePro | 2019 (770) | Launch a bunch of macOS apps just with 1 shortcut or click! | N
+- Really Good Questions | 2019 x (764) | Find curious questions powered by Twitter’s brightest minds. | G
+- The New Microsoft Office | 2019 (759) | One app for Word, Excel, and Powerpoint | L
+- How much does it cost to build an app? | 2019 x (756) | Find out how much it costs to build an app in 2019 | B
+- Veamly | 2019 x (753) | Unify your productivity apps into one desktop app | B
+- uphere.space | 2019 x (750) | Realtime tracking and prediction for thousands of satellites | L
+- NeuralCam | 2019 (748) | Night Mode photography on all iPhones & iPhone 11 Ultra Wide | L
+- Space Lens | 2019 (742) | Discover what’s taking up space on your Mac | L
+- Rally Rd. 2.0 | 2019 x (736) | Investments of the rich, now available to all | N
+- Actual Budget | 2019 (725) | Robust and simple budgeting that works | L
+- Freetrade | 2019 (724) | Invest in stocks & ETFs for free, get started in seconds. | L
+- Fluent Forever | 2019 (706) | Learn any language using neuroscience | L
+- MyPodium | 2019 x (704) | Share your voice and be prepared to get booed or cheered! | P
+- FlexTILT Head 3D | 2019 (701) | A 3d printed tripod head by Edelkrone | N
+- FitMind | 2019 (695) | A science-based meditation training app | L
+- Spark 2.5 | 2019 (694) | Love your email again | L
+- Juice for macOS | 2019 (690) | The missing Bluetooth manager for macOS you always wanted. | L
+- Kickstart | 2019 (669) | Improve the quality of your life by maintaining good habits | T
+- Cover Letter Emails | 2019 (665) | Better cover letters in your job search | A
+- TED 6.0 | 2019 (662) | Stay curious, informed and inspired | L
+- FlexTime | 2019 x (662) | Simulate a FaceTime call with your favorite celebrity | G
+- Pocket Biases | 2019 (659) | Every cognitive bias in your pocket. | G
+- Mouseless | 2019 (659) | Unleash your keyboard's superpower | N
+- Mate Translate for Netflix | 2019 (659) | Learn 103 languages while watching Netflix | L
+- Versus | 2019 (657) | Find popular alternatives to anything in a jiffy | L
+- Birthdays Reminder | 2019 x (654) | So now you can finally delete your Facebook account | T
+- Habit | 2019 x (651) | A simple habit tracker for iOS | T
+- AirMagic | 2019 (649) | Boost your drone photography, automatically. | N
+- ------- | 2019 x (642) | ----------- | U
+- Notation | 2019 (640) | The notepad that is always just one keystroke away | L
+- Bright Parenting | 2019 x (640) | Discover the great parent in you! | A
+- Telescope | 2019 (637) | A beautiful, stylish and minimal publishing platform | B
+- SpeakPulse | 2019 x (631) | Become a better speaker | L
+- Nutrita | 2019 (629) | The keto and low-carb food search engine | L
+- Raply x Mubert | 2019 (625) | Record your rap video over an A.I. generated beat | N
+- You Will Die in X Weeks | 2019 (620) | A stark reminder of the finiteness of life | G
+- Questo | 2019 x (616) | Generate quizzes in a snap | B
+- Cactus | 2019 (612) | Boost your mood and emotional intelligence in one minute | L
+- Blair | 2019 (606) | Financing students through Income Share Agreements. | N
+- Budget Burndown | 2019 (605) | Visually track your spending against your monthly budget | T
+- Thrive | 2019 (597) | The app for getting your life together | T
+- Language Learning with Netflix | 2019 (591) | Use movies as study material for language learning | L
+- GeoZilla Family Locator | 2019 (590) | Keep your valuables & loved ones safe | L
+- Tsunami Democràtic App | 2019 (587) | A platform for coordination of peaceful civil disobedience. | N
+- Boredaf | 2019 x (583) | An app that tells you random s**t to do if you're bored | A
+- Protect IID | 2019 (581) | Protect your privacy with single-use email addresses | L
+- This Cat Does Not Exist | 2019 x (577) | Computer generated cats - refresh to get a new one | G
+- Youtube Detox | 2019 (572) | Distraction-free Youtube search | L
+- ZeroDown | 2019 (562) | Easiest transition from renting to homeownership, $0 down | N
+- ImprovMX | 2019 (555) | Free email forwarding | B
+- Microsoft Math | 2019 (555) | A free app to help with school math problems | L
+- Facebook Messenger Dark Mode | 2019 (552) | Facebook's new dark mode for messenger | L
+
+### 2020
+
+- HEY | 2020 (4793) | Email deserves a dust off. A renovation. Modernized for the way we... | L
+- mmhmm | 2020 (3985) | With mmhmm, you can bring yourself and your personality into your video... | L
+- Mine | 2020 (3174) | Mine’s app lets you discover your digital footprint and remove your personal... | K
+- Robin the Robot | 2020 (2350) | Robin is a friendly robot that expresses emotions and builds interactive dialogues... | N
+- EduDo | 2020 (2324) | EduDo is a mobile learning platform with short user-generated interactive videos to... | U
+- Pearlii | 2020 (2091) | We believe dental check-ups should be free, fast and more accessible -... | L
+- Toucan | 2020 (1960) | Learn a nuevo language while you browse. ⠀ Toucan will teach you... | K?
+- ZELF | 2020 (1899) | In under 30 seconds get a free Mastercard debit card with an... | L
+- Raspberry Pi 400 | 2020 (1787) | Featuring a quad-core 64-bit processor, 4GB of RAM, wireless networking, dual-display output,... | N
+- Obsidian | 2020 (1764) | Obsidian is a powerful knowledge base that works on top of a... | L
+- Hypnopedia | 2020 (1591) | Hypnopedia is an iOS App that plays affirmations while you sleep to... | L
+- Listory | 2020 (1337) | Listory, the world's first content refinery, extracts the most relevant and meaningful... | A
+- Lunchclub | 2020 (1322) | Network from home! Register with your background, interests, and goals. Each week,... | P
+- Superpeer Channels | 2020 (1291) | We believe the world's leading minds need a new video platform to... | B
+- Medito | 2020 (1279) | Meditation can positively transform people's lives. We believe no one should have... | L
+- Phone Call Translator | 2020 (1279) | > You can call both mobile phones and landlines. > You can... | L
+- Page | 2020 (1251) | Page is your virtual card. it gives you a single place for... | P
+- Stilt | 2020 (1201) | A bank account for immigrants which is pre-approved and ready to use... | N
+- Unminus Music | 2020 (1182) | No to Rules - Yes to Artists! Pay what you want. Do... | B
+- Unminus Music | 2020 (1178) | No to Rules - Yes to Artists! Pay what you want. Do... | B
+- Slash 1.0 | 2020 (1151) | Slash 1.0 is the culmination of 150+ features and improvements, aimed at... | B
+- Google Workspace | 2020 (1150) | Google Workspace helps you get more done at work and at home—with... | B
+- Poolside FM for iPhone | 2020 (1110) | The super-summer music player comes to iPhone for the first time. Grab... | G
+- Background Eraser | 2020 (1078) | Background Eraser is one of the best online tools to remove your... | L
+- Kensho Health | 2020 (1040) | Kensho is a modern guide to holistic health that makes it easy... | U
+- BYE | 2020 (1036) | Bye is the first email service to automatically respond with an insult,... | G
+- PLYLST | 2020 (1028) | Create smart playlists for your Spotify library! Stop relying on fancy pants... | L
+- Timestripe | 2020 (1006) | Timestripe is a productivity app with multiple planning layouts and tools to... | T
+- Spoke | 2020 (1006) | Highlight conversation moments whenever, wherever (Zoom, Skype, Youtube, you name it !)... | B
+- Infinity | 2020 (964) | Infinity is a completely customizable work management platform that allows you to... | B
+- eesel | 2020 (961) | eesel is a Chrome extension that brings all your work from different... | B
+- New iPad Pro (2020) | 2020 (933) | It’s a magical piece of glass. It’s so fast most PC laptops... | L
+- Motion | 2020 (930) | Motion is a Chrome extension that actively prevents you from getting distracted... | L
+- Listle 2.0 | 2020 (922) | Listle 2.0 is your go-to app for watching the latest, more relevant... | L
+- Craft Docs | 2020 (922) | Craft takes the best features of modern writing tools and combines them... | L
+- Motion Pro | 2020 (918) | Motion Pro is a set of tools that makes you more productive... | L
+- Poolside FM for Macintosh | 2020 (917) | Poolside FM is the super-summer music player for Macintosh Computer; transporting you... | G
+- Haptic Life Tracker | 2020 (916) | Haptic is a simple and minimalistic action-based journal for iPhone. Track your... | T
+- CampaignWith | 2020 (909) | You have skills that others want to learn. We empower you to... | B
+- How Bad Is Your Spotify? | 2020 (905) | Think you've got a great taste in music? Are you down with... | G
+- Lose the Very | 2020 (900) | Write concisely by substituting "very" + "adjective" with a more concise adjective... | A
+- Anyline Keyboard | 2020 (898) | The Anyline Keyboard lets you scan text instead of typing. It functions... | L
+- Telegram 6.0 | 2020 (891) | Biggest update with Folders and More. | L
+- Indify | 2020 (889) | Easily add customizable widgets into your Notion docs. Our current library of... | B
+- Familiar | 2020 (886) | Familiar lets you swap your face into any GIF with a single... | L
+- Mental Models | 2020 (861) | Mental Models: this is an attempt to make powerful thinking tools available... | G
+- .fm | 2020 (831) | It is what it is... | G
+- Climate Finder | 2020 (831) | Climate Finder lets you pick a temperature, humidity, rain, air quality and... | K?
+- Next! Fitness | 2020 (825) | Next! Is an A.I. powered gym. You work out with smart mirrors.... | N
+- Newsadoo | 2020 (823) | Newsadoo is the "Spotify for News": With a service based on AI,... | L
+- TreeCard | 2020 (818) | TreeCard™ is the free top-up debit card that reforests the planet with... | L
+- Write-on Video | 2020 (817) | You are just one app away from creating videos like professional YouTubers.... | L
+- Available | 2020 (805) | Available helps you select time slots from your Google Calendar and inserts... | B
+- Cappuccino | 2020 (801) | RECORD A BEAN: tap the microphone and start recording. Talk about your... | P
+- Mozilla VPN | 2020 (798) | US$4.99/month - Device-level encryption - 280+ servers in 30+ countries - No... | L
+- The Coronavirus App | 2020 (795) | Follow the coronavirus in real time, see the latest victim toll and... | N
+- Silicon.news | 2020 (794) | A must-read weekly briefing on Silicon Valley funding, merger and acquisition news.... | B
+- Sable | 2020 (792) | Mobile bank for internationals in the US - Account and virtual card... | N
+- Gmail Unsub | 2020 (786) | It unsubscribes Gmail emails in bulk with a single click. It works... | L
+- moveBuddha | 2020 (785) | 1 in 4 people who relocate for work ultimately regret their decision.... | L
+- The Peel Touch Tool | 2020 (780) | The hook & pointer enables you to open doors, press buttons, and... | N
+- Gramara | 2020 (769) | AI grammar checker that works 1000% better for non-fluent English writers (see... | L
+- The Unofficial Apple Archive | 2020 (765) | A time machine into Apple past | G
+- Shark.Health | 2020 (763) | Shark.Health provides curated videos in one place to help you stay healthy... | G
+- Aerial | 2020 (755) | http://aerial.is/ is the easiest and most accurate way to automatically track and... | N
+- Tempo 2 | 2020 (751) | Tempo is the minimalist email client for Mac built to help you... | L
+- Camo | 2020 (749) | Look amazing on video calls. Use your iPhone or iPad as a... | L
+- All The Streams | 2020 (748) | It's pirate radio... but for streaming! | G
+- Supersense | 2020 (741) | An AI scanner app for blind to explore surroundings and read any... | L
+- Resemble Clone | 2020 (736) | Resemble Clone can create the audio track for an immersive VR experience,... | B
+- WorkoutMe | 2020 (729) | Built with love to easily start doing workouts every day: 1-on-1 with... | L
+- Spatial | 2020 (725) | Spatial is a 3D, collaborative version of video chat in VR/AR. Lifelike... | P
+- Spatial 1.0 | 2020 (725) | Spatial is a 3D, collaborative version of video chat in VR/AR. Lifelike... | P
+- LALAL.AI | 2020 (722) | Lalal.ai delivers the next generation audio splitting service with the help of... | L
+- Plato Circles for Inclusion | 2020 (707) | Plato is launching "Inclusion Circles" to give people from underrepresented groups free... | P
+- Stickies Capture by Miro | 2020 (706) | With one quick photo, instantly convert dozens of handwritten sticky notes into... | B
+- 250+ Trends for 2021 | 2020 (705) | 250+ trends for 2021 from 35+ recently released trend reports. - ft:... | B
+- Acapella Extractor | 2020 (702) | www.acapella-extractor.com is a free / no registration online service that will isolate... | L
+- Mailman | 2020 (701) | Mailman is an email assistant and Gmail plugin that shields you from... | L
+- Stream | 2020 (694) | Stream is the easiest way to promote, monetize, and livestream virtual events... | B
+- Nototo | 2020 (681) | A notetaking app that allows users to create a visual map of... | L
+- SpaceHey | 2020 (676) | Throwback to 2005 - SpaceHey is a fully functional MySpace-like site! It's... | P
+- Google Meet Enhancement Suite | 2020 (675) | Meet Enhancement Suite is a Chrome Extension that adds new features and... | B
+- Bestmap | 2020 (670) | Bestmap is an aggregator that includes urban mobility: metro, busses, bikes, e-scooters...... | L
+- NAÏVE | 2020 (666) | NAÏVE is a tool for video editors that can automatically find defective... | B
+- Collected Notes | 2020 (664) | The simplest, and most powerful note-taking blogging platform ever made. | B
+- Tappity | 2020 (662) | Tappity is building the world’s largest library of interactive lessons for kids—starting... | L
+- Clario | 2020 (649) | From antivirus to privacy and identity protection (and more), we’ve got you... | L
+- Bublup | 2020 (644) | Bublup is a simple way to visually organize any kind of content,... | L
+- Write with HAIMKE | 2020 (642) | HAIMKE is a deep neural language model that turns human-written sentences into... | A
+- Infoscope | 2020 (638) | Enjoy looking at the most advanced Google Search Tool. You can use... | U
+- Elon Musk name generator | 2020 (632) | It was cool to deconstruct how Elon named his new baby and... | G
+- Kickstart 2.0 | 2020 (630) | Kickstart - Habit Tracker is a powerful and effective habit tracker. Main... | T
+- PatentBot 3.0 | 2020 (627) | File a preliminary patent applications, which is essentially the ability to register... | B
+- Artifit | 2020 (627) | Artifit creates workout plans, tracks your movements through your smartphone camera and... | L
+- Coronavirus Statistics | 2020 (623) | coronastats.co is a web app focusing on providing you the Latest Updates... | N
+- The Breakfast | 2020 (620) | The Breakfast is an invite-only app for diverse and creative individuals to... | P
+- Virus Cafe | 2020 (619) | Make a friend in 2 minutes! Here's how it works: 1. You... | P
+- ScreenOCR | 2020 (616) | Automatically Recognize Characters From Your Photo. Highest Speed & Highest Quality! -... | L
+- Know Your Worth | 2020 (614) | Know how much people are getting paid. This product is based on... | B
+- AirBuddy 2 | 2020 (613) | With AirBuddy, you can simply open your AirPods case next to your... | L
+- Drive & Listen | 2020 (612) | Listen to local radio stations while driving through the cities around the... | G
+- Ambr Eyewear | 2020 (610) | Ambr Eyewear creates and manufacture beautiful glasses that protect the wearer from... | L
+- IOON | 2020 (609) | IOON is an innovative technology that helps you turn drinking water into... | N
+- Remark | 2020 (590) | Remark summarizes the long blog post into short tweet-style remark and keeps... | A
+- Petcube Cam | 2020 (587) | An affordable pet camera that allows pet parents to watch, talk, get... | L
+- 1000 Words | 2020 (584) | An effective way to start learning a language by learning the most... | L
+- Braid - Share money with anyone | 2020 (583) | Create shared accounts for group expenses with Braid. When you have ongoing,... | P
+- Reader Mode Premium | 2020 (580) | Reader Mode Premium is a powerful online reading toolkit that lets you... | L
+- Braid - Simple Money Pools | 2020 (579) | Create simple, free money pools for anything. When you have ongoing, shared... | P
+- genei beta | 2020 (575) | an AI-powered research tool for forward-thinking students. - Instant summaries - Thematic... | L
+- Toonify | 2020 (575) | Toonify Yourself was made by Justin Pinkney and Doron Adler for fun... | G
+- Lunchclub Firesides | 2020 (572) | Learn from domain experts as you network from home! Register with your... | P
+- Wing Assistant | 2020 (562) | Wing is a 24/7 assistant powered by humans & AI that can... | B
+- Hawkeye Access for Mac | 2020 (555) | Control your Mac using head movements. Rotate your head to move the... | N
+- Notopass | 2020 (555) | Notopass is an Android App that lets you share your account with... | N
+- The Abacus | 2020 (553) | In the information age, access to global networking is a basic human... | U
+- Zyl | 2020 (552) | Zyl makes you rediscover the memories buried in your camera roll and... | L
+- Plant Parenthood | 2020 (550) | Keep track all your plant babies with the Plant Parenthood app. -... | T
+- MoovBuddy | 2020 (549) | One of two people is suffering because of musculoskeletal health problems (pain,... | L
+- Rezi 2.0 | 2020 (548) | Rezi is a category-defining resume generator that allows you unlimited flexibility while... | B
+- @heyyyyyyyyyyyy.com | 2020 (548) | An email with *nuance* Disrupt your unremarkable gmail.com's. heyyyyyyyyyyyy.com emails stand out.... | G
+- Tangerine | 2020 (541) | Tangerine is a simple habit and mood tracker that helps you organize... | T
+- Flyx | 2020 (541) | FLYX is the first streaming social network that helps all users quickly... | P
+- Say Less | 2020 (540) | Write shorter, more effective emails with our AI-powered summarization chrome extension. Works... | A
+
+### 2021
+
+- RobinWho | 2021 (2945) | Hey! Can anybody ask Elon to make a call to Wallstreatbets we... | N
+- Veganzone | 2021 (2196) | VEGANZONE is an indispensable super-app platform for vegans & vegetarians, where plant-based... | N
+- Deep Nostalgia™ | 2021 (2023) | Animate the faces in your family photos with amazing technology. ⠀ Experience... | L
+- Ghost 4.0 | 2021 (2021) | No betas. Just dreams. | B
+- Personal.ai | 2021 (1844) | We forget 80% of the information we experience every day. Speak, write... | L
+- Cron | 2021 (1760) | Cron Calendar. Schedule meetings and control your time like never before. Time... | B
+- Akiflow 2.0 | 2021 (1635) | Akiflow is a Tasks + Calendars productivity app Capture tasks from multiple... | T
+- Petcube Bites 2 Lite | 2021 (1559) | Affordable pet camera that allows pet parents to watch, talk to, and... | L
+- Infinity Maps | 2021 (1537) | The earth isn’t flat. Why are your tools? Dive deep into arbitrarily... | B
+- Daybridge | 2021 (1451) | Unlike most calendars, Daybridge doesn’t confine you to a half-empty grid. So... | T
+- Rita Personal Data | 2021 (1335) | The data management App that gives users ownership and control of their... | K?
+- Zen | 2021 (1331) | Zen mirrors your posture and gently alerts you when you slouch. The... | L
+- Nova Money | 2021 (1310) | Don’t just set financial goals, see what it takes to reach them.... | L
+- Superpowered | 2021 (1265) | Superpowered is a calendar app in your menu bar. See your daily... | B
+- Omnicourse | 2021 (1193) | Omnicourse is a subscription-based capsule-sized audio course platform for mobile where lecturers... | L
+- [an image-making model] | 2021 (1142) | We’ve trained a neural network called [an image-making model] that creates images from text... | L
+- Rize | 2021 (1142) | Rize is a time tracker that makes you more productive. It helps... | T
+- Searchable.ai | 2021 (1076) | Searchable is your personal search engine for your stuff. Search for documents... | L
+- Neeva | 2021 (1071) | Created by ex-Google execs, Neeva is the world’s first 100% ad-free and... | L
+- MacKeeper | 2021 (1046) | The all-new MacKeeper 5 includes cleaning, performance, protection, and privacy tools. Organize... | L
+- Fluent 1.0 | 2021 (954) | Fluent helps you learn French, Spanish, and Italian (soon) while you browse... | K?
+- Detail | 2021 (946) | Detail is a virtual camera that you can use in Zoom, Loom,... | L
+- Headroom 2.0 | 2021 (940) | Headroom enables natural video calls. Our AI recognizes gestures, provides real-time transcripts... | B
+- mymind | 2021 (910) | All your notes, bookmarks, inspiration, articles, and images in one single, private... | L
+- Hypernotes | 2021 (903) | Hypernotes is a knowledge management app with bi-directional linking, outlining, and super-powered... | B
+- Grist | 2021 (901) | Grist is a relational spreadsheet that takes data management to the next... | B
+- Mindist | 2021 (889) | Meet first meditation creation and practicing app aka Mindist. Benefit right away... | L
+- Mediaopoly | 2021 (884) | Who owns your mind media ? Our new Twitter tool, https://ground.news/mediaopoly, will... | N
+- Brickit | 2021 (841) | Brickit helps to build new creations from your Lego bricks: 1. Scan... | L
+- Kin Habits | 2021 (840) | Kin is a social habit tracking app that helps you create long-lasting... | T
+- 1Feed | 2021 (837) | ⏱ 1Feed is built to keep you up to date, without being... | L
+- Adent Health | 2021 (817) | Adent uses AI computer vision to scan photos of your mouth, taken... | L
+- Smart Canvas by Google | 2021 (811) | Smart canvas lets you do things like linking to other documents, tagging... | B
+- lofi.cafe | 2021 (800) | Tune in to lofi.cafe to focus, work, study, or relax You'll find... | G
+- Hyperbeam | 2021 (778) | Hyperbeam is a shared browsing site that lets you surf the web... | P
+- Image Upscaler | 2021 (776) | https://imgupscaler.com is an online tool for upscaling your images, photos, animes, and... | L
+- Mona | 2021 (775) | Create a beautiful page to sell your skills. Chat, video calls, events,... | B
+- My Wolfpack | 2021 (770) | My Wolfpack is a friendly app that microgroups people according to their... | P
+- unspun | 2021 (753) | After being heads-down for months on our first app, we're excited to... | N
+- Q.ai Invest | 2021 (751) | Q.ai Invest is a hands-free approach to investing. It doesn’t just pick... | L
+- BoldVoice | 2021 (745) | BoldVoice is an accent coaching app for non-native English speakers that helps... | L
+- Soufflé Club | 2021 (739) | Soufflé Club is a professional network where you can build the punchiest... | P
+- Neuton.AI | 2021 (733) | Explore data insights and make predictions leveraging Automated Artificial Intelligence. • NO... | B
+- Everyday 2.0 | 2021 (701) | "Every day, it gets a little easier. But you gotta do it... | T
+- Bufferi.ng | 2021 (692) | Suffering from Zoom fatigue? Sick of meetings, get togethers and conferences? Boss... | G
+- System2 | 2021 (669) | Mobile remote 1-on-1 coaching powered by video for precision feedback. Work with... | N
+- Replica 3.0 | 2021 (668) | Mirror your iPhone and iPad screen on a web browser with Replica... | L
+- Bernie Sitting | 2021 (666) | A small web app that lets everyone in on the Bernie Sanders... | G
+- Incoggo | 2021 (656) | - Incoggo is a free adblocker for paywalls. Available for Mac, coming... | N
+- RemNote | 2021 (656) | The note-taking tool for students, researchers, and professionals. Built-in flashcards, PDFs, backlinks,... | L
+- Relief | 2021 (655) | Relief is the TurboTax for getting out of debt. Our app makes... | N
+- Greg | 2021 (654) | Greg is a simple app that will coach you to grow healthy,... | L
+- Reddit List | 2021 (650) | Reddit is an amazing source of information. But finding the right subreddit... | L
+- Repurpose Video Content by Type Studio | 2021 (648) | Create your video once - publish it everywhere. Cut different pieces of... | B
+- Slash | 2021 (646) | With Slash, issue joint cards that you and your friends “co-own.” Spend... | P
+- Donate to India's Covid Relief | 2021 (644) | Donate to help India through the second wave and get time with... | N
+- Notion Pro Clipper | 2021 (636) | With this free extension, you can 1. Add a webpage to your... | L
+- Zero Balance | 2021 (627) | Use Zerobalance virtual cards for all your Free-Trial Signups and never worry... | L
+- Lili | 2021 (624) | Lili is a personal health assistant who sits on top of your... | T
+- TeenUp | 2021 (605) | TeenUP was created to give kids a platform to learn new skills... | N
+- Elon Stocks | 2021 (601) | Our app is simple! When Elon mentions a stock in a tweet,... | N
+- the:gist | 2021 (594) | Build simpler & more elegant automations; less steps & complexity than with... | B
+- Traverse | 2021 (594) | Anyone can learn faster with science-backed learning methods. Traverse.link lets you use... | L
+- Markup Extension By Kdan Mobile | 2021 (594) | Markup is a productivity tool for reading and annotating web content for... | L
+- Further | 2021 (576) | Further filters internet to bring you exclusive content for your skills. With... | L
+- Preply English Group Classes | 2021 (571) | Want to speak a new language confidently? Join other students from around... | L
+- Feeds Mage | 2021 (568) | We used to read personal blogs every day, little corners of the... | L
+- Laoshi | 2021 (564) | Laoshi helps to learn Chinese words and characters. Choose your favorite textbook,... | L
+- TLDR This | 2021 (556) | TLDR This is a web app (+ chrome extension) that helps you... | A
+- Reddit Bests | 2021 (553) | Reddit is one of the last remaining places on the Internet where... | L
+- Toucan 2.0 | 2021 (551) | We tidied our nest, spiffed up our feathers and updated our algorithms!... | L
+- Trove | 2021 (549) | Trove is a chrome extension that allows you to create highlights and... | L
+- Uni of Threads | 2021 (547) | Learn Product Management from 250+ Curated Twitter threads | B
+- Timelapse in Google Earth | 2021 (544) | In the biggest update to Google Earth since 2017, you can now... | L
+- Surf | 2021 (540) | Surf is a free browser extension that allows you to passively earn... | U
+- Totallib | 2021 (539) | Current tools make it hard to hear your thoughts. Totallib’s note-taking experience... | L
+- 1 Second Everyday 4.0 | 2021 (531) | 1 Second Everyday is a video diary that makes it easy to... | L
+- Numbr | 2021 (530) | Numbr is a currency calculator, a notepad that understands your calculation. You... | L
+- Poolsuite™ | 2021 (527) | Luxurious yet leisurely. Frivolous yet sophisticated. The same sweet sound of summer—... | G
+- Card Curator | 2021 (527) | Card Curator is an app to help young professionals maximize their earnings... | L
+- Habio | 2021 (521) | Habio allows you to dive into the very nature of your habits... | T
+- Perch Credit | 2021 (512) | Perch allows you to use your existing recurring expenses such as rent,... | L
+- Moonsense Recorder | 2021 (511) | Moonsense Recorder is an easy-to-use application for https://play.google.com/store/apps/details?id=io.moonsense.recorder & https://apps.apple.com/us/app/moonsense-recorder/id1551215403 mobile devices... | B
+- Smarty | 2021 (510) | You’re the hero, Smarty’s the sidekick. Work faster with your AI powered... | B
+- Luna Display 5.0 | 2021 (502) | Luna Display is a hardware solution that turns your iPad (or Mac)... | L
+- Alpe Audio | 2021 (496) | Alpe Audio is a new kind of audio platform. Learning is a... | L
+- Detail 2 | 2021 (496) | Record and stream high-quality video with your Mac. Turn your Mac into... | L
+- KnowledgeOS Beta | 2021 (492) | KnowledgeOS is Marie Kondo for your favorite browser. Supercharge your browser with... | L
+- Reader's Paradise | 2021 (489) | Reader's Paradise is an attempt to make people consume the content in... | L
+- Mindstone | 2021 (486) | Organise, share and take notes on web pages, PDFs and academic papers... | L
+- final | 2021 (485) | final makes it easy to give & receive feedback on your video... | B
+- Tweetflick | 2021 (485) | Tweetflick is the smart way to save, organize, and access the tweets... | L
+- Impressions App | 2021 (484) | Use Impressions to create hyper-realistic face swaps and insert celebrity faces into... | L
+- Rollups by Leave Me Alone | 2021 (477) | Rollups lets you replace the constant stream of emails flooding your inbox... | L
+- Trustpage Cookies | 2021 (474) | We believe in a future where everyone can browse the internet without... | B
+- Arrived | 2021 (469) | Arrived is a new platform that enables consumers to buy shares of... | N
+- Car Thing | 2021 (465) | The smart player from Spotify that fills your car with music, news,... | L
+- Linguix Keyboard | 2021 (464) | Linguix keyboard makes your writing clear, smooth, and correct in all your... | L
+- VOOM Insurance | 2021 (462) | VOOM introduces the first ever per-mile insurance for motorcycles. VOOM’s innovative product... | N
+- Pyro | 2021 (460) | Hosting a party? Let your guests choose the music in real-time with... | P
+- Grammarly for Desktop | 2021 (459) | Introducing Grammarly for Windows and Mac, our new desktop application that works... | L
+- Blurry | 2021 (459) | Hide All Sensitive Information With Single Click. Save Hours Of Post Video... | N
+- ReadMark | 2021 (458) | ReadMark is an RSS reader that is... markable. Besides essential features that... | L
+- Coffeeopia | 2021 (457) | Coffeeopia is the place to discover, review and discuss specialty coffee, roasters... | P
+- Brave Talk | 2021 (451) | Unlimited, private video calls, right in your browser. No extra apps. No... | L
+- TypingDNA Focus | 2021 (450) | Using typing biometrics, we’ll analyze how your mood changes throughout the day.... | U
+- Future of Product Management Report 2021 | 2021 (448) | The way we build and use products is changing faster than ever... | B
+- Beach Nearby | 2021 (447) | Know every beach in the world like a local. Navigate through thousands... | N
+- Deskimo | 2021 (445) | With Deskimo you can access a wide range of professionally managed workspaces... | B
+- Fugue 3.0 | 2021 (444) | Finding the right music for a video can be challenging. And buying... | B
+- eezy | 2021 (439) | eezy is your new lifestyle planner! Driven by artificial intelligence, eezy connects... | A
+- Work at Dunder Mifflin | 2021 (438) | Do you miss working in an office? Listen to the sounds of... | G
+- Monarch | 2021 (438) | Monarch is a modern personal finance app that actually helps you achieve... | L
+- BoldVoice 2.0 | 2021 (438) | BoldVoice helps non-native English speakers communicate clearly and confidently in English. The... | L
+- Escape | 2021 (436) | The entire Escape (greatescape.co) expereince now avaiable in a native mobile app! | U
+- Youtube Highlighter by LINER | 2021 (432) | Youtube Highlight is a new feature of Search assistant & Web Highlighting... | L
+- lockrMail | 2021 (432) | lockrMail is a free productivity tool that acts as a pre-filter for... | L
+- Perfect Recall 2.0 | 2021 (432) | Perfect Recall is a free app that lets you make highlight reels... | B
+- Therappy 2.0 | 2021 (431) | Therappy can help you improve the quality of your life. Learn to... | L
+- Kitchenful | 2021 (430) | Kitchenful is an app for personalized recommendations of recipes that also gets... | A
+- Professional Weightlifting | 2021 (429) | How do you get smart training without a professional coach? You can... | L
+- Loot | 2021 (427) | Loot is a one-click chrome extension that pops up with discounts right... | L
+- TopNotch | 2021 (425) | TopNotch is a free macOS app that hides the notch by making... | N
+- Product Lessons | 2021 (424) | https://productlessons.xyz/ covers real examples and stories of career strategy, interview prep, analytics... | B
+- Writing Prompts | 2021 (424) | Why struggle to come up with fresh writing prompts when you can... | A
+
+### 2022
+
+- [an AI chat assistant] | 2022 (1631) | Optimizing language models for dialogue | L
+- VEED.IO | 2022 (1500) | Simple online video editing | L
+- Xnapper | 2022 (1494) | Take beautiful screenshots instantly | L
+- Notion AI (Alpha) | 2022 (1452) | Meet your new partner in thought | L
+- Rewind | 2022 (1364) | The search engine for your life | K
+- Bardeen | 2022 (1254) | One-click automations for your repetitive tasks | B
+- Amie | 2022 (1228) | The joyful productivity app | T
+- Polywork | 2022 (1182) | Discover opportunities to collaborate | P
+- Gamma | 2022 (1118) | Write like a doc, present like a deck | L
+- Heyday | 2022 (1055) | Automatically organize content - without learning a new app | K?
+- D-ID's Creative Reality™ Studio | 2022 (1050) | Use generative AI to create future-facing videos | B
+- Peerlist | 2022 (1031) | A professional network w/ robust work profiles at its core | P
+- Taplio | 2022 (1013) | The all-in-one tool to grow your personal brand on LinkedIn | B
+- Sessions 2.0 | 2022 (1001) | Videoconferencing that finally WOWs | B
+- xTiles | 2022 (944) | Organize your ideas & projects visually | L
+- Arcade 2.0 | 2022 (944) | The easiest way to showcase your product | B
+- Fig | 2022 (938) | Autocomplete for the Terminal | B
+- Maven | 2022 (924) | 100+ live courses taught by experts, education reimagined | B
+- Avatar AI | 2022 (886) | Create your own AI-generated avatars | L
+- BeforeSunset | 2022 (885) | Catch beautiful sights, finish your work before sunset | T
+- SigmaOS 1.0 | 2022 (881) | The Browser that thinks like you | L
+- Copywriting Examples | 2022 (858) | The world's best copy. In one place. | B
+- Help Ukraine Win | 2022 (853) | Trusted ways to help Ukraine stop Russian aggression | N
+- Cron for iOS | 2022 (850) | The power of Cron Calendar on your phone | B
+- Screen Studio | 2022 (828) | Beautiful screen recordings in minutes | B
+- Clay | 2022 (795) | Discover, organize, and deepen relationships | N
+- Switchboard | 2022 (743) | Work side-by-side, even when you’re not in the same room | B
+- June 2.0 | 2022 (729) | Product-led analytics | B
+- Ellie | 2022 (723) | [an AI model or its maker] powered assistant that can reply to your emails | L
+- Warp | 2022 (718) | The terminal for the 21st century | B
+- Product Hubs & Launch Pages | 2022 (715) | A whole new way to learn about a product’s journey | B
+- Acapela | 2022 (712) | The central inbox for all your work tools | B
+- Guidde | 2022 (700) | How-to videos made simple | B
+- LinkedIn Carousel Generator | 2022 (700) | Create LinkedIn carousels easily and for free | B
+- Cal.com v2.0 | 2022 (681) | Enterprise-grade scheduling, now free for individuals | B
+- Kairn | 2022 (678) | Regain control over your days | T
+- tl;dv for Zoom | 2022 (676) | Record, transcribe, edit & timestamp for Zoom & Google Meet | B
+- Tome Beta | 2022 (673) | The storytelling tool for work | B
+- Senja | 2022 (672) | Testimonials made easy | B
+- ChatSonic | 2022 (656) | Like [an AI chat assistant] but with real-time data, images & voice search | L
+- Workspaces | 2022 (643) | A collection of workspaces from creative individuals | G
+- Sidekick Browser 2.0 | 2022 (624) | A productivity browser for becoming focused and unstoppable | L
+- Summari | 2022 (619) | Instantly summarize any article or webpage in one click | A
+- Reflect | 2022 (611) | Fast networked note-taking | L
+- ThreadStart | 2022 (609) | Write & schedule great Twitter threads with a rich editor | B
+- TwitterFeedback.app | 2022 (606) | Discover user feedback from Twitter for free | B
+- Equals | 2022 (604) | A next generation spreadsheet with SQL data connections | B
+- HelpKit Knowledge Base | 2022 (603) | Build a professional help center or doc site with Notion | B
+- BLACKBOX | 2022 (596) | Fastest way to copy text from anywhere | B
+- Supernotes 2 | 2022 (594) | Fast note-taking and knowledge sharing | L
+- Habits Garden | 2022 (592) | A gamified habit tracker to achieve your goals | T
+- WayAway | 2022 (587) | Find cheap flights and get cashback on all your travel deals | L
+- Omni | 2022 (586) | The all-in-one tool to supercharge your productivity | T
+- Shottr | 2022 (579) | Screenshot tool for those who care about pixels | L
+- Morgen | 2022 (577) | Time management hub for your work, life and hustle | T
+- Mark Copy | 2022 (574) | Writing has never been so fun and easy | B
+- Hypotenuse AI | 2022 (572) | Create unique copywriting and visual content using AI | B
+- Obsidian 1.0 | 2022 (570) | A brand new look, a fresh way to browse, a new start | L
+- Refocus | 2022 (570) | Saving 137M jobs from AI - the retraining platform for SEA | B
+- Mage | 2022 (570) | The fastest way to build and use AI | L
+- PixelBin.io | 2022 (568) | Unleash the full potential of your digital assets | B
+- Viral Post Generator | 2022 (562) | Write the perfect LinkedIn post with AI | B
+- iA Presenter | 2022 (559) | Write it, show it, rock it | L
+- Archbee 3.0 | 2022 (553) | Everything you need to create amazing documentation | B
+- Upword | 2022 (549) | Transform any content into your knowledge | L
+- Amy | 2022 (549) | Meeting preparation in seconds, straight to your calendar | B
+- The Notion Automation Hub | 2022 (548) | Pre-built automations to supercharge your Notion setup | B
+- Journey | 2022 (545) | Don’t just show your story, tell it - with Journey | B
+- ngrok | 2022 (535) | Serve local web apps with one command | B
+- Breakcold | 2022 (526) | Send cold emails with AI icebreakers that get replies | B
+- timeOS for Scheduling | 2022 (526) | Better meetings at your fingertips | B
+- timeOS for Chrome | 2022 (525) | The fastest meeting notes experience ever built | B
+- Make Logo AI | 2022 (519) | Unique HD logos, generated by AI | B
+- beams | 2022 (519) | Menu bar app to mindfully navigate your workday | T
+- AirPods Pro Second Generation | 2022 (518) | The next generation of AirPods Pro | L
+- Typed | 2022 (517) | Next-generation document editor and collaboration tool | B
+- Movio.la | 2022 (516) | Create real-human videos from text in your browser | B
+- Gift App | 2022 (514) | Make a wish(list) and get it funded | P
+- CleanShot X | 2022 (513) | Create beautiful social media posts that stand out | L
+- Othership | 2022 (512) | Guided breathwork to shift your state | L
+- Hera Calendar | 2022 (511) | The remote-first calendar to protect and plan your time | T
+- Listener for Zoom | 2022 (509) | Highlight, transcribe & create short video clips from Zoom | B
+- Earth.fm | 2022 (507) | Like Spotify, but for natural soundscapes | L
+- Jiffy Reader | 2022 (502) | Read anything on the internet faster and more clearly | L
+- Magical | 2022 (501) | Make tasks disappear like magic | B
+- Arcade | 2022 (500) | Build playful interactive demos | B
+- SpatialChat 3.0 | 2022 (500) | All-in-one space for collaboration, all-hands and networking | B
+- Polywork for Twitter | 2022 (499) | See what your Twitter friends want to collaborate on | P
+- Hints | 2022 (494) | Valuable info is quickly captured and self-organized | T
+- BrandBird Chrome Extension | 2022 (492) | A Chrome extension for beautiful screenshots | B
+- ScribeUp | 2022 (492) | Find, control, and save on your subscriptions | L
+- Magic Eraser | 2022 (490) | Use AI to remove unwanted things from images in seconds | L
+- Supermeme.ai | 2022 (488) | AI powered meme generator | L
+- Iteration X | 2022 (486) | Iterate and collaborate directly on your live product | B
+- Jimo | 2022 (485) | Instantly connect to your users | B
+- SmartCue | 2022 (484) | Personalized product demos, created in minutes not hours | B
+- Playground AI | 2022 (484) | Create 1,000 AI art images a day for free | L
+- There's An AI For That | 2022 (482) | Discover the newest AIs for any given task | L
+- Google Trends Supercharged | 2022 (482) | Make Google Trends 100x more powerful, by Glimpse | B
+- stagetimer.io | 2022 (481) | Remote-controlled countdown timer | B
+- Taplio Stats for LinkedIn | 2022 (481) | LinkedIn content inspiration and analytics, for free | B
+- Merge 2.0 | 2022 (477) | Launch hundreds of integrations in days for free | B
+- Venture Roof | 2022 (477) | Everything you need for traction and fundraising in one pack | B
+- Recordings with Pitch | 2022 (476) | Turn presentations into expressive video narratives | B
+- Vowel 2.0 | 2022 (473) | Turn your meetings into searchable, shareable knowledge | B
+- Dive | 2022 (471) | Stop hating meetings | B
+- Nora | 2022 (470) | Never rebuild project management system in your Notion again | B
+- Motionity | 2022 (467) | The web-based motion graphics editor for everyone | B
+- Datapad 2.0 | 2022 (464) | Store all your KPIs in your pocket | B
+- Typefully Profiles | 2022 (463) | Turn your tweets & threads into a blog | B
+- Balance | 2022 (463) | A time tracking app with focus on work-life balance | T
+- Akiflow 3.0 | 2022 (460) | Get your tasks and calendars together and plan your day | T
+- Visualize Habit | 2022 (457) | Find tiny habits to crush 2023 | T
+- Branding Kit | 2022 (452) | The ultimate brand strategy guide on Notion | B
+- Vowel 1.0 | 2022 (450) | The easiest way to have productive meetings | B
+- 50 Hacks | 2022 (450) | Top productivity tips chosen by the internet, and you | G
+- Lex | 2022 (449) | AI-powered word processor, to help you write faster | L
+- Cosmos Video 3.0 | 2022 (448) | A meetings tool to create visibility & a sense of belonging | B
+- Mesh·y - Generate Mesh Gradients | 2022 (446) | Generate custom beautiful mesh gradients | B
+- Later | 2022 (445) | Save all your Mac apps for later with one click | L
+- Pika | 2022 (445) | Turn boring screenshots into beautiful shareable images | B
+- Routine Calendar | 2022 (444) | The calendar of the 21st century professionals | T
+- RADAAR | 2022 (442) | Not just another scheduling tool | B
+- birb | 2022 (442) | Map-first iOS rentals browser in London | N
+- Nawvel | 2022 (442) | Discover resource collections & build your lifebook | U
+
+## Part 2. Further launches of 2015 to 2019 with at least 230 votes whose own site was found down
+
+
+### 2015
+
+- Under-The-Jack Pack | 2015 x (981) | Ultra-thin laptop bag you wear under your jacket | L
+- Button Frog | 2015 x (957) | Fastest and easiest way to order custom buttons online | N
+- CHIP | 2015 x (920) | The world's first nine dollar computer (pre-launch) | N
+- oneminute | 2015 x (902) | See the world at the same one minute, once a day | P
+- Steve Jobs the Film | 2015 x (900) | Upcoming movie about Steve Jobs | G
+- HERO4 Session | 2015 x (884) | Smallest, lightest, most convenient GoPro yet | L
+- Pixabay | 2015 x (868) | Royalty-free high-quality images for commercial use | L
+- Dollar Beard Club | 2015 x (865) | Dollar Shave Club has met its nemesis | L
+- Public Feed, by Pocket (Beta) | 2015 x (858) | Share your favorite items to your public profile | P
+- Qapital | 2015 x (847) | Reach your financial goals with gamified automatic savings | L
+- Linkedin Messaging | 2015 x (844) | People centric professional messaging | P
+- Redacted | 2015 x (843) | Quick and easy to redact parts of an image | L
+- Lugg | 2015 x (842) | It's like Uber for movers | L
+- Phone Expander | 2015 x (832) | Mac app that frees up storage on your iOS devices | L
+- Advice.vc | 2015 x (791) | Ask a VC anything for $20. Proceeds go to charity. | B
+- Raspberry Pi 2 | 2015 x (786) | 2nd generation with faster processor and more memory | N
+- Coworker | 2015 x (778) | Find your perfect coworking space, anywhere in the world | B
+- LifePaint | 2015 x (774) | Making the invisible, visible. Safety spray by Volvo. | N
+- Yallo | 2015 x (753) | Make your phone calls smarter | L
+- Light L16 Camera | 2015 x (752) | 16 cameras in one, 52-megapixel photos, 4K video | N
+- Mixmax Mail Merge | 2015 x (745) | Personalized (bulk) email has never been this easy | B
+- Productivity Planner | 2015 x (737) | Get more done and beat procrastination | T
+- Square Contactless Reader | 2015 x (714) | Accept Apple Pay + Chip cards, anywhere | B
+- ǝlƃooפ | 2015 x (713) | Flipping search on its head | G
+- Mailburn | 2015 x (698) | Turns Gmail into WhatsApp for work | L
+- knitout | 2015 x (695) | Create & sell custom socks ("Teespring for socks") | B
+- Goofy | 2015 x (694) | A Mac app for Facebook Messenger | L
+- uberCOMMUTE | 2015 x (693) | Carpooling at the press of a button | P
+- Instant Articles | 2015 x (682) | Tool for creating fast, interactive articles on Facebook | B
+- Wiselike | 2015 x (677) | Create your own professional AMA page | P
+- TLDR by Inside.com | 2015 x (676) | Quick news every time you open a new tab | L
+- Neverstop by Karma | 2015 x (671) | All you can surf WiFi. $50/month up to 5Mbps. No data caps. | L
+- Matrix | 2015 x (660) | Internet of things for everyone | N
+- Paperjet | 2015 x (651) | Turn your PDFs into fillable forms in 2 seconds | B
+- Contactable | 2015 x (649) | Find journalists that want to write about you | B
+- Slash Keyboard 2.0 | 2015 x (647) | Smart keyboard with built-in search engine | L
+- Nuggets | 2015 x (635) | Remember the things you learn in nuggets of 200 characters | T
+- Gest | 2015 x (628) | Type with your hand gestures (Say goodbye to keyboards) | N
+- Kong | 2015 x (622) | Play with your selfie. A new app from Path. | P
+- @FakeProductHunt | 2015 x (621) | The best fake products, every day | G
+- Beta Page | 2015 x (621) | Be the first to know about the next big app | B
+- IKEA JYSSEN | 2015 x (616) | Add wireless charging to any furniture | L
+- Omni | 2015 x (616) | On-demand itemized physical storage | L
+- New Story | 2015 x (608) | Fund life-changing houses for homeless families | N
+- CircaNews.com | 2015 x (602) | To-the-point mobile news, now on the web | K
+- Blendle | 2015 x (600) | Discover the world’s best journalism with one account | L
+- Infinit on mobile | 2015 x (598) | Send files of unlimited size on mobile | L
+- Reelgood | 2015 x (598) | Always pick the perfect movie | L
+- ArticleBunny | 2015 x (597) | Get fast, professional articles at an affordable price | B
+- Twitter for Mac 4.0 | 2015 x (597) | Twitter's official Mac app with a fresh new look and feel | L
+- Peel Glass | 2015 x (596) | The ultimate iPhone screen protector. | L
+- Shred Video | 2015 x (593) | Turns GoPro footage into cinema-quality movies in seconds | L
+- Scentbird Men | 2015 x (589) | Dollar Shave Club for cologne | L
+- Jetty | 2015 x (583) | Smart, minimalist money management. | T
+- Goat Attack | 2015 x (582) | Text bomb your enemies with goats | G
+- Square + Apple Pay | 2015 x (576) | Accept Apple Pay and chip cards everywhere. | B
+- Apple Magic Accessories | 2015 x (572) | Hands down, the best way to click, scroll, swipe, and type. | L
+- Pana | 2015 x (571) | On-demand travel concierge | L
+- Buffalo | 2015 x (565) | Blogging made simple. | B
+- GoButler | 2015 x (564) | Use SMS as your own personal butler | A
+- Panda iOS Lite | 2015 x (559) | Keep up with PH, HN, DN & 50 more other sources in... | B
+- Chronos | 2015 x (554) | Turn any watch into a smartwatch | N
+- Beam | 2015 x (549) | A smart projector that fits in any light socket | N
+- OnePlus 2 | 2015 x (548) | An affordable, beautiful Android | L
+- Meerkat for Android | 2015 x (546) | Tweet live video in one click, now on Android | P
+- Airinum | 2015 x (545) | An urban breathing mask for the 21st century | N
+- Grove Ecosystem | 2015 x (543) | Helps you grow fresh herbs, lettuce & fruit indoors all year | N
+- Pine A64 | 2015 x (537) | First $15 64-Bit single board super computer | N
+- Records for Mac | 2015 x (534) | Powerful personal database app for the Mac. | L
+- Blocks | 2015 x (530) | The world's first modular smartwatch | N
+- start.me | 2015 x (526) | Turn your browser start page into a personal dashboard | L
+- Pebble Time Round | 2015 x (523) | The world's lightest and thinnest smartwatch | L
+- Jony Ive's Voice | 2015 x (521) | Another (very powerful) Jony Ive soundboard | G
+- Avoid Humans | 2015 x (520) | Find empty cafes, bars & places nearby. Enjoy, introverts. | L
+- The Floyd Bed Frame | 2015 x (520) | Minimal, lightweight, simple-to-assemble bed frame | L
+- Reeder 3 | 2015 x (518) | The best feed reader just got better | L
+- Degrees | 2015 x (518) | See the current temperature & weather in your Mac's menu bar | L
+- Kapture | 2015 x (512) | A wearable that records the audio around you, 24/7 | K?
+- Film Hunt | 2015 x (510) | Browse top rated movies by genre and year | G
+- Beam 2.0 | 2015 x (509) | Enjoy reddit on iOS | L
+- Soverin | 2015 x (508) | An honest email service that doesn’t sell your data | L
+- Straight Outta Somewhere | 2015 x (506) | "Straight Outta Compton" meme generator | G
+- Zarget | 2015 x (496) | New age A/B testing & heatmap software using chrome extn. | B
+- Tunlr | 2015 x (493) | Unblock over 7000 movies and TV shows | L
+- Detour | 2015 x (480) | Gorgeous location-aware audio walks | K
+- Serial - S2E1: DUSTWUN | 2015 x (479) | Season 2 follows Pfc. Bowe Bergdahl | G
+- Snapchat Discover | 2015 x (477) | Discover is a new way to explore Stories from editorial orgs | L
+- Laundry Day | 2015 x (474) | Care symbol reader app will help you with your laundry! | L
+- Tone Analyzer by IBM | 2015 x (473) | Linguistic analysis to detect emotional tones | B
+- PopcornTime iOS App | 2015 x (473) | Watch movies & TV shows instantly on iOS (no jailbreak req.) | G
+- Is my site fast enough | 2015 x (472) | Monitor how fast your site is compared to your competitors | B
+- Fiverr Faces | 2015 x (470) | Create jaw-dropping portraits from your selfies | N
+- Noble Brewer | 2015 x (468) | Etsy for craft beers | P
+- ABBYY Fine Scanner 5 | 2015 x (465) | Scan and recognize multipage documents in PDF or JPG | L
+- Highly for Chrome | 2015 x (463) | The highlighter your browser always wanted | L
+- Patent Monk | 2015 x (462) | The patent search engine you always wanted to exist | B
+- Unload | 2015 x (461) | Get rid of anything with a text | L
+- Walk Me Up | 2015 x (460) | An alarm clock that makes you walk to silence it | L
+- Mylo | 2015 x (460) | The simplest way for men to dress well (Pre-launch) | N
+- Casper Sheets and Pillows | 2015 x (458) | Sheets and pillows for everyone (by Casper) | L
+- How Old | 2015 x (458) | How old do you look? Upload your photo to find out. | G
+- Uber on Messenger | 2015 x (457) | Order an Uber right from Facebook Messenger | L
+- WhatSim | 2015 x (455) | SIM card with unlimited global WhatsApp use | L
+- Sit | 2015 x (454) | A simple meditation timer for iPhone | L
+- Karma | 2015 x (453) | Take your good reputation with you across the web | P
+- Dropbox for Gmail | 2015 x (447) | Dropbox without leaving Gmail | L
+- Napkin | 2015 x (446) | A new way to share ideas | P
+- The Macro | 2015 x (445) | Stories from the Y Combinator world | B
+- Storyline | 2015 x (442) | A new viewing experience for Twitter by Mark Cuban | L
+- ArcaBoard | 2015 x (439) | The world's first real hoverboard. | N
+- SignEasy for Gmail | 2015 x (437) | Sign, fill out & send documents without leaving Gmail | B
+- Five Minute Journal App | 2015 x (436) | The simplest, most effective way to be happier every day | T
+- Surface Book | 2015 x (435) | The ultimate laptop by Microsoft | L
+- Gusto | 2015 x (433) | Gusto makes payroll, benefits, and HR refreshingly easy. | B
+- Officehours | 2015 x (433) | Connects you with amazing people, for one on one advice | P
+- Impact Health | 2015 x (432) | The simplest way to get health insurance | L
+- Freebird | 2015 x (432) | Rebook cancelled or delayed flights on any airline | L
+- UberRUSH | 2015 x (431) | Your on-demand delivery fleet | B
+- Glitter | 2015 x (429) | Create & collect personal trading cards | P
+- Classroom.fm | 2015 x (429) | 24/7 broadcast of Stanford videos | G
+- SaferVPN | 2015 x (425) | Fastest and simplest VPN for all devices | L
+- (704) 448-LUKA | 2015 x (425) | Find & book any restaurant in SF & South Bay Area via... | A
+- Listomatic | 2015 x (423) | Automatically create and manage Twitter lists | N
+- Poolside FM for Mac | 2015 x (423) | An infinity pool of summer sounds in your Mac menu bar | G
+- Amphetamine | 2015 x (423) | Powerful keep-awake utility for macOS | L
+- Heal | 2015 x (422) | On-demand doctors to your home in under 60 minutes | L
+- Gibbon for iPhone | 2015 x (420) | Playlists for learning, now on the go | P
+- BLACK | 2015 x (418) | The stunning black + white photo app, now on iOS | L
+- Stratos Card | 2015 x (415) | All your cards in one | L
+- Targeting Monkey | 2015 x (414) | Create super personalized pages with pure HTML | B
+- Ferris | 2015 x (413) | Create video albums & invite others to collaborate | P
+- Zidisha | 2015 x (411) | Direct P2P microlending | P
+- Bundle | 2015 x (407) | Easily organize your photos into a gorgeous shared library | P
+- WhatsApp Messenger | 2015 x (405) | WhatsApp calling -- free voice calls now on iOS | L
+- Stolen! | 2015 x (403) | Collect & trade your favorite people on Twitter | G
+- Humm | 2015 x (402) | All your music in one place -- no ads, no fees, non-stop | L
+- Chatty | 2015 x (396) | A beautiful Mac app for Facebook Messenger | L
+- Nekoze | 2015 x (396) | Uses your Mac's camera to warn you when you slouch | L
+- Stigma | 2015 x (396) | A daily journal to be happier and more self-aware | T
+- Draft Smarts 2.0 | 2015 x (395) | The easiest way to win your fantasy leagues | N
+- DxO ONE | 2015 x (394) | DSLR image quality for your iPhone | N
+- Boreal | 2015 x (393) | A Hacker News iOS app | N
+- reddit TV | 2015 x (392) | Watch the best videos on reddit | G
+- Native (beta) | 2015 x (391) | Personal travel concierge for $20 a month | A
+- Accelerat.io | 2015 x (391) | The Yelp for accelerators | B
+- Findie | 2015 x (386) | Lean back and explore the world's best cinematic videos | G
+- Ask Alexis | 2015 x (382) | SMS advice service for men. | A
+- Automile | 2015 x (379) | Connecting drivers and owners with their car’s data | B
+- Songfari | 2015 x (379) | The most rad tracks on the web, daily | G
+- watchOS 2 | 2015 x (378) | The new watchOS is here | L
+- Saent | 2015 x (377) | A device to help you focus and be less distracted | N
+- Wandertab by Hitlist 2.0 | 2015 x (377) | Amazing flight deals (and images) with every new tab | L
+- LinguaTrip Silicon Valley Homestays | 2015 x (372) | Experience Silicon Valley as insider. Stay with locals. | N
+- MyIdol | 2015 x (372) | Turn yourself into a singing 3D avatar | L
+- Thngs | 2015 x (371) | Wikipedia of physical things | P
+- Sweep | 2015 x (370) | Automatically save for your goals with bank to bank transfer | L
+- Silk for Journalism | 2015 x (369) | An all-purpose tool for data journalism | B
+- MixStik | 2015 x (366) | A connected LED stick to help everyone mix perfect cocktails | N
+- Yellowbag | 2015 x (365) | Save your favorite products and buy when the price drops | L
+- Must See Places | 2015 x (365) | Landmarks and locations you must see on your next trip | A
+- La Belle Assiette | 2015 x (365) | Book a professional chef to entertain your guests at home | L
+- The Pirate Bay | 2015 x (364) | The original never dying torrent pirate browser is back | G
+- Countertop | 2015 x (362) | A smart kitchen system to help you eat better | N
+- Yahoo Livetext | 2015 x (362) | Live video texting, without sound | P
+- G-RO | 2015 x (362) | Carry-on luggage that's feature packed w/ all-terrain wheels | L
+- whimsy | 2015 x (361) | Fly (relatively) last minute to interesting locations | L
+- Pikazo | 2015 x (360) | Remix your photos into incredible artwork | L
+- CookBrite | 2015 x (359) | Make a delicious meal with the ingredients you already have! | A
+- The New Minbox | 2015 x (359) | Organize and collaborate across clouds | L
+- Yo 2.0 | 2015 x (357) | The simplest communication tool in the world. | P
+- ShoeKicker | 2015 x (356) | Orbitz for running shoes (compare 10,000 shoe prices) | L
+- PDF Expert for Mac | 2015 x (355) | The best PDF viewer, editor, and form filler available. | L
+- Planted | 2015 x (351) | App for college grads to find non-tech jobs | B
+- The Camcorder | 2015 x (351) | Record video with 80s/90s VHS filter | L
+- Wand | 2015 x (351) | Transforming blank walls into art | N
+- #UberKITTENS | 2015 x (347) | Kittens on-demand in over 50 cities #NationalCatDay | G
+- Top Highlights for Medium | 2015 x (345) | TL;DR for Medium top highlights | G
+- Chat by KeyReply | 2015 x (341) | Simplest live chat widget on the planet | B
+- TL;DR Email | 2015 x (341) | Send short emails & read emails as fast as you read Facebook | U
+- Leetchi | 2015 x (340) | Create a group money pot for free | P
+- Wildcard iOS SDK | 2015 x (339) | Replace links and webviews in your iOS app with native cards | B
+- Campaign | 2015 x (337) | American-crafted furniture that assembles in minutes | L
+- Zeetings | 2015 x (336) | Turn your presentations into interactive conversations | B
+- Tapster | 2015 x (335) | Get anything from 40+ on-demand services, in a few taps. | L
+- Core15 | 2015 x (334) | Effective 15-minute core workouts on your iPhone | L
+- All Tech News | 2015 x (333) | Tech news from 41 sources, all in one place. | G
+- Password Chef | 2015 x (333) | Create a recipe. Forget your passwords | U
+- Pitchdeck | 2015 x (331) | Snapchat meets Shark Tank | B
+- Snapchatters | 2015 x (328) | Carefully handpicked Snapchatters to add on Snapchat | G
+- Filtron | 2015 x (327) | Create and share your own photo filters on Mac & iPhone | L
+- LockItUp | 2015 x (326) | Remotely lock your Mac or PC from your iPhone or Apple Watch | L
+- Avocado app | 2015 x (325) | For all couples, everywhere | P
+- WifiMapper | 2015 x (325) | Find free WiFi anywhere in the world | L
+- Hooked | 2015 x (321) | Fiction in the form of text messages | G
+- Scout | 2015 x (321) | Do incredible things. With zero planning. | A
+- Squire | 2015 x (321) | The pen is a mighty sword | B
+- Forevery | 2015 x (320) | Take a journey through your camera roll | L
+- Revaluate | 2015 x (320) | Change the way you spend your money. | L
+- Show & Hide | 2015 x (320) | Show or hide the dominant color in your photo, like a pro | L
+- TLDR 2.0 | 2015 x (319) | Bitesized, customizable news via a chrome extension | L
+- MSQRD | 2015 x (317) | AR 3D Animated Face-Filters | L
+- Lawnmower | 2015 x (316) | Convert your spare change into Bitcoin | L
+- Mobile App Grader | 2015 x (315) | See how strong your app is in the App Store | B
+- Bond 2.0 | 2015 x (313) | A simple app that reminds you to keep in touch with people | T
+- Jukely 2.0 | 2015 x (313) | Go to hundreds of concerts for one monthly fee | L
+- Panda Focus Mode | 2015 x (313) | Enter your daily tasks, see them when you open a new tab | T
+- Build & Launch - How do we create things people want? | 2015 x (312) | Three ways to validate your product idea | B
+- Skillet | 2015 x (312) | Learn to cook at your own pace with step-by-step videos | G
+- InSpread | 2015 x (312) | The next generation of spreadsheet software | B
+- GOAT | 2015 x (310) | The most trusted way to buy and sell sneakers on mobile | L
+- Nudifier | 2015 x (309) | Make people in photos look faux naked. | U
+- AnyFetch | 2015 x (309) | Adds context & info from around the web to your inbox | B
+- IceCream | 2015 x (309) | Free up space fast and never miss a moment again | L
+- DeepArt | 2015 x (309) | Turn your pics into artsy masterpieces using algorithms | L
+- ChefsFeed | 2015 x (309) | Top chefs give inside scoop on best dishes & foodie culture. | G
+- EpicBeat | 2015 x (308) | Find Trends, Content and Influencers that matter. | B
+- Teforia | 2015 x (305) | Tea like you've never tasted before | N
+- LaunchKey White Label | 2015 x (304) | Secure any online application with your mobile app | B
+- Notify by Facebook | 2015 x (303) | Notifications that matter from sources you love | L
+- TILT | 2015 x (302) | The simplest smartphone stand | L
+- Snowball Smart Notifications | 2015 x (302) | Get the notifications you want and none of the rest | L
+- The Placemeter Sensor | 2015 x (299) | Quantify your city's movement, anywhere | B
+- Knowtify Inbox | 2015 x (299) | Live notification center in your app | B
+- Hello Tab | 2015 x (298) | Replaces your new tab page with random thoughts from others | G
+- FreshFeed | 2015 x (297) | Kick-ass content based on what you’re into | L
+- Catchafire | 2015 x (297) | Use your professional skills to help charities | P
+- The Batch | 2015 x (295) | Healthy food delivered to your inbox | L
+- Summarise | 2015 x (295) | A personal, talking wake-up alarm for iOS | L
+- Landy | 2015 x (295) | Show most suitable landing to every visitor, automatically | B
+- Dribbbleboard | 2015 x (294) | A more convenient way of browsing through Dribbble | B
+- BuzzFeed News App | 2015 x (294) | The most interesting stories from around the web | L
+- Runway | 2015 x (292) | Simulate your financial future | L
+- Bar Roulette | 2015 x (292) | Go bar hopping with the help of Uber + Yelp | G
+- Tiko 3D | 2015 x (291) | Unibody Delta 3D Printer for $179 (Kickstarter) | N
+- Interior Define | 2015 x (291) | The "Warby Parker" of luxury furniture | L
+- Happy | 2015 x (289) | Happy hour on demand, for real, for free (NYC) | P
+- Presskit Generator | 2015 x (289) | Generate a press kit for your iOS app for free | B
+- Prayas Analytics | 2015 x (288) | A/B testing for retail stores, w/ existing security cameras | B
+- Postmates Pop | 2015 x (287) | Lunch delivered in 15 minutes | L
+- Ellipse | 2015 x (285) | AI for research | B
+- Cat Street View | 2015 x (285) | Explore Japan... as a cat. | G
+- Introduce | 2015 x (284) | Analyze profiles on Twitter | B
+- Workfrom 2.0 | 2015 x (283) | Discover where people are working remotely in a city | P
+- Frame.io | 2015 x (281) | Cloud-based collaboration for everything | B
+- BlockBear | 2015 x (279) | Block ads and protect your privacy on iOS with a bear | L
+- PLEEK | 2015 x (278) | Picture messaging with a twist | P
+- Cortana | 2015 x (278) | Microsoft's Cortana now on iOS and Android | A
+- Plantui | 2015 x (278) | Smart Garden - from seeds to salad in 4 weeks | N
+- Ditty 2.0 | 2015 x (277) | You text. Ditty sings! | G
+- Edgee | 2015 x (277) | A new medium to transcend tweeting, blogging and pinning | P
+- Yi | 2015 x (275) | $80 action camera from Xiaomi | L
+- My Cinema Lightbox | 2015 x (275) | LED sign with customizable letters and numbers | L
+- Mobile Growth Academy | 2015 x (273) | Become a mobile growth pro 10-minutes at a time by Taplytics | B
+- Atmos | 2015 x (273) | Beautifully themed weather app for iPhone and Apple Watch | L
+- Peeps 2.0 | 2015 x (272) | The fastest, most personal, and fun way to keep in touch | P
+- Open Listings | 2015 x (272) | Buy a home without a real estate agent. | L
+- Rome2rio | 2015 x (272) | How to get anywhere by plane, train, bus, ferry & car | L
+- Lockitron Bolt | 2015 x (272) | Unlock your door with your phone for only $99 | L
+- Prime Day | 2015 x (270) | More deals than Black Friday, exclusive for Prime members | L
+- Lottomatic | 2015 x (269) | Buy lottery tickets over SMS | N
+- Running by Gyroscope | 2015 x (269) | Create beautiful sharable images for your runs | N
+- Twicer | 2015 x (269) | Share your clips with on-screen video commentary | N
+- Thankster | 2015 x (268) | Automagically send hand written cards | L
+- Twenty Four | 2015 x (268) | The must have app for NBA junkies | N
+- Twist | 2015 x (267) | An LED light bulb that plays music w/ AirPlay built in | N
+- Coin 2.0 | 2015 x (267) | All your credit cards in one. Tap to pay. | L
+- Shrugster | 2015 x (267) | A free iPhone keyboard for shruggies ¯\_(ツ)_/¯ | G
+- Morning Traffic Report | 2015 x (267) | Get a text every morning with the best route to work | L
+- Raindrop for Mac | 2015 x (267) | Mac app for bookmarking and reading it later | L
+- MailTime Pro | 2015 x (267) | Your favorite email messenger now with unlimited email acco… | L
+- Zen Finance | 2015 x (266) | Text 415-689-6447 for instant personalized financial advice | A
+- Hövding | 2015 x (266) | An airbag helmet for cyclers | N
+- Adobe Slate | 2015 x (266) | Create and share beautiful visual stories | L
+- Swarmly | 2015 x (266) | Waze for people. See where everyone is in realtime | P
+- DaysLeft.to | 2015 x (266) | Counting how many days left to the next important date | T
+- CannabisMD by Meadow | 2015 x (266) | Medical marijuana card evaluations on-demand | N
+- Enchat | 2015 x (265) | Mac app for Facebook chat, w/ notifications & file sharing | L
+- Hive | 2015 x (265) | Grow your own sustainable insect protein at home | N
+- Adobe Post | 2015 x (265) | Create professional images | L
+- Brain Pump | 2015 x (265) | A place to learn something new everyday (updated) | G
+- cite | 2015 x (265) | Beautiful textshots made easy | L
+- Sketch | 2015 x (264) | Send a doodle to your friend in real-time | P
+- Twitcher | 2015 x (264) | Switch Twitter accounts without having to signout/signin. | N
+- Breather 2.0 | 2015 x (264) | Find a space of your own faster, w/ more flexible scheduling | B
+- 5K Runner | 2015 x (263) | Personal running coach for your pocket | L
+- Tech.eu Radar | 2015 x (263) | An online database on all things European tech | B
+- Chhirp | 2015 x (261) | A mic button for Twitter | P
+- Angee | 2015 x (261) | Autonomous home security, doubles as a personal assistant | L
+- Knox | 2015 x (260) | Accept mobile & online payments for free | B
+- Passcard | 2015 x (259) | Your all access pass to everything | U
+- Help | 2015 x (259) | Your personal secretary on demand | A
+- EmailDyno | 2015 x (259) | Instantly Turn Your Email List Into A Profit Machine | B
+- FitYo | 2015 x (258) | Launch your own fitness app | B
+- LIKE A HIPSTER | 2015 x (257) | Discover the best places recommended by local hipsters | A
+- Ray | 2015 x (256) | The super remote that changes your TV forever | L
+- Studiotime | 2015 x (256) | Airbnb for music studios | P
+- 1 Page Party! | 2015 x (256) | Publish a one page site Iive in seconds | B
+- MasterClass | 2015 x (256) | Learn from the best practitioners, from Usher to Serena | L
+- TheNextWeb Academy | 2015 x (255) | Hand-picked online courses to improve your life | B
+- Auro Robotics | 2015 x (255) | Self driving shuttles for in-campus travel | N
+- OhTell | 2015 x (255) | Expert travelers share bite-size videos on hotels | P
+- Studio In A Box | 2015 x (255) | A complete interactive video studio in a box | B
+- Subbscribe | 2015 x (254) | Opt-in popup form to collect email address on your site | B
+- Yes/No Messenger | 2015 x (252) | The messaging app that cuts the bullsh*t out of texting | P
+- Sandisk Connect: Wireless Stick | 2015 x (252) | The flash drive reinvented | L
+- Night Owl | 2015 x (251) | We'll solve your homework problems. Text (831) 291-3236. | A
+- ilys | 2015 x (251) | Free your creative mind to experience pure writing flow | L
+- Barcode Alarm Clock | 2015 x (250) | Alarm clock that won't stop ringing until you scan a barcode | L
+- Daily Curiosity for iOS | 2015 x (250) | The top 5 things to learn on Curiosity.com, delivered daily. | G
+- Satechi® USB-C Hub | 2015 x (248) | Easily convert a Type-C USB port to three USB 3.0 ports | L
+- Detour 2.0 | 2015 x (246) | Explore cities with guided audio tours | K
+- Asky | 2015 x (246) | ASCII art as a service ᕙ(⇀‸↼‶)ᕗ | G
+- LikeThat Style | 2015 x (246) | Shazam for fashion | L
+- Open Road | 2015 x (246) | The one app for driving | L
+- KOLLEKT.FM 2.0 | 2015 x (245) | Stay up to date with new music shared by sources you trust | P
+- tradier | 2015 x (245) | Brokerage Reinvented | B
+- Digits for tvOS | 2015 x (245) | The best way to grow and verify your users on Apple TV | B
+- The Light Phone | 2015 x (245) | Credit card-sized cell phone (pre-launch) | N
+- 8tracks 4.0 (early access) | 2015 x (244) | Internet radio created by people, not algorithms | L
+- quack.space | 2015 x (244) | Share files with people around you. No login required. | L
+- Nokia 215 | 2015 x (244) | <$29 phone w/ Facebook & Facebook Messenger | L
+- Qu | 2015 x (242) | Tinder for Questions | P
+- Cat Attack | 2015 x (240) | Text bomb your enemies with cats | G
+- Options Away | 2015 x (240) | Lock in the price of an airfare with an option to buy... | L
+- Misen | 2015 x (240) | Cook sharp - An amazing knife at an honest price. | L
+- WooBots by Bamloff | 2015 x (239) | Transformable wooden robots | N
+- Learn Lettering | 2015 x (239) | Make a living as a hand lettering artist. | B
+- Mainichi | 2015 x (239) | Learn Japanese each time you open a new tab | N
+- Klio | 2015 x (239) | Digital art on your wall. Art evolving. | N
+- StatMuse | 2015 x (238) | Search for sports | L
+- Wurstify | 2015 x (237) | Adds beards to faces on the internet | G
+- Exploride | 2015 x (236) | Turn Your Car into a Smart Car. | L
+- Facebook Live | 2015 x (235) | Connect with public figures through live video | L
+- Terrapn | 2015 x (235) | Collect your favorite food spots on earth. | P
+- Wonders | 2015 x (234) | Inspiration app for stories about travel and outdoor culture | G
+- Converse Sample Library | 2015 x (233) | Over 11,000 audio samples free for artists | B
+- GitBook Editor | 2015 x (233) | The easiest way to write a book from your web browser | B
+- Fastbite by Caviar | 2015 x (231) | $10 meals delivered as fast as 10 minutes (SF only) | L
+- Lifebox | 2015 x (230) | The world's simplest way to create albums and share images | P
+- MOOC Hunt | 2015 x (230) | Hunt the best online courses, daily. | L
+
+### 2016
+
+- Stash.ai | 2016 x (1107) | Cross-device bookmarking powered by artificial intelligence | L
+- Eightydays.me BETA | 2016 x (1068) | A site that plans your multi-city travel in a few clicks | L
+- Airbnb Trips | 2016 x (1063) | Travel and experience trips with locals | L
+- Unfiltered.news | 2016 x (1056) | What the world is talking about, visualized graphically | K
+- Octobrella by GE + BLUNT | 2016 x (1053) | Industrial-strength for whatever the throws at you | N
+- Summize | 2016 x (1015) | Get a summary of virtually anything in seconds | A
+- yes.no | 2016 x (999) | Ask people you admire things you’ve always wanted to know | P
+- WeLive | 2016 x (971) | Furnished, flexible apartments by WeWork | N
+- Chatflow | 2016 x (967) | Create conversational agents using a visual interface | B
+- Naked | 2016 x (962) | The world’s first home body scanner for fitness tracking | N
+- Dashmote | 2016 x (957) | The best stock images via cognitive-powered search | B
+- Party with a Local 2.0 | 2016 x (944) | Because a night out anywhere is better with a local | P
+- Mate Translate for iMessage | 2016 x (937) | Chat in any language in iMessage | L
+- Snips | 2016 x (929) | Add a layer of AI to your phone, manage all your information | A
+- Hardbound 2.0 | 2016 x (894) | Introducing The Nightcap, a quick visual summary of the news | G
+- Paws for Trello | 2016 x (879) | A beautiful Mac & Windows app for Trello | L
+- The Most Dangerous Writing App | 2016 x (876) | Don't stop typing, or all progress will be lost. | L
+- Prynt 2.0 | 2016 x (868) | The next generation of polaroid camera | L
+- Engage by Twitter | 2016 x (860) | A safer Twitter for celebs (that everyone can use) | B
+- Listen | 2016 x (849) | A smart phone number | L
+- Amphetamine | 2016 x (832) | Powerful keep-awake utility for macOS | L
+- Pie | 2016 x (825) | Make and watch 360 videos with your iPhone | P
+- Quik by GoPro | 2016 x (819) | Easiest way to create awesome videos | L
+- [an AI model or its maker] Universe | 2016 x (810) | Platform for measuring and training AI agents | B
+- Locent | 2016 x (806) | The easiest way to send and request clinical documents | B
+- PatientBank | 2016 x (761) | Get medical records online—from any doctor or hospital | L
+- GO CUBES Chewable Coffee | 2016 x (759) | Keep your coffee in your pocket instead of a cup | N
+- Shelf | 2016 x (755) | Discover great products with people who actually use them | P
+- KRYDDA/VÄXER by IKEA | 2016 x (755) | Grow your indoor garden all year round | N
+- Orée Board 2 | 2016 x (753) | Real wooden bluetooth keyboard | N
+- Teeny Recipes | 2016 x (750) | Search and filter Facebook recipe videos in one place | G
+- Binocs | 2016 x (743) | One search engine for all your cloud services | L
+- Pepper Filters | 2016 x (739) | Make your own Snapchat geofilter in 60 seconds | N
+- Referred Club | 2016 x (733) | Automatically use and share referral links for free stuff | P
+- Flowstate | 2016 x (729) | A writing app that deletes everything if you stop typing | L
+- Apple TV Remote | 2016 x (696) | An app to control your Apple TV with your iPhone and Siri | L
+- Splittable 2.0 | 2016 x (675) | Shared living made simple | P
+- Rocketbook Everlast | 2016 x (674) | Paper notebook that's cloud connected and endlessly reusable | L
+- Trbble | 2016 x (672) | Discover new music by listening to a song’s best part first | G
+- Publicize 2.0 | 2016 x (666) | Everything you need for media coverage | B
+- Sage Project | 2016 x (664) | Beautiful visualization of nutritional facts | L
+- LINER for Chrome | 2016 x (662) | Highlight everything! From Wikipedia to PDF files | L
+- WaiveCar | 2016 x (662) | The world's first all electric and free car-sharing service | N
+- EnergySquare | 2016 x (659) | Charge all your devices on an ultrathin pad | L
+- Overnight 2.0 | 2016 x (657) | Book a last minute room with locals, in seconds. | P
+- Facebook Live Audio | 2016 x (648) | Tell a story on Facebook with words and not video | P
+- Dark Sky for Web | 2016 x (644) | Hyperlocal weather information, now on the web | L
+- Sticotti Shelving system | 2016 x (644) | The only bookshelf you'll ever need | L
+- RatherNice | 2016 x (634) | Brighten up your day, from your browser. | G
+- Kodak Ektra | 2016 x (625) | Kodak's professional-quality, photography-first smartphone. | N
+- Microsoft Word Flow Keyboard | 2016 x (618) | A custom iOS keyboard for easy, ergonomic one-handed typing | K?
+- Arthur | 2016 x (609) | Effortlessly optimize some of your Mac's hidden settings | L
+- #TravelOften | 2016 x (608) | The world's essential travel blogs | G
+- Blendle for iOS | 2016 x (605) | One app to discover the world’s best journalism | L
+- Uber Flat Fares | 2016 x (600) | Ride in San Francisco for only $2 | L
+- Publicize Zero | 2016 x (595) | Opening PR to the 99% | B
+- The Rise Awards | 2016 x (593) | Awards series celebrating top talent, at all positions | B
+- GoPro HERO5 | 2016 x (592) | Simply the best GoPro, ever | L
+- Entro | 2016 x (590) | The holy grail of email introductions | B
+- WallaMe | 2016 x (588) | Hide messages in the real world using augmented reality | P
+- Bagel | 2016 x (587) | World's smartest tape measure | N
+- smartapp | 2016 x (585) | World’s most advanced phone data tracking app is here | U
+- Foldio360 | 2016 x (585) | Create 360º product images with your smartphone | B
+- Extensify | 2016 x (576) | Tweak your iOS device, no Jailbreaking requried | N
+- Sevenhugs Smart Remote | 2016 x (575) | The first remote for everything in your home | L
+- B.S. Detector | 2016 x (565) | Identify fake news sources on Facebook in Chrome | L
+- Flyboard Air | 2016 x (562) | Hoverboard - for real | N
+- Snapchat Live | 2016 x (554) | Snapchat stories, now on the web | P
+- How Many of Me | 2016 x (553) | See how many people share your name in the U.S. | G
+- WeTransfer for Mac | 2016 x (551) | Simple menu bar tool for sharing files from your Mac | L
+- Clickbait Generator | 2016 x (546) | One-step clickbait headlines | G
+- Nexar for Android | 2016 x (546) | Turn your Android into an AI Dashcam | L
+- Routes.guide | 2016 x (546) | Explore a city through personal itineraries made by locals. | P
+- Microsoft Sprightly | 2016 x (545) | Instantly transform your photos into professional collages! | L
+- CloudMounter | 2016 x (537) | Mount cloud storage as local drive on Mac | L
+- Espresso Chat | 2016 x (537) | Productive conversations start here | B
+- Irvue 2.0 | 2016 x (535) | Thousands of stunning photos from Unsplash on your Mac | G
+- Pana Free | 2016 x (515) | Automagically organize and share all of your travel plans | L
+- Poncho for iOS | 2016 x (512) | Weather: So hot right now | L
+- Sampulator | 2016 x (510) | Make (and record) beats on your keyboard | G
+- Colony FM | 2016 x (510) | Read with your ears. Anytime. Anywhere. | L
+- Pikazo 2.0 | 2016 x (508) | Turn anything into art in two taps | L
+- Smart Bedding 2.0 | 2016 x (507) | Linen bedding that helps you never make your bed again | N
+- INKHUNTER for Android | 2016 x (501) | Augmented Reality app to try on tattoos | L
+- Weather Underground | 2016 x (501) | Hyper local weather from a network of weather stations | L
+- Out of Office Hours | 2016 x (499) | Connecting newcomers and people working in the tech industry | P
+- Cableyoyo | 2016 x (495) | Awesome magnetic earbud spool | N
+- Typewriter | 2016 x (494) | Your on-demand editor | B
+- Tab Text | 2016 x (494) | Synchronized notepad in every new tab | L
+- Fastlane | 2016 x (487) | Book an Uber from your Mac's menu bar, fast and simple | L
+- Stagg EKG | 2016 x (486) | A minimalist electric kettle for coffee lovers. | L
+- Nova Inbox | 2016 x (486) | Personalize emails in seconds, right from your inbox | B
+- StagerUp | 2016 x (477) | Virtual home staging & 3D floor plans | B
+- Student Loan Hero | 2016 x (470) | The smartest way to pay off student loans | L
+- Skimm Ahead | 2016 x (470) | Gives you all the info you need for the future | G
+- Photolemur | 2016 x (466) | Photo enhancement on autopilot | L
+- Journi Explore | 2016 x (465) | Find 80,000+ travel stories & create your own with ease | P
+- Winnie | 2016 x (463) | Great activities and destinations for families | P
+- ReachNow | 2016 x (463) | Premium car-sharing by BMW, BMWi and MINI | L
+- Debitize | 2016 x (460) | Credit card perks without credit card debt | L
+- Chime | 2016 x (460) | The bank account that pays you to save | L
+- Awair Glow | 2016 x (453) | Know what's in the air you breathe. | L
+- Glance Clock | 2016 x (449) | See What You Need. Right When You Need It. | N
+- FullContact for Mac | 2016 x (445) | Keep your address book contacts up-to-date on your macOS. | L
+- Grobo Smart Grow Box | 2016 x (444) | The easiest way to grow food and cannabis at home | N
+- DistractOff | 2016 x (442) | Stop impulsive procrastination with this Chrome extension | L
+- Blueprint by Gigster | 2016 x (441) | Transform your idea into a plan any dev can build | B
+- YC Interview Practice App | 2016 x (435) | Get asked YC questions by Sam Altman | B
+- 1Blocker for Mac | 2016 x (432) | The best Safari content blocker for Mac | L
+- &chill | 2016 x (431) | Watch YouTube & Twitch videos with people online | P
+- Summize 2.0 | 2016 x (431) | Scan a photo of your textbook - get a summary & more | A
+- Petcube Bites + Petcube Play | 2016 x (430) | Take a bite out of pet boredom - treats and laser tag! | L
+- Literai | 2016 x (429) | Fiction written by neural networks | G
+- MAIL.WTF | 2016 x (426) | Disposable email with coolest domain name | L
+- Jukebox | 2016 x (423) | Offline music player for Dropbox | L
+- The Journal by Kevin Rose - Episode 1: Dr. Rhonda Patrick | 2016 x (416) | All things body hacking, fasting, and longevity. | G
+- Tada | 2016 x (413) | Taxes as easy as text. | L
+- Videolicious | 2016 x (409) | A faster, easier way to make videos | B
+- Fitbod | 2016 x (406) | Personalized Strength-Training powered by Machine Learning | L
+- ARIIA | 2016 x (398) | A gestural-based music player for listening on the road | N
+- Pip | 2016 x (395) | Forward-thinking notifications | P
+- PokeGone | 2016 x (395) | Remove Pokemon from the internet | G
+- Ship Label | 2016 x (390) | Compare, buy and print shipping labels from your phone | L
+- URB-E | 2016 x (387) | The world’s most compact, foldable electric vehicle. | N
+- Deep Grammar | 2016 x (385) | Grammar checker based on deep learning | L
+- Banter! | 2016 x (384) | Waze for nightlife- real-time info from bars and clubs | P
+- Teleport Zen | 2016 x (382) | An interactive moving checklist and guide | A
+- Timebomb Messenger | 2016 x (381) | Send secret messages that open based on time or location | P
+- Dyson Supersonic | 2016 x (381) | The hair dryer re-thought | L
+- Fucking Life Advice | 2016 x (380) | Life advice + beautiful imagery in every tab | G
+- Chatmunk | 2016 x (379) | Experience topics & events in real-time channels for Twitter | P
+- Politwoops | 2016 x (378) | Tracking politicians’ deleted tweets | N
+- Postmates Plus Unlimited | 2016 x (377) | Unlimited FREE deliveries on all Plus orders over $30 | L
+- fwrdto.me | 2016 x (376) | Send web pages to your email inbox in just one click | L
+- Ozlo | 2016 x (376) | Your friendly AI sidekick | A
+- The Infatuation iOS 2.0 | 2016 x (373) | Your restaurant decider | L
+- Vidyo! | 2016 x (369) | Record your iPhone screen without jailbreaking it | L
+- Metaverse | 2016 x (368) | Democratized augmented reality platform: AR for everyone! | B
+- CAKEWALK | 2016 x (366) | A fitness tracking app that shames you into exercising | L
+- This | 2016 x (364) | Each member can share just one link a day. | P
+- Claimdog | 2016 x (363) | Find money you're owed. Get it back. | K?
+- Quick Math | 2016 x (360) | Perfect for students to improve their math abilities | L
+- #AskGaryVee Database | 2016 x (360) | Search the #AskGaryVee show | G
+- Actions | 2016 x (359) | Automate repetitive tasks on your iOS Device | L
+- Instalocate - AI Personal Travel Assistant | 2016 x (357) | Your AI powered personal travel assistant | A
+- DuoBook | 2016 x (355) | Switch between reading and listening to the same story | L
+- Blockai for Twitter | 2016 x (355) | Claim the copyright for your photos using Twitter | B
+- Kong Legal Document Builder | 2016 x (355) | A free and easy way to build legal documents for your store | B
+- CiderTV | 2016 x (354) | Control Apple TV from your mobile device or Mac. | L
+- Nimble | 2016 x (348) | A WolframAlpha® menubar client for Mac OS X | L
+- #AskJelly | 2016 x (347) | Add #askjelly to a Tweet and get your answer on Twitter. | P
+- Stellup maps | 2016 x (346) | Mark on a map countries you have lived, been & want to... | L
+- Homescreen Homie | 2016 x (346) | Turn yourself into an app on your friend's phone | G
+- Medium Battle | 2016 x (345) | See who's better at writing on Medium | G
+- Braava Jet | 2016 x (344) | Roomba’s first robotic mopping machine | L
+- Verse | 2016 x (344) | Venmo for Europe, great for Greeks who can't use Paypal. | P
+- AETROS | 2016 x (344) | Create, train and monitor deep neural networks | B
+- Spark Camera | 2016 x (343) | Create amazing videos on your iPhone | L
+- Combo.fm for iOS | 2016 x (342) | The best new music you probably haven't heard yet. | G
+- Malevich | 2016 x (341) | AI that repaints photos in the style of your favorite artist | L
+- Nature sound | 2016 x (341) | Background noise generator for work and relaxation | L
+- Treat | 2016 x (341) | Improve your diet and fight back against disease | A
+- Collabpad | 2016 x (340) | Online notepad multiple people can work on | L
+- OLO | 2016 x (338) | The first ever smartphone 3D printer | N
+- ExplainToMe | 2016 x (338) | Automatic web article summarizer | A
+- Comparably | 2016 x (338) | See what people like you get paid | P
+- Medical Research Summarizer | 2016 x (337) | Translate complex research into easy to read summaries | A
+- Subscribly | 2016 x (336) | Dashboard for your subscriptions | L
+- A Random Casey Neistat Vlog | 2016 x (335) | Plays a random Casey Neistat vlog | G
+- Make Twitter Great Again | 2016 x (335) | Chrome extension that hides tweets about the 2016 election | N
+- JAYC.audio | 2016 x (333) | Youtube to mp3 converter, simple, fast & ad-free | L
+- SHERP ATV | 2016 x (331) | The most badass off-roading vehicle in the world. | N
+- Quicky | 2016 x (330) | Bookmark your favorite apps with magical 3D Touch | L
+- Compliment Generator | 2016 x (330) | Generate and send compliments, to brighten someone's day | G
+- TwitterTats | 2016 x (328) | Your favorite tweets just became wearable | N
+- Names Generators | 2016 x (327) | Instant name generator can generate millions of unique names | L
+- Ulysses for iPhone | 2016 x (325) | Write. Anything. Anywhere. | L
+- Purple 2.0 | 2016 x (325) | Interactive election updates on Messenger | N
+- Travo | 2016 x (323) | Smart trip planning for the 'mission critical' traveler | A
+- Haus | 2016 x (323) | Open and fair home buying and selling | P
+- RealTalk | 2016 x (320) | A friendly place to exchange anonymous videos with strangers | P
+- BASE by Wiivv | 2016 x (318) | Custom, 3D printed insoles via Smartphone | N
+- Techmate | 2016 x (317) | Tech help and support at the push of a button | A
+- Twitter Unfollow Chrome Extension | 2016 x (317) | Click one button to unfollow EVERYONE | N
+- Evie | 2016 x (316) | Better search and actions from your Android homescreen | L
+- FlowMotion ONE | 2016 x (313) | Smartphone stabilizer - the end of shaky videos | L
+- MailTime for Android | 2016 x (313) | Blurring the line between messaging and emailing | L
+- Tinitell | 2016 x (312) | Wearable mobile phone for kids. GPS enabled. | L
+- cake.af | 2016 x (312) | Text to 413-GET-CAKE for free rides to great places | G
+- SleepBus | 2016 x (311) | Bus between SF & LA. Sleep in pods w/ TV & WiFi. | N
+- DataMaid | 2016 x (310) | Storytelling for busy people. | B
+- F8 | 2016 x (308) | Your personal guide to all things at Facebook's F8 | B
+- Suto | 2016 x (307) | Get one-on-one expert product recommendations. | A
+- Coffeespec | 2016 x (306) | Create awesome printable coffee infographics for your office | N
+- Ando | 2016 x (305) | Online delivery-only restaurant from Momofuku+Expa, NY only | N
+- Ha.ckathon | 2016 x (304) | Find the right Hackathons for you! | B
+- Pay in apps with Venmo | 2016 x (300) | Make purchases in apps using your Venmo account | L
+- Juicero | 2016 x (300) | The first at-home, cold-press juicing system | N
+- Upspace | 2016 x (299) | A tiny menu bar uploader for Dropbox | L
+- Telegram 2.0 for Mac | 2016 x (298) | A new era in messaging | L
+- Smartshot | 2016 x (298) | The easiest way to capture, annotate, and share your screen | L
+- Go for Gmail | 2016 x (298) | Check your Gmail from your Mac menu bar | L
+- Request Signature with SignEasy | 2016 x (296) | Get documents signed by anyone remotely, in minutes | L
+- VOX Radio | 2016 x (295) | Listen to the best radio stations from all over the world | L
+- Yo Polls | 2016 x (294) | Frictionless polls. Vote from your lock screen. | P
+- Workfrom for iOS | 2016 x (294) | Discover the best places to work remotely in every city | P
+- Jelly Chrome Extension | 2016 x (292) | Get answers from people as you browser & search the web | P
+- Drive Motors | 2016 x (291) | Buy new cars directly online from local dealerships | L
+- TOMO | 2016 x (291) | The last IRS W-9 form you'll EVER fill out | B
+- MagicBus | 2016 x (288) | Direct commuter shuttles between cities and suburbs | N
+- Fluid Browser | 2016 x (288) | Transparent floating browser built for multitasking | L
+- Apple TV Server Monitoring | 2016 x (288) | Display your dashboards on Apple TV | B
+- Rising.fm | 2016 x (286) | Music charts powered by SoundCloud | G
+- The Roll by EyeEm | 2016 x (286) | Organize your iOS Photos automatically | L
+- Translatr | 2016 x (286) | Translate words into multiple languages at once | L
+- WiReboot | 2016 x (284) | Automatically reboot your router if the connection is lost | N
+- Sun | 2016 x (284) | Beautiful weather forecast powered by Dark Sky | L
+- LifePrint | 2016 x (283) | Now you can print videos (Harry Potter style) | N
+- Toasty | 2016 x (282) | Photo messages that can't be missed | P
+- Wave City Coffee Table | 2016 x (282) | Mixture of wood, steel & 3D printed technology | N
+- Sense with Voice | 2016 x (279) | Sound machine, sleep monitor and smart alarm, now with voice | L
+- Mate Translate | 2016 x (279) | Translate voice and text Into 100 languages on all devices | L
+- Morning Mill | 2016 x (278) | Focus on writing 1000 words per day without distraction | L
+- Dubsmash 2.0 | 2016 x (278) | From silly lip-syncing to full featured video messaging | P
+- Becoming Superhuman: David Heinemeier Hansson | 2016 x (278) | An interview with a real-world superlearner | G
+- Swell | 2016 x (276) | What’s your opinion? | P
+- Facebook Politics Filter | 2016 x (274) | Remove all politics from Facebook | N
+- Wavy | 2016 x (272) | Royalty-free music samples to inspire your project. | B
+- Rabbut | 2016 x (272) | Customize a form & collect emails on all your LinkedIn posts | B
+- Leafboard | 2016 x (271) | Lightest & Most Affordable Electric skateboard | N
+- Live Beacon | 2016 x (271) | The world's simplest iBeacon | B
+- Hillo | 2016 x (271) | Board activity tracking for Trello | B
+- Shortcuts for iOS | 2016 x (270) | Use 3D Touch to open up apps | L
+- Window Focus | 2016 x (270) | Highlight active apps & dim your screen | L
+- Sugar Rush | 2016 x (270) | Scan a barcode and see how much added sugar is in your... | L
+- Embark | 2016 x (269) | A public transport app that works everywhere | L
+- Jumpshare for iPhone | 2016 x (267) | The world's first real-time file sharing app for iPhone | L
+- Kindly Care | 2016 x (265) | Uber for caregivers | P
+- BlogOwl | 2016 x (265) | Delivers blog post Ideas and suggestions to your inbox | B
+- Artisto | 2016 x (265) | Make your video a piece of art | L
+- Samu | 2016 x (265) | Productivity tool based on the Eisenhower Matrix | T
+- Lifestage By Facebook | 2016 x (264) | Share a visual profile of who you are | P
+- LanGo | 2016 x (264) | Learn Japanese with 1000 phrases and smart flashcards | L
+- Wydr | 2016 x (263) | Tinder for buying art | P
+- SaferVPN for Chrome | 2016 x (263) | Unblock sites and browse anonymously for free | L
+- Sharechat | 2016 x (263) | File sharing with chat & storage | B
+- Elevate for iOS | 2016 x (262) | Celebrate the small wins | T
+- Comma Coloring | 2016 x (260) | Help train comma.ai's self-driving car | B
+- Vinylize.it | 2016 x (259) | Make real vinyl records from any SoundCloud track | N
+- Socket | 2016 x (258) | Turn any lightbulb into a smart bulb | L
+- Ozlo 2.0 | 2016 x (258) | The friendly assistant who can help you get things done | A
+- GINA | 2016 x (258) | Smart coffee instrument with built in scale & app | N
+- GoPro Hero5 Session | 2016 x (257) | The best activity camera, only smaller | L
+- Seatswap | 2016 x (255) | Swap your seat on the fly. | P
+- narrated.org | 2016 x (254) | Great audio articles you didn't know existed | G
+- Should I get up? | 2016 x (254) | To stay in bed, or not to stay in bed | G
+- Simply Learn Japanese | 2016 x (254) | Learn Japanese with 1000 phrases and intelligent flashcards | L
+- Death & Taxes | 2016 x (253) | First algorithmic, completely free tax app | L
+- Enough Sleep | 2016 x (253) | Boost your performance by getting enough sleep! | L
+- Text Emoticon Generator | 2016 x (253) | Generate any kind of text emoticon easier than ever | G
+- Branded.me | 2016 x (252) | Creative tools for the modern day professional. | B
+- YAM | 2016 x (252) | Get paid to ask or answer questions in video Q&A's | P
+- Knock | 2016 x (252) | Sell your home in 6 weeks or less | L
+- Fatmap | 2016 x (250) | Mobile 3D ski maps for every adventure | N
+- Popily 2.0 | 2016 x (250) | Totally automatic charts (now for b2c) | B
+- Lets Camera | 2016 x (248) | Automatically sync photos with your vacation group | P
+- Mailhero | 2016 x (246) | Forward incoming mail to your real e-mail address | L
+- Sign and Send | 2016 x (244) | Sign a document online and have it physically sent | L
+- GoChat | 2016 x (240) | Location-based chat for Pokemon Go | P
+- Identity | 2016 x (239) | Personal assistant to update credit card & address info | K?
+- No More Voicemail | 2016 x (238) | Callers have to text you instead leaving a voicemail | L
+- Letter Lapse | 2016 x (237) | Customized handwritten timelapse videos | N
+- How To Lose An Airpod | 2016 x (236) | Creative ways to lose an Airpod | G
+- RideOn Ski Goggles | 2016 x (235) | World's first augmented reality ski goggles | N
+- Tex | 2016 x (235) | The most secure messaging app | P
+- The NoPhone Air | 2016 x (235) | The least advanced NoPhone ever | G
+- MailButler | 2016 x (233) | Email productivity brought to the next level | L
+- XOBI | 2016 x (232) | The first virtual assistant in personal finance. | A
+- Kontainers 2.0 | 2016 x (230) | Freight shipping made easy | B
+
+### 2017
+
+- Pulse | 2017 x (1012) | Fall asleep in 60 seconds with this innovative breathing app | L
+- Tiny Cards by Duolingo - Web | 2017 x (988) | Learn languages with this flash card app, now on the web | L
+- MUJI Hut | 2017 x (976) | A very special little place, all your own. | N
+- Photolemur 2.2 Spectre | 2017 x (965) | Fully automated photo enhancer powered by AI | L
+- Pixelmator Pro | 2017 x (936) | The world’s most innovative image editing app. | L
+- Soon | 2017 x (930) | Never miss something awesome | L
+- 60 Seconds Everyday | 2017 x (926) | The fastest way of daily journaling | L
+- Clarity Money | 2017 x (924) | Lower bills, cancel accounts, create a savings account | L
+- Holo | 2017 x (922) | Mix holograms into videos & photos in Augmented Reality | G
+- Hedwig | 2017 x (921) | Schedule texts and never forget what's most important | L
+- Prefer | 2017 x (901) | Professionals you need, from people you know | P
+- Bonfire | 2017 x (899) | The new group video chat app from Facebook | P
+- Airbnbmag | 2017 x (885) | Human stories from around the globe | G
+- Tomo Cheap Flights | 2017 x (865) | Save up to 70% on flights around the world | L
+- Which celebrity do you look like?! | 2017 x (863) | Upload a selfie to find out | G
+- Privacy.com for Firefox | 2017 x (859) | Get a new card for every purchase with just one click | L
+- Black Out | 2017 x (849) | Hide sensitive parts of an image before you share it | L
+- Happy Couple | 2017 x (846) | Discover more about your partner via a daily quiz | P
+- Pipey | 2017 x (845) | The next big thing in web assistance from HBO Silicon Valley | G
+- Uber Credit Card | 2017 x (838) | Cash back, Uber credits, and more | L
+- Muglife | 2017 x (831) | Create 3D characters from any photo. | G
+- Mark | 2017 x (815) | Create flowcharts & diagrams in seconds powered by AI | B
+- Speechify Gen 0.1 | 2017 x (802) | Read faster, stay focused & absorb more - Create Audiobooks | L
+- Skillshare Mavericks | 2017 x (798) | Free, online school to learn the most in-demand skills | B
+- Sift | 2017 x (778) | Automatic refunds from hidden credit card benefits | K
+- Skurt 2.0 | 2017 x (776) | Cars by the day, delivered on-demand. Now on iOS & Android. | L
+- Writefull for Chrome | 2017 x (772) | Writing with confidence | L
+- Rua Power Shower | 2017 x (767) | Get more spray force using less water. | N
+- HTTPS Everywhere | 2017 x (760) | Chrome extension that encrypts and secures your browser | L
+- Mentor List | 2017 x (749) | Mentors willing to help you | P
+- Grocery | 2017 x (739) | A smart-sorting grocery list app for iOS and Apple Watch | T
+- Voicea | 2017 x (731) | Your voice collaboration platform | B
+- WOD | 2017 x (728) | A beautiful HIIT workout app for people on the go | L
+- TweetReality | 2017 x (723) | The first AR client for Twitter | N
+- Alchemy | 2017 x (720) | File conversion, all from the menu bar | L
+- Fittbo | 2017 x (717) | A slim, thermo-insulated, leakproof lunchbox | N
+- Kabaq 3D Food Scanner | 2017 x (717) | Augmented Reality food scanner | B
+- Detour Platform | 2017 x (706) | Create your own location-based audio experience | P
+- Raspberry Pi Zero Wireless | 2017 x (703) | New Raspberry Pi Zero with wireless LAN and Bluetooth | N
+- XO | 2017 x (697) | Augmented reality cards | N
+- Brief | 2017 x (681) | Stop yourself from sending wordy, rambling emails | L
+- Iris | 2017 x (681) | Your modern day emergency alert | L
+- Telegram X | 2017 x (678) | An alternative Telegram client built in Swift | L
+- Subreddit Recommender | 2017 x (676) | Visual map of the top 50,000 subreddits by similarity | L
+- Mitch | 2017 x (673) | Monetize leads you don't want. | B
+- VentureApp | 2017 x (659) | WhatsApp for your professional network | B
+- Lungo | 2017 x (659) | Keeps your Mac awake | L
+- Caterpillar App | 2017 x (658) | Turn any movie into a full language course | L
+- The Grid | 2017 x (653) | An iPad dashboard for families | P
+- tbh | 2017 x (648) | The only anonymous app with positive vibes | P
+- AnyAlias | 2017 x (644) | Protect your email address. | L
+- MakeApp 3.0 | 2017 x (641) | AI based app that adds and removes makeup from any face | L
+- Rize | 2017 x (631) | Automated saving for goals you care about | L
+- Stack Overflow on Mobile | 2017 x (623) | Q&A for software engineering problems | B
+- Weav Run | 2017 x (618) | Running music that speeds up and slows down to your rhythm | K
+- Figment AR | 2017 x (614) | Turn your world into an augmented funhouse | G
+- Amper Music | 2017 x (603) | Artificial intelligence music composer | L
+- Moona | 2017 x (602) | Head temperature control & machine learning to improve sleep | N
+- LINER for iOS | 2017 x (593) | The only private web highlighter with cloud sync | L
+- Bynd 3.0 | 2017 x (589) | One iOS app to view all your feeds | L
+- Hello | 2017 x (573) | Houseparty for web. Change the URL and chat in your room | P
+- Feedme | 2017 x (559) | Search all restaurant delivery services at once | L
+- Sway | 2017 x (555) | An interactive meditation app for mindfulness on the move | L
+- Instashot | 2017 x (554) | Access text from any image instantly. | L
+- Bulletin | 2017 x (554) | Where retailers go to discover the best brands on the planet | B
+- Trustbond | 2017 x (552) | Eliminating rental deposits. Enabling access to homes. | N
+- Photolemur 2.0 | 2017 x (547) | Perfect your photos automatically with the help of AI | L
+- AFS (Advanced Facebook Search) | 2017 x (543) | Find stories, connections and photos of people on Facebook | U
+- Pod | 2017 x (538) | Pod helps you manage your people, not just your schedule | N
+- Face Mesh in AR MeasureKit | 2017 x (533) | Got your iPhone X? Check out the power of TrueDepth camera | N
+- Scholarly | 2017 x (528) | Apply for scholarships in a single click. | N
+- LINER for Safari | 2017 x (524) | Medium-style highlighter for Safari | L
+- Bubblehunt | 2017 x (520) | Discover products based on recommendations from influencers | P
+- Funnel | 2017 x (518) | Hourly audio news summaries. | L
+- Welle | 2017 x (512) | Turn any surface into a smart interface | N
+- Trips by Lonely Planet | 2017 x (512) | A beautiful way to share travel experiences | P
+- Uber Beacon | 2017 x (512) | A light to find your Uber easily | N
+- Jelly | 2017 x (511) | The smallest 4G smartphone | N
+- Flo | 2017 x (508) | Voice based video editing app powered by A.I & Deep Learning | B
+- Vertical | 2017 x (507) | A new platform for vertical videos | P
+- Olivia | 2017 x (496) | A financial assistant powered by AI | L
+- Brain.fm for Android | 2017 x (491) | Music + AI for focus and sleep - backed by science | L
+- Gary Vee Sneakers | 2017 x (490) | The official Gary Vaynerchuk sneakers | G
+- Voice Swap | 2017 x (487) | Live voice changer & face filters for video selfies. | L
+- Omni Rentals | 2017 x (487) | Earn $ on stuff you own. Get access to everything you don't. | P
+- YouTube Classified | 2017 x (482) | We collect, classify, and update awesome YouTube channels | G
+- Covers | 2017 x (481) | Re-discover your favorite songs again | G
+- CNN Lite | 2017 x (479) | Text-only CNN, for mobile limited coverage | N
+- Uber Sign Language | 2017 x (473) | Start a conversation in American Sign Language. | N
+- Pops. | 2017 x (472) | Be more productive. Make Pops proud. | T
+- Aurora | 2017 x (468) | A floating browser to keep you entertained and productive | L
+- Uptime 2.0 | 2017 x (465) | Watch YouTube together | P
+- Skills.wtf | 2017 x (464) | A site to find all the best Alexa Skills | G
+- Flip Bounties | 2017 x (463) | Find a renter, get paid. Earn sharing links to 's. | P
+- aiPicture | 2017 x (462) | AI that can identify all your pictures | L
+- The Remote Life | 2017 x (460) | Travel the world & work remotely with 30 interesting people | N
+- MacFly Pro | 2017 x (456) | Smart assistant for better Mac performance | L
+- Frrole DeepSense | 2017 x (452) | Know people better through AI-built profiles | B
+- Aha! Starter Roadmap | 2017 x (452) | The new way product managers build visual roadmaps | B
+- Zera | 2017 x (449) | Food scraps today, fertilizer tomorrow | N
+- Gabsee | 2017 x (449) | Express yourself through your avatar in Augmented Reality | L
+- Popcorn | 2017 x (447) | Handpicked every day, discover your new favorite movie | G
+- Songbird | 2017 x (445) | Shazam for bird songs | L
+- eto | 2017 x (444) | A beautiful innovation in wine preservation. | N
+- Soundy | 2017 x (443) | Giphy for sounds | L
+- IntroSender | 2017 x (431) | The easiest way to make an introduction | B
+- Triibe | 2017 x (427) | A show and tell for people who make. | P
+- Nums | 2017 x (426) | Transform your laptop trackpads | N
+- Convoz | 2017 x (425) | Connecting the world through collaborative conversations. | P
+- The Glider | 2017 x (423) | Clean the outside of a window from the inside | N
+- Rigiet | 2017 x (421) | The most advanced stabilizer for your phone & GoPro | L
+- Skiplagged 2.0 | 2017 x (420) | Actually cheap flights & hotels | L
+- Youtube Notch Mode | 2017 x (420) | Bring the magic of the iPhone X’s new display to YouTube | G
+- Daily Snap | 2017 x (419) | Your life is a movie. Capture one second every day. | L
+- ABBYY TextGrabber 6 | 2017 x (415) | Capture text in real time action & translate | L
+- Go Fit | 2017 x (415) | Workouts for you. Powered by Artificial Intelligence | L
+- Cooler | 2017 x (414) | TV is cooler together | P
+- DESTIGOGO 2.0 | 2017 x (412) | Find the best travel deals to anywhere in the world! | L
+- TinyMails | 2017 x (411) | Stop writing essays in your emails | U
+- Eightydays.me United States for iOS | 2017 x (411) | App that plans your US multi-city travel in a few clicks | L
+- Bellus3D | 2017 x (410) | Lifelike 3D face scanning from a mobile device | N
+- They Wish | 2017 x (410) | What the world's smartest wish they knew when younger | G
+- CityHeat | 2017 x (404) | Never pick a bad hotel location again! | K?
+- Ride Fair | 2017 x (402) | Compare Lyft & Uber pricing | L
+- Solve | 2017 x (400) | Saving international travelers hours of time in airports | N
+- Mars | 2017 x (400) | The world’s first portable cinema available at $600 | N
+- Rotate | 2017 x (393) | Rotate is a weekly rotation of beautiful products. | G
+- Banana (For Scale) | 2017 x (388) | The most innovative AR measuring app to date | L
+- Privacy.com for iOS | 2017 x (387) | Create smart, virtual debit cards - now on mobile | L
+- GoPro Fusion | 2017 x (387) | Capture stunning 5.2K30 360 videos and breathtaking photos | L
+- World Brush | 2017 x (386) | AR app where you paint on the real world for others to... | P
+- Shortly | 2017 x (384) | Short stories from reddit based on how much time you have | G
+- Buckbox Move Out Kit | 2017 x (384) | One little box can save your entire security deposit | N
+- Sideways Dictionary | 2017 x (382) | Tech terms defined with analogies | A
+- Offpeak.io | 2017 x (380) | Helping you avoid peak travel dates & save money | L
+- Minimize Email | 2017 x (377) | Anonymously tell coworkers when they send too many emails | B
+- Paris My State | 2017 x (376) | Petition states to join the United States Climate Alliance | N
+- HackerWeb | 2017 x (374) | A simply readable Hacker News app | N
+- Starbucks Barista | 2017 x (374) | Coffee on-command through mobile or Alexa | L
+- SelfDecode | 2017 x (373) | Personalized health recommendations based on your genes. | L
+- OnePlus 5 | 2017 x (372) | Dual camera. Clearer photos. | L
+- SolarGaps | 2017 x (372) | Energy generating solar panel window blinds | N
+- Atento for Mac | 2017 x (368) | Avoid procrastination and distractions at work | L
+- Story | 2017 x (367) | The levitating timepiece | N
+- Neverthink - App | 2017 x (367) | Never think about what to watch online again... | G
+- Passenger For Uber | 2017 x (367) | Request an Uber in seconds from your Mac’s menu bar | L
+- Hop Encrypted Email | 2017 x (366) | Completely private chat email, w/ encrypted email messaging | L
+- Wifiner | 2017 x (366) | WiFi Analyzer for Mac | L
+- Instant 5.0 | 2017 x (364) | Personal analytics, now with a new dashboard & goals | T
+- MakeSpace AR Plan Estimator | 2017 x (363) | Measure your stuff in AR to get an accurate plan estimate. | L
+- Safeborhood | 2017 x (363) | Rent a safe place to live | P
+- ListenYo! | 2017 x (356) | Listen to YouTube without loading videos | L
+- Hello Egg | 2017 x (355) | Your home-cooking sidekick | L
+- Bolt | 2017 x (353) | Give your iPhone a brand new color | N
+- Holo with ARKit | 2017 x (352) | Mix your world | G
+- Record Bird for Android | 2017 x (350) | Be the first to know when your fav artists drop new music! | L
+- Swing Left | 2017 x (341) | Find nearest swing district & take back the House in '18 | N
+- ShotBox | 2017 x (341) | ShotBox lets you easily markup screenshots as you take them! | L
+- AIR-INK | 2017 x (341) | Ink made from air pollution | N
+- Fabby Hair | 2017 x (340) | Discover what you'd look like with a new hair color! | L
+- Farmstead | 2017 x (340) | Better groceries for busy people, delivered in 60 mins. | L
+- Fox Mini 1 | 2017 x (340) | A ~$30 clever phone for your smartphone | N
+- Toymail Cloud for Talkies | 2017 x (340) | The mobile phone re-imagined for kids | N
+- hiMoment | 2017 x (338) | Your digital happiness guru | T
+- Documents 6 | 2017 x (336) | A mobile hub for all your files. | L
+- Filming Location Map | 2017 x (336) | A simple way to discover what movies were filmed around you | G
+- LEGO AR Studio | 2017 x (334) | Play with digital versions of LEGO in AR | G
+- Battery Indicator | 2017 x (334) | Your remaining battery time in the menu bar | L
+- Lighthouse | 2017 x (334) | Home security camera that uses AI to ID people and pets | L
+- BANNED | 2017 x (333) | Interviews with immigrants in Silicon Valley by Helena Price | G
+- FifaMetrix | 2017 x (332) | Analytics, rankings, and comparisons of FIFA players | N
+- Aux | 2017 x (331) | Share music & listen together | P
+- MovieMogul | 2017 x (329) | How many of the best ever movies have you seen? | G
+- Caspy | 2017 x (329) | AI assistant for your email | B
+- Nucleus | 2017 x (327) | Curate the best of what you're reading for your network | B
+- Newsvoice | 2017 x (325) | Break your filter bubble and and understand the world | P
+- LiquidText Ink | 2017 x (324) | A fast, ink based way to review and analyze documents | L
+- SCORKL | 2017 x (321) | Breathe underwater for up to 10 minutes | N
+- Sunu band | 2017 x (321) | Sonar wristband that improves mobility for the blind | N
+- TRVL.com | 2017 x (320) | Turning travelers into travel agents | P
+- Tip Yourself | 2017 x (320) | Easy, fun and rewarding way to save money | L
+- LeGrow | 2017 x (320) | The smart indoor garden for any space | N
+- Single Origin | 2017 x (316) | Learn to brew specialty coffee | G
+- Logic Pro X | 2017 x (315) | Music production. Cranked up to X. | L
+- Not Hotdog for Android | 2017 x (313) | An app that shows if your food is a hotdog | G
+- Tarjimly | 2017 x (313) | Connecting refugees and immigrants with translators | P
+- Mealviser | 2017 x (312) | AI powered calorie counter and nutrition coach | L
+- shARk | 2017 x (312) | See sharks everywhere with this AR app | G
+- Steno | 2017 x (310) | Record and get transcripts in real-time | L
+- Kidfund | 2017 x (309) | Turn sharing into savings for your children | N
+- Travel Resources | 2017 x (308) | A travel stack with 150+ apps, sites and services | G
+- ExoLens PRO ZEISS | 2017 x (307) | High-quality wide-angle and portrait lenses for iPhone. | N
+- VeeR Editor | 2017 x (307) | Revolutionize the way you edit 360 videos | N
+- Sketchfab AR for Android | 2017 x (305) | Discover the largest AR library and publish AR to android | G
+- Selective | 2017 x (304) | Ultra breathable anti-odor undershirts made from bamboo | L
+- Affirm 2018 | 2017 x (303) | Create a poster that affirms your 2018 $$ Goal | N
+- SiFi | 2017 x (303) | Airbnb for your Wi-fi connection | P
+- CoverletterIO | 2017 x (302) | Write better cover letters with AI | A
+- lumio for iOS | 2017 x (302) | Break up with bookmarks | L
+- Lectal | 2017 x (302) | A simple news app | L
+- Your 2017 Review | 2017 x (301) | A simple questionnaire to help you reflect on 2017 | T
+- Infinity Fidget Cube | 2017 x (300) | Luxury EDC fidgeting | N
+- Data Generation by Snips | 2017 x (300) | Generate training data for your conversational assistants | B
+- Pocket for iMessage | 2017 x (300) | Share your favorite stories without leaving the conversation | L
+- REFLECTLY | 2017 x (299) | The world's first intelligent journal | L
+- Donate to Puerto Rico | 2017 x (297) | Chrome Extn to help Puerto Rico recover from the hurricanes | N
+- GO CUBES 2.0 | 2017 x (297) | CHEWABLE COFFEE just got a whole lot better | N
+- Visheo | 2017 x (296) | Your video wishes for any occasion. Christmas greetings app. | L
+- Spoil Your Enemies | 2017 x (295) | Send anonymous tv show spoilers to your enemies via SMS | G
+- Panoramia | 2017 x (295) | Virtual windows for elevators | N
+- Stop, Breathe & Think | 2017 x (294) | An emotion-based meditation and mindfulness app | L
+- Is your cat plotting to kill you? | 2017 x (292) | State-of-the-art software detects homicidal behavior in cats | G
+- Mistbox 2.0 | 2017 x (291) | Save ~33% on your air conditioning bill every year | N
+- Wiral LITE | 2017 x (289) | The easy cable cam for impossible film shots | N
+- Kniterate | 2017 x (287) | 3D Printing for your digital wardrobe | N
+- TV Plan | 2017 x (287) | Use AR to see how different sized TVs look in your house | L
+- Browserprint | 2017 x (283) | Are you uniquely identifiable? | L
+- ChitChat | 2017 x (283) | No FOMO group chat | P
+- Tomorrow | 2017 x (282) | Financial wellness for families | L
+- Kooba | 2017 x (281) | An interactive graph for finding new books | L
+- HitPay | 2017 x (281) | Send or receive money using a modern payments interface | B
+- Chroma for Hue 3.0 | 2017 x (281) | The best way to control your Philips Hue lights on macOS. | L
+- Hail for Lyft | 2017 x (280) | Get a Lyft from your Mac’s menu bar | L
+- W3 Stand for Apple Watch | 2017 x (277) | Display it like an old Apple monitor. | N
+- Dot Watch | 2017 x (276) | World’s first braille smartwatch | N
+- Audulus | 2017 x (276) | A universe of sound at your fingertips | N
+- Covfefe Mug | 2017 x (276) | Experience the patented negatively pressed taste of Covfefe | G
+- Wake N Shake Alarm Clock | 2017 x (274) | Wake up with a jolt of energy ready to get shit done. | L
+- Story Models | 2017 x (273) | Where brands & models connect | B
+- Stekpad | 2017 x (271) | THE alternative to Hackpad: collaborative docs for free | B
+- Elk | 2017 x (270) | Know how much things cost on your trips. Quickly. | L
+- Votebox | 2017 x (270) | Secure internet voting | N
+- 6284 Calc | 2017 x (268) | An app that does your math & science homework for you | L
+- Roger | 2017 x (267) | Video walkie talkie for Mac | P
+- JoeyWears | 2017 x (267) | The most comfortable underwear | L
+- Chalet | 2017 x (265) | Property management, reimagined | B
+- NoMatterWhat | 2017 x (265) | Shoot 360 with a battery-free optical accessory | N
+- Timeless Meditation | 2017 x (264) | Guided meditation + personal practice timer | L
+- PABLO 2.0 | 2017 x (264) | Lightpainting and long exposure video made easy | L
+- Bitcoin Bar | 2017 x (263) | A menu bar app that keeps you up to date on bitcoin... | N
+- Firetail | 2017 x (262) | Get push, SMS, and email stock price alerts | L
+- Daily Yum | 2017 x (262) | Ideas and recipes from all over the world! | G
+- MenuCar for Uber | 2017 x (261) | Book Uber rides from your Mac, ETA always on your menubar | L
+- doodle.ai | 2017 x (260) | Doodle cats with AI in your pocket | G
+- Frimousse | 2017 x (260) | The app that makes your cat talk | G
+- Hibernate | 2017 x (259) | Level up your sleep by calculating your ideal bedtime. | L
+- Know What's In Your Soap | 2017 x (258) | Discover the hidden toxic ingredients in your detergent | L
+- Ahoy.Ai | 2017 x (258) | A 1-step, autonomous meeting scheduler. | B
+- Latch C | 2017 x (257) | The first enterprise smart lock to work with Apple HomeKit. | L
+- Detour 4.0 | 2017 x (257) | Immersive audio walks, now in 17 cities | K
+- Wuu | 2017 x (256) | Bold, private messaging. No followers. No likes. No ads. | P
+- Christmas Storybuilder | 2017 x (256) | Generate Christmas themed storylines for kids | A
+- Suzy Snooze | 2017 x (254) | All-in-one smart nightlight, sleep soother and baby monitor | L
+- Otto | 2017 x (253) | The most secure digital lock for the family experience | L
+- SleepSmart | 2017 x (252) | A smart & adjustable pillow | N
+- Fotoji | 2017 x (252) | Learn photography and master your DSLR camera | L
+- Inside IoT | 2017 x (251) | The best source of IoT news on earth | B
+- Bacca | 2017 x (251) | Hand-made wooden stands for laptops & instruments | N
+- OmniOutliner 5 | 2017 x (250) | Create, collect, and organize information and ideas | L
+- Sir Ghost | 2017 x (250) | Elite transportation on demand: Rolls-Royce, Maybach, etc. | N
+- Corbie | 2017 x (247) | Expand your general knowledge in just 5 minutes a day | G
+- Thor ET-One | 2017 x (247) | Fully electric. Fully capable at 80,000 pounds. | B
+- Daylight | 2017 x (247) | Simple app that tells you when the days are getting longer. | N
+- Priime RAW | 2017 x (247) | Fast, high quality, AI-powered RAW photo editing for iPad | L
+- Dawn Chorus | 2017 x (246) | Wake up to nature’s chorus with a bird-inspired alarm clock | L
+- 1Memo | 2017 x (244) | Memo app for minimalists | L
+- Drop | 2017 x (244) | Share files faster & safer! | L
+- Gorillaz | 2017 x (244) | Worldwide augmented reality listening event for their album | G
+- Readder | 2017 x (244) | A Reddit client with advanced features | L
+- Cubetto | 2017 x (243) | A hands-on programming language for kids aged 3 and up. | N
+- Geometry Club | 2017 x (243) | Align your architecture photos with precision | N
+- Ready App | 2017 x (242) | On-demand jobs. Make cash today. | P
+- SilverSocks | 2017 x (241) | Anti-bacterial socks made with real silver | N
+- Moodica | 2017 x (240) | Oddly satisfying videos to relax your brain. | G
+- Lazy Jar | 2017 x (240) | Meet your fitness goals by holding yourself accountable. | T
+- Sensio Air | 2017 x (240) | Predict and prevent your allergies and asthma | N
+- Mindbliss | 2017 x (239) | A.I. powered meditations with world renowned teachers | L
+- MakeSuccessfulApp | 2017 x (239) | Find out your chances of launching a successful mobile app | B
+- Oboo Clock | 2017 x (237) | Interact with your clock with touch, gestures, or via wifi | N
+- Lightsynth | 2017 x (237) | Beyond HDR | L
+- Coolant | 2017 x (237) | Know when apps get power hungry | L
+- Cohort 2.0 | 2017 x (236) | Find the people you need through the people you already know | P
+- Recorder | 2017 x (235) | Voice journaling made easy | L
+- Comment Mode | 2017 x (235) | Watch YouTube videos and read comments at the same time | N
+- Shapeheart Armband | 2017 x (235) | The best way to work out with your smartphone | L
+- MakeApp | 2017 x (233) | AI based app that adds & removes makeup from any face | L
+- Studiowave | 2017 x (233) | Chillout tunes and inspiration | G
+- Houseparty 1.0 | 2017 x (233) | Group video chat app - now on iPad! | P
+- Unite These Fuckers | 2017 x (233) | Compare Conservative/Liberal articles on the same topics | L
+- radione.ws | 2017 x (230) | Listen to news summaries in your browser, made by a 15 y/o | L
+- A Song A Day 2.0 | 2017 x (230) | Songs from humans, not robots delivered to your inbox daily | G
+
+### 2018
+
+- QooCam | 2018 x (659) | Interchangeable 4K 360° & 3D 180° Camera | N
+- Fossils | 2018 x (615) | Find and clean out all your old unused files | L
+- Grove | 2018 x (609) | Personalized financial planning for everyone | L
+- Dialogue | 2018 x (574) | Write a movie the same way you text. | N
+- Sifthub | 2018 x (570) | Tinder for TV Shows | G
+- Transcriber | 2018 x (568) | Transcribe any audio/video to text in minutes | L
+- BioBase | 2018 x (568) | Measure and manage your stress | L
+- iPad 9.7" | 2018 x (567) | The new $329 entry-level iPad for students | L
+- Trails.com | 2018 x (567) | The ultimate guide to the outdoors | L
+- Location SMS | 2018 x (566) | Locate your device with a text, even when it's offline | N
+- Weird One Character Domain Superstore | 2018 x (565) | Weird and available one character domain names | B
+- California Dreamin' | 2018 x (557) | Cannabis infused sodas | N
+- Cheat Day | 2018 x (541) | The healthiest items from every fast food restaurant | A
+- Potted | 2018 x (534) | Never forget to water your plants again. | T
+- Scavengar | 2018 x (533) | Scavenger Hunt meets Augmented Reality | P
+- Impossible Burger | 2018 x (530) | A burger made from plants for people who love meat. | L
+- Neverthink for Android | 2018 x (519) | The TV of the Internet | G
+- Venmo Card | 2018 x (519) | A real debit card. For the real world. | L
+- AutoWater Pro | 2018 x (518) | Smart kitchen tap for filtration and touchless on/off | N
+- Photolemur 3.0 | 2018 x (511) | Even your dog can make great photos with Photolemur 3 | L
+- Year Progress | 2018 x (510) | The time is moving. Are you? ⏳ | G
+- ANCHOR Cable | 2018 x (502) | Worlds strongest phone cable | L
+- Ground | 2018 x (498) | A NASA space engineer fixing Fake News | L
+- Soliom | 2018 x (483) | World’s first solar-powered wirefree video doorbell | L
+- Not Depressing News | 2018 x (482) | News that isn't depressing - yay! | G
+- Adobe Premiere Rush CC | 2018 x (464) | Create and share online videos anywhere | L
+- Zyl 3.0 | 2018 x (463) | Your pics with magic, everyday | L
+- Beam | 2018 x (456) | Encrypted router protecting your data, location and devices | N
+- Mosaic | 2018 x (455) | Artificial intelligence meets photography | L
+- After Interview | 2018 x (454) | Get feedback from job interviews and improve. | P
+- Linkkle | 2018 x (452) | All your important links in one place | B
+- What Movie Should I Watch Tonight? | 2018 x (451) | Cinematic roulette for the best movies you may have missed | L
+- Help a Scientist | 2018 x (450) | Contribute to a real scientific project in your spare time | P
+- Couchmates | 2018 x (445) | Transforms your roommate into your personal couch concierge | G
+- Eightydays.me Asia | 2018 x (441) | Generate your Asian multi-city trips in a few clicks | L
+- Remove Vanity Metrics | 2018 x (439) | Hide # of favorites, RTs and followers from your feed | N
+- AR Kitty | 2018 x (438) | Raising your own kitty on your smartphone | G
+- Wandle | 2018 x (429) | Hides notifications if you’re at work, driving or sleeping | L
+- Chroma | 2018 x (429) | Learn piano with AR | N
+- TrendBar | 2018 x (425) | Top Medium stories sorted by claps, categories & dates | B
+- Goody | 2018 x (425) | All products under $10 including free global shipping | L
+- Humans Not Invited | 2018 x (419) | CAPTCHA that filters out humans and only lets programs pass | G
+- Lofree Digit Calculator | 2018 x (406) | A retro yet mechanical calculator. | N
+- Hologo | 2018 x (404) | Using AR to explain complex theories in their simplest form | B
+- Telepost | 2018 x (398) | Create a blog from your Telegram channel | N
+- Facebook 3D Photos | 2018 x (395) | Bring photos to life with depth and movement. | L
+- Wattagio | 2018 x (395) | Powerful battery informer and save power assistant for Mac | L
+- Paw | 2018 x (389) | Save money on dog care, befriend a dog if you don’t have... | P
+- Piccolo | 2018 x (388) | Control your home with gestures | N
+- CleanTimeline | 2018 x (386) | Your Twitter timeline without any distractions or ads | L
+- Houseparty for Mac | 2018 x (386) | Your favorite group video chat for macOS | P
+- Cloudflare Registrar | 2018 x (384) | A no-markup domain registrar | B
+- Textto | 2018 x (383) | Text from your computer for free | L
+- Hark News | 2018 x (381) | Listen to any article on the go | L
+- Wings | 2018 x (376) | Save 50% on your next international flight | L
+- PurPicks | 2018 x (375) | Honest reviews of organic skincare and beauty products | P
+- Kydy | 2018 x (373) | Send a shark to ask your questions | G
+- Lilo | 2018 x (368) | Powerful life-changer 1-minute workout, meditation and AI | L
+- GoPro Hero7 | 2018 x (365) | Insanely smooth video | L
+- Somewear | 2018 x (363) | Your global hotspot - limitless communication via satellites | N
+- Find It | 2018 x (363) | Search physical documents using your phone's camera | K?
+- Polisis | 2018 x (361) | AI that reads privacy policies so that you don't have to! | K?
+- Mental Screening | 2018 x (360) | Self-tests to screen for common mental health issues. | L
+- Stories | 2018 x (359) | Master complex materials through short daily stories. | L
+- Revolut Vaults | 2018 x (358) | The easiest, fastest way to save for your financial goals. | L
+- Schoolwork by Apple | 2018 x (357) | Apple's newest teaching tools are now available | L
+- Twinkling | 2018 x (353) | Create videos with cool effects on your iPhone / iPad | L
+- Fontmoji Keyboard | 2018 x (346) | Bringing 3D Color Fonts to messaging | G
+- Wakeout 2.0 | 2018 x (345) | 250+ energizing exercises you do anywhere in 3 min or less | L
+- Boltron | 2018 x (334) | The safest wireless car cradle ever made | L
+- WakeMeHere | 2018 x (333) | A location-based alarm clock for your iPhone | L
+- Segway Drift W1 | 2018 x (332) | The first self balancing e-skate | N
+- Hers | 2018 x (326) | Prescription based health products delivered online | L
+- Mathew | 2018 x (325) | Solve math problems instantly from arithmetic to calculus | L
+- Mark One | 2018 x (325) | A minimal, durable, retractable pen | N
+- Kite | 2018 x (325) | Make your own Smartphone | N
+- Average Cookbook | 2018 x (322) | Get a consensus recipe for your next meal | K?
+- Spell It Out | 2018 x (320) | Spelling out tech acronyms so you can be in the know. | A
+- Lasso by Facebook | 2018 x (320) | Facebook's response to TikTok | P
+- Privacy.com Cashback Program | 2018 x (318) | Get 1-5% cashback on purchases with Privacy's virtual cards | L
+- BeautyAdvisor | 2018 x (316) | Discover inspiring looks. Find pros. Get advice. | P
+- Burrito Time | 2018 x (313) | Daily burrito drops. First ten to open the app win! | G
+- Inko 2 | 2018 x (313) | Collaborative whiteboard for iPad, iPhone, Apple TV | B
+- Interviewlab | 2018 x (313) | Stop wasting your time searching job interview questions | A
+- Is There Uber In? | 2018 x (312) | Search for ride sharing cities in a city or country | L
+- Gatsby | 2018 x (311) | Options trading made simple. | L
+- Coffee Pixels | 2018 x (311) | Like a chocolate bar, but coffee | N
+- Mindset | 2018 x (311) | Upgrade your mind with a hypnosis app | L
+- Coffice City | 2018 x (310) | Inter-galactic city guide for the best cafes to work from | G
+- Dollar Flight Club | 2018 x (309) | Join 1 million members saving up to 90% on roundtrip flights | L
+- Klara | 2018 x (306) | Simplified practical diary which increases self-awareness | T
+- TripTrip | 2018 x (305) | Easiest way to create a travel itinerary. | A
+- Maily McMailFace | 2018 x (305) | Dead-simple, people-centric mail app | L
+- Your 2018 Review | 2018 x (304) | A simple questionnaire for reviewing your year. | T
+- Wanna | 2018 x (304) | Your Life In Lists | T
+- Infinite Tabs Manager | 2018 x (303) | A new and better way to organise all tabs. | L
+- Krowspot | 2018 x (301) | Find and share the coolest spots to work from, anywhere | P
+- Dog Generator | 2018 x (301) | Generate over 750k+ dogs | G
+- News Deck | 2018 x (301) | Break up with bad news | L
+- Air 2.0 | 2018 x (300) | Cloud storage rebuilt for continuous video | B
+- Laserlike | 2018 x (300) | Your interest search engine | L
+- Breaks For Eyes | 2018 x (299) | A Mac app to get rid of eye strain, dry eyes and... | L
+- Pure & Mine | 2018 x (297) | Personalized shampoo, conditioner and body wash (US only) | N
+- Plain Text List | 2018 x (297) | Easily copy and paste-able lists for all your needs | L
+- RemoteStandups | 2018 x (297) | Join others and organise remote standup meetings together | B
+- Tasks for Trello 2.0 | 2018 x (296) | Turns Trello into a tasklist | T
+- VueTag | 2018 x (296) | AI powered product tagging tool | B
+- Roaster List | 2018 x (295) | Find the best specialty coffee roasters | G
+- Ghostery Lite | 2018 x (293) | Fast, simple, safe browsing | L
+- ListWithMe | 2018 x (293) | Create and share editable lists in iMessage | P
+- Dreem Coach | 2018 x (292) | A library of tailored programs to improve your sleep | N
+- TrailerNite | 2018 x (292) | Discover something to watch tonight | G
+- Rendevous | 2018 x (292) | Tinder for parties. Swipe on parties near you. | P
+- Actively | 2018 x (291) | Get ranked based on how active you're being | P
+- YT Music | 2018 x (291) | An unofficial Mac app for YouTube Music | L
+- Sync | 2018 x (290) | Broadcast your content with zero data footprint | L
+- SageTalk | 2018 x (290) | Live chat platform for the age of automation | B
+- Driver Talk | 2018 x (290) | Send/receive messages between drivers via license plate nos. | P
+- HakiTo | 2018 x (288) | Fitbit for dogs | L
+- Parla X | 2018 x (284) | Learn languages faster | L
+- Sidecook | 2018 x (282) | Airbnb for personal chefs | P
+- MapBoard | 2018 x (282) | Map + whiteboard ~ real time multi user doodle map | P
+- Hintapp | 2018 x (281) | An app for creating perfect note cards (cue cards) | N
+- Popcornic | 2018 x (278) | Discover movies you would have missed | G
+- Give with Ella | 2018 x (276) | Restoring trust in charity by forcing transparency | N
+- 1Blocker X | 2018 x (274) | A fast and secure content blocker for iOS | L
+- Clap To Find My Phone | 2018 x (272) | Clap your hands and find your lost phone | L
+- TechBites | 2018 x (271) | An overview of the top tech news from multiple sources | G
+- Chunks | 2018 x (270) | A new way to write a whole bunch of stuff | L
+- RaceYa | 2018 x (267) | Customizable race cars for STEM | N
+- Delta 1.5 | 2018 x (267) | Now with transferring, syncing, recovery & hide Balances | L
+- FrankOne | 2018 x (266) | Brew a more flavorful cup of coffee using vaccum power | N
+- Loco | 2018 x (266) | Never forget someone's name again | N
+- Little Sleeper | 2018 x (264) | Personal baby sleep coaching mobile app. | L
+- LaterBin | 2018 x (263) | Better bookmarking | L
+- OpenCare | 2018 x (263) | Dementia care symptom tracking | N
+- Hip.fit | 2018 x (261) | Workouts for everyday life situations | L
+- Custom Cat Coffee Cups | 2018 x (261) | You'll never drink coffee the same way again | N
+- Wikishirts | 2018 x (259) | T-shirts procedurally generated from Wikipedia | N
+- Superfy | 2018 x (256) | Awesome answers from awesome people | P
+- Face Licker | 2018 x (255) | Your face on a giant lollipop | G
+- Product Resume | 2018 x (253) | Take the stress out of product manager job hunting. | B
+- UpTime | 2018 x (249) | Set a default browser on iOS without Jailbreaking | N
+- Phost | 2018 x (247) | A little blogging framework. | B
+- Papir | 2018 x (245) | An online notepad | L
+- WatchBuddy | 2018 x (245) | AI powered movie recommendations | A
+- Meta Meme | 2018 x (245) | Make video or image memes with ease | L
+- Leap by YC | 2018 x (244) | Where women in tech can talk about whatever we want | P
+- Namekin | 2018 x (244) | Get e-mail addresses that are as unique as your family. | N
+- Askedoo | 2018 x (244) | Host a Live Q&A Show and Get Paid | P
+- Gusta | 2018 x (243) | Get recommendations for any topic: music food movies + | A
+- Voice Roulette | 2018 x (243) | Talk to strangers, maybe meet your next best internet friend | P
+- Just a Line for iOS | 2018 x (241) | Make simple drawings in augmented reality and share | G
+- Kolu | 2018 x (241) | Tailored city tours from guides matched to your interests | P
+- SleepJet | 2018 x (241) | Plane ambient sounds to fall asleep | L
+- Aivon | 2018 x (240) | Easiest way to identify an object or a person using AI | L
+- Hexgears X-1 | 2018 x (239) | Low profile wireless mechanical keyboard | N
+- Instantgo | 2018 x (238) | The best way to monetize your time and knowledge | P
+- HiBy R3 | 2018 x (237) | An ultra portable touchscreen Hi-Fi network music player | N
+- Paysend Global Account | 2018 x (236) | All of your money, in one place. | L
+- Stay a Night, Give a Night | 2018 x (235) | Couchsurfing to end homelessness | P
+- Imposter Syndrome Life | 2018 x (235) | Overcome your imposter syndrome | G
+- Zero | 2018 x (234) | Everything you need to quit smoking, delivered in a kit | N
+- Zoom In by Hot Wheels | 2018 x (233) | The first ever $1 Hot Wheels car that's compatible w/ GoPro | N
+- Just Get Me Food | 2018 x (233) | Don't know where to eat? Problem solved. | A
+- Heya | 2018 x (232) | Place eggs in AR and leave a secret inside | G
+- Exercise Mix | 2018 x (231) | Create customized workout routines with Youtube videos! | L
+- Bluffball | 2018 x (231) | World Cup phrases to help you fit in | G
+
+### 2019
+
+- FaceMaze | 2019 x (527) | Free web interface for accurate face detection | B
+- All Hospital Prices | 2019 x (521) | Find prices from US hospitals at one place | L
+- TruePublic | 2019 x (519) | Anonymously share opinions and see demographic breakdowns | P
+- Uber Bus | 2019 x (514) | Uber's latest venture, book a bus | L
+- Eyep | 2019 x (511) | Coolest way to get your IP | B
+- Talk to Ri | 2019 x (500) | An app for tech specialists to learn English | N
+- Butleroy 4.0 | 2019 x (493) | Your personal butler for more productivity | T
+- Samsung AirDresser | 2019 x (493) | Closet that cleans and straightens your clothes for you | N
+- IKEA ThisAbles | 2019 x (491) | 3D printable add-ons to make furniture accessible by IKEA | N
+- Slapdash | 2019 x (489) | Fastest way to work across your cloud apps | B
+- Theine | 2019 x (484) | Caffeine for your Mac. Keep it awake. | L
+- Courseroot 2.0 | 2019 x (476) | Instant search for +80.000 courses on the web | L
+- Nvidia GauGAN | 2019 x (473) | AI turns sketches into photorealistic landscapes | L
+- Nutritionista | 2019 x (468) | Automatically calculate calories & macros at restaurants | L
+- $1 Feedback | 2019 x (452) | Would you pay $1 to get feedback? | P
+- The Agile You: Daily Planner | 2019 x (441) | Crush your #1 goal this quarter, in 13 weekly sprints. | T
+- Walnut | 2019 x (439) | Quiz-enhanced educational videos | B
+- Rearview | 2019 x (439) | When you're in a cafe and someone is staring at your screen | N
+- Postmates Party | 2019 x (433) | Order from nearby, trending restaurants for free | L
+- Restly | 2019 x (431) | Say goodbye to sleepless nights and wake up fresh & inspired | L
+- Cluey Travel | 2019 x (427) | Discover your perfect travel destination | A
+- Docket | 2019 x (423) | Tinder for grocery lists | T
+- StoryChief Content Management | 2019 x (416) | Structure your content in the most efficient way | B
+- Top Pubs | 2019 x (414) | A leaderboard of the top publications on Medium | B
+- Lyft Rentals | 2019 x (412) | Renting a car just got easier | L
+- Deeply | 2019 x (405) | Meditation & self-care. Mindfulness, calm, breathe. | L
+- Pixel Mob | 2019 x (405) | Royalty-free images from numerous sources for you to use. | B
+- mynameis | 2019 x (405) | Ridiculously expensive video calls-on-demand | P
+- Dipsea | 2019 x (405) | Short, erotic stories made by women for women. | L
+- Luna Display 4.0 | 2019 x (404) | Luna Display now turns any Mac into an extra display | L
+- Superbar | 2019 x (403) | Supercharge your Mac menubar | L
+- Learnember | 2019 x (401) | Remember and organize what you learned | T
+- SimCam | 2019 x (401) | Unparalleled AI home security camera | L
+- RunCat | 2019 x (400) | Creatures living in your menubar | G
+- Apple Watch Series 5 | 2019 x (397) | The new Apple Watch with always-on Retina display | L
+- Microsoft Hummingbird | 2019 x (395) | Using AI to deliver a personalized news feed | L
+- AI Portraits | 2019 x (395) | Paint your portrait in 4K using AI | L
+- Bloom | 2019 x (384) | Video fitness app for emotional health | L
+- Easy Peasy Password | 2019 x (384) | Generate a strong and funny password that you can remember | L
+- Spdr 2.0 | 2019 x (383) | Speed Reading | L
+- Run, Forrest! Run! | 2019 x (381) | Tweet #runforrestrun to make Forrest Gump run another mile. | G
+- Telefuel | 2019 x (376) | Telegram client for power users | B
+- Prism | 2019 x (373) | Visual bookmarks | L
+- Strikefree Music | 2019 x (370) | 5 free unique, royalty-free tracks for your videos / week | B
+- Rewound | 2019 x (368) | Give your iPhone an iPod click wheel | G
+- LINER Browser Extension | 2019 x (367) | The all-new highlighter pen for the internet | L
+- WTF should I do in? | 2019 x (366) | Find recommendations suggested by locals | A
+- Casper Glow | 2019 x (365) | A magical light for better sleep | L
+- TV Time | 2019 x (353) | Never miss an episode | L
+- Day One 3.0 for Mac | 2019 x (352) | A simple journaling app for mac | L
+- Olmo | 2019 x (352) | Connect with the right people | P
+- 2020 Planner | 2019 x (350) | Accomplish your 2020 goals, in 52 weekly sprints. | T
+- Revel | 2019 x (348) | Uber for electric mopeds | L
+- Screenshot PRO | 2019 x (347) | Easily search and organize your screenshots (iOS App) | L
+- SwitchPod | 2019 x (343) | The minimal, versatile, handheld tripod. | N
+- Mentmento | 2019 x (338) | We help you grow by connecting you to the right mentor | P
+- Vera | 2019 x (337) | A simple way to offset your plastic footprint | N
+- Bullets.news | 2019 x (336) | Articles for science lovers shortened to five bullet points. | G
+- The New Twitter for Mac | 2019 x (334) | The new Twitter app built on Apple's Catalyst | L
+- Craiglist for Mobile | 2019 x (333) | Finally browse Craigslist on your phone | L
+- SuperTank | 2019 x (330) | Power your phone for a week, recharge in one hour | L
+- CookUp | 2019 x (326) | Save and cook recipes you find online | L
+- VideoSnack | 2019 x (322) | Sell your videos on demand | B
+- ShutUpBooking.Com | 2019 x (322) | Make Booking.com Shut Up | N
+- NASA Picture of the Day | 2019 x (312) | Image of our universe every day on your Mac | G
+- ThinkTwice | 2019 x (312) | Do you really *need* to buy something? | T
+- DoodleLens | 2019 x (308) | Bring your doodles to life with AR | G
+- AnyFit | 2019 x (303) | Workouts for anyone, anywhere | L
+- JapaneseTab | 2019 x (299) | Learn Japanese with every new tab | N
+- Apollo Traveller | 2019 x (296) | Ultra slim, quick-charging power-bank | L
+- 7 Minute Workout | 2019 x (296) | Daily bodyweight exercises | L
+- Hackero | 2019 x (295) | An unbiased reader for Hacker News | N
+- DualCam | 2019 x (293) | Record with front and back camera at the same time | L
+- Skylap | 2019 x (291) | Book cheap multi-city flights | L
+- Surface Laptop 3 | 2019 x (291) | The renowned Surface Laptop gets an update | L
+- Ivy | 2019 x (290) | Combat burnout and errand paralysis | A
+- Airpods App Store | 2019 x (278) | Discover the best apps for Airpods | G
+- 24FPS by Polarr | 2019 x (277) | Movie quality video recording for iPhone | L
+- Aperture | 2019 x (277) | Capture and edit videos in one click | L
+- EZResize | 2019 x (271) | A privacy focused re-size tool | L
+- Photo Map | 2019 x (265) | Let your photos tell the story | L
+- NUGGS | 2019 x (264) | An advanced chicken nugget simulation | N
+- My Cognitive Bias | 2019 x (263) | A cognitive bias explained every time you open a new tab | G
+- Take a break | 2019 x (263) | Avoid eye strain, stay focus. | L
+- ClimateAction | 2019 x (261) | Auto mail a letter to a US Senator demanding climate action | N
+- Year In Progress | 2019 x (258) | An application to help you stop procrastinating | G
+- Credit Academy | 2019 x (257) | Mastercard allows kids to pay for purchases with chore money | N
+- Clear Cache for Chrome | 2019 x (250) | Helps clean your data from Chrome easily. | L
+- DepthBlur | 2019 x (249) | Get the portrait mode effect on any photo using AI | L
+- Weather Line 2 | 2019 x (248) | Your weather forecast in a simple infographic | L
+- Email reading time for Gmail | 2019 x (246) | Medium-like reading time estimation for Gmail | N
+- CBD Sleep Gummies by Casper | 2019 x (245) | Casper's latest product to help you sleep is CBD gummies | N
+- awakee | 2019 x (245) | Organise your morning to make it productive and energetic | T
+- Goog3D | 2019 x (244) | Search results powered by Sketchfab 3D previews | G
+- Postura | 2019 x (243) | Headspace for posture | L
+- ColdSpotting | 2019 x (242) | Visualize your network coverage in augmented reality | N
+- TrackMyLift | 2019 x (240) | Save time tracking your gym workout progress. | T
+- aical | 2019 x (239) | Photo & Voice calories counter. | L
+- Boppity | 2019 x (238) | Fits like magic. Clothes tailored before arrival. | N
+- Dadi | 2019 x (236) | Store your sperm. Stop the clock. | N
+- Smart Voice Offline | 2019 x (236) | Offline live transcription app for iOS | L
+- Nike Training Club 6.0 | 2019 x (235) | Nike's newest update to their work-out app | L
+- Effortless 2.0 | 2019 x (231) | The fastest way to stay focused and beat procrastination | T

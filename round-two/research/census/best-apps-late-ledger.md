@@ -1,0 +1,731 @@
+# Ledger: praised apps of 2015 to 2022
+
+name | years | what it did | code
+
+Codes: B business or developer, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T list or tracker, N narrow, G game or content, K keep, K? looked at again.
+
+How to read it. Rows come from the award and "best of" lists named in the headings. A row stands under the first list that named it. The first year is the prize year unless a birth year is known. "alive" was looked up in Apple's store by machine for about 72 names and is general knowledge for the rest. "-?" means the researcher believes it is gone or left behind but has not found the closing date. No web search was spent per row. "Close look" gives the final code.
+
+
+## Apple's Best of 2015, the 25 apps and the platform winners
+
+- Periscope | 2015-2021 | live video from your phone to strangers | P
+- Enlight | 2015-? | deep photo editor | L
+- Robinhood | 2015, alive | buys and sells shares | L
+- Workflow | 2014-2018 | joined app actions, became Apple Shortcuts | L
+- Instagram | 2015, alive | photo sharing | P
+- HBO Now | 2015-2020 | television by app | G
+- Hopper | 2015, alive | says when to buy a flight | L
+- Darkroom | 2015, alive | photo editor | L
+- Lark | 2015, alive for employers | weight coach in chat form | B
+- The Everything Machine | 2015-? | children build machines from phone sensors | N
+- Pacemaker | 2015-? | mixed your songs like a DJ by itself | K? (close look: Apple Music AutoMix and Spotify's own mixing now do it, so L)
+- Tandem | 2015, alive | language partners | P
+- Jet | 2015-2020 | shopping site | B
+- Timeline: News in Context | 2015-? | history behind today's news | A
+- Vee for Video | 2015-? | quick film editor | L
+- Fit Men Cook | 2015, alive | recipes | G
+- Spark | 2015, alive | e-mail | L
+- RefME | 2014-2017 | makes citations from a book's bar code | L
+- Wildcard | 2014-2016? | news and web as cards | L
+- Paper by FiftyThree | 2012, alive | sketching | L
+- Giphy Cam | 2015-? | moving-picture camera | L
+- PRY | 2015, alive? | a novel told by touch | G
+- Reuters TV | 2015-? | news programme cut to the minutes you have | K? (close look: news on demand is everywhere; a digest of the same kind is handled in another ledger, so L)
+- Zova | 2015-? | workouts | L
+- Blue Apron | 2015, alive | meal boxes | B
+- The Robot Factory | 2015, alive? | children build robots | G
+- Patterning | 2015, alive | drum machine | N
+- LiquidText | 2015, alive | reads and marks documents | L
+- uMake | 2015, alive | drawing in three dimensions | N
+- Dark Sky | 2012-2022 | rain to the minute | L
+- Affinity Photo | 2015, alive | photo editor | L
+- PDF Expert | 2015, alive | reads and edits PDFs | L
+
+## Apple's Best of 2016
+
+- Prisma | 2016, alive | turns photos into paintings | L
+- MSQRD | 2016-2020? | live face masks | L
+- Quartz | 2016-2019? | news told as a chat | A
+- Vogue | 2016, alive | magazine | G
+- Meditation Studio | 2016, alive? | guided meditation | L
+- Detour | 2014-2018 | walks narrated in your ear by GPS | K? (dug: near miss, see the notes)
+- Credit Karma | 2016, alive | credit score | L
+- Glasses by Warby Parker | 2016, alive | buys glasses | B
+- Hyper | 2016-? | a dozen chosen videos a day | K? (close look: content; editors' cost and little use, so G)
+- Tinycards | 2016-2020 | flashcards by Duolingo | L
+- Sketchbook Motion | 2016-? | makes a drawing move | L
+- Bear | 2016, alive | notes | L
+- Pigment | 2016, alive | colouring book | L
+- Fullscreen | 2016-2018 | video service | G
+- Toca Dance | 2016, alive? | children's dance toy | G
+- Texture | 2012-2019 | magazines for one price, became Apple News+ | L
+- Heuristic Shakespeare: The Tempest | 2016-? | the play with actors' faces beside the text | G
+- Timepage | 2015, alive | calendar | T
+- Easy Music | 2016-? | trains a child's ear | G
+- SPACE by THIX | 2016, last update 2021 | school experiments | G
+- Twitter for Apple TV | 2016-? | social network on television | P
+- MySwimPro | 2016, alive | swimming coach | N
+
+## Apple's Best of 2017 to 2022
+
+- Calm | 2017, alive | meditation and sleep | L
+- Aurora HDR | 2017-? | photo editor | N
+- iTranslate Converse | 2017-? | spoken translation by pressing the phone | A
+- ChefsFeed | 2017-? | where chefs eat | A
+- Procreate Pocket | 2018, alive | drawing | L
+- Froggipedia | 2018-? | take a frog apart in augmented reality | G
+- Pixelmator Pro | 2018, alive | photo editor | L
+- Sweat | 2018, alive | workouts | L
+- WaterMinder | 2018, alive | counts water | T
+- Lifesum | 2018, alive | counts food | T
+- 10% Happier | 2018, alive | meditation | L
+- Carrot Weather | 2018, alive | weather with jokes | L
+- FunGolf GPS | 2018-? | golf distances | N
+- Swing Tennis Tracker | 2018-? | counts tennis strokes | N
+- Slopes | 2018, alive | ski diary | N
+- App in the Air | 2018-2024 | flight tracker and travel log | L
+- Overcast | 2018, alive | podcasts | L
+- Just Press Record | 2015, alive | voice recorder | L
+- Fabulous | 2018, alive | habits | T
+- Headspace | 2018, alive | meditation | L
+- Affinity Publisher | 2019, alive | page layout | L
+- Flow by Moleskine | 2019-? | endless sheet for drawing | L
+- Spectre Camera | 2019-? | long exposure without a tripod | K? (close look: the iPhone and Pixel cameras do it, so L)
+- The Explorers | 2019, last update 2023 | nature pictures | G
+- Wakeout | 2020, alive | small exercises where you sit | L
+- Zoom | 2020, alive | video calls | P
+- Fantastical | 2020, alive | calendar | T
+- Disney+ | 2020, alive | television | G
+- Endel | 2020, alive | sound that adapts to you | L
+- Shine | 2020-? | daily encouragement | L
+- Caribu | 2020-? | reads a book with a far-off grandchild | K? (close look: needs a second person, so P)
+- ShareTheMeal | 2020, alive | gives meals | L
+- Explain Everything | 2020, alive | whiteboard for teaching | B
+- Toca Life: World | 2021, alive | doll's house | G
+- LumaFusion | 2021, alive | film editor | L
+- Craft | 2021, alive | documents | L
+- DAZN | 2021, alive | sport on television | G
+- Bumble | 2021, alive | dating | P
+- Canva | 2021, alive | design | L
+- EatOkra | 2021, alive | Black-owned restaurants | N
+- Peanut | 2021, alive | friends for mothers | P
+- BeReal | 2022, alive | one photo a day among friends | P
+- GoodNotes 5 | 2022, alive | handwritten notes | L
+- MacFamilyTree | 2022, alive | family tree | L
+- ViX | 2022, alive | television | G
+- Gentler Streak | 2022, alive | kinder exercise log | T
+- How We Feel | 2022, alive | names your feelings | T
+- Locket Widget | 2022, alive | friends' photos on the home screen | P
+- Waterllama | 2022, alive | counts water | T
+
+## Apple Design Awards 2015 to 2022
+
+- Affinity Designer | 2015, alive | drawing for designers | L
+- Fantastical 2 | 2015, alive | calendar | T
+- Elementary Minute | 2015-? | student quiz | G
+- Complete Anatomy | 2016, alive | anatomy atlas | B
+- Streaks | 2016, alive | habits | T
+- Frame.io | 2016, alive | film review for teams | B
+- Ulysses | 2016, alive | writing | L
+- Auxy | 2016, alive | makes music | L
+- djay Pro | 2016, alive | DJ desk | N
+- Linum | 2016-? | student puzzle | G
+- Dividr | 2016-? | student game | G
+- Lake | 2017, alive | colouring | L
+- Kitchen Stories | 2017, alive | recipes with film | L
+- Things 3 | 2017, alive | to-do list | T
+- Elk | 2017, alive | currency on the watch | L
+- Airmail 3 | 2017, alive | e-mail | L
+- Agenda | 2018, alive | notes by date | T
+- Bandimal | 2018, alive | music toy for children | G
+- Calzy | 2018, alive | calculator | L
+- Triton Sponge | 2018-? | measures blood loss in surgery | B
+- Pixelmator Photo | 2019, alive as Photomator | photo editor | L
+- Butterfly iQ | 2019, alive | ultrasound for doctors | B
+- HomeCourt | 2019, alive? | counts your basketball shots by camera | K? (close look: one sport, so N)
+- Shapr3D | 2020, alive | engineering drawing | B
+- Looom | 2020, alive | hand-drawn animation | N
+- StaffPad | 2020, alive | written music | N
+- HoloVista | 2021 | story game | G
+- Voice Dream Reader | 2021, alive | reads anything aloud | L
+- Pok Pok Playroom | 2021, alive | quiet toys on a screen | G
+- Be My Eyes | 2021, alive | sight on loan for blind people | L
+- Loona | 2020, last update March 2025 | bedtime colouring stories | L
+- NaadSadhana | 2021, alive | music practice with a band | N
+- (Not Boring) Habits | 2022, alive | habits | T
+- Rebel Girls | 2022, alive | stories of women | G
+- Halide | 2022, alive | camera | L
+- Odio | 2022, alive | sound places | L
+
+## Google Play Awards 2016 to 2019, winners and the 2018 finalists
+
+- Houzz | 2016, alive | home ideas | L
+- World Around Me | 2016, alive? | places nearby through the camera | A
+- Thinkrolls 2 | 2016, alive | children's puzzle | G
+- NYT VR | 2016-? | news films in a headset | G
+- Memrise | 2017, alive | languages | L
+- Hooked | 2017, alive? | stories as text messages | G
+- Runtastic | 2017, alive as Adidas Running | running log | T
+- Red Bull TV | 2017, alive | sport | G
+- Virtual Virtual Reality | 2017 | headset game | G
+- Woorld | 2017-? | augmented reality toy by Google | G
+- Animal Jam | 2017, alive | children's world | G
+- IFTTT | 2017, alive | joins services | L
+- Figment AR | 2018-? | draws in the room | U
+- Porsche Mission E | 2018-? | a car in augmented reality | G
+- Brickscape | 2018 | puzzle | G
+- BBC Earth: Life in VR | 2018-? | nature in a headset | G
+- Asteroids! | 2018 | film in a headset | G
+- Audio Game Hub | 2018-? | games by ear | N
+- Open Sesame | 2018-? | moves the phone by head | A
+- Universal Copy | 2018-? | copies text from any screen on Android | A
+- Voice Volume Catcher | 2018-? | shows a child how loud they speak | N
+- Forest | 2018, alive | keeps you off the phone | L
+- Khan Academy | 2018, alive | lessons | L
+- Otsimo | 2018, alive? | games for autistic children | N
+- Tala | 2018, alive | loans | B
+- TODXS | 2018-? | rights of gay people in Brazil | N
+- Cricbuzz | 2018, alive | cricket | G
+- Flipkart | 2018, alive | shop | B
+- Mercado Libre | 2018, alive | shop | P
+- Moovit | 2018, alive | buses and trains | L
+- Viki | 2018, alive | television | G
+- Astro | 2017-2018 | e-mail with a helper in chat | A
+- Drops | 2018, alive | words in five minutes | L
+- Kredivo | 2018, alive | credit | B
+- N26 | 2018, alive | bank | B
+- Clue | 2018, alive | period log | T
+- Simple Habit | 2018, alive? | meditation | L
+- Woebot | 2017-2025 | talks you through low mood | K? (close look: closed over regulation; millions use assistants this way, so A)
+- Envision AI | 2019, alive | reads the world to blind people | L
+- Wisdo | 2019, alive | strangers who have been through it | P
+- Neverthink | 2018-? | chosen web videos as a channel | G
+- Slowly | 2018, alive | slow letters to strangers | P
+
+## Google Play Best of 2016 to 2022 (United States lists, and India for 2017 and 2019)
+
+- Face Changer 2 | 2016 | silly faces | L
+- Lumyer | 2016-? | moving effects on photos | L
+- Castbox | 2016, alive | podcasts | L
+- Emoji Keyboard Pro | 2016 | emoji | A
+- Photo Editor Beauty Camera | 2017 | smooths skin | L
+- What The Forecast | 2017, alive? | weather with insults | L
+- Boomerang | 2017, inside Instagram | one-second loop | L
+- TopBuzz | 2017-2020 | viral videos | G
+- Yarn | 2017, alive? | stories as text messages | G
+- Socratic | 2016-2024 | explains homework from a photo | A
+- Paytm Mall | 2017-? | shop | B
+- Vimage | 2018, alive | moving photos | L
+- No.Draw | 2018 | colour by number | G
+- TikTok | 2018, alive | short films | P
+- Scout FM | 2017-2020 | podcasts as radio stations | K (handled in the Apple ledger)
+- Mimo | 2018, alive | learn to program | L
+- Keep Trainer | 2018, alive | workouts | L
+- MasterClass | 2018, alive | lessons by the famous | G
+- Otter | 2018, alive | writes down speech | L
+- Tasty | 2018, alive | recipes | L
+- Sift | 2016-? | claimed refunds when a price dropped | K? (dug: near miss, see the notes)
+- Notion | 2018, alive | notes and tables | T
+- Unfold | 2018, alive | frames for stories | L
+- Just a Line | 2018-? | draws light in the air | U
+- Luci | 2018-? | dream diary for lucid dreams | N
+- Lirica | 2018-? | Spanish through pop songs | K? (close look: song rights; Lingopie and others, so L)
+- YouTube TV | 2018, alive | television | G
+- Ablo | 2019-? | chat with strangers abroad | P
+- Glitch Video Effects | 2019 | film effects | L
+- Boosted | 2019, alive? | time log | T
+- Hike Sticker Chat | 2019-2021 | messages | P
+- OkCredit | 2019, alive | shop's credit book | B
+- Vedantu | 2019, alive | school lessons | L
+- Meesho | 2019, alive | resale | B
+- Scripts by Drops | 2019, alive | learn to write foreign letters | N
+- Shilpa Shetty Fitness | 2019-? | yoga | L
+- SleepTown | 2019, alive | builds a town if you sleep on time | T
+- Smarter | 2019 | brain games | G
+- Appy Weather | 2019, alive? | weather as cards | L
+- Fitvate | 2019 | workouts | L
+- MashApp | 2019-? | adds a joke to a film | U
+- Morphin | 2019-? | your face in film scenes | L
+- Swoot | 2019-? | podcasts among friends | P
+- Concepts | 2019, alive | sketching | L
+- Pixaloop | 2019, alive as Motionleap | moving photos | L
+- Live Line | 2019 | cricket scores | G
+- Centr | 2020, alive | workouts and meals | L
+- Intellect | 2020, sold to employers | mood exercises | B
+- Balance | 2021, alive | meditation built for you | L
+- Paramount+ | 2021, alive | television | G
+- Empathy | 2021, alive | what to do after a death | K? (close look: alive, through insurers, so L)
+- Mentor Spaces | 2021, alive | mentors for work | P
+- Speechify | 2021, alive | reads aloud | L
+- Blossom | 2021, alive | names and tends plants | L
+- PhotoRoom | 2021, alive | cuts out the background | L
+- Rabit | 2021 | habits | T
+- Clubhouse | 2021, alive | talking rooms | P
+- Noobly | 2021-? | finds others to play with | P
+- Whatifi | 2021-? | films you choose together | G
+- Laughscape | 2021-? | stand-up comedy | G
+- Moonbeam | 2021-? | finds podcasts by short clips | K? (close look: Spotify and YouTube clips do it, so L)
+- Moonly | 2021, alive | moon and horoscope | U
+- Clementine | 2021, alive | hypnosis for confidence | L
+- Uptime | 2021, alive? | books in five minutes | L
+- MyFitnessPal | 2021, alive | counts food | T
+- Sleep Cycle | 2021, alive | wakes you in light sleep | L
+- Dream by Wombo | 2022, alive | pictures from words | L
+- PetStar | 2022 | your pet sings | L
+- DanceFitMe | 2022, alive | dance workouts | L
+- NoteIt Widget | 2022, alive | scribbles to a partner's screen | P
+- Breathwrk | 2022, alive | breathing exercises | L
+- Duolingo ABC | 2022, alive | learn to read | L
+- Gym Log | 2022 | exercise log | T
+- Ukulele by Yousician | 2022, alive | listens while you play | L
+- Plant Parent | 2022, alive | tends plants | L
+- Waking Up book routine | 2022 | morning routine | T
+- Daily Diary | 2022 | diary | T
+- Recover Athletics | 2022-?, bought by Strava | exercises for running injuries | N
+- Linktree | 2022, alive | page of links | B
+- Little Lunches | 2022, alive? | lunch ideas for children | N
+- Wamble | 2022 | chat | P
+- The Stigma App | 2022 | mood diary with others | P
+- Sleep Fruits | 2022, alive | sleep sounds | L
+- Zario | 2022, alive | less phone time | L
+- Pocket | 2007-2025 | keeps articles for later | K? (close look: Instapaper, Matter, Raindrop and Readwise, so L)
+- BandLab | 2022, alive | makes music | L
+- Todoist | 2022, alive | to-do list | T
+
+## TIME: 50 best apps of 2016 (from a Russian copy) and 25 best of 2017
+
+- Venmo | 2016, alive | pays friends | P
+- Signal | 2016, alive | private messages | P
+- NPR One | 2014-? | radio of news stories that learns you | K? (close look: the NPR app and daily audio digests, so L)
+- NYT Cooking | 2016, alive | recipes | L
+- Waze | 2016, alive | roads | L
+- Microsoft Pix | 2016-? | camera that picks the best frame | L
+- Fast | 2016, alive | speed of your connection | L
+- Mint | 2006-2024 | all your money on one page | T
+- Google Translate | 2016, alive | translates | L
+- Prism | 2012-2022? | all bills in one place, paid by a tap | K? (close look: a tracker; banks do it; nothing different, so T)
+- Google Allo | 2016-2019 | messages with an assistant | P
+- Tribe | 2016-? | walkie-talkie films | P
+- Houseparty | 2016-2021 | drop-in video chat | P
+- Alto Mail | 2014-2017 | e-mail sorted into cards | L
+- Gboard | 2016, alive | keyboard | L
+- Beam | 2016-? | live game video | P
+- Vevo | 2016-2018 | music films | G
+- Quik | 2016, alive | makes a film of your photos | L
+- Hitlist | 2016-? | cheap flights when you can go | L
+- Google Trips | 2016-2019 | plans and bookings with no connection | A
+- Bandsintown | 2016, alive | concerts near you | L
+- Nuzzel | 2012-2021 | what the people you follow are reading | P
+- Amazon Alexa | 2016, alive | speaker's helper | L
+- Insight Timer | 2016, alive | meditation | L
+- Day One | 2016, alive | diary | T
+- Breathe | 2016, alive | breathing on the watch | L
+- White Noise | 2016, alive | sleep sounds | L
+- Picniic | 2015-? | family organiser | T
+- Untappd | 2016, alive | beer log | N
+- Swift Playgrounds | 2016, alive | learn to program | L
+- Microsoft To Do | 2017, alive | to-do list | T
+- The Great Courses Plus | 2017, alive | lectures | G
+- Wemogee | 2017-? | emoji talk for people who lost speech | N
+- Musical.ly | 2014-2018 | became TikTok | P
+- ArtPassport | 2017, alive? | galleries in a headset | G
+- Google Earth | 2017, alive | the globe | L
+- Funnel | 2017-? | latest news bulletins in a row | L
+- Empower | 2017, alive | money helper | T
+- ReachNow | 2016-2019 | cars by the minute | B
+- Focalmark | 2017, alive? | hashtags | B
+- FaceApp | 2017, alive | changes faces | L
+- Clips | 2017-2025 | quick film editor | L
+- Marvel: Color Your Own | 2017, alive | colouring | G
+- Meitu | 2017, alive | smooths faces | L
+- Filtru | 2017, alive | coffee brewing | N
+- Sprinkles | 2017-? | writes a caption for a photo | A
+- Runtasty | 2017-2019? | healthy recipes | L
+- Switch Parental Controls | 2017, alive | limits play | L
+- Missive | 2017, alive | shared e-mail | B
+- Mobile Passport | 2014, alive | faster border queue | L
+
+## Fast Company: 25 best new apps of 2019 (from a copy)
+
+- Duet Display | 2019, alive | tablet as second screen | L
+- Desert Island | 2019-? | home screen with few apps | K? (close look: many minimalist launchers, so L)
+- Timeless | 2019-? | shows roughly what time it is | U
+- Vignette | 2019-? | fetched contacts' photos from their profiles | K? (close look: contact posters and shared photos on the phone, so L)
+- Post-it | 2019, alive | photographs paper notes | N
+- Google Recorder | 2019, alive | writes down speech on the phone | L
+- Transit | 2019, alive | buses and trains | L
+- Jumbo | 2019-2024 | set your privacy settings on other companies' sites for you | K (dug: candidate 1)
+- Guardian Firewall | 2019, alive | blocks trackers | L
+- Lockdown | 2019, alive | blocks trackers | L
+- Brave | 2019, alive | browser that blocks advertisements | L
+- Firefox Send | 2019-2020 | sent large locked files | K? (close look: abused for malware; Wormhole, Proton and copies of its code, so L)
+- NeuralCam | 2019, alive | night photos | L
+- Lensa | 2019, alive | smooths faces | L
+- Cardhop | 2019, alive | address book | L
+- Quilt | 2019-? | women meet at home | P
+- Givz | 2019, now for shops | gives to charity | B
+- Craigslist app | 2019, alive | small ads | P
+- Tonic | 2019-2021? | a few good long reads a day, chosen on the phone | K? (close look: tiny use, Artifact later died the same way, so U)
+- Adobe Fresco | 2019, alive | painting | L
+- Spotify Stations | 2018-2022 | turn a dial, music plays | K? (close look: Spotify's own DJ, YouTube Music, so L)
+
+## Webby app winners 2015 to 2020 (from Wikipedia and one press list; incomplete)
+
+- Amikasa | 2015-? | furnishes a room in three dimensions | L
+- Dogalize | 2015 | network for dogs | P
+- Six | 2017-? | television company's lifestyle app | G
+- Poncho the Weathercat | 2013-2018 | weather told by a cat | L
+- Timehop | 2017, alive | this day in your past | L
+- Fandango | 2017, alive | film tickets | B
+- Airbnb | 2017, alive | rooms | P
+- Sound Storm | 2017 | sound toy for sick children | N
+- Radio Garden | 2017, alive | turn the globe, hear its radio | L
+- Bumpers | 2016-2018? | records a small podcast | P
+- Homage to Humanity | 2019-? | book of portraits | G
+- David Bowie Is | 2019-? | the exhibition on a phone | G
+- WW | 2019, alive | counts food | T
+- KLM HoloLens | 2019 | engine training | B
+- Night Sky | 2019, alive | names the stars | L
+- Dustee | 2019-? | game on dirty cars | U
+- Road Tales (Snelweg Sprookjes) | 2019, last update January 2024 | fairy tales made from the motorway outside the window | K (dug: candidate 2)
+- Adobe Spark | 2019, alive as Express | quick design | L
+- Morse Code for Gboard | 2019, alive | typing by two keys | N
+- Tintoretto2go | 2019 | a painter's works | G
+- Entale | 2018-? | podcast with pictures | L
+- HBR Management Tip | 2019 | tips for managers | B
+- United Mobile App | 2019, alive | airline | B
+- Brixels | 2019 | moving wall | N
+- Muse | 2019, alive | meditation with a headband | N
+- Anne Frank House | 2019, alive | museum | G
+- Unravel Van Gogh | 2019-? | under the paint | G
+- Parents vs. Kids | 2019 | quiz | G
+- Urban Archive | 2020-? | old photographs of the street where you stand | K? (close look: needs a photo archive per city; Historypin, so N)
+- London Art Studies | 2020 | lectures | G
+- Solar System Interactive | 2020, alive | planets | G
+- The Star Wars App | 2020-? | news | G
+- PBS Kids Video | 2020, alive | television | G
+- My Make Up Artist | 2020-? | tries make-up on | L
+- Macy's App | 2020, alive | shop | B
+- Branch | 2020, alive | wages early | B
+- State Farm | 2020, alive | insurance | B
+- Sweetgreen | 2020, alive | salads | B
+- Food Network Kitchen | 2019-? | live cooking lessons | G
+- St. Jude Patient Care | 2020 | hospital | N
+- Planned Parenthood's Roo | 2019, alive | answers sex questions | A
+- Consumer Reports | 2020, alive | tests | L
+- Global Citizen | 2020, alive | petitions | P
+- Wayfair | 2020, alive | shop | B
+- INEOS 1:59 | 2020 | a race | G
+- Bleacher Report | 2020, alive | sport | G
+- Google Interpreter Mode | 2020, alive | spoken translation | A
+- Expedia | 2020, alive | travel | B
+- monday.com | 2020, alive | work plans | B
+- Trello | 2020, alive | boards | T
+- DeepL | 2020, alive | translates | L
+- Pinna | 2020, alive? | audio for children | G
+- Google Maps Live View | 2020, alive | arrows on the street | L
+- Portal | 2020, alive | places as sound | L
+- RoboKiller | 2020, alive | answers junk calls | L
+- 1-2-3 Math | 2020 | counting by voice | G
+- My Storytime | 2019-? | parent's voice reads to a far-off child | K? (close look: needs speakers that are gone; Toniebox and Yoto take recordings, so L)
+- Drivetime | 2018-? | quiz games by voice while driving | K? (close look: assistants run a quiz by voice, so A)
+- Silent Whistle | 2020 | whistle for help | N
+- SoundHound | 2020, alive | names a song | L
+
+## The Next Web: 50 best iOS apps of 2015, the ones not above
+
+- Sleep++ | 2015, alive | sleep on the watch | T
+- Eve | 2015, alive? | period log | T
+- ChopChop | 2015-? | plan so every course of a dinner is ready on time | K (dug: candidate 3)
+- Moodnotes | 2015, alive | mood diary | T
+- Basil | 2010-? | recipe box | L
+- Apple Music | 2015, alive | music | L
+- Cortana | 2014-2021 | assistant | A
+- Relevant | 2015-? | cards for the home screen | L
+- WiFiMapper | 2015-? | free wireless near you | L
+- Copied | 2015-? | keeps what you copied | L
+- Outlook | 2015, alive | e-mail | L
+- Splitwise | 2015, alive | shares bills | P
+- Google Keep | 2015, alive | notes | T
+- MakerBot PrintShop | 2015-? | prints toys | N
+- YouTube Gaming | 2015-2019 | game video | G
+- SpeakEmoji | 2015-? | speech to emoji | U
+- Tumblr | 2015, alive | blogs | P
+- Microsoft Send | 2015-? | short e-mail like a text | L
+- Adobe Photoshop Fix | 2015-? | mends photos | L
+- GeometriCam | 2015-? | shapes on photos | L
+- Envato | 2015 | designs for sale | B
+- Flickr | 2015, alive | photos | L
+- DSCO | 2015-? | moving pictures | L
+- Google Photos | 2015, alive | photos | L
+- Layout | 2015, inside Instagram | photo grid | L
+- VHS Camcorder | 2015, alive | old film look | L
+- TripPix | 2015-? | kaleidoscope | U
+- Slidebox | 2015, alive | sorts photos by swiping | L
+- BuzzFeed News | 2015-2023 | news | G
+- SmartNews | 2015, alive | news | L
+- Facebook Mentions | 2014-? | for the famous | B
+
+## The Next Web: 60 best Android apps of 2015, the ones not above
+
+- Genius | 2015, alive | song words | L
+- MovieDay | 2015 | cinema times | A
+- theScore eSports | 2015 | game results | G
+- Medium | 2015, alive | essays | G
+- 850 Sports News Digest | 2015 | sport in brief | G
+- YouTube Kids | 2015, alive | children's video | G
+- Imgur | 2015, alive | pictures | P
+- Facebook Lite | 2015, alive | social network | P
+- Connections | 2015 | keeps up with contacts | T
+- Tossup | 2015-2016 | plans with friends | P
+- Pushbullet | 2015, alive | phone to computer | L
+- Starlike | 2015-? | chat | P
+- Snap Swipe Drawer | 2015 | launcher | N
+- Launchify | 2015 | apps by context | A
+- ClearLock | 2015 | locks you out of apps | L
+- ClearView Gestures | 2015 | gestures | N
+- Drupe | 2015, alive | contacts and calls | L
+- Inputting+ | 2015 | undo while typing | L
+- Snowball | 2014-2016? | sorts notifications | K? (close look: Android and iOS sum up notices themselves, so A)
+- Picturesque Lock Screen | 2014-? | lock screen | L
+- Meter | 2015-? | battery as wallpaper | U
+- Yandex Launcher | 2015-? | launcher | L
+- Link Bubble | 2014-? | loads links while you read on | K? (close look: background tabs, Brave took it over, so L)
+- Arrow Launcher | 2015, alive as Microsoft Launcher | launcher | L
+- Pintasking | 2015-? | pins a page above other apps | L
+- Perch | 2015 | old phone as camera | L
+- Microsoft Translator | 2015, alive | translates | L
+- SwiftKey Neural Alpha | 2015 | guesses words | L
+- YouTube Music | 2015, alive | music | L
+- Pulsar | 2015, alive | plays files | L
+- SayWhat | 2015 | finds what was said | U
+- CloudPlayer | 2015-? | your music from your cloud | L
+- Accomplish | 2015 | to-do list | T
+- Texpand | 2015, alive | expands short text | L
+- Parchi | 2015-? | notes | T
+- Infinit | 2014-2017? | sends big files | L
+- Portal by Pushbullet | 2015-? | computer to phone | L
+- DreamLab | 2015, alive? | lends phone power to cancer research | L
+- Office Lens | 2015, alive | scans paper | L
+- Day by Day | 2015 | calendar | T
+- FullContact | 2015-2023? | address book | B
+- Phhhoto | 2014-2017 | moving pictures | P
+- Hyperlapse Mobile | 2015-? | steady speeded film | L
+- Lightroom Mobile | 2015, alive | photo editor | L
+- SlidePick | 2015 | sorts photos | L
+- Amazon Underground | 2015-2019 | paid apps for nothing | B
+
+## The Next Web: best Android apps of 2016, the ones not above
+
+- Flychat | 2016 | chat heads for all | L
+- Storm It | 2016 | splits long tweets | A
+- Google Calendar | 2016, alive | calendar | T
+- Radon | 2016 | link to phones nearby by sound | L
+- Opera VPN | 2016-2018 | hides your address | L
+- Nexar | 2016, alive | phone as dash camera | L
+- AirDroid | 2016, alive | phone from computer | L
+- LibreTorrent | 2016, alive | downloads | N
+- Google Maps | 2016, alive | maps | L
+- Adobe Comp CC | 2015-? | rough sketch to page layout | A
+- PhotoScan | 2016, alive | scans old prints without glare | L
+- Adobe Photoshop Sketch | 2016-2021 | drawing | L
+- OKDOTHIS | 2016-? | photo ideas to try | A
+- CSBW | 2016 | widget | N
+- Google Wallpapers | 2016, alive | pictures | L
+- Fingerprint Gestures | 2016 | the reader as a button | N
+- Google Play Music | 2011-2020 | your music and theirs | L
+- Noon Pacific | 2013-? | a mixtape each Monday | G
+- Musixmatch | 2016, alive | song words | L
+- Shazam Lite | 2016-? | names a song | L
+- AmpMe | 2015-? | many phones, one loud speaker | P
+- Amazon Rapids | 2016-2020? | children's stories as chat | G
+- Anchor | 2016-2023 | makes podcasts | L
+- Poundaweek | 2016 | counts food | T
+- Posture | 2016 | posture | N
+- Human | 2013-? | half an hour of movement a day | T
+
+## Paste and Shortlist, 2015, the ones not above
+
+- Evernote Scannable | 2015-? | scans paper | L
+- Polarr | 2015, alive | photo editor | L
+- Handle | 2015-? | to-do list in the e-mail | T
+- Flynx | 2015-? | loads links while you read on | L
+- Tweetbot 4 | 2015-2023 | better Twitter | P
+- Gett | 2015, alive | taxis | B
+- Beaker | 2015-? | chemistry in the phone as a glass | G
+- Pause | 2015-? | slow drawing for calm | L
+- Yousician | 2015, alive | listens while you play | L
+- Lipp | 2015 | drawing with sound | G
+- Dojo | 2014-? | what to do in London this week | A
+- Avast | 2015, alive | virus guard | L
+- Sky | 2015, alive | television | G
+- Feedly | 2015, alive | follows sites | L
+- Dice | 2015, alive | concert tickets | B
+- Nova Launcher | 2011-2025 | launcher | L
+- Clash | 2015 | game | G
+- LastPass | 2015, alive | passwords | L
+- Tinder | 2015, alive | dating | P
+- Microsoft Word | 2015, alive | writing | L
+- Chrome Beta | 2015, alive | browser | B
+
+## Games from the same lists
+
+All are games, so the code is G. They were not looked at one by one.
+
+- Lara Croft GO | prize 2015 to 2022 | game | G
+- Fallout Shelter | prize 2015 to 2022 | game | G
+- Mr Jump | prize 2015 to 2022 | game | G
+- Dark Echo | prize 2015 to 2022 | game | G
+- Warhammer 40,000: Freeblade | prize 2015 to 2022 | game | G
+- Prune | prize 2015 to 2022 | game | G
+- Rayman Adventures | prize 2015 to 2022 | game | G
+- Implosion | prize 2015 to 2022 | game | G
+- Her Story | prize 2015 to 2022 | game | G
+- Zodiac: Orcanon Odyssey | prize 2015 to 2022 | game | G
+- Rules! | prize 2015 to 2022 | game | G
+- Pillars of Eternity | prize 2015 to 2022 | game | G
+- Middle Earth: Shadow of Mordor | prize 2015 to 2022 | game | G
+- Shadowmatic | prize 2015 to 2022 | game | G
+- Metamorphabet | prize 2015 to 2022 | game | G
+- Crossy Road | prize 2015 to 2022 | game | G
+- Does Not Commute | prize 2015 to 2022 | game | G
+- Vainglory | prize 2015 to 2022 | game | G
+- jump-O | prize 2015 to 2022 | game | G
+- Clash Royale | prize 2015 to 2022 | game | G
+- Reigns | prize 2015 to 2022 | game | G
+- Severed | prize 2015 to 2022 | game | G
+- Chameleon Run | prize 2015 to 2022 | game | G
+- Life is Strange | prize 2015 to 2022 | game | G
+- Field Day | prize 2015 to 2022 | game | G
+- Riptide GP: Renegade | prize 2015 to 2022 | game | G
+- Plants vs. Zombies Heroes | prize 2015 to 2022 | game | G
+- twofold inc. | prize 2015 to 2022 | game | G
+- FIFA Mobile | prize 2015 to 2022 | game | G
+- Rodeo Stampede | prize 2015 to 2022 | game | G
+- Klocki | prize 2015 to 2022 | game | G
+- Steppy Pants | prize 2015 to 2022 | game | G
+- The Trail | prize 2015 to 2022 | game | G
+- BattleHand | prize 2015 to 2022 | game | G
+- Deus Ex GO | prize 2015 to 2022 | game | G
+- Human Resource Machine | prize 2015 to 2022 | game | G
+- PinOut! | prize 2015 to 2022 | game | G
+- Mini Metro | prize 2015 to 2022 | game | G
+- PKTBALL | prize 2015 to 2022 | game | G
+- Crashlands | prize 2015 to 2022 | game | G
+- Big Bang Racing | prize 2015 to 2022 | game | G
+- INKS | prize 2015 to 2022 | game | G
+- Blackbox | prize 2015 to 2022 | game | G
+- Splitter Critters | prize 2015 to 2022 | game | G
+- Mushroom 11 | prize 2015 to 2022 | game | G
+- Old Man's Journey | prize 2015 to 2022 | game | G
+- The Witness | prize 2015 to 2022 | game | G
+- Micropolis | prize 2015 to 2022 | game | G
+- Framed 2 | prize 2015 to 2022 | game | G
+- Florence | prize 2015 to 2022 | game | G
+- Inside | prize 2015 to 2022 | game | G
+- Alto's Odyssey | prize 2015 to 2022 | game | G
+- Frost | prize 2015 to 2022 | game | G
+- Oddmar | prize 2015 to 2022 | game | G
+- Donut County | prize 2015 to 2022 | game | G
+- Gorogoa | prize 2015 to 2022 | game | G
+- The Gardens Between | prize 2015 to 2022 | game | G
+- Ordia | prize 2015 to 2022 | game | G
+- Asphalt 9 | prize 2015 to 2022 | game | G
+- ELOH | prize 2015 to 2022 | game | G
+- Thumper | prize 2015 to 2022 | game | G
+- Gris | prize 2015 to 2022 | game | G
+- Hyper Light Drifter | prize 2015 to 2022 | game | G
+- Wonder Boy | prize 2015 to 2022 | game | G
+- Sky: Children of the Light | prize 2015 to 2022 | game | G
+- Sayonara Wild Hearts | prize 2015 to 2022 | game | G
+- Song of Bloom | prize 2015 to 2022 | game | G
+- Where Cards Fall | prize 2015 to 2022 | game | G
+- Genshin Impact | prize 2015 to 2022 | game | G
+- Legends of Runeterra | prize 2015 to 2022 | game | G
+- Disco Elysium | prize 2015 to 2022 | game | G
+- Dandara | prize 2015 to 2022 | game | G
+- Sneaky Sasquatch | prize 2015 to 2022 | game | G
+- Little Orpheus | prize 2015 to 2022 | game | G
+- Bird Alone | prize 2015 to 2022 | game | G
+- Alba | prize 2015 to 2022 | game | G
+- League of Legends: Wild Rift | prize 2015 to 2022 | game | G
+- Marvel Future Revolution | prize 2015 to 2022 | game | G
+- Myst | prize 2015 to 2022 | game | G
+- Space Marshals 3 | prize 2015 to 2022 | game | G
+- Fantasian | prize 2015 to 2022 | game | G
+- Among Us | prize 2015 to 2022 | game | G
+- Wylde Flowers | prize 2015 to 2022 | game | G
+- Overboard! | prize 2015 to 2022 | game | G
+- A Musical Story | prize 2015 to 2022 | game | G
+- Gibbon | prize 2015 to 2022 | game | G
+- Lego Star Wars: Castaways | prize 2015 to 2022 | game | G
+- Apex Legends Mobile | prize 2015 to 2022 | game | G
+- Moncage | prize 2015 to 2022 | game | G
+- Inscryption | prize 2015 to 2022 | game | G
+- El Hijo | prize 2015 to 2022 | game | G
+- League of Legends Esports Manager | prize 2015 to 2022 | game | G
+- Dot's Home | prize 2015 to 2022 | game | G
+- Inua | prize 2015 to 2022 | game | G
+- Pokemon GO | prize 2015 to 2022 | game | G
+- Traffic Rider | prize 2015 to 2022 | game | G
+- slither.io | prize 2015 to 2022 | game | G
+- Dream League Soccer | prize 2015 to 2022 | game | G
+- Super Mario Run | prize 2015 to 2022 | game | G
+- Bubble Witch 3 | prize 2015 to 2022 | game | G
+- Magic Tiles 3 | prize 2015 to 2022 | game | G
+- CATS | prize 2015 to 2022 | game | G
+- Ballz | prize 2015 to 2022 | game | G
+- PUBG Mobile | prize 2015 to 2022 | game | G
+- Pokemon Shuffle | prize 2015 to 2022 | game | G
+- Alphabear | prize 2015 to 2022 | game | G
+- Table Tennis Touch | prize 2015 to 2022 | game | G
+- Hearthstone | prize 2015 to 2022 | game | G
+- Transformers: Forged to Fight | prize 2015 to 2022 | game | G
+- Shadowgun Legends | prize 2015 to 2022 | game | G
+- Tick Tock | prize 2015 to 2022 | game | G
+- Marvel Strike Force | prize 2015 to 2022 | game | G
+- Empires & Puzzles | prize 2015 to 2022 | game | G
+- Animal Crossing: Pocket Camp | prize 2015 to 2022 | game | G
+- Cooking Craze | prize 2015 to 2022 | game | G
+- Final Fantasy XV Pocket | prize 2015 to 2022 | game | G
+- Episode | prize 2015 to 2022 | game | G
+- Lineage 2 | prize 2015 to 2022 | game | G
+- Agent A | prize 2015 to 2022 | game | G
+- Bridge Constructor Portal | prize 2015 to 2022 | game | G
+- Flipping Legend | prize 2015 to 2022 | game | G
+- OPUS | prize 2015 to 2022 | game | G
+- Warhammer Realm War | prize 2015 to 2022 | game | G
+- Dragon Ball Legends | prize 2015 to 2022 | game | G
+- Badland Brawl | prize 2015 to 2022 | game | G
+- Umiro | prize 2015 to 2022 | game | G
+- Hero Hunters | prize 2015 to 2022 | game | G
+- Battlelands Royale | prize 2015 to 2022 | game | G
+- Reigns: GoT | prize 2015 to 2022 | game | G
+- Cube Escape Paradox | prize 2015 to 2022 | game | G
+- Returner 77 | prize 2015 to 2022 | game | G
+- Evoland 2 | prize 2015 to 2022 | game | G
+- Sims Mobile | prize 2015 to 2022 | game | G
+- Orbia | prize 2015 to 2022 | game | G
+- Murder in the Alps | prize 2015 to 2022 | game | G
+- Candy Crush Friends | prize 2015 to 2022 | game | G
+- Faraway 3 | prize 2015 to 2022 | game | G
+- Call of Duty Mobile | prize 2015 to 2022 | game | G
+- Pokemon UNITE | prize 2015 to 2022 | game | G
+- Garena Free Fire MAX | prize 2015 to 2022 | game | G
+- Super Stickman Golf 3 | prize 2015 to 2022 | game | G
+- Warbits | prize 2015 to 2022 | game | G
+- Sorcery 4 | prize 2015 to 2022 | game | G
+- Burly Men at Sea | prize 2015 to 2022 | game | G
+- A Good Snowman Is Hard to Build | prize 2015 to 2022 | game | G
+- A Normal Lost Phone | prize 2015 to 2022 | game | G
+- Elder Scrolls: Legends | prize 2015 to 2022 | game | G
+- Magikarp Jump | prize 2015 to 2022 | game | G
+- Two Dots | prize 2015 to 2022 | game | G
+- Lumosity | prize 2015 to 2022 | game | G
+- Monument Valley | prize 2015 to 2022 | game | G
+- The Walking Dead No Man's Land | prize 2015 to 2022 | game | G
+
+## Count
+
+675 rows, of which 152 are games. By final code: A 24, B 41, G 232, K 4, K? 2, L 230, N 40, P 47, T 44, U 11.

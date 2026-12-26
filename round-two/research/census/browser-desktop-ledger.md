@@ -1,0 +1,3784 @@
+# Ledger: old browser add-ons and desktop gadgets
+
+One line per row: name | years | what it did | code. The codes are B (business or trade), P (needs other people), L (lives on), A (an assistant or the phone does it), U (unwanted), T (tracker or list), N (narrow), G (game or pure content), K (keep), K? (unsure).
+
+**How the codes were given, and how far to trust them.** The researcher read all the rows below as a list. The codes were then written by a script that looks for telling words in the name and the description, in the order B, P, T, G, N, A, with L for the rest. The K and K? rows were chosen by hand from the reading. So a single code can be wrong (a word can mislead the script, and a spot check of about 80 rows found about one in seven doubtful), and the counts are rough. Every code is **inference**. No row was searched one by one. Names in part 6 were judged from the file name alone, and there G is used where the name did not say what the thing was. Years in parts 3 to 5 are the year of the catalogue entry, not the life of the program. User counts in parts 1 and 2 are the last ones the archive holds (2017 to 2019), so add-ons that died early look smaller than they once were; the review count is the better guide for those.
+
+Rows coded: 3754. Counts: B 202, P 85, L 2024, A 201, U 10, T 324, N 152, G 739, K 6, K? 11.
+
+Parts: Part 1, 623; Part 2, 487; Part 3, 854; Part 4, 653; Part 5, 253; Part 6, 878; Part 7, 6.
+
+## Part 1. Classic Firefox add-ons: the most used and the most reviewed (623 rows)
+
+- Adblock Plus | 2006-2017 | Blocks annoying video ads on YouTube, Facebook ads, banners and much (14559691 users, 5774 reviews) | L
+- uBlock Origin | 2015-2017 | Finally, an efficient blocker. Easy on CPU and memory. (3928967 users, 2761 reviews) | L
+- Video DownloadHelper | 2006-2017 | The easy way to download and convert Web videos from hundreds (3807536 users, 8582 reviews) | L
+- Easy Screenshot | 2013-2017 | Capture a screenshot of the whole webpage, and save in your (2095743 users, 174 reviews) | L
+- NoScript Security Suite | 2005-2018 | The best security you can get in a web browser! Allow (1758696 users, 1617 reviews) | L
+- Firebug | 2006-2017 | Firebug integrates with Firefox to put a wealth of development tools (1320908 users, 2172 reviews) | B
+- Ghostery | 2009-2016 | Increase your browsing privacy, protection, and speed. (993350 users, 1623 reviews) | L
+- DownThemAll! | 2005-2016 | The first and only download manager/accelerator built inside Firefox! (956540 users, 1863 reviews) | L
+- Greasemonkey | 2005-2017 | Customize the way a web page displays or behaves, by using (889244 users, 1215 reviews) | L
+- Flash Video Downloader - YouTube HD Download [4K] | 2009-2017 | Flash Video Downloader helps you download any video (flv, mp4, HD) (756415 users, 2790 reviews) | L
+- LastPass Password Manager | 2009-2017 | LastPass, an award-winning password manager, saves your passwords and gives you (669232 users, 2403 reviews) | L
+- Google Translator for Firefox | 2009-2017 | With this addon you can translate any text to your own (642210 users, 432 reviews) | A
+- Tab Mix Plus | 2005-2018 | Tab Mix Plus enhances Firefox's tab browsing capabilities. It includes such (586726 users, 2458 reviews) | L
+- iMacros for Firefox | 2006-2016 | Automate Firefox. Record and replay repetitive tasks. If you're tired of (563472 users, 566 reviews) | K?
+- AdBlock for Firefox | 2015-2017 | The most popular ad blocker for Chrome and Safari, now available (538930 users, 241 reviews) | L
+- Yandex.Bar | 2006-2017 | Advanced toolbar for Firefox (536532 users, 374 reviews) | L
+- 1-Click YouTube Video Download | 2009-2017 | The simplest YouTube Video Downloader for all YouTube Flash sites, period. (535175 users, 583 reviews) | L
+- Download Flash and Video | 2009-2017 | Download Flash and Video is a great download helper tool that (529885 users, 444 reviews) | L
+- FlashGot Mass Downloader | 2004-2016 | Download all the links, movies and audio clips of a page (492112 users, 555 reviews) | L
+- Privacy Badger | 2015-2016 | Protects your privacy by blocking spying ads and invisible trackers. (436388 users, 195 reviews) | L
+- Grammarly for Firefox | 2015-2016 | Grammarly will help you communicate more effectively. As you type, Grammarly (433148 users, 223 reviews) | P
+- Amazon Assistant for Firefox | 2012-2017 | This is an official Amazon extension for Firefox. Amazon Assistant helps (431943 users, 383 reviews) | A
+- AdBlocker Ultimate | 2016-2016 | Free and improved ad blocker. Completely remove ALL ads. No "acceptable" (430012 users, 2525 reviews) | L
+- Awesome Screenshot Plus - Capture, Annotate & More | 2011-2015 | Capture the whole page or any portion, annotate it with rectangles, (424740 users, 1642 reviews) | L
+- Stylish | 2006-2017 | Restyle the web with Stylish, a user styles manager. Stylish lets (413844 users, 904 reviews) | L
+- HTTPS Everywhere | 2015-2017 | Encrypt the web! HTTPS Everywhere is a Firefox extension to protect (380758 users, 249 reviews) | L
+- DuckDuckGo Plus | 2012-2017 | DuckDuckGo is the search engine that doesn't track you. This add-on (372297 users, 197 reviews) | L
+- YouTube High Definition | 2011-2017 | YouTube High Definition is a powerful tool that will let you (359853 users, 272 reviews) | L
+- Element Hiding Helper for Adblock Plus | 2007-2017 | Fight the text ads! Element Hiding Helper is a companion extension (353037 users, 438 reviews) | L
+- Flagfox | 2007-2017 | Displays a country flag depicting the location of the current website's (342093 users, 696 reviews) | B
+- Classic Theme Restorer | 2013-2018 | Squared tabs, appmenu, add-on bar, small button view and many more (329611 users, 1124 reviews) | G
+- FireFTP | 2006-2017 | FireFTP is a free, secure, cross-platform FTP/SFTP client for Mozilla Firefox (326416 users, 950 reviews) | B
+- S3.Google Translator | 2011-2017 | S3.Google Translator adds the power of Google Translate’s automatic translations to (323512 users, 406 reviews) | A
+- Web of Trust, MyWOT/WOT: Website Reputation Rating | 2006-2017 | Instantly know which websites to trust! WOT protects you while you (319757 users, 1362 reviews) | P
+- Web Developer | 2006-2017 | The Web Developer extension adds various web developer tools to the (309220 users, 281 reviews) | B
+- Ant Video Downloader | 2008-2017 | It has never been simplier to download videos from Youtube, Dailymotion (303955 users, 561 reviews) | L
+- iCloud Bookmarks | 2013-2016 | Keep your Firefox bookmarks on Windows up to date with your (297282 users, 268 reviews) | L
+- Flashblock | 2005-2015 | Never be annoyed by a Flash animation again! Blocks Flash so (288382 users, 1142 reviews) | L
+- AdBlocker for YouTube™ | 2015-2016 | Removes all annoying Ads from YouTube (285798 users, 92 reviews) | L
+- FireGestures | 2008-2017 | A customizable mouse gestures extension which enables to execute various commands (280280 users, 897 reviews) | L
+- friGate | 2014-2015 | Открывает сайты, заблокировнные злым "админом" вашей компании, сети или провайдера. Недоступен (277608 users, 379 reviews) | L
+- EPUBReader | 2009-2017 | With EPUBReader you can read ePub files just in Firefox. No (272801 users, 215 reviews) | L
+- YouTube mp3 | 2011-2015 | Adds a download button to YouTube. By clicking on it you (264563 users, 288 reviews) | L
+- Self-Destructing Cookies | 2013-2017 | Fix the web. Gets rid of a site's cookies and LocalStorage (260831 users, 615 reviews) | L
+- Garmin Communicator | 2009-2013 | The Garmin Communicator is an internet browser plugin that allows you (259700 users, 41 reviews) | L
+- Adguard AdBlocker | 2015-2017 | Unmatched adblock extension against advertising and pop-ups. Blocks ads on Facebook, (256940 users, 425 reviews) | L
+- anonymoX | 2012-2017 | Easy anonymous web browsing. – Change your IP-Address and country – (256352 users, 920 reviews) | L
+- Evernote Web Clipper | 2009-2016 | Use the Evernote Web Clipper to save things you see on (251308 users, 1040 reviews) | L
+- Firefox Lightbeam | 2012-2017 | Lightbeam is a Firefox add-on that enables you to see the (247523 users, 450 reviews) | L
+- Skype | 2015-2016 | Quickly access Skype for Web and Share on Skype through your (244114 users, 20 reviews) | P
+- Session Manager | 2006-2017 | Session Manager saves and restores the state of all or some (244013 users, 514 reviews) | L
+- Easy Youtube Video Downloader Express | 2013-2017 | WORKS WITH NEW YOUTUBE LAYOUT, "Best Youtube Video Downloader", Only one (241983 users, 1445 reviews) | L
+- YouTube Flash Player | 2014-2017 | A very lightweight add-on that allows you to watch YouTube™ videos (241829 users, 104 reviews) | L
+- Ecosia — The search engine that plants trees! | 2011-2016 | Ecosia is a search engine that donates 80% of its surplus (241494 users, 154 reviews) | L
+- IE Tab V2 (Enhanced IE Tab) | 2010-2016 | Note: If you are encountering the Connecting... problem see instructions below. (231152 users, 437 reviews) | L
+- Google Translate, ImTranslator, Dictionary, TTS | 2006-2017 | COMPLETELY REDESIGNED TRANSLATOR FOR FIREFOX ImTranslator translates text, words, webpages between (230209 users, 457 reviews) | N
+- Full Web Page Screenshots (♥♥♥♥♥) | 2007-2017 | FireShot makes full web page screenshots. Demo: http://bit.ly/RlBQMV Screenshots can be (229318 users, 511 reviews) | L
+- Easy Access | 2013-2016 | Allow an easy access to the system commands and other programs (229035 users, 17 reviews) | L
+- Speed Dial | 2007-2015 | Direct access to your most visited websites (225975 users, 1252 reviews) | L
+- Reddit Enhancement Suite | 2012-2017 | NOTE: Reddit Enhancement Suite is developed independently, and is not officially (222443 users, 124 reviews) | P
+- User Agent Switcher | 2006-2011 | The User Agent Switcher extension adds a menu and a toolbar (221300 users, 278 reviews) | B
+- Визуальные закладки от Яндекс | 2015-2017 | Визуальные закладки – это страница, на которой собраны ваши любимые сайты. (221212 users, 119 reviews) | L
+- Yahoo Toolbar and New Tab | 2007-2017 | This Add-on gives you a simplified version of Yahoo Toolbar along (220640 users, 322 reviews) | L
+- Hoxx VPN Proxy | 2016-2017 | Hoxx VPN Proxy service to unblock blocked websites, hide your location (219226 users, 3545 reviews) | L
+- Video Downloader professional | 2013-2015 | - download and save videos embedded into a website to your (218388 users, 921 reviews) | L
+- Disconnect | 2013-2015 | Make the web faster, more private, and more secure. (212627 users, 258 reviews) | L
+- QuickJava | 2005-2016 | Allows quick enable and disable of Javascript, Cookies, Image Animations, Flash, (198335 users, 190 reviews) | B
+- Search and New Tab by Yahoo | 2016-2017 | This Add-on sets your default Search to Yahoo, and it brings (195300 users, 35 reviews) | L
+- Random Agent Spoofer | 2013-2016 | Rotates complete browser profiles ( from real browsers / devices ) (187976 users, 160 reviews) | A
+- Browsec VPN | 2017-2017 | Best VPN addon for Firefox. (185239 users, 273 reviews) | L
+- ipFlood | 2010-2014 | Simulate the use of a series of proxy changing at each (183639 users, 41 reviews) | L
+- FoxyProxy Standard | 2006-2017 | FoxyProxy is an advanced proxy management tool that completely replaces Firefox's (183423 users, 461 reviews) | L
+- Xmarks Sync | 2006-2017 | Xmarks is the #1 bookmarking and open tab add-on. Keep your (182794 users, 2578 reviews) | L
+- Quick Locale Switcher | 2005-2013 | Allows you to quickly switch to a different language (User Interface, (181748 users, 87 reviews) | A
+- NetVideoHunter | 2009-2015 | This add-on is a downloader that lets you easily download videos (180609 users, 417 reviews) | L
+- ColorZilla | 2004-2015 | Advanced Eyedropper, Color Picker, Gradient Generator and other colorful goodies... (178225 users, 387 reviews) | L
+- Password Exporter | 2006-2017 | This add-on allows you to export your saved passwords and disabled (178094 users, 402 reviews) | L
+- Download Status Bar | 2013-2016 | If you are the kind of person who likes to have (177495 users, 285 reviews) | L
+- YouTube Flash Video Player | 2014-2017 | YouTube Flash Video Player is a powerful tool that will let (172485 users, 82 reviews) | L
+- Personas Plus | 2009-2017 | Personas (now known as lightweight themes) are free, easy-to-install "skins" for (170923 users, 858 reviews) | G
+- Menu Wizard | 2014-2017 | Customize menus : Helps removing, moving and renaming menus and menu (167859 users, 208 reviews) | B
+- Belgium eID | 2011-2017 | Use the Belgian electronic identity card (eID) in Firefox (165627 users, 93 reviews) | B
+- ProxTube - Unblock YouTube | 2011-2017 | In some countries YouTube videos are blocked! Unblock them with this (156961 users, 243 reviews) | L
+- Qwant for Firefox | 2014-2017 | Qwant is the European search engine that does not track you. (151099 users, 47 reviews) | L
+- ColorfulTabs | 2005-2017 | The first addon you should be installing on a fresh Firefox (149114 users, 974 reviews) | U
+- ZenMate Security & Privacy VPN | 2014-2017 | Unblock the web and change your IP with 4 locations across (148111 users, 354 reviews) | L
+- Lucifox | 2011-2017 | Read EPUB e-books and browse OPDS catalogs. (146982 users, 22 reviews) | T
+- SQLite Manager | 2009-2015 | Manage any SQLite database on your computer. (146676 users, 83 reviews) | B
+- Proxy Tool | 2011-2012 | Proxy Tool - Powerful, yet User-friendly proxy tool to manage your (144337 users, 43 reviews) | L
+- xThunder | 2011-2013 | Manage popular downloaders (Windows, Linux, Mac) and support special links of (141925 users, 87 reviews) | L
+- MinimizeToTray revived | 2009-2016 | Minimizes windows into the system tray. (135758 users, 341 reviews) | L
+- Speed Dial [FVD] - New Tab Page, Sync... | 2011-2017 | FVD Speed Dial - Speed dial button, online synchronization, new tab (134096 users, 2268 reviews) | L
+- Selenium IDE | 2006-2015 | Selenium IDE is an integrated development environment for Selenium tests. It (133279 users, 58 reviews) | B
+- Honey | 2015-2015 | Automatically find and try coupon codes with 1-click. Works at thousands (130372 users, 210 reviews) | L
+- Public Fox | 2006-2015 | Block downloads, lock down bookmarks/addons/downloads with a password. (128872 users, 175 reviews) | L
+- All-in-One Sidebar | 2005-2017 | AiOS lets you open various windows as sidebar panels, and quickly (127680 users, 1468 reviews) | L
+- BlockSite | 2006-2017 | BlockSite is an extension, which automagically blocks websites of your choice. (126501 users, 561 reviews) | L
+- IE Tab | 2007-2013 | IE Tab - an extension from Taiwan, features: Embedding Internet Explorer (126463 users, 1226 reviews) | L
+- Add-ons Manager Context Menu | 2012-2013 | Add more items to Add-ons Manager context menu. (126443 users, 40 reviews) | L
+- RESTClient, a debugger for RESTful web services. | 2009-2016 | Notice: some important features (XML indentation and load old saved requests) (125202 users, 110 reviews) | B
+- Download Statusbar | 2004-2011 | View and manage downloads from a tidy statusbar - without the (122226 users, 1377 reviews) | L
+- Click&Clean | 2009-2013 | The quick and easy way to delete your browsing history, erase (121588 users, 117 reviews) | L
+- Cliqz – search directly in your browser | 2014-2018 | Cliqz integrates an innovative quick search engine into Firefox. Spare yourself (119359 users, 60 reviews) | L
+- New Tab Override (WebExtension) | 2015-2016 | New Tab Override brings back the ability to change the page (114984 users, 173 reviews) | L
+- Nimbus Screen Capture - editable screenshots | 2013-2016 | 1) Screen capture web pages. 2) Selected regions. 3) Whole browser (113811 users, 384 reviews) | L
+- New Tab Homepage | 2005-2016 | A very simple tabbed browsing extension that loads your homepage when (111772 users, 367 reviews) | L
+- SaveFrom.net helper all-in-1 / youtube downloader | 2011-2016 | SaveFrom.net helper will enable you to download files from YouTube.com , (110156 users, 763 reviews) | L
+- Status-4-Evar | 2010-2017 | Status bar widgets and progress indicators for Firefox 4+ (109287 users, 516 reviews) | N
+- Youtube Best Video Downloader 2 - MP3 MP4 1080P | 2013-2017 | @@@ Works With new YouTube Layout! @@@ Download every YouTube video (108481 users, 100 reviews) | L
+- Mozilla Archive Format, with MHT and Faithful Save | 2004-2018 | — Open web pages saved with Internet Explorer or other browsers (106683 users, 266 reviews) | L
+- Cookies Manager+ | 2010-2017 | Cookies manager to view, edit and create new cookies. It also (106335 users, 76 reviews) | L
+- Modify Headers | 2005-2011 | Add, modify and filter the HTTP request headers sent to web (105947 users, 77 reviews) | B
+- Strict Pop-up Blocker | 2014-2017 | Quickly toggle between blocking all pop-up windows and allowing some pop-ups (104326 users, 144 reviews) | L
+- VKontakte.ru Downloader (music/videos/photos @ VK) | 2010-2016 | Download music, videos and photos from VK.com / vkontakte.ru . One-click (103137 users, 499 reviews) | L
+- Personal Menu (Personal Firefox Button) | 2006-2015 | Bring back your personal and powerful Firefox Button! (102390 users, 384 reviews) | L
+- Доступ к Рутрекеру | 2015-2016 | Не знаешь как зайти на Рутрекер? Установи и пользуйся! (100143 users, 72 reviews) | L
+- ReloadEvery | 2004-2016 | Reloads web pages every so many seconds or minutes. The function (99265 users, 715 reviews) | L
+- Screengrab! | 2011-2017 | Screengrab! Saves or upload webpages as images. (98701 users, 282 reviews) | L
+- Print Edit | 2010-2018 | Allows editing of web page content while in Print Preview mode, (98614 users, 309 reviews) | L
+- Theme Font & Size Changer | 2010-2017 | Theme Font & Size Changer lets you change the global font (97744 users, 187 reviews) | G
+- MeasureIt | 2005-2016 | Draw a ruler across any webpage to check the width, height, (97201 users, 343 reviews) | L
+- YouTube ALL HTML5 | 2013-2017 | Play all videos on YouTube with your preferred settings (size, quality, (97014 users, 157 reviews) | L
+- Image Zoom | 2004-2013 | Adds zoom and rotation functionality for images... (96706 users, 342 reviews) | L
+- Simple YouTube to MP3/MP4 Converter and Downloader | 2014-2017 | Download youtube videos as mp3/mp4/ogg/webm fast and easy! Adding mirrors everyday (96417 users, 176 reviews) | L
+- µBlock | 2015-2018 | The most efficient blocker for Firefox. No ads, no tracking, and (95473 users, 240 reviews) | L
+- ScrapBook | 2004-2016 | Helps you to save Web pages and organize the collection. (95195 users, 783 reviews) | L
+- Emoji Keyboard | 2016-2017 | A free extension of the web tool https://emojikeyboard.org . It helps (94528 users, 72 reviews) | G
+- Yahoo Homepage | 2016-2017 | This extension automatically sets Yahoo.com as your homepage and new tab (94459 users, 99 reviews) | L
+- Youtube Downloader 4K - Video Downloader | 2013-2016 | Download from YouTube 4K videos and thousands other video websites. (91796 users, 728 reviews) | L
+- R-kiosk | 2005-2011 | Real Kiosk is a Firefox extension that defaults to full screen, (91324 users, 112 reviews) | B
+- Tab Groups | 2015-2017 | Tab Groups are an easy way to organize a lot of (91193 users, 739 reviews) | L
+- Tree Style Tab | 2008-2017 | Show tabs like a tree. (89388 users, 1335 reviews) | L
+- ipFood | 2014-2015 | Simulate the use of a series of proxy changing at each (88473 users, 11 reviews) | L
+- Live HTTP Headers | 2006-2011 | View HTTP headers of a page and while browsing. (88369 users, 178 reviews) | B
+- Text Link | 2006-2016 | Allows URI texts written in webpages to be loaded by double (88334 users, 292 reviews) | L
+- FirePath | 2009-2014 | FirePath is a Firebug extension that adds a development tool to (86367 users, 26 reviews) | B
+- Youtube and more – Easy Video Downloader | 2013-2016 | Download and save videos playing on a website like youtube to (86265 users, 429 reviews) | L
+- adaware ad block | 2016-2017 | By blocking annoying ads and nosy trackers, adaware ad block nearly (86001 users, 69 reviews) | L
+- signTextJS | 2015-2017 | window.crypto.signText replacement (85370 users, 37 reviews) | B
+- JSONView | 2009-2017 | View JSON documents in the browser. (85283 users, 179 reviews) | L
+- Google Scholar Button | 2015-2015 | Lookup scholarly articles as you browse the web. (84954 users, 20 reviews) | A
+- UnMHT | 2009-2017 | UnMHT allows you to view MHT (MHTML) web archive format files, (84658 users, 247 reviews) | L
+- Youtube MP3 Podcaster | 2011-2016 | Self contained add-on for downloading youtube videos to mp3 for easy (84313 users, 248 reviews) | L
+- HttpRequester | 2011-2017 | A tool for easily making HTTP requests (GET/PUT/POST/DELETE), viewing the responses, (83459 users, 67 reviews) | B
+- Fast Dial | 2007-2016 | Visual bookmarks for Firefox. (83203 users, 2346 reviews) | L
+- Zoom Page | 2009-2017 | Full featured zoom manager with independent page and image zoom modes. (83048 users, 162 reviews) | L
+- Blur | 2012-2017 | Protect your Passwords, Payments, and Privacy. (81864 users, 787 reviews) | L
+- JavaScript Debugger | 2004-2012 | As of Firefox 33, Venkman *no longer works*, as the APIs (81584 users, 50 reviews) | B
+- Remote XUL Manager | 2010-2016 | Manages the Remote XUL whitelist to allow websites and local files (80719 users, 34 reviews) | B
+- To Google Translate | 2013-2013 | Right-click on a section of text and click on Translate icon (79960 users, 331 reviews) | A
+- Saved Password Editor | 2010-2017 | Adds the ability to create and edit entries in the password (76928 users, 276 reviews) | L
+- colorPicker | 2012-2014 | A very simple extension for learning web page colors. Copy the (76659 users, 47 reviews) | B
+- ChatZilla | 2004-2016 | A clean, easy to use and highly extensible Internet Relay Chat (76072 users, 129 reviews) | P
+- VK Universal Downloader | 2016-2017 | Music/video/gif downloader for vk.com (works with new design). (75308 users, 223 reviews) | L
+- DOM Inspector | 2008-2015 | DOM Inspector is a tool that can be used to inspect (74704 users, 75 reviews) | B
+- TinEye Reverse Image Search | 2009-2016 | TinEye is a reverse image search engine. The extension adds a (74403 users, 201 reviews) | L
+- Decentraleyes | 2014-2017 | Protects you against tracking through "free", centralized, content delivery. It prevents (74269 users, 173 reviews) | L
+- Simple YouTube MP3 Button | 2016-2017 | Adds a small and simple button to YouTube videos that allows (74165 users, 129 reviews) | L
+- Gmail™ Notifier (restartless) | 2012-2017 | Multiple account (or label) Gmail notifier (without storing passwords) (73384 users, 289 reviews) | L
+- Youtube Mp3 Downloader | 2015-2015 | Youtube Mp3 Downloader is one of the fastest and safe services (71927 users, 128 reviews) | L
+- Download Manager (S3) | 2014-2017 | View and manage downloads from a tidy statusbar This is a (70657 users, 240 reviews) | L
+- Thumbnail Zoom Plus | 2011-2017 | Shows full image when you hover over a thumbnail. Works with (70175 users, 338 reviews) | L
+- Trusted Shops extension for Firefox | 2014-2016 | Find secure shops in your Google search: install the official Trusted (69847 users, 76 reviews) | L
+- Save Button for Pinterest | 2014-2017 | Save images and pages to your Pinterest account quickly and easily (69071 users, 23 reviews) | P
+- Tab Scope | 2007-2016 | Preview and navigate tab contents through popup. (68635 users, 453 reviews) | L
+- Hotspot Shield Free VPN Proxy – Unblock Sites | 2016-2016 | Unblock any blocked website or content and stay secure and private (68464 users, 195 reviews) | L
+- Pearl Crescent Page Saver classic screenshot tool | 2009-2017 | *** Note: Please use Page Saver WE in Firefox 57 and (67816 users, 84 reviews) | L
+- FEBE | 2006-2016 | FEBE (Firefox Environment Backup Extension) allows you to quickly and easily (67269 users, 628 reviews) | L
+- Lilo | 2015-2017 | Search with Lilo to finance social and environmental projects. Use the (67003 users, 38 reviews) | P
+- Bluhell Firewall | 2013-2017 | Get a faster browsing experience by blocking nasty web resources﻿ using (66787 users, 468 reviews) | L
+- Add-on Compatibility Reporter | 2009-2017 | Help make Firefox better. The Add-on Compatibility Reporter enables you to (66606 users, 193 reviews) | L
+- Media Converter and Muxer | 2014-2017 | Media Converter and Muxer is an easy to use video and (66228 users, 37 reviews) | L
+- Popup Blocker Ultimate | 2017-2017 | Popup Blocker Ultimate makes it easy to block pop-ups. (66114 users, 67 reviews) | L
+- Tamper Data | 2005-2010 | Use tamperdata to view and modify HTTP/HTTPS headers and post parameters... (65664 users, 178 reviews) | B
+- Translate This! | 2011-2016 | Translate the whole entire page or just a selection using Google (65639 users, 103 reviews) | A
+- Wappalyzer | 2009-2017 | Wappalyzer is a browser extension that identifies software on websites. (65621 users, 110 reviews) | B
+- JS Print Setup | 2009-2016 | Client side Javascript printer settings. This extension implements print setup from (65518 users, 33 reviews) | L
+- Google search link fix | 2011-2016 | This extension prevents Google and Yandex search pages from modifying search (63206 users, 237 reviews) | L
+- Webmail Ad Blocker | 2008-2015 | Expand your email area by blocking and removing ads on the (63021 users, 217 reviews) | L
+- Save as PDF | 2010-2010 | Lets you download web pages as PDF in one click. (62775 users, 140 reviews) | L
+- GPO For Firefox | 2010-2014 | Manage Firefox preferences through GPO. (62625 users, 17 reviews) | B
+- I don't care about cookies | 2014-2017 | Get rid of annoying cookie warnings from almost all 'infected' websites! (62284 users, 200 reviews) | L
+- Google™ Translator | 2014-2016 | Google™ Translator is a handy multi-language translator built on top of (61524 users, 168 reviews) | A
+- Browser-Security | 2016-2016 | Browser Security - DER Schutz vor Phishing und Malware (60923 users, 19 reviews) | L
+- Tile Tabs | 2010-2017 | Displays tabs in tiled layouts in Firefox. Arrange tiles horizontally, vertically (60824 users, 261 reviews) | L
+- YouTube Download Plus | 2016-2016 | Download YouTube videos. (60270 users, 35 reviews) | L
+- Seznam lištička | 2010-2017 | Seznam Lištička je vylepšení prohlížeče, které vám zpříjemní práci s internetem. (59911 users, 19 reviews) | L
+- Gif Block | 2012-2016 | Allows user to block gif images on a web page. (57779 users, 24 reviews) | L
+- Keepa.com - Amazon Price Tracker | 2011-2016 | → Price History charts → Price Drop & Availability Alerts → (57583 users, 42 reviews) | B
+- AdBlocker for YouTube™ Video | 2015-2016 | removes all sorts of advertisement and banners from YouTube (57572 users, 25 reviews) | L
+- Citavi Picker | 2007-2017 | The Citavi Picker is an extension for Citavi software users ( (57512 users, 3 reviews) | N
+- Fasterfox | 2011-2014 | STILL WORKS FLAWLESSLY AS OF 8-21-2017 The One; The Original Fasterfox (57020 users, 88 reviews) | L
+- Windscribe - Internet as it Should Be | 2016-2017 | Windscribe helps you circumvent censorship, block ads, beacons and trackers on (56452 users, 72 reviews) | L
+- Ad-Blocker | 2016-2016 | Ad Blocker lets you block all ads, tracking & malware from (55172 users, 198 reviews) | L
+- Easy YouTube mp3 | 2014-2015 | The Easy YouTube mp3 Add-on includes a Button on any YouTube (54997 users, 42 reviews) | L
+- ExHentai Easy 2 | 2014-2016 | When accessing exhentai.org the user is presented with a photo of (54757 users, 128 reviews) | P
+- DownThemAll! AntiContainer | 2010-2016 | Make the resources behind container pages easily downloadable by DownThemAll! (54743 users, 31 reviews) | L
+- RefControl | 2005-2014 | Control what gets sent as the HTTP Referer on a per-site (54359 users, 173 reviews) | L
+- convert2mp3.net Online YouTube to MP3 Converter | 2011-2017 | With this addon you can convert your YouTube, Dailymotion and Clipfish (53982 users, 66 reviews) | L
+- Emoji Cheatsheet | 2014-2016 | A reference for the codes to generate Emojis on popular sites (53930 users, 47 reviews) | B
+- gtranslate | 2005-2016 | With gtranslate you can translate any text in a web page (53741 users, 503 reviews) | A
+- HttpFox | 2008-2014 | An HTTP analyzer addon for Firefox (53715 users, 173 reviews) | L
+- OmniSidebar | 2011-2017 | Bring your bookmarks into view with just a gesture. Move the (53649 users, 128 reviews) | L
+- Disable WebRTC | 2014-2016 | WebRTC leaks your actual IP addresses from behind your VPN, by (53539 users, 95 reviews) | L
+- User-Agent Switcher | 2015-2016 | Quickly and easily switch between popular user-agent strings. (53538 users, 42 reviews) | B
+- All-in-One Gestures | 2004-2013 | This extension allows you to execute common commands using mouse gestures, (52881 users, 427 reviews) | L
+- Video WithOut Flash | 2013-2015 | Watch videos without flash (52789 users, 75 reviews) | L
+- McAfee Security Scan Plus detection | 2014-2014 | This extension allows Adobe installers to detect McAfee Security Scan Plus (52188 users, 15 reviews) | L
+- KeeFox | 2011-2017 | Simple and secure password management. Login automatically, never forget another password, (51940 users, 1130 reviews) | L
+- YesScript | 2007-2016 | A JavaScript blacklist (51401 users, 217 reviews) | B
+- WebDAV Launcher | 2011-2016 | The plugin is used by Atlassian's Confluence to launch Microsoft Office (51345 users, 16 reviews) | B
+- JavaScript on-off applet | 2015-2017 | Applet for JavaScript simple On/Off (51185 users, 8 reviews) | B
+- LeechBlock | 2007-2017 | LeechBlock is a simple productivity tool designed to block those time-wasting (50854 users, 696 reviews) | L
+- SearchPreview | 2004-2017 | The main feature of SearchPreview is to enhance your search results (50714 users, 380 reviews) | L
+- ReminderFox | 2005-2018 | ReminderFox displays and manages lists of reminders and ToDo's. ReminderFox makes (50643 users, 494 reviews) | T
+- IE View | 2004-2013 | Lets you load pages in IE with a single right-click, or (50399 users, 152 reviews) | L
+- Bitdefender TrafficLight for Firefox | 2011-2015 | Bitdefender TrafficLight adds a strong and non-intrusive layer of security to (50234 users, 76 reviews) | L
+- Pushbullet | 2013-2015 | Pushbullet enables you to see your calls and texts on your (50125 users, 181 reviews) | L
+- Add to Search Bar | 2006-2016 | Make any pages' search functionality available in the Search Bar (or (49985 users, 644 reviews) | L
+- Private Tab | 2013-2018 | Adds private tabs. (49926 users, 251 reviews) | L
+- CacheViewer | 2006-2015 | This extenion is GUI Front-end of "about:cache"... (49444 users, 221 reviews) | L
+- Forecastfox (fix version) | 2015-2016 | Get international weather forecasts from AccuWeather.com and display them in any (49053 users, 294 reviews) | A
+- Empty Cache Button | 2010-2014 | Cache clearing made easy. One click. (48899 users, 112 reviews) | L
+- Yandex — Homepage | 2015-2016 | Quick access to our search engine and other Yandex services (48719 users, 15 reviews) | L
+- Locale Switcher | 2004-2011 | Displays a menu item for switching the application locale. (48577 users, 28 reviews) | L
+- signTextJS plus | 2016-2017 | window.crypto.signText replacement plus enhancements (47996 users, 24 reviews) | B
+- Video Downloader Pro | 2016-2016 | Download any video and music from most websites! Fast, easy, free! (47860 users, 42 reviews) | L
+- FoxClocks | 2005-2017 | FoxClocks shows times around the world - or just your local (47655 users, 323 reviews) | L
+- Wiktionary and Google Translate | 2010-2016 | (former Google Dictionary and Google Translate) In-line dictionary for any word (47643 users, 199 reviews) | A
+- X-notifier (for Gmail,Hotmail,Yahoo,AOL ...) | 2007-2016 | Notifier for gmail, yahoo, hotmail, aol and more webmails. X-notifier(aka WebMail (47170 users, 1743 reviews) | L
+- FlashStopper | 2013-2018 | Stops video autoplay and shows the preview thumbnail. (47162 users, 98 reviews) | L
+- Turn Off the Lights | 2010-2016 | The entire page will be fading to dark, so you can (46885 users, 296 reviews) | L
+- Roomy Bookmarks Toolbar | 2010-2017 | FIREFOX 57 NOT SUPPORT THIS ADDON. IT'S IMPOSSIBLE Make your bookmarks (46697 users, 303 reviews) | L
+- HTML5 Video Everywhere! | 2015-2017 | Higher performance and stable sideo watching experience on the web. (46677 users, 73 reviews) | L
+- Fasterfox Lite | 2010-2012 | Fasterfox Lite: Performance and network tweaks for Firefox, without the Enhanced (45783 users, 237 reviews) | L
+- Advanced Cookie Manager | 2010-2016 | A must have tool for Web Developers and Testers to Manage (45663 users, 35 reviews) | L
+- YouTube Video Download & Convert | 2016-2016 | YouTube Video Download and Convert is the powerful add-on that lets (45083 users, 11 reviews) | L
+- InlineDisposition | 2011-2011 | InlineDisposition changes the disposition of Content-Disposition response headers from attachment to (44903 users, 49 reviews) | B
+- Ebates Cash Back Button | 2015-2017 | The Ebates Cash Back Button makes earning Cash Back and finding (44574 users, 175 reviews) | L
+- Tab Auto Reload | 2012-2017 | Adds auto reload menu to tab. (44567 users, 65 reviews) | L
+- User Agent Overrider | 2013-2017 | Override browser user agent string (44566 users, 65 reviews) | B
+- Video Downloader Prime | 2015-2016 | Easily download most popular video formats. (44529 users, 78 reviews) | L
+- YouTube™ Flash-HTML5 | 2015-2016 | Play YouTube™ Videos in Flash or HTML5 Player (44353 users, 61 reviews) | L
+- Dark YouTube Theme | 2014-2016 | Shut down the lights on YouTube. Enjoy! (43972 users, 122 reviews) | L
+- Google Docs Viewer (PDF, DOCX, PPTX, XLSX, etc...) | 2009-2013 | View publicly-accessible PDF, DOCX, PPTX, XLSX, among other files online with (43882 users, 60 reviews) | L
+- Super Start | 2011-2015 | Just another speed dial extension. Fast and easy to use. (43593 users, 453 reviews) | L
+- Lightshot (screenshot tool) | 2010-2016 | Easy and convenient screenshot tool. Allows you to make screenshots of (43365 users, 188 reviews) | L
+- Exif Viewer | 2006-2017 | Displays the Exif and IPTC data in local and remote JPEG (43271 users, 89 reviews) | L
+- Bitdefender QuickScan | 2010-2016 | The quickest way to find out if your computer is infected! (42621 users, 63 reviews) | L
+- ProCon Latte Content Filter | 2006-2017 | Block sites containing pornography, or any other kind of material, based (42159 users, 259 reviews) | L
+- 360 Internet Protection | 2015-2015 | This extension is web threat protection of 360 Total Security for (41766 users, 87 reviews) | L
+- OneTab | 2014-2017 | OneTab - Too many tabs? Convert tabs to a list and (41184 users, 374 reviews) | L
+- Autofill Forms | 2007-2017 | Autofill Forms enables you to fill out web forms with one (41102 users, 401 reviews) | L
+- Low Quality Flash | 2010-2011 | Sets Flash objects to "Low Quality" to improve performance on slower (40766 users, 45 reviews) | L
+- The Camelizer - Price Tracker | 2009-2017 | Add price history charts and price watch features to Firefox when (40154 users, 97 reviews) | P
+- Forecastfox Weather | 2004-2012 | Get international weather forecasts from AccuWeather.com and display them in any (39922 users, 927 reviews) | A
+- uMatrix | 2015-2017 | Point & click to forbid/allow any class of requests made by (39808 users, 155 reviews) | P
+- IE Tab + (FF 8+, 7, 6, 5, 4, 3.6, 3.5, SeaMonkey) | 2010-2011 | IE Tab + is an enhanced version of IE Tab. It (39738 users, 83 reviews) | L
+- Torrent Tornado | 2015-2017 | A Torrent Client for Firefox and SeaMonkey, runs everywhere, created in (38859 users, 105 reviews) | B
+- ImgLikeOpera | 2005-2013 | ImgLikeOpera allows load only the images that you want in Firefox (38637 users, 317 reviews) | L
+- Cookie Controller | 2011-2017 | Buttons for managing site cookie permissions, switching global cookie permissions on (38501 users, 87 reviews) | L
+- StumbleUpon | 2005-2015 | StumbleUpon is the easiest way to discover new and interesting photos, (38376 users, 216 reviews) | K?
+- AdBeaver | 2014-2015 | AdBeaver is a free service for you to get a little (38366 users, 122 reviews) | L
+- Dark Background and Light Text | 2014-2017 | Makes every page (or only pages that you want) to have (38302 users, 272 reviews) | L
+- Image Block | 2009-2016 | Image Block adds a toggle button that conditionally blocks/allows loading of (38257 users, 154 reviews) | L
+- YSlow | 2007-2013 | YSlow analyzes web pages and suggests ways to improve their performance (37763 users, 210 reviews) | L
+- Google™ Translator Lite | 2014-2016 | a powerful tool to translate words or sentences (36648 users, 48 reviews) | A
+- Print Friendly & PDF | 2013-2015 | Makes a Printer Friendly & PDF version of any webpage. Removes (36599 users, 112 reviews) | L
+- 1-Click Dailymotion Video Download | 2013-2013 | A great new simple Dailymotion Video Downloader! Download Dailymotion Videos in (36348 users, 56 reviews) | L
+- Open Bookmarks in New Tab | 2009-2016 | After you installed this addon to your Firefox, bookmarks are opened (36259 users, 82 reviews) | L
+- SkipScreen -- download helper, now for sale... | 2009-2013 | We’re sorry to say we can’t maintain Skipscreen anymore. We’d love (36245 users, 610 reviews) | L
+- rikaichan | 2006-2017 | Japanese to English/German/French/Russian dictionary. Just hover the mouse on top of (36141 users, 115 reviews) | N
+- UnPlug | 2006-2015 | UnPlug is an extension which lets you save video and audio (35486 users, 249 reviews) | L
+- Flash Control | 2014-2016 | Controls as and when to display the Flash player and the (35205 users, 71 reviews) | L
+- Clippings | 2005-2017 | Save frequently-entered text for pasting later. (35198 users, 194 reviews) | L
+- Image Picker | 2011-2017 | Pick images while you browse. Choose (filter) images and save images (35141 users, 184 reviews) | L
+- Fire IE (FireIE, Enhanced IE) | 2012-2016 | Embeds Internet Explorer(IE) to use the powerful Firefox add-ons. Not only (35123 users, 199 reviews) | L
+- SeoQuake SEO extension | 2006-2017 | Accelerate your SEO efforts on the fly. SEOquake is a free (34851 users, 219 reviews) | B
+- YouTube™ Downloader Lite | 2013-2014 | A very lite YouTube downloader (FLV, WebM, 3GP, and MP4) (34739 users, 89 reviews) | L
+- Save Images | 2006-2017 | Save Images saves the images from the current tab page, from (34680 users, 330 reviews) | L
+- AdBlocker Lite | 2014-2016 | block ads seamlessly on popular websites (34667 users, 28 reviews) | L
+- Updated Ad Blocker for Firefox 11+ | 2012-2012 | It blocks ads on the web pages you visit including Youtube, (34118 users, 53 reviews) | L
+- Proxy Switcher | 2015-2017 | Access to the complete Firefox's proxy settings right from a toolbar (33945 users, 49 reviews) | L
+- PDF Mage | 2016-2016 | Save any page as PDF (33878 users, 81 reviews) | L
+- URL Fixer Plus RU and UA | 2010-2016 | Extended URL Fixer for RU and UA (33862 users, 21 reviews) | L
+- Download Manager Tweak | 2004-2017 | Allows the download manager to also open in a tab or (33861 users, 394 reviews) | L
+- Tails Download and Verify | 2015-2016 | A browser extension to download and verify Tails ISO images. (33790 users, 6 reviews) | L
+- Extended Statusbar | 2005-2016 | A Statusbar with speed, percentage, time and loaded size (similar to (33732 users, 249 reviews) | L
+- Flash Video Player for Facebook™ | 2016-2017 | Flash Video Player for Facebook™ is a powerful tool that will (33676 users, 6 reviews) | L
+- HTTP/2 Indicator | 2012-2017 | An indicator showing HTTP/2 support in the address bar. (33483 users, 26 reviews) | N
+- FireTray | 2007-2016 | A system tray extension for Linux and Windows, allowing to set (33462 users, 258 reviews) | L
+- Gmail Manager | 2005-2011 | The original Gmail notifier for multiple accounts. Allows you to receive (33383 users, 1153 reviews) | L
+- Rikaichan Japanese-English Dictionary File | 2012-2017 | This is a dictionary file add-on for the Rikaichan extension. (33363 users, 9 reviews) | A
+- iGraal | 2015-2017 | iGraal, n°1 du cashback et des codes promo, vous propose son (33252 users, 11 reviews) | L
+- JavaScript Deobfuscator | 2009-2016 | This add-on shows you what JavaScript code runs on a web (32896 users, 26 reviews) | B
+- Html Validator | 2004-2016 | HTML Validator is a Mozilla extension that adds HTML validation inside (32725 users, 207 reviews) | B
+- Disable Add-on Compatibility Checks | 2011-2011 | Reinstates the extensions.checkCompatibility preference without respect to the current application version. (32685 users, 114 reviews) | L
+- Youtube Downloader & Converter MP3 | 2013-2015 | Open video url in new tab. With one click you can (32482 users, 27 reviews) | L
+- Messenger for Google™ Hangouts | 2014-2016 | Easily connect with friends and family while you browse internet. This (32465 users, 26 reviews) | P
+- Vlc context menu | 2009-2013 | Add URLs of audio and video files to VLCs playlist via (31872 users, 16 reviews) | L
+- Copy Plain Text 2 | 2011-2016 | Copies text without formatting (31447 users, 85 reviews) | L
+- Selenium IDE Button | 2009-2017 | Just one simple toolbar button to open Selenium IDE. You need (31421 users, 9 reviews) | B
+- Poster | 2006-2011 | A developer tool for interacting with web services and other web (31234 users, 63 reviews) | B
+- Undo Closed Tabs Button | 2006-2016 | Tired of going to History -> Recently Closed Tabs just to (30738 users, 352 reviews) | L
+- eBay for Firefox | 2007-2016 | See quick updates on all your activity while you browse the (30715 users, 309 reviews) | L
+- Disable Anti-Adblock | 2012-2013 | Disables anti-adblocker scripts (30709 users, 74 reviews) | L
+- FireMobileSimulator | 2011-2017 | this add-on simulates japanese mobile device. this add-on support DoCoMo, Au(KDDI) (30469 users, 14 reviews) | L
+- Simple Locale Switcher | 2013-2017 | An easier management of the user interface language (30274 users, 12 reviews) | L
+- New Tab Tools | 2012-2017 | Customizes the new tab page. Add more tiles. Have a background (30011 users, 267 reviews) | L
+- Classic Toolbar Buttons | 2011-2018 | 'Classic Toolbar Buttons' add-on restores old toolbar button ui (known from (30001 users, 132 reviews) | L
+- GPO support For Firefox and Thunderbird | 2014-2017 | Firefox and Thunderbird extension to manage user preferences and user profile (29960 users, 12 reviews) | B
+- Context Search | 2004-2016 | Expands the context menu's 'Search for' item into a list of (29957 users, 272 reviews) | L
+- Stealthy | 2011-2017 | Does your country/organization block you from facebook, youtube or others? Is (29952 users, 64 reviews) | P
+- JavaScript Toggle On and Off | 2016-2016 | Toggle JavaScript engine on and off the easy way (29730 users, 13 reviews) | B
+- Gismeteo | 2011-2017 | Gismeteo Weather Forecast. Real time weather and detailed forecast all round (29406 users, 103 reviews) | A
+- Turbo Download Manager | 2015-2017 | a download manager with multi-threading support (29166 users, 94 reviews) | L
+- Capture & Print | 2012-2015 | This add-on lets you print a webpage's area easily. (29150 users, 65 reviews) | L
+- FindBar Tweak | 2011-2017 | Between simple tweaks such as placing the findbar in the top (29118 users, 278 reviews) | L
+- YouTube Enhancer Plus | 2012-2016 | Improve your watching experience! Ad Blocker, Autoplay Manager, Auto HD, Auto (29110 users, 118 reviews) | L
+- EverSync - Sync bookmarks, backup your favorites. | 2012-2017 | Synchronize your bookmarks and FVD Speed Dials. Secure online access with (28892 users, 192 reviews) | L
+- Search By Image (by Google) | 2012-2016 | This extension allows you to initiate a Google search using any (28759 users, 38 reviews) | L
+- Panel for WhatsApp Web | 2015-2017 | Integrate WhatsApp with Firefox in a simple way. WhatsApp doesn’t endorse (28713 users, 55 reviews) | P
+- SetupVPN Lifetime Free VPN | 2016-2017 | Unblock any blocked website in your country, school or company. SetupVPN (28411 users, 376 reviews) | L
+- Speed Tweaks (SpeedyFox) | 2015-2017 | This extension provides a list to almost all the settings that (28300 users, 100 reviews) | L
+- Mp3 Downloader for SoundCloud™ | 2016-2016 | Add download link to all SoundClould tracks (28231 users, 59 reviews) | L
+- OpenDownload² | 2011-2018 | OpenDownload² extends the "Save" dialog by a "Run" button to open (28065 users, 136 reviews) | L
+- Places Maintenance | 2011-2017 | Allows to run maintenance tasks on the Places database, the bookmarks (28006 users, 68 reviews) | B
+- Secure Login | 2007-2017 | Secure Login is an extension for Firefox integrated password manager. For (27782 users, 359 reviews) | L
+- Search and Wider Mail by Yahoo | 2016-2016 | Expand your Yahoo Mail inbox. Set Yahoo as your default search (27681 users, 27 reviews) | L
+- Firefox Multi-Account Containers | 2017-2017 | Firefox Multi-Account Containers is a Firefox extension that helps you keep (27529 users, 51 reviews) | L
+- Barre de Confiance CM-CIC | 2012-2015 | La barre de confiance est un logiciel qui s’installe sur votre (27347 users, 15 reviews) | L
+- PDF Download | 2005-2011 | Use PDF Download to do whatever you like with PDF files (27258 users, 663 reviews) | L
+- Font Finder | 2007-2016 | FontFinder is created for designers, developers and typographers. It allows a (27138 users, 76 reviews) | B
+- PrintPDF | 2007-2010 | This allows users on Windows and Linux to print web pages (26963 users, 200 reviews) | L
+- NO Google Analytics | 2013-2014 | Actively blocks Google Analytics from running on your Firefox, manually stopping (26940 users, 23 reviews) | L
+- Google Image Search | 2013-2014 | Adds Google Image Search to right-click menu on images. (26917 users, 32 reviews) | L
+- Scriptish | 2011-2014 | The greatest user script engine on the Internet (a fork of (26833 users, 110 reviews) | L
+- Советник Яндекс.Маркета | 2014-2016 | Находит низкие цены на товары и авиабилеты (26811 users, 21 reviews) | L
+- NoSquint Plus | 2016-2017 | Manage site-specific zoom levels and color settings (26722 users, 96 reviews) | L
+- Unblock Youku | 2014-2016 | Helps users access their web services while travelling outside mainland China. (26652 users, 57 reviews) | L
+- Add Bookmark Here ² | 2006-2017 | Add a menuitem "Add Bookmark Here..." to Bookmarks... (26543 users, 191 reviews) | L
+- NewsFox | 2005-2016 | NewsFox is an efficient 3-pane(email) style Atom/RSS feed reader. (26424 users, 205 reviews) | L
+- DIRECT PDF DOWNLOAD | 2014-2018 | Directly Download PDF without opening in the viewer. (26362 users, 17 reviews) | L
+- Restart | 2012-2017 | "Restart" menu and button, with configurable shortcut key. (26281 users, 92 reviews) | L
+- U2F Support Add-on | 2015-2016 | Extension adding support for U2F standard to your Firefox (26087 users, 56 reviews) | L
+- Disable Private Browsing | 2011-2013 | Disable Private Browsing menu option and keyboard shortcut. If you also (25877 users, 33 reviews) | L
+- AdBlocker for Facebook™ | 2015-2016 | Block Ads Seamlessly on Facebook.com (25839 users, 29 reviews) | L
+- Fast Video Download | 2006-2014 | Quickly and easily download video files from popular sites like YouTube, (25371 users, 279 reviews) | L
+- Tiny JavaScript Debugger | 2013-2017 | TinyJSD is a JavaScript debugger for privileged code running Mozilla products (25222 users, 8 reviews) | B
+- React Developer Tools | 2015-2017 | React Developer Tools is a tool that allows you to inspect (25216 users, 10 reviews) | B
+- Easiest YouTube Video Downloader | 2011-2014 | This Addon simply adds a dropdown button that lets you download (25179 users, 36 reviews) | L
+- YouTube Unblocker Plus | 2016-2017 | Gesperrte YouTube-Videos ansehen. (25128 users, 23 reviews) | L
+- Ebank2 Plugin | 2015-2015 | K&H e-bank és electra belépés és tranzakció aláírás bővítmény / K&H (25108 users, 26 reviews) | B
+- ProfileSwitcher | 2012-2018 | It adds some options to launch easily other profiles and the (25069 users, 93 reviews) | B
+- Instant Translate: Ultimate Translator | 2015-2016 | Translator, dictionary and text-to-speech for 103 languages. Select and translate on (24938 users, 193 reviews) | A
+- Dr.Web LinkChecker | 2005-2017 | This plugin allows you to check any file you are about (24549 users, 97 reviews) | L
+- Gmail™ Notifier + | 2014-2017 | Gmail™ Notifier Plus alerts you of new email messages. Users can (24424 users, 100 reviews) | L
+- Configuration Mania | 2007-2017 | More Advanced (hidden) configures (24388 users, 101 reviews) | L
+- YouTube Video Downloader - For Context Menu | 2015-2016 | Right click YouTube video links on any websites, download it from (24250 users, 71 reviews) | L
+- ShowIP | 2005-2015 | Show the IP address of the current page in the status (24243 users, 280 reviews) | L
+- Google Search by Image | 2011-2012 | Adds Google Search by Image context menu item for images. (24116 users, 46 reviews) | L
+- FxClickOnce | 2011-2011 | Adds minimal, non-intrusive support for Microsoft ClickOnce to Firefox (24064 users, 11 reviews) | L
+- ePN CashBack Plugin | 2015-2016 | Get cashback for every order in AliExpress, Ozon, ASOS, Banggood and (24020 users, 138 reviews) | L
+- Reader | 2010-2017 | Reader is the ultimate Reader tool for Firefox. (23966 users, 82 reviews) | L
+- FxIF | 2007-2015 | View EXIF data in image properties (23790 users, 93 reviews) | L
+- QuickNote | 2004-2016 | A simple note-taking extension. (23787 users, 175 reviews) | T
+- Eliminator Slajdów | 2012-2015 | Oglądaj galerie zdjęć bez slajdów na większości polskich portali. Wszystkie zdjęcia (23686 users, 19 reviews) | L
+- Hide Tab Bar With One Tab | 2013-2015 | Hide the tab bar if there is only one tab. (23609 users, 125 reviews) | L
+- Norton Safe Search | 2017-2017 | Provides safe searching experience. (23240 users, 10 reviews) | L
+- External Application Buttons 2 | 2012-2014 | Lightweight add-on to create toolbar buttons that launch various external applications. (23213 users, 25 reviews) | L
+- PDF Creator | 2016-2016 | Convert any webpage to a pdf file quickly using our converter (23003 users, 80 reviews) | L
+- FireSSH | 2011-2017 | FireSSH is a free, cross-platform SSH terminal client for Mozilla Firefox. (22586 users, 99 reviews) | B
+- Smart HTTPS | 2015-2016 | Automatically changes HTTP addresses to the secure HTTPS, and if loading (22289 users, 30 reviews) | L
+- Yahoo Mail Hide Ad Panel | 2013-2016 | Permanently hides the Ads panel on the right side of New (22282 users, 96 reviews) | L
+- QuickDrag | 2008-2011 | Extends the function of the drag-and-drop mouse gesture so that it (22255 users, 313 reviews) | L
+- ShareMeNot | 2011-2014 | Designed to prevent third-party buttons (such as the Facebook “Like” button (22147 users, 16 reviews) | P
+- mKiosk: Kiosk Mode for Firefox | 2011-2017 | Kiosk Mode for Firefox with optional Tabs Guides for Access Point. (22110 users, 25 reviews) | B
+- PhishWall | 2016-2017 | PhishWall (22107 users, 1 reviews) | L
+- WebToPDF | 2016-2017 | Generate a PDF from webpage. Convert Webpage to PDF or Image. (22101 users, 39 reviews) | L
+- APK Downloader | 2015-2016 | Download APK files from Google Play Store (Android Market) for free, (22075 users, 106 reviews) | L
+- YouTube Plus | 2016-2016 | YouTube with more freedom. (22020 users, 123 reviews) | L
+- REST Easy | 2013-2015 | A simple REST client for Firefox (21990 users, 29 reviews) | B
+- Print/Print Preview | 2006-2015 | Replace the default "Print" button with the Mozilla Suite style "Print/Print (21978 users, 67 reviews) | L
+- Search image | 2013-2013 | Select some text, right-click and choose"Search image" in the menu, a (21939 users, 46 reviews) | L
+- Minimize On Start and Close | 2009-2010 | A remake of the MinimizeToTray-extension made to fit the Windows 7 (21789 users, 104 reviews) | L
+- Window and Tab Limiter | 2010-2011 | This extension will automatically close old windows and tabs so you (21738 users, 52 reviews) | L
+- wmlbrowser | 2005-2010 | Simulate WAP browsing by viewing WML (Wireless Markup Language) pages. (21718 users, 28 reviews) | L
+- FireFTP button | 2006-2008 | Nothing special just a simple Toolbar button for FireFTP. (21711 users, 18 reviews) | L
+- HackBar | 2006-2014 | Simple security audit / Penetration test tool. (21702 users, 56 reviews) | B
+- Tab Memory Usage | 2015-2016 | Tab Memory Usage displays the amount of memory is used by (21582 users, 47 reviews) | L
+- Restart Button | 2009-2011 | Restart button for Firefox (21254 users, 50 reviews) | L
+- ERail Plugin for Firefox | 2012-2015 | This plugin provides faster user experience for Indian Railways trains search (21254 users, 14 reviews) | L
+- Disconnect for Facebook™ | 2015-2016 | Facebook™ Disconnect is an efficient firewall to disconnect third-party websites from (21100 users, 15 reviews) | L
+- Tabs On Bottom | 2013-2016 | Applies "Tabs on Bottom" appearance. (21031 users, 93 reviews) | L
+- FirePHP | 2008-2013 | FirePHP enables you to log to your Firebug Console using a (21020 users, 51 reviews) | B
+- Vacuum Places Improved | 2009-2011 | Defragments your Firefox "Places" database (history/bookmarks) This greatly reduces the lag (20879 users, 96 reviews) | B
+- Cookies Export/import | 2011-2011 | Imports/exports cookies following Netscape standard. (20836 users, 40 reviews) | L
+- Toolbar Buttons | 2006-2015 | Adds toolbar buttons to the customize toolbar window in several programs (20813 users, 339 reviews) | L
+- The Addon Bar (Restored) | 2013-2016 | Gives you a place to put all your add-on buttons without (20727 users, 381 reviews) | L
+- F.B. Purity - Cleans Up Facebook | 2010-2013 | F.B. Purity hides the ads, app spam and other annoying clutter (20517 users, 101 reviews) | P
+- StartupMaster | 2009-2017 | Asks for the master password at startup (fixes multiple password prompt) (20459 users, 244 reviews) | L
+- NicoFox | 2011-2016 | Download videos with comments from Nico Nico Douga and change your (20431 users, 173 reviews) | L
+- Save Image in Folder | 2005-2015 | Easily save images in personally customized... (20327 users, 224 reviews) | L
+- VimFx | 2012-2018 | Short, Vim-style keyboard shortcuts for browsing and navigation, for a near (20316 users, 203 reviews) | L
+- View Cookies | 2004-2015 | It adds a tab to the Page Info dialog box, which (20271 users, 49 reviews) | L
+- Googlebar Lite | 2005-2016 | Note: This extension is no longer supported. A light-weight Google search (20246 users, 120 reviews) | T
+- Imagus | 2014-2017 | Enlarge thumbnails, and show images/videos from links with a mouse hover. (20214 users, 103 reviews) | L
+- Open With | 2009-2017 | Quickly test out your web pages in Chrome, Edge, Safari, or (20148 users, 169 reviews) | L
+- iMEGA | 2013-2013 | This add-on is intended to ease the life of the regular (20016 users, 17 reviews) | T
+- Text to Voice | 2010-2016 | https://en.wikipedia.org/wiki/Text_to_Voice_(Firefox) . TTS gives Firefox the power of speech. Select text, (20008 users, 201 reviews) | A
+- WorldIP - Geo Add-on with Security Features | 2009-2015 | Professional Geo Add-on with security features and advanced network tools. Anti-phishing. (19982 users, 119 reviews) | B
+- Always on Top | 2010-2012 | Sets "Always on Top" style for current Firefox window (19926 users, 59 reviews) | L
+- Youtube MP3 Downloader using youtube-mp3.org | 2014-2014 | Convert Youtube video to mp3 in high quality mode with a (19763 users, 73 reviews) | L
+- TrackMeNot | 2006-2016 | An artware browser add-on to protect privacy in web-search. By issuing (19745 users, 107 reviews) | N
+- Youtube Downloader mp3 | 2016-2016 | Easy to use youtube video to mp3 downloader (19736 users, 220 reviews) | L
+- Master Password+ | 2010-2018 | Various enhancements for build-in "master password" (MP) -Locks master security device (19638 users, 141 reviews) | L
+- Video Blocker | 2014-2015 | Hide annoying videos on YouTube from any channel you want! (19521 users, 173 reviews) | L
+- Privacy Settings | 2015-2017 | Alter Firefox's built-in privacy settings easily with a toolbar panel. (19449 users, 70 reviews) | L
+- Noia Fox options | 2014-2015 | Options manager and fixes for Noia Fox theme 3.x.x (19378 users, 14 reviews) | G
+- Web2PDF Converter | 2009-2011 | Web page to PDF conversion tool (19253 users, 86 reviews) | L
+- Proxmate - browse the web with confidence! | 2012-2016 | Proxmate allows you to browse the web with confidence! Easily, Privately (19165 users, 145 reviews) | L
+- Beyond Australis | 2014-2017 | Australis was the code name for the current Firefox theme, it (18833 users, 365 reviews) | G
+- PlainOldFavorites | 2005-2013 | Use Windows and Internet Explorer Favorites directly from Firefox. No need (18530 users, 190 reviews) | L
+- Abduction! - Webpage Screenshots Screen Capture | 2006-2013 | 1) Capture an page or just a specific region. 2) Adds (18496 users, 494 reviews) | L
+- about:addons-memory | 2013-2016 | Adds an about:addons-memory page that details add-on memory usage (18273 users, 136 reviews) | B
+- AutoProxy | 2009-2013 | Are you concerned about your privacy? Or, are you blocked from (18232 users, 385 reviews) | L
+- Gmail email Signature - WiseStamp | 2008-2017 | Signatures for Gmail, Google Mail, Yahoo Mail (17580 users, 284 reviews) | L
+- Update Scanner | 2009-2017 | Monitors web pages for updates. Useful for websites that don't provide (17461 users, 225 reviews) | L
+- RAMBack | 2007-2007 | RAMBack will cause Firefox to issue an internal notification to free (17413 users, 148 reviews) | L
+- Complete YouTube Saver | 2010-2017 | Download YouTube videos in various formats including 1080p, 4K etc (DASH (17328 users, 146 reviews) | L
+- Google Shortcuts - All Google Services at a glance | 2006-2012 | Display all Google services as buttons or as a space-saving dropdown (17261 users, 344 reviews) | T
+- Hide Caption Titlebar Plus | 2010-2018 | "Maximize your screen space by adjusting Firefox window TitleBar, borders, Tabs, (17176 users, 433 reviews) | L
+- Aliexpress Shopping Assistant | 2016-2016 | 1. Find the same products. 2. Historical price. 3. Show App's (17158 users, 1019 reviews) | L
+- Check4Change | 2006-2017 | Check4Change (aka C4C) is a simple extension that allows you to (16766 users, 180 reviews) | K?
+- Grab and Drag | 2005-2016 | Enables Adobe Acrobat-style grab and drag scrolling, Flick gestures, and Momentum (16632 users, 273 reviews) | L
+- Multirow Bookmarks Toolbar Plus | 2011-2016 | NO LONGER SUPPORTING FUTURE FIREFOX UPDATES - Display your Bookmarks Toolbar (16528 users, 147 reviews) | L
+- Nuke Anything Enhanced | 2005-2014 | Allows you to hide almost anything in any page via context (16425 users, 150 reviews) | L
+- BugMeNot | 2008-2014 | Bypass compulsory web registration with the context menu via www.bugmenot.com. (16219 users, 220 reviews) | P
+- Firesizer | 2007-2011 | Allows you to resize the window to specific dimensions. NOTE: Users (16191 users, 126 reviews) | T
+- Vimperator | 2007-2017 | Make Firefox look and behave like Vim (16168 users, 233 reviews) | L
+- AutoPager | 2007-2013 | AutoPager automatically loads next pages when you reach the end of (16001 users, 391 reviews) | P
+- Image Toolbar | 2004-2016 | Single-click access to common actions for images (e.g. saving, copying, printing). (15866 users, 211 reviews) | L
+- Nightly Tester Tools | 2008-2017 | Useful tools for the nightly tester. (15847 users, 187 reviews) | L
+- LinguaLeo | 2013-2015 | LinguaLeo Translator is the most useful way to get translations of (15836 users, 140 reviews) | A
+- YouTube Center | 2013-2014 | YouTube Center contains all kind of different useful functions which makes (15659 users, 286 reviews) | L
+- InvisibleHand | 2009-2017 | Automatically get the lowest price when you shop online or search (15315 users, 182 reviews) | L
+- Omnibar | 2008-2014 | Integrates location bar and search bar into one. Shows search and (15123 users, 431 reviews) | L
+- RequestPolicy | 2009-2013 | Be in control of which cross-site requests are allowed. Improve the (15090 users, 206 reviews) | L
+- Chrome Store Foxified | 2016-2016 | Enables the Google Chrome Store for Firefox. Point and click to (15083 users, 244 reviews) | L
+- VPN Unlimited - Private & Secure Web Proxy | 2016-2017 | Protect your privacy and get unlimited access to your favorite websites (14970 users, 211 reviews) | L
+- Dictionary Switcher | 2006-2014 | Toggles dictionaries automatically or manually and displays the currently selected one (14854 users, 173 reviews) | A
+- ImageHost Grabber | 2010-2011 | Downloads all the images hosted on many of the popular free (14778 users, 155 reviews) | L
+- Linkification | 2004-2010 | Converts text links into genuine, clickable links... (14544 users, 283 reviews) | L
+- AniWeather | 2009-2015 | AniWeather = Animated Weather + Any Weather. When it rains, it (14171 users, 524 reviews) | A
+- Distill Web Monitor - Legacy | 2010-2017 | Monitor web page and feed for changes. Get SMS and email (14121 users, 200 reviews) | L
+- Notepad (QuickFox) | 2009-2016 | Everyday note-taking solution. (14041 users, 174 reviews) | T
+- Pearltrees | 2009-2017 | Pearltrees lets you organize all your interests. (13513 users, 246 reviews) | P
+- Downloads Window | 2013-2017 | This restartless extension provides a separate downloads window. (13334 users, 126 reviews) | L
+- SmartVideo For YouTube | 2010-2014 | Better YouTube experience. Provides 'Smart Buffer' for slow connections; auto loop; (13099 users, 294 reviews) | L
+- Yet Another Smooth Scrolling | 2007-2017 | Extends smooth scroll more tweakable. By keyboard scroll also supported. (13093 users, 370 reviews) | L
+- Multiple Tab Handler | 2007-2017 | Provides feature to close multiple tabs. (12657 users, 186 reviews) | L
+- InFormEnter | 2005-2017 | InFormEnter adds a small, clickable icon next to every input field (12561 users, 211 reviews) | L
+- FavIcon Reloader up to FF 48 only | 2013-2013 | FavIconReloader reloads Favourite Icons by retrieving information from all bookmarked web (12521 users, 142 reviews) | L
+- Bamboo Feed Reader | 2011-2017 | Feed reader / RSS - ATOM - OPML (12515 users, 234 reviews) | L
+- Brief | 2007-2017 | Brief makes reading RSS feeds as easy and intuitive as it (12454 users, 591 reviews) | L
+- Multirow Bookmarks Toolbar | 2008-2016 | NO LONGER SUPPORTING FUTURE FIREFOX UPDATES - Makes your Bookmarks Toolbar (12261 users, 211 reviews) | L
+- Media Converter | 2008-2009 | Download and convert online videos directly from your browser without the (11914 users, 134 reviews) | L
+- Sage | 2004-2017 | Sage is a lightweight RSS and Atom feed reader extension for (11672 users, 177 reviews) | L
+- ScrapBook Plus | 2010-2016 | Helps you to save web pages and organize the collection. (11581 users, 199 reviews) | T
+- pdfit | 2008-2010 | PdfIt extension allows user to convert current page to image file, (11468 users, 127 reviews) | L
+- Screengrab | 2005-2010 | Screengrab! saves webpages as images... but not for new versions of (11467 users, 574 reviews) | L
+- Cache Status | 2006-2016 | Easy cache status & management from status... (11416 users, 124 reviews) | L
+- Social Fixer | 2010-2013 | Social Fixer for Facebook fixes annoyances, adds features, and enhances existing (11391 users, 184 reviews) | P
+- Restartless Restart | 2010-2013 | This 15KB restartless add-on will add a "File" -> "Restart" menu (11190 users, 201 reviews) | L
+- NoSquint | 2006-2013 | NoSquint is no longer maintained. :( (10922 users, 472 reviews) | L
+- Showcase | 2006-2015 | Easily find and manage your browser tabs. (10743 users, 150 reviews) | L
+- QuickProxy | 2005-2009 | Statusbar button to turn the proxy on and off with a (10689 users, 202 reviews) | L
+- Cleanest Addon Manager | 2012-2016 | Cleanup your Addon Manager (10672 users, 136 reviews) | L
+- Context Search X | 2011-2016 | Enhances the context menu with a list of search engines and (10462 users, 132 reviews) | L
+- Last Tab Close Button | 2009-2012 | Shows the "Close" button on the last tab in Firefox (10434 users, 124 reviews) | L
+- NewTabURL | 2006-2011 | Select the default URL when new tabs are opened. The options (9984 users, 182 reviews) | A
+- PriceBlink - Price Comp & Coupons | 2010-2017 | **As seen on the Today Show, USA Today, ABC News** Automatically (9907 users, 126 reviews) | G
+- Clear Cache Button | 2006-2011 | Adds a clear cache toolbar button. After installing the extension, find (9829 users, 130 reviews) | L
+- SearchStatus | 2004-2013 | Display the Google PageRank, Alexa rank, Compete ranking and SEOmoz Linkscape (9598 users, 190 reviews) | L
+- Wikiwand: Wikipedia Modernized | 2013-2016 | Good old Wikipedia gets a great new look (9537 users, 161 reviews) | A
+- Blank Your Monitor + Easy Reading | 2011-2015 | BYM: Changes color combination ; left-click in the statusbar for changing (9484 users, 184 reviews) | L
+- facepaste | 2011-2015 | FacePaste 2.91 is not currently working. When I have a working (9458 users, 133 reviews) | P
+- MR Tech Toolkit | 2004-2009 | (Formerly Local Install) The primary goal of this extension is to (9404 users, 134 reviews) | T
+- Morning Coffee | 2006-2014 | Keeps track of daily routine websites and opens them in tabs... (9311 users, 323 reviews) | L
+- Remove It Permanently | 2005-2011 | Permanently hide content from web pages using the Context Menu. Simply, (9263 users, 167 reviews) | L
+- AutoCopy | 2004-2013 | Select text and it's automatically copied to the clipboard. Also pastes (9027 users, 495 reviews) | L
+- Diigo Web Collector - Capture and Annotate | 2006-2013 | Enable multi-color highlighter and post-it notes as your reading aids; Capture (8998 users, 133 reviews) | P
+- Tab Wheel Scroll | 2008-2017 | Switch tabs by scrolling with the mouse wheel in the tab (8858 users, 134 reviews) | L
+- Redirector | 2007-2016 | Automatically redirects to user-defined urls on certain pages (8666 users, 181 reviews) | A
+- CookieCuller | 2004-2009 | Delete unwanted cookies (8662 users, 140 reviews) | L
+- FoxReplace | 2008-2017 | Lets you replace text in web pages. You can define a (8631 users, 180 reviews) | A
+- Tab Tree | 2015-2017 | Tab Tree shows your tabs in the form of a tree (8258 users, 149 reviews) | L
+- It's All Text! | 2006-2016 | Edit textareas using an external editor, because it's all text! Right (8017 users, 189 reviews) | L
+- FaviconizeTab | 2006-2016 | This extension adds a new "FaviconizeTab" option to the context menu (7553 users, 352 reviews) | L
+- Lazarus: Form Recovery | 2008-2011 | Never lose anything you type into a web form again! Lazarus (7438 users, 463 reviews) | K
+- NoDoFollow | 2008-2008 | Just a simple extension to highlight links in a page according (7321 users, 196 reviews) | L
+- Right Links | 2010-2017 | This extension allows to open links in new tabs with right-click (6959 users, 132 reviews) | L
+- Wired-Marker | 2008-2017 | Wired-Marker( http://www.wired-marker.org/en/ ) is a permanent (indelible) highlighter that you use (6854 users, 162 reviews) | B
+- TV-FOX - Watch TV Online | 2009-2013 | TV Add-on for Firefox - Watch TV directly from your Firefox (6842 users, 524 reviews) | B
+- MediaPlayerConnectivity | 2005-2011 | Allow you to launch embed video of website in an external (6430 users, 138 reviews) | L
+- URL Fixer | 2006-2016 | URL Fixer fixes common typos in URLs entered in the address (6408 users, 162 reviews) | L
+- Redirect Remover | 2005-2010 | Removes Redirects like http://redirectremover.mozdev.org/?www.mozilla.org from Links and Images (6355 users, 136 reviews) | L
+- Vertical Toolbar | 2011-2017 | Adds a vertical toolbar at the edge of the window. (6031 users, 208 reviews) | L
+- Feedly - Beyond Google Reader | 2008-2013 | A productive way to organize, read and share the content of (5897 users, 3262 reviews) | T
+- Location Bar Enhancer | 2011-2016 | Changes the Location Bar of Firefox into a Breadcrumb display with (5860 users, 163 reviews) | L
+- Better Gmail 2 | 2007-2010 | Add useful extra features to Gmail, like hierarchical labels, an unread (5704 users, 515 reviews) | L
+- Integrated Inbox for Gmail and Google Apps | 2008-2016 | Tired of having multiple tabs open just to view your favorite (5418 users, 251 reviews) | L
+- Drag & DropZones | 2007-2017 | Get rid of that clumsy context menu, and search the web (5329 users, 139 reviews) | L
+- InstantFox Quick Search | 2011-2015 | Speed up your web search & search via your address bar (5201 users, 573 reviews) | L
+- Linky | 2004-2010 | Linky will increase your power to handle links. ... (5137 users, 127 reviews) | L
+- Pray Times! | 2007-2013 | Display daily Muslim prayer times. (5133 users, 348 reviews) | N
+- gTranslator | 2010-2011 | Google translate gadget for firefox. This extension translates entire webpages into (5117 users, 151 reviews) | A
+- MaskMe: Online Privacy Protection | 2013-2014 | ::: ATTENTION USERS ::: MASKME IS NO LONGER SUPPORTED. WE HAVE (5104 users, 128 reviews) | L
+- TooManyTabs - Saves Your Memory | 2008-2016 | TooManyTabs allows you to store as many tabs as you like (5073 users, 179 reviews) | L
+- HTitle (discontinued) | 2012-2015 | Hide title bar if window is maximized. [!] This add-on has (5009 users, 127 reviews) | L
+- Thumbnail Zoom | 2010-2011 | Shows a full size image when you hover over thumbnails on (4959 users, 138 reviews) | L
+- CookieSwap | 2006-2016 | If you have multiple logins for web based e-mail accounts (like (4763 users, 181 reviews) | L
+- Shareaholic / share with Google, Facebook and more | 2007-2011 | Shareaholic is the easiest way to share & bookmark great content (4706 users, 256 reviews) | P
+- GMarks | 2006-2011 | GMarks helps you sync & manage your bookmarks with Google Bookmarks... (4536 users, 255 reviews) | L
+- DragIt (formerly Drag de Go) | 2009-2015 | THE Drag And Drop Extension. (4474 users, 159 reviews) | L
+- Compact Menu 2 | 2007-2011 | Add a compact menu button to the navigation toolbar, and hide (4345 users, 325 reviews) | L
+- Mobile Password Manager | 2013-2016 | View and edit saved passwords on your phone, tablet or desktop. (4335 users, 142 reviews) | L
+- Hide Menubar | 2007-2011 | Supports to hide Menu Bar automatically, you can press the ALT (4273 users, 328 reviews) | L
+- Snap Links | 2007-2007 | Note from Mozilla: This add-on has been discontinued. Try Snap Links (4121 users, 283 reviews) | T
+- Searchbar Autosizer | 2005-2014 | Autosizes the searchbar as you type, cleans the query or reverts (4119 users, 174 reviews) | L
+- Greasefire | 2008-2012 | Automatically find user scripts on Userscripts.org (requires Greasemonkey or Scriptish) (4034 users, 149 reviews) | L
+- oldbar | 2007-2008 | oldbar makes the location (URL) bar look like Firefox 2. (3956 users, 268 reviews) | L
+- Tiny Menu | 2005-2011 | Replace the standard menu bar with a tiny menu popup. (3755 users, 287 reviews) | L
+- Fastest Search - Browse/Search Faster! | 2011-2016 | Search/browse faster than ever! Ctrl-Shift-F for whole-word/regex/all tabs/diacritic search;Create custom engines;Smart (3627 users, 142 reviews) | L
+- Webmaster SAPE | 2009-2018 | Toolbar contains a set of functions, which expands the abilities of (3599 users, 159 reviews) | B
+- Locationbar² | 2006-2011 | More than a textbox. (3409 users, 247 reviews) | L
+- Yahoo! Mail Notifier | 2005-2013 | This extension notifies you when new messages arrive in your Yahoo (3328 users, 157 reviews) | L
+- Old Location Bar | 2009-2015 | Causes Firefox 3's Location Bar "AwesomeBar" to look and act more (3253 users, 336 reviews) | L
+- UnloadTab | 2011-2014 | Unload inactive tabs, save resources. (3190 users, 138 reviews) | L
+- Interclue | 2007-2011 | Ever wanted to know what was behind the link before you (2965 users, 195 reviews) | K?
+- MouseZoom | 2006-2011 | Zoom with the mouse... (2898 users, 129 reviews) | L
+- StatusbarEx | 2006-2011 | Show some useful system information on the addon bar of firefox (2866 users, 163 reviews) | B
+- HistoryBlock | 2008-2017 | Cover your tracks! (2821 users, 124 reviews) | L
+- Google Redesigned | 2009-2016 | A complete redesign of popular Google services, Google Redesigned changes the (2726 users, 303 reviews) | L
+- TabRenamizer | 2006-2011 | Have you noticed that everybody looks the titles of your open (2723 users, 156 reviews) | L
+- GMail Checker | 2006-2015 | Multiple Account Gmail Checker The latest version is available at https://addons.mozilla.org/en-US/firefox/addons/versions/3179 (2698 users, 264 reviews) | L
+- Groove Shredder | 2011-2012 | An extension to download mp3 files from Grooveshark. Educational purposes only, (2635 users, 157 reviews) | L
+- SiteLauncher | 2009-2016 | Unique "speed dial" add-on for Firefox that gives you a fast (2433 users, 162 reviews) | P
+- Tab Utilities | 2010-2014 | Open Bookmarks/History/Homepage/URL/Search in new tabs, and more utilities for tabbed browsing, (2258 users, 578 reviews) | L
+- Gmail Notifier | 2004-2010 | Note from Mozilla: This add-on has been discontinued. Try WebMail Notifier (2223 users, 570 reviews) | L
+- Internote | 2006-2013 | Persistent and private sticky notes for Firefox. (2199 users, 155 reviews) | T
+- MyBookmarks | 2009-2017 | Creates a formatted page from bookmarks. （alt. "BookmarksHome" for Firefox1.5） (2167 users, 136 reviews) | L
+- Desktop | 2011-2015 | Display thumbnails on new browser tab with full control on their (2164 users, 203 reviews) | L
+- GBookmarks (Google Bookmarks for Firefox) | 2006-2011 | Creates a menu to access google bookmarks from any computer. Needs (2146 users, 148 reviews) | L
+- TabGroups Manager | 2009-2011 | TabGroups Manager helps to classify and organize tabs by dividing them (2130 users, 377 reviews) | T
+- Tumblr Post | 2007-2016 | Lets you post photos, videos, mp3s, quotes and links to your (2128 users, 162 reviews) | P
+- samfind Bookmarks Bar | 2009-2016 | NO LONGER SUPPORTING FUTURE FIREFOX UPDATES - The most customizable Bookmarks (2028 users, 147 reviews) | L
+- Dictionary Tooltip | 2005-2011 | Press ctrl+shift+K (or) double-click to see its meaning. This extension is (1995 users, 158 reviews) | A
+- Photobucket Uploader | 2009-2013 | This Photobucket Firefox addon allows you to right-click on images that (1882 users, 178 reviews) | L
+- Xvideo downloader for Android | 2016-2016 | Easy to use xvideos.com video downloader created specifically for Android devices (1881 users, 139 reviews) | L
+- New Tab King | 2009-2014 | New Tab King is the premier extension for turning your new (1854 users, 191 reviews) | L
+- Stratiform | 2011-2012 | Stratiform is the ultimate user friendly customization add-on for Firefox. It (1802 users, 155 reviews) | L
+- CustomizeGoogle | 2005-2008 | CustomizeGoogle enhances Google by adding information and removing unwanted information. (1677 users, 370 reviews) | L
+- Organize Status Bar | 2005-2009 | This extension will enable you to organize your status bar icons. (1666 users, 250 reviews) | T
+- Super Tab Mode | 2009-2015 | Need a light-weight Tab enhancement tool? Want to hide firefox as (1657 users, 153 reviews) | L
+- WikiLook | 2008-2011 | Leading dictionary lookup add-on. Fast, light, open source tool that define (1652 users, 130 reviews) | A
+- Foobar | 2010-2015 | Foobar combines Firefox's search and address bars into one easy-to-use search (1542 users, 170 reviews) | L
+- FabTabs | 2009-2013 | Make your tabs look fabulous! (1515 users, 154 reviews) | L
+- Fission | 2006-2009 | Fission combines address bar and progress bar (Safari style). This makes (1334 users, 361 reviews) | L
+- Dcurrency | 2008-2017 | Currency exchange rates in the status bar (data from Yahoo!Finance or (1305 users, 124 reviews) | T
+- Power Twitter | 2008-2011 | Makes Twitter Better! (1207 users, 166 reviews) | P
+- RSS Ticker | 2006-2013 | RSS Ticker loads your Live Bookmarks and scrolls their entries across (1167 users, 158 reviews) | L
+- Siphon - Add-on Synchronizer | 2009-2011 | Keep your favorite Extensions synced with all your computers. (1114 users, 168 reviews) | L
+- Targeted Advertising Cookie Opt-Out (TACO) | 2009-2013 | Stop secret tracking of your web browsing. See video: http://www.abine.com/preview/taco.php Keep (1103 users, 240 reviews) | L
+- CyberSearch | 2008-2015 | Adds advanced search capabilities to the Firefox address bar. Supercharge the (1079 users, 183 reviews) | L
+- Automatic Save Folder | 2009-2012 | This add-on will open the File Browser at the right location, (1058 users, 133 reviews) | L
+- Fox Splitter (formerly Split Browser) | 2007-2009 | This splits the content area of the browser window as you (1008 users, 311 reviews) | L
+- list-it: take notes quickly! (listit, list.it) | 2010-2011 | List-it is a fast, simple, 100% Free+Open Source (MIT License) note-taking (961 users, 195 reviews) | T
+- Smart Bookmarks Bar | 2006-2009 | Note from Mozilla: This add-on has been discontinued. Try Roomy Bookmarks (956 users, 481 reviews) | L
+- ScribeFire Classic | 2005-2011 | ScribeFire Classic is a blog editor that integrates with Firefox and (930 users, 165 reviews) | L
+- Favicon Picker 2 | 2006-2011 | Tired of that boring default icon next to your bookmarks? This (925 users, 194 reviews) | L
+- Forecastbar Enhanced | 2006-2008 | Note from Mozilla: This add-on has been discontinued. Try Forecastfox Weather (924 users, 151 reviews) | T
+- Liquid Words | 2006-2012 | This add-on is no longer actively supported, I simply could not (707 users, 227 reviews) | K?
+- ActiveInbox for Gmail | 2006-2016 | Use Gmail to get things done. ActiveInbox turns Gmail into a (680 users, 137 reviews) | L
+- Mozilla Labs - Prism | 2008-2010 | Create Prism applications directly from Firefox (662 users, 153 reviews) | L
+- MinimizeToTray | 2006-2006 | Minimizes Mozilla windows into the system tray. Also includes a right (631 users, 463 reviews) | L
+- Easy DragToGo | 2008-2009 | Note from Mozilla: This add-on has been discontinued. Try DragIt instead. (615 users, 333 reviews) | T
+- OpenBook | 2004-2008 | This extension allows for customization of the Add Bookmark dialog. The (547 users, 152 reviews) | L
+- BarTab | 2010-2010 | Drink now, pay later: put your tabs on your bar tab! (530 users, 373 reviews) | A
+- Cheevos for Firefox | 2011-2013 | Cheevos for Firefox is an addon for Firefox that makes learning (485 users, 187 reviews) | U
+- UrlbarExt | 2008-2011 | Extends the Location Bar with set of commands to (Shorten URL's,Copy (481 users, 183 reviews) | B
+- Stealther | 2005-2010 | If there are times you want to surf the web without (476 users, 193 reviews) | L
+- Aardvark | 2006-2010 | Cool utility for cleaning up a page (for printing or better (465 users, 149 reviews) | L
+- GoogleTube - YouTube Player | 2008-2010 | GoogleTube is a nifty little player for YouTube, accessible from the (464 users, 130 reviews) | L
+- PDF Plugin for Firefox on Mac OS X | 2008-2009 | Note from Mozilla: This add-on has been discontinued. Try PDF Viewer (454 users, 219 reviews) | L
+- AnyColor | 2008-2010 | Note from Mozilla: This add-on has been discontinued. Try Colorlicious instead. (386 users, 465 reviews) | T
+- Bookmark Duplicate Detector | 2005-2009 | Detects Duplicate Bookmarks when bookmarks are added and specify where is (365 users, 194 reviews) | L
+- Favicon Picker 3 | 2008-2009 | Change your bookmark icons! Right-click a bookmark, and select "Properties", then (313 users, 326 reviews) | L
+- Pentadactyl | 2010-2014 | Firefox for Vim and Links addicts. (304 users, 124 reviews) | L
+- Copy Plain Text | 2004-2006 | Copies text without formatting... (300 users, 185 reviews) | L
+- Glue - Recommendations for Books/Movies/Music | 2006-2011 | GetGlue helps you find your next favorite movie, book, or music (298 users, 268 reviews) | A
+- SearchReset | 2012-2013 | This add-on is very simple: on installation, it backs up and (278 users, 159 reviews) | L
+- Tab Kit | 2008-2010 | Tab grouping, vertical tab tree, multi-rows, and various tweaks for power (276 users, 424 reviews) | L
+- TinyUrl Creator | 2004-2008 | Easy shrink any long URL or link in the page to (241 users, 158 reviews) | P
+- Taboo | 2007-2010 | The cure for tabitis If you keep tons of tabs open (216 users, 178 reviews) | L
+- Duplicate Tab | 2004-2008 | Duplicate Tab allows you to clone a tab along with its... (201 users, 164 reviews) | L
+- Tab Effect | 2007-2007 | Add effects when current tab is changed... (198 users, 415 reviews) | L
+- 1-ClickWeather | 2005-2011 | Note from Mozilla: This add-on has been discontinued. Try Forecastfox Weather (190 users, 481 reviews) | T
+- Tabs Open Relative | 2006-2009 | Tabs Open Relative makes all new tabs open to the right (155 users, 172 reviews) | L
+- Update Notifier | 2006-2009 | Note from Mozilla: This add-on has been discontinued. Try Add-on Update (152 users, 162 reviews) | T
+- iGoogle Tab Remover | 2009-2011 | Hides the iGoogle left navigation tabs and header, so you can (136 users, 152 reviews) | L
+- Glasser | 2008-2009 | Adds the Windows Vista glass frame to Firefox toolbars. (118 users, 305 reviews) | U
+- Vertical Tabs | 2011-2014 | Vertical Tabs for Firefox with a space-efficient native look & feel. (110 users, 194 reviews) | L
+- Auto Context | 2007-2009 | Automatically shows user Popup Menu if text is selected. (107 users, 132 reviews) | L
+- dragdropupload | 2006-2011 | Drop files into attachment boxes instead of browse for them or (103 users, 164 reviews) | L
+- Megaupload SX.3.2 | 2006-2007 | Free slots from Megaupload for other countries else United States... (92 users, 180 reviews) | N
+- PermaTabs Mod | 2010-2010 | Turn tabs of your choice into permanent tabs. PermaTabs can't be (46 users, 137 reviews) | L
+- StrataBuddy | 2010-2010 | A companion add-on that adds new features from the Firefox mockups (41 users, 205 reviews) | L
+- bosskey | 2008-2008 | Add Boss Key, Minimize/Close to tray and memory auto cleaning to (26 users, 142 reviews) | L
+- Hide Unvisited | 2008-2009 | Hide pages (bookmarks) that you haven't visited (since deleting or clearing (16 users, 125 reviews) | L
+- Hide Caption | 2010-2010 | An extension to hide the caption of Firefox, displays Minimize, Maximize/Restore (15 users, 377 reviews) | L
+- Chromin Frame | 2009-2009 | Chromin Frame places the tab bar at the top of window, (15 users, 252 reviews) | G
+- TagSifter | 2005-2008 | Firefox 3 lets you tag your bookmarks, but it doesn't give (0 users, 131 reviews) | L
+
+## Part 2. Classic Firefox add-ons: well rated, less used, not about downloads, tabs or looks (487 rows)
+
+- Link Alert | 2006-2016 | Displays an icon in the tooltip or next to the cursor (6059 users, 123 reviews) | N
+- Clip to OneNote | 2010-2013 | Clip to OneNote is a free add-on which helps you to (4542 users, 123 reviews) | L
+- Search by Image for Google | 2011-2012 | Google Search by Image: Use rightclick on an image to quickly (18753 users, 123 reviews) | L
+- MinimizeToTray For FF 3.5 | 2009-2009 | MinimizeToTray For firefox 3.Minimizes Mozilla windows into the system tray.Note:I am (179 users, 121 reviews) | L
+- Ciuvo - Price check in your Browser | 2011-2016 | Ciuvo finds best deals for your wanted product. Price check, comparison, (11039 users, 121 reviews) | L
+- Ubiquity | 2009-2016 | An extension that allows for the use of dynamic commands in (645 users, 118 reviews) | A
+- Fox!Box | 2008-2014 | Assign the FRITZ!Box to reconnect. (13444 users, 117 reviews) | L
+- Screen Capture Elite | 2010-2013 | Screen Capture Elite lets you copy or save any visible, complete (1348 users, 111 reviews) | L
+- Enter Selects | 2008-2016 | Press enter in the AwesomeBar to select the first result (without (489 users, 110 reviews) | L
+- View Source Chart | 2005-2011 | Enables accelerated human processing of DOM (6647 users, 109 reviews) | L
+- Open With Google Chrome | 2015-2016 | Open With Google Chrome sends pages from Mozilla Firefox to Google (8919 users, 107 reviews) | L
+- Inline Translator | 2009-2013 | Easy to translate words you want. Just select text! it will (1493 users, 106 reviews) | A
+- Sun Cult | 2006-2015 | Worldwide Sunrise, Sunset, Twilight, Moonrise and Moonset... (3014 users, 105 reviews) | A
+- Fast Search by Surf Canyon | 2008-2015 | Improve relevancy by up to 40% on Google and Yahoo! by (1729 users, 105 reviews) | L
+- Googlepedia | 2006-2011 | Shows you a relevant Wikipedia article along with your search results. (185 users, 104 reviews) | A
+- Comment Snob | 2008-2012 | Filters out undesirable comments from the Web. (612 users, 104 reviews) | K
+- NEW Glasser by SzymekPL | 2009-2011 | New Glasser - add-on, that will add to your Firefox aero (46 users, 104 reviews) | U
+- Save Session | 2006-2009 | With Save Session, you can choose to save the current session (11473 users, 101 reviews) | L
+- PopVideo | 2011-2014 | Pops video elements as resizable windows, lightweight and powerful. (5367 users, 101 reviews) | L
+- Are You Watching This?! Sports | 2007-2011 | Sports Scores and News for the NFL, NBA, MLB, NHL, College (203 users, 100 reviews) | G
+- SimilarWeb - Website Traffic Sources and Ranking | 2009-2017 | Get in-depth traffic and engagement stats for any website with a (16853 users, 99 reviews) | L
+- deviantAnywhere | 2009-2013 | Keeps deviantArt always near by showing you when new messages arrive (282 users, 98 reviews) | P
+- 365Scores Notifier | 2011-2012 | 365Scores - Live Scores, News and real time Notifications for your (732 users, 96 reviews) | G
+- Distrust | 2005-2008 | Hide surfing trails that the browser leaves behind... (4 users, 95 reviews) | L
+- Scientific Calculator | 2008-2016 | A full-featured scientific calculator which can be placed in any Firefox (2557 users, 95 reviews) | N
+- Web Search Pro | 2005-2012 | Search the web the way you like... (3051 users, 93 reviews) | L
+- Form History Control | 2009-2016 | Manage form history entries (search, edit, cleanup, export/import) and easy text (18683 users, 93 reviews) | L
+- Old Default Image Style | 2011-2014 | Restores the default image style used for top-level images in previous (5306 users, 91 reviews) | L
+- Save Text To File | 2012-2016 | Saves highlighted text to a file in the specified directory (10803 users, 91 reviews) | L
+- eQuakeAlert! | 2006-2017 | Have you ever thought of getting alerts on land disasters like (380 users, 90 reviews) | L
+- Globefish Instant Translator | 2009-2015 | Globefish assists users in reading and writing in foreign languages. Users (1319 users, 90 reviews) | A
+- Fast Translation | 2009-2016 | Easy translation tool using Google Translate. Select text and right click (4696 users, 90 reviews) | A
+- Integrated Google Calendar | 2012-2017 | Integrate your Google Calendar with Firefox in a simple way. No (17589 users, 90 reviews) | T
+- Pencil | 2008-2009 | Pencil is a Firefox add-on to do GUI prototyping and simple (368 users, 89 reviews) | L
+- Rehost Image | 2009-2017 | Easily upload pictures to alternate hosting. Supports FTP, Imgur and ImageShack. (5750 users, 89 reviews) | L
+- Tagu | 2013-2013 | Detect Zawgyi and Unicode and include font embed. So, user no (1268 users, 89 reviews) | N
+- Hide Tabbar | 2009-2013 | Hide the tabbar by just pressing a key. (13475 users, 88 reviews) | L
+- Simple Currency Converter | 2011-2016 | Auto conversion of US Dollar, Euro, British Pound and Russian Rubles (2064 users, 88 reviews) | A
+- Google Translation | 2016-2016 | Translate to your native language a selected text (3628 users, 87 reviews) | A
+- Toggle animated GIFs | 2013-2016 | Start/stop GIF animations through a keyboard shortcut or by clicking them. (14551 users, 86 reviews) | L
+- Porn Blocker | 2016-2016 | Blocks access to websites with adult content. The easiest way to (8091 users, 85 reviews) | L
+- Add to Wunderlist | 2013-2016 | Add to Wunderlist is the easiest way to save anything from (18538 users, 84 reviews) | T
+- Binnen-I be gone | 2008-2017 | This add-on likely is only useful for users who speak German (1153 users, 83 reviews) | N
+- LinkChecker | 2005-2011 | Check the validity of links on any webpage. (12220 users, 82 reviews) | L
+- CheckBoxMate | 2008-2008 | Check multiple checkboxes with ease by drawing a box around them (31 users, 81 reviews) | L
+- budaneki | 2009-2011 | Select a text and instantly get information about it in inline (250 users, 80 reviews) | A
+- Disable Ctrl-Q Shortcut | 2011-2012 | Never close the browser by mistake again. (4719 users, 80 reviews) | L
+- Muter | 2012-2013 | Let you mute the Firefox browser. (9158 users, 79 reviews) | L
+- Karma Blocker | 2008-2015 | Block resources based on their karma. (2447 users, 78 reviews) | L
+- Screenshoter | 2011-2011 | Pretty simple and sexy screen capturing tool (777 users, 78 reviews) | L
+- VivaldiFox | 2016-2017 | An add-on that allows colouring Firefox in a Vivaldi style fashion. (1248 users, 78 reviews) | L
+- Hide Unwanted Results of Google Search | 2013-2015 | Hide(block) site specific unwanted results of Google Search Also support Bing (8964 users, 76 reviews) | L
+- Firemacs | 2006-2014 | Emacs editing/viewing keybind (2193 users, 75 reviews) | L
+- Open With Photoshop | 2010-2017 | Open With Photoshop is a new companion for web and graphic (12021 users, 75 reviews) | L
+- Anti-Aliasing Tuner | 2011-2015 | Anti-Aliasing Tuner for Direct2D/DirectWrite Text Rendering (5187 users, 75 reviews) | N
+- Auto Reload | 2011-2017 | Reload page automatically when selected local files are changed. (11330 users, 75 reviews) | L
+- Transliterator | 2005-2014 | As-you-type phonetic conversion of text from one alphabet to another, as (4700 users, 74 reviews) | L
+- TiddlyFox extension for Firefox | 2012-2017 | A Firefox extension to enable TiddlyWiki to save changes directly to (14747 users, 74 reviews) | L
+- Click to Play per-element | 2013-2016 | Restore "Click to Play" ability of per-element for Firefox 36 and (5872 users, 74 reviews) | L
+- Signature | 2005-2006 | insert custom text into posts and emails... (394 users, 71 reviews) | L
+- Peers - Instant Search | 2008-2011 | Instant Search for Firefox. Preview Google and Yahoo search results and (132 users, 71 reviews) | L
+- Visited | 2012-2016 | Mark all visited links as custom color (Alt+V). (3587 users, 71 reviews) | L
+- QrCodeR | 2011-2013 | Encode selection, links and images to QrCode with right-click. (3691 users, 70 reviews) | L
+- Date Picker/Calendar | 2006-2009 | Quick popup allowing you to view a calendar or pick a (1118 users, 68 reviews) | T
+- billiger.de Sparberater - Preisvergleich | 2011-2016 | Machen Sie Ihren Browser zum Sparberater! Dieses Add-on hat alles, was (1333 users, 68 reviews) | L
+- Vocabulary Highlighter | 2010-2012 | Highlights all words that were added into a list while browsing. (798 users, 67 reviews) | L
+- eCleaner | 2011-2011 | Clears preferences left by extensions after uninstallation (8958 users, 67 reviews) | L
+- File and Folder Shortcuts | 2008-2010 | Add shortcuts to any file or folder for a faster and (587 users, 65 reviews) | L
+- Open in Browser | 2008-2017 | Offers the possibility to display documents in browser window. (7125 users, 65 reviews) | L
+- Color toggle | 2009-2015 | Toggles colors between two color profiles. (1251 users, 65 reviews) | L
+- Search term highlighter | 2012-2015 | Highlights your search terms in Web pages. (2858 users, 65 reviews) | L
+- AdNauseam | 2015-2017 | Fight back against advertising surveillance (19011 users, 65 reviews) | N
+- DeeperWeb - Boost and Customize Google Search | 2009-2012 | Easily navigate through Google search results using a fast, simple and (545 users, 63 reviews) | L
+- Parental Control: Porn Blocker | 2016-2016 | Parental control app that denies access to porn sites. It uses (2956 users, 63 reviews) | L
+- Back to Top | 2005-2014 | Back to Top helps navigate long pages. (2995 users, 62 reviews) | L
+- PageZipper | 2009-2014 | Painlessly merge a series of web pages into one. (2297 users, 62 reviews) | L
+- LinkExtend - Safety, KidSafe, Site Tools | 2009-2011 | LinkExtend provides meta-site-ratings for computer safety, child safety, company ethics, and (1189 users, 61 reviews) | L
+- Customize about:newtab | 2012-2017 | Since version 13, Firefox has the new about:newtab page, which is (6483 users, 61 reviews) | L
+- SiteDelta | 2007-2017 | Notifies when websites are changed and highlights the changes since last (610 users, 60 reviews) | L
+- about:me | 2009-2014 | The about:me page provides a fun way to see personalized patterns (1125 users, 60 reviews) | L
+- Google Selection Translate - For AltKey | 2015-2016 | Selecting text and holding alt key, translated results will show up (10956 users, 59 reviews) | A
+- Personas Rotator | 2010-2017 | Personas Rotator is a new companion for Personas Firefox add-on to (3461 users, 58 reviews) | G
+- Copy As Plain Text | 2012-2013 | Removes formatting from copied text. (12074 users, 58 reviews) | L
+- Access Flickr! | 2007-2009 | Bypasses the flickr.com filter in Iran, UAE, Saudi Arabia, China and (11 users, 57 reviews) | P
+- FireTitle | 2005-2017 | Label your Firefox browser windows with mnemonic titles. Find the Firefox (2302 users, 56 reviews) | L
+- Thumbnail Expander | 2008-2008 | Expands image thumbnails into full images and embeds some video links. (167 users, 56 reviews) | L
+- Characterizer: Japanese and Chinese Reinforcement | 2008-2012 | Characterizer allows you to practice Japanese or Chinese characters while you (384 users, 56 reviews) | L
+- ScrapBook X | 2014-2017 | Helps you save web pages and organize your collection. This addon (10872 users, 55 reviews) | T
+- Blog Better! - Writing Helper by Zemanta | 2008-2015 | Increase your pageviews and improve your blog posts with related posts, (422 users, 54 reviews) | L
+- GoogleBlack | 2009-2010 | Makes Google Black (9 users, 54 reviews) | L
+- Google Calendar Notifier | 2006-2008 | This extension provides robust notifications and display of your Google Calendars (31 users, 53 reviews) | T
+- Chrome View | 2009-2011 | Open a page in Google Chrome (or SRware Iron) on Windows. (4758 users, 53 reviews) | L
+- A Better Firefox Add-on Bar | 2011-2013 | This add-on tweaks the default add-on bar and makes it look (618 users, 53 reviews) | T
+- Super Drag | 2013-2014 | Surf the web in an easy way. (9406 users, 53 reviews) | L
+- Firesomething | 2005-2007 | Change the product name in various parts of the browser. Random (86 users, 52 reviews) | U
+- SinaFox | 2010-2010 | receive or update sina micro-blog! (48 users, 52 reviews) | L
+- CheckFox | 2006-2011 | This enables quick check/uncheck of checkboxes... (4587 users, 51 reviews) | L
+- backword | 2006-2010 | Helps people learning English by mouse-over pop-up translation and easily new-words (99 users, 51 reviews) | T
+- Rubrika4Vodafone | 2006-2010 | ('cause this is a "Vodafone Italia" website integration.... in English Below (4 users, 51 reviews) | L
+- Together with Foxkeh | 2006-2010 | Show Foxkeh((c) 2006 Mozilla Japan) everywhare in Firefox (124 users, 51 reviews) | U
+- OPIE (Ordered Preference Import/Export) | 2008-2016 | Import/Export your Firefox extension preferences (4171 users, 51 reviews) | L
+- TidyRead | 2009-2009 | TidyRead turns your web reading into a fast, smooth, no-fringe experience (21 users, 51 reviews) | G
+- 小明牌豆瓣电台工具 | 2010-2011 | 整合豆瓣电台、人人电台、新浪电台使其具备同步歌词、下载、分享等实用功能。精简到极致的界面配合丰富的单键操作。 (85 users, 51 reviews) | L
+- Slim Add-ons Manager | 2011-2016 | The Add-ons Manager slims down! This add-on reduces the height of (6231 users, 51 reviews) | L
+- BarTab Lite | 2011-2013 | BarTab Lite is the alcohol free version of BarTab. (Not really.) (16640 users, 51 reviews) | L
+- TrayHotKey | 2011-2015 | 为Fx5.0 及以上版本提供系统热键（老板键）功能 (2065 users, 51 reviews) | L
+- Shortcuts for Google™ Products | 2013-2016 | Shortcuts of Google Products (9644 users, 51 reviews) | L
+- Re-Pagination | 2006-2016 | See more search results etc. on one page, concatenating several pages (4489 users, 50 reviews) | L
+- Quick Maps | 2011-2014 | Google Maps in just a second: • Hover the mouse over (4807 users, 50 reviews) | L
+- RT News | 2013-2016 | Find out what the mainstream media is keeping silent about. (9239 users, 50 reviews) | G
+- Cas24Play ban evasion | 2014-2015 | Cas24play browser plug-in - stable web site access. (298 users, 50 reviews) | L
+- Dafizilla ViewSourceWith | 2004-2015 | The main goal allows users to open (and in some cases (3747 users, 49 reviews) | L
+- Messenger Panel | 2015-2017 | Integrate Messenger with Firefox in a simple way. (5623 users, 49 reviews) | P
+- CountdownClock | 2005-2009 | Displays a clock that counts down to a target date. (923 users, 48 reviews) | T
+- Uppity | 2005-2011 | Navigate up one level (directory). It will remove an in-page anchor, (4012 users, 48 reviews) | L
+- Fierr | 2007-2015 | Replaces the error page with a more stylish appearance with additional (1343 users, 48 reviews) | L
+- Speed DNS | 2009-2010 | Make your browsing experience faster by avoiding wait time on DNS (3278 users, 48 reviews) | A
+- Display Window Title | 2010-2014 | Adds the window title back to the Firefox title bar on (666 users, 48 reviews) | L
+- UAControl | 2010-2013 | Control what gets sent as the User-Agent on a per-site basis. (16489 users, 48 reviews) | B
+- Space Next | 2010-2014 | Press the "Space" key at the end of a page to (2700 users, 48 reviews) | L
+- Speak It | 2006-2006 | Read pages or selected text using microsoft tts engine... (17 users, 47 reviews) | A
+- FoxE9 | 2012-2012 | Internet Explorer 9 skin for Firefox. (356 users, 47 reviews) | G
+- Redirect Bypasser | 2012-2016 | Avoid redirects and has direct access to the sites you want (7201 users, 47 reviews) | L
+- Markdown Viewer | 2012-2016 | Markdown document viewer. Allows to visualize formatted markdown documents in browser. (13232 users, 47 reviews) | L
+- Super DragAndGo | 2006-2006 | Drag a link or anything like a uri (e.g. "abc.com" ), (132 users, 46 reviews) | L
+- Google Transliteration (Formerly Google Indic Transliteratio | 2009-2011 | Allows user to type in Indian Languages. Currently supports Tamil, Hindi, (23 users, 46 reviews) | N
+- SaveLink | 2009-2016 | Saves an internet link externally as a Windows Shortcut File, a (2406 users, 46 reviews) | A
+- WebVR Plus | 2015-2016 | Manages browser preferences for optimal WebVR support, avoiding the need to (2749 users, 46 reviews) | L
+- Keywords Everywhere | 2015-2016 | Install this keyword tool add-on to view useful keyword search volume (6489 users, 46 reviews) | L
+- Save Link in Folder | 2005-2015 | Easily save links in personally customized... (2709 users, 45 reviews) | L
+- Word Count Plus | 2008-2008 | Counts number of words in selected text. Can add the count (59 users, 45 reviews) | L
+- Mailfrom | 2009-2009 | Enables mailto links to point to webmail services for composing email. (9 users, 45 reviews) | L
+- Open IT Online | 2008-2012 | Open IT Online allows you to open documents and images online (1601 users, 44 reviews) | L
+- DeezerMSN | 2009-2010 | Affiche ce que vous écoutez sur Deezer en tant que message (10 users, 44 reviews) | P
+- FB2 Reader | 2011-2016 | Allows reading FictionBook files with Firefox (9601 users, 44 reviews) | L
+- CacheViewer2 | 2013-2014 | Allows searching, sorting and saving of cache files. This is a (8870 users, 44 reviews) | L
+- Filter Extensions | 2008-2010 | Adds a search box and a filter drop-down to the Addons (4 users, 43 reviews) | L
+- Reasy | 2008-2011 | Another RSVP reader, more focused on the presentation of the text, (423 users, 43 reviews) | L
+- MouseControl | 2010-2016 | Enables user-defined "natural mouse combinations" to trigger customizable functions. (73 users, 43 reviews) | A
+- Super Paste! | 2012-2012 | Notice: This add-on is suitable for Windows XP & Windows 7 (46 users, 43 reviews) | L
+- Coupons at Checkout | 2012-2016 | Never search for a coupon again! Coupons at Checkout uncovers coupon (6829 users, 43 reviews) | L
+- Pick & Save Images | 2016-2018 | Here's a handy and powerful image saving tool for you to (13338 users, 43 reviews) | L
+- Fire Drag | 2015-2016 | drag texts and links with/without e10s (1319 users, 43 reviews) | L
+- fireform | 2006-2014 | A simple yet configurable form filler. Includes support for multiple profiles (3996 users, 42 reviews) | N
+- ArchView | 2008-2008 | View archive files online! (53 users, 42 reviews) | L
+- Color Management | 2008-2010 | Provides a GUI front end for enabling color management in Firefox (4016 users, 42 reviews) | L
+- Tilt 3D | 2011-2011 | A WebGL-based 3D visualization of a webpage. (14311 users, 42 reviews) | L
+- AutoPagerize | 2011-2014 | A browser Extension for auto loading paginated web pages (10527 users, 42 reviews) | L
+- Paste Email (original) | 2005-2015 | Paste your email address (or any other text) into text fields. (1271 users, 41 reviews) | L
+- stf | 2010-2011 | Save selected text to file. (471 users, 41 reviews) | L
+- Tranquility Reader | 2012-2017 | Makes a Web Page readable. (3254 users, 41 reviews) | L
+- Old Lion Fullscreen | 2012-2012 | Firefox 14+ only supports Fullscreen mode that is native to Lion. (991 users, 41 reviews) | L
+- GDirections | 2005-2009 | Finds directions on Google and Yahoo Maps based on your selected (17 users, 40 reviews) | L
+- Hebrew Calendar | 2005-2016 | Show the Hebrew date in your browser's status. (1137 users, 40 reviews) | T
+- Inline Google Definitions | 2006-2011 | Shows Google Definitions for the selected word. To use, select a (209 users, 40 reviews) | A
+- Yet Another Remove It Permanently | 2012-2014 | Remove elements and block content on Web pages. (1786 users, 40 reviews) | L
+- MyWords | 2009-2012 | Handy extension that can be used to save common words and (7862 users, 40 reviews) | L
+- GrabMyBooks | 2011-2016 | Grab content from web sites and feeds into an ePub / (4719 users, 40 reviews) | G
+- ChmFox | 2011-2015 | ChmFox brings the best CHM file reading experience to Firefox (4163 users, 40 reviews) | L
+- MAFIAAFire Redirector | 2011-2012 | Un-censor the net and illegally taken down domains. (1604 users, 40 reviews) | L
+- 购物党全网比价：淘宝京东比价、历史价格跟踪、降价提醒、收藏夹 | 2013-2017 | 浏览商品页面时，自动比较同款商品在淘宝/天猫/京东/当当/苏宁/国美/亚马逊/新蛋/易迅/一号店等100多家主流网上商城的最低价格；并展示180天价格历史，降价时自动提醒，收藏全网商品。 (12103 users, 40 reviews) | L
+- Price Expert | 2014-2015 | Price Comparison made easy, directly in Firefox - Get alerts if (5863 users, 40 reviews) | L
+- Zawgyi - Unicode Converter | 2016-2016 | Zawgyi - Unicode Converter (495 users, 40 reviews) | N
+- Pronounce | 2005-2009 | Pronounce an english word using services on www.merriam-webster.com (66 users, 39 reviews) | A
+- Tea Timer | 2009-2012 | A countdown with reminder to prepare a perfect tea. (1293 users, 39 reviews) | T
+- CommentBlocker | 2010-2014 | CommentBlocker is an addon which essentially blocks, or hides, all unwanted (1008 users, 39 reviews) | L
+- Weifox | 2011-2011 | 微狐,用Firefox来玩转微博.功能还未齐全.作预览版. (9 users, 39 reviews) | L
+- Enjoy Reading | 2011-2017 | Improve the readability of your favorites websites and get the best (1115 users, 39 reviews) | L
+- Push to Kindle | 2011-2013 | Send web articles (news stories, blog posts, Wikipedia entries, etc.) to (5786 users, 39 reviews) | G
+- Select like a Boss | 2014-2015 | Select link's text just like a regular text (like in Opera'12 (2554 users, 39 reviews) | L
+- Simple Popup Blocker | 2015-2016 | Simply toggle between three different popup blocking modes: allow all, allow (17662 users, 39 reviews) | L
+- Sarkofree | 2010-2010 | Filtre faisant disparaître toute mention de Nicolas Sarkozy ou Carla Bruni (3 users, 38 reviews) | K?
+- Browser Backgrounds | 2009-2016 | Browser Backgrounds is the new Firefox extension that lets you install (5438 users, 38 reviews) | L
+- Pickemfirst Fantasy Sports | 2009-2014 | Pickemfirst is your fantasy sport assistant. It will save you time (145 users, 38 reviews) | G
+- FillForms | 2010-2011 | FillForm is a small extension to help you fill page forms. (2821 users, 38 reviews) | L
+- Desktop Notifications for Android | 2014-2016 | Receive notifications from your Android devices in your browser. (3075 users, 38 reviews) | L
+- Google Music Media Key Fix | 2013-2015 | A fix to enable global use of media keys in Google (249 users, 38 reviews) | L
+- Bitcoin Price Ticker | 2013-2017 | Bitcoin Price Ticker with price from multiple sources and configuration options. (1238 users, 38 reviews) | T
+- LiveJournal Addons | 2007-2012 | Add some facilities to work with LiveJournal. (455 users, 37 reviews) | P
+- Is It Compatible? | 2010-2011 | **Notice: This addon is no longer maintained.** Are your addons compatible (900 users, 37 reviews) | L
+- Hide My IP | 2016-2017 | Hide My IP is number one tool for hiding your IP (14762 users, 37 reviews) | L
+- Native text to speech ( tts ) | 2015-2016 | Website and PDF text to speech reader. Uses installed voices on (1477 users, 37 reviews) | A
+- HighlightAll | 2007-2016 | Automatically highlight and count all occurrences of the selected text with (2871 users, 36 reviews) | L
+- Paste Email Plus | 2008-2016 | Paste email addresses, signatures and more into any textbox. (1588 users, 36 reviews) | L
+- PlasmaNotify | 2009-2011 | Show Firefox notifications as KDE4 Plasma notifications. (560 users, 36 reviews) | L
+- Xsticky-Addon (Sticky-Notes) | 2010-2010 | You can easily create simple sticky-notes on every webpage. => Please (21 users, 36 reviews) | T
+- Simplify Awesome Bar | 2011-2017 | Type anywhere and use the awesome bar straight away! (~ Simplify (435 users, 36 reviews) | L
+- Preferences Monitor | 2011-2014 | Track your Firefox's (about:config) preferences for unwanted changes. (635 users, 36 reviews) | T
+- Screenshoter (Fixed) | 2013-2016 | Pretty simple and sexy screen capturing tool (Fixed version of original (12691 users, 36 reviews) | L
+- Drag-Select Link Text | 2014-2017 | Select link text with easy mouse gestures. (1418 users, 36 reviews) | L
+- Pinger | 2009-2011 | Link Checker. Looks for broken links on page, links that are (1903 users, 35 reviews) | L
+- PlacesCleaner | 2009-2013 | Extension to clean and vacuum your firefox places database. (5715 users, 35 reviews) | B
+- about:addons-memory 2016 | 2016-2016 | Adds a new page that shows add-on memory usage (10258 users, 35 reviews) | B
+- AVIM | 2006-2017 | Vietnamese-language input method editor (IME). Type diacritics directly into any Web (2002 users, 34 reviews) | N
+- Tomfox | 2008-2009 | Create Tomboy notes from Firefox. (1 users, 34 reviews) | T
+- Mozilla Labs: Prospector - AwesomeBar HD | 2011-2011 | Find pages from your history, on the web, for a particular (36 users, 34 reviews) | L
+- KillSpinners | 2011-2017 | Stops pages from loading indefinitely. (1080 users, 34 reviews) | L
+- Закладки Top Page | 2012-2014 | Синхронизация закладок со всеми устройствами и браузерами. (9116 users, 34 reviews) | L
+- Transparent standalone images | 2012-2014 | This add-on renders standalone images on a transparent background, so you (837 users, 34 reviews) | L
+- Disable Hello, Pocket & Reader+ | 2015-2016 | Turn off Pocket, Reader, Hello and WebRTC bloatware - keep browser (7362 users, 34 reviews) | L
+- VK New Design Modifier | 2016-2016 | Модифицирует новый дизайн Вконтакте в более привычный и удобный вид. (1036 users, 34 reviews) | P
+- Browse Images | 2005-2011 | Browses all linked images of a page one after another or (2136 users, 33 reviews) | L
+- Padma | 2005-2011 | Padma is a technology for transforming Indic text between public and (383 users, 33 reviews) | N
+- IE8 Activities (Accelerators) for Firefox | 2008-2010 | An implementation of IE8 Activities (now called Accelerators) for Firefox (106 users, 33 reviews) | L
+- CacheToggle | 2009-2011 | Disable (and optionally clear) the browser cache with the flick of (882 users, 33 reviews) | L
+- No Tooltip Timeout | 2009-2009 | "title" tooltips won't disappear anymore (28 users, 33 reviews) | L
+- Linkificator | 2012-2017 | Converts text links into clickable links... (2447 users, 33 reviews) | L
+- Kuai-Translator | 2015-2016 | "Kuai-Translator"-instant translation extended (A simple translator add-on), is a convenient extended (2061 users, 33 reviews) | A
+- DisableBackspaceNavigation | 2005-2011 | DisableBackspaceNavigation is a small extension for the Firefox web browser which (1070 users, 32 reviews) | L
+- Show Me More | 2009-2012 | Show previous, next or all images with a simple click. (1893 users, 32 reviews) | L
+- Decreased Productivity | 2009-2010 | Decreased Productivity provides tools for you to discretely and efficiently navigate (50 users, 32 reviews) | L
+- Malware Search | 2008-2011 | Mainly for use with HijackThis logs, this plugin will search various (2555 users, 32 reviews) | L
+- Dynamite Deals | 2009-2011 | When you visit a single product page at an online merchant, (72 users, 32 reviews) | B
+- Yamli Smart Arabic Keyboard | 2010-2015 | Write Arabic anywhere on the web using Yamli's Smart Arabic Keyboard. (3653 users, 32 reviews) | N
+- Toggle Find Bar | 2010-2013 | You can toggle the find bar only with ctrl + F (1650 users, 32 reviews) | L
+- Shoptimate : compare prices automatically | 2011-2014 | Shoptimate compares prices automatically for you. We also provide coupons and (6823 users, 32 reviews) | L
+- Element Inspector | 2011-2017 | In the DOM Inspector,quickly navigate to the any elements (2870 users, 32 reviews) | B
+- Wisedock Europe | 2012-2013 | Discover great sites and earn money: This Add-on simply sets Wisedock (88 users, 32 reviews) | P
+- Bid-Ninja for QuiBids, MadBid, DealDash - Win More | 2013-2015 | Bid-Ninja is a browser plugin that allows it's users to slice (147 users, 32 reviews) | L
+- Textmarker | 2013-2017 | Highlighter with different colors, saving options, customizable highlight styles and undo/redo (3996 users, 32 reviews) | L
+- NeverBlock | 2014-2015 | NeverBlock – выполняет автоматический поиск действующего зеркала заблокированного интернет-ресурса, и пользователь (1627 users, 32 reviews) | L
+- Video Assistant | 2015-2016 | Play embedded videos in external player (5098 users, 32 reviews) | L
+- Clean Uninstall | 2016-2017 | Uninstall an extension and clean its fingerprints (such as stored preferences) (6819 users, 32 reviews) | L
+- STOP! Hammertime! | 2006-2008 | Stop pages loading with the vocal contributions of MC Hammer. (8 users, 31 reviews) | U
+- AutoFormer+ | 2006-2014 | AutoFormer is a simple form filler. (1447 users, 31 reviews) | L
+- IMDb Preview | 2006-2010 | Preview movie & actor posters when hovering over their IMDb links. (506 users, 31 reviews) | L
+- Rotate Image | 2008-2009 | Rotate images on webpages (4579 users, 31 reviews) | L
+- lolifox - Fierr MOD | 2009-2015 | Replaces the error page with a lolifox appearance with additional features. (2354 users, 31 reviews) | U
+- Searchbastard | 2010-2011 | A swiss knife of search tools, to make you find the (49 users, 31 reviews) | L
+- StretchClock Break Reminder - Desk Yoga | 2010-2015 | A break reminder for computer users. Do you ever feel sore (853 users, 31 reviews) | T
+- Preloader (for Firefox) | 2011-2011 | Adds a commandline argument to load Firefox faster at Windows startup (1483 users, 31 reviews) | L
+- Google Privacy | 2011-2014 | Make some popular websites respect your privacy settings. Please see the (16517 users, 31 reviews) | L
+- Price Rocket | 2015-2015 | Your intuitive Shopping Assistant and effective Price Comparison, directly in your (12171 users, 31 reviews) | L
+- Simple Night Mode | 2016-2016 | An addon to invert the color of any webpage/website, making contents (5837 users, 31 reviews) | L
+- Map This | 2006-2009 | This extension will let you get a Google map for any (1756 users, 30 reviews) | L
+- Lipikaar - Easy typing for all Indian languages and Arabic | 2008-2009 | Fast, Simple and Easy typing in Sanskrit, Hindi, Arabic, Marathi, Konkani, (519 users, 30 reviews) | N
+- EmotiConverter | 2009-2011 | Post your best emoticons of the easiest and fastest way. (153 users, 30 reviews) | G
+- Link Pad | 2009-2009 | An add-on made by Netscape for Firefox 2. Now Netscape is (24 users, 30 reviews) | L
+- Clear Cache | 2011-2014 | Clear browser cache with a single click or via the F9 (15847 users, 30 reviews) | L
+- Integrated Authentication for Firefox | 2010-2014 | An extension that helps with enabling and managing NTLM (Windows pass-through) (14762 users, 30 reviews) | L
+- Backward Forward History Dropdown | 2011-2014 | Dropdown indicator to access backward/forward history (1129 users, 30 reviews) | N
+- Perfect Redirector | 2014-2014 | Automatically prevents Malware from known malicious websites. Prevents loading of known (529 users, 30 reviews) | L
+- Bing-Google | 2015-2015 | Redirects any searches on Bing to Google, making Cortana on Windows (5455 users, 30 reviews) | L
+- Long Titles | 2005-2007 | Due to Mozilla bug 45375 and Firefox bug 218223, long tooltips (49 users, 29 reviews) | L
+- Search Marker | 2006-2010 | Search Marker enhances the "Highlight all" function of the Firefox findbar. (15 users, 29 reviews) | L
+- Chrome List | 2007-2016 | Lets you take a peek at the files under the hood (532 users, 29 reviews) | L
+- LightSMS | 2007-2016 | Send Free SMS in Firefox (for Korean) (47 users, 29 reviews) | L
+- WebShots | 2007-2007 | Takes Screen Shots of web sites. (28 users, 29 reviews) | L
+- LibertyGuard | 2009-2011 | This add-on is for members of LibertyReserve.com only!! Liberty Guard add-on (141 users, 29 reviews) | L
+- MailCatch: Temporary Emails | 2009-2010 | Generate random email addresses and checks them out quickly. This extension (54 users, 29 reviews) | L
+- Throbber Restored | 2014-2014 | Restores the activity indicator, also known as throbber, to Australis. Can (977 users, 29 reviews) | U
+- Drumpfinator | 2016-2016 | Make Donald Drumpf Again! Replaces all instances of "Trump" with "Drumpf". (1377 users, 29 reviews) | L
+- Plugin Safety | 2017-2017 | Plugin Safety as a Shield Study (545 users, 29 reviews) | L
+- Autocomplete Manager | 2006-2008 | Autocomplete Manager provides advanced features for the address Autocomplete component in (29 users, 28 reviews) | L
+- SlimSearch | 2006-2009 | Everything is hypertext and clickable... (24 users, 28 reviews) | L
+- Typograf | 2008-2011 | An extension for typographic text processing. Replaces inch signs with quotes, (168 users, 28 reviews) | G
+- RSFind! | 2007-2008 | A management tool for links to files on hosting services (e.g. (16 users, 28 reviews) | N
+- X-Forwarded-For Spoofer | 2008-2008 | Spoofs the X-Forwarded-For header. (48 users, 28 reviews) | L
+- Private Browsing | 2009-2009 | Hide surfing trails that the browser leaves behind (0 users, 28 reviews) | L
+- TYC + PR indicator | 2010-2012 | This simple indicator shows Google Page Rank and Yandex TYC for (1713 users, 28 reviews) | B
+- Google Image Search | 2011-2012 | Right click an image and google for similar images - easy! (17001 users, 28 reviews) | L
+- Stock Market Quotes | 2013-2015 | Live stock market quotes ticker and monitor. (764 users, 28 reviews) | G
+- Octotree | 2014-2017 | Add-on to display GitHub code in tree format (3212 users, 28 reviews) | B
+- Norwell History Tools | 2014-2015 | Norwell reveals the history that is otherwise hidden from you in (2432 users, 28 reviews) | L
+- Fit Text To Width | 2016-2016 | Fits text on most web pages to the width of your (1196 users, 28 reviews) | L
+- Drag de Go | 2006-2006 | This extension allows you to execute several commands (lik open link,save (20 users, 27 reviews) | L
+- Dog Ears | 2007-2009 | Mark important parts of a webpage to easily relocate them. (32 users, 27 reviews) | L
+- tweez | 2011-2011 | Simple keyboard-oriented tagging for Firefox 3 (10 users, 27 reviews) | L
+- ExExceptions | 2011-2016 | "permissions.sqlite" editor. (1466 users, 27 reviews) | B
+- Charset Switcher | 2009-2016 | Supports to customize the Default Character Encoding for each sites. (2947 users, 27 reviews) | L
+- Mozilla Labs - Jetpack Prototype | 2009-2010 | Jetpack Prototype is an experiment in making it easy to build (38 users, 27 reviews) | L
+- HostAdmin | 2010-2013 | Switch domain-ip mapping by a SIMPLE CLICK. In addition, DNS would (9674 users, 27 reviews) | L
+- IpProtocols | 2010-2017 | Converts IP addresses into clickable links for use with VNC, SSH, (3032 users, 27 reviews) | B
+- PictuTools | 2012-2015 | Quick and easy access to online image manipulation tools. (2076 users, 27 reviews) | L
+- GKeep Panel | 2013-2017 | Integrate your Google Keep with Firefox in a simple way. No (3569 users, 27 reviews) | L
+- Easy DragToGo++ | 2016-2016 | Drag the TEXT. It will open in Google. (2781 users, 27 reviews) | L
+- Russ Key | 2005-2009 | Allows typing in phonetic Russian and transforming Russian translit into Cyrillic... (545 users, 26 reviews) | L
+- Hit-a-Hint | 2005-2006 | Click links by hitting hints! A keyboard friendly navigation... (12 users, 26 reviews) | L
+- Regular Expressions Tester | 2006-2016 | Testing tool for regular expressions with color highlighting (including submatches) and (2977 users, 26 reviews) | B
+- Addictive Typing Lessons | 2006-2016 | Learn touch typing, or improve your typing. (3360 users, 26 reviews) | L
+- FFXI Helper | 2006-2012 | The only FFXI extension you'll ever need! (82 users, 26 reviews) | L
+- Consciousness Bell | 2010-2011 | Plays a Tibetan bowl chime at random intervals to evoke mindfulness. (229 users, 26 reviews) | L
+- Fireinput | 2007-2011 | Fireinput is Chinese IME that supports Chinese pinyin, shuangping input methods (434 users, 26 reviews) | N
+- Blackout | 2011-2013 | If you are browsing in a dark environment, then it is (106 users, 26 reviews) | L
+- Always Ask | 2009-2017 | Adds an additional quit dialog that will appear when Firefox would (808 users, 26 reviews) | A
+- Browser Turns Editor | 2010-2010 | Edit web pages directly in Firefox! (38 users, 26 reviews) | L
+- Stylish Sync | 2012-2014 | Sync engine for Stylish with backup / restore facility. (3356 users, 26 reviews) | L
+- IP Address and Domain Information | 2012-2016 | The Ultimate online investigation tool! See detailed information about every IP (18139 users, 26 reviews) | B
+- Marktplaats Anti-Spam | 2013-2016 | Verberg advertenties van gebruikers en Marktplaats naar keuze. (969 users, 26 reviews) | L
+- Panel View for Google™ Keep | 2014-2016 | A handy and reliable extension designed to store your notes, lists (9440 users, 26 reviews) | T
+- RESTer | 2015-2017 | A REST client for almost any web service. (2080 users, 26 reviews) | B
+- O'Notes | 2015-2016 | Notes like in Opera 12 (632 users, 26 reviews) | T
+- Better Reader | 2015-2016 | Better Reader improves Firefox's Reader View by giving you more control (2152 users, 26 reviews) | L
+- TamilVisai (TamilKey) | 2006-2011 | A utility for typing in Tamil language. It will be ideal (489 users, 25 reviews) | N
+- Fotofox | 2006-2011 | Drag, drop and arrange pictures adding photo titles, and create albums (465 users, 25 reviews) | L
+- Open Addons | 2008-2009 | Open Add-ons window with one click. (31 users, 25 reviews) | L
+- BetterGaia | 2009-2015 | Change the way you view and experience Gaia. (348 users, 25 reviews) | L
+- Vivaty Scenes | 2009-2009 | Vivaty Scenes is a fun way to meet up and share (0 users, 25 reviews) | P
+- Youdao Translation | 2012-2014 | You can select text and right-click or press ALT+Z to translate (2723 users, 25 reviews) | A
+- Go-Mobile [Speed Boost] | 2012-2013 | Tell websites your browser is a phone. Very handy for dial-up (3086 users, 25 reviews) | L
+- Twitch Now | 2015-2016 | Twitch Now keeps users updated and connected to the Twitch experience (6761 users, 25 reviews) | T
+- Fox Web Security | 2015-2017 | Protection from adult content (parental control) and from dangerous sites. Entrust (11570 users, 25 reviews) | L
+- Automatic Coupons by Piggy! | 2016-2016 | Adds Coupon Codes Automatically during Checkout! Piggy finds you coupons, and (4674 users, 25 reviews) | L
+- Load from Cache | 2016-2016 | Force Load Ressources from Cache -> less bandwidth usage, slight speed (1759 users, 25 reviews) | L
+- Location Navigator | 2004-2006 | Location Navigator is an extension that lets you grab a location, (24 users, 24 reviews) | L
+- ColorBlindExt | 2007-2007 | This extension helps color-blinds while browsing the web, by processing images (2 users, 24 reviews) | N
+- Listen to the Holy Quran | 2009-2010 | Listen To The Holy Quran From tvQuran.com (2 users, 24 reviews) | G
+- Live Gold (Deprecated) | 2009-2011 | Live spot Metals price. Now is mainly using kitco website for (10 users, 24 reviews) | A
+- Google Scholar Citations for Zotero | 2010-2015 | Zotero plugin for auto-fetching the number of citations from Google Scholar (7935 users, 24 reviews) | N
+- keySharky | 2010-2015 | Add missing keyboard functionality to Grooveshark! (61 users, 24 reviews) | L
+- My Keyboard Navigator | 2010-2017 | Go mouseless today! Use Firefox with the keyboard! (193 users, 24 reviews) | L
+- MyKey Interface | 2015-2015 | Interface between Firefox and MyKey. (1285 users, 24 reviews) | L
+- Netflix Super Browse | 2016-2016 | CURRENTLY IN BETA This extension adds a "Super Browse" hover link (5788 users, 24 reviews) | L
+- Sci Hub it! | 2016-2017 | Simple add-on to make it easier to use Sci-Hub. (2121 users, 24 reviews) | L
+- ViewInFirefox (formerly FirefoxView) | 2004-2011 | Open Firefox with the current page or a selected link displayed (674 users, 23 reviews) | L
+- EasyAccent | 2009-2010 | Allows entry of accented characters using natural shortcuts. (1252 users, 23 reviews) | L
+- translator (fixed) | 2009-2009 | The Development of this add-on is abandoned. (120 users, 23 reviews) | A
+- Hadopi-Explorer | 2009-2009 | La censure va commencer, peu à peu, à faire son apparition (5 users, 23 reviews) | L
+- Tweetbeat Firsthand | 2010-2010 | See what the people you’re reading about have to say for (27 users, 23 reviews) | P
+- Mar Mod | 2011-2014 | Adds multiple characteristics and enhancements to Firefox for browsing, extension update, (263 users, 23 reviews) | A
+- Clear Search 2 | 2011-2014 | Clears the search bar after you perform a search, getting the (1622 users, 23 reviews) | L
+- GitHub Extension Installer | 2013-2015 | Install Browser Extensions straight from GitHub Repositories (1737 users, 23 reviews) | B
+- Any key | 2007-2009 | Allows typing into phonetic Russian, Ukrainian, Amharic, Arabic, Armenian, Hindi Davangari, (702 users, 22 reviews) | N
+- FoxFilter | 2009-2014 | Recently called "THE Parental Control for Firefox"! FoxFilter is a personal (15452 users, 22 reviews) | L
+- Open In RegEdit | 2007-2009 | opens registry keys directly from the webpage using regedit32! (29 users, 22 reviews) | L
+- Sanitisminau | 2009-2016 | Tired of stupid windows when you only want to clear your (355 users, 22 reviews) | L
+- Bible Refalizer | 2008-2013 | The Bible Refalizer automatically searches for Bible references within web pages (101 users, 22 reviews) | G
+- Socialbrowse | 2008-2009 | Socialbrowse lets you easily share and discuss the web and receive (0 users, 22 reviews) | P
+- Zhong Wen | 2011-2011 | Mouse over a Chinese character to find out it's meaning. A (596 users, 22 reviews) | N
+- Browse By Name | 2010-2010 | Re-enable Browse By Name (444 users, 22 reviews) | L
+- Ziftr Alerts (formerly FreePriceAlerts) | 2011-2013 | You do the shopping. We'll do the searching. It's that simple. (528 users, 22 reviews) | L
+- RT Noticias | 2013-2016 | RT ofrece una alternativa real en el mundo de la información. (5175 users, 22 reviews) | L
+- Screen Dimmer | 2013-2013 | Darken any web page to reduce eye strain and increase comfort (1207 users, 22 reviews) | L
+- Transmission easy client | 2014-2016 | Transmission easy client - это дополнение позволяет легко интегрировать Transmission в (803 users, 22 reviews) | L
+- Enable WhatsApp Web | 2015-2015 | Removes the checks WhatsApp put in place to disable Firefox accessing (3822 users, 22 reviews) | P
+- TimerFox | 2009-2015 | Easily counts down from a predefined number and alarms you when (1263 users, 21 reviews) | L
+- Show Keywords | 2008-2009 | Show smart keyword and searchbar searches in the AwesomeBar (2 users, 21 reviews) | L
+- Shelve | 2008-2016 | Use filename templates to quickly (or automatically) save web pages/images/links/selected text (484 users, 21 reviews) | B
+- Growl/GNTP | 2011-2011 | Sends GNTP (Growl) notifications when events occur (259 users, 21 reviews) | L
+- PriceTrace | 2009-2011 | One-Click comparison shopping! - Do price comparison among well-known online stores (68 users, 21 reviews) | L
+- Change Search Shortcut | 2011-2011 | Allows to change the search shortcut. After the comedy with Panorama (208 users, 21 reviews) | L
+- ZotFile | 2011-2017 | Zotero plugin to manage your attachments: automatically rename, move, and attach (11157 users, 21 reviews) | N
+- Quick Markup | 2011-2013 | Capture webpage freely, mark up with shape, text and mind mapping (764 users, 21 reviews) | L
+- SixOrNot | 2011-2016 | IP address information for Firefox. SixOrNot is an icon-based display of (3323 users, 21 reviews) | B
+- CouponsHelper | 2011-2012 | CouponsHelper automatically finds coupon codes from thousands of retailers while you (12411 users, 21 reviews) | L
+- Similar Sites - Find The Best Related Websites | 2011-2015 | Instant access to the best websites related to the site you (10773 users, 21 reviews) | L
+- Switchy | 2011-2015 | a Firefox Add-On for a better management of profiles (2020 users, 21 reviews) | L
+- TabCinema | 2012-2013 | Expands any video to fit the browser window! (1148 users, 21 reviews) | L
+- GDrive Panel | 2014-2017 | Integrate your Google Drive with Firefox in a simple way. No (7009 users, 21 reviews) | L
+- Tomato Clock | 2015-2015 | Tomato Clock is a simple browser extension for managing your productivity. (3727 users, 21 reviews) | L
+- Forest: stay focused, be present | 2016-2017 | Stay focused in a pleasant way. (3786 users, 21 reviews) | L
+- bioFOX | 2004-2010 | Bioinformatics tools on Mozilla based browsers (196 users, 20 reviews) | B
+- Show Anchors | 2004-2010 | Show and catch quickly anchors in page... (29 users, 20 reviews) | L
+- Full Map | 2006-2010 | See more of the actual map on Google Maps. Rotate through (30 users, 20 reviews) | L
+- Phrase Highlighter | 2013-2014 | Highlight multiple sets of keywords or phrases on the current page (1333 users, 20 reviews) | B
+- High Definition Video | 2013-2014 | Makes HD the default video quality. (3925 users, 20 reviews) | L
+- Local Music Player | 2015-2015 | Browse and listen to your local music (650 users, 20 reviews) | L
+- Desktop Messenger for Telegram™ | 2015-2016 | An easy access to Telegram, and notifies you of incoming posts. (4746 users, 20 reviews) | P
+- Ignore X-Frame-Options | 2015-2016 | Allows all sites to be loaded in iframes, despite X-Frame-Options header (3034 users, 20 reviews) | L
+- RESTED | 2015-2016 | A REST client for the rest of us (12307 users, 20 reviews) | B
+- Free Memory 2.0 | 2015-2015 | An add-on to perform Free memory operations without visiting about:memory. (12093 users, 20 reviews) | L
+- Old Search Fixed2 | 2016-2017 | Restores the old search bar for Firefox. This is a fix (465 users, 20 reviews) | L
+- Mozilla XForms | 2005-2010 | XForms support for Firefox and Mozilla (212 users, 19 reviews) | L
+- Spam Control | 2009-2009 | Control use of email addresses, use temporary email addresses and auto (13 users, 19 reviews) | L
+- Select To Search | 2008-2010 | Easily paste your selected item into the search bar! (554 users, 19 reviews) | L
+- buySAFE Shopping Advisor | 2008-2008 | The buySAFE Shopping Advisor is a free tool that makes online (0 users, 19 reviews) | P
+- lmnpop | 2010-2012 | Pops elements as resizable windows. (352 users, 19 reviews) | L
+- Colorlicious | 2012-2013 | Make your browser unique by adding a splash of color. (517 users, 19 reviews) | L
+- warn-before-quit | 2012-2016 | Tired of accidentally quitting Firefox when pressing Meta-Q? This add-on fixes (1020 users, 19 reviews) | L
+- The Old Reader Notifier | 2013-2015 | Notifies you about unread items in your The Old Reader account. (310 users, 19 reviews) | L
+- Focus Regainer | 2013-2016 | Return focus from embedded object back to browser on browser hotkeys (224 users, 19 reviews) | L
+- Whois & Flags Firefox & Websites Popularity Rating | 2013-2013 | Display Country Flag indicating Website Physical Location (Country, State, City). Website (1445 users, 19 reviews) | B
+- QRCode Scanner | 2013-2016 | Scan and decode QR Code. Internet is not required. (2014 users, 19 reviews) | L
+- Whimsy | 2014-2016 | Add some Whimsy to your Firefox! (Pro Version, unregistered) (83 users, 19 reviews) | L
+- A Certain Manga Reader | 2015-2016 | Read and receive notifications for your mangas with ease. (463 users, 19 reviews) | N
+- Reduza - Aqui é Black Friday Todo Dia | 2015-2016 | Instale o Reduza em seu Firefox e reduza preços na Black (610 users, 19 reviews) | T
+- Slogger | 2004-2006 | Slogger creates a complete log of your browsing history. It can (12 users, 18 reviews) | K?
+- Quitomzilla | 2005-2011 | Quitomzilla helps you quit smoking while you surf the web or (212 users, 18 reviews) | N
+- Check All | 2006-2006 | Makes it possible to check/uncheck several checkboxes at the same time. (16 users, 18 reviews) | L
+- RSE Tools | 2008-2013 | Tools for working with rapidshare and links from other popular file (132 users, 18 reviews) | N
+- retitler | 2010-2010 | Change the title of a page using regular expressions (4 users, 18 reviews) | B
+- SporeScope | 2008-2009 | Improves the Sporepedia website (www.spore.com/sporepedia). (0 users, 18 reviews) | L
+- IMDB Ripper | 2009-2011 | Rip a movie's tags, thumbnails and posters from IMDB. (133 users, 18 reviews) | L
+- Ookong - Amazon price history & more | 2009-2011 | Search Amazon with 1-Click, check price history of millions of products, (350 users, 18 reviews) | L
+- Quick Color Switcher | 2010-2010 | You can switch color settings between custom and default by one (5 users, 18 reviews) | L
+- Rain Alarm Extension | 2011-2014 | This weather app warns you when rain is currently nearing. Instead (5844 users, 18 reviews) | A
+- IPvFox | 2011-2015 | List the hosts, and corresponding network addresses, from which a page (3240 users, 18 reviews) | L
+- 简单鼠标手势 | 2012-2012 | 简单鼠标手势提供一些简单的鼠标手势 (462 users, 18 reviews) | L
+- Time Restart | 2012-2017 | Allows you to specify the time to restart browser. (6662 users, 18 reviews) | L
+- Myanmar fonts package | 2013-2013 | Myanmar fallback font for Firefox for Android (163 users, 18 reviews) | N
+- History in Threads | 2014-2017 | Show browsing history in threads. Search keywords the same way as (741 users, 18 reviews) | L
+- Aliexpress Seller Check | 2015-2016 | Allows to check the seller in Aliexpress, view detailed rating of (2180 users, 18 reviews) | L
+- Reverse Image Search | 2015-2016 | Capture, Reverse Image Search is a powerful capturing reverse image search (9601 users, 18 reviews) | L
+- DarkenBackground | 2015-2015 | replace white or very bright background on webpages with slightly darker (494 users, 18 reviews) | L
+- Redirect Control | 2015-2016 | This add-on enables the user to allow or deny redirects from (1967 users, 18 reviews) | L
+- Search Keys | 2004-2010 | Lets you go to search results by pressing the number of (118 users, 17 reviews) | L
+- FormFox | 2005-2011 | Do you know where your form information is going? This extension (516 users, 17 reviews) | L
+- Show the Image | 2005-2009 | Shows the largest image in the page... (1167 users, 17 reviews) | L
+- Full Screen Homestar Runner | 2005-2009 | Like homestarrunner.com? Notice how small the cartoon is? Fix it with (388 users, 17 reviews) | U
+- X-Ray | 2006-2009 | See the tags on a page without viewing the sourcecode. ... (581 users, 17 reviews) | B
+- ResetSearchbar | 2007-2009 | Some useful reset functionalities to searchbar. (247 users, 17 reviews) | L
+- TYPO3 Workbench | 2007-2017 | Usefull tools around your work with TYPO3. Presented by VisionConnect. (214 users, 17 reviews) | B
+- Edit Middle | 2008-2008 | Show AwesomeBar results when editing in the middle (not just at (6 users, 17 reviews) | L
+- Google Results Walker | 2008-2008 | Faster google results navigation (7 users, 17 reviews) | L
+- ConvertMyCurrency | 2011-2011 | Contextual currency conversions. This is in fact Will Moffat's ViewMyCurrency extension (105 users, 17 reviews) | A
+- Gutscheinaffe | 2009-2016 | JETZT in über 2.300 Onlineshops bares Geld sparen! Dieses Add-on enthält (5219 users, 17 reviews) | L
+- SOA Client | 2010-2011 | A portable client to access web services and UDDI registries. (8032 users, 17 reviews) | B
+- Kinopoisk | 2010-2011 | Расширение позволяет в один клик получить рейтинг фильма на КиноПоиске и (1018 users, 17 reviews) | L
+- Link Toggler | 2010-2011 | Want to copy a part of text but this text is (322 users, 17 reviews) | L
+- Session History Tree | 2011-2013 | Turns session history into a browsable tree. (1111 users, 17 reviews) | L
+- Classicish Add-on Manager | 2011-2015 | A restyling of the Add-on Manager to a more native appearance. (359 users, 17 reviews) | L
+- GTasks Panel | 2013-2017 | Integrate your Google Tasks with Firefox in a simple way. No (1240 users, 17 reviews) | L
+- Ahoy! | 2016-2017 | Acede a todos os sites bloqueados em Portugal. Uma experiência de (4325 users, 17 reviews) | L
+- Print Hint | 2005-2012 | This extension helps you to quickly find printer-friendly versions of webpages. (330 users, 16 reviews) | L
+- MR Tech Disable XPI Install Delay | 2005-2009 | Disables default delay when installing... (44 users, 16 reviews) | L
+- StyleSheet Chooser Plus | 2006-2010 | StyleSheet Chooser Plus (aka SSCP) persists choice of website stylesheets. (28 users, 16 reviews) | L
+- My Image Here | 2006-2010 | Replace images on websites with images you select from your local (32 users, 16 reviews) | L
+- Web Personal Cleaner | 2007-2010 | Allows to hide parts of website pages (like ads). So, you (9 users, 16 reviews) | L
+- Chainlove Watcher | 2008-2008 | Don't miss another fix. We've got some ways (and more coming) (6 users, 16 reviews) | L
+- FindList | 2010-2012 | FindList turns the find box in a drop down list. It (295 users, 16 reviews) | L
+- Baidu Tieba Harmonizer | 2010-2010 | A simple tool designed to circumvent Baidu Tieba's censorship. (0 users, 16 reviews) | L
+- Dr. Body Narrow | 2010-2011 | Dr.Body Narrow helps you to read text on wide screens. It (212 users, 16 reviews) | L
+- EasyFa | 2011-2011 | تبديل جملات فارسي تايپ شده با صفحه كليد در حالت انگليسي (657 users, 16 reviews) | L
+- Do This Automatically | 2011-2017 | Simulate OK click on popup of "unknown content type dialog" for (822 users, 16 reviews) | L
+- More In Content UI | 2011-2011 | More In Content UI in Firefox 4! (42 users, 16 reviews) | L
+- White on Black | 2011-2012 | Easily switch between white text on black background (causes less eye (166 users, 16 reviews) | L
+- MemChaser | 2012-2015 | Firefox extension to chase the memory usage and garbage collector activity. (796 users, 16 reviews) | B
+- Show Anchors 2 | 2012-2015 | Allows one to view and copy the anchors on a web (621 users, 16 reviews) | L
+- Masking Agent | 2012-2015 | Masking Agent protects you from showing platform information (OS and CPU) (1633 users, 16 reviews) | L
+- Free Visio Viewer (Mac, Windows, Linux) | 2013-2015 | Open your Microsoft Visio files for free (8444 users, 16 reviews) | B
+- Humancharacterguess | 2013-2014 | This addon predicts your character based on date of birth This (36 users, 16 reviews) | L
+- Angry Racoon - уход от бана | 2016-2016 | Злой Енот следит что бы Вы всегда имели доступ к любимым (12647 users, 16 reviews) | L
+- NativeShot | 2016-2016 | Freeze frame screenshot tool to capture and edit anything on any (1377 users, 16 reviews) | L
+- Wikipedia Peek | 2016-2016 | Shows previews of linked articles on Wikipedia pages. (2444 users, 16 reviews) | A
+- Automatic Reader View | 2016-2016 | Automatically load webpages in Firefox's Reader View – as the default (942 users, 16 reviews) | L
+- WeeL Translate | 2016-2016 | Material Design 风格的辅助翻译扩展，可切换 Google 翻译、有道、百度三种翻译来源，支持 Windows、Linux、MacOS。 (819 users, 16 reviews) | A
+- Dict | 2004-2016 | Looks up the definition of words on a Web page. (764 users, 15 reviews) | A
+- SafeCache | 2005-2006 | Segments the cache on the basis of the originating document, defending (25 users, 15 reviews) | L
+- Chinup - Chinese Popup Translator | 2006-2006 | Chinese Pop Up Extension... (2 users, 15 reviews) | A
+- XE.com Universal Currency Converter � | 2007-2007 | Lets you perform conversions from your Firefox browser with a large (28 users, 15 reviews) | A
+- Urimal Doumi (Korean Advisor) | 2008-2014 | This extension allows users to make a Korean spell and grammar (38 users, 15 reviews) | A
+- Hikkup | 2007-2007 | Compose and send anonymous messages to your friends directly in Firefox. (0 users, 15 reviews) | L
+- right_click_close | 2010-2011 | タブを右クリックで閉じられるようにします。 (1160 users, 15 reviews) | L
+- Domain Lookup | 2008-2010 | Ever read a phrase online and think: "that would make a (57 users, 15 reviews) | B
+- Histogram Viewer | 2010-2011 | Generates the histogram of a selected image. (903 users, 15 reviews) | L
+- PayPal Instant Transfer Zapper | 2011-2011 | Disable PayPal from using Instant Transfer to fund payments without your (32 users, 15 reviews) | L
+- TerminalRun | 2009-2010 | This addon allows you to run in a terminal a command (2 users, 15 reviews) | L
+- Take A Break | 2009-2013 | Remind you to take a break when surfing the web. Keep (537 users, 15 reviews) | T
+- GreyBackgrounds | 2010-2011 | Makes the whole internets grey with plain fonts. (135 users, 15 reviews) | L
+- clear the search bar | 2011-2013 | Clears the search bar after submitting a search term. (530 users, 15 reviews) | L
+- UI Eraser | 2011-2017 | Hide Firefox User Interface. (4041 users, 15 reviews) | L
+- 简单鼠标拖拽 | 2012-2012 | 提供一些简单的鼠标拖拽功能，支持谷歌搜图 (396 users, 15 reviews) | L
+- TagSpaces Web Clipper | 2012-2016 | This addon will help you to save whole web pages or (620 users, 15 reviews) | L
+- Link Properties Plus | 2013-2017 | Provides extended link properties: size of linked file, last modified time, (1298 users, 15 reviews) | L
+- Dolus | 2013-2013 | Hide your IP from websites with spoofed X-Forwarded-For headers. (1283 users, 15 reviews) | B
+- Disable F12 Shortcut | 2013-2013 | Disable F12 Shortcut in Firefox 25 and above. (7231 users, 15 reviews) | L
+- Office-Online | 2014-2016 | A basic office online addon (2462 users, 15 reviews) | L
+- Speedy Readie | 2014-2014 | Easy to use Spritz-type speed reader. Just select text and double (465 users, 15 reviews) | L
+- MailtoWebmails | 2015-2016 | Tool for managing the default action when you click a "mailto:" (3173 users, 15 reviews) | L
+- Krayon | 2015-2016 | Allow to overwrite/draw on a webpage, and to take a screenshot (2992 users, 15 reviews) | L
+- Aypierre en stream ? | 2015-2015 | Marre de rater le début des lives d'Aypierre ? C'est terminé, (405 users, 15 reviews) | L
+- yeekit网页翻译 | 2015-2015 | 译库网页翻译是一款由中译语通科技（北京）有限公司开发的针对网页进行翻译的浏览器工具。 一键秒翻，轻松浏览外文网站。 (3398 users, 15 reviews) | L
+- FoxyMeter | 2006-2008 | How far have you surfed...? (19 users, 14 reviews) | L
+- Define | 2006-2010 | Search the definition of the highlighted text at Google... (402 users, 14 reviews) | A
+- Hilarious Webcomic Manager | 2009-2013 | Hilarious Webcomic Manager provides a simple and efficient means of keeping (69 users, 14 reviews) | T
+- Freeconet Manager | 2009-2009 | Zarządzanie kontami FreecoNet z możliwością szybkiego logowania do panelu. Umożliwia zestawianie (187 users, 14 reviews) | P
+- ZhyperMU GrudgeMU FortressMU | 2010-2010 | ZhyperMu, GrudgeMU, & FortressMU Add-on (0 users, 14 reviews) | L
+- RSFind! Mod | 2009-2012 | A management tool for links to files on 56 & counting (176 users, 14 reviews) | L
+- Virtual Keyboard | 2014-2014 | The Virtual Keyboard is a keyboard for the kiosk browser. Support (88 users, 14 reviews) | B
+- Memonic Web Clipper | 2010-2011 | Allows you to save relevant parts out of any website and (762 users, 14 reviews) | L
+- About Startup | 2011-2013 | Displays startup timings (296 users, 14 reviews) | L
+- Show Profile | 2011-2014 | Display profile hint on window title or customized locations (with or (7288 users, 14 reviews) | L
+- MAFIAAFIRE: Gee! No evil! | 2011-2011 | Reminding the big G that:Censoring is evil, don't be evil... and (364 users, 14 reviews) | L
+- FireCaptor | 2011-2016 | Simple screenshot extension (2057 users, 14 reviews) | L
+- GoogAlexa | 2012-2016 | Minimalistic Google and Alexa site statistics. (2757 users, 14 reviews) | B
+- Column Reader | 2012-2017 | Web reader for wide screens and long documents. Read with pleasure (452 users, 14 reviews) | L
+- app.telemetry Page Speed Monitor | 2012-2016 | Get the page load times of any web page! app.telemetry Page (6480 users, 14 reviews) | L
+- Remove Google Tracking | 2012-2014 | Remove Google Tracking(redirect) at Click link in Google Search (6740 users, 14 reviews) | L
+- BarTab Lite X | 2012-2016 | This is an alcohol free fork of philikon's BarTab Lite. It (6893 users, 14 reviews) | L
+- Click-to-Play Manager | 2013-2016 | Manages the Click-to-Play domain whitelist. (1752 users, 14 reviews) | L
+- JewelryRoom | 2013-2013 | This is the official Jewelryroom extension for Firefox to search for (0 users, 14 reviews) | L
+- Private Browsing Personas | 2013-2013 | Allows Personas to work in private browsing windows (755 users, 14 reviews) | L
+- Toggle Mixed Active Content | 2013-2015 | An icon that toggles the preference of blocking mixed active content. (3561 users, 14 reviews) | L
+- Yet Another RSVP Reader | 2013-2013 | Read selected text using RSVP (Rapid Serial Visual Presentation). (494 users, 14 reviews) | L
+- Gutscheine / Gutschein | 2013-2014 | Gutscheine und Rabattaktionen nie wieder verpassen. Dieses Add-on zeigt dir immer (255 users, 14 reviews) | L
+- Clear Site Cache | 2015-2016 | Quick one click solution to clear the cached contents of the (5102 users, 14 reviews) | L
+- RequestPolicy Continued | 2016-2017 | Be in control of which cross-site requests are allowed. Improve the (7231 users, 14 reviews) | L
+
+## Part 3. Tucows, Windows programs in the everyday categories (854 rows)
+
+- Total Recorder Standard Editio | 2003 | This records streaming audio from RealPlayer, Windows Media Player and sound | L
+- Audio Notes Recorder | 2004 | records from all available sound sources. It offers three microphone modes: | T
+- n-Track Studio | 2004 | supports multiple WAV formats, and it allows both mono and stereo | L
+- MEDIA JUKEBOX | 2003 | This all-in-one jukebox software is for playing MP3s, and ripping, burning | L
+- vanBasco's Karaoke Player | 2001 | vanBasco's Karaoke Player is a midi and karaoke player that packs | G
+- Quartz AudioMaster Freeware | 2001 | Quartz AudioMaster Freeware gives you access to a fully functional MIDI | N
+- Cybercorder 2000 | 2003 | Cybercorder provides the user with a great way to record from | G
+- MP3Test | 2003 | This checks any number of MP3 files for frame or CRC | L
+- Loop Recorder | 2003 | designed for capturing songs from the radio. The loop mode infinitely | N
+- AudioSphere | 2001 | AudioSphere allows you to control volume, balance, treble and base on | L
+- AIPL Singulator | 2001 | This records albums, tapes and DATs into separate wave files on | L
+- ZVolume Pro | 2001 | ZVolume Pro is a replacement for the standard volume control. You | L
+- Audiograbber | 2004 | This copies music from CDs and external sources like radios, cassettes | L
+- AV Voice Changer Software | 2004 | a voice-changing program for Internet and PC-to-telephone connections. It can ad | L
+- Sonique | 2002 | Sonique provides a wonderful, eye-catching control panel while offering numerous | L
+- Winamp | 2004 | Winamp5 -- the next generation of audio? Welcome to paradise; it's | L
+- DRS 2006 | 2004 | a multi-module radio automation system with support for mp3PRO streaming. | G
+- CCMPlayer | 2000 | CCMPlayer is an efficient MP3 player for Windows. | L
+- CoolPlayer | 2004 | CoolPlayer has been enhanced for size and speed, and the download | L
+- eXtremeMP3 Player | 2000 | eXtremeMP3 Player is a full-featured MP3 player that includes support for | L
+- Blaze Tray Audio | 2002 | Blaze Tray Audio is as easy as it sounds. It is | L
+- Galaxy Worlds Universe Virtual | 2001 | provides a way to promote products and services in a virtual | L
+- Internet Explorer Security Pro | 2004 | customizes aspects of Internet Explorer so you can manage your Web | L
+- Surf Pilot | 2001 | a program that performs Internet searches utilizing a hundred search engines. | L
+- 007 GoldenEye | 2001 | searches multiple engines and returns relevant results, with duplicate results f | L
+- Copernic Agent Basic | 2003 | This searchbot has several document handling filters, indexing and history funct | L
+- JOC Web Finder | 2002 | a tool for searching for information on the Web. Enter any | L
+- Web Dictionaries Search | 2001 | searches Dictionary.com, Thesaurus.com, Wordnet, Britanica and the Academic Pres | A
+- Website Extractor | 2004 | download entire Web sites and save them on your hard drive | L
+- BlackWidow | 2004 | a multi-function Internet tool. It is an offline browser, Web site | L
+- HTTrack Website Copier | 2003 | This offline browser allows you to download a Web site to | L
+- JOC Web Spider | 2003 | This offline browser can copy an entire site so that you | L
+- Offline Explorer Pro | 2004 | download Web, FTP, HTTPS, MMS and RTSP sites for offline viewing, | B
+- WebCopier | 2004 | This offline browser downloads Web sites and stores them locally. It | L
+- WebStripper Free | 2001 | This offline browser will fetch new or updated pages from Web | L
+- WebWhacker | 2002 | download Web sites and store them locally for viewing offline. It | L
+- Leech | 2004 | an offline browser for ripping Web sites. It displays a log | T
+- ICQ Plus | 2002 | With this add-on users can create their own skins and sound | P
+- Messenger Backup | 2002 | backs up and restore your favorite messenger conversations, buddy list, received | P
+- CallerID | 2000 | registers incoming calls and identifies a phone number over an ISDN | L
+- A K Mouse Off-road | 2003 | measures the speed and mileage of a mouse. It works in | L
+- CrazyTalk Home Edition | 2003 | a software tool for creating animated talking characters from any digital | L
+- E-Icons | 2002 | Customize your desktop, start menu, folder icons and drive icons with | L
+- Tweaki...for Power Users | 2004 | This tool lets you make various changes to your Windows operating | L
+- WinBoost | 2004 | presents a graphical user interface with which you can configure hundreds | L
+- ItweakU | 2002 | Use this tool to customize the Start Menu by choosing to | L
+- Tweaking Toolbox | 2002 | change hundreds of Windows registry settings, improving appearance, performance | L
+- 12Ghosts DeskTOP | 2004 | If you've ever had an active program block the way to | L
+- 12Ghosts SaveLayout | 2004 | This keeps a strong backlog of icon layouts so you can | L
+- 12Ghosts FileDate | 2004 | Set the date and time created, modified, and last accessed to | L
+- 12Ghosts SetColor | 2004 | a tool to set the icon colors suitable to your wallpaper | G
+- Key2Speak | 2001 | Being able to hear what you are typing makes it extremely | L
+- Arles Image Web Page Creator | 2003 | You can use this tool to create online image galleries. It | L
+- FileStream Web Boomerang | 2004 | This Web site copier captures and automatically catalogs sites, specific file | T
+- PolderbitS Sound Recorder and  | 2004 | This audio recorder saves your tapes and LPs to CD or | L
+- Internet Answering Machine | 2003 | works with the busy call forwarding feature of the user's phone | L
+- Babylon-Pro | 2004 | This online dictionary software provides translations, information and conversio | A
+- Xara3D | 2004 | create animated 3D headings, buttons and logos from TrueType fonts or | L
+- Ulead Cool 360 | 2004 | Ulead. COOL 360 is panoramic imaging software that combines ease-of-use, power | L
+- Panoweaver | 2004 | stitch prefect 360*180 spherical and cubic panoramas from fisheye images. It | L
+- FotoAlbum | 2003 | This includes all of the tools you'll need to manage your | T
+- Diji Album Editor | 2004 | create electronic photo albums. Diji Album files resemble real photo albums | L
+- MoviePlay | 2002 | play movies. You can play either a single file or enter | L
+- QuickTime Player | 2004 | QuickTime is an excellent movie viewer application that uses the latest | L
+- Twins Video Player | 2001 | a great alternative to other Video Players. It plays a long | L
+- swen | 2000 | a news ticker that allows you to select from 30 different | G
+- WetSock | 2003 | This tool provides weather forecasting from the aviation reports at local | A
+- SecureUp | 2001 | SecureUp is an enhancement to the security and accessibility already installed | L
+- Mouse Tamer [With Keyboard Con | 2001 | The latest version of this tool provides the ability to automate | L
+- System Scheduler | 2004 | includes program execution scheduling and reminders and the ability to send | T
+- AIM Keys | 2004 | an all-in-one macro recording and playback utility. It also supports task | P
+- AutoMate | 2004 | This allows you to build and deploy system automation projects for | L
+- Macro Express | 2004 | create macros for specific applications and global macros that will work | L
+- Macro Scheduler | 2004 | create macros to control your Windows applications, automate software processes | L
+- WinBatch | 2002 | WinBatch is a scripting language for Windows. Macros can be run | B
+- EZ Macros | 2001 | EZ Macros 5.0A has some exciting new features. The intuitive interface | L
+- Automize | 2002 | a task scheduler and automation software that can automate a variety | L
+- 12Ghosts Timer | 2004 | a scheduler for starting applications, openning documents or Web pages. It | L
+- Merriam-Webster's Medical Desk | 2001 | have access to Merriam-Webster's Medical Desk Dictionary of over 57,000 health | B
+- Merriam-Webster's Collegiate D | 2001 | Merriam-Webster's Collegiate Dictionary allows you to have instant access to Mer | A
+- Merriam-Webster's English-Span | 2001 | have instant access to Merriam-Webster's Spanish-English Dictionary, a bilingual | A
+- nthClock | 2001 | a customizable desktop clock. You can change the look and color | L
+- GigAlarm | 2004 | a multipurpose alarm and reminder program, capable of running files and | T
+- TransMac | 2004 | Use this program to copy files to and from Macintosh disks | L
+- Hover Desk | 2002 | This tool lets you access your programs, files, system commands and | L
+- Deskman | 2003 | a full-featured Desktop security tool with lots of options to secure | L
+- Watcher for webcam surveillanc | 2004 | used for video surveillance with your Web cam. Install the program | G
+- 12Ghosts ProfileCopy | 2004 | This lets you administer Windows user profiles including wallpaper, sound and | G
+- 12Ghosts Notepad | 2004 | an editor for keeping notes or addresses. It provides for unlimited | T
+- 12Ghosts ShowTime | 2004 | This displays the date and time, either in a free movable | L
+- CDH Media Wizard | 2004 | CDH Media Wizard is an application that is kicking butt and | L
+- Talking Caller ID | 2004 | This tool captures incoming caller information for storage and distribution to | L
+- Soft-haus Solutions Caller ID | 2002 | This caller ID program works with MSN, AOL and ICQ messengers, | B
+- Moony ISDN Call Monitor | 2004 | This caller ID program has an answering machine, and built-in send | A
+- Vypress Chat | 2004 | a real-time chat to for home network and small office use. | P
+- TurboNote+ | 2003 | This sticky note software also manages lists, reminders, schedules and instant | T
+- Magic Notes | 2002 | a sticky note utility that lets you create a new notes | T
+- Global Messaging Software | 2002 | an assistant to the Mail2Media service, a resource that assists those | L
+- CallStation | 2004 | This answering machine includes a message indicator so you can play | N
+- IVM Telephone Answering Attend | 2003 | turns any voice modem into a voice-mail or telephone interactive voice | L
+- Advanced Call Center | 2003 | an answering machine tool for your voice modem that supports call | L
+- Call Soft | 2003 | serves as a voice answering machine, caller ID, fax machine and | A
+- Answer_It | 2003 | turns a computer attached to a phone line and a voice | L
+- Call Corder | 2003 | a program for recording telephone calls directly to your hard drive. | L
+- yBook | 2003 | This e-book reading software gives you two pages side-by-side instead of | L
+- WordWeb | 2004 | You can use this English dictionary and thesaurus to look up | A
+- English Spanish Interpreter Pr | 2002 | This tool offers English-to-Spanish translation. Features for text-to-speech, gr | A
+- The Babylon Builder | 2001 | The Babylon Builder lets you create your own glossary of commonly | L
+- Pardon | 2004 | This dictionary utility provides access to extensive dictionaries, with cross-re | A
+- textSOAP for Windows | 2002 | Clean up your Internet text that's littered with extraneous characters and | L
+- MountFocus Keyboard Designer | 2002 | a tool for creating virtual keyboards on the Windows platform. Keyboards | L
+- 1st Clock | 2000 | 1st Clock is a task bar enhancement that displays the time | L
+- TimeLeft | 2002 | a versatile utility which may be used as a clock, reminder, | T
+- ClockWatch Pro | 2003 | will synchronize your system clock with the atomic clock at the | L
+- Windows Security Officer | 2003 | an autonomous provider of log-on and resource restriction security that's integr | T
+- TogglesInTray | 2001 | At one time or another, each of us inadvertently presses the | L
+- Horas | 2003 | a desktop world clock that helps you keep track of time | T
+- Cool Mouse | 2000 | This mouse utility lets you make better use of the third | L
+- Lesson Planner Plus | 2000 | Here is a tool for all those hard-working teachers out there. | B
+- FlipAlbum Standard | 2003 | automatically organizes digital images into 3D page-flipping picture albums. Sim | T
+- Music MasterWorks | 2002 | for composing, editing and sequencing MIDI music. This audio tool features | N
+- EliteTyping 2002 | 2002 | teaches you correct hand positioning and keystrokes for typing. It even | L
+- KP Typing Tutor | 2004 | helps you learn to type. A number of modules let you | L
+- Stamina Typing Tutor | 2003 | a touch-typing tutor to help you enhance your typing skills. In | L
+- Animated Coloring | 2003 | a coloring book program that uses sound and animation. You can | L
+- AceReader Pro | 2002 | Do you want to be able to read faster? This program | L
+- Animated Words | 2000 | How good are your matching skills? Put them to the test | L
+- Animated Beginning Typing | 2000 | Animated Beginning Typing is designed to teach young typists proper techniques. | L
+- Ray's Spelling and Word Games | 2002 | Ray's Spelling is an excellent program for the beginning speller. The | G
+- Animated Beginning Phonics | 2000 | This game allows you to practice vowel and word sounds, and | G
+- DesktopPlant | 2003 | Take care of your desktop plant and watch it grow and | G
+- Paragraph Punch | 2003 | helps students develop their paragraph writing skills. Students learn how to | L
+- Developing Critical Thinking S | 2003 | improves students' reading comprehension while providing teachers and tutors wit | B
+- Accu-Reading | 2000 | Accu-Reading is an easy way for anyone to learn and test | L
+- Diagnostic Prescriptive Gramma | 2000 | Diagnostic Prescriptive Grammar is a program perfect for students of all | A
+- EarMaster Pro | 2004 | This ear training program helps you develop your musical ear. It | L
+- SpaceCAD | 2002 | This will help you design and build model rockets on the | N
+- Music Ease | 2000 | Create, edit, play and print your very own music. The help | L
+- A+ Homework Helper | 2004 | This educational database of Web sites consists of over 10,000 sites | B
+- Academic Flashcards | 2002 | a flashcard program for elementary to college students. You can create | L
+- Gradebook Power | 2000 | an excellent tool for keeping track of students and their grades. | B
+- Class Action Gradebook Seconda | 2004 | Class Action is a grade book program that is easy to | B
+- Crossword Power | 2000 | You enter words that are to be put in the puzzle, | G
+- Crossword Compiler | 2003 | Make crossword puzzles using your own words by filling in standard | B
+- Easy Test | 2001 | Easy Test will help you create tests and quizzes easily and | G
+- Quiz | 2003 | Teachers, Quiz helps you easily create quizzes and questionnaires! Create your | B
+- PICgrabber Movie and Picture G | 2003 | You can use this tool to search for images or movies | L
+- PhotoMix | 2003 | a tool for photo enhancement and collage creation. You can use | L
+- File Audio Processor | 2004 | a multimedia editing and management application that includes a file manager, | L
+- CrazyTalk Web Edition | 2003 | a software tool for creating animated talking characters from any digital | L
+- ABC Kid Genius | 2004 | helps you teach children the alphabet, numbers, counting, reading and spelling | A
+- Visual MP3 | 2004 | organize your MP3 files, play them back, and rip CDs to | T
+- LaunchPad Event Scheduler | 2004 | LaunchPad Event Scheduler allows you to automate what programs run and | L
+- iSpellWell | 2001 | iSpellWell is a program that makes learning fun! With a talking | L
+- WebImage miner | 2002 | designed to grab images from a Web site. It can help | L
+- Smart Phone Recorder | 2003 | record phone calls to your hard drive. The program will automatically | L
+- 3DVista Studio Commercial | 2004 | Using any type of camera with any number of lenses including | L
+- Stella 2000 | 2001 | This astronomy suite provides an up-close look at our solar system | N
+- JR Screen Ruler | 2002 | JR Screen Ruler is designed to give you an accurate measurement | L
+- MagicTweak | 2003 | tweaking software to optimize and personalize Windows' look, feel and performanc | L
+- Speaking Clock Deluxe | 2003 | This puts a clock on your desktop that will say the | A
+- Universal Document Converter | 2003 | convert any document into a graphic file in popular format. The | L
+- Great Stella | 2004 | create and view polyhedra, and print their nets so you can | N
+- WinStars | 2002 | a complete planetarium that displays the appearance of the sky as | N
+- Quickie Web Albums | 2003 | organize images and movies, and add a description. You can customize | T
+- Alphabetical Order Exercise TS | 2001 | In Alphabetical Order Exercise TSP8, letters are placed on the screen | L
+- Power MP3 Recorder(MP3 Sound R | 2003 | record directly from any sound source to MP3 format, without consuming | L
+- Express WebPictures | 2004 | Download tons of high quality pictures from the Web. Just drag | L
+- Typing Step by Step | 2002 | Learn how to type or improve your typing with this typing | L
+- TexNotes | 2003 | a text editor and e-book document publisher. TexNotes uses a notebook | L
+- StickyNote | 2004 | post 3D notes on your desktop or send them over the | T
+- Dynamic Biorhythms | 2003 | a multilingual tool for the analysis, forecast and comparison of biorhythms | G
+- Foreign Language Game Collecti | 2001 | Learn Spanish, French, Russian, Greece and other languages while having fun | G
+- MaxLister | 2002 | MaxLister creates lists of any directory you specify and save it | L
+- Practice Tests by Boson | 2001 | Each practice exam contains over 200 multiple choice questions and explanations. | B
+- Mp3 Filter | 2004 | designed to find duplicate MP3s between your drives. You can also | L
+- TabPad | 2003 | This tabbed notepad has quick-key tool buttons for note taking. You | T
+- ResumePipe Pro | 2003 | This tool converts resume e-mails and all associated attachments to numbered | A
+- Xara Webstyle | 2004 | create Web graphics including Web page templates and photo albums, also | B
+- Album Express | 2004 | Use this application to create photo albums for the Web. When | L
+- AIM Translator | 2004 | provides instant translation of messages in AIM. With this, you can | P
+- ICQ Translator | 2002 | ICQ Translator is a tool that provides instant translation of messages | P
+- Xteq X-Setup | 2002 | From simple boot options to server and hardware settings, Internet settings | B
+- Audio Sliders | 2003 | This audio control utility includes a volume control replacement that is | L
+- Xjob | 2001 | retrieves files from FTP servers and e-mail from POP or IMAP | B
+- Express Scribe | 2002 | Express Scribe is an audio playback program designed to assist in | L
+- TextSound | 2001 | TextSound is the text-to-speech file converter that can batch convert your | A
+- Verbix | 2001 | This universal verb conjugation tool shows complete verb inflections of any | L
+- WordFile4ME | 2002 | This word processor suits curricula requirements from the primary to the | L
+- TheDict4ME | 2003 | a comprehensive dictionary and thesaurus with a built-in word processor. Search | A
+- MIDIMaster Karaoke | 2002 | This turns your computer into your very own karaoke recording studio. | G
+- Virtual Fretboard Pro | 2001 | Browse fretboard layouts for many different instruments and tunings. This progra | N
+- WinIVR Interactive Voice Respo | 2002 | an interactive voice response program. It supports a variety of devices | L
+- RadLight | 2004 | This tool provides fast and high quality playback of DivX content | L
+- Photo Organizer Deluxe | 2002 | Organize digital images and multimedia files, and create and manage picture | T
+- L33T/English Translator | 2001 | Have you ever entered a chatroom to see two people typing | P
+- Sound Control | 2002 | This applet works together with most of the features of the | L
+- Choice | 2001 | Here's a fast multiple-choice test for your vocabulary that adapts to | L
+- BuddyVision | 2002 | This AIM add-on provides four ways to send a live image | P
+- Speed Typing Test 2000 | 2001 | measures typing speed and accuracy. While it comes with some tests, | L
+- Typing Tutorial | 2003 | a set of three programs to help you improve your keyboard | L
+- PC Soccer | 2001 | This soccer league management tool generates statistics on amateur and professio | G
+- Picture Library | 2002 | This database can help you manage and organize your collection of | B
+- DART Karaoke Studio CD+G | 2002 | Create your own Karaoke CDs with this tool from www.DARTPro.com. Main | G
+- Folder Style | 2002 | This easy-to-use shell extension lets you customize any single Windows folder | L
+- Guitar Power | 2004 | a reference for guitarists. You'll learn how to use scales, chords | N
+- aSc Timetables | 2001 | This timetables application lets you enter all subjects, forms, classrooms, teac | B
+- Mouse Meter | 2002 | Mouse Meter calculates the range that your mouse cursor covers across | A
+- Neat Image | 2003 | This tool detects, analyzes and removes image noise. It takes into | L
+- Rosetta Stone | 2001 | This works through voices of native speakers and thousands of photographs. | A
+- Photo Album Studio | 2004 | This suite of applications allows you to manage and distribute your | L
+- DART Karaoke Studio | 2002 | Record music from records, tapes, CDs or MP3s and create your | G
+- Softinabox Favorite Files | 2002 | This tool lets you access your favorite folders, files, documents and | L
+- DoNeatThingsWithYourStuff | 2002 | This image viewer and collection manager allows you to manipulate, view, | T
+- WebNote Single User Version | 2001 | a virtual sticky-note application with some extra bells and whistles. It | T
+- Dictation Buddy | 2002 | This tool records your voice from a microphone or telephone connection | L
+- Universal Reader | 2002 | Learn how to speed read. This reduces regression and sub-vocalization, allowing | L
+- Ashampoo Media Player+ | 2004 | This media player integrates the ability to burn audio and video | L
+- Claudio | 2004 | This audio recorder provides full control over recorded sound quality and | L
+- NATURA Sound Therapy | 2003 | features the sounds of ocean waves, babbling brooks, thunderstorms, forest eveni | L
+- IntelliComplete | 2004 | auto-completes words, phrases and shorthand in any Windows applications. It prov | L
+- JustSpeak | 2001 | JustSpeak Preferred contains many features that will greatly assist in convertin | L
+- ShixxNOTE | 2004 | a multi-thread client and server network tool that puts notes on | B
+- Win Ghost | 2004 | By setting triggers, actions and options, you can set Win Ghost | L
+- Webholmes | 2003 | an Internet file search agent. The program automates many aspects of | L
+- Tweak-Me GOLD | 2003 | Tweak-Me GOLD was developed to combine tweaking and optimizing features to | L
+- 12Ghosts Lookup | 2004 | Quickly click your way through to data that would otherwise take | A
+- 12Ghosts Robo | 2004 | This helper can respond on your behalf when certain events occur. | L
+- 12Ghosts SuperGee | 2004 | provides 30 time-saving tools for your computer. One powers off your | L
+- UltraMouse | 2003 | helps you make better use of your mouse by creating a | L
+- eSybill -astrology for everyon | 2001 | This tool provides instant, psychological profiles, predictions and relationship | G
+- Baldgorilla ASX Maker | 2002 | This playlist maker for Windows Media Player lets you watch multiple | L
+- Diary Book | 2003 | keep a diary on your computer. There is a diary editor, | T
+- Automatic Internet Web Macro R | 2003 | This macro recorder is designed for the Web. You record macros | L
+- AutoDialogs | 2004 | a 32-bit program developed to provide access to folders you use | L
+- BackStreet Browser | 2003 | a multi-threading Web site download and viewing program. By making multiple | L
+- The Family Browser | 2002 | an MDI browser that scans each Web site for objectionable material | L
+- DOFMaster | 2002 | Use DOFMaster on the computer, or print depth-of-field scales for use | L
+- Vocatude | 2002 | Add words from your course book to a word list, and | G
+- Performance Diet Pro | 2002 | This fitness program provides diet, nutrition and exercise support for weight | T
+- EyeBrowse | 2002 | an advanced graphics editing, viewing and management program. It features animat | L
+- Grammatica | 2003 | a powerful bilingual grammar and spelling checker for Microsoft Word and | A
+- Smart Diary Suite | 2003 | a flexible diary and PIM. The diary software stores personal information | T
+- RSI-Shield | 2004 | helps you prevent repetitive strain injury. It offers an intelligent break | L
+- Sound Pilot | 2002 | The program adds typewriter sounds to your computer keyboard. You can | L
+- Test Tone Generator | 2004 | turns your PC into a function generator for testing demonstration, sound | L
+- RipCast Streaming Audio Ripper | 2002 | RipCast allows you to connect to various SHOUTcast compatible servers/broadcaste | B
+- The Earth Centered Universe Pl | 2002 | a planetarium and telescope control program for amateur astronomers. Just enter | N
+- Dos Printer | 2003 | This allows you to print to network printers, USB printers and | L
+- Folder Shield 2003 | 2003 | be used to hide any folder so your documents become invisible. | L
+- PrintDeskTop | 2002 | PrintDeskTop lets you print the contents of your screen with a | L
+- Crazy Chinese | 2003 | To really learn the Chinese language, you'll need more than just | L
+- Karaoke Builder | 2002 | Karaoke Builder is a tool for creating CD+G discs and enhancing | G
+- Paessler Site Inspector | 2004 | a set of Web site and Web page analysis tools. Paessler | L
+- PrinterOn PrintWhere | 2003 | To enable printing to virtually any printer or fax machine, users | L
+- unify karaoke system home edit | 2004 | includes a VCD, DVD, MP3, CDG, MP3G and DivX player and | G
+- Fresh UI | 2003 | a tool for configuring and optimizing Windows. It lets you modify | L
+- Just Screenshots | 2003 | helps you turn ordinary screen shots into 3D images. You can | L
+- EasyJob | 2002 | expert resume and cover letter creation software that contains a host | A
+- Magic Web Translator | 2002 | a utility for translating Web content. Supported languages: English | A
+- XNote Stopwatch | 2004 | This multi-functional stopwatch and timer includes count-up and countdown modes, | T
+- IdiomaX Translator | 2002 | IdiomaX Translator allows you to translate documents written in more than | A
+- IdiomaX Translation Assistant | 2002 | IdiomaX Translation Assistant will help you to translate texts from any | A
+- WinHvance | 2002 | Here are more than 170 tweaks to help you to improve | L
+- 3D FontTwister | 2003 | FontTwister provides a way to create dazzling text effects. It comes | L
+- i*write | 2004 | a journal writing tool. It shows several details and provides full-text | T
+- Model ChemLab | 2003 | an interactive chemistry lab simulation with separate areas for theory, procedur | N
+- QuestDesign Generator TTS | 2004 | This tool handles local and remote test creation and deployment. Distributable | L
+- Album Creator Pro | 2004 | create albums from your digital photos using Flash and HTML templates. | B
+- Horse Rider Memories | 2003 | Using this program, you can keep track of how you have | T
+- Baseball Memories | 2004 | keep track of your baseball or softball statistics for a game, | T
+- OfotoNow | 2002 | Get silver halide prints on Kodak DuraLife paper from a digital | L
+- Easy Recorder | 2002 | will record any sound generated by any other computer programs. It | L
+- Salon Iris | 2004 | enables your salon or other business to manage clients, appointments, products, | B
+- PC Booster | 2002 | Automatically boost your system speed without adding new hardware. PC Booster | L
+- TRx Personal Phone Call Record | 2002 | a personal phone line recorder. It lets you manually record calls | L
+- HebJuggler | 2002 | performs automated conversion of Hebrew text formats including different charact | N
+- Auto Macro Recorder | 2003 | create macros. It supports networks, scheduled tasks, e-mail, Internet Explorer, | L
+- Embird Plus | 2002 | read and write designs in various embroidery formats. It can convert | N
+- CwGet morse decoder | 2004 | converts Morse code from your sound card to text. It can | N
+- KaraokeKanta | 2003 | This karaoke system for your PC features: | G
+- Super Mp3 Recorder Professiona | 2003 | makes a complete recording studio of your computer. You can record | L
+- Jasc After Shot Premium Editio | 2002 | Organize, edit and share photos from your digital camera. You can | T
+- PowerKaraoke | 2004 | a CDG Karaoke mastering tool. It allows to create a song | G
+- Travelaxe | 2003 | search and compare multiple travel and hotel Web sites for rates | L
+- StormPredator Personal Weather | 2004 | provides personal near real-time NEXRAD doppler radar images from any location | A
+- Spell Magic | 2002 | Everyone has a favorite application that doesn't include a spell checker. | A
+- WebPix | 2004 | automatically download pictures from Web sites and view thumbnails. It supports | L
+- Orbitron | 2004 | gives the location of satellites at a real or simulated time. | N
+- Advanced Site Crawler 2002 | 2002 | searches Web sites and follows links to extract information. It also | L
+- Chat Assistant | 2002 | This will automatically copy a selected text area to your IM | P
+- dBpowerAMP Audio Player | 2003 | This audio player levels the field by playing virtually every audio | L
+- FirmTools PhotoPrinter Pro | 2003 | resize and print high-quality photos. It provides automatic optimal arrangement | L
+- A2Z Word Puzzler | 2003 | Creates puzzles and quizzes from word list files. You can enter | G
+- Home Audiometer Hearing Test | 2003 | This hearing test software works through a standard sound card. It | L
+- Lyred PRO | 2002 | a lyrics and karaoke editor with enhaced tag support. Edit multiple | G
+- DoublePics | 2002 | This tool detects duplications of images on your computer, regardless of | L
+- cSwing | 2003 | a video analysis program for golf, baseball, gymnastics, hockey and medical | G
+- i-Catcher Sentry | 2004 | a PC-video integration and Web cam package with sophisticated motion detection | G
+- VoiceMask Pro | 2002 | This can change your voice and play background music for your | L
+- 1st Security Center Pro | 2004 | This security utility allows you to restrict access to important Windows | L
+- Just Relaxing | 2003 | Now you can bring nature indoors! This program adds extra "white | L
+- PM Stitch Creator | 2002 | automatically converts image files to cross-stitch patterns designed for a speci | N
+- SmartStore.biz | 2003 | develop and publish an online store. Enter the product and store | L
+- Audio Record Wizard | 2004 | real-time sound recording software. It offers professional recording features wi | L
+- Medusa | 2004 | a tool for finding images, movie clips or other types of | L
+- eFaces | 2002 | makes it possible to send your favorite emoticon using only your | G
+- StarStrider | 2004 | StarStrider utilizes 3D technology to show you not only the planets | L
+- Soft Switch | 2002 | Soft Switch allows you to control multiple computers on a LAN | B
+- Tweak Manager | 2003 | gives you access to hundreds of tweaks and hidden registry settings | L
+- ICE Book Reader Professional | 2004 | read electronic books. It can read TXT, RTF, HTML, MS-Word documents, | B
+- Express Web Gallery Maker | 2002 | This tool lets you create image galleries that are ready to | B
+- Web Album Generator | 2002 | an easy way to publish your digital photographs on the Web. | L
+- MB TRANS plus | 2002 | This music recognition software transforms your voice or any acoustic sound | L
+- Easy Color Themes | 2002 | a tool for visual color design that allows you to grab | G
+- Zigzag Cleaner Plus | 2003 | translate selected mouse movements into commands, in order to control your | A
+- 100Share.com Lyrics Search Bas | 2003 | quickly retrieve your favorite lyrics from 120,000 songs. All artists are | L
+- ListenToWebPage | 2003 | converts text from documents and Web pages into audio. It adds | L
+- InkSaver | 2002 | optimizes printer data so that your printer uses less ink -- | K?
+- 360 Professional Suite | 2002 | image stitching software for cameras and scanners. Whether you want to | L
+- 360 Flash Pano Viewer | 2002 | This panoramic viewer allows Web surfers to view panoramas over the | L
+- Keyboard Master | 2002 | This helps teach touch typing while you play games rather than | G
+- Advanced eBook Explorer | 2002 | This e-book cataloging utility shows file name and size, ISBN, title, | T
+- Browser Commander | 2003 | features an IE toolbar replacement which can be used to auto-scroll | L
+- XP Visual Tools | 2002 | This uses dynamic effects and multimedia elements to create a new | L
+- ApplyIt WorldTime Clock | 2003 | This desktop clock displays time in multiple time zones. It provides | T
+- Calibre - Print auditor | 2004 | This tool has a versatile reporting system to manage and prepare | B
+- Music Alarm Clock | 2004 | an enhanced MP3 alarm clock that uses your favorite songs or | L
+- Ten Thumbs Typing Tutor | 2004 | This typing tutorial is suitable for learners of all ages. It | L
+- Adobe Photoshop 7 ACE Exam Aid | 2002 | The program is laid out in a style similar to the | B
+- InfoSnorkel | 2002 | This tool allows you to create your own custom, up-to-date personal | G
+- IE Doctor | 2003 | repairs Internet Explorer and protects it from malicious changes. It can | L
+- WriteItNow | 2003 | helps you keep track of details while you are writing a | T
+- Quintessence of Wisdom LE | 2002 | a collection of ideas, selected quotations and sayings attributed to 2,600 | T
+- Simpliciti Family Browser | 2002 | a multi-user, multi-tab browser that every family member can use regardless | L
+- Photo Album Designer | 2002 | Create, design and distribute your personalized digital photo album. You can | L
+- Image Search Box | 2003 | an image search and management program that can search and download | L
+- Doug's Word Search | 2002 | Create and play word search puzzles or download puzzles from the | G
+- WebSeeker | 2001 | gathers and compares results from several search engines, removing duplicates. B | L
+- Time Zone Helper | 2004 | This lets you set up different time zones for the people | A
+- Tweaking Toolbox XP | 2004 | This shell enhancement provides hundreds of tweaks and hidden registry settings | L
+- Radix | 2002 | This client/server application focuses on several areas of employee productivity | B
+- Key Transformation | 2004 | You can use this program to customize your keyboard layout. The | L
+- SharkPoint | 2003 | designed for recreational divers who want to keep an electronic dive | T
+- Guitar Chords Crash Course | 2002 | helps you learn guitar chords. By simply selecting a chord, the | N
+- WindowBlinds | 2004 | Customize the look and feel of Windows 2000 or Windows XP | L
+- The Logitech IM Video Companio | 2002 | This tool works with most Web cameras and your existing AOL | P
+- System TimeTracker | 2003 | a tool for synchronizing your computer clock with worldwide atomic servers. | B
+- JPGAvi | 2004 | creates an AVI file from an individual bitmap or a series | L
+- MuseBook Metronome | 2003 | a metronome with an additional Tap mode. It calculates the tapped | N
+- The Elements and Isotopes | 2002 | Use this program to view the Periodic Table of Elements and | N
+- Exifer | 2002 | This allows you to manage data for pictures taken with digital | L
+- Adobe Illustrator 10 ACE Exam  | 2002 | a study aid for the Adobe Certified Expert exam. The full | B
+- ACD FotoSlate | 2003 | This digital photo printing software allows you to print photos in | L
+- NautLog | 2004 | a logbook for yachts and other seagoing vessels. It can be | T
+- Advanced Printers Activity Log | 2003 | monitors local and network printers to keep track of all printing | B
+- Arty Clock | 2002 | This desktop analog clock supports skin changes and synchronizes time. | G
+- Mapper | 2002 | a tool for drawing, measuring and recording routes on a map. | L
+- uICE | 2003 | enables control of your Windows system with infrared or RF remote | L
+- Topmost Clock | 2002 | This transparent desktop clock runs on top of all other windows. | L
+- MP3 Printer | 2003 | collects information about your MP3 files prints summaries in a variety | A
+- Timaeus | 2004 | This system tray application monitors horoscope angles, the passage of planetary | G
+- Power Age Sky Simulator | 2002 | This planetarium program allows you to explore the sky from any | N
+- WebQuiz | 2003 | create interactive HTML quizzes that you can answer on-screen or publish | B
+- Alpha Blender Pro | 2002 | helps you configure your Windows settings. It has options for transparency, | L
+- MuseBook Tuner | 2003 | a real-time pitch detection software that you can use to tune | N
+- NextMove | 2002 | helps you solve problems or make decisions by providing a convenient | A
+- Learn to Read Music with Notea | 2004 | Practice music flashcards on your computer in the treble, bass, alto | L
+- Zodiacal Aphesis | 2004 | Zodiacal Aphesis was an ancient astrological technique used by Vettius Valens | G
+- ImageExtractor | 2003 | an Internet Explorer plugin that searches Web sites for images that | L
+- GameDiary | 2002 | a sports scrapbook that you use to collect pictures, video clips, | G
+- Top Dictionary 2003 | 2002 | This dictionary utility includes a personalized dictionary to look up any | A
+- Quick StarReader | 2003 | Determine your star signs, including an accurate location of your sun | L
+- DDBPlayer | 2003 | play, organize and search MP3, OGG, WAV and MIDI files. What | T
+- KM Remote | 2003 | start any program by saying a word into your microphone. You | L
+- League Analyzer for Hockey | 2004 | a hockey league management program. It allows you to set up | L
+- Photovista Panorama | 2003 | turns a series of photographs into a seamless 360 panorama that | L
+- Elprime Clock | 2003 | an analog-style clock for your desktop. It offers reminders with custom | T
+- Offline Commander | 2003 | create copies of entire Web sites, browse Web sites offline, organize | T
+- All Recorder | 2002 | record and edit sound from a microphone, line-in, Internet stream, Winamp, | L
+- Changer XP | 2002 | an integrated tool to personalize your IE skin, desktop wallpaper, screen | G
+- TextReader | 2004 | read plain text files like books. The text is zoomed and | L
+- Interlex | 2004 | This vocabulary builder helps you learn foreign words and phrases by | L
+- Cyclone Photo Album | 2003 | This tool helps you create photo albums easily. You can place | L
+- Periodic Table | 2002 | This periodic table displays various properties of an element when its | N
+- 12Ghosts JustAWindow | 2004 | Use this application to block unwanted graphics from Web pages. You | L
+- Journal Macro | 2004 | a mouse and keyboard macro recorder, player and editor designed to | T
+- Audio Playback Recorder | 2003 | This sound recording application allows you to create digital files from | L
+- EarthWatcher | 2002 | creates a real-time map of the Earth, showing where the sun | L
+- TrayNote Plus | 2003 | an Internet-enabled sticky-note pad. Jot down an address or URL in | T
+- Advanced Text To MP3 Converter | 2002 | Use this to batch convert your text documents to spoken audio | A
+- DeviceLock | 2003 | gives network administrators control over which users can access what devices | B
+- KeyMaster | 2004 | delay the action of the caps, number, scroll lock and insert | L
+- Artefact Dictionary | 2003 | access dictionaries on your computer. It integrates into the system and | A
+- Mobile Net Switch | 2004 | automatically select the correct drive mappings, printer settings, proxy server | B
+- Chord King | 2002 | includes an interactive study book with 11,563 chords and a diatonic | N
+- CatClip | 2003 | an Internet research companion and note manager. It allows you to | T
+- Ezyimage TourMaker | 2002 | Use your own digital images to create 360 and 180 degree | L
+- INTELLIscribe LPR Client | 2004 | spool jobs to any AS/400, UNIX, Windows-based system, or hardware print | B
+- iMagic Timetable Master | 2004 | provides timetable creation for schools, colleges and universities. Automaticall | B
+- Blaze Audio Power Record | 2004 | like a VCR for your radio, providing scheduled and instant audio | G
+- ReadWrite Kanji | 2002 | teaches the first 1,000 Japanese Kanji characters. The program features a | N
+- NATATA eBook Compiler | 2003 | an e-book compiler that produces professional compact digital publications such | B
+- Art Directors Toolkit | 2002 | a specialized reference tool for both Web and print creative professionals. | L
+- Crosstrainer | 2003 | a nutrition, strength, fitness and endurance training program. The program is | L
+- JAlbum | 2004 | creates photo galleries for the Web. Drag and drop image or | L
+- AmiPic Lite | 2004 | finds and downloads Web pages, pictures, movies, MP3s and other files. | L
+- QuickFolders | 2003 | adds its menu options to standard Open and Save File dialogs. | L
+- Wordz Toolbar for Internet Exp | 2002 | provides a dictionary and a thesaurus, as well as spell checking, | A
+- Boson Practice Tests for Compu | 2003 | These practice tests will prepare you for the Computer Associates exam. | B
+- News Ticker Application Bar | 2002 | a news ticker that displays news headlines from Yahoo! or MSN. | P
+- Personal Knowbase | 2004 | a freeform information manager for organizing notes and ideas by keywords. | T
+- IMSpellchecker XP | 2004 | adds spell-checking and auto-correction functionality to instant messengers. It | P
+- The Newwws | 2003 | The program extracts text, headlines, associated links and speech bubble summari | G
+- Web Picture Creator | 2004 | create photo albums for the Web. Select the JPEG images that | L
+- Joystick 2 Mouse | 2002 | Operate your mouse keyboard with your joystick. The program supports up | L
+- Internet photos snatcher | 2002 | finds photos and movies on the Web, and presents them to | L
+- EzyTuner | 2003 | a musical instrument tuner and metronome. Using your microphone, it automaticall | N
+- EVE | 2002 | This detects plagiarism in student essays by tracking down Web sites | L
+- Desktop Guitarist | 2002 | This guitar software lets you create and share chord charts, tablature | N
+- Chemicalc | 2002 | calculates molecular weights. | T
+- DivX | 2002 | a video compression utility. | L
+- Number 1 Sound Recorder | 2002 | a sound recording program that you can use to grab any | L
+- Extreme Messenger for AIM | 2003 | This enhances your basic AOL Instant Messenger software by organizing all | P
+- AimingClick Online Reference T | 2003 | Provides online references, translations and descriptions for words you highligh | A
+- ZeroPace Training Log 2003 | 2003 | plan, log, report and chart your competition and training sessions. You | T
+- ELTIMA Serial Splitter | 2002 | an advanced Win32 application based on Windows NT kernel drivers technology | L
+- NetExec | 2002 | a multi-session extension for Windows NT and Windows 2000. It lets | T
+- Words | 2002 | assists you in learning new words. You can choose the topics | L
+- RDF-Ticker | 2003 | This XML-based newsticker fetches news from RDF and RSS-feeds, displaying them | B
+- Resume Builder | 2004 | a resume creation application for job-seekers. It will help you create | A
+- DeskTool | 2004 | This desktop tool bar provides access to frequently used applications by | L
+- Aare Recite Spanish words | 2003 | This allows English-speaking people to practice Spanish pronunciation, and vice- | A
+- GoldenSection Notes | 2004 | a compact notebook designed for storing various textual and graphical informatio | T
+- CoolTabs | 2004 | designed to clean up your desktop and provide a way to | T
+- MessengerLog4 Pro | 2004 | This tool can record and store all messages from MSN Messenger | P
+- CD Resume Creator | 2003 | creates CD resumes that autorun in any CD-ROM. Incorporate your own | A
+- D'Accord Guitar Chord Dictiona | 2004 | This guitar chord dictionary allows you to browse, play and print | N
+- Golf Stats Manager | 2003 | This tool is designed to help you improve your golf game. | G
+- muzikbrowzer | 2003 | a remote control MP3 player that runs on Windows 2000 and | L
+- League Analyzer for Soccer | 2004 | comprehensive soccer league and tournament management tool. It allows you to | G
+- ArcSoft PanoramaMaker | 2002 | combines horizontal, vertical, or tiled sets of images to create panoramic | L
+- ArcSoft 3D Text Factory | 2003 | creates 3D titles and logos for Web, desktop and print use. | L
+- CD Resume Creator PRO | 2003 | start or expand your resume creating business. It includes a file | A
+- Karaoke Builder Studio | 2004 | helps you create CD+G karaoke tracks. You can enter your lyrics | G
+- Print Inspector | 2002 | a print management and auditing solution for your corporate network. This | B
+- TPlayer | 2003 | an audio player and mixer for MP3, WMA, OGG and WAV | L
+- Diary Studio | 2004 | a secure record-keeping tool that includes text formatting options, an advanced | T
+- JMReader | 2004 | This file reader simulates a book interface. It opens all kinds | L
+- NotesHolder Lite | 2004 | This note-taking program helps you find information, read it or print | T
+- Print Censor | 2003 | a simple program for managing statistics for print jobs. You can | B
+- Frenchdiet | 2003 | a program for tracking nutritional intake and estimating your ideal weight. | T
+- Checklist | 2004 | a task management tool that helps you plan projects, prioritize 'to | T
+- PhoTags | 2004 | add active captions to label and organize your photos. You can | T
+- TDiary | 2003 | helps you keep a diary or journal on your computer. You | T
+- Paint Shop Photo Album | 2004 | enhance, organize, and share digital photos. It also includes security tools | T
+- XVid | 2003 | plays video files, displays customizable subtitles and includes skins. It also | G
+- Baggle.Com Bagger | 2002 | save information on items you find while shopping online to a | L
+- SmartButler | 2004 | enables you to listen to your incoming ICQ, MSN, AIM, Yahoo, | P
+- Mister PiX | 2003 | finds pictures, sounds and movies on the Internet and in newsgroups. | P
+- The Core Media Player | 2004 | an audio and video media center allowing you to organize and | T
+- Talking Translator Pro | 2003 | This four-in-one utility can translate text between seven languages. You can | A
+- enLighter Retriever | 2004 | adds 10 search toolbars, including Google, Yahoo! and MSN, to Internet | P
+- KillProcess | 2004 | terminate any Windows process with the click of a button. It | L
+- Quick Notes Plus | 2004 | a tool for creating sticky notes on your Windows Desktop and | T
+- Integral Scientist Periodic Ta | 2003 | a periodic table for professional chemists, educators and students. It has | N
+- Fishing Buddy | 2003 | This fishing log and journal lets you record details of your | T
+- WinTask | 2003 | Automate and schedule any repetitive task using this macro recorder. Create | L
+- Metanoia | 2003 | a command center, search engine and thought organizer for workers in | P
+- WinFlash Educator | 2003 | a flashcard study and testing system that allows you to create | L
+- ACD DeskTop Author | 2003 | enhances e-marketing with flippable albums, e-brochures and e-books. It offers t | L
+- The PC Jukebox | 2004 | provides access to your MP3 music collection. It works with a | T
+- Proverb Finder | 2003 | a collection of English proverbs with search support. There is a | T
+- Personal Helper | 2003 | This personal utility program allows you to create and store sticky | T
+- Chaperone | 2003 | a parental and access control utility. Using scheduling techniques, you can | L
+- ExAlert for Windows Messenger | 2003 | an add-in for Windows Messenger designed to inform you about new | P
+- iO Media Player | 2003 | a media player for sharing and trading files. | L
+- ContentAssurity | 2003 | This enables you to protect and digitally sign content for use | L
+- Exploring Yoga in 3D | 2003 | provides the history and benefits of yoga, proper breathing techniques, related | L
+- OfficeGym | 2003 | provides advice to PC users on how to set up workstations. | L
+- Phota | 2003 | provides tools for archiving and annotating your image collections into photo | T
+- WordQuiz | 2004 | build your own vocabulary documents and use the flashcard, multiple choice, | L
+- The Writer's Organizer | 2004 | With this you can create an unlimited number of pages, full | T
+- Plan4ME | 2003 | Assists lesson planning for teachers. Can be customized to suit primary, | B
+- ClicheCleaner | 2003 | This writing tool promotes better prose by highlighting passages in your | L
+- SmartGrabber | 2003 | This Internet Explorer plug-in allows you to save Flash movies, QuickTime | L
+- RecallPlus | 2004 | organizes your studies and allows you to keep track of what | T
+- TEA Crossword Helper | 2004 | This crossword puzzle solver includes 900,000 words and phrases classified by | G
+- DietOrganizer | 2003 | tracks calories, fat, carbohydrates, protein, vitamins and minerals. Enter your | T
+- Picasa | 2002 | automatically detects connected USB cameras and will sort imported pictures on | L
+- The Easy Bee | 2004 | periodically navigates, extracts and aggregates Web content, including pages tha | L
+- Virtual Tour EXE | 2003 | create stand-alone, executable virtual tours. You can burn the tours to | L
+- PTViewer Scripter | 2003 | a virtual-tour-creating tool. Add hotspots on panoramas, and configure a host | L
+- FairStars Recorder | 2004 | This real-time audio recorder offers support for WMA, MP3, OGG, APE | L
+- NewsStand Reader | 2003 | read the Harvard Business Review, The New York Times, Le Monde, | L
+- B*Gallery | 2004 | handles the creation of HTML-based Web galleries. It allows you to | B
+- Quick View Plus | 2004 | provides access information created in over 225 Windows, Macintosh, Internet and | L
+- ElastoLab | 2003 | Open a world of creativity and discovery for your child. This | L
+- Audio Caller ID | 2004 | announces a caller's name through your PC's speakers or performs a | A
+- ForPilots Logbook | 2003 | maintains a pilots logbook. It provides statistics and graphing options to | T
+- FLAreaCodeLookup Pro | 2003 | provides an easy way to list the area codes associated with | A
+- Pregnancy Calculator | 2003 | will calculate various dates in your pregnancy including probably date of | T
+- GGGallery | 2003 | converts a tree-organized collection of pictures with comments into a Web | T
+- Advanced XP Tweak | 2003 | This allows you to optimize and fine-tune Windows XP and Internet | L
+- Dojo Media Player | 2003 | This media player and DJ studio provides a turntable, mixer, skins, | G
+- AnyNotes | 2004 | This personal information manager (PIM) stores texts, images, Web pages, links, | T
+- Gone Bowlin' | 2003 | This bowling statistics program tracks your scoring frame by frame and | T
+- Videodesc PRO | 2003 | This presentation tool for your multimedia files allows you to import | L
+- Ovulation Calendar | 2002 | uses menstrual cycle information to generate your personal fertility calendar. I | T
+- FasType Typing Tutorial | 2003 | teaches you to touch type. Intermediate and advanced typists can use | L
+- WinWAX Express | 2003 | an IE toolbar add-on that lets you capture one or a | L
+- Mouse and Key Recorder | 2003 | an enhanced automation tool that allows recording and replaying virtually any | L
+- ZoomOpen | 2003 | control how windows open and close using visual animated effects. You | L
+- WindowGhost | 2003 | provides transparent window effects when moving or resizing windows. It also | L
+- DeskBar | 2003 | provides a visual interface for accessing functionality that is commonly used | L
+- Stormpay Shopping Cart 1.0 | 2003 | create links and forms for your Web site that work with | B
+- Amazing Slow Downer | 2003 | slows down the speed of the music 50 percent to 400 | L
+- Desktop Image Slideshow | 2003 | that will display JPEG pictures on your desktop while you do | L
+- Mouse Clock | 2003 | becomes part of your mouse pointer and provides you with the | L
+- Check List Server | 2003 | This management tool allows Checklist users to publish task lists so | B
+- Swarming | 2003 | This plug-in for IE provides you with a shared Internet experience | L
+- Clock Machine | 2003 | This clock application provides an automatic PC clock corrector, a date | A
+- Pop-Up Dictionary | 2004 | will help you translate texts from any language. Just select an | A
+- 1-More Scanner | 2004 | scan complete Web sites depending your customizable options. Optimize the search | L
+- Blog Organizer | 2003 | create, manage, organize and publish your Web logs. All blogs will | T
+- MSN Crypto Privacy | 2004 | This plug-in for MSN messenger encrypts your messages as you send | P
+- AutoCall | 2003 | This office automation application helps eliminate overbooking without hiring ad | L
+- my Gallery Calendar | 2003 | a calendar that displays photos and image files. Any folder containing | T
+- Cyber News | 2003 | helps you retrieve news from around the world and will store | G
+- Harping Midi Player | 2003 | Watch the notes being played in real time, and display the | T
+- Love Calculator Pro | 2003 | Based on various personality tests, this program performs a compatibility test | A
+- AutoTask 2000 Task Scheduler | 2004 | This task scheduler for Windows can be run as a service | L
+- JoeSwammi MLB | 2003 | a baseball simulation game. It will download statistics and let you | G
+- tinySpell | 2003 | easily and quickly check the spelling of words in any Windows | A
+- KudoZ.NET | 2003 | combines intelligent and flexible Internet searching and KudoZ functions. The pr | L
+- DialPRO | 2003 | a TAPI address book with advanced features. The software can control | T
+- Macro Mania | 2004 | This macros utility launches new Windows programs, then sends any keystrokes | L
+- Magic Arrow | 2003 | execute up to ten actions by making certain motions with your | L
+- Really Random Numbers | 2003 | uses a real time number generation process based on the white | A
+- WinAmpBar | 2004 | integrates with Windows providing the user with a panel that can | L
+- Maxx | 2003 | This internet tool generates image enlargements as you surf the internet. | L
+- ReaGallery Pro | 2004 | template-based software for creating Web photo galleries and slideshows. It feat | B
+- Audio Book Creator | 2003 | for reading digital text aloud and converting text to audio files. | L
+- WindowTool | 2003 | designate a window to stay on top and change the transparency | L
+- VRS Recording System | 2003 | multiple-channel automatic audio-recording software. General voice recorder offe | L
+- iDailyDiary | 2004 | a simple page-a-day diary. Your diary can contain a mix of | T
+- AlbumDIY | 2003 | create book-like digital photo albums that can be viewed on a | L
+- Ace Media Player | 2003 | This media player plays movie and music in formats including DivX, | L
+- Music NFO Builder | 2003 | builds NFO/M3U/PLS/SFV/MD5 files automatically from MP3/MPC/APE music files. | L
+- Gr8 Player | 2003 | a media player with support for a lot of different file | L
+- Easy Ebook Creator | 2002 | create e-books. It provides a customizable toolbar for your customers convenienc | L
+- Touch Typing Now Pro | 2003 | helps you increase your typing speed through 19 progressive lessons and | G
+- Shopping Cart X | 2003 | a complete e-commerce solution that provides all you need to create, | B
+- Earth Explorer | 2004 | integrates high resolution satellite imagery and map information together to pro | N
+- League Analyzer for Volleyball | 2004 | a comprehensive volleyball league and tournament management tool. It allows you | L
+- League Analyzer for Baseball | 2004 | a baseball league and tournament management tool. It provides the ability | G
+- League Analyzer for Basketball | 2004 | comprehensive basketball league and tournament management tool. It provides the | L
+- As-U-Type | 2004 | OS-level real time spell check and speed typing software. It can | A
+- Tweak O Matic | 2003 | Take total control of your Windows system. This program includes many | L
+- A Warp9 Whois Plugin | 2003 | This plugin provides Whois info within Internet Explorer. It supports multiple | B
+- SAM | 2004 | a collection of Small Application Modules. It includes a calendar with | T
+- Typing Star | 2003 | This educational software helps you to learn touch typing or increase | L
+- iView Media | 2004 | software for managing your digital photos, music and videos, suitable for | L
+- Minutes of Meeting Recorder | 2004 | take minutes of meetings by recording discussion and writing standard summaries. | A
+- OpalisRobot | 2004 | IT process automation software for Windows, Linux and Solaris environments. Its | L
+- AimAtSite IE Toolbar | 2003 | a search toolbar for Microsoft Internet Explorer. The toolbar provides History | L
+- Visual Text To Speech MP3 | 2003 | converts text to MP3, MP2, WAV, OGG Vorbis and VOX formats. | A
+- ShopFactory | 2003 | creates online shops with support for any language, currency, tax system | A
+- Easy Imager | 2004 | displays, manages and batch-processes images in all popular formats. You can | L
+- Indigo Secure Lite | 2003 | a business and customer service solution. It can be configured for | L
+- URLsnap | 2003 | a new browser with a photographic memory and a high degree | K?
+- Interactive Resume Builder | 2003 | This resume builder allows you to create a resume in an | B
+- idPlanner Suite | 2003 | offers an availability planner and an activity planner in one package. | T
+- Capturix VideoSpy | 2003 | combines video surveillance and domotics. It supports any Windows video device | L
+- AudioPlus | 2003 | looks like a stereo component system, so all the functions are | L
+- MatchWare Mediator 7 | 2003 | This icon-based, drag-and-drop utility creates HTML, Flash and CD-ROM presentati | B
+- News Interceptor | 2004 | instantly notifies you when your favorite Web sites have news of | G
+- Digital Physiognomy | 2003 | reads a person's face and tells you about the secret character | L
+- Audio MP3 Sound Recorder | 2003 | a sound recording program. You can use it to grab any | L
+- Lantiv Timetabler | 2004 | a school schedule and timetable software. It allows both interactive and | B
+- Real One Player | 2002 | The free RealOne Player includes a media player, a music jukebox, | L
+- ArcSoft PhotoPrinter | 2002 | offers you the ability to print multiple images on one page | L
+- Weather Pulse | 2003 | a weather monitoring tool that displays detailed weather information for selecte | A
+- uCertify PrepKit for test 70-2 | 2003 | Use this PrepKit to be certified on MCP, MCSA and MCSE. | B
+- Quote on Table | 2004 | displays and periodically changes colorful citations, aphorisms or words on your | G
+- MouseMojo | 2003 | detects the direction in which you move your mouse to sign | L
+- PEERNET.DRV eTIFF | 2004 | a TIFF print driver. | L
+- Open Expert | 2003 | helps organize multiple programs using the same file extensions. It allows | T
+- Focus Magic | 2004 | This tool allows you to refocus and sharpen out-of-focus and motion | L
+- Alive Text to Speech | 2003 | a text-to-speech reader and text-to-voice file converter. It can read text | A
+- Q-Rep | 2004 | uses a student database to help teachers create reports for import | B
+- Text To Speech Live Player | 2003 | This text-to-speech translator lets you listen to text in documents, Web | A
+- XTracker | 2003 | This allows you to relaunch your most recently visited folders and | L
+- Only U Biometric Profile Syste | 2003 | This tool provides biometric authentication and fingerprint matching to your Vis | L
+- CycliStats | 2004 | This bicycle ride diary and training log tracks distance, time and | T
+- Pocket RTA | 2004 | a real-time spectrum analyzer for your PC and Pocket PC. Uses | L
+- Azam | 2004 | Use your PC to record, track and share meetings, phone calls, | L
+- Vemail Voice Email Software | 2003 | Use this program to record and send voice messages. Simply enter | L
+- CaptiVision | 2003 | designed for digital camera owners who take many photos and need | L
+- WingMaster | 2003 | a model airplane wing design program. You can specify wing attributes | N
+- FirstProductions Toolbar | 2003 | This service provides access to the major sections of the FirstProductions | L
+- SoundTimer | 2004 | a short-term task scheduling utility. It is also a priority-based audio | L
+- Virtual Personality | 2004 | a professional telephone voice changer utility with a high quality natural | L
+- Electronic Bible Rk | 2003 | provides the King James version of the Old and New Testaments | G
+- WebStasher | 2004 | saves Web pages, selections, bookmarks and notes, and organizes information usin | T
+- MoRUN.net Sticker | 2003 | a desktop sticky notes organizer. You can create, edit and print | T
+- Type Pilot | 2004 | type frequently used text. You just type a word, and the | L
+- NeoPhoto | 2003 | You can use this to resize, rotate, crop and organize all | T
+- Auscomp Smart Login | 2003 | integrates with IE to remember passwords and login IDs, as well | L
+- WizQuote | 2003 | a quotation, comments and reference info snippets manager. | G
+- the seeker | 2003 | This provides Internet searches, weather forecasts, movie information, dictionar | A
+- Photobook Maker | 2003 | organize your images and create online photo albums. You can add | T
+- HandyScript | 2003 | This tool provides an alternative way to type text using a | L
+- Guitar Tuner | 2003 | tune your guitar or other musical instrument. After selecting the note | T
+- AlbaWrite | 2003 | creates reports by asking you a series of questions. Many of | L
+- VirtualCamera | 2004 | Simulate a Web cam in your favorite IM software. This virtual | G
+- WordHacker Golden Edition | 2004 | a vocabulary builder for the GRE, GMAT, SAT, ACT and TOEFL | L
+- WinKB CapsLock and NumLock Uti | 2003 | This keyboard utility modifies your shift key so that it turns | L
+- Flash Album Creator | 2003 | create your own digital photo albums. The output file is in | L
+- 1st TurboRun | 2003 | This allows you to access any program, document or bookmark. Just | L
+- Rocketinfo Desktop | 2003 | search software for finding and sharing current news and business information | G
+- Automatic Mouse Schedule | 2003 | records mouse and keyboard events when you are away from your | L
+- TotalSize | 2004 | This Windows Explorer add-on allows you to view folder content size | L
+- Music Book Deluxe | 2003 | a program for creating and maintaining professional karaoke songbooks. It contai | G
+- Jpeg Fixer | 2003 | recover images damaged by low-quality JPEG compression. You can use it | L
+- Web Gallery Mate | 2003 | a template-based tool for creating online photo galleries. It supports multiple | B
+- Natural Voice Text to Speech R | 2004 | a text-to-speech program with Microsoft Voices. You can have your computer | A
+- Picword | 2003 | Learn Spanish, Uzbek, English, Russian, German and French words visually, in | L
+- Q1 | 2003 | a tool for developing GUI and HTML automated tests. Since the | B
+- Brainstorm Bungy | 2003 | facilitates group brainstorming sessions. You can record ideas and evaluate them | L
+- ZAP Voice Control | 2003 | control programs with your voice. You can navigate through windows, files | A
+- GetPix | 2004 | This multi-threaded image tool downloads pictures from the Web onto your | L
+- Grid Magic | 2003 | create patterns and artwork for use as wallpapers, mosaics or watermarks. | G
+- Personal Notepad | 2004 | a multi-tabbed notepad that supports all major formatting options, including fon | L
+- EaseMP3Recorder | 2003 | record voices from a sound card, microphone, VCD, DVD, CD-ROM, Web | G
+- AV MP3 Player Morpher | 2003 | an all-in-one audio morphing studio for digital music and movie editing. | L
+- My Voice Diary | 2003 | a personal voice diary program. You can keep a voice diary | T
+- One KeyTools GetEmAll KybIE Pr | 2003 | get selected links with one keypress and browse offline in Internet | L
+- GetDiz | 2004 | a text-viewer especially designed for DIZ and NFO files included in | L
+- iBrarian | 2003 | Capture, classify, thumbnail and share any Web page. Saved pages are | L
+- CyoLicence | 2004 | license management system provides protection to Windows developers, using a sec | B
+- Note-It | 2004 | place notes on your desktop. Notes can be minimized to icon-size | T
+- Color Converge | 2003 | Improve the color fidelity of your scanner and printer. Color Converge | L
+- PentaSuite | 2004 | manage and deploy files within any Windows environment. PentaSuite offers file | L
+- OpenCV | 2004 | a personal assistant for creating resumes and managing career goals. It | A
+- BibleDatabase | 2003 | has over 70 Bibles in 35 languages. It includes a multiple | G
+- FlashFavorite | 2003 | download Flash files in the currently open Web page. You can | L
+- Album Generator and Viewer | 2004 | You can use this program to organize images into digital scrapbooks | T
+- Crammer | 2004 | teaches you foreign words, or any other terms and formulas, without | L
+- Win Web Crawler | 2003 | a Web crawler utility for extracting URL, meta-tags, plain text, page | L
+- CoolCD Studio | 2004 | This CD player software includes CDDB support, direct access to CD | L
+- Miraculous Turtle Cure Depress | 2003 | This anti-stress program is based on the ancient Chinese holistic cure | L
+- Anewsoft MP3 Recorder | 2004 | This audio recording software can record audio from your computer to | L
+- PG Offline | 2003 | a message reader and downloader for Yahoo Groups. It allows you | L
+- Sem-Sim CCNA Test Router Simul | 2003 | a router simulator for CCNA test. It supports 200 commands, 30 | B
+- ABC Amber ICQ Converter | 2004 | This tool lets you convert ICQ messages from any contact to | P
+- WinFeed | 2004 | This calculates least cost feed formulation for livestock. It works in | B
+- WhizFolders Organizer Pro | 2004 | File and manage your notes with these folders. You can connect | T
+- QuadSucker-News | 2004 | a multithreaded news downloader that downloads binaries concurrently. It is opti | G
+- PagePitXP | 2004 | This Internet search aid works with Internet Explorer. It takes Internet | L
+- Fitnessbliss | 2003 | create and print your own workout routines. You can select the | T
+- Toolbar Wizard professional cu | 2003 | create custom toolbars. You create them in a WYSIWYG browser environment | L
+- NoteIT | 2004 | back up, archive, search, print, and e-mail your notes. You can | T
+- Google Toolbar | 2003 | This tool bar allows you to search through Google from any | L
+- Photo and Data Manager | 2003 | organize your data and image files. Objects can be organized via | T
+- Neevia docuPrinter Pro | 2003 | a printer driver that can be used to create PDF, EPS, | L
+- HotBot Quick Search Deskbar | 2003 | search 200 search sites, including HotBot, from one searchbox. You can | L
+- ZoomBlaster System | 2003 | This imaging program offers tools for printing, viewing, exploring, presenting i | L
+- Sqirlz | 2004 | Bend, loop and distort a selected part of any image by | T
+- Lunar Globe | 2003 | explore the moon virtually. You can view the lunar sphere, lunar | A
+- NeuMemo | 2003 | offers the functionality of a dictaphone complete with voice recognition command | L
+- Photo Druid | 2003 | helps you manage and share digital photos and images. It allows | L
+- All-in-One Journal | 2004 | This journal includes audio record and playback features. The journal can | T
+- AmazingMIDI | 2003 | automatically transcribes music, converting WAV files into MIDI files. It can | N
+- ToolButton | 2003 | This customizable IE toolbar includes a built-in search bar with virtually | L
+- DigiVital | 2003 | This manages JPEG images so you can process your digital camera | L
+- My Notes Center | 2003 | This notes manager can be used for all kind of information | T
+- ZoneView | 2003 | This allows you to view the time for 24 separate cities | L
+- Cheez | 2003 | This image cataloging tool facilitates photo album creation, management and main | T
+- Moon Phase Oracle 2004 | 2004 | displays any moon phase calendar, through the year 2100, for any | T
+- KeyTweak | 2004 | allows users to redefine their keyboard input signals. You can enable | L
+- CD Wave Editor | 2003 | splits WAV files from any source, like LP, tape or even | L
+- Schoolhouse Bingo | 2003 | Easily create educational bingo games to support and reinforce lessons in | G
+- SayO Clock | 2003 | a talking digital clock that speaks on demand or according to | A
+- WinThermO | 2003 | a graphical, interactive, temperature conversion and display utility. The user i | L
+- CS Desktop Notes | 2004 | attach post-it like notes to your Windows desktop. You can use | T
+- Miraplacid Publisher | 2003 | convert any document to an image or Web presentation. Anyone can | L
+- Delphic Oracle | 2004 | designed to meet the needs of astrologers who want to use | G
+- Publishare Photos | 2003 | share photos on a personal photo site, which your friends and | L
+- Parallaxis Cuckoo Clock | 2004 | This clock program provides a classical clock, futuristic clock, office clock | L
+- DivX Operational Player | 2003 | a video/audio player with additional multimedia functions. It supports AVI, MPEG | L
+- Talking Time Keeper | 2004 | offers a wide range of time and date related features, including | L
+- Path Lister | 2003 | view a customizable listing of the contents for any folder on | L
+- MultiTranse | 2004 | translates to and from English, Chinese, Dutch, French, German, Greek, Spanish, | A
+- AutoIntern | 2004 | automates routine or complex tasks. You can use date rules, recurring | L
+- PhotoFit Harmony | 2004 | an image-stitching application that can analyze a series of multi-row and | L
+- EasyRESChanger | 2003 | change your resolution, color depth and refresh rate. The changes can | L
+- MyeDiary | 2003 | Allows you to keep a private diary, or other personal or | T
+- QuadBrowser | 2003 | This document, image and URL viewer features four tiled, sizable document | L
+- Trellian Toolbar | 2004 | provides tools and services, a tab menu and search functions. It | L
+- Instructions Please | 2003 | be used by authors or experts who would like to create | L
+- A3D Scheduler System | 2003 | This GIS network solution contains both scheduling and geographical functionalit | L
+- CDAID | 2003 | downloads CD information, including artist and song title, from freedb. You | L
+- Text to Pic Creator | 2003 | create a bitmap image from text input, using any font installed | L
+- Photo Album | 2003 | organize, enhance, print and share your photos. You can download, view, | T
+- Reset Local Password Pro | 2003 | Change passwords for local accounts from a remote computer. No need | L
+- AudioMagic | 2004 | a WAV and MP3 audio recording tool. It supports WAV recording | L
+- Alparysoft VideoLock for Webca | 2003 | protect your PC by keeping it locked until recognizing you. It | L
+- Wakey | 2003 | play MP3, MIDI, WAV and CDA files on alarm. Alarms can | N
+- Internet Image Collector | 2003 | an image gallery tool, you can use it to search and | L
+- IEGuard | 2003 | prevents Internet Explorer from writing private information to your PC. It | L
+- EscapeClose | 2003 | close or minimize the active window by pressing the ESC button. | L
+- RenderGold | 2003 | This graphic program allows you to render 3D desktop wallpaper, 3D | G
+- Cordix | 2003 | This allows you to convert an analog PC modem to a | L
+- IntelliPointer | 2003 | transforms any mouse, trackball or touch pad into an ergonomic device, | L
+- Cyberprinter | 2004 | This printer log tracks data including page count, username, time and | T
+- TripleTee CheXpy | 2003 | a utility for developers who use Microsoft Visual SourceSafe. In the | B
+- SeasonPlanner - 2004 | 2004 | build team rosters, schedules, and preview articles. Before an event, you | L
+- Rautha's Dice Roller | 2003 | generates pseudo-random numbers to simulate the rolling of dice. This program | G
+- Wx Plotter | 2004 | view the weather anywhere in the world in real-time. You can | A
+- Intrance Motion Detector | 2004 | This surveillance program detects motion, using your Web cam, video camera, | G
+- ISYS - desktop | 2003 | This data search engine can find and display information from 125 | L
+- My Photo Site | 2003 | publish your photos on the Web. It can connect directly to | B
+- ProTecSoft VoiceMate | 2003 | provides text-to-voice conversion from any Windows application. | L
+- Express Dictate | 2004 | This PC based voice recorder works like a dictaphone and a | L
+- Auqio Sound Studio | 2003 | This audio recording program allows you to capture sounds as they | L
+- Word Construction Set | 2003 | Students select a building to construct. They then enter the Word | L
+- Looking Glass | 2003 | a geometric optics construction set that allows students to create and | L
+- DVD and CD Cover Print | 2004 | tool allows the user to load DVD cover art and print | L
+- Multi Site Search Professional | 2003 | search multiple search engines and Web sites in a single click. | L
+- Game Show Wizard | 2003 | This tool allows teachers and presenters to enter questions, answers and | B
+- Desktop Diet | 2003 | work together with Pocket Diet or Pocket Workout if you have | T
+- enable Guitar Tuner | 2004 | an instrument tuner and metronome for high-precision tuning and interval timing. | N
+- Shooting Sports Software | 2003 | track your shooting performance over time and have an idea as | T
+- D'Accord Keyboard Chord Dictio | 2004 | With D'Accord Keyboard Chord Dictionary, you can browse, play, and print | N
+- Answering Machine Software - E | 2004 | This voice mail and computer answering machine program picks up your | L
+- Easy Go Back | 2004 | This add-on allows you to navigate the browser back and forward. | L
+- Spell Catcher Plus | 2004 | This spell-checking and writing tool works with all Windows programs including | A
+- Orbiscope meta search | 2004 | a meta-search engine and Web site monitoring program. It allows you | L
+- Karaoke-to-Text-with-Chords | 2004 | This musical program retrieves texts of songs from karaoke files and | G
+- MonkeyPhoto | 2003 | create photo cards with digital frames. You can add sepia, black-and-white | L
+- International Clock | 2004 | This customizable clock offers an unlimited number of clocks for any | A
+- Crystal Player Professional | 2003 | This video player features a variety of audio and video filters, | L
+- Workspace Macro | 2004 | Create and schedule macros using this keyboard and mouse macro recorder. | L
+- ProGuard | 2004 | specify who can start specific applications, and which applications and file | L
+- Magic Translator | 2004 | Translate words, sentences, passages, Web pages and Web sites between 11 | A
+- WebTweezers | 2003 | system lets you visually extract only the content that you want | L
+- ZoneTrekker | 2004 | view world clocks, time zones, a day and night map, and | T
+- FotoOffice | 2004 | burn digital photos to a slideshow video CD with background music. | L
+- NewsPiper | 2004 | an RSS/Web news reader and news ticker in one environment. This | G
+- ActiveTracker | 2003 | This plug-in adds additional features to Web mail services like HotMail | L
+- ChemPaster | 2003 | Allows you to create documents full of chemical structures. It support | N
+- SeaTTY | 2004 | gives you access to weather reports, navigational warnings and weather charts | A
+- ImageDB | 2003 | This helps you organize your images using a hierarchy of categories | T
+- Biorhythm Expert | 2003 | Analyzes your personal and partner compatibility biorhythms based on birth date | G
+- History Collector | 2003 | This Internet Explorer plug-in memorizes the contents of pages that you | K?
+- Hot Keyboard Pro | 2004 | assign hotkeys for repetitive tasks such as frequently used text phrases | L
+- TaskForce | 2003 | This task scheduler allows you to schedule downloads, shutdowns, reminders, prog | T
+- Picture This Text | 2003 | recreates images as accurately as possible using only the alphabet on | L
+- Learn Chinese 2003 | 2004 | With this Chinese language program, you can create your own word | L
+- Racing Buddy | 2004 | Organize, plan and analyze your workouts, racing and daily activities. You | T
+- BrilliantPhoto | 2004 | helps you organize digital photos. You can assign subjects, locations, events | T
+- ezimailer | 2003 | creates e-mails that customers can actually buy or pay from. It | B
+- Mediasonde | 2003 | an MP3 player has a library and a spectrum analyzer display. | L
+- Lakhei Photo Album | 2003 | Create photo albums with thumbnail pages and links. | L
+- BabyCharts | 2003 | an application for parents of infants and toddlers who want to | L
+- MemoryLifter | 2003 | a memory-building flashcard program for vocabulary memorization and language ski | L
+- MereSurfer 2003 Professional E | 2003 | kills bad pop-ups, fixes Web bugs, clears tracks of Internet activity | L
+- SimKey | 2003 | allows users to perform various mouse tasks with the keyboard. You | L
+- Primitive Painter | 2003 | This playful program helps kids learn to use the mouse properly | L
+- EXEtract Images | 2003 | a tool for searching and extracting icons, cursors and bitmaps from | L
+- Best Resume | 2004 | automatically generates a resume based on the information that you enter | A
+- OddsPlus | 2001 | handles fixed-odds betting. It is primarily designed for doubles, trebles and | L
+- Q | 2003 | a voice command program, allowing you to send e-mail, search the | A
+- Audiobookmaker | 2003 | read text out load, and you can save the audio as | L
+- MediaTracer | 2003 | a multi-user digital photo album and database designed to retrieve and | B
+- Aquarius Soft PC Lock Up Profe | 2003 | This PC access control and parental control software lets you control | N
+- Quintessential Player | 2004 | rips and encodes MP3 files. You can also use it to | T
+- YoGen Audio Recorder | 2004 | a real-time MP3, WMA and WAV audio recording software. You can | L
+- Test Constructor | 2004 | a universal program for testing knowledge. The program can be used | L
+- Talisman and Ritual Maker | 2003 | Create talismans using a set of preset images for each part | L
+- School Attendance Keeper | 2003 | Handles classroom attendance requirements of public and private schools of all | B
+- Double Happy | 2003 | run social doubles events for tennis or any activity where two | P
+- SuperBot | 2003 | downloads entire Web sites automatically, and saves them on your computer. | L
+- AmiPic ShareMaster | 2004 | a Usenet reader, Web search, download tool and image viewer. | P
+- Egg | 2004 | a countdown timer, programmable from 1 second to 99 hours. It | T
+- SannySoft Caller ID | 2003 | uses your modem to determine Caller ID. It has various alert | L
+- SurfOffline | 2004 | This offline browser can download up to 100 files simultaneously, saving | L
+- Conference Console | 2003 | This voice conferencing program can support up to 8 simultaneous connections | P
+- FlexiStak | 2003 | This Windows flashcard program lets you make as many cards as | L
+- Seruku Toolbar | 2004 | This Internet Explorer plug-in maintains an indexed local cache of every | K
+- Mahalosoft BionicSpider | 2003 | group and hide any number of windows, and remove them from | L
+- Music Publisher | 2003 | This music notation software allows you to control the score-writing process | N
+- Chinese Practice | 2004 | helps you learn Chinese. It offers text-to-speech synthesis, multimedia features | A
+- Blair Reader | 2003 | The Blair Reader grabs text off of any web page that | L
+- DevPlanner | 2004 | This personal planning and time management tool allows developers to view | B
+- Personal Trainer One | 2003 | a comprehensive food, exercise and weight management software package. A food | T
+- Free Cellular Alarm Clock | 2004 | This will use your cellular phone to call you with a | T
+- StarSoft SlideShow | 2003 | creates presentation slideshows from digital photographs and images. It is usefu | L
+- Z-Tuner | 2003 | a configurable twelve-window pitch tuner and music analyzer. You can select | N
+- iCarousels Visual Web Collecto | 2003 | a bookmark manager, off-line browser and site explorer integrated into a | L
+- PhotoPhilia | 2004 | This allows you to browse and organize your digital photos. You | T
+- Guitar Sidekick | 2003 | This all-in-one utility for guitarists includes a tablature editor and composer | N
+- HindiTrans | 2003 | an English-to-Hindi translator with an editor. It has no Hindi font | N
+- GymPad | 2003 | Track your work-outs, body weight, body part measurements and heart rate, | T
+- Actual Title Buttons | 2003 | minimizes, maximizes and restores windows. It extends window manipulation capabi | L
+- Web Album Creator | 2003 | This tool builds photo albums for the Web. You can group | L
+- River Past Audio Capture | 2004 | Record audio for CDs, MP3 players, Internet streaming, or record audio | L
+- WinSpeedUp | 2003 | tune and optimize the Windows environment. With WinSpeedUp's access to Windows' | L
+- Picture Tools | 2003 | This Internet Explorer plug-in assists you in browsing picture galleries on | L
+- Trailerpark QT PC | 2003 | This QuickTime multimedia list player facilitates organization of multiple video | L
+- Web Translator | 2004 | This online translation program supports English, French, German, Spanish, Itali | A
+- PhotoPrinter | 2003 | automatically arrange and print one or more photos. Album tools allow | L
+- TeamTalk | 2004 | an Internet-based voice conferencing application that allows you to talk to | P
+- MP3 Audio Recorder | 2003 | a sound-recording and playing program. With it you can record sound | L
+- flashLight Designer | 2003 | a drill and practice utility designed to aid developers in preparing | B
+- A2Z Gradebook +Plus | 2003 | This gradebook stores grades, calculates averages and generates reports. It supp | B
+- Feature Creature | 2003 | This automated feature downloader enables you to retrieve online RSS Feeds, | L
+- PEST - The Personal Exam Self- | 2003 | a tool for creating quizzes and exams. You can use a | B
+- Personal Time Manager | 2003 | This schedule and time log manager allows you to execute a | T
+- Talking Dictionary | 2003 | converts text to audio. | A
+- Grab-A-Site | 2003 | a file-based offline browser that combines speed, stability and filtering capabi | L
+- NetNose Toolbar | 2003 | Use this to query multiple search engines, including Google, Teoma, Alltheweb, | L
+- CallRecorder | 2003 | record and save phone conversations using your PC. It can also | L
+- typesmart | 2003 | teaches you keyboard skills in an eight-step process, incorporating the latest | L
+- Photo Guru | 2003 | import photos from your digital camera or CD. Once organized, you | T
+- Gallery Constructor | 2004 | builds customizable online image galleries from your digital pictures. It is | L
+- ndxCards | 2004 | save notes and organize them using keywords, sources and authors. You | T
+- SwizzTool | 2004 | Create alarms that either display a message, play an alarm signal | L
+- 2Quiz | 2003 | a quiz-authoring tool for teachers and students. You can create your | B
+- Ace Buddy | 2003 | read any text in any window. It can also play plain | L
+- ZoneTick World Time Zone Clock | 2004 | This clock replaces your system clock and provides several time zones. | A
+- GetBot | 2003 | This download manager recovers broken downloads from errors and busy servers, | B
+- Ideaspad | 2004 | helps you to organize and manage your notes, information, and documents. | T
+- SilentPrint | 2003 | Copies documents that require printing to a Windows folder that has | L
+- Word Stone Dictionary | 2003 | This electronic dictionary helps you translate in European languages. It contain | A
+- Noone's VCD Player | 2004 | Insert a VCD, click the icon, and the program does the | B
+- T-Schedule | 2003 | a multi-purpose alarm clock. It starts music or programs, shuts down | L
+- Play Guitar | 2001 | designed to teach you how to play guitar. It also suggests | B
+- Step-By-Step Note Teacher | 2003 | a tool for learning, practicing and enhancing abilities for reading musical | B
+- Dogpile Search Toolbar | 2004 | This toolbar piles all of the leading search engines into one, | L
+- Clean 'n' Go | 2004 | clean your keyboard, mouse and screen while applications are running. | L
+- BabyShield | 2003 | disables the mouse and keyboard so that inadvertent keystrokes, mouse clicks | N
+- INetAlertView | 2004 | a Web cam security program for the home or business. You | G
+- Fitness Assistant | 2003 | helps you track your calorie intake and activity habits, making the | T
+- NetNote | 2003 | an electronic post-it note program. Network capabilities allow you to send | T
+- Findit-Quick Search Bar/Popup  | 2003 | Stop unwanted pop-ups and pop-unders, and use the toolbar to get | L
+- iMiser Web Organizer | 2003 | Use this software to save and organize Web pages, links, e-mail, | T
+- Semantic Enhancer ToolBar for  | 2003 | This toolbar enhances Google searches. It displays and highlights complete answe | L
+- ThaiTrainer111 | 2002 | helps you learn the Thai language independently. It includes phonetic writing | L
+- Post-it Software Notes - Lite | 2003 | This post-it note program provides reminders on your computer desktop so | T
+- SalStat | 2003 | an application for scientific or business statistical analysis. It can perform | N
+- Spherical Alarm | 2003 | This alarm clock uses text messages, sounds or a combination of | L
+- Chromatia Tuner | 2003 | a chromatic m | N
+
+## Part 4. Tucows, Palm, Pocket PC, Psion and Newton programs with the top rating of five (653 rows)
+
+- Webster's Encyclopedia | 1999 | the full text of Webster's Encyclopedia. It was originally 45 MBs, | G
+- pTravelAlarm for Palm-Size | 2000 | Some of us need a little more than a wake-up call | L
+- Smart Find | 2000 | Smart Find allows you to search the contents of your Psion | N
+- PocketNav | 2001 | If there's one thing about Pocket PC devices, it's that they | L
+- MovieCub | 2000 | Moviecub is an application that allows movie lovers to see weekly | L
+- HandyZIP | 2002 | HandyZIP is a useful compression and decompression utility for users of | L
+- pTravelAlarm | 2000 | Some of us need a little more than a wake-up call | L
+- PicturePerfect | 2001 | PicturePerfect is an image viewer for your Pocket PC. View pictures, | L
+- Resco Keyboard | 2001 | A keyboard-input replacement that Pocket PC users are sure to enjoy! | L
+- GismoContacts | 2000 | GismoContacts is a contact-managing application with a pleasing, easy-to | T
+- Change Appointment Timezon | 2000 | Change Appointment Timezone changes -- you guessed it -- appointment tim | T
+- PackMetrics Professional | 2001 | A versatile utility for conversion between any metric and United States | A
+- Pocket ESP (Equation Solve | 2000 | PocketESP (Pocket Equation Solver Program) allows you to enter equations | L
+- XmasList | 2000 | So, it's Christmastime, and you have so much to remember. Why | L
+- WinEpoc | 2004 | Windows-like desktop for your pocket computer. It allows you to: Divide | N
+- eUpdate | 2000 | eUpdate lets you browse the headlines of the Building Industry eUpdate | G
+- Pocket Cook Deluxe Web Edi | 2004 | synchronizes with the Pocket-PC-based software, allowing recipes to be t | A
+- Ink Spot | 2003 | If you'd like to keep up with your favorite newsgroups while | P
+- FastReader | 2001 | help you read faster by using a technology called Rapid Serial | L
+- IntelliTimer | 2001 | keep track of timed events. The new Tri-Timer display provides three | T
+- CleanIt | 2001 | CleanIt searches for orphan files were left behind when you uninstalled | L
+- ContactViewer | 2001 | ContactViewer provides a slew of niceties, such as allowing someone to | T
+- Travel Data | 2002 | Using this application, you can keep all of the details of | L
+- Coola Right Click | 2000 | Coola Right Click lets you use your MyCoola capabilities to add | L
+- PocketDice | 2001 | Instead of lugging a bag of 10,000 dice around (or swiping | G
+- nArchive | 2000 | nArchive allows you to compress and restore all of the files | L
+- PPCSokoban | 2000 | In PPCSokoban, you play the role of a stock person that | L
+- Worldroom Guides-to-Go - B | 2000 | If you plan on traveling to Beijing, China, this is one | G
+- Worldroom Guides-to-Go - H | 2000 | If you plan on traveling to Hong Kong, this is one | G
+- HandyZIP | 2003 | compression and decompression tool Pocket PC users. It lets you view, | L
+- Pocket Workout | 2003 | provides a complete workout management solution. Keep track of workouts | T
+- Thumbscript | 2000 | great program. It will help you learn the correct way to | L
+- Where2Go Public Restrooms  | 2000 | Where2Go will help you out in your time of need. If | L
+- Food and Drink | 2000 | Food and Drink by Rovenet, will help you decide: What to | A
+- nPorta | 2000 | nPorta allows registered nPorta.com users to get the most comprehensive | L
+- 1-800-TAXICAB | 2001 | 1-800-TAXICAB allows you to order a taxi right from your handheld. | L
+- palmSlate | 2001 | Check out this application for filmmakers! This program lets you store | B
+- Air Santa Claus | 2000 | Air Santa Claus will let you track Santa on Christmas Eve. | L
+- StockBoss | 2000 | StockBoss, you get real-time wireless access to the stock market and | L
+- Soundloads Music Encyclope | 2000 | Soundload's Music Encyclopedia will let you wirelessly search for an art | G
+- Gift Memo Organizer | 2000 | wonderful application will let you enter anything you need to know | T
+- Traveler's Palm Pack | 2001 | collection of four applications that will help you when you travel. | T
+- QtrCrazy | 2000 | will allow you to keep track of the U.S. Mint quarters. | T
+- Pocket Diet Tracker | 2003 | Do you want to lose weight or improve your health? Pocket | T
+- PixScreen Lite | 2000 | Enable your Pocket PC to view images captured as PixAround Scenes. | L
+- Lister | 2001 | Lister is an ExAb plug-in (and Macro5 macro) that lets you | L
+- StickyKeys | 2000 | StickyKeys is a simple application that changes your Function, Shift and | T
+- Psi-Mapper/Oz | 2000 | Psi-Mapper/Oz is a freeware Geographical Information System. A Geographi | L
+- Northwest Airlines | 2000 | Northwest Airlines allows users to view any information that may be | L
+- PE File Explorer | 2001 | If you're always looking for another file explorer, give PE File | L
+- Garrett Popcorn Shops | 2001 | Garrett Popcorn Shops gives you the wireless opportunity to order a | L
+- Ginger | 2001 | will let you carry a storyboard around with you, using your | B
+- Ginger (Mac) | 2001 | will let you carry a storyboard around with you, using your | B
+- Monkey Math | 2001 | great way to practice your math skills. Targeted toward a younger | L
+- Booyah Beam | 2001 | beaming application will let you not only beam a text message, | L
+- Group Lotto | 2001 | Group Lotto gives you seven opportunities to win millions of dollars | L
+- PsiLOC PRO | 2001 | PsiLOC is a package that fully integrates with the system and | L
+- PsiLOC PRO | 2001 | PsiLOC is a package that fully integrates with the system and | L
+- Assignment | 2001 | handy application that keeps track of your assignments. You can input | T
+- Photo Hunt | 2001 | lot of fun. Once I started playing it, I found it | L
+- Nappy | 2001 | Nappy is a Napster companion that can keep track of songs | T
+- Lesson Plan (PC) | 2001 | Lesson Plan gives you the ability to keep and edit lesson | B
+- IrSketch | 2001 | Doodle on images taken from your computer. Just Hotsync the picture | L
+- Lines | 2001 | might sound easy; it's not. You have to line up five | L
+- Tube New York City | 2001 | Tube New York City puts a map of the New York | L
+- Alarm Collection | 2001 | Now you can have several different alarm sounds on your handheld, | T
+- Read@Speed | 2001 | If you're interested in speed reading, test out this application. Read@S | L
+- X-Master | 2001 | X-Master works just like Hackmaster. It competely takes over Hackmaster | L
+- MonkeyAlarm | 2001 | alarm application has a tune for just about everyone. Something from | L
+- Los Angeles Times | 2001 | Los Angeles Times is available for your handheld. This updated version | L
+- Turkish EPOC | 2001 | Turkish EPOC will localize your device into one suitable to support | N
+- PSILoc Central European Lo | 2001 | PsiLOC is a package that fully integrates with the system and | L
+- PSILoc Cyrillic Localisati | 2001 | PsiLOC is a package that fully integrates with the system and | B
+- PSILoc Western Localisatio | 2001 | PsiLOC is a package that fully integrates with the system and | B
+- PSILoc Greek Localisation | 2001 | PsiLOC is a package that fully integrates with the system and | B
+- VetMemo | 2001 | geared toward vets but it would be useful for anyone with | B
+- A+ StudentAid | 2001 | great for keeping track of homework, tests, projects and schedules. It | T
+- Flash Format | 2003 | Get detailed information and statistics about your storage cards, includ | L
+- Chalk | 2001 | Attention all writers and storytellers, this is the application for you. | L
+- PocketRocket! | 2001 | Yes, thats right. This application puts fireworks on your handheld. You | L
+- PalmProject | 2001 | PalmProject comes with task/milestone date setting, exporting or importi | L
+- URL Saver | 2001 | Keep track of those important URLs. You can also categorize URLs. | T
+- Top Ten Lists | 2001 | Keep track of the top ten movies, albums or television shows | T
+- PocketClipPrint | 2002 | PocketClipPrint prints text and images copied to the clipboard. Simply g | L
+- Diet Helper | 2002 | Dieting can be tough, but if you have this little helper | T
+- Meeting Doodles | 2001 | Simply use your stylus to draw a picture or write. You | L
+- YadaYada | 2001 | features a unique interface that will delight just about anyone. Yada | L
+- Boolistic | 2001 | Boolistic is an Internet search that is done directly from your | L
+- QuizWiz | 2001 | What's the capitol of Michigan? The choices are: Lansing, Detroit and | G
+- Philippine Maps Set 2 | 2001 | Ever want to visit the Philippines? Well, if you go, you | G
+- Philippine Maps Set 1 | 2001 | Ever want to visit the Philippines? Well, if you go, you | G
+- Aquapilot | 2001 | Do you keep the company of fishy companions? This application might | L
+- Holiday Helper | 2001 | If you're going on a trip, this application could be handy. | L
+- Mocha W32 Keyboard | 2001 | Imagine no more pecking at the little keyboard, no more playing | L
+- Dollar Rent A Car | 2001 | Dollar Rent A Car puts a little time back into that | L
+- HowLongToGo | 2002 | Do your children incessantly ask, "Mom, how long til my birthday?" | T
+- 555 Directory Assistance | 2001 | 555 Directory Assistance allows you to search the telephone directory li | L
+- PocketWatch+ | 2001 | If you're looking for a clock for your handheld, check out | L
+- City Scene | 2001 | When traveling, it's always nice to keep records of the special | L
+- Cresotech PocketPoint | 2001 | Cresotech PocketPoint is a simple slide show program. All you have | L
+- PalmCloser | 2001 | well thought out application is full of useful questions and information | L
+- P-Fax International Editio | 2001 | popular fax application for Palm OS devices has gone global. You | L
+- AquaTrac | 2002 | re is nothing "fishy" about this application. The Word document that | L
+- Stock Management System WM | 2001 | great tool if you need to create or manage stock portfolios. | L
+- NotWired Mobile Office | 2001 | NotWired Mobile Office gives you mobility, while still allowing you to | L
+- GeoView Mobile | 2001 | interactive map application. It includes zooming and a comprehensive men | L
+- ITN / Euronews | 2001 | ITN/Euronews brings you up-to-the-minute news all day long. The ITN port | G
+- T.G.I. Fridays | 2001 | finds T.G.I. Fridays locations in the United States, the United Kingdom | L
+- Small Talk | 2001 | If you're looking for an application that will blast you into | L
+- PlanIt! | 2001 | Do you have a green thumb? If you'd like to keep | T
+- Keyboard Hack II | 2001 | Combining numeric and alphabetic keypads, this easy-to-access internatio | L
+- Lube Log | 2002 | Keep a history of each vehicle along with a log of | T
+- TVplus | 2002 | What is worse than missing your favorite television program? Well, my | L
+- SalaryExpert | 2001 | SalaryExpert is the ultimate application for comparing your salary, bonu | L
+- vCal | 2001 | vCal is a fantastic utility designed to let EPOC users work | N
+- PocketPixPrint | 2002 | Print BMP, JPG, GIF and PNG images from your Pocket PC. | L
+- FretTrainer | 2001 | guitar can be played right on your device! This application is | N
+- MultiIE | 2001 | MultiIE does pretty much what it sounds like it does. If | L
+- BestNetCall | 2001 | Equally applicable to both consumers and business users, BestNetCall is | L
+- TelePost Wireless Conferen | 2001 | TelePost Wireless Conference Center gives you conference capabilities an | P
+- IQ Test | 2001 | Take a true European IQ test to find out how smart | A
+- Shopper | 2001 | Shopper is a simple to use application that won't leave you | L
+- Palm-Job | 2001 | great application for anyone searching for a new job. It keeps | T
+- TravelMate | 2001 | Travelmate is the perfect traveling companion for business people on the | L
+- AudioCDbase | 2001 | great for tracking your CDs and videos. Whether you are renting, | T
+- Meeting Manager | 2001 | Meetings -- you either love 'em or hate 'em! If you | L
+- OPLprot | 2001 | Need to protect your program from reverse decompilation? Look no further | L
+- iambic Mail | 2001 | the best way to get your mail from your PC to | L
+- dpSync | 2002 | dpSync for WAB Lite works with HotSync to synchronize e-mail addresses | L
+- Quicken.com Mobile | 2001 | Quicken.com Mobile gives you the flexibility to track your investments u | T
+- BlueTie | 2001 | BlueTie members can now access all of their online applications using | L
+- QuickCalendar | 2001 | QuickCalendar brings monthly calendars into view with a single tap on | T
+- The Big Day | 2001 | must-have when it comes to planning any big event. You can | T
+- The Poplet Kit | 2001 | unique software is especially for creating and configuring Poplet module | L
+- Must-I | 2001 | Must-I is a simple way to keep handwritten notes or to | T
+- Deep Thoughts | 2001 | Deep Thoughts will bring inspirational thoughts and words of wisdom to | L
+- RecBin | 2002 | If you've ever accidentally deleted something that you needed, you could | L
+- Vindigo (Mac) | 2002 | Vindigo transforms devices into personal navigators for multiple cities. | L
+- Cubik | 2001 | Twist, turn and manipulate your way to get this scrambled cube | L
+- Dubrovnik Tourist Guide | 2001 | nice application if you plan to visit Dubrovnik. This application has | L
+- Gophger King | 2001 | Mobile Mail is a free service that gives you access to | L
+- ATP III Cholesterol Manage | 2002 | Are you worried about your cholesterol? This application is very lengthy | L
+- PocketShot | 2002 | So you want to take a picture of your PDA screen? | L
+- TimeBox | 2001 | preset messages and set the times at which they should be | L
+- TomTom Citymaps | 2001 | map application is great for planning routes when you're in the | L
+- 5FX | 2001 | Want to show off your family photo album to friends and | L
+- MGI PhotoSuite Mobile Edit | 2001 | ble to play back video or store your images for viewing | L
+- Weights | 2001 | the ultimate application for people who like to lift weights. You | T
+- DockWare | 2001 | DockWare gives your idle desktop a new look by adding a | L
+- Flash Format | 2002 | Get detailed information and statistics about your storage cards, includ | L
+- ClipSync Pro | 2001 | Imagine, if you will, a document viewer that also lets you | L
+- Sick Call Excuse Generator | 2001 | Have you called into work so much that you're running out | L
+- CeCAD | 2001 | AutoCAD-compatible, this 3D CAD program runs on your PocketPC. There are | B
+- Total Body Fitness | 2002 | Keep track of all those measurements that you might not want | T
+- PocketPics | 2001 | PocketPics lets you view your image files on your Pocket PC | L
+- IA Album | 2001 | manage, browse, view and share your image files. Add voice-recorded mess | L
+- QuickSwitch | 2001 | cool. It allows you to assign different programs to the hardware | L
+- MiniPolis Chicago Add-on | 2001 | add-on to MiniPolis that allows you to play a Chicago version. | L
+- T-Plus Bridge | 2000 | T-Plus supports both rubber and duplicate bridge, and it recognizes a | L
+- MyScript | 2001 | MyScript recognizes your unconstrained handwriting and transforms your l | L
+- PhonePad | 2001 | Where is a piece of paper when you need one? This | L
+- UK City Maps - 3 Pack | 2001 | If you're planning on taking a trip to the United Kingdom, | G
+- MiniMidi | 2001 | unique application. MiniMidi is a MIDI mixer, and it's fully equipped | N
+- TalentTracker | 2001 | If you work for a talent agency, this application would be | L
+- IA ScreenShot | 2001 | Capture and save your screen images as BMP or JPG files. | L
+- Labor Coach | 2001 | designed to help you keep track of your labor. Labor Coach | T
+- PC-cillin for Wireless | 2001 | Let's face it; in the computer age, viruses are everywhere. Keep | L
+- $ales Stage | 2001 | Set up like Internet Explorer, this data tool allows you to | L
+- Shortcuts | 2001 | Shortcuts is a macro application that can be used either with | L
+- Smoking Log | 2001 | Are you trying to stop smoking? This data-tracking application will give | T
+- Exercise Genie | 2002 | contains over 240 different exercises and variations for you to practice | L
+- The Mark | 2001 | You are atop a building in New York City. There's a | L
+- Eagle Vision | 2001 | colorful information manager keeps track of your contacts, tasks and cal | B
+- Coolviz | 2001 | View image files and panoramic images on the go. The program | L
+- Seven Seas | 2001 | Are you brave enough to sail the Seven Seas? See if | L
+- Advanced Merchant Solution | 2001 | Accept credit cards and checks anywhere on your Pocket PC. Use | L
+- Mini Cellar Pro | 2001 | If you're looking for the ultimate wine application, stop here! This | N
+- Sunnysoft Interwrite Pro | 2001 | provides accented characters for typing, correct display of accented cha | L
+- Flashit | 2003 | If you've ever had to study for a test you might | L
+- Vintner | 2002 | keep detailed information about each stage of making wine. You can | N
+- HandMap Pro | 2001 | atlas and map viewer is full featured with advanced search and | L
+- Pocket Trip Tracker | 2001 | keeps track of automobile mileage for multiple vehicles. You can also | T
+- Memo Leaf | 2002 | works great with the memo pad that comes on your device. | L
+- UK City Maps - 3 Pack | 2001 | se UK City Maps are for use with HandMap, which is | G
+- My TV Week | 2002 | Have you ever realized you missed a television show after waiting | G
+- PocketSynth | 2001 | Musicians, or anyone who has ever wanted to write music, will | L
+- Big Red Pack | 2003 | helps you make several lists of items that you need to | L
+- Revonote | 2001 | ideal note taker and organizer if you find your desk is | T
+- CarTrax | 2003 | keep track of vehicle maintenance. You can synchronize information betwe | T
+- CNetX Pocket Slideshow | 2003 | display PowerPoint presentations on your Pocket PC. You can browse, rear | L
+- PocketConquest | 2001 | Pocket PC version of Risk that allows you to play against | L
+- Going Sale-ing | 2001 | A garage sale will bring out everyone from grandmas with walkers | L
+- La Femme | 2002 | Sometimes menstrual cycles can be a pain to keep track of. | T
+- Value 4 Money | 2001 | one of the simplest applications I have ever lain my stylus | L
+- Pocket Painter | 2001 | Pocket Painter is an image processing and painting tool for your | L
+- TecNote | 2001 | Sometimes keeping notes on your device can be a pain. With | T
+- NutriCounter | 2002 | handy application is great for anyone who is trying to monitor | L
+- QuickWrite | 2004 | Ever try to type something in a hurry, only to go | L
+- GeoAid | 2001 | reference application is great for students, geologists and petroleum en | N
+- Roster | 2001 | perfect for any club or organization that needs to keep track | T
+- Bird Identification Field  | 2001 | impressive application is a collection of dropdown menus that allow you | T
+- Photo Explorer | 2001 | Manage your BMP, JPEG and GIF files by browsing through them | L
+- Onramp Ticker | 2001 | Onramp Ticker brings you a scrolling display window that will appear | L
+- ReadThemAll | 2002 | document reader has a pause and resume feature and a status | T
+- HealthEngage Asthma | 2002 | complete way for asthma sufferers to keep collections of their health | T
+- myTravel | 2001 | perfect for people who travel excessively. With myTravel, you can keep | L
+- Birding Checklist | 2003 | If you like to watch birds, this application will help you | T
+- HealthEngage Asthma (wirel | 2001 | the most complete way for asthma sufferers to keep collections of | T
+- Pocket Controller | 2001 | use your desktop monitor, keyboard and mouse to interact with your | L
+- Pocket Explorer | 2001 | PocketExplorer is a Windows-like file explorer designed for your Pocket | L
+- ABC Flash Card | 2001 | It's not very often that you find an application that will | L
+- Insurance Possession Manag | 2002 | could be very useful if you ever need a little bit | L
+- Where2stay | 2001 | neat application that will keep track of where you have stayed | T
+- PocketExams | 2001 | portable application is easily customized with different types of exams. | B
+- Illustrations | 2001 | keeps track of illustrations that you might be able to use | T
+- Financial Tracker | 2001 | will keep track of all of your finances. It is very | T
+- The Music Teacher's Assist | 2001 | Music Teacher's Assistant is a very detailed application that will allow | B
+- Audio CD Data Base | 2003 | If you have an audio collection, this application will help you | T
+- PocketSTM | 2001 | PocketSTM is an application designed to provide some basic functions tha | L
+- Diet with UltimateCalorieM | 2002 | Watch your nutritional intake, set weight goals and determine how many | T
+- Spot Me | 2001 | Compare the two pictures and see if you can find any | L
+- Personal Swimmer | 2001 | Personal Swimmer is a must for parents, coaches and individuals who | L
+- FilePoint Pro | 2003 | Here's a file management tool that organizes your device contents just | T
+- Lesson Plan (Mac) | 2001 | lets you maintain and edit lesson plans on your handheld. You | B
+- HPC Notes | 2003 | Here is a program that is more than just a note-taker. | T
+- JobKeeper | 2001 | JobKeeper is designed so that you have all of the information | L
+- Intellisync | 2002 | synchronization program provides: Attachment support Support for Outlook | L
+- QuickCleanUp AddIn | 2001 | QuickCleanUp AddIn is a useful tool for emptying out the old | T
+- Pocket Recipes | 2001 | PocketRecipe includes a desktop portion that you can use to enter | A
+- Maxilaris Note | 2002 | drawing utility, equipped with alarm, can capture your handwritten notes | T
+- LaunchButton | 2001 | Now your contacts, calendar and direction buttons can serve a second | T
+- ACDSee Mobile | 2001 | ACDSee Mobile allows you to carry your favorite digital photos on | L
+- Resco Utility Package | 2002 | powerful trio of file utility software comes all wrapped up in | L
+- WebWhacke | 2001 | makes it possible for you to view and navigate Web pages | L
+- PictPocket | 2001 | PictPocket is a unique image viewer that supports many different types | L
+- Pocket Image | 2000 | Pocket Image is an image management program designed specifically with y | L
+- SpeedClean | 2001 | will clean out the Pocket PC files that you no longer | L
+- Listmaker | 2002 | Create multiple checklists and sort them alphabetically or by thier stat | T
+- MegaGammon | 2003 | MegaGammon gives you the opportunity to test your backgammon skills agai | L
+- Pocket Assistant | 2001 | Pocket Assistant is a contact viewer for your Pocket PC. It | T
+- Cheater | 2001 | Cheater gives you the ability to keep track of food intake | T
+- ACDSee Mobile | 2001 | Whether you want this Windows CE shareware for personal or business | L
+- Back Up and Strip | 2001 | Embedded Visual Basic 3.0 (eVB 3.0) does not remove all of | L
+- MovieStuff | 2001 | helps keep track of your movies, and listings can be viewed | T
+- XTNDConnect PC ESI-9100C-E | 2001 | will synchronize your contacts, tasks, calendar and e-mail between your | T
+- Pocket Cortona | 2001 | Pocket Cortona is a 3D browser for viewing VRML scenes on | L
+- Michelin Red Guide Europe  | 2001 | Find out detailed information about available travel accommodations befo | L
+- MyScript | 2001 | MyScript recognizes your unconstrained handwriting and transforms your l | L
+- PalmIRA | 2002 | PalmIRA retrieves information you have stored in your PDA. To find | L
+- SyncTalk FX | 2001 | SyncTalk FX allows device-to-device information exchange between all maj | L
+- SyncTalk FX | 2001 | SyncTalk FX allows device-to-device information exchange between all maj | L
+- SyncTalk FX | 2001 | allows device-to-device information exchange between all major mobile de | L
+- SyncTalk FX (WindowsCE 2.1 | 2001 | SyncTalk FX allows device2device information exchange between all major | L
+- MacroPlay | 2002 | If you perform a task repeatedly in Palm OS, now you | L
+- HPC Notes Professional Edi | 2003 | HPC Notes Professional Edition is a note organizer for your Pocket | T
+- HPC Notes Standard Edition | 2001 | HPC Notes Standard Edition is a note organizer for your Pocket | T
+- Psych Rx | 2003 | includes discussion of 99 common psychiatric disorders. The discussion o | L
+- BillQuick Palm | 2002 | llows BillQuick 2000 users to access BillQuick's time entry feature from | L
+- COMutator | 2001 | COMutator is a system tray application that lets you easily switch | L
+- Case Load Professional | 2001 | llows attorneys and other legal professionals to keep track of their | B
+- MegaGraph | 2001 | MegaGraph enables you to create artistic drafts on your device. It | L
+- Pocket ClassPro | 2001 | Pocket ClassPro makes it easy to organize all of your school-related | T
+- NetKit | 2001 | Turn your Palm into a comunication center! NetKit is a communications | L
+- TimeLog | 2001 | TimeLog has been developed to help you keep track of time | T
+- MyDates | 2001 | MyDates keeps track of all of your important dates so you | T
+- SmartLog | 2002 | this program you can view a specific flight, the types of | L
+- AccessPanel Platinum | 2001 | AccessPanel gives you the power to instantly paste phrases, contact info | T
+- Pocket ScreenSnap | 2001 | ScreenSnap to create documentation and instant presentations! Capture an | L
+- PointStart Today | 2001 | PointStart Today allows you to launch your favorite applications from th | L
+- Keep Track | 2001 | Now you can quickly and easily record all your financial transactions. | T
+- TaskPro Navigator | 2001 | progam gives you buttons that provide instant access to browse and | L
+- SailPalm | 2002 | SailPalm uses Navionics vectorial cartography. The number of charts you | N
+- MiniLedger Heavy Duty | 2002 | financial management application. | L
+- My Books | 2001 | My Books allows you to store your whole book collection on | T
+- My Videos | 2001 | MyVideos holds information like price, date purchased and length; it als | L
+- My CDs | 2001 | MyCDs holds information like price, date purchased and number of tracks. | L
+- My DVDs | 2001 | MyDVDs holds information like price, date purchased, region and other in | L
+- Pocket Cortona | 2001 | 3D browser for viewing VRML scenes on wireless devices. | L
+- PTE | 2001 | Although you might not be a chemist, you can always use | N
+- PhoneTone | 2001 | Let PhoneTone turn your Pocket PC into a speed dialer! Working | L
+- Mobile Stopwatch Deluxe | 2002 | stopwatch application for the PalmOS® platform. An alarm will sound once | L
+- Neopad Text Input Latin Al | 2001 | was formerly called "Neopad Text Input Pro Latin." If you need | L
+- Airport Codes | 2001 | contains airport codes for over 9,000 airports. Note: This program is | T
+- Master Drink's | 2001 | provides drink recipes for just about any purpose. It includes 649 | A
+- The Ten Questions | 2001 | book shows step-by-step how and when to ask the ten questions | A
+- WebCopier | 2004 | view downloaded Web sites on your Pocket PC as well as | L
+- Xylon GPS Data logging | 2001 | Xylon captures and stores large amounts of GPS information. All you | L
+- Derby Day (Col) | 2001 | Featuring colorful graphics and an easy-to-use interface, Derby Day allo | L
+- Hexacto's Bob the Pipe Fit | 2002 | Even if you don't know a socket-weld elbow from a lift-swing | L
+- Lordinium | 2001 | Lordinium is a mature Medieval RPG that features a dynamic environment | G
+- Snapture | 2003 | You can gather information and place it on your Palm device, | L
+- MiniPolis London Add-on | 2001 | Now you can play MiniPolis in London! To install this add-on: | L
+- My Pocket Installer | 2001 | My Pocket Installer is a drag-and-drop installation tool that creates co | L
+- PoQuick Money Lite | 2002 | includes 3D charts and graphs, and the look, feel and visual | L
+- Dragon Bane II | 2002 | Dragon Bane sword was found to be the only effective agent | L
+- Sentry 2020 - Essential se | 2002 | Sentry 2020 uses strong encryption algorithms to seamlessly encrypt file | L
+- Palbum | 2001 | Palbum is a photo album for Pocket PC. Unlike other similar | L
+- BlueSync | 2002 | When you hit the HotSync button, BlueSync will make a back | L
+- TinyStocks Stock Manager | 2002 | stock portfolio manager can download the latest stock information from y | L
+- Weather Manager | 2001 | innovative application that allows you to keep track of the current | T
+- Reflex (Exercise Tracker) | 2002 | stores, organizes and displays workout data right on your Palm device | T
+- Pocket Tablet | 2001 | the new handwriting recognition in Office/XP and Windows/XP or create gr | L
+- The Varta Guide | 2001 | Varta Guide provides information on hotels and restaurants in Germany, A | L
+- ExBox | 2002 | ExBox provides the capability for an infrared-enabled Palm device to exc | L
+- -E2Go- Las Vegas Event Gui | 2002 | Each E2Go Event and Entertainment Guide features locations, events and e | L
+- Pocket Flight Log | 2002 | TSE Digital's Pocket Flight Log allows you to record and track | B
+- -E2Go- New York Event Guid | 2002 | guide shows you the cool locations, events and entertainment for the | L
+- PrinterOn PocketWhere | 2003 | print or fax documents from your RIM handheld. You can use | L
+- Sketcher | 2003 | multi-purpose application for scribbling quick reminders, drawing maps o | T
+- -E2Go- San Francisco Event | 2002 | city is full of things to do, experience and enjoy, and | L
+- PrintBoy CE | 2002 | PrintBoy CE provides the convenience of readable graphical printouts of | L
+- Wine Enthusiast Guide 2002 | 2002 | Whether you're a connoisseur who needs some Merlot management in the | N
+- Muxles Muscle Map | 2002 | Muxles is an interactive, color muscle map. Learn common names and | L
+- RapidReader | 2002 | allows you to read on your Palm device. It employs speed-reading | L
+- SyncProject | 2002 | full-featured project management, project time and cost accounting appli | T
+- Recycle | 1999 | Recycle provides you with the ability to protect yourself against accide | L
+- JetKeys | 2003 | alternative keyboard based on an innovative multi-functional keys concep | L
+- Marble Worlds | 2003 | Guide your marble through the isometric 3D scenery of Marble Worlds, | L
+- ICQ | 2002 | ICQ is a user-friendly Internet tool that informs you as to | P
+- Valence | 2002 | Race against time to build molecules in your mad scientist's laboratory. | N
+- Leonardo | 2002 | vector-based drawing program for Palm OS®. It provides several line tool | N
+- FatFinger | 2002 | Enter text on your PalmOS® device with finger-sized, on-screen keyboards | L
+- Aisle Cruiser | 2003 | shopping list manager customizes your lists based on your shopping patte | T
+- Video Librarian | 2002 | index, catalogue and manage information about old and new video taped | T
+- Pocket Friendly Backgammon | 2000 | Nice graphics and smooth play ... what more could you ask | A
+- ICQ | 1998 | ICQ is a revolutionary, user-friendly Internet tool that informs you who | P
+- iBrowser | 1999 | A great web browser for color and gray scale P/PCs running | L
+- MetaStock | 1998 | View live stock charts from any stock that you want instantly | L
+- Mobile Channel Viewer | 1998 | Microsoft. Mobile Channel Viewer for Windows. CE for the Handheld PC | L
+- Mobile Channel Wizard | 1998 | Microsoft. Mobile Channel Wizard allows you to easily create a Mobile | L
+- News Force | 2000 | News Force is a Windows CE-based news client supporting both on- | G
+- PalmBrowser | 1999 | New version includes features such as bookmarks, navigation, fullscreen | L
+- Pocket IE | 1998 | Microsoft Pocket Internet Explorer is a web browser similar to Internet | L
+- MailSorter | 1999 | MailSorter 1.0 for Windows CE automatically sorts all incoming messages | L
+- AccessPanel | 1998 | AccessPanel allows handheld PC owners to easily insert pre-defined text | A
+- CeAppBar | 1998 | CeAppBar is a small application that help you get rid of | L
+- checkMoney Plus | 2003 | finance tool supports various account types, and international decimal a | T
+- Fitaly Keyboard | 1999 | Fitaly Keyboard for the Palm-Size PC is an ergonomic replacement for | L
+- JETCET PRINT | 1998 | ability to print COLOR documents from a Windows CE-based Handheld PC | L
+- Pocket BizCalc | 1999 | the full working demo of Pocket BizCalc for Windows CE. This | L
+- ObjectStore PSE | 1998 | ObjectStore PSE and PSE Pro for Java customers can now deploy | L
+- PocketC | 1999 | PocketC is a development tool for handheld devices. You can develop | L
+- RegEditCE | 1999 | Registry editor for Windows CE. Similar to the Windows 95/NT registry | L
+- Registry Explorer | 1999 | Registry Explorer for Windows CE is designed to bring the traditional | L
+- Auto99 | 1999 | Auto99 helps manage car information. Track your odometer, bills, fuel mi | T
+- CompanionLink Express | 2002 | CompanionLink is a fast and easy synchronization system that exchanges d | L
+- Dollars and CEnts | 1999 | Dollars and CEnts for Windows CE 2.0 supports multiple accounts, transfe | L
+- Meeting Minutes Manager | 1999 | Meeting Minutes Manager is designed to reduce the time consumed when | L
+- Outliner | 1999 | hierarchical organizer for Windows CE machines. Lets you stay organized | T
+- Pocket Finance | 1999 | No more having to remember how much you got when you | T
+- Streets 98 Exporter | 1998 | add-on program for Microsoft's Streets 98. Streets 98 allows you to | L
+- Pocket Unzip | 1997 | An extraction utility for archives compressed with the .ZIP format. | L
+- WceLHA | 1998 | Decompress .LZH files directly from your handheld with ease. | L
+- AutoGraph | 2001 | Create complex graphs with ease right from your handheld and copy/paste | L
+- CCRegEdit | 1999 | CCRegEdit is a registry editor for Palm PCs running Windows CE | L
+- CoverMe | 1999 | CoverMe! allows you to quickly erase any of the many 'histories' | L
+- DState | 1999 | Find out how much free program and storage memory is left | L
+- IrDesk | 1999 | IrDesk is the first file/folder transfer program for Windows CE in | L
+- KeyMaster | 1998 | KeyMaster lets you easily remap the 12 hardware keys of the | L
+- SpaceWatch | 1998 | Find out which files are taking up the most memory on | L
+- HardCopy | 1998 | Take screen shots of windows on your handheld and place them | L
+- SnapIt | 1999 | Take screen shots of your handheld computer screen without any hassles. | L
+- AlarMe | 2000 | AlarMe is a full featured alarm clock and timer for Windows | L
+- DeClock | 1999 | Turn your handheld into a color desktop clock with the ability | L
+- oPenStop | 1998 | oPenStop contains a Stopwatch with laptime listing, a countdown timer, a | T
+- Startler | 1999 | Startler is a full-featured clock utility for Windows CE palmtop devices | L
+- ActiveSync 3.1 | 2001 | ActiveSync. 3.0 (formerly CE Services v2.x) is the latest and significan | L
+- Cassiopeia Service Pack | 1997 | file fixes a power drainage problem. Note: This program was intended | T
+- HPC Notes Service Pack 1 | 1998 | PhatWare released Service Pack 1 for HPC Notes 2.02 (SP-1). The | T
+- HP Software Patch | 1998 | Software patch for HP-620LX. Note: This program was intended for use | T
+- Velo Performance Accelerat | 1998 | Velo Performance Accelerator software allows your processor to access th | L
+- VGA Card Software | 1998 | Enable your Velo to use VGA Cards. Note: This program was | T
+- WinCE 3.0 Service Pack 1 | 1999 | sevice pack will enhance the following applications for all Windows CE | L
+- WinCE 2.0 Service Pack | 1998 | Windows CE 2.0 Service Pack #1 improves the performance and reliability | L
+- Windows CE Services v2.x t | 1998 | Microsoft Windows CE Services 2.2 update makes the Windows NT 4 | L
+- CalliGrapher | 2001 | CalliGrapher offers natural handwriting recognition technology for all s | L
+- InScribe | 1998 | InScribe lets you enter text and numbers by dragging your stylus | L
+- MMM Sticker | 1999 | MMM Sticker allows you to open up small windows with calendars, | T
+- NoteWriter | 1998 | Centrivex NoteWriter is an easy-to-use program that makes it easy to | L
+- QuickNotes Pro | 1998 | QuickNotes Pro allows you to jot down notes in a matter | T
+- Pocket PowerPoint Editor | 1999 | Now you can make your own presentations or edit existing slides | L
+- Power Supply Properties | 1999 | control panel will give more settings than usual on most Windows | L
+- Screen Saver Engine | 1998 | Get one step closer to that Windows 95 laptop feeling with | G
+- UniKey | 1998 | UniKey offers you the ability to easily access all of your | L
+- Voice Recorder | 1998 | Add voice support to your handheld computers. Use it to create | T
+- Microsoft PowerToys | 1999 | Test | L
+- Palm Explorer | 1999 | Palm Explorer is a much needed storage system explorer for your | L
+- Sentry 2020 - Essential se | 2002 | uses strong encryption algorithms to seamlessly encrypt files as they ar | L
+- Z-Flash | 1998 | Z-Flash arranges text in a two column format. This allows you | L
+- BookReader | 1998 | Everyone knows by now that the Newton can do incredible things, | N
+- ExtraExtras | 1997 | ExtraExtras adds new functionality to the Extras Drawer by adding three | L
+- FreeStyle | 1996 | complementary recognizer to the OS recognition for both Newton 1.X and | N
+- Newton Press Updater | 1998 | Newton Press is useful desktop or laptop software that provides connecti | N
+- Newt Tools | 1996 | Frustrated by restarts and a lack of management tools? Newt Tools | L
+- PageNow | 1996 | a serial or PC card modem, you can send text messages | L
+- Prefs Cleaner | 1996 | In many cases, when a program is deleted from your Newton, | N
+- ProofRead | 1998 | ProofRead is a search and replace utility for the Newton. | N
+- QuickFind | 1996 | QuickFind 3.0 enhances the Find function of the Apple Newton MessagePad | N
+- Services | 1998 | this addition to the configuration in the settings of your Newton, | N
+- SpellWorks | 1998 | SpellWorks is an enhancement to the NewtWorks word processing applicatio | A
+- Sticky Newts | 1997 | Styled after the familiar form of a sticky note, Sticky Newts | T
+- SysPatch | 1998 | small extension that solves the infamous -10061 error and another bug | L
+- TrashPak | 1995 | TrashPak lets you quickly remove Packages and Soups from the internal | L
+- WriteHere | 1998 | WriteHere is a complete handwriting recognition and text editing solutio | L
+- Newtonlink | 1998 | Newtonlink is a program that transfers data between an Apple Newton | N
+- Scrapbook | 1996 | Scrapbook is a way to view and sort frequently used images | L
+- DateMan | 1998 | DateMan is the complete Contact Management Solution for the NewtonOS. Da | T
+- Life Balance | 1996 | Life Balance is software for the Newton that helps people with | N
+- MoreInfo | 1998 | MoreInfo can be classified as an integrated contact manager, but actuall | T
+- Notion | 1998 | Notion helps you organize both business and personal information. Busine | T
+- PIMple | 1998 | PIMple is a small Calendar view. First and foremost, PIMple allows | T
+- Periodic Table | 1997 | Period Table adds a complete list of elements to your formulas | N
+- EnRoute | 1998 | fact that it is full of features and a new Multi-POP | L
+- Eudora Pro | 1998 | Of course, Eudora is one of the best e-mail clients on | L
+- SimpleMail | 1998 | SimpleMail is a Newton e-mail transport that lets you send and | N
+- Backlight Plus | 1998 | Have a backlight button in one of the four corners of | N
+- Silk | 1998 | main purpose of Silk is to quickly toggle the backlight for | N
+- EETransfer | 1997 | EETransfer is a full-featured, fully scriptable Newton 2.xx program from | N
+- PackageBuddy for Windows | 1997 | Quite simply, PackageBuddy adds Package exporting ability to your Newton | N
+- Enye | 1996 | Enye is a Newton-compatible package designed for rapid look up of | N
+- PowerTrans | 1997 | multilingual, customizable translator and portable vocabulary trainer is | A
+- SmallTalk | 1997 | SmallTalk is the world's first two-way foreign language translation soft | A
+- EETransfer | 1997 | EETransfer is a full-featured, fully scriptable, Newton 2.xx program fro | N
+- NR404 | 1998 | NR404 is a drum machine/beatbox for the Newton MessagePad. Features incl | N
+- PowerRecorder | 1997 | PowerRecorder turns the Newton's power switch into a record button. Powe | N
+- Sound Off | 1998 | Sound Off for the Newton is an application that allows you | N
+- Alice's Adventures in Wond | 1999 | the Newton version of Lewis Carroll's Alice's Adventures in Wonderland. | N
+- The Adventures of Hucklebe | 1997 | the classic tale of a boy's journey down the Mississippi. | G
+- The Adventures of Tom Sawy | 1997 | the classic tale of a boy's childhood growing up on the | G
+- Aesop's fables | 1999 | contains more than 80 of Aesop's beloved fables. | G
+- Atilla | 1999 | Attilla the Hun. | L
+- Beowulf | 2000 | the Old English epic. | G
+- Call of the Wild | 1994 | the classic tale of the American tundra. See the world through | G
+- Heart of Darkness | 1993 | bout a seafarer, Marlow, who is sent to the interior of | L
+- The Jungle Book | 1993 | the classic tale of the wolfboy Mowgli. | G
+- Kidnapped | 1994 | Stevenson conveys to us the life of a Highland rogue in | L
+- Last of the Mohicans | 1996 | Travel with Natty Bumpo in the frontier of New York state. | L
+- The Legend of Sleepy Hollo | 1994 | Washington Irving's classic tale of a Icabod Crane and the headless | G
+- Les Miserables | 1996 | the classic tale of a criminal changed to a good man | G
+- Moby Dick | 1997 | Captain Ahab engages in a mad, obsessive quest for Moby Dick, | L
+- The Odyssey | 1997 | classic Greek tale of Ulysses' travels in the Mediterranean. | L
+- Tale of Two Cities | 1994 | the classic tale set during the French Revolution from the perspectives | G
+- The Three Musketeers | 1998 | the classic French swashbuckler tale. | L
+- The Wizard of Oz | 1997 | the classic tale of Dorothy, the Scarecrow, the Tin Man and | G
+- Button Package | 1996 | collection of nine buttons with different purposes. The buttons can be | T
+- Cliphoard | 1997 | Cliphoard is a preferences panel that allows you to set the | L
+- i++ | 1997 | i++, you can customize the menu shown when tapping an "i-Button." | L
+- More Folders | 1998 | More Folders lets you add unlimited and hierarchical folders to your | L
+- Super Names | 1998 | Super Names enhances the standard card file. It adds name tags | L
+- ChatBuddy | 1998 | IRC is a text based way to participate in real-time discussion | P
+- Ink Spot | 1999 | Ink Spot is the offline news reader that allows you to | G
+- Paperboy | 1998 | Paperboy is a threaded offline newsreader that lets you easily read | L
+- Flight Info | 1997 | Record flight information as a meeting in the Newton's Dates application | N
+- Newton Aviator | 1999 | Newton Aviator aids in flight planning and includes formulas for weight | T
+- TravelDate | 1997 | TravelDate helps you keep track of your flights. In the Dates | T
+- Fax Cover Creator | 1997 | Fax Cover Creator creates customized cover sheets for your faxes on | L
+- AlarmClock | 1998 | AlarmClock is the ultimate alarm clock for the Newton. This is | N
+- AlarmPak | 1996 | AlarmPak captures the Reminder messages from the Dates application and h | T
+- Roosta | 1998 | Have you ever mistakenly set an alarm for 7:00 p.m. instead | L
+- Wake Up Call | 1998 | Wake Up Call is a simple, fully customizable alarm clock program | L
+- WebJump | 1997 | WebJump allows you to launch URLs from within the Names application | L
+- AppMan | 1996 | AppMan is similar to the Application menu on a Macintosh. It | L
+- E-Z Access | 1998 | E-Z Access is a pop-up button for launching applications and books. | L
+- Package Popup | 1997 | Package Popup places a small button in the status bar of | L
+- PowerNavigator | 1997 | PowerNavigator gives you instant access to your most used packages. It | L
+- StartBar | 1997 | task bar style application manager. | L
+- BluePrint | 1998 | BluePrint has always been the Newton project manager. It places a | N
+- N*Project | 1997 | full-fledged project manager for your Newton. | N
+- Time of the Month | 1996 | Time of the Month allows the Newton user to produce a | T
+- Asset Manager | 1997 | the easiest, most comprehensive tool for identifying and tracking assets | L
+- Bills to Pay | 1997 | Bills to Pay is a bill management system that helps you | L
+- GPS Map Lite | 2003 | Newton users now has access to a free GPS and moving | N
+- Soup Transport | 1998 | the Soup Transport application you can send soups, the Newton equivalent | N
+- Avi's Backdrop | 1998 | For those unfamiliar with the concept of a backdrop, there is | L
+- Backdrop Plus | 1998 | Backdrop Plus is an alternative to NotePad as the backdrop application. | L
+- Backyard | 1998 | Backyard is designed for quick access to | L
+- bDrop | 1997 | Make your Newton match your personality. Set your bDrop picture from | N
+- NiftyDrop | 1997 | NiftyDrop is a modular backdrop application for your Newton. The NiftyDr | N
+- AppGen | 1997 | AppGen version 3 is an application generator. It enables users to | L
+- NewtDevEnv | 1996 | Develop, run and test applications using NewtonScript and save them as | N
+- ViewFrame | 1998 | ViewFrame is an object browsing and debugging tool for the Newton. | B
+- System Update | 1997 | version updates the MessagePad 2000. | L
+- HexPaint | 1997 | full-featured bitmap editor with 16 colors for the MessagePad 2000. It | L
+- NewtPaint | 1996 | full-fledged paint program for the Newton. It has a full set | N
+- DiabetiCare | 1997 | DiabetiCare was developed as a means to capture blood sugar readings | L
+- Workout Tracker | 1998 | Workout Tracker will help you keep track of your workout program | T
+- LockIt | 1996 | LockIt locks access to Names, Dates, Extras, Find and Assist. If | L
+- NDcrypt | 1996 | NDcrypt 2.0 light allows you to make Notes from the Notes | T
+- Newton's Guide to the Gala | 1995 | NewtonBook version of the Galactic Guide. The Galactic Guide is patterne | N
+- IntelligentFind | 2002 | sk your handheld questions in English and displays the results, ranking | L
+- The Screen Savers Everywhe | 1999 | Get the latest Show notes from the ZDTV show the screen | T
+- Auctioneer | 2000 | Track your eBay auction items with Auctioneer! Auctioneer displays an it | T
+- DotEditor | 1999 | DotEditor is a graphic editor for the Palm(tm) device that allows | L
+- Homestore.com | 1999 | Search more than 1.3 million homes nationwide on REALTOR.com, more than | B
+- MiniBook | 1999 | MiniBook you can place the person's name, telephone number, address and | L
+- Anemia Guide | 1999 | TealInfo folio is a guide to Anemia in children and adults. | L
+- Timeout | 2000 | Timeout is a simple application for Palm(tm) handhelds. Timeout gives yo | L
+- Catex | 1999 | Catex allows insurers and reinsurers to trade risks which they have | L
+- Palm Desktop | 2002 | Palm Desktop Software for Macintosh version 2.5 is for use with | L
+- FitForAll.com | 2000 | FitForAll.com is an online resource that is committed to shaping the | L
+- AcctMinder | 2000 | Register at www.accountminder.com and view your financial, banking, cred | L
+- J-Pilot | 2001 | J-Pilot is a desktop organizer application for the Palm handheld that | T
+- Yahoo! Mail | 2000 | Read and send e-mail from your Palm VII(tm) handheld using the | L
+- P-Fax | 2001 | P-Fax is now better than ever. This is a major upgrade | L
+- eBay | 1999 | ***This is the official eBay Application*** | L
+- iPopper | 1999 | Corsoft iPopper provides e-mail access and control to help you manage | L
+- Multi Book | 1999 | Multi Book is a modification of the standard Addresses application to | L
+- MagicalDesk | 1999 | MagicalDesk web clipping application allows you to get MagicalDesk E-mai | L
+- KScope | 1999 | A kaleidoscope-type doodle program which mirrors your penstrokes, creati | L
+- Daily PopUp | 1999 | re's only one thing the PalmPilot(tm) handheld doesn't have that your | L
+- CarBatteries | 1999 | Battery indicators to keep track of car related events. CarBatteries dis | T
+- Noter | 2000 | Noter is a program for both seasoned musicians and beginners. It | L
+- Album to Go | 2001 | Album to Go supports dozens of photos albums, and you can | L
+- iKnapsack | 1999 | iKnapsack brings interactive and enriched content to web clipping applic | L
+- Women.com | 1999 | smart way to get things done -- on your handheld! Keep | T
+- ICpQa by Jon Baer | 1999 | ICpQa is a wireless pager for ICQ on the Palm VII | P
+- PalmAMP | 1999 | PalmAMP lets you use remote control (via your Palm device) to | L
+- GAS Finder | 1999 | Lost? Running out of Gas? GAS Finder helps you find a | L
+- SignIt! | 1999 | SignIt! allows users to enter sentences and/or phrases and get a | L
+- Amazon.com Anywhere | 2000 | New and improved! If you're new to Amazon Anywhere, you'll love | L
+- Pocket Crypt | 2000 | Pocket Crypt is an efficient tool which will help you save | L
+- KeyPadHack | 1999 | turns the numeric graffiti area into a 4x3 keypad still allowing | L
+- FedEx | 1999 | Find out the status of a FedEx shipment in U.S. by | L
+- CobWeb | 2000 | CobWeb is a simple utility for the Palm VII(tm) handheld for | L
+- Timetable | 2001 | essential tool for teachers, students, lecturers and trainers. See which | B
+- American Airlines | 2003 | American Airlines Electronic Timetable web clipping application. Includi | B
+- Sun and Moon | 1999 | Sun and Moon to get daily information for anywhere in the | A
+- Gabriel | 1999 | Gabriel shows the Catholic Liturgical Calendar for any day of the | T
+- PDAntic.com's PDA News | 1999 | PDAntic.com's PDA News keeps you up on what's happening in the | G
+- DesktopReminder | 2000 | this program, there will be no more forgotten meetings while you're | L
+- AutoSync | 2000 | AutoSync is a program that automatically syncs your Palm(tm) Device to | L
+- Charts2Go | 1999 | Prophet's Charts2Go is convenient way to watch your favorite stocks or | L
+- Palm Miles | 1999 | Log the mileage and places visited on your road trips. Features | T
+- Pocket PCM | 1999 | An easy to use 'Personal Contact Manager' for your Palm handheld. | T
+- PDAntic.com's MooVRevu | 1999 | PDAntic.com presents the MooVRevu - this little web clipping application | L
+- EVPopupInfo | 1999 | EVPopupInfo is a little Plugin application that helps you pop up | L
+- Eisbar | 1999 | Eisbar is based on an ancient pastime of the people of | L
+- Creationzone Alarms Collec | 2001 | se collections replace standard system sounds, making your friends jealo | T
+- TealLaunch | 2002 | TealLaunch lets you easily launch your favorite applications and execute | L
+- ActiveKey | 1999 | ActiveKey is a richly featured *touchpad* memo editor. It offers the | L
+- QuickAdd | 1999 | QuickAdd allows Palm(tm) handhelds that support web clipping to add new | L
+- TimeBatteries | 1999 | TimeBatteries contains indicators to help you monitor, manage, and appre | N
+- Diddle | 2000 | Diddle is a sketching program for power users. There are many | L
+- HandMap Deluxe | 2001 | HandMap Deluxe is a full-featured street atlas with advanced navigation | L
+- Smoothy | 1999 | Smoothy is the hands-free doc reader. Smoothy does smooth text scrolling | L
+- TimeTracker | 2001 | TimeTracker is a time-keeping tool for contract workers, lawyers and any | B
+- Ultrasoft Money | 2004 | keeps your Microsoft Money information up-to-date while you're away from | L
+- QuickPhone | 2000 | QuickPhone is a simple application that allows you to quickly enter | L
+- DiddleBug | 2001 | DiddleBug is a free electronic yellow sticky-note application. You can q | T
+- QOD Pilot | 2001 | QOD Pilot provides you with a daily break from your hum-drum | L
+- MAM Easy | 1999 | MAM Easy is a state-of-the-art financial management application for Palm | L
+- DevPQA | 1999 | the actual WCA Development appendix from David Poque's new book, "PalmPi | L
+- United Airlines | 2000 | United Airlines real time Flight Status, Flight Availability, Flight Pag | A
+- AnySchedule | 2000 | AnySchedule allows you to carry schedules for all of your favorite | G
+- Prudential | 2001 | Prudential allows easy access to a wealth of online financial services: | L
+- Excite Mobile | 2001 | Excite Mobile brings your Excite start page to your handheld. You | L
+- techdirt | 1999 | downloads the latest headlines from techdirt. Techdirt skips the squeaky | G
+- Voodoo Doll | 1999 | Ever wanted to put a hex or curse on someone? Get | L
+- Bloomberg | 2000 | Bloomberg features all of the information you need to keep you | L
+- Slashdot | 1999 | Do you want to keep updated with the latest in the | L
+- Palm.Net | 1999 | used to retrieve information about the usage and billing of your | B
+- E*TRADE | 2000 | E*TRADE offers a financial experience on the Palm(tm) handheld with acce | L
+- Paging Services | 1999 | send pages to numerous paging services all in one program. It | L
+- Skytel Paging | 1999 | llows users to send alpha-numeric messages to users on the Skytel | L
+- MobilComm | 1999 | simple program allows you to send alpha-numeric pages to customers of | L
+- CeBIT 2001 Show Guide | 2001 | CeBIT 2001 Show Guide includes useful information for the Fifth Annual | L
+- Graffiti Aid | 1997 | A graffiti writing aid that shows you how you are making | L
+- ScreenWrite | 2001 | Screenwrite is a Hack that allows you to use the whole | L
+- PopUp Note | 1999 | PopUp Note allows you to add to the MemoPad without leaving | T
+- PopUp Favorites | 2001 | PopUp Favorites allows you to launch applications with a pen stroke. | L
+- PhoneLookup Hack | 2000 | PhoneLookup Hack allows you to customize what's returned by the "Phone | L
+- MultiClipHack | 1998 | Expands the clipboard function to include the last 16 Cut/Copy operation | L
+- MiddleCaps | 1999 | A hack that allows you to use several predefined areas to | L
+- LightHack | 1999 | A hack that reverses the backlighting on Palm III(tm) handhelds like | L
+- LeftHack | 1998 | A hack for lefties that moves most scrollbars over to the | L
+- Launch 'Em | 2001 | re are many improvements in this version of Launch 'Em. The | L
+- HackMaster | 1999 | provides an interface to enable and configure extensions to the Palm | L
+- GlobalFind | 1999 | Allows you to do a find on your handheld of any | L
+- Fitaly Keyboard | 1999 | A replacement keyboard for the standard QWERTY layout. Helps to reduce | L
+- EVEdit | 1999 | EVEdit is a program that incorporates several significant enhancements l | L
+- App Hack | 1997 | A HackMaster extension to redefine the hardware buttons and allow you | L
+- To do | 1996 | An upgraded version of to the To Do program of the | L
+- Memo PLUS | 2004 | Memo PLUS replaces the built-in Memo application. With Memo PLUS, you | L
+- ListMaker | 2001 | ListMaker is a useful application to help make lists on your | L
+- PalmOS Update | 2002 | Palm OS 3.5.3 update includes all changes in previous Palm OS | L
+- TravelTracker | 2001 | TravelTracker helps you keep track of hotel and airline reservations whi | T
+- PalmNavigator | 1998 | PalmNavigator is a hardware sensor module that plugs into any handheld | L
+- JungleMap | 1999 | JungleMap is the first mapping application for PalmOS that integrates se | L
+- ReadThis! | 1999 | ReadThis! allows you to encrypt any text on the screen with | L
+- DeskTop Set | 2001 | full-featured Address Book, Folders, Calendar, and telephony suite has a | T
+- BrainForest Mobile Edition | 2001 | Now you can create and edit outlines on your PDA! This | T
+- QMate | 2000 | QMate is a Quicken and Microsoft Money companion for the Palm(tm) | L
+- IOUMate | 2001 | Have you ever lent something out and then lost track of | L
+- Responsive Time Logger/Pal | 2000 | llows consultants, lawyers, engineers and others to track their time wit | B
+- One-Touch Mail | 2000 | Just because you use a PDA to check your e-mail doesn't | L
+- MultiMail PRO | 2000 | An IMAP4/POP3/SMTP e-mail client for the Palm(tm) organizer. It's easy t | T
+- ICQ | 2002 | ICQ is a revolutionary, user-friendly Internet tool that informs you as | P
+- Oktopus | 2001 | Go on an exciting underwater adventure with this diver! Help the | N
+- IRHangMan | 1999 | Play Hangman against others on the same handheld, or use the | L
+- TealPaint for Macintosh | 2001 | graphics program includes a drawing screen and an index screen so | L
+- Squeeze The Ants | 1998 | Squeeze the ants; avoid the hornets. Earn points for squeezing ants | L
+- LoadRunner | 1999 | Collect all the jewels while avoiding the guards. | L
+- My Little Buddy | 1999 | ONLY tool you will ever need for the PC, My Little | L
+- CoPilot | 1997 | CoPilot is a useful program for testing programs on the desktop. | L
+- Address Grabber | 1999 | Address Grabber allows Palm(tm) handheld users to transfer addresses fro | L
+- NewsJunkie | 2000 | NewsJunkie lets you view news from a variety of sources, making | G
+- TealPhone | 2002 | TealPhone offers an improved interface and many convenient enhancements | L
+- TealDoc Mac Pack | ? | A Macintosh program that allows you to create TealDoc files. | L
+- CalorieWatch | 2000 | CalorieWatch is designed to keep a daily watch over your health. | T
+- Time | 2001 | Time is a digital clock for your Palm handheld. It comes | T
+- HeckAreWe | 1999 | I never know what zip code I'm in. All the online | A
+- mySimon To Go | 1999 | Shop and compare prices on products from online stores in categories | L
+- Thesaurus / Spelling Check | 1997 | Excellent Thesaurus/Spellchecker utility with 50,000 words plus! Very ve | A
+- StreetSigns | 1999 | StreetSigns 2.5 is a vector based mapping application designed specifica | N
+- Earthtime | 2001 | graphical world-time clock allows you to simply click on a location | L
+- TealPaint for Windows 95/9 | 2001 | Unmatched in features, performance and usefulness, TealPaint is the most | L
+- Genealogy | 1999 | Genealogy to look up ancestor data wirelessly. Note: This PQA has | T
+- PalmASL | 2000 | PalmASL is a fun and easy way to learn the American | L
+- Snake Trader | 1999 | Day Traders on Island ECM rejoice! Now you can actually go | G
+- Snake Population | 1999 | web clipping application tells you the current US and world population | G
+- World Facts | 1999 | Tells you the basic demographic information on more than 185 counties. | L
+- SnakeLocation | 1999 | SnakeLocation will tell you the city, state, zip, county, longitude and | G
+- Airport Delays | 1999 | Check and see if the airport that you are going in | L
+- Earthquake | 1999 | Even if the phones and electricity fail, you can report on | L
+- Odyssey 2000 Pro | 1999 | Professional pilot's logbook with comprehensive analysis features. Note: | B
+- Tu Horoscopo | 1999 | Tu Horoscopo is a Spanish language web clipping application that allows | L
+- PocketPhoto | 1999 | Now you can create an album of your favorite photos on | L
+- Business Cards | 1999 | Business Cards is an easy web clipping application to order forms | L
+- United States Code Search | 1999 | Search the United States Code (the federal statutory law) using search | L
+- MagicChart | 1999 | MagicChart allows you to draw business charts on your Palm(tm) handheld. | L
+- My Roots: The Genealogist' | 2003 | offers one-tap navigation from a person to parents, children and related | N
+- TheStreet.com for the Palm | 1999 | Web-clipping application providing financial-news content from TheStreet | G
+- BSBingo | 1999 | BSBingo is the perfect "corporate productivity" tool for staying conscio | B
+- Personal Telecom Wireless  | 2000 | Send Wireless Faxes from your Palm VII(tm) handheld to any fax | L
+- AportisDoc Reader | 2000 | AportisDoc Reader allows you to both create and read text documents | L
+- Christmas Collection #1 | 1999 | collection of Palm(tm) handheld alarms features various Christmas tunes. | T
+- Cartoon Alarms Collection  | 1999 | collection of Palm(tm) handheld alarms features various tunes from popul | T
+- Movie and TV Collection #1 | 1999 | collection of Palm(tm) handheld alarms features these titles: Back To Th | T
+- Classical Collection #1 | 1999 | collection of Palm(tm) handheld alarms features masterpieces from Bach, | T
+- Island BookViewer | 1999 | View a snapshot of the Island Limit Book. See number of | L
+- Creationzone Alarms Christ | 1999 | Replace your alarm sounds with some seasonal alarms - for the | L
+- iTrackU | 1999 | iTrackU.com provides convenient realtime flight status information via y | A
+- Data4Me: Wireless Messagin | 1999 | provides an interface for easily sending text messages to mobile devices | L
+- US Time | 1999 | web clipping application allows you to check the official U.S. time | L
+- SciFi Alarms Collection #1 | 1999 | collection of Palm(tm) device alarms features various tunes from various | T
+- Dream Symbols | 1999 | Care to play Dr. Freud for a while? One of Freud's | L
+- Product Manager | 1999 | Transforms your handheld into a product reference for sales professional | B
+- Pocket Artist | 1999 | Pocket Artist is a drawing and image manipulation program, delivering po | L
+- Ackeron: Dark Sun | 2000 | Ackeron takes place in a solar system many light years from | L
+- MassTimes | 2000 | MassTime allows you to locate nearby Catholic churches and displays what | L
+- VisitCorvallis! | 1999 | Find up-to-date Events and Dining in Corvallis, Oregon with VisitCorvall | L
+- MyAlarms | 2002 | MyAlarms is a tiny utility which allows you to fully manage | L
+- BigCharts | 1999 | Provides intraday | L
+
+## Part 5. Tucows, Macintosh programs with the top rating of five (253 rows)
+
+- NekoOnDesktop | 2001 | If you ever get lonely while working on your computer, let | G
+- PixelToy | 2003 | creates vivid special effects that can incorporate animated text, images | L
+- Plasma Tunnel Screensaver | 2001 | Plasma Tunnel Screensaver is a screen saver for OS X. You'll | G
+- Neko.saver | 2001 | Now the kitties can play while you're away from the computer. | G
+- Create | 2003 | provides tools for designing pages to publish on the Web. You | L
+- FreeHand | 2001 | tool for creating and producing illustrations and layouts, for print and | L
+- BookTracker | 2001 | BookTracker provides an easy way to keep records of the books | L
+- Thinking Home | 2002 | Designed by user interface professionals, Thinking Home presents informa | L
+- TV Reminder | 2002 | We are often engulfed in fascination or work while using computers. | T
+- GEDitCOM | 2003 | customizable genealogy application allows you to view and edit GEDCOM ge | N
+- Adobe Acrobat Reader | 2002 | Adobe Acrobat Reader allows viewing, navigation and printing of PDF file | L
+- Web Devil | 2003 | Web Devil is a tool for quickly and easily downloading Web | L
+- Melody Assistant | 2003 | Melody Assistant is useful for computer-assisted music composition. It o | L
+- FoundationStone | 2004 | contains support materials designed for the most efficient learning of i | L
+- pro Fit | 2003 | Macintosh application for data and function analysis, plotting and curve | L
+- TheCowCatchingGame | 2003 | Catch as many cows as you can in three minutes with | L
+- Enigma | 2001 | In Enigma, there's a mysterious golden briefcase in an ancient place. | L
+- MuchoThumbs Pro | 2003 | MuchoThumbs is a program that's really handy when it comes to | L
+- NewsWatcher | 2001 | NNTP news reader has threads, binary extraction, drag manager support, a | G
+- EarthBrowser | 2004 | EarthBrowser depicts the latest weather, earthquake, volcanoes and cloud | A
+- Sound Studio | 2003 | process music and sound effects for projects in Apple's iMovie program. | L
+- GIFfun | 2003 | GIFfun lets you drag image files into the application window so | L
+- PhotoLine 32 | 2003 | PhotoLine's features include: The Color Field, where you can select one | L
+- SliceAndDice | 2003 | divide images into sub-images, create navigation bars and ersatz image m | L
+- PhotoToWeb | 2003 | PhotoToWeb, you can: Drag and drop individual images and folders contain | L
+- Picture Play | 2003 | combine digital photos, scanned images and any other graphics to create | L
+- ACDSee | 2001 | ACDSee is a high-performance image viewer. It supports BMP, GIF, JPG, | L
+- TinyClock | 2000 | corner time display like the one found in classic Mac operating | L
+- File Freak | 2002 | File Freak allows the user to bypass several folders in the | L
+- Super Get Info | 2003 | When using OS X, you can only view information on one | L
+- Video Funhouse | 2001 | Video Funhouse combines your Mac and your video camera to create | L
+- Forest | 2002 | Forest plays nature sounds, bird chirps, crickets and others, as if | G
+- Forest: Nature Bundle | 2000 | Nature Bundle contains four new worlds for Forest, the Macintosh relaxer | L
+- Lupe | 1999 | Lupe is a utility that displays a magnified view of whatever | L
+- Kaleidoscope | 2001 | Kaleidoscope is the ultimate program for enhancing (well, at least chang | L
+- aDESKTOPs Collection | 1999 | aDESKTOPs Collection is a collection of images specifically made for Des | T
+- Aquafine Graphite | 2000 | Aquafine Graphite is a great scheme! It gives your windows the | L
+- Big Graphite | 2000 | I personally like the look of OS X, but for those | L
+- Aquafine Blueberry | 2000 | scheme is just like the Aquafine Graphite scheme, only it's blue. | L
+- AquaFine | 2000 | Red, yellow, and green are the colors for the buttons on | L
+- AquaBlue | 2000 | AquaBlue resembles OS X also, but this schemes is really blue! | L
+- Big Indigo | 2000 | Since indigo is the color of the new iMac's, it's only | L
+- AquaTangerine | 2000 | Aquafine Tangerine brings me back to the thoughts of the Tangerine | L
+- The Planets | 2001 | Planets is a program that places the nine planets of the | L
+- SwapTop | 2002 | WebShots site no longer offers a Mac download of their program; | L
+- ScreenTime for Flash | 2002 | lets you transform Macromedia Flash movies into easy-to-distribute scree | L
+- AutoLaunch Pro | 1998 | AutoLaunch Pro is a screen saver engine that can run Macromedia | G
+- AutoLaunch | 1998 | AutoLaunch is a screen saver "engine" that launches an application after | G
+- Bliss Saver | 2002 | Bliss Saver is an interactive animation toy and screen saver, and | G
+- PictFader | 2000 | PictFader is screen saver for MacOS that displays slide shows of | G
+- Silence Speaks Screensaver | 2002 | screen saver features artwork and uplifting quotes. | G
+- Soul Savers | 2001 | Soul Savers launches screen savers and schedules the launches for times | G
+- TimeSlice | 2003 | track billable time spent on clients, business projects and specific job | B
+- ResellerPower Trial | 2001 | Computer resellers can maximize their processes with this tool. It handl | B
+- GrantWriter Pro | 2003 | designed to help you write grants and proposals. It provides guidelines, | B
+- Book'em! | 2003 | Designed for the outdoor recreation industry, this program is helps mana | L
+- Postage Saver Postal Bulk  | 2004 | sorts your mailing list according to USPS requirements and creates instr | L
+- Artist Tracker | 2000 | allows you to keep track of artists. Information can be organized | T
+- Art Tracker | 2000 | organizes gallery or personal art collections. Information can be organi | T
+- Tri-CATALOG | 2002 | scans your volumes and offers a way to browse and find | T
+- QuarkXPress | 2000 | Designers and publishers can use this to produce newsletters, ads, broch | B
+- QuarkXPress Passport | 2000 | Designers and publishers can use this to produce newsletters, ads, broch | B
+- Adobe PageMaker | 2002 | page-layout program for business professionals who require the highest q | B
+- Elmer | 2003 | Elmer creates sample tests to help you prepare for your ham | G
+- Reunion | 2002 | genealogy program helps you document, store and display information abou | N
+- Audiofile | 2001 | Audiofile is music-collection-organizing software with a wide range of f | T
+- SafeCat | 2002 | SafeCat enables you to have a current copy of your cat's | L
+- CookWare Deluxe | 2003 | allows you to drag recipes from your Internet browser or word | A
+- MusiCatalog | 2000 | To fully appreciate and enjoy your music, you need a way | T
+- MacStitch | 2000 | MacStitch is a program for creating cross-stitch and tapestry designs. Y | N
+- L'Astrologue | 2003 | computes, draws and interprets natal charts. It can be used by | G
+- ComicBase Demo | 2002 | ComicBase comes loaded with a wealth of information in its built-in, | G
+- AppTracker | 2001 | monitors and records which applications are being used and for how | L
+- Personal Organizer | 2002 | PIM can be synchronized with your Palm Pilot. | T
+- StickyBrain | 2002 | StickyBrain, you can grab text from other applications with a single | T
+- Holiday Lights | 2001 | Holiday Lights places rows of festive light bulbs around the edges | L
+- TypeIt4Me | 2000 | corrects common typing errors and lets you assign hotkeys and type | L
+- Scriptware | 1999 | utomatically handles formatting and paginating for your documents. | L
+- Final Draft | 2000 | professional screenwriting tool. It is designed for writing movie script | L
+- Hello wURLd | 2003 | Hello wURLd is an application that can automate the opening of | L
+- Microsoft Internet Explore | 2003 | this to browse Web pages and find information on the Internet. | L
+- Netscape Stand Alone | 2000 | best browser available only on the Net has gotten better. Netscape | L
+- Netscape Communicator | 2002 | Netscape Navigator Professional is a solid, fast browser for e-mail or | L
+- Rapscallion | 1998 | Rapscallion MUD client has a number of great features, including color | L
+- Nisus Email | 2001 | Nisus Email's Finder-like interface and easy, three-click send option, y | L
+- Mail Beacon | 2003 | tells you when you have mail and when messages are deleted. | L
+- Freedom | 2000 | Freedom requires mouse clicks and minimal mouse movement in allowing ind | L
+- FretPet | 2000 | FretPet is an award-winning, guitar-oriented, four-track music sequencer | N
+- OMeR (Optical Music easy R | 2003 | Optical Music easy Reader, OMeR, is the printed music recognition add-on | N
+- Chordmachine | 1999 | Using Chordmachine, you can enter a chord progression, then play it | N
+- Listen | 2002 | Listen is a music ear-training program for students and individuals who | L
+- AceReader | 2002 | AceReader serves two purposes. It can be used as a productivity | L
+- TimeLiner | 2001 | TimeLiner, you can quickly and easily organize events into a time | T
+- Vocab LanguageLab | 2001 | Vocab LanguageLab, it is possible to create multimedia programs for teac | L
+- Solar System Sim | 2000 | Solar System Sim simulates the N-body problem in three dimensions, but | L
+- Instant Math Series | 1999 | Instant Math Series will prepare printed tests or worksheets for you, | L
+- YP Image E | 2000 | YP Image is designed to assist teachers and students when they | B
+- StarGazer's Delight | 2002 | StarGazer's Delight shows you the night sky from any location on | L
+- MacDoppler PRO | 2001 | Track up to 16 satellites simultaneously. This program can store up | N
+- MathGo | 2003 | MathGo is a simple, attractive and user-friendly program with a variety | L
+- YP Waves | 1999 | YP Waves simulates up to three traveling sine waves simultaneously. The | N
+- Particle Physics | 1999 | OnScreen Particle Physics simulates a particle-detection chamber, the de | N
+- Gene Inspector | 1999 | Gene Inspector can perform many sophisticated sequence analyses, but thi | L
+- Fractal Domains | 2004 | Fractal Domains is a program that generates fractal images. It runs | N
+- YP Shadow | 1999 | YP Shadow simulates a light source in the process of projecting | L
+- YP Electric Field | 1999 | YP Electric Field simulates up to 26 point charges and draws | L
+- YP Vectors | 2000 | YP Vectors displays a vector in two dimensions, as well as | N
+- YP Circular | 2000 | YP Circular can simulate an object in uniform circular motion and/or | L
+- YP Collisions | 1999 | YP Collisions simulates a two-dimensional collision between two particle | N
+- Fractal Designer | 2000 | Fractal Designer is a program that allows you to generate magnificent | N
+- Distant Suns | 2000 | Distant Suns is one of the premier desktop astronomy packages of | N
+- Water Rocket Fun | 2002 | Water Rocket Fun is an easy to use, effective way to | L
+- Gravitator | 2000 | Gravitator is a gravity simulation program. You can create up to | L
+- Poly Pro | 2002 | Poly Pro is a program for exploring and making paper models | N
+- The Graph Club | 1998 | Graph Club is an easy-to-use graphing tool which can be used | L
+- MetaCard | 1999 | MetaCard is a multimedia authoring tool and GUI development environment. | L
+- Yes I Can (Internet Demo) | 1999 | Yes I Can! is an interactive series of computer programs for | L
+- Lets Talk | 2000 | Lets Talk! allows pupils to construct multi-part dialogues, which can th | L
+- Fallacy Tutorial | 2000 | Fallacy Tutorial teaches 42 logical fallacies using built-in quizzes and | G
+- WordSearch | 2001 | Unlike other such programs, Word Search creates square searches from 8x8 | L
+- Cutout | 2002 | layout-planning program lets you add, move and modify objects on the | L
+- Cloze Wizard | 2001 | Cloze Wizard is a powerful teaching utility that allows for the | L
+- The Talking Spelling Bee | 2001 | Talking Spelling Bee uses the Macintosh Text To Speech voices to | A
+- Nanosaur | 2000 | You are a dinosaur from the future who has traveled back | G
+- Bugdom | 2001 | Bugdom, once a peaceful place ruled by Rollie Pollies and Lady | L
+- Realmz | 2002 | City of Bywater is an honest city, ruled by a kind | L
+- Escape Velocity Override | 2000 | In the distant future, when humans have colonized the galaxies, technolo | L
+- Ferazel's Wand | 2000 | Teraknorn is a mythical land with many secrets to be unlocked. | L
+- Nanosaur Extreme | 2000 | You are a dinosaur from the future who has traveled back | G
+- Star Wars Racer | 1999 | Take the controls as Jedi-to-be Anakin Skywalker, or one of more | G
+- Weekend Warrior | 1999 | Slug your opponents with your "swing thing" to defend yourself. Choose | L
+- Quake | 1999 | version of Quake features a new 3D engine. | L
+- Quake III Test | 2000 | the Quake III test demo. | L
+- Moose Phraseology | 2000 | Moose Phraseology includes hundreds of extra phrases. Please read the Re | L
+- Gravite | 2002 | Every once in a while you have to put something on | L
+- F/A-18 Hornet | 2000 | F/A-18 Hornet is a flight simulator. The most common way to | L
+- Descent | 1998 | In Descent, you'll enter a true 360-degree 3D environment. You'll move | L
+- Virtual Wings Pro | 1999 | Virtual Wings Pro's modeled flight realm embraces all aspects of aircraf | L
+- X-Plane | 2002 | X-Plane uses three-dimensional terrain elevation maps of the entire coun | L
+- Railroad Tycoon II | 1999 | Few things have changed the world as dramatically and as quickly | L
+- Deathground | 2000 | It was all going so well: Carlo Two Toes decided to | L
+- Puzz-3D Mini Clock | 2000 | Puzz-3D Mini Clock is an example of the products provided by | L
+- C.DEV Boogle | 2003 | On a grid of twenty-five letters, it's your job to create | L
+- TexFinder | 2001 | tool to search and replace text inside entire disks or folders. | L
+- VSE Web Site Turbo | 2000 | VSE Web Site Turbo makes Web pages load as fast as | L
+- Hogwasher | 2004 | full-featured Usenet news reader supporting both online and offline read | P
+- YA Newswatcher | 2000 | Yet Another NewsWatcher features the ability to automatically view downl | L
+- YA Newswatcher (pre OS 8.5 | 2000 | Yet Another NewsWatcher is a Usenet news-reader application for Macintos | P
+- MacHeadlines Pro | 2000 | MacHeadlines is a scrolling ticker for the Macintosh that delivers news, | G
+- MacHeadlines Lite | 2000 | MacHeadlines Lite is a free version of MacHeadlines. It will never | L
+- JukeBox Jockey | 2001 | JukeBox Jockey gives jukebox owners and record collectors the means to | L
+- MegaSeg | 2004 | MegaSeg is a full-featured music automation system. The new version play | L
+- Amadeus II | 2004 | sound editor that supports many file formats, including MP3, AAC and | L
+- iShell | 2002 | iShell has full QuickTime 4 support for features including streaming, fi | L
+- VSE Animation Maker | 2000 | Animation Maker is easy to learn, yet fully featured enough to | L
+- GifBuilder | 2000 | GifBuilder is a scriptable utility for creating animated GIF files. t | L
+- Rainbow Painter | 2001 | painting and photo-retouching program for the PowerPC Macintosh. It's an | L
+- TextureMagic | 2003 | llows you produce seamless textures from scratch or photographed surface | L
+- Render-Boy | 2002 | Create 3D designs in a WYSIWYG environment. You can specify how | L
+- StarLogo | 2001 | StarLogo, you can model (and gain insights into) many real-life phenomen | L
+- text2graphic le | 2000 | text2grapic for mass production of high-quality headlines, buttons and s | G
+- Mike's Edge | 2003 | Mike's Edge does one thing: It makes image masks, or transparencies. | L
+- Compositor | 2003 | image-to-art maker and editor. It features Boolean selections, anti-alia | L
+- Apimac Slide Show | 2003 | create presentations and slide shows. They can be controlled automatical | L
+- Geo3D | 2002 | Geo3D is a free 3-D Metafile (3DMF) viewer available in English, | L
+- iSee | 2002 | iSee can show more than one preview at a time. It | L
+- Prowler | 2002 | Prowler is an image browser and viewer that lets you turn | L
+- Screen Catcher | 2001 | Screen Catcher is a screen-capture application capable of taking snapsho | L
+- Modem Magic | 2001 | Modem Magic is the original third-party modem scripts product (ARA CCL | L
+- NetShred | 2003 | Internet privacy utility deletes browser cache, history files and e-mail | L
+- Tresor | 2003 | file and folder encryption tool that combines high security with ease | L
+- ShredIt | 2004 | securely deletes files, folders and disk free space. You can also | L
+- MP3 Alarm Clock | 2000 | alarm clock supports several audio formats, including WAV, MIDI and MP3. | N
+- ACTION Files | 2000 | ACTION Files is what the Mac's Open and Save dialog boxes | L
+- Default Folder | 2003 | puts an extra menu in your dialog box to take you | L
+- ACTION GoMac | 2001 | GoMac is the Macintosh task bar. It includes quick info on | L
+- MindExpander | 1999 | MindExpander features built-in support for MacBinary, BinHex, StuffIt, e | L
+- Aladdin Stuffit Expander | 2003 | Stuffit Expander is the best file expander on the Net. Note: | T
+- ShrinkWrap | 2000 | a simple drag-and-drop, you can turn a disk or files into | L
+- Extension Overload | 2002 | provides information on all the extensions in your system. It also | L
+- ResEdit | 1999 | ResEdit is Apple's own utility for changing a file's resources. | L
+- TechTool Lite | 2002 | TechTool Lite is a diagnostic tool that will rebuild your desktop, | L
+- ACTION Space Doctor | 1999 | Space Doctor was designed to be the safest product available and | L
+- Disk First Aid | 2000 | Disk First Aid is an easy to use utility that verifies | L
+- Grab Bag | 1999 | Maybe you want to pull together several files from different folders | L
+- Doublet Scan | 2004 | fast, easy, and professional way to find all kinds of duplicate | L
+- FileDispenser | 1999 | A source folder may be any folder, drive or CD. Files | L
+- FileTyper | 2000 | FileTyper was one of the pioneer "drop-box" applications, and its power, | L
+- Aladdin FlashBack | 2000 | Aladdin FlashBack allows you to recreate any document just as it | L
+- UtilityDog | 2002 | Efficiently find files and folders by virtually any criteria that you | L
+- CatFinder | 2002 | Searching through multiple disks for a specific file or folder is | L
+- SplitsVille | 2000 | file splitter and joiner. It has an automatic reassembly option that | L
+- Cleaning Agent | 2002 | a single click, this program cleans your hard drive of all | L
+- Eradicator | 2000 | Temporary files are the ones that are created by applications and | L
+- Aladdin InstallerMaker | 2000 | lllows you to build complex installers quickly. A new archive-freshening | L
+- Lestrade | 2003 | Lestrade finds anything anywhere on the Internet. It is the successor | L
+- Sherlock II Creator | 2000 | Sherlock, the new and improved search engine introduced in MacOS 8, | L
+- SpeedApp | 2002 | New in this version: | L
+- Default App | 1999 | Default App allows you to open documents matching certain file or | L
+- Tri-CLEANER | 2000 | Tri-CLEANER includes very interesting features. It surveys your hard dis | L
+- ACTION Menus | 2001 | Whether you want to customize your Apple and application menus, create | L
+- MacWasher | 2001 | Your computer retains records of your activities when browsing the Web, | L
+- Reanimator | 1999 | Reanimator is a utility for automatically restarting all applications an | L
+- CD-R Access Reader | 1999 | CD-R Access Reader for Macintosh allows you to mount and use | L
+- Drop Viewer | 2000 | Each day, dozens of documents cross your desktop that you only | L
+- Breakfast Babies Memory | 1998 | fun and cool little program that you can play with all | L
+- Make `Em Talk | 1998 | You can chose different voices, which is a cool feature. After | L
+- ToddlerMouse | 1999 | ToddlerMouse is a very simple program designed for kids that are | L
+- Reading Blaster for Kinder | 1999 | As they splash around the planet of the Aquatic Moon in | A
+- Three-Letter Carnival | 2000 | has two sections. In the first section, you'll click on a | L
+- Space Worms | 1999 | cool program with seven different activities you can play with Wilbur | L
+- Nicktoons Memory Challenge | 1998 | Play with characters from Nickelodeon. There are six characters that are | L
+- Show Me Spelling | 1999 | Show Me Spelling is the perfect program for helping with spelling. | A
+- Mindforge Fractions | 1999 | cool cow makes learning fractions fun! He will thoroughly explain how | L
+- Virtual Friend | 1998 | Make your virtual friend say anything you want by typing in | A
+- Color It! | 1998 | create digital graphic arts in a format similar to those that | L
+- Clue Deluxe | 2001 | let's you play Clue on your computer. You assume the role | L
+- Ultra Lingua English | 2000 | Definitions and synonyms are in plain English and are very easy | A
+- MacGrammarTutor | 2000 | MacgrammarTutor is a great program to help you write sentences more | L
+- Dollar Bill's Adventure wi | 2000 | Dollar Bill's Adventures with Money is a wonderful program for children | L
+- GeoComputer | 1998 | What a cool program! GeoComputer allows you to create your own | L
+- Kaleido Tile | 1998 | three primary colors that make up the shapes on the sphere | L
+- StarGazer's Delight | 2002 | StarGazer's Delight shows you the night sky from any location on | L
+- Sentence Starters | 1999 | Sentence Starters is a talking, structured writing package for those jus | L
+- Word Search | 2001 | Unlike other word search programs, this one has the following features: | L
+- Student eJournal | 2000 | Student eJournal is a wonderful and easy way to introduce journals | T
+- QUIZ TIME | 1998 | Ever need a quick quiz that you can whip up fast | G
+- MultiplyThis | 1999 | will help you simplify the process of getting multiplication tables read | L
+- Quiz Factory 2 | 2000 | this phenominal software, you can create tests and quizzes for your | G
+- Language Toolkit Writer | 1999 | to be used in conjunction with the Language Toolkit Reader and | L
+- Word Juggle | 1998 | Type in any word of your choice, and then click on | L
+- Meshwork | 2003 | Meshwork is a 3D modeling program especially designed for low-polygon co | L
+- MultiAd Creator Desktop Pr | 2002 | lets you design layouts without extentions and additional software. It e | L
+- ArtMatic Pro | 2002 | ArtMatic Pro is an art synthesizer that allows artists and non-artists | L
+- Digital Atmosphere | 2001 | Digital Atmoshpere is a full-featured weather forcasting program. It cre | A
+- T-RackS 24 | 2001 | T-RackS 24 provides a complete audio editor with a wide variety | L
+- Quick Pallet Maker | 2004 | pallet-loading application. Just enter all of the pertinent information | L
+- Gravitator 2 | 2001 | Gravitator 2 is a sequel to the original Gravitator program. It | L
+- Path Finder | 2003 | file management tool for OS X. Tabs run across the windows, | L
+- StuffIt Standard | 2003 | combination of the freeware and shareware applications Stuffit Expander, | L
+- MovieWorks Deluxe | 2001 | Create an unlimited number of scenes, which are like chapters in | L
+- Alarm Clock S.E. | 2002 | alarm clock includes a calendar, a scheduling system and an event | T
+- QiPo | 2004 | processes QuickTime movies and creates images containing sequential fram | L
+- Buzz-o-sonic | 2001 | audio spectrum analyzer can measure the resonant frequency of ceramics a | L
+- CookWare (R) | 2001 | CookWare Recipe give you access to new recipes are available every | A
+- What's Next | 2003 | task organizer designed for managers, supervisors and anyone who needs t | T
+- Guiffy | 2004 | visual compare-and-merge tool for Java platforms. It comes with JavaHelp | L
+- ZeboPhoto | 2004 | digital photo viewer featuring various image editing effects and unique | L
+- Ulead DVD PictureShow | 2004 | create and share exciting digital photo slide shows on CD or | L
+- FootTrack | 2004 | capture and catalog all your digital video tapes, then easily find | T
+- Ultimate Pen | 2004 | draw on top of almost any application, even the Finder. It | L
+- BitPal | 2004 | address book and a to do task manager. Drag the BitPal | T
+- LivingTime Personal Timeli | 2004 | personal memory manager to record life's events. It combines the modes | L
+
+## Part 6. Gadgets for Windows Vista and 7, from a collection of file names (878 rows)
+
+- 1067kbpi | about 2006-2008 | known only by its file name | G
+- 12hrclock | about 2006-2008 | known only by its file name | L
+- 24HrClock | about 2006-2008 | known only by its file name | L
+- 2MinutesTimer | about 2006-2008 | known only by its file name | L
+- 3dOrb | about 2006-2008 | known only by its file name | G
+- 8ball_v0.58 | about 2006-2008 | known only by its file name | G
+- aa | about 2006-2008 | known only by its file name | G
+- aaum | about 2006-2008 | known only by its file name | G
+- Abacus | about 2006-2008 | known only by its file name | G
+- abcradio | about 2006-2008 | known only by its file name | G
+- AberWebCam | about 2006-2008 | known only by its file name | G
+- absolute-technoise | about 2006-2008 | known only by its file name | G
+- AccuWeatherForecast | about 2006-2008 | known only by its file name | A
+- AccuWeatherForecastRadar | about 2006-2008 | known only by its file name | A
+- AccuWeatherMiniForecast | about 2006-2008 | known only by its file name | A
+- ActiveDesktop | about 2006-2008 | known only by its file name | G
+- advanced_search | about 2006-2008 | known only by its file name | L
+- afnt | about 2006-2008 | known only by its file name | G
+- AGEphoneGadget | about 2006-2008 | known only by its file name | G
+- agesmh | about 2006-2008 | known only by its file name | G
+- ahlenfm | about 2006-2008 | known only by its file name | G
+- AIengine | about 2006-2008 | known only by its file name | G
+- Air1 | about 2006-2008 | known only by its file name | G
+- air1 | about 2006-2008 | known only by its file name | G
+- AirCompare | about 2006-2008 | known only by its file name | G
+- akaimasqvanadiel | about 2006-2008 | known only by its file name | G
+- AlarmClock | about 2006-2008 | known only by its file name | L
+- AlbumArt | about 2006-2008 | known only by its file name | G
+- AlertCon | about 2006-2008 | known only by its file name | G
+- All CPU Meter novo | about 2006-2008 | known only by its file name | L
+- allakhazam | about 2006-2008 | known only by its file name | G
+- AllToAllConverter(English) | about 2006-2008 | known only by its file name | G
+- AlsRockRadio | about 2006-2008 | known only by its file name | G
+- AlsRSSNews | about 2006-2008 | known only by its file name | G
+- altran | about 2006-2008 | known only by its file name | G
+- Amazon | about 2006-2008 | known only by its file name | G
+- Amazon-Explorer | about 2006-2008 | known only by its file name | G
+- amazon_ca | about 2006-2008 | known only by its file name | G
+- amazon_co_uk | about 2006-2008 | known only by its file name | G
+- amazon_com | about 2006-2008 | known only by its file name | G
+- amazonproductfinder | about 2006-2008 | known only by its file name | G
+- amazonsearch | about 2006-2008 | known only by its file name | L
+- AmazonSearch-1 | about 2006-2008 | known only by its file name | L
+- amazonsearch-2 | about 2006-2008 | known only by its file name | L
+- AmazonShopper | about 2006-2008 | known only by its file name | G
+- AmazonSidebarTool | about 2006-2008 | known only by its file name | G
+- amebay | about 2006-2008 | known only by its file name | G
+- AnimalHunter | about 2006-2008 | known only by its file name | G
+- AnlikDoviz | about 2006-2008 | known only by its file name | G
+- AnyWikiSearch | about 2006-2008 | known only by its file name | L
+- aolSearch | about 2006-2008 | known only by its file name | L
+- AppLauncher_v2.1.1.4 | about 2006-2008 | known only by its file name | L
+- Araby | about 2006-2008 | known only by its file name | G
+- AreaCode | about 2006-2008 | known only by its file name | A
+- Armoury | about 2006-2008 | known only by its file name | G
+- Arsenal.com | about 2006-2008 | known only by its file name | G
+- ASB Business News | about 2006-2008 | known only by its file name | G
+- AskLive | about 2006-2008 | known only by its file name | A
+- Asteroidsv1.0.0.0 | about 2006-2008 | known only by its file name | G
+- Astrographer | about 2006-2008 | known only by its file name | G
+- Astrology.1.1 | about 2006-2008 | known only by its file name | G
+- Athinorama | about 2006-2008 | known only by its file name | L
+- ATStreamer1.2 | about 2006-2008 | known only by its file name | G
+- AU-BushfireDanger | about 2006-2008 | known only by its file name | G
+- AUSSIEnews | about 2006-2008 | known only by its file name | G
+- AustralianWeatherRadar | about 2006-2008 | known only by its file name | A
+- AutoShutdown | about 2006-2008 | known only by its file name | L
+- aviamagazine | about 2006-2008 | known only by its file name | G
+- AwarenessEvents | about 2006-2008 | known only by its file name | G
+- AzanTimes | about 2006-2008 | known only by its file name | G
+- azureus | about 2006-2008 | known only by its file name | G
+- azureusbasic | about 2006-2008 | known only by its file name | G
+- Babe Slide Show v2.0 | about 2006-2008 | known only by its file name | G
+- baby | about 2006-2008 | known only by its file name | G
+- BamkeeShop | about 2006-2008 | known only by its file name | G
+- BamkeeSuperSearch | about 2006-2008 | known only by its file name | L
+- Bandwidth Monitor | about 2006-2008 | known only by its file name | L
+- BanglesAndBrides | about 2006-2008 | known only by its file name | G
+- BarCode Clock | about 2006-2008 | known only by its file name | L
+- Battery | about 2006-2008 | known only by its file name | L
+- Battery Vista | about 2006-2008 | known only by its file name | L
+- Battery-1 | about 2006-2008 | known only by its file name | L
+- BatteryMonitor | about 2006-2008 | known only by its file name | L
+- BayRadio | about 2006-2008 | known only by its file name | G
+- BBCnews2 | about 2006-2008 | known only by its file name | G
+- BBCNews24 | about 2006-2008 | known only by its file name | G
+- BBCNews24_v1 | about 2006-2008 | known only by its file name | G
+- BBCRadio | about 2006-2008 | known only by its file name | G
+- Beijing Olympic 2008 Countdown | about 2006-2008 | known only by its file name | T
+- bf2 | about 2006-2008 | known only by its file name | G
+- bf2142 | about 2006-2008 | known only by its file name | G
+- bf2playergadget | about 2006-2008 | known only by its file name | L
+- Big Sidebar Calculator | about 2006-2008 | known only by its file name | A
+- bigoven | about 2006-2008 | known only by its file name | G
+- Binary Clock | about 2006-2008 | known only by its file name | L
+- BinaryClock | about 2006-2008 | known only by its file name | L
+- BinaryClock-1 | about 2006-2008 | known only by its file name | L
+- binsearch | about 2006-2008 | known only by its file name | L
+- Blackjack | about 2006-2008 | known only by its file name | G
+- blackjack | about 2006-2008 | known only by its file name | G
+- BlisterCPU_v1.20 | about 2006-2008 | known only by its file name | L
+- BlisterHDD_v1.20 | about 2006-2008 | known only by its file name | L
+- BlisterRAM_v1.20 | about 2006-2008 | known only by its file name | L
+- Blockade | about 2006-2008 | known only by its file name | G
+- Bloglines | about 2006-2008 | known only by its file name | G
+- blogOriol | about 2006-2008 | known only by its file name | G
+- BlueBox | about 2006-2008 | known only by its file name | G
+- BOFHExcuse | about 2006-2008 | known only by its file name | G
+- bouncy | about 2006-2008 | known only by its file name | G
+- BreathingBall | about 2006-2008 | known only by its file name | G
+- Bricks | about 2006-2008 | known only by its file name | G
+- BubbleWrap | about 2006-2008 | known only by its file name | G
+- buckryan | about 2006-2008 | known only by its file name | G
+- BushCountdown | about 2006-2008 | known only by its file name | T
+- buycom | about 2006-2008 | known only by its file name | G
+- c895fm | about 2006-2008 | known only by its file name | G
+- calc | about 2006-2008 | known only by its file name | A
+- calculator | about 2006-2008 | known only by its file name | A
+- Calculatorium | about 2006-2008 | known only by its file name | A
+- Calvin | about 2006-2008 | known only by its file name | G
+- CalvinandHobbesv1.2.0.0 | about 2006-2008 | known only by its file name | G
+- CanuckAbroad | about 2006-2008 | known only by its file name | G
+- CBC | about 2006-2008 | known only by its file name | G
+- cbjobsforyou | about 2006-2008 | known only by its file name | G
+- ccnetmonitor-0.9 | about 2006-2008 | known only by its file name | L
+- CD-WOW.comProductSearch | about 2006-2008 | known only by its file name | L
+- cdINFO | about 2006-2008 | known only by its file name | G
+- Cedok | about 2006-2008 | known only by its file name | G
+- celebrity | about 2006-2008 | known only by its file name | G
+- CenerPower | about 2006-2008 | known only by its file name | G
+- cfQuickDocs | about 2006-2008 | known only by its file name | G
+- ChaCha | about 2006-2008 | known only by its file name | G
+- Chinese Clock | about 2006-2008 | known only by its file name | L
+- chinese_wotd | about 2006-2008 | known only by its file name | G
+- ChineseCalendarHK | about 2006-2008 | known only by its file name | T
+- citylink | about 2006-2008 | known only by its file name | G
+- ClearContextInboxAlert | about 2006-2008 | known only by its file name | G
+- ClipboardHistory | about 2006-2008 | known only by its file name | L
+- ClipCollector | about 2006-2008 | known only by its file name | L
+- Clock | about 2006-2008 | known only by its file name | L
+- CNNnews1 | about 2006-2008 | known only by its file name | G
+- COD2 | about 2006-2008 | known only by its file name | G
+- CodeConverter | about 2006-2008 | known only by its file name | G
+- Colbert Countdown | about 2006-2008 | known only by its file name | T
+- colorswatch | about 2006-2008 | known only by its file name | G
+- Command Launcher | about 2006-2008 | known only by its file name | L
+- connect12 | about 2006-2008 | known only by its file name | G
+- contento | about 2006-2008 | known only by its file name | G
+- converter | about 2006-2008 | known only by its file name | G
+- Countdown | about 2006-2008 | known only by its file name | T
+- countdown | about 2006-2008 | known only by its file name | T
+- Countdown in Beijing-white | about 2006-2008 | known only by its file name | T
+- countDownTimer | about 2006-2008 | known only by its file name | L
+- cp-live | about 2006-2008 | known only by its file name | G
+- CPFVoyageOfLife | about 2006-2008 | known only by its file name | G
+- CPU Gauge | about 2006-2008 | known only by its file name | L
+- CPUMeter | about 2006-2008 | known only by its file name | L
+- CpuMeterDv2.1 | about 2006-2008 | known only by its file name | L
+- CPUUtilizationv1.1.0.1 | about 2006-2008 | known only by its file name | L
+- CPW | about 2006-2008 | known only by its file name | G
+- Craigslist | about 2006-2008 | known only by its file name | P
+- Cricket | about 2006-2008 | known only by its file name | G
+- CRMSearch | about 2006-2008 | known only by its file name | L
+- CTcontrol1.7 | about 2006-2008 | known only by its file name | G
+- CTcontrol_mini_1.1 | about 2006-2008 | known only by its file name | G
+- currentuser | about 2006-2008 | known only by its file name | G
+- CZTechnetGadgetv2 | about 2006-2008 | known only by its file name | G
+- DabsSearch | about 2006-2008 | known only by its file name | L
+- daft | about 2006-2008 | known only by its file name | G
+- Daily_Dilbert | about 2006-2008 | known only by its file name | G
+- DailyDilbert | about 2006-2008 | known only by its file name | G
+- dailyhadith | about 2006-2008 | known only by its file name | G
+- DailyStrips | about 2006-2008 | known only by its file name | L
+- DailyThought | about 2006-2008 | known only by its file name | G
+- DateTime | about 2006-2008 | known only by its file name | G
+- DateV6 | about 2006-2008 | known only by its file name | G
+- daymon | about 2006-2008 | known only by its file name | G
+- DBeBay | about 2006-2008 | known only by its file name | G
+- DBGoogle | about 2006-2008 | known only by its file name | G
+- DDGames | about 2006-2008 | known only by its file name | G
+- DeathlyHallows | about 2006-2008 | known only by its file name | G
+- dec2hex_build6 | about 2006-2008 | known only by its file name | G
+- DesktopWallpaperv1.2.1.0 | about 2006-2008 | known only by its file name | G
+- destructoid | about 2006-2008 | known only by its file name | G
+- Dice | about 2006-2008 | known only by its file name | G
+- DiceRoller | about 2006-2008 | known only by its file name | G
+- Dict | about 2006-2008 | known only by its file name | G
+- DictGadget | about 2006-2008 | known only by its file name | G
+- dictionary | about 2006-2008 | known only by its file name | A
+- Dictionary | about 2006-2008 | known only by its file name | A
+- digg | about 2006-2008 | known only by its file name | P
+- digg2 | about 2006-2008 | known only by its file name | P
+- DigitalClock_v2.0 | about 2006-2008 | known only by its file name | L
+- DigitalWorldClock | about 2006-2008 | known only by its file name | L
+- DigiWatch_v1.00 | about 2006-2008 | known only by its file name | G
+- Discogs | about 2006-2008 | known only by its file name | G
+- DJ-Christopher_BR | about 2006-2008 | known only by its file name | G
+- dmtools | about 2006-2008 | known only by its file name | G
+- DomainNameFinder | about 2006-2008 | known only by its file name | B
+- DomainSearch | about 2006-2008 | known only by its file name | L
+- dream | about 2006-2008 | known only by its file name | G
+- DriveExplorer | about 2006-2008 | known only by its file name | L
+- DriveInfo | about 2006-2008 | known only by its file name | L
+- Drugstore-Explorer | about 2006-2008 | known only by its file name | G
+- DVDReleases | about 2006-2008 | known only by its file name | G
+- DW_Desktop_News | about 2006-2008 | known only by its file name | G
+- e | about 2006-2008 | known only by its file name | G
+- eBay-Auction-Watch | about 2006-2008 | known only by its file name | G
+- eBay-Explorer | about 2006-2008 | known only by its file name | G
+- eBay-Sellers-Watch | about 2006-2008 | known only by its file name | G
+- ebay_com | about 2006-2008 | known only by its file name | G
+- ebayAustralia | about 2006-2008 | known only by its file name | G
+- ebayIreland | about 2006-2008 | known only by its file name | G
+- eBayMap_01 | about 2006-2008 | known only by its file name | G
+- eBayOZ | about 2006-2008 | known only by its file name | G
+- eBaySidebarTool | about 2006-2008 | known only by its file name | G
+- ebayUK | about 2006-2008 | known only by its file name | G
+- ebuyerSearch | about 2006-2008 | known only by its file name | L
+- echo | about 2006-2008 | known only by its file name | G
+- elara99 | about 2006-2008 | known only by its file name | G
+- ElRadyosu | about 2006-2008 | known only by its file name | G
+- EmptySpace | about 2006-2008 | known only by its file name | G
+- EncartaSearch | about 2006-2008 | known only by its file name | L
+- EngadgetHeadlines | about 2006-2008 | known only by its file name | G
+- EngageMe | about 2006-2008 | known only by its file name | G
+- eniro_henkilot | about 2006-2008 | known only by its file name | G
+- EntertainmentWeeklyGadget | about 2006-2008 | known only by its file name | G
+- Events | about 2006-2008 | known only by its file name | G
+- EventsManager | about 2006-2008 | known only by its file name | G
+- evermotion1.1 | about 2006-2008 | known only by its file name | G
+- ExperienceCalculator | about 2006-2008 | known only by its file name | A
+- Expo | about 2006-2008 | known only by its file name | G
+- ExpressCalc | about 2006-2008 | known only by its file name | A
+- EyeOnTheWeb | about 2006-2008 | known only by its file name | G
+- FAB_PimpMyRide | about 2006-2008 | known only by its file name | G
+- Faceparty Faces | about 2006-2008 | known only by its file name | G
+- FactCalendar | about 2006-2008 | known only by its file name | T
+- FaithSite10 | about 2006-2008 | known only by its file name | G
+- fazednav1 | about 2006-2008 | known only by its file name | G
+- Feedr | about 2006-2008 | known only by its file name | G
+- FeedTheSnake | about 2006-2008 | known only by its file name | G
+- FeedTheSnake1.1 | about 2006-2008 | known only by its file name | G
+- FengShui | about 2006-2008 | known only by its file name | G
+- FidelityVista | about 2006-2008 | known only by its file name | G
+- Finetune | about 2006-2008 | known only by its file name | G
+- Firebolt RSS READER | about 2006-2008 | known only by its file name | G
+- Firefox.Clock | about 2006-2008 | known only by its file name | L
+- FirewallProfile | about 2006-2008 | known only by its file name | G
+- flickr | about 2006-2008 | known only by its file name | P
+- FlipBookWorld | about 2006-2008 | known only by its file name | L
+- FootballLeagueTables | about 2006-2008 | known only by its file name | G
+- FortuneCookie | about 2006-2008 | known only by its file name | G
+- fotka | about 2006-2008 | known only by its file name | G
+- foxshare | about 2006-2008 | known only by its file name | G
+- fpsb | about 2006-2008 | known only by its file name | G
+- FreagairBeta11 | about 2006-2008 | known only by its file name | G
+- FreeDiscSpace | about 2006-2008 | known only by its file name | G
+- FreeSMS | about 2006-2008 | known only by its file name | G
+- FreezeRadio | about 2006-2008 | known only by its file name | G
+- french_wotd | about 2006-2008 | known only by its file name | G
+- Fresh92.7 | about 2006-2008 | known only by its file name | G
+- FTP_Access | about 2006-2008 | known only by its file name | B
+- Full Moon | about 2006-2008 | known only by its file name | A
+- FullMov | about 2006-2008 | known only by its file name | G
+- FullSun | about 2006-2008 | known only by its file name | G
+- FutureClock | about 2006-2008 | known only by its file name | L
+- FuZionRadio.Com | about 2006-2008 | known only by its file name | G
+- g2m | about 2006-2008 | known only by its file name | G
+- ga_drilldown | about 2006-2008 | known only by its file name | G
+- GadgetGuy | about 2006-2008 | known only by its file name | G
+- GadgetlySendSMS | about 2006-2008 | known only by its file name | G
+- gadgettracker | about 2006-2008 | known only by its file name | G
+- gadtalkv2_en | about 2006-2008 | known only by its file name | G
+- GalleryBrowser | about 2006-2008 | known only by its file name | G
+- GameFAQsSearchGadgetV1 | about 2006-2008 | known only by its file name | G
+- GameMonitor | about 2006-2008 | known only by its file name | G
+- gamercard | about 2006-2008 | known only by its file name | G
+- gamertag | about 2006-2008 | known only by its file name | G
+- Garfieldoftheday | about 2006-2008 | known only by its file name | G
+- GasPrices | about 2006-2008 | known only by its file name | A
+- GCPU | about 2006-2008 | known only by its file name | L
+- Geekzone | about 2006-2008 | known only by its file name | G
+- german_wotd | about 2006-2008 | known only by its file name | G
+- Globes | about 2006-2008 | known only by its file name | G
+- Gmail | about 2006-2008 | known only by its file name | L
+- GMailCounter | about 2006-2008 | known only by its file name | L
+- GMailQuickLogin(Green) | about 2006-2008 | known only by its file name | L
+- GMailQuickLogin(Grey) | about 2006-2008 | known only by its file name | L
+- GoalCom - Live News | about 2006-2008 | known only by its file name | G
+- GoldandSilver | about 2006-2008 | known only by its file name | G
+- goldenpages | about 2006-2008 | known only by its file name | G
+- Good_sounds | about 2006-2008 | known only by its file name | G
+- goofbay | about 2006-2008 | known only by its file name | G
+- google | about 2006-2008 | known only by its file name | G
+- Google Search Gadget | about 2006-2008 | known only by its file name | L
+- google United Kingdom | about 2006-2008 | known only by its file name | G
+- google USA | about 2006-2008 | known only by its file name | G
+- Google-bar | about 2006-2008 | known only by its file name | G
+- google_flyout_search_001 | about 2006-2008 | known only by its file name | L
+- GoogleCalendar2 | about 2006-2008 | known only by its file name | T
+- googleSearch | about 2006-2008 | known only by its file name | L
+- GoogleSearch | about 2006-2008 | known only by its file name | L
+- googlesearch-1 | about 2006-2008 | known only by its file name | L
+- GoogleSearcher | about 2006-2008 | known only by its file name | L
+- GoogleSearchWithResults1.0 | about 2006-2008 | known only by its file name | L
+- gorun_v1-1 | about 2006-2008 | known only by its file name | G
+- GrabASeat | about 2006-2008 | known only by its file name | G
+- Greeter | about 2006-2008 | known only by its file name | G
+- gsearch | about 2006-2008 | known only by its file name | L
+- GTA-IV | about 2006-2008 | known only by its file name | G
+- GTA_IV_Count | about 2006-2008 | known only by its file name | G
+- halo2stats | about 2006-2008 | known only by its file name | G
+- halo3countdown | about 2006-2008 | known only by its file name | G
+- halo3countdowneu | about 2006-2008 | known only by its file name | G
+- Happy Buddha Tourbillon | about 2006-2008 | known only by its file name | G
+- hasher | about 2006-2008 | known only by its file name | G
+- Hattrick | about 2006-2008 | known only by its file name | G
+- HavaDurumu | about 2006-2008 | known only by its file name | G
+- HB_Sweep Second | about 2006-2008 | known only by its file name | G
+- HDDmeter.v1.30 | about 2006-2008 | known only by its file name | L
+- heigg | about 2006-2008 | known only by its file name | G
+- heygacit | about 2006-2008 | known only by its file name | G
+- Hibernate | about 2006-2008 | known only by its file name | G
+- Hillary08 | about 2006-2008 | known only by its file name | G
+- HindiRadio | about 2006-2008 | known only by its file name | G
+- History | about 2006-2008 | known only by its file name | G
+- HitsFM912 | about 2006-2008 | known only by its file name | G
+- Horoscope | about 2006-2008 | known only by its file name | G
+- HotelSearch | about 2006-2008 | known only by its file name | L
+- HotelSearch-1 | about 2006-2008 | known only by its file name | L
+- HotSpotLocator | about 2006-2008 | known only by its file name | G
+- HP7 Countdown v1_1 | about 2006-2008 | known only by its file name | T
+- iahGadget | about 2006-2008 | known only by its file name | G
+- IBATraffic | about 2006-2008 | known only by its file name | G
+- ibb | about 2006-2008 | known only by its file name | G
+- iBloks | about 2006-2008 | known only by its file name | G
+- iclassical | about 2006-2008 | known only by its file name | G
+- IIBar | about 2006-2008 | known only by its file name | G
+- iInvade | about 2006-2008 | known only by its file name | G
+- IISStats | about 2006-2008 | known only by its file name | G
+- imagelooop | about 2006-2008 | known only by its file name | G
+- imagelooopquicksearch_uk | about 2006-2008 | known only by its file name | L
+- imagelooopslideshow_en | about 2006-2008 | known only by its file name | G
+- Imdb | about 2006-2008 | known only by its file name | G
+- IMDbSearch | about 2006-2008 | known only by its file name | L
+- impact | about 2006-2008 | known only by its file name | G
+- imvu | about 2006-2008 | known only by its file name | G
+- InGrCalendar | about 2006-2008 | known only by its file name | T
+- InkNotes | about 2006-2008 | known only by its file name | T
+- instacalcGadget | about 2006-2008 | known only by its file name | A
+- InstyleGadget | about 2006-2008 | known only by its file name | G
+- Internet Search | about 2006-2008 | known only by its file name | L
+- IntWeatherv1.2.0.0 | about 2006-2008 | known only by its file name | A
+- IPConfig | about 2006-2008 | known only by its file name | L
+- IPKMZCreator[1] | about 2006-2008 | known only by its file name | L
+- IPShow | about 2006-2008 | known only by its file name | L
+- IPStatus | about 2006-2008 | known only by its file name | L
+- iranianCalendar | about 2006-2008 | known only by its file name | T
+- IRateMyDay | about 2006-2008 | known only by its file name | G
+- Iris1.0.2 | about 2006-2008 | known only by its file name | G
+- isee | about 2006-2008 | known only by its file name | G
+- iStat battery | about 2006-2008 | known only by its file name | L
+- iStat combo | about 2006-2008 | known only by its file name | G
+- iStat cpu | about 2006-2008 | known only by its file name | L
+- iStat memory | about 2006-2008 | known only by its file name | L
+- iStat wireless | about 2006-2008 | known only by its file name | L
+- istockphoto_search | about 2006-2008 | known only by its file name | L
+- italian_wotd | about 2006-2008 | known only by its file name | G
+- Itn106 | about 2006-2008 | known only by its file name | G
+- iTunes | about 2006-2008 | known only by its file name | G
+- iTunesAccessory | about 2006-2008 | known only by its file name | G
+- iTunesController | about 2006-2008 | known only by its file name | G
+- iTunesSOTW | about 2006-2008 | known only by its file name | G
+- iTunesTopSongs | about 2006-2008 | known only by its file name | G
+- itunesustop2521 | about 2006-2008 | known only by its file name | L
+- iWeather | about 2006-2008 | known only by its file name | A
+- japanese_wotd | about 2006-2008 | known only by its file name | G
+- jcwhitney | about 2006-2008 | known only by its file name | G
+- jebril.2.1 | about 2006-2008 | known only by its file name | G
+- Jewlz | about 2006-2008 | known only by its file name | G
+- job-search | about 2006-2008 | known only by its file name | L
+- job-search-uk | about 2006-2008 | known only by its file name | L
+- joejoe.org | about 2006-2008 | known only by its file name | G
+- jqltakeabreak | about 2006-2008 | known only by its file name | G
+- KelkooSearch | about 2006-2008 | known only by its file name | L
+- KEXPNowPlaying | about 2006-2008 | known only by its file name | G
+- Keywordsuggestor | about 2006-2008 | known only by its file name | G
+- KLOVE | about 2006-2008 | known only by its file name | G
+- korean_wotd | about 2006-2008 | known only by its file name | G
+- KotakuHeadlines | about 2006-2008 | known only by its file name | G
+- LambdaRadio | about 2006-2008 | known only by its file name | G
+- Last.FM Reader | about 2006-2008 | known only by its file name | G
+- lastfmalbums | about 2006-2008 | known only by its file name | G
+- Launcher | about 2006-2008 | known only by its file name | L
+- leostream | about 2006-2008 | known only by its file name | G
+- leSearch | about 2006-2008 | known only by its file name | L
+- life | about 2006-2008 | known only by its file name | G
+- lightning_Europe | about 2006-2008 | known only by its file name | G
+- lightsout | about 2006-2008 | known only by its file name | G
+- Links Bar | about 2006-2008 | known only by its file name | G
+- Live Messenger Gadget | about 2006-2008 | known only by its file name | P
+- LiveClock | about 2006-2008 | known only by its file name | L
+- LiveImageSearch | about 2006-2008 | known only by its file name | L
+- LIVEit | about 2006-2008 | known only by its file name | G
+- livemessenger | about 2006-2008 | known only by its file name | G
+- LiveQnA | about 2006-2008 | known only by its file name | G
+- LiveSearch | about 2006-2008 | known only by its file name | L
+- LiveSearcher | about 2006-2008 | known only by its file name | L
+- liveshabads | about 2006-2008 | known only by its file name | G
+- LiveWriter | about 2006-2008 | known only by its file name | G
+- logoclock | about 2006-2008 | known only by its file name | L
+- LondonCollective | about 2006-2008 | known only by its file name | G
+- LondonUnderground | about 2006-2008 | known only by its file name | G
+- LondonUndergroundTravelNews | about 2006-2008 | known only by its file name | G
+- LonghornClock | about 2006-2008 | known only by its file name | L
+- LOTRO_Server_Status | about 2006-2008 | known only by its file name | B
+- LotteryNumberPicker0.3 | about 2006-2008 | known only by its file name | G
+- LotteryResults | about 2006-2008 | known only by its file name | G
+- lovemeter | about 2006-2008 | known only by its file name | L
+- Luach | about 2006-2008 | known only by its file name | N
+- mail2web | about 2006-2008 | known only by its file name | L
+- MailSender(English) | about 2006-2008 | known only by its file name | L
+- MarginCalculator | about 2006-2008 | known only by its file name | A
+- MarketingTutor | about 2006-2008 | known only by its file name | G
+- Mazajak-News | about 2006-2008 | known only by its file name | G
+- McCain08 | about 2006-2008 | known only by its file name | G
+- MCRadio | about 2006-2008 | known only by its file name | G
+- MEDCCountdown | about 2006-2008 | known only by its file name | G
+- Media | about 2006-2008 | known only by its file name | L
+- MediaDock | about 2006-2008 | known only by its file name | L
+- mediaplayer | about 2006-2008 | known only by its file name | L
+- megarock | about 2006-2008 | known only by its file name | G
+- MemoryMeter | about 2006-2008 | known only by its file name | L
+- MessengerGadget | about 2006-2008 | known only by its file name | P
+- Metar | about 2006-2008 | known only by its file name | G
+- MetriServe | about 2006-2008 | known only by its file name | G
+- Metronome | about 2006-2008 | known only by its file name | N
+- Mike Huckabee For President | about 2006-2008 | known only by its file name | G
+- minesweeper | about 2006-2008 | known only by its file name | G
+- MiniInbox | about 2006-2008 | known only by its file name | G
+- mininova | about 2006-2008 | known only by its file name | G
+- MiniRadio | about 2006-2008 | known only by its file name | G
+- minpaso | about 2006-2008 | known only by its file name | G
+- MinRadio | about 2006-2008 | known only by its file name | G
+- Mixgram | about 2006-2008 | known only by its file name | L
+- mobility_center | about 2006-2008 | known only by its file name | G
+- MOHouse | about 2006-2008 | known only by its file name | G
+- MojevistaCalc | about 2006-2008 | known only by its file name | A
+- Monopoly | about 2006-2008 | known only by its file name | G
+- Moon Phases | about 2006-2008 | known only by its file name | A
+- MoreFM | about 2006-2008 | known only by its file name | G
+- MOSSIG | about 2006-2008 | known only by its file name | G
+- motivation | about 2006-2008 | known only by its file name | G
+- moveRentalSearch | about 2006-2008 | known only by its file name | L
+- MovieTicketFinder | about 2006-2008 | known only by its file name | G
+- mp3search | about 2006-2008 | known only by its file name | L
+- MrMobile | about 2006-2008 | known only by its file name | G
+- MS_Timer | about 2006-2008 | known only by its file name | L
+- MsdnSearch | about 2006-2008 | known only by its file name | L
+- MSDNVideo | about 2006-2008 | known only by its file name | G
+- MsgConStats | about 2006-2008 | known only by its file name | G
+- MSL_LocalSearch | about 2006-2008 | known only by its file name | L
+- msn.orbot | about 2006-2008 | known only by its file name | P
+- MSN.Search | about 2006-2008 | known only by its file name | L
+- MSNUKMovies | about 2006-2008 | known only by its file name | G
+- mspcalc | about 2006-2008 | known only by its file name | A
+- MSRSearch | about 2006-2008 | known only by its file name | L
+- MultiBar | about 2006-2008 | known only by its file name | G
+- MultiHDDmeterv2.31 | about 2006-2008 | known only by its file name | L
+- MultiMeterD1.23 | about 2006-2008 | known only by its file name | L
+- MultiMeterD124 | about 2006-2008 | known only by its file name | L
+- MultiMeterD124-1 | about 2006-2008 | known only by its file name | L
+- MultiMeterQ2.0 | about 2006-2008 | known only by its file name | L
+- MultiMeterS120 | about 2006-2008 | known only by its file name | L
+- multiple_search | about 2006-2008 | known only by its file name | L
+- MultipleSearch | about 2006-2008 | known only by its file name | L
+- Multisearcher | about 2006-2008 | known only by its file name | L
+- MultiSensor | about 2006-2008 | known only by its file name | G
+- Music Stamp | about 2006-2008 | known only by its file name | G
+- MVPGlobalSummitCountdown | about 2006-2008 | known only by its file name | T
+- My Computer | about 2006-2008 | known only by its file name | G
+- My Documents | about 2006-2008 | known only by its file name | G
+- My Stock | about 2006-2008 | known only by its file name | G
+- My TFS Projects | about 2006-2008 | known only by its file name | G
+- My TFS Tasks | about 2006-2008 | known only by its file name | G
+- MyDictionary 1.3.0.0 | about 2006-2008 | known only by its file name | A
+- MyGamerCard | about 2006-2008 | known only by its file name | G
+- MyHotelSearch | about 2006-2008 | known only by its file name | L
+- MyRDP | about 2006-2008 | known only by its file name | G
+- myspacelayouts | about 2006-2008 | known only by its file name | P
+- MySpacePictures | about 2006-2008 | known only by its file name | P
+- N@N | about 2006-2008 | known only by its file name | G
+- nasa | about 2006-2008 | known only by its file name | G
+- NASA_TV | about 2006-2008 | known only by its file name | G
+- nbascoreboard | about 2006-2008 | known only by its file name | G
+- Neobar | about 2006-2008 | known only by its file name | G
+- nephew | about 2006-2008 | known only by its file name | G
+- NetActivity | about 2006-2008 | known only by its file name | G
+- NetGadget | about 2006-2008 | known only by its file name | G
+- NetGadget64 | about 2006-2008 | known only by its file name | G
+- NetMeter2 | about 2006-2008 | known only by its file name | L
+- NetMonitor | about 2006-2008 | known only by its file name | L
+- NetworkUtilizationv1.1.3.0 | about 2006-2008 | known only by its file name | L
+- new2 | about 2006-2008 | known only by its file name | G
+- NewiTunesController | about 2006-2008 | known only by its file name | G
+- NewMail | about 2006-2008 | known only by its file name | L
+- News Ticker | about 2006-2008 | known only by its file name | G
+- newspapers | about 2006-2008 | known only by its file name | G
+- newsrssV2 | about 2006-2008 | known only by its file name | G
+- NewsTalkZB | about 2006-2008 | known only by its file name | G
+- NGPOD | about 2006-2008 | known only by its file name | G
+- NHBRadio | about 2006-2008 | known only by its file name | G
+- NHL | about 2006-2008 | known only by its file name | G
+- NikePlus | about 2006-2008 | known only by its file name | G
+- NileFM 104.2 | about 2006-2008 | known only by its file name | G
+- nixie_clock | about 2006-2008 | known only by its file name | L
+- Notebook Monitor 1.14 | about 2006-2008 | known only by its file name | L
+- NoteMon1,01 | about 2006-2008 | known only by its file name | T
+- NoteMon1.06 | about 2006-2008 | known only by its file name | T
+- NoteMon1.07 | about 2006-2008 | known only by its file name | T
+- NoteMon1.08 | about 2006-2008 | known only by its file name | T
+- NoteMon1.09 | about 2006-2008 | known only by its file name | T
+- NoteMon1.10 | about 2006-2008 | known only by its file name | T
+- NoteMon1.11 | about 2006-2008 | known only by its file name | T
+- nowplaying | about 2006-2008 | known only by its file name | G
+- NRJ.se_Radio_Gadget | about 2006-2008 | known only by its file name | G
+- NS_WeatherCam | about 2006-2008 | known only by its file name | A
+- NTVMSNBC.com | about 2006-2008 | known only by its file name | G
+- NTVMSNBC.com-1 | about 2006-2008 | known only by its file name | G
+- NTVRadyo | about 2006-2008 | known only by its file name | G
+- Numerology.1.1 | about 2006-2008 | known only by its file name | G
+- NumerologyLuckyNumbers | about 2006-2008 | known only by its file name | G
+- nzherald | about 2006-2008 | known only by its file name | G
+- NZnews5in1 | about 2006-2008 | known only by its file name | G
+- NZradio | about 2006-2008 | known only by its file name | G
+- NZRainRadar | about 2006-2008 | known only by its file name | G
+- O2Radio | about 2006-2008 | known only by its file name | G
+- Obama08 | about 2006-2008 | known only by its file name | G
+- Olympics | about 2006-2008 | known only by its file name | G
+- Omer | about 2006-2008 | known only by its file name | N
+- OnlineRadio | about 2006-2008 | known only by its file name | G
+- OnlineRadio2 | about 2006-2008 | known only by its file name | G
+- OnlineStopwatchU | about 2006-2008 | known only by its file name | L
+- OnlineWorld | about 2006-2008 | known only by its file name | G
+- OotPCountdown | about 2006-2008 | known only by its file name | G
+- opensearch | about 2006-2008 | known only by its file name | L
+- OptusQuotaV1.1.2.0 | about 2006-2008 | known only by its file name | G
+- Orange-WebSearch-UK | about 2006-2008 | known only by its file name | L
+- oslgadget | about 2006-2008 | known only by its file name | G
+- Outlook | about 2006-2008 | known only by its file name | G
+- OutlookAppointmentsGadget | about 2006-2008 | known only by its file name | T
+- OutlookTasksGadget | about 2006-2008 | known only by its file name | G
+- PackageTracker | about 2006-2008 | known only by its file name | G
+- Panda | about 2006-2008 | known only by its file name | G
+- PasswordGenerator | about 2006-2008 | known only by its file name | G
+- Passwordgenerator | about 2006-2008 | known only by its file name | G
+- PasswordMaker 1.2 | about 2006-2008 | known only by its file name | G
+- PasswordSafe | about 2006-2008 | known only by its file name | G
+- PeetsCalendar | about 2006-2008 | known only by its file name | T
+- PeopleGadget | about 2006-2008 | known only by its file name | G
+- Perfmon | about 2006-2008 | known only by its file name | G
+- PerfMon | about 2006-2008 | known only by its file name | G
+- PersonalFeedViewer | about 2006-2008 | known only by its file name | G
+- petfinder | about 2006-2008 | known only by its file name | G
+- PhiladelphiaRadio | about 2006-2008 | known only by its file name | G
+- PhoneBook1 | about 2006-2008 | known only by its file name | G
+- PhoneNotify | about 2006-2008 | known only by its file name | G
+- php_search | about 2006-2008 | known only by its file name | L
+- phpchess | about 2006-2008 | known only by its file name | G
+- phpfunctionfinder | about 2006-2008 | known only by its file name | G
+- Piano | about 2006-2008 | known only by its file name | G
+- PickabarBPM | about 2006-2008 | known only by its file name | G
+- PikesPeakCam | about 2006-2008 | known only by its file name | G
+- ping | about 2006-2008 | known only by its file name | G
+- pirillo | about 2006-2008 | known only by its file name | G
+- Play.comSearch | about 2006-2008 | known only by its file name | L
+- podcast404 | about 2006-2008 | known only by its file name | G
+- pokequest | about 2006-2008 | known only by its file name | G
+- Polaroidv1.7.1.1 | about 2006-2008 | known only by its file name | G
+- PollerGadget(English) | about 2006-2008 | known only by its file name | G
+- ponzi | about 2006-2008 | known only by its file name | G
+- PopulationClock | about 2006-2008 | known only by its file name | L
+- PostageCosts | about 2006-2008 | known only by its file name | G
+- PowerRadio | about 2006-2008 | known only by its file name | G
+- PrayerTimes | about 2006-2008 | known only by its file name | N
+- Presidential Election 2008 | about 2006-2008 | known only by its file name | G
+- prestohdmonitor-1.32 | about 2006-2008 | known only by its file name | L
+- prestosidebarclock-1.00 | about 2006-2008 | known only by its file name | L
+- PriceRunner | about 2006-2008 | known only by its file name | G
+- PriceRunnerSearch | about 2006-2008 | known only by its file name | L
+- ps3countdown | about 2006-2008 | known only by its file name | G
+- PS3EU | about 2006-2008 | known only by its file name | G
+- ps3locator | about 2006-2008 | known only by its file name | G
+- Putty Gadget[1] | about 2006-2008 | known only by its file name | G
+- PuTTYpal | about 2006-2008 | known only by its file name | G
+- PWS | about 2006-2008 | known only by its file name | G
+- QOTD | about 2006-2008 | known only by its file name | G
+- queerfm | about 2006-2008 | known only by its file name | G
+- QuickMail | about 2006-2008 | known only by its file name | L
+- QuickShop | about 2006-2008 | known only by its file name | G
+- QUPRadio.Gadget | about 2006-2008 | known only by its file name | G
+- Radio | about 2006-2008 | known only by its file name | G
+- radio | about 2006-2008 | known only by its file name | G
+- Radio On-Air Gadget v0.1 for 5381 | about 2006-2008 | known only by its file name | G
+- Radio-Akado | about 2006-2008 | known only by its file name | G
+- RadioBeat | about 2006-2008 | known only by its file name | G
+- Radiomazaj_v2 | about 2006-2008 | known only by its file name | G
+- RadioPacific | about 2006-2008 | known only by its file name | G
+- RadioParadise | about 2006-2008 | known only by its file name | G
+- RadioShqip | about 2006-2008 | known only by its file name | G
+- RandomNum | about 2006-2008 | known only by its file name | A
+- RandomSearch | about 2006-2008 | known only by its file name | L
+- RCA Victor Radio | about 2006-2008 | known only by its file name | G
+- RCF | about 2006-2008 | known only by its file name | G
+- RDP1.5 | about 2006-2008 | known only by its file name | G
+- rdpqcv12 | about 2006-2008 | known only by its file name | G
+- rdu | about 2006-2008 | known only by its file name | G
+- realtorHomeSearch | about 2006-2008 | known only by its file name | L
+- RecentItems | about 2006-2008 | known only by its file name | G
+- RecentMessages | about 2006-2008 | known only by its file name | G
+- RecentVS2005Projects | about 2006-2008 | known only by its file name | G
+- RecycleBin | about 2006-2008 | known only by its file name | L
+- recyclebin-1 | about 2006-2008 | known only by its file name | L
+- Reminder | about 2006-2008 | known only by its file name | T
+- ReMixAustraliaCountdown | about 2006-2008 | known only by its file name | T
+- RemoteDesktop | about 2006-2008 | known only by its file name | G
+- Rijksgadget | about 2006-2008 | known only by its file name | G
+- RoadTrafficMonitor_V2.12 | about 2006-2008 | known only by its file name | L
+- royalvista | about 2006-2008 | known only by its file name | G
+- RRP | about 2006-2008 | known only by its file name | G
+- rsgadget | about 2006-2008 | known only by its file name | G
+- RSSFeedsHebrewSupport | about 2006-2008 | known only by its file name | N
+- RunCommand | about 2006-2008 | known only by its file name | G
+- RunCommand-1 | about 2006-2008 | known only by its file name | G
+- RunProgram | about 2006-2008 | known only by its file name | L
+- RunUO_Shard_Status_Gadget | about 2006-2008 | known only by its file name | G
+- russian_wotd | about 2006-2008 | known only by its file name | G
+- SaizenReleases | about 2006-2008 | known only by its file name | G
+- SampleClockGadget | about 2006-2008 | known only by its file name | L
+- SayaTV | about 2006-2008 | known only by its file name | G
+- SayIt | about 2006-2008 | known only by its file name | G
+- ScreenSaver | about 2006-2008 | known only by its file name | G
+- ScreenSnaperV2.7 | about 2006-2008 | known only by its file name | G
+- scribble | about 2006-2008 | known only by its file name | G
+- scubbubble_divespot | about 2006-2008 | known only by its file name | N
+- SE_Wisconsin_Fly_Fishing | about 2006-2008 | known only by its file name | N
+- search | about 2006-2008 | known only by its file name | L
+- Search-1 | about 2006-2008 | known only by its file name | L
+- search-2 | about 2006-2008 | known only by its file name | L
+- SearchBar | about 2006-2008 | known only by its file name | L
+- Searcher | about 2006-2008 | known only by its file name | L
+- Searcher-1 | about 2006-2008 | known only by its file name | L
+- SearchIt | about 2006-2008 | known only by its file name | L
+- SeattleDrinks[1] | about 2006-2008 | known only by its file name | A
+- seattletraffic | about 2006-2008 | known only by its file name | G
+- SecondSupper | about 2006-2008 | known only by its file name | G
+- serverping | about 2006-2008 | known only by its file name | B
+- sgweather | about 2006-2008 | known only by its file name | A
+- ShoppingDotComUK | about 2006-2008 | known only by its file name | G
+- shrinkster | about 2006-2008 | known only by its file name | G
+- Shutdown | about 2006-2008 | known only by its file name | L
+- Shutdown-Reboot | about 2006-2008 | known only by its file name | L
+- ShutDown-v1 | about 2006-2008 | known only by its file name | G
+- ShutDown-v2.1 | about 2006-2008 | known only by its file name | G
+- SidebarOutlook | about 2006-2008 | known only by its file name | G
+- SidebarPong | about 2006-2008 | known only by its file name | G
+- SidebarSearch | about 2006-2008 | known only by its file name | L
+- SidebarSwitcher | about 2006-2008 | known only by its file name | G
+- sideku | about 2006-2008 | known only by its file name | G
+- sidirokastrolivecam1 | about 2006-2008 | known only by its file name | G
+- siemens_sports | about 2006-2008 | known only by its file name | G
+- simpledate_v1 | about 2006-2008 | known only by its file name | G
+- SkypeGadget1.3 | about 2006-2008 | known only by its file name | P
+- slaineMultipleXBoxLiveGamercard.1.0.4 | about 2006-2008 | known only by its file name | G
+- slaineWorldofWarcraft | about 2006-2008 | known only by its file name | G
+- SLR02 | about 2006-2008 | known only by its file name | G
+- SMS | about 2006-2008 | known only by its file name | G
+- SMSClickatell | about 2006-2008 | known only by its file name | G
+- snack | about 2006-2008 | known only by its file name | G
+- SnakeZagoUS | about 2006-2008 | known only by its file name | G
+- soapbox | about 2006-2008 | known only by its file name | G
+- Solar Monitor | about 2006-2008 | known only by its file name | L
+- SomaFM | about 2006-2008 | known only by its file name | G
+- SonarClock | about 2006-2008 | known only by its file name | L
+- spanish_wotd | about 2006-2008 | known only by its file name | G
+- speed mail | about 2006-2008 | known only by its file name | L
+- SpellChecker | about 2006-2008 | known only by its file name | A
+- SphereTimer_English | about 2006-2008 | known only by its file name | L
+- spider | about 2006-2008 | known only by its file name | G
+- spikedhumor | about 2006-2008 | known only by its file name | G
+- spiritDetecter | about 2006-2008 | known only by its file name | G
+- splits | about 2006-2008 | known only by its file name | G
+- sportsillustrated | about 2006-2008 | known only by its file name | G
+- SpursClock | about 2006-2008 | known only by its file name | L
+- sqlgadget | about 2006-2008 | known only by its file name | B
+- StarSigns | about 2006-2008 | known only by its file name | G
+- stopfm | about 2006-2008 | known only by its file name | G
+- stopwatch | about 2006-2008 | known only by its file name | L
+- Strawberry | about 2006-2008 | known only by its file name | G
+- StreetDirectory | about 2006-2008 | known only by its file name | G
+- StudentGuruNews | about 2006-2008 | known only by its file name | G
+- Sudoku | about 2006-2008 | known only by its file name | G
+- SudokuAssistant | about 2006-2008 | known only by its file name | G
+- suez | about 2006-2008 | known only by its file name | G
+- Supplications | about 2006-2008 | known only by its file name | G
+- surfnchat | about 2006-2008 | known only by its file name | G
+- sushi_driveinfo | about 2006-2008 | known only by its file name | L
+- sushi_driveinfo_switch | about 2006-2008 | known only by its file name | L
+- Svatky | about 2006-2008 | known only by its file name | G
+- SYS | about 2006-2008 | known only by its file name | G
+- SysInfo | about 2006-2008 | known only by its file name | G
+- sysInfo_v0002 | about 2006-2008 | known only by its file name | G
+- System | about 2006-2008 | known only by its file name | G
+- System Monitor | about 2006-2008 | known only by its file name | L
+- systemsymbols | about 2006-2008 | known only by its file name | G
+- SYSTRAN | about 2006-2008 | known only by its file name | G
+- TamilRadioNet | about 2006-2008 | known only by its file name | G
+- Tao | about 2006-2008 | known only by its file name | G
+- td-sidebar | about 2006-2008 | known only by its file name | G
+- TDMarketView | about 2006-2008 | known only by its file name | G
+- tdnsearch | about 2006-2008 | known only by its file name | L
+- techdays | about 2006-2008 | known only by its file name | G
+- techdays-1 | about 2006-2008 | known only by its file name | G
+- TechEdAU07 | about 2006-2008 | known only by its file name | G
+- TechEdCountdown  | about 2006-2008 | known only by its file name | T
+- Temperature Converter | about 2006-2008 | known only by its file name | G
+- TerrorAlert0.0.0.1 | about 2006-2008 | known only by its file name | G
+- TG.VistaGadgets.WhatsOnTV1.0 | about 2006-2008 | known only by its file name | G
+- TheEdge | about 2006-2008 | known only by its file name | G
+- TheFreeDictionary | about 2006-2008 | known only by its file name | A
+- thekoffee | about 2006-2008 | known only by its file name | G
+- TheLazyadmin | about 2006-2008 | known only by its file name | G
+- Thelazyadmin Search | about 2006-2008 | known only by its file name | L
+- TheMagicFolder | about 2006-2008 | known only by its file name | G
+- TheVistaForums | about 2006-2008 | known only by its file name | P
+- thevistashow | about 2006-2008 | known only by its file name | G
+- TheWeatherChannelVistaSidebarGadget | about 2006-2008 | known only by its file name | A
+- thottbot | about 2006-2008 | known only by its file name | G
+- thottbot2 | about 2006-2008 | known only by its file name | G
+- threatlevel | about 2006-2008 | known only by its file name | G
+- ticket-finder | about 2006-2008 | known only by its file name | G
+- TicTacToe | about 2006-2008 | known only by its file name | G
+- Tide | about 2006-2008 | known only by its file name | G
+- TimeGadget | about 2006-2008 | known only by its file name | G
+- Tips.1.1 | about 2006-2008 | known only by its file name | L
+- titanCamA | about 2006-2008 | known only by its file name | G
+- titanCamB | about 2006-2008 | known only by its file name | G
+- titanCamC | about 2006-2008 | known only by its file name | G
+- tmobile | about 2006-2008 | known only by its file name | G
+- Today FM | about 2006-2008 | known only by its file name | G
+- todo | about 2006-2008 | known only by its file name | T
+- Top10 | about 2006-2008 | known only by its file name | G
+- TopProcess | about 2006-2008 | known only by its file name | G
+- torah | about 2006-2008 | known only by its file name | G
+- torrentWrangler | about 2006-2008 | known only by its file name | N
+- TradeMeListings | about 2006-2008 | known only by its file name | G
+- trafficwatch | about 2006-2008 | known only by its file name | G
+- translator | about 2006-2008 | known only by its file name | A
+- TranslatorTOP | about 2006-2008 | known only by its file name | A
+- translink | about 2006-2008 | known only by its file name | G
+- transupdate | about 2006-2008 | known only by its file name | G
+- TravelocityGadget | about 2006-2008 | known only by its file name | G
+- TripleJRadio | about 2006-2008 | known only by its file name | G
+- triplePlayPokerV1 | about 2006-2008 | known only by its file name | L
+- Tube | about 2006-2008 | known only by its file name | G
+- tube | about 2006-2008 | known only by its file name | G
+- TVFavorites1_01 | about 2006-2008 | known only by its file name | G
+- TVNZ Headlines 1.1c | about 2006-2008 | known only by its file name | G
+- Twadget | about 2006-2008 | known only by its file name | G
+- TWC | about 2006-2008 | known only by its file name | G
+- TwentyFourClock | about 2006-2008 | known only by its file name | L
+- txtdrop | about 2006-2008 | known only by its file name | G
+- tzone | about 2006-2008 | known only by its file name | G
+- uk8ball | about 2006-2008 | known only by its file name | G
+- ukrp_1.3.3 | about 2006-2008 | known only by its file name | G
+- UltimateExplorer | about 2006-2008 | known only by its file name | G
+- uMusic | about 2006-2008 | known only by its file name | G
+- UniversalConverter | about 2006-2008 | known only by its file name | G
+- unrealivemail | about 2006-2008 | known only by its file name | L
+- Upcoming Comic Book Films | about 2006-2008 | known only by its file name | G
+- UpcomingEvents | about 2006-2008 | known only by its file name | G
+- Uptime | about 2006-2008 | known only by its file name | L
+- URHNetMonitor | about 2006-2008 | known only by its file name | L
+- USA_DopplerRadar | about 2006-2008 | known only by its file name | G
+- USGS RSS Feed | about 2006-2008 | known only by its file name | G
+- utorrent | about 2006-2008 | known only by its file name | G
+- vanadiel | about 2006-2008 | known only by its file name | G
+- VGWebWorks1_7_2 | about 2006-2008 | known only by its file name | G
+- VideoPoker | about 2006-2008 | known only by its file name | G
+- viewmytv | about 2006-2008 | known only by its file name | G
+- VillageGreece | about 2006-2008 | known only by its file name | G
+- Vista Calculator 203 | about 2006-2008 | known only by its file name | A
+- Vista Hot Corners | about 2006-2008 | known only by its file name | G
+- vistacalculator202 | about 2006-2008 | known only by its file name | A
+- vistaClock | about 2006-2008 | known only by its file name | L
+- VistaOrbClock | about 2006-2008 | known only by its file name | L
+- VistaShout-V3.1 | about 2006-2008 | known only by its file name | G
+- VistaShow | about 2006-2008 | known only by its file name | G
+- VistaSwirl | about 2006-2008 | known only by its file name | G
+- VistaTranslate[BetaFinal] | about 2006-2008 | known only by its file name | A
+- VNC | about 2006-2008 | known only by its file name | G
+- Voicemail | about 2006-2008 | known only by its file name | L
+- voodoo | about 2006-2008 | known only by its file name | G
+- waaf | about 2006-2008 | known only by its file name | G
+- WaYfm[1] | about 2006-2008 | known only by its file name | G
+- WBS_v1 | about 2006-2008 | known only by its file name | G
+- WChannel | about 2006-2008 | known only by its file name | G
+- Weather Radar | about 2006-2008 | known only by its file name | A
+- weatherbug | about 2006-2008 | known only by its file name | A
+- WeatherEye | about 2006-2008 | known only by its file name | A
+- WeatherGadgetByCobbNZ | about 2006-2008 | known only by its file name | A
+- Webcam | about 2006-2008 | known only by its file name | G
+- WebGuide | about 2006-2008 | known only by its file name | G
+- WebLinks | about 2006-2008 | known only by its file name | G
+- Webmarket-Multigadget | about 2006-2008 | known only by its file name | G
+- Westin Renew | about 2006-2008 | known only by its file name | G
+- whatshot | about 2006-2008 | known only by its file name | G
+- WhatsPlayin | about 2006-2008 | known only by its file name | G
+- Whatsup | about 2006-2008 | known only by its file name | G
+- WhoIs | about 2006-2008 | known only by its file name | B
+- whois | about 2006-2008 | known only by its file name | B
+- WhoIS(English) | about 2006-2008 | known only by its file name | B
+- wifi | about 2006-2008 | known only by its file name | L
+- wiisearcher | about 2006-2008 | known only by its file name | L
+- Wikipedia | about 2006-2008 | known only by its file name | L
+- wikipedia-1 | about 2006-2008 | known only by its file name | L
+- WikipediaRandom | about 2006-2008 | known only by its file name | L
+- Windfinder.1.0 | about 2006-2008 | known only by its file name | G
+- windguru | about 2006-2008 | known only by its file name | G
+- Windows Live | about 2006-2008 | known only by its file name | G
+- WindowsMail | about 2006-2008 | known only by its file name | L
+- WindowsMediaGadget | about 2006-2008 | known only by its file name | L
+- WindowsMediaPlayer | about 2006-2008 | known only by its file name | L
+- WindowsServiceManager | about 2006-2008 | known only by its file name | G
+- wireless | about 2006-2008 | known only by its file name | L
+- WirelessNetwork | about 2006-2008 | known only by its file name | L
+- WirelessNetwork2.0.5 | about 2006-2008 | known only by its file name | L
+- wmgsidebar | about 2006-2008 | known only by its file name | G
+- WMPShuffle1.92 | about 2006-2008 | known only by its file name | G
+- WMPShuffle1.98 | about 2006-2008 | known only by its file name | G
+- WMPv0.9.4.3 | about 2006-2008 | known only by its file name | G
+- wol | about 2006-2008 | known only by its file name | G
+- WootGadget_1_2 | about 2006-2008 | known only by its file name | G
+- WordPressGadget | about 2006-2008 | known only by its file name | B
+- wordref | about 2006-2008 | known only by its file name | G
+- Workometer | about 2006-2008 | known only by its file name | L
+- Workopolis | about 2006-2008 | known only by its file name | G
+- WorldClock(day) | about 2006-2008 | known only by its file name | L
+- WorldClock(night) | about 2006-2008 | known only by its file name | L
+- worldwebcams | about 2006-2008 | known only by its file name | G
+- wowhead | about 2006-2008 | known only by its file name | G
+- WpCorpMailCheck | about 2006-2008 | known only by its file name | L
+- WpCorpMailCheck3.0.0 | about 2006-2008 | known only by its file name | L
+- wunschkinder | about 2006-2008 | known only by its file name | G
+- XboxLiveGamercard | about 2006-2008 | known only by its file name | G
+- Xenography | about 2006-2008 | known only by its file name | G
+- XFM | about 2006-2008 | known only by its file name | G
+- XMRadio | about 2006-2008 | known only by its file name | G
+- xnetradio | about 2006-2008 | known only by its file name | G
+- xplugCam | about 2006-2008 | known only by its file name | G
+- XUG_GamerCard_001 | about 2006-2008 | known only by its file name | G
+- XUG_Live_Search _0100 | about 2006-2008 | known only by its file name | L
+- XUG_MajorNelson_Podcast | about 2006-2008 | known only by its file name | G
+- XUG_news_0100 | about 2006-2008 | known only by its file name | G
+- XUG_xboxcom_feed | about 2006-2008 | known only by its file name | G
+- yahoosearch | about 2006-2008 | known only by its file name | L
+- yahoousnews21 | about 2006-2008 | known only by its file name | G
+- yahoowoldnews2 | about 2006-2008 | known only by its file name | G
+- yellowpagesSearch | about 2006-2008 | known only by its file name | L
+- Ynet | about 2006-2008 | known only by its file name | G
+- YoStock | about 2006-2008 | known only by its file name | G
+- youtubesearch | about 2006-2008 | known only by its file name | L
+- ytmnd | about 2006-2008 | known only by its file name | G
+- zazz | about 2006-2008 | known only by its file name | G
+- ZipGadget | about 2006-2008 | known only by its file name | L
+- zlatestranky | about 2006-2008 | known only by its file name | G
+- zm | about 2006-2008 | known only by its file name | G
+- zune_prebuild17 | about 2006-2008 | known only by its file name | G
+
+## Part 7. Added by hand, because the galleries themselves would not open (6 rows)
+
+- Unbaby.me, later Rather (Chrome) | 2012-? | swapped baby photos, then any disliked topic, for liked things | K
+- Toucan (Chrome) | 2020-today | swaps words on web pages into the language you learn | L
+- Language Immersion for Chrome | 2012-? | Google experiment: swaps words on pages into another language | K?
+- Web Clip (Mac Dashboard) | 2007-2019 | any piece of a web page as a live desktop widget | K
+- Google Desktop | 2004-2011 | full-text search of files, mail and every page visited | K
+- Konfabulator, later Yahoo Widgets | 2003-2012 | small desktop programs for weather, clocks, notes | L
