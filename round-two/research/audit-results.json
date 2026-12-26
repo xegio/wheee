@@ -1,0 +1,1411 @@
+{
+ "run": "wf_4390ab3d-773",
+ "script": "round-two/workflows/audit-coverage.js",
+ "saved_at_utc": "2026-12-26 05:44",
+ "state": "complete",
+ "results": {
+  "audit method": {
+   "notes_file": "/home/user/wheee/round-two/research/audit/method.md",
+   "headline": "The search tested newness hard and wanting hardly at all: every idea a hard searcher scored 4 or 5 for \"people would use it\" was dropped, and both ideas that were kept scored 3. Several ideas fell to copies that were 10 to 139 days old, almost unused and never run by anyone here, and no fallen \"never done\" idea was ever judged for \"tried but failed\", although the brief allows that move. Before searching for more, search the two ideas that were never checked (\"Five Minutes Away\", \"You keep saying that\"), run the disputed killers, and put about ten ideas in front of real people.",
+   "counts": [
+    {
+     "what": "Hard searches run, and how many returned the verdict 'never done'",
+     "number": "13, of which 5",
+     "how_counted": "'deep' entries in deepen-a to deepen-e results JSON"
+    },
+    {
+     "what": "Fresh prove-it-exists tests: plain 'stands' / 'stands only in a narrower form' / 'falls'",
+     "number": "0 / 7 / 5 (12 in all)",
+     "how_counted": "verdict field of every 'prove' and 'check' entry in deepen-d and deepen-e results"
+    },
+    {
+     "what": "Inventor prompts written / finished",
+     "number": "7 / 6",
+     "how_counted": "Lenses in deepen-a.js and deepen-b.js against the result files; 'Live facts no page holds' never finished"
+    },
+    {
+     "what": "Ideas inventors handed back / rows they killed themselves",
+     "number": "26 / 100",
+     "how_counted": "Length of the 'ideas' and 'killed' lists of the six inventors"
+    },
+    {
+     "what": "Inventor kills that admit no search, memory or inference",
+     "number": "about 27 of 100",
+     "how_counted": "Text match on the stated reason; approximate"
+    },
+    {
+     "what": "Inventor kills whose reason names an assistant",
+     "number": "about 17 of 100 (10 of them also among the 27 above)",
+     "how_counted": "Text match on the stated reason"
+    },
+    {
+     "what": "Hunter rejection rows, and how many mention tiny or unused copies / an assistant / excitement",
+     "number": "151; about 50 / 20 / 3",
+     "how_counted": "Text match on 'why_rejected' for the seven hunters and the second reader; some rows hold several products and can match more than one"
+    },
+    {
+     "what": "Second reading's marks on earlier rejections",
+     "number": "about 197 entries: 155 B, 24 S/B, 13 B?, 5 S; 8 of the 42 not marked plain B were checked with new searches",
+     "how_counted": "Script on section 2 of hunters/second-reading.md; some entries hold two or three products"
+    },
+    {
+     "what": "New needs screened / set aside at that step",
+     "number": "79 / 55, plus 2 'set aside, with regret'",
+     "how_counted": "Decision column of screening_round-two.md, N123 to N201"
+    },
+    {
+     "what": "Products or assistants run by hand",
+     "number": "0",
+     "how_counted": "Report Part 6 and the limits sections of the notes"
+    },
+    {
+     "what": "Result-form fields that score 'exciting'",
+     "number": "0",
+     "how_counted": "Search of the result forms in all five deepen scripts"
+    },
+    {
+     "what": "Age of seven recent copies that decided or nearly decided a kill",
+     "number": "10 to 139 days",
+     "how_counted": "Days from the recorded release or creation date to 26 December 2026: Magnets 10, Ord 2.0 39, Voice Excavation 40, Palate Course 50, Worry Box 87, AdHush 120, KISEKI 139"
+    },
+    {
+     "what": "Needs on the 201-title list about delight, play or wonder for adults",
+     "number": "0 found (2 mention play, both for children)",
+     "how_counted": "Keyword search of long-list-titles.md"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "Wanting was never tested, and high 'would use' scores did not protect an idea.",
+     "evidence": "In deepen-*-results.json, the ideas scored 4 or 5 for use (coach 4, night route 4, money owed 5, You used to 4, Nine Seconds 4) were all dropped. The two kept scored 3. No interview, poll or trial is reported, and no result form scores excitement.",
+     "why_it_matters": "The process favours obscure ideas over wanted ones. That fits an outcome of two weak candidates.",
+     "how_to_fill_it": "Score wanting and excitement first. Show ten or more one-line ideas to about 20 real people, then hard-search only the top few. This needs people, plus one researcher to prepare and count.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Kills rest on descriptions of very young, almost unused copies that nobody ran.",
+     "evidence": "Report Part 6: no app was installed or run. Voice Excavation (40 days, 1 star, web service down on two tries), KISEKI (139 days, typed commands, exported photos), AdHush (120 days, in no store, a real break 'not yet observed' in its one described test).",
+     "why_it_matters": "Lesson 4 says little use 'after years' shows weak demand. These copies are months old, so they say little about demand and may not work.",
+     "how_to_fill_it": "Install or run each disputed killer for about 15 minutes against a written checklist. One or two researchers with a phone and a computer.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Fallen 'never done' ideas never got a hearing for the other group.",
+     "evidence": "The brief says 'move the candidate to the other group or drop it'. The four judges handled other near misses. The second reader was told to skim dropped candidates, but its ranked pool of eight (second-reading.md, 2.5) holds none. The checkers' form in batches d and e still offered 'falls: the same thing exists with little use' for both groups.",
+     "why_it_matters": "'Almost nobody uses it' is the brief's own definition of 'tried but failed', and that group is empty.",
+     "how_to_fill_it": "One transfer hearing per fallen idea, with a defender and a prosecutor, on the brief's words only. About six ideas, two researchers each.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Ideas rated new were dropped unsearched, and the report misdescribes why.",
+     "evidence": "'Five Minutes Away' (odds 7) and 'You keep saying that' (odds 6) had quick checks stopped for cost (third-batch-outcome.md), and no quick-check file exists. Report Part 5 lists them among ideas dropped because the thing was found, a free old way exists, or the need is yearly. The inventor of the first asked for 'a hard look by someone else'.",
+     "why_it_matters": "These are the cheapest unexplored leads in the repository.",
+     "how_to_fill_it": "One quick check and, if it passes, one hard search each. Two to four researchers.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "'An assistant would do it if asked' was assumed and never tested.",
+     "evidence": "About 17 inventor kills and 20 hunter rows name an assistant, sometimes with other reasons. One inventor killed 'Police-style interview to find a lost thing' because 'a voice assistant does it when asked'. The same idea returned as 'Walk me back' and is number 3 in the report.",
+     "why_it_matters": "The brief does not ask for this test, and the project's own history shows it misfired at least once.",
+     "how_to_fill_it": "Give two or three assistants ten written prompts per disputed idea and record the answers. One researcher with signed-in access.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "The invention rules shut out whole families of idea.",
+     "evidence": "deepen-a.js and deepen-b.js: an idea 'qualifies only if' it needs no record, no new hardware and no company deals, and cites need numbers. Lesson 5 only says 'prefer'. The screening calls N140 'Honestly never done' but drops it for needing glasses, and drops N141 the same way. The report does not mention either.",
+     "why_it_matters": "Skills, play, things that improve with use, and anything on glasses or earpieces could not come out.",
+     "how_to_fill_it": "Two or three inventor runs with those rules lifted, and one question to the person: are glasses allowed?",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "The seventh inventor, 'Live facts no page holds', never delivered.",
+     "evidence": "second-batch-outcome.md says it 'will be run again'; third-batch-outcome.md says it will not. There is no file in inventors/. Its own prompt says products about something happening right now 'are the ones that have users'.",
+     "why_it_matters": "It was a direction the author expected to have demand.",
+     "how_to_fill_it": "Run it once, with an instruction to write early.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The search never started from success.",
+     "evidence": "'Top charts', 'top grossing' and 'fastest growing' appear 0 times in the round-two notes. Hits by small makers appear only in passing: Knockoff (100,000 Chrome users in under six months), Mutify (over 1 million installs), Kin (1,618 ratings in eight months).",
+     "why_it_matters": "The report infers that almost no small app finds users. Its own notes hold counter-examples that could show what people adopt.",
+     "how_to_fill_it": "Study 50 small-maker hits from the last two years and list the wants beside them that nobody serves. Two researchers.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Ideas were only ever narrowed, never widened or joined, and had no defender.",
+     "evidence": "The hard-search form asks for 'the narrowest version that does not' exist and a 'best argument against'. I found no field for a best argument for. All 7 surviving tests read 'only in a narrower form'.",
+     "why_it_matters": "Narrow leftovers are rarely exciting. That is my inference from the pattern.",
+     "how_to_fill_it": "One run whose only job is to join dead products and widen leftovers, and one defender for each finalist.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The same bar was applied unevenly.",
+     "evidence": "'Ask once for a lost thing' fails as 'a rare bad day'. 'Since when?' ranks first although its searcher calls it 'a need of a few people a few times in a life' and the report says 'On an ordinary day you would not open it'.",
+     "why_it_matters": "The ranking depends partly on which idea met which test.",
+     "how_to_fill_it": "Re-score every idea on one sheet with the same columns, by two readers who do not see each other's scores.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The round's headline lesson rests on thin cases.",
+     "evidence": "The report says hard searches of 50 to 95 sources found nothing and a fresh researcher then found the thing. Of the three cases in fourth-batch-outcome.md, only Nine Seconds (95 sources) fits. 'You used to' had 150 sources and was already judged 'exists with little use'. The television idea came from a hunter and had no hard search.",
+     "why_it_matters": "'Everything simple has been built' is being used as a reason to stop.",
+     "how_to_fill_it": "Correct the sentence in the report. No researcher needed.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "Working life is missing from the inventors' ideas.",
+     "evidence": "By my reading, none of the 26 inventor ideas is mainly about paid work, though the brief asks for 'jobs' and one strand covered hand work.",
+     "why_it_matters": "Work is a large part of most adults' days and a place where people pay.",
+     "how_to_fill_it": "One inventor who starts from the hand-work notes and one who starts from desk work.",
+     "size": "medium",
+     "tag": "inference"
+    }
+   ],
+   "top_picks": [
+    {
+     "item": "REOPEN 1: Five Minutes Away, in its wider form (how long this really took you last time, from old messages and photos), together with You keep saying that",
+     "why": "Neither was ever killed. Their checks were stopped for cost, and they were rated 7 and 6 out of 10 for newness."
+    },
+    {
+     "item": "REOPEN 2: The television, or any app's sound, goes quiet for adverts",
+     "why": "The killer is a sideloaded project not shown to work end to end, while neighbours such as Mutify have over a million installs. First measure whether a phone can tell a break fast enough."
+    },
+    {
+     "item": "REOPEN 3: Nine Seconds of Dad",
+     "why": "The killer needs hand-picked files and its web service was down on two tries. The tester agreed that the automatic whole-phone scan and the one line of advice are new."
+    },
+    {
+     "item": "REOPEN 4: You used to (activities and places)",
+     "why": "It had the best use and build scores of any idea found not to be shipped (4 and 7), and its main killer is a typed-command tool that needs exported photos."
+    },
+    {
+     "item": "REOPEN 5: An evening's eye, for any subject",
+     "why": "The killers cover birds and living things only. eBird's 40,000 people and 17.9 million answers show that people enjoy it. The open question is where checked pictures come from."
+    },
+    {
+     "item": "REOPEN 6: Walk towards your own music, as 'tried but failed'",
+     "why": "Ord 2.0 truly does it, but it is 39 days old with 1 rating. The second reader called this the clearest change in the project. Against it, byEar has had 4 ratings since 2020."
+    },
+    {
+     "item": "REOPEN 7: What Was That?",
+     "why": "The quick check said one question for every trigger, with ranked causes, was not found. The hard search was stopped, and well-used single-country services show demand."
+    },
+    {
+     "item": "REOPEN 8: Told where a thing is without having said (N140, N141)",
+     "why": "The screening called N140 'Honestly never done' and dropped both for needing glasses, a rule the brief does not contain. The person should decide."
+    },
+    {
+     "item": "REOPEN 9: The honest mirror cut to one fact, how loud you were against your own usual level",
+     "why": "The searcher did not find this version, and the named killer sends sound to the cloud and must be started by hand. Demand is still doubtful."
+    },
+    {
+     "item": "METHOD 1: Test wanting before newness, with about 20 real people",
+     "why": "No idea has yet met a person, and the best-wanted ones were all dropped."
+    },
+    {
+     "item": "METHOD 2: Run the killers and prompt the assistants before accepting a kill",
+     "why": "No product and no assistant was tried in the whole project."
+    },
+    {
+     "item": "METHOD 3: Give every fallen idea a transfer hearing with a defender, and remove the trap check from the forms",
+     "why": "The brief allows the move, and the 'tried but failed' group is empty."
+    },
+    {
+     "item": "METHOD 4: Loosen the inventors' rules, add a joining and widening run, and run the lost 'live facts' inventor",
+     "why": "The present rules can only produce small, solo, same-day phone tools."
+    },
+    {
+     "item": "METHOD 5: Start one search from what small makers recently got people to adopt",
+     "why": "It begins with proven wanting, which this search never did."
+    }
+   ],
+   "surprises": [
+    "An idea one inventor killed because 'a voice assistant does it when asked' came back later as 'Walk me back' and is number 3 in the report.",
+    "The author admitted that the trap check was too strict, yet the checkers' form in batches d and e still let a 'tried but failed' idea fall because the same thing exists with little use.",
+    "The report leaves out two needs that the project's own screening set aside 'with regret', one of them called 'Honestly never done'.",
+    "The project's notes hold clear successes by small makers, although the report concludes that almost none has found users.",
+    "Some kills hold up well: money owed, night route, reviews, price check, and Straight Answer (doctors left only 3 in 100 questions unanswered)."
+   ],
+   "could_not_do": [
+    "I could not establish whether any killer works, because that needs the web and a phone.",
+    "I could not count how many ideas the 'no record', 'no hardware' and 'no deals' rules stopped before they were written down.",
+    "Counts by reason are text matches on short reasons, so they are approximate and one row can match several.",
+    "I read the structured results of the hard searches, tests, inventors and hunters, and only parts of the researchers' own notes, so a detail in an unread note could soften a judgement in the kill table.",
+    "The scripts for the strands and the hunters' individual lenses were read in part only."
+   ]
+  },
+  "audit idea-space": {
+   "notes_file": "/home/user/wheee/round-two/research/audit/idea-space.md",
+   "headline": "The search looked mostly in one corner: of 63 written-up ideas, 52 are phone products and 9 are browser products, and none has a watch, earphones, glasses, car, home speaker, e-reader, camera or games console as its main home. Part of the cause is a rule the brief does not contain (software for \"a phone or computer\", with a need number required), which screened out other devices and let pleasures be dropped as \"not a need\". One planned inventor (\"Live facts no page holds\") stopped with no result, was not run again, and is not mentioned in the report; run it first, then about 13 more researchers who start from devices, feelings and unused abilities.",
+   "counts": [
+    {
+     "what": "Written-up ideas placed in the grid",
+     "number": "63",
+     "how_counted": "Every idea with its own section in the inventors' notes, the hard searches, the near misses, the smaller leads in Part 5, and hunters' leads that had their own check; duplicates merged. Placed once, by one reader (inference)."
+    },
+    {
+     "what": "Main device: phone / browser / laptop / television / the other eight devices",
+     "number": "52 / 9 / 1 / 1 / 0",
+     "how_counted": "Script over the placement table. As a second device: laptop 9, earphones 7, phone 5, watch 3, car 2, glasses 1."
+    },
+    {
+     "what": "Form: app you open / unasked / voice / add-on / instrument / game / keyboard / ritual / widget / shared by two",
+     "number": "32 / 10 / 7 / 7 / 3 / 2 / 1 / 1 / 0 / 0",
+     "how_counted": "Script over the placement table."
+    },
+    {
+     "what": "Main value: money, time and safety together, against play, beauty, meaning, closeness and identity together",
+     "number": "27 against 6 (identity 0)",
+     "how_counted": "Script over the placement table."
+    },
+    {
+     "what": "Device-and-form pairs that hold any idea",
+     "number": "12 of 120",
+     "how_counted": "Script. Phone plus an app you open holds 30 of the 63."
+    },
+    {
+     "what": "Ideas using depth sensing, health sensors, live translation, files, places visited or health records",
+     "number": "0 each",
+     "how_counted": "Script over the placement table."
+    },
+    {
+     "what": "Ideas that join two personal archives",
+     "number": "1 (money owed)",
+     "how_counted": "Script over the placement table."
+    },
+    {
+     "what": "Mentions of barometer, NFC, ultra-wideband, Apple TV, wallpaper, location history",
+     "number": "0 each",
+     "how_counted": "Word search over all round two notes, the new long list and the report, leaving out the audit folder."
+    },
+    {
+     "what": "Inventor lenses planned / delivered",
+     "number": "7 / 6",
+     "how_counted": "LENSES in deepen-a.js (4) and deepen-b.js (3), against the files in inventors/."
+    },
+    {
+     "what": "Ideas dropped on thought alone, with no search",
+     "number": "about 51",
+     "how_counted": "About 23 listed in no-ai-needed.md and 28 bullets in the-second-person.md."
+    },
+    {
+     "what": "Screening rows set aside because they need glasses or an always-on camera",
+     "number": "6",
+     "how_counted": "screening_round-two.md: N130, N140, N141, N143, N089, and N044 with N088."
+    },
+    {
+     "what": "New abilities or rules mentioned in passing and not used as a general starting point",
+     "number": "21",
+     "how_counted": "Listed with their files in part 6 of the notes."
+    },
+    {
+     "what": "Round two reading log lines matching: App Store / browser add-ons / television / watch / smart glasses / earphones / home speaker / car systems / console / widget",
+     "number": "451 / 180 / 43 / 28 / 24 / 12 / 12 / 2 / 1 / 0",
+     "how_counted": "Pattern match on 3,354 entries. A rough sign only."
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "Eight of twelve kinds of device were never the main home of an idea: watch, earphones, glasses, car, home speaker, e-reader, camera, games console. Television had one idea.",
+     "evidence": "Placement table in the notes: 0 of 63 for each. screening_round-two.md bar 3: 'Can it be built as software for a phone or computer people already own? Anything that needs glasses, a new device or a deal with a company fails.' Nearly the same rule is in deepen-a.js line 181 and deepen-b.js line 146. It is not in 00-brief.md, and model-prompt.md says only 'Addressable with software'.",
+     "why_it_matters": "The author found the simple phone and browser ideas already built by small makers. Less crowded ground may lie on other devices, and nobody looked.",
+     "how_to_fill_it": "Five or six inventors, one device each: earphones, watch, television, car, home speaker, and glance surfaces. Replace the rule with 'a device a large share of people own', and check that share first.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Pleasure, beauty, meaning, closeness and identity were hardly explored, and pleasures were dropped for not being needs.",
+     "evidence": "6 of 63 ideas have one of these as main value; identity 0. Inventors had to cite need numbers or bring their own evidence (deepen-a.js, conditions list). Nine phrases in six files, such as 'It is also a pleasure, not a need. Dropped' (died-abroad.md) and 'Charming, no need behind it' (what-you-already-hold.md). Only one of seven lenses mentions delight (deepen-a.js line 128).",
+     "why_it_matters": "The brief says the product should also be exciting. The author's own scores for 'would be used' are 3 for all three final ideas.",
+     "how_to_fill_it": "Four inventors who start from a feeling: play, beauty, meaning and identity, closeness. Tell them that a pleasure counts and that no need number is required.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "The inventor 'Live facts no page holds' delivered nothing, and the report does not say so.",
+     "evidence": "deepen-b.js line 95; second-batch-outcome.md: 'stopped early without a result and will be run again'; third-batch-outcome.md: 'I will not re-run it unless Beast wants it'. The report counts 'six inventors' and is silent on the seventh. One idea of that kind (What Was That?) was tested separately.",
+     "why_it_matters": "The project's own reading is that products about something happening right now are the ones with users. This was the lens aimed at them.",
+     "how_to_fill_it": "One inventor, using the instructions already written in deepen-b.js.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "New abilities noticed in passing were not followed up. The strongest is the iOS 27 framework that lets an app receive and change the sound of any other app.",
+     "evidence": "hunters/second-reading.md, correction 2: 'None of the files I read names it. It reopens any idea that needs to change the sound of other apps on an iPhone.' It was used for one idea and one side lead. Twenty more abilities or rules are listed in part 6 of the notes, with files.",
+     "why_it_matters": "A dated new ability is what the 'different now' test asks for. The second reader called this 'the clearest change I saw in this project'.",
+     "how_to_fill_it": "Two inventors: one on sound (other apps' audio, splitting instruments, head direction, real-time music models), one on the other abilities in the list.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Forms other than an app you open were barely tried: widget 0, shared by two 0, keyboard 1, ritual 1, game 2.",
+     "evidence": "Placement table. 'Widget' appears twice in all round two notes; wallpaper and screen saver never.",
+     "why_it_matters": "The author's main worry is that people would like a product and never open it. Glance surfaces and things that act unasked do not need opening.",
+     "how_to_fill_it": "One inventor on glance surfaces and keyboards, one on rituals and on things two people share that are full value to one.",
+     "size": "medium",
+     "tag": "inference"
+    },
+    {
+     "gap": "Four personal archives were never used: places visited, files, health records, and music and viewing history as anything but a search box or a sound source.",
+     "evidence": "Placement table: files 0, places 0, health records 0, media 3. 'Location history' has 0 mentions. Only one idea joins two archives. Photos (5) and messages (7) took the attention.",
+     "why_it_matters": "The author's strongest idea works because the record already exists. These records exist too, and joining two is harder for a simple question to an assistant to reach (inference).",
+     "how_to_fill_it": "One inventor on the unused archives and on pairs of archives.",
+     "size": "medium",
+     "tag": "inference"
+    },
+    {
+     "gap": "About 51 ideas were dropped without any search, several of them in the empty cells.",
+     "evidence": "no-ai-needed.md: 'Dropped on thought, from general knowledge, not searched' (about 23). the-second-person.md: 'Dropped on thought alone' (28 bullets). Examples: a compass of sound that points home, lullabies that follow the baby's breathing, a clock you can hear.",
+     "why_it_matters": "These are free leads. The report says dropped inventor ideas had a quick look or a known product, but it does not tell the reader about these.",
+     "how_to_fill_it": "One researcher giving each a short search in stores, GitHub and two languages.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The phone's plain sensors were declared 'almost empty' although several named in the instructions leave no trace.",
+     "evidence": "deepen-a.js line 128 names the light sensor, barometer, Bluetooth and NFC. Barometer and NFC appear in 0 notes. No idea uses depth or health sensors.",
+     "why_it_matters": "The report's general claim that almost every simple idea has been built rests partly on this lens.",
+     "how_to_fill_it": "One inventor who goes sensor by sensor and records at least five ideas for each.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The review of new abilities was narrow. All six needs it produced are help with a task or a mistake, and music, image and voice making were not in its table.",
+     "evidence": "newly-possible.md part 1 has 13 rows. Video and 3D were closed from recall with no primary source opened. the-last-six-months.md read only the first 12,000 characters of the Android 17 page.",
+     "why_it_matters": "Making things is the most visible new ability of these years, and it was closed without a search.",
+     "how_to_fill_it": "One researcher on creative models as a starting point, and one reading the full developer release notes for phones, watches, televisions and cars.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Glasses were ruled out while the notes recorded needs that only glasses could meet.",
+     "evidence": "screening_round-two.md: N140 'Honestly never done, but it needs a camera that is always on, which means glasses'. Six rows fell this way. stopped-noticing.md line 148 reports over seven million Meta glasses sold in 2025.",
+     "why_it_matters": "Glasses still fail 'the vast majority of people' today, so this is a choice for the person who commissioned the work. The report's Part 4 lists two ideas 'not found anywhere' and does not mention N140.",
+     "how_to_fill_it": "No search first. Ask whether glasses count. If yes, one researcher.",
+     "size": "small",
+     "tag": "verified"
+    }
+   ],
+   "top_picks": [
+    {
+     "item": "Earphones + changing the sound of any app + beauty or play",
+     "why": "A dated new door (iOS 27); the project's own note says it reopens ideas, and only walking was tried."
+    },
+    {
+     "item": "Live public facts + location + understanding, at the moment something happens",
+     "why": "The lens for this stopped with no result, and the project found that 'right now' products are the ones with users."
+    },
+    {
+     "item": "Earphones + things that act unasked + comfort or beauty",
+     "why": "Many people wear them for hours; seven ideas use them second and none starts from them."
+    },
+    {
+     "item": "Listening history + meaning or identity",
+     "why": "Years of music are tied to years of life, and no record has to be kept."
+    },
+    {
+     "item": "Places visited + memory or meaning",
+     "why": "Zero ideas and zero mentions; it dates a whole life by accident."
+    },
+    {
+     "item": "Two archives joined (photos with music, places with messages) + memory",
+     "why": "Only one idea joins two, and it is about refunds."
+    },
+    {
+     "item": "Television + when nobody is watching it + beauty or closeness",
+     "why": "The largest screen in most homes; the only idea for it was silencing adverts."
+    },
+    {
+     "item": "Glance surfaces (widget, lock screen, wallpaper) + beauty or meaning",
+     "why": "Seen many times a day with nothing to open; zero ideas."
+    },
+    {
+     "item": "Watch + touch on the wrist + skill or rhythm",
+     "why": "A private signal; the watch appears only as a second device."
+    },
+    {
+     "item": "Music models in real time + instrument + play, for people who cannot play",
+     "why": "A wide wish; mentioned once, about a dead product."
+    },
+    {
+     "item": "Real-world game for one person + location or camera + play",
+     "why": "Only two games among 63 ideas, and both are tests."
+    },
+    {
+     "item": "Car + voice + play or understanding",
+     "why": "Many hours with hands and eyes taken; both car ideas were about safety."
+    },
+    {
+     "item": "Identity + own writing, photos or voice",
+     "why": "No idea has identity as its value."
+    },
+    {
+     "item": "Home speaker or hub + ritual + closeness",
+     "why": "A voice in the room at a fixed moment of the day; zero ideas for the device."
+    },
+    {
+     "item": "Ritual as a form + meaning",
+     "why": "One idea of 63; endings, first days and anniversaries have few modern forms."
+    },
+    {
+     "item": "A thing two people share that is full value to one + closeness",
+     "why": "Zero ideas; 'one person alone' was read as 'nobody else involved'."
+    },
+    {
+     "item": "Flat photo turned into a scene with depth + memory",
+     "why": "A new ability closed in one line because a large company ships the basic part."
+    },
+    {
+     "item": "Sound of a place + memory or beauty",
+     "why": "The microphone was used only to detect and to judge."
+    },
+    {
+     "item": "Light, air pressure and compass + wonder",
+     "why": "The inventor was told to look at these sensors, and the barometer appears in no note."
+    },
+    {
+     "item": "Camera + ordinary things nearby + beauty",
+     "why": "Camera ideas were about checking, measuring or recording, not about seeing more."
+    },
+    {
+     "item": "Viewing, reading and search history + understanding of oneself",
+     "why": "EU rules now hand this over continuously; it was tried mainly for finding things again."
+    },
+    {
+     "item": "Keyboard + something other than speed + play or meaning",
+     "why": "Used by nearly everyone in every message; one idea, about typing."
+    },
+    {
+     "item": "Evening and falling asleep + earphones or speaker + comfort",
+     "why": "A daily moment for all; sleep was set aside as heavily served."
+    },
+    {
+     "item": "Health signs from watch or earphones + something other than health",
+     "why": "Pulse or breath could control sound, light or a game; no idea uses a health sensor."
+    },
+    {
+     "item": "Nearness and touch (NFC, exact distance) + ordinary objects + play or memory",
+     "why": "Objects could start something with no app to find; neither ability is mentioned in the notes."
+    },
+    {
+     "item": "E-reader and long reading + understanding or beauty",
+     "why": "Deep attention, one person, no notices; zero ideas."
+    },
+    {
+     "item": "Live translation + play or closeness, not travel",
+     "why": "Foreign radio, songs, jokes and letters are open to one person; zero ideas."
+    },
+    {
+     "item": "Room scan or depth + home + beauty or play",
+     "why": "Zero ideas use depth, and most hours pass at home."
+    },
+    {
+     "item": "Games console or controller + adults who do not play games",
+     "why": "A good screen, sound and touch already in many homes; never considered."
+    },
+    {
+     "item": "Files on the computer (old essays, drafts, recordings) + meaning",
+     "why": "Some people hold thirty years of them, often unopened; zero ideas."
+    }
+   ],
+   "surprises": [
+    "The rule that ideas must run on a phone or computer is the author's own. It is in neither the brief nor model-prompt.md, and the report does not flag it as an added rule.",
+    "The report says 'six inventors' without saying that a seventh was started and gave no result.",
+    "N140 was judged 'Honestly never done' at screening, yet the report's part on ideas 'not found anywhere, but left off the list' does not mention it.",
+    "The second reader wrote that the iOS 27 sound framework reopens a whole class of ideas, and no later batch followed it up.",
+    "Barometer and NFC were named in an inventor's instructions and appear nowhere in the notes."
+   ],
+   "could_not_do": [
+    "Say whether products exist in the empty cells. No web was allowed, and some cells may be empty for good reasons.",
+    "Check my placing with a second reader. I placed the 63 ideas once, alone, so single counts could move by a few.",
+    "Find out why the 'live facts' inventor stopped. The notes say only 'stopped early without a result'.",
+    "Establish what share of people own each device. The notes I read give figures only for earphones, and those are for the United States.",
+    "Place the roughly 155 one-line ideas in the inventors' notes and the hunters' wide lists in the grid. I counted and scanned them only.",
+    "Read every note in full. I read the report, newly-possible.md, the plan and most of the inventors' lists; the hunters' tables were partly cut off in my view, and the candidate and prove files were covered by openings and word searches."
+   ]
+  },
+  "audit needs": {
+   "notes_file": "/home/user/wheee/round-two/research/audit/needs.md",
+   "headline": "Of 201 needs, only 27 were the direct target of a round-two search; 120 were screened out or merged away, and 46 round-one needs leave no trace by number in any round-two note. The commonest reason was \"it exists\" or \"it is crowded\", and 44 of those claims have no dedicated product search behind them. The best next step is to give each of the 25 needs below its own researcher, who invents from the need first and searches second, and to search six ideas that were named but never checked.",
+   "counts": [
+    {
+     "what": "Class A: need linked to an idea that was searched",
+     "number": "68",
+     "how_counted": "27 direct target in round two, 22 listed under a round-one candidate, 19 only a number on an idea's 'Needs' line. Links come from the scripts, 03-candidates.md and batch outcomes; direct or tag is my judgement."
+    },
+    {
+     "what": "Class B: idea sketched, no check finished",
+     "number": "13",
+     "how_counted": "Need numbers that appear only on unsearched ideas in round-two/research/inventors/*.md"
+    },
+    {
+     "what": "Class C: screened out, searched in round one with no idea made, or merged and lost",
+     "number": "120",
+     "how_counted": "66 from round one and 54 from round two, from the two screening tables. Includes N182, which is not a need."
+    },
+    {
+     "what": "Class D: never discussed after listing",
+     "number": "0 strictly; 46 in effect",
+     "how_counted": "Every need has a screening row. 46 class C needs from round one have a number that appears in no round-two note other than title lists and screening files (script)."
+    },
+    {
+     "what": "Screening-out decisions coded by main reason",
+     "number": "154",
+     "how_counted": "92 in round one (74 set aside, 18 crowded) and 62 in round two (57 set aside, 3 in reserve, 2 held)"
+    },
+    {
+     "what": "Main reason: exists, shipped or heavily served",
+     "number": "44 (11 round one, 33 round two)",
+     "how_counted": "My coding of each row's reason"
+    },
+    {
+     "what": "Main reason: crowded, checked in the round-one sweep",
+     "number": "18",
+     "how_counted": "Rows marked 'Looks crowded'"
+    },
+    {
+     "what": "'Exists' or 'crowded' claims with no dedicated product search",
+     "number": "44",
+     "how_counted": "18 round-one set-aside rows that say so as main or side reason, plus 26 of the 33 round-two rows (7 were checked later). It equals the 44 above by coincidence; the sets differ."
+    },
+    {
+     "what": "Round-two 'exists' decisions never checked later that name two products or fewer",
+     "number": "18 of 26",
+     "how_counted": "Bullets under 'What exists or was tried' in 02-long-list_round-two.md"
+    },
+    {
+     "what": "Main reason: an institution, employer or money must supply it",
+     "number": "35 (32 and 3)",
+     "how_counted": "My coding"
+    },
+    {
+     "what": "Main reason: needs other people",
+     "number": "22 (21 and 1)",
+     "how_counted": "My coding. 57 of the 74 set-aside needs were rated 'Alone: no'; 21 of those still had software rated 'yes' or 'in part'."
+    },
+    {
+     "what": "Main reason: tracker or reminder",
+     "number": "0 in those words; 16 needs in effect",
+     "how_counted": "re-screening.md keeps out 16 of the 18 crowded needs as one group of reminders, habits, bills and similar"
+    },
+    {
+     "what": "Not most people",
+     "number": "5 round-two rows",
+     "how_counted": "Rows naming a small group, a region or 'not the vast majority'. In round one the 74 set aside were rated 24 most, 45 many, 5 some."
+    },
+    {
+     "what": "Not exciting",
+     "number": "1 row (N153)",
+     "how_counted": "Text search of the round-two screening table"
+    },
+    {
+     "what": "Other main reasons",
+     "number": "risk, law or medical 11; small or weak evidence 9; device or platform 8; body or treatment 4; no way found 3",
+     "how_counted": "My coding; all groups sum to 154"
+    },
+    {
+     "what": "Inventor ideas that got a finished check of their own",
+     "number": "8 of 26",
+     "how_counted": "Ideas in the batch-one and batch-two outcome tables against the quick-checks and candidates folders"
+    },
+    {
+     "what": "Needs promised a search in re-screening.md, then closed without one",
+     "number": "7 of 8",
+     "how_counted": "Rows saying 'to be searched' or 'to check', compared with screening_round-two.md. N109 later got a direct idea."
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "Needs were closed because the subject is crowded or something exists, with no dedicated search behind the claim.",
+     "evidence": "44 claims: 18 set-aside rows in screening-of-all-needs.md and 26 rows in screening_round-two.md. The round-one sweep covered eight other subjects. For N163 the researcher wrote 'I did not look for evidence of use by manual workers'.",
+     "why_it_matters": "It is the largest single exit from the list. The brief asks whether a product exists, not whether a subject is busy.",
+     "how_to_fill_it": "Close ideas, never needs. Two researchers test the 44 claims by use and name the part left undone.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Nobody was given one need and told to invent for it.",
+     "evidence": "deepen-a.js and deepen-b.js gave each of six inventors a lens and told them to cite need numbers. 19 needs are linked to a searched idea only by such a tag, for example sleep (N067) on a notification tool.",
+     "why_it_matters": "Coverage looks wider than it was. Big needs with strong evidence never had ideas made for them.",
+     "how_to_fill_it": "One researcher per need for the 25 picks, ten or more forms of help each before any search. 13 to 25 researchers, then about 15 quick checks.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "46 round-one needs vanished without a row-by-row second look.",
+     "evidence": "Their numbers appear in no round-two note. re-screening.md says 49 needs stay out and does not list them. By my sum 6 of the 74 set-aside needs are unaccounted for.",
+     "why_it_matters": "The brief asked for a second look because some 'may have been dropped too early'. Whether that was done for these cannot be checked.",
+     "how_to_fill_it": "One researcher re-screens the 46 row by row and writes a reason for each.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Searches promised in the re-screening were not done.",
+     "evidence": "re-screening.md marks N089, N109, N099, N055, N064, N023, N092 and N094 as to be searched or checked. screening_round-two.md set aside or reserved seven with no search and folded N023 into another candidate.",
+     "why_it_matters": "These are needs the author had already judged worth reopening. N099 covers half of daily stressors in US diaries.",
+     "how_to_fill_it": "One researcher each for N099, N089 (words, not names), N092 with N094, and N023. About four.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Ideas were marked 'already in hand', so inventors could not touch them, and then never searched.",
+     "evidence": "deepen-a.js lists 'The opener' (N040), 'Reviews for life choices' (N092, N094), a video of yourself doing it right (N151) and a hard thing said for you (N174). I found no check of any of them.",
+     "why_it_matters": "Four ready-made ideas were blocked and dropped at once.",
+     "how_to_fill_it": "One quick check each, four researchers, limited to GitHub, add-on stores and app stores first.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Needs were merged into a candidate whose search never covered them.",
+     "evidence": "night-route.md has no mention of toilet, bench or seat (N169). money-owed.md has none of insurance, switch or renew (N147), nor payslip or payroll (N134).",
+     "why_it_matters": "The table reads as if they were searched. They were not.",
+     "how_to_fill_it": "One quick check each, about three researchers.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Two inventor ideas were stopped for cost, and the report gives other reasons.",
+     "evidence": "third-batch-outcome.md says the checks of 'Five Minutes Away' and 'You keep saying that' were stopped. Their inventors guessed never done, 7 and 6 of 10. Part 5 of the report lists them among ideas already found, replaced by a free old way, or needed once a year.",
+     "why_it_matters": "They are among the few 'never done' guesses still untested, and the report's account should be corrected.",
+     "how_to_fill_it": "Two quick checks, and a correction in the report.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The test 'useful to one person alone' was put to the need and not to the product.",
+     "evidence": "57 of 74 set-aside needs were rated 'Alone: no'; software was still rated 'yes' or 'in part' for 21 of them.",
+     "why_it_matters": "One side of a two-person need can still be helped, as with N099 and N097.",
+     "how_to_fill_it": "Re-read the 21 and ask what one side alone could be given. One researcher.",
+     "size": "medium",
+     "tag": "inference"
+    },
+    {
+     "gap": "Some reasons contradict the need's own entry.",
+     "evidence": "N178 was dropped as needing equipment in the building; its entry says a camera reading signs 'needs nothing from the building'. N143 was dropped as needing glasses or an earpiece; its entry says a general word 'could be supplied today'.",
+     "why_it_matters": "The screening may have run from titles and not from full entries.",
+     "how_to_fill_it": "Check every round-two reason against the full entry. One researcher.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "Rules stricter than the brief were used.",
+     "evidence": "'A general assistant would do it when asked' and 'only phones and computers people own' are in screening_round-two.md but not in the brief or model-prompt.md. Lesson 5 says 'prefer' same-day help; 01-plan.md makes it a must.",
+     "why_it_matters": "By main or side reason they touch 7 needs, 8 needs and 9 or more needs.",
+     "how_to_fill_it": "Use them as questions for the search and not as exits. No extra researchers.",
+     "size": "small",
+     "tag": "verified"
+    }
+   ],
+   "top_picks": [
+    {
+     "item": "N099 get through tensions and arguments",
+     "why": "Half of daily stressors in US diaries. Dropped because an assistant can help when asked; that was inference, and the promised search was not done. Does not hold."
+    },
+    {
+     "item": "N043 use food before it spoils",
+     "why": "79 kg wasted per person a year. Dropped as crowded, but the sweep itself found the undone part: knowing what is there without typing. Does not hold."
+    },
+    {
+     "item": "N094 act on the big choices in time",
+     "why": "Regret of not acting is found in every culture studied. 'Not a tool's work', then reserve; 'Reviews for life choices' was never searched. Does not hold."
+    },
+    {
+     "item": "N086 start what you are putting off",
+     "why": "About half of intentions are not acted on. Dropped as crowded, but the sweep says the tools help people stay on a task, not start it. Holds in part."
+    },
+    {
+     "item": "N089 with N143 find the missing word",
+     "why": "Happens about once a week to nearly everyone. The glasses and face-recognition reason holds for names, not for words."
+    },
+    {
+     "item": "N053 an honest picture of a child's schooling",
+     "why": "9 in 10 US parents think the child is at grade level; fewer than half are. 'Depends on the school' does not hold if a parent can check at home. Parents only."
+    },
+    {
+     "item": "N097 get back in touch after drifting",
+     "why": "47% of US adults lost touch with friends in a year. Dropped as crowded with reminder tools, but the sweep says what remains is reluctance, not memory. Does not hold."
+    },
+    {
+     "item": "N076 worry that follows you into the night",
+     "why": "39% worried a lot the day before, in 144 countries. 'Heavily served' had no search on the need itself. Holds in part, and there is a risk of harm."
+    },
+    {
+     "item": "N067 know why you are tired",
+     "why": "28% not rested in 144 countries. Dropped as served by trackers; I found no search on the 'why' half. Not shown."
+    },
+    {
+     "item": "N077 ordinary pain and bodily troubles",
+     "why": "24.3% of US adults. 'Needs treatment' holds in part, but it was never reopened although the camera argument was used for other needs."
+    },
+    {
+     "item": "N023 tell genuine from fake",
+     "why": "Reported losses rose about 25% in a year. Folded into the button check, which is a different thing. Holds in part, since phone makers control the channels."
+    },
+    {
+     "item": "N040 open the dreaded letter or message",
+     "why": "Evidence is thin. Letter explainers were searched in round one, but 'The opener' was fenced off and never searched. Holds in part."
+    },
+    {
+     "item": "N101 come away from free time feeling better",
+     "why": "'Needs time' answers only the first half of the need. Feeling better needs no more time."
+    },
+    {
+     "item": "N041 housework in less of the day",
+     "why": "16.4 billion hours a day in 64 countries. 'Software does not help' holds in part; order and method were not considered."
+    },
+    {
+     "item": "N174 have a hard thing said for you",
+     "why": "16.6% of Japanese job-changers paid an agency. Kept in reserve over law and assistants, and never searched. Holds in part."
+    },
+    {
+     "item": "N078 see and hear well enough",
+     "why": "826 million lack reading glasses. 'Needs aids' holds in part; one idea was sketched and had no hard search."
+    },
+    {
+     "item": "N092 choose among complex options",
+     "why": "Touches most people, but the average effect in studies is zero. Dropped for that; promised a search and got none. Holds in part."
+    },
+    {
+     "item": "N091 news without being worn down",
+     "why": "40% sometimes or often avoid the news. Called crowded with no search. Not shown, though the one idea found has 8 users."
+    },
+    {
+     "item": "N177 get back money a friend owes",
+     "why": "75% of 1,376 Korean office workers. 'A button exists' does not hold: the entry says the trouble is that the request visibly comes from the lender."
+    },
+    {
+     "item": "N144 not tell the whole story again",
+     "why": "Dropped because call recording is restricted. The researcher wrote 'I did not search this one hard'. Holds in part."
+    },
+    {
+     "item": "N045 leave with the unusual things you need",
+     "why": "Second-largest group of memory lapses, 12%. Dropped as reminders. Holds unless it can work without a list."
+    },
+    {
+     "item": "N178 find the way inside a large building",
+     "why": "51.4% of 615 people got lost in one station (self-selected). 'Needs equipment in the building' is contradicted by its own entry."
+    },
+    {
+     "item": "N095 a way back into contact after withdrawing",
+     "why": "24% feel very or fairly lonely in 142 countries. 'Needs people' holds in part, but the first step back is one person's act."
+    },
+    {
+     "item": "N169 a seat and a toilet on the way",
+     "why": "One in five in the UK are said to go out less. Merged into the night route, whose search never mentions it. Does not hold."
+    },
+    {
+     "item": "N151 see yourself do it right",
+     "why": "Mixed evidence, so the weakest of the 25. Kept in reserve and never searched. Holds in part."
+    }
+   ],
+   "surprises": [
+    "The rule that would re-open the most needs is 'exists or crowded closes the need': 62 needs. The brief does not require it. It shuts out only 'another' list, planner, tracker or reminder. This is a ceiling: many of the 62 would fail again.",
+    "The one rule the brief does require, the vast majority of people, was named in only five round-two rows. 'Not exciting' was named in one.",
+    "Part 5 of the report gives reasons for dropping 'Five Minutes Away' and 'You keep saying that' that do not match the batch account, which says they were stopped to save usage.",
+    "The stage 3 search reports carry no need numbers at all, so nobody can trace from a round-one search back to the needs it covered.",
+    "The inventors were told not to hand back some ideas that had never been searched."
+   ],
+   "could_not_do": [
+    "I could not say whether any of the 25 needs is unserved today. That needs a web search.",
+    "I could not tell which 49 needs the re-screening kept out, because it does not list them.",
+    "The split between direct and tag-only, the reason codes and the ranking are one person's judgement. Another reader could move perhaps ten needs.",
+    "'No trace' was tested by need number. A need discussed only in words would be missed.",
+    "I did not read the strand notes, hard searches and hunters' notes in full. I searched them by number and by word."
+   ]
+  },
+  "audit life-map": {
+   "notes_file": "/home/user/wheee/round-two/research/audit/life-map.md",
+   "headline": "The search studied what goes wrong in life and almost never what people enjoy: 21 of the 201 needs (10.4%) concern pleasure, play, curiosity, meaning or closeness, none concerns beauty, and none of the 21 went forward at either screening. On an independent map of 96 parts of life, 10 cells are empty and 51 are thin, including music, television, reading for pleasure, adult play, hobbies, looks, love, garden and holidays, which together fill most free time. The next round should send about eight researchers into those cells with new questions (\"what do people do again tomorrow though nobody makes them?\") and change the screening test, because the present one asks \"what stands in the way\" and a pleasure cannot pass it.",
+   "counts": [
+    {
+     "what": "Map cells: well covered / thin / empty, out of 96",
+     "number": "35 / 51 / 10",
+     "how_counted": "Map written from general knowledge before any project file was opened. I then placed the 201 titles by hand and counted by script. Well is 5 or more needs, thin is 1 to 4. The placing is my judgement."
+    },
+    {
+     "what": "Life events with no need at all, of 26",
+     "number": "6",
+     "how_counted": "Leaving home, break-up other than divorce, buying a home, starting a business, children leaving, becoming a grandparent"
+    },
+    {
+     "what": "Needs about pleasure, play, curiosity, meaning or closeness",
+     "number": "21 of 201 (10.4%)",
+     "how_counted": "Sorted by hand from the titles: pleasure, play and curiosity 7; beauty 0; meaning 5; closeness 9. Lists are in the notes."
+    },
+    {
+     "what": "Needs about problems, chores, risks, lost time or weak skills",
+     "number": "179 of 201 (89.1%)",
+     "how_counted": "The rest, less N182, which is not a need"
+    },
+    {
+     "what": "Needs that describe something an adult would simply enjoy",
+     "number": "3 (N101, N200, N201)",
+     "how_counted": "Sorted by hand from the titles"
+    },
+    {
+     "what": "Round one shortlisting: problem needs against pleasure, meaning and closeness needs",
+     "number": "30 of 107 against 0 of 15",
+     "how_counted": "Outcome column of research/stage3/screening-of-all-needs.md, read by script. Of the 15, 14 were set aside and 1 marked crowded."
+    },
+    {
+     "what": "Round two: pleasure, meaning and closeness needs forwarded",
+     "number": "0 of 6",
+     "how_counted": "Decision column of round-two/research/screening_round-two.md. All six were set aside."
+    },
+    {
+     "what": "Instructions to researchers that ask for delight or play",
+     "number": "1, to one inventor",
+     "how_counted": "Word search of the six workflow scripts that ran (widen.js and deepen-a.js to deepen-e.js)"
+    },
+    {
+     "what": "Needs on paperwork, repairs and money against needs on music",
+     "number": "22 against 0",
+     "how_counted": "Cells D26 and D19 of the map"
+    },
+    {
+     "what": "Reading log entries with a title in a script other than Latin",
+     "number": "123 of 4,675 (2.6%)",
+     "how_counted": "Script test on titles. A lower bound, because some titles were logged in English translation."
+    },
+    {
+     "what": "Apple App Store pages in the log that are United States pages",
+     "number": "382 of about 510 (75%)",
+     "how_counted": "Country code in the link. India 9, Brazil 1, no African country. The scripted searches covered more countries than the log shows."
+    },
+    {
+     "what": "Log entries that name a country",
+     "number": "Japan 96, Korea 48, India 35, China 31, Nigeria 6, Brazil 2, Pakistan 1; Indonesia, Bangladesh, Egypt, Vietnam and Turkey 0",
+     "how_counted": "Word search of the entries by script"
+    },
+    {
+     "what": "Sources read by the two round-two strands for Asia, Africa, Latin America and the Middle East",
+     "number": "106 (53 each)",
+     "how_counted": "sources_read in round-two/research/strand-results.json"
+    },
+    {
+     "what": "Mentions in the 20 strand notes: carers / autistic people / hobbyists / artists, gamers, homemakers, people who stammer",
+     "number": "191 / 2 / 1 / 0 each",
+     "how_counted": "Word search by script. Synonyms are missed."
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "Neither round had a strand on pleasure, play, curiosity or beauty.",
+     "evidence": "None of the 20 strand notes has it as its subject. 21 of 201 needs (10.4%) are of this kind and none is about beauty. widen.js asks what people 'struggle with every day' and where they 'get stuck', and tells the graveyard strand to leave out 'niche hobbies'. The project's own notes held the pointers: about half of US leisure is television, UK diaries rate eating out, sport, games and performances as most enjoyable (research/stage2/time-use.md), and 83% of 1,057 US adults do a hobby or craft (inventors/the-second-person.md).",
+     "why_it_matters": "The brief says the product should be exciting. A list that is 89% trouble mostly yields relief, and the report itself dropped an idea because it was 'relief on a rare bad day'.",
+     "how_to_fill_it": "About eight researchers, two cells each, on top picks 1 to 16. Use enjoyment ratings in time-use surveys, diary studies, hobby forums and first-hand accounts, in at least three languages. Ask what people do again the next day though nobody makes them.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "The screening test cannot pass a pleasure.",
+     "evidence": "research/stage3/screening-of-all-needs.md asks 'what stands in the way'. N101 (hobbies and rest) was dropped with 'Needs time.' and N063 with 'Needs places, lessons and people.' Result: 0 of 15 shortlisted against 30 of 107 for the rest, then 0 of 6 in round two.",
+     "why_it_matters": "New research on enjoyment would be thrown out again by the same test.",
+     "how_to_fill_it": "One researcher re-screens the 21 needs and all new ones with two changed questions: how much better would the hour be, and how many people do this for its own sake and for how many hours a week.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Free time fills a large part of the day and almost none of the list.",
+     "evidence": "Music 0 needs, garden 0, television 1 (N145), reading for pleasure 1 (N063, children only), adult games 0, pets 1, holidays 1. Paperwork and money have 22 and paid work has 19.",
+     "why_it_matters": "These are daily habits done alone, for hours, by most people. That is the shape of a product with repeat use.",
+     "how_to_fill_it": "Covered by the eight researchers above. Each should first map how people live with the activity and only then look for products.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Most of the world rested on two researchers, who found hardship and hardly any enjoyment.",
+     "evidence": "53 sources for Asia. 53 for Africa, Latin America and the Middle East together, in nine languages, or about six sources a language. No log entry names Indonesia, Bangladesh, Egypt, Vietnam or Turkey. The last six needs of the second strand are about credit, lost numbers, unmapped transport, haggling, savings and stolen phones. Round one did use figures from India, China, Kenya and South Africa.",
+     "why_it_matters": "Practices that are ordinary in one place and unknown elsewhere are a good source of ideas that feel new, and they were barely looked at.",
+     "how_to_fill_it": "Six researchers with one or two countries each (Indonesia, Pakistan and Bangladesh, Nigeria, Egypt, Vietnam, Brazil), working in the local language on pastimes, rituals and jokes as well as troubles.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Love, desire and heartbreak are nearly absent.",
+     "evidence": "One need on meeting a partner (N100) and one on divorce (N105). None on break-ups outside marriage or on falling in love. The seven mentions of sex as an act in the round-one notes are all about violence or harassment.",
+     "why_it_matters": "Nearly everyone goes through these, often alone, at night, with a phone in hand.",
+     "how_to_fill_it": "One researcher on the first month after a break-up, on early attraction and on long couples, from diaries, studies and forums. Desire needs care and firm limits.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Common life events that are not disasters were skipped.",
+     "evidence": "Six of 26 events have no need: leaving home, break-up, buying a home, starting a business, children leaving, becoming a grandparent. 15 more are thin.",
+     "why_it_matters": "People are open to something new when life changes, and most of these happen to most people. The weakness is that each is rare for one person.",
+     "how_to_fill_it": "Two researchers, twelve events, reading first-hand accounts of the first week and the first month.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Healthy older people and young adults without children were hardly studied for themselves.",
+     "evidence": "The five needs for ages 65 to 79 (N019, N083, N084, N117, N119) are about lost work, failing memory, help and handing over. Ages 18 to 29 have one need of their own (N010, finding work).",
+     "why_it_matters": "The first group has the most free time. The second is most likely to try something new.",
+     "how_to_fill_it": "Two researchers, one for each group, asking what they want more of.",
+     "size": "medium",
+     "tag": "inference"
+    },
+    {
+     "gap": "People who sense or think differently were counted as patients and not used as experts.",
+     "evidence": "In the 20 strand notes: autistic people 2 mentions, stammering and aphasia 0, dyslexia 5, ADHD 11, blind 10, deaf 10. The 'stopped noticing' strand asked what disabled people need that everyone needs in a weaker form, but that was one third of one researcher's task.",
+     "why_it_matters": "Captions and audiobooks spread from such groups to everyone (from general knowledge, not checked). This route was opened and barely walked.",
+     "how_to_fill_it": "One or two researchers collect the tricks these groups use for sound, words, faces and time, from their own forums and writing.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Needs marked for a new search were dropped without one.",
+     "evidence": "re-screening.md marks N109 (pass on stories) 'To be searched'. screening_round-two.md sets it aside with 'inference from my own knowledge and the strand notes; not searched again'. N092 and N094 (big choices) were also marked 'To be searched' and then held in reserve. Inventors' ideas later touched all three only indirectly.",
+     "why_it_matters": "The report says all 122 needs were gone over again, which can be read as more than was done.",
+     "how_to_fill_it": "One researcher runs the three promised searches.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "Faith, ritual and private daily practice are thin.",
+     "evidence": "Two needs (N102, N186). N102 was set aside with 'Needs time and community.' N186 records 4,000 to 6,000 questions on an ordinary day to one Turkish line.",
+     "why_it_matters": "It is a daily practice, done alone, by a very large share of humanity.",
+     "how_to_fill_it": "One researcher across several religions and people with none.",
+     "size": "small",
+     "tag": "verified"
+    }
+   ],
+   "top_picks": [
+    {
+     "item": "1. Music: listening, singing, playing (empty)",
+     "why": "Look for what people do with music all day, why most adults stop singing and playing, and what listeners would love to hear or name but cannot."
+    },
+    {
+     "item": "2. Wonder and curiosity (thin: N200)",
+     "why": "Look for the questions people have in a day and let go, and what makes an ordinary place or thing suddenly interesting."
+    },
+    {
+     "item": "3. Television, film and video (thin: N145)",
+     "why": "Look at what happens during and after watching: following, talking back, being moved, remembering, watching alone."
+    },
+    {
+     "item": "4. Games and play for adults alone (none for adults)",
+     "why": "Look at which play adults keep up alone for years, and which play they lost and miss."
+    },
+    {
+     "item": "5. Making things and hobbies (thin: N101, N149, N160)",
+     "why": "Look at what people make, where they stall, what they do with finished work and what the first hour feels like."
+    },
+    {
+     "item": "6. Joy and laughter (empty)",
+     "why": "Use diary studies to find what made people glad or laugh yesterday, and what came just before it."
+    },
+    {
+     "item": "7. Reading for pleasure (thin: N063, children only)",
+     "why": "Look at why adults who loved books stop, and what readers do in margins, memory and mood."
+    },
+    {
+     "item": "8. Eating as a pleasure (thin: its four needs are chores or shortage)",
+     "why": "Look at taste, craving, eating alone and childhood food that people cannot find again."
+    },
+    {
+     "item": "9. Looks: dressing, hair, skin (thin: N080, N154)",
+     "why": "Look at the ten minutes at the wardrobe and mirror each day, the pleasure as well as the worry."
+    },
+    {
+     "item": "10. Love: attraction, falling in love, long couples (thin: N100)",
+     "why": "Look at what one person goes through alone before, during and years into love."
+    },
+    {
+     "item": "11. Break-ups outside divorce, and heartbreak (empty)",
+     "why": "Look at the first month: what people do at night, what they send and regret, what helped."
+    },
+    {
+     "item": "12. Nature, walking, weather and sky (thin: N169, N193, N200)",
+     "why": "Look at what people notice and miss outdoors on the routes they walk every day."
+    },
+    {
+     "item": "13. Beauty and imagination (empty)",
+     "why": "Look at daydreams, pictures in the mind, taste, and how people make a room or a moment beautiful."
+    },
+    {
+     "item": "14. Faith, prayer and ritual (thin: N102, N186)",
+     "why": "Look at daily private practice across several religions and among people with none."
+    },
+    {
+     "item": "15. Sleep as an experience, and dreams (thin: N058, N067, N076, N170)",
+     "why": "Look at the last ten minutes awake, waking at night and telling a dream. One dream idea was already searched."
+    },
+    {
+     "item": "16. Boredom and waiting (thin: N034, N146, N163)",
+     "why": "Look at what people do in idle minutes and what they wish they had done."
+    },
+    {
+     "item": "17. Leaving home and the first years alone, 18 to 29 (empty as an event)",
+     "why": "Look at the first week and month, and all the things nobody had told them."
+    },
+    {
+     "item": "18. Good years after work, 65 to 79 (needs only about decline)",
+     "why": "Look at what people with time and health want more of."
+    },
+    {
+     "item": "19. Pets and animals (thin: N103)",
+     "why": "Look at what owners wonder about their animal all day and how they spend time together."
+    },
+    {
+     "item": "20. Travel and holidays (thin: N200)",
+     "why": "Look at the looking forward, the being there and what is left a month later."
+    },
+    {
+     "item": "21. Desire and sex (none)",
+     "why": "Look at what adults cannot ask or find out in private. It needs care and firm limits."
+    },
+    {
+     "item": "22. Grief as a feeling, years on (thin: N106)",
+     "why": "Look at birthdays, voices and things kept, and at the loss of friends and pets as well as spouses."
+    },
+    {
+     "item": "23. Garden and house plants (empty)",
+     "why": "Look at what people see change, what they cannot tell, and the pleasure of tending."
+    },
+    {
+     "item": "24. Pregnancy, birth and midlife change (thin: N067, N077, N156)",
+     "why": "Look at what women ask each other and do not ask a doctor."
+    },
+    {
+     "item": "25. Autistic, ADHD, dyslexic, blind and deaf people as experts (thin: N054, N078, N164)",
+     "why": "Look for their own tricks with sound, words, faces and time that everyone could use."
+    }
+   ],
+   "surprises": [
+    "Not one of the 21 pleasure, meaning and closeness needs passed either screening, while 30 of the other 107 needs in round one were shortlisted.",
+    "The project had already recorded that people rate eating out, sport, games and performances as most enjoyable, and that 83% of US adults in one survey do a hobby or craft. No need came from either fact.",
+    "Pleasure did enter by a side door. Inventors and hunters tested single ideas on taste, a humming fridge, dreams, birds, muting adverts and walking towards music. Nobody first studied how people live with any of these.",
+    "Several closeness and meaning needs that were set aside were named by inventors as the needs behind 'You used to', 'Nine Seconds of Dad' and 'What You Told Sam', which did get hard searches. The screening was partly bypassed in practice.",
+    "The three 'never done' ideas in the report all look back, at old photos, old messages or a memory.",
+    "Two marks of 'well covered' mislead: the five needs for ages 65 to 79 are all about decline, and the strand on the body was told to cover singing, sport and gardening but returned only needs about feedback on a skill."
+   ],
+   "could_not_do": [
+    "I did not check whether good products already exist in the empty and thin cells. Music, video and games are crowded trades, so an empty cell is a gap in the research and not proof of an open market.",
+    "The placing of needs in cells and the split between problem and pleasure are one person's judgement. A second person should repeat them. Cells with four or five needs could change mark.",
+    "I read titles, headings, screening tables and parts of notes. I did not read the two long lists or the strand notes in full.",
+    "The true share of sources read in other languages cannot be established from the log, because some titles were logged in English translation. The language and country figures are lower bounds.",
+    "The log records pages opened. It does not show which countries' app stores were searched by script, so the 75% United States share overstates how narrow the store searches were.",
+    "The map comes from general knowledge and leans to the way English-language surveys divide a day. It has no cell for going out, which N201 would have filled."
+   ]
+  },
+  "audit sources": {
+   "notes_file": "/home/user/wheee/round-two/research/audit/sources.md",
+   "headline": "The hunt for \"tried but failed\" ran on memory: about 390 of the 459 products considered were recalled, 60 came from the project's own notes, and only about 5 to 7 came from an opened list of dead products, so \"nothing passes\" is a verdict on what the researchers remembered. In 4,675 logged pages there is no crowdfunding page, no web-archive page, no Reddit, no X, no Stack Exchange and no catalogue of old phone or browser software. Next, load public registers of dead products as data (old app-store snapshots, crowdfunding dumps, Wikidata closures, old add-on archives), filter them by past use, and give every remaining row a verdict.",
+   "counts": [
+    {
+     "what": "Pages in the reading log, round one and round two",
+     "number": "1,321 and 3,354 (487 and 1,144 sites; no repeated links)",
+     "how_counted": "Script over reading-log.md, split at line 1335, lines that begin '- ['"
+    },
+    {
+     "what": "Kinds of place tested against the log",
+     "number": "149 kinds: 79 with no page at all, 37 with one to three pages",
+     "how_counted": "Site-name patterns for a list written from general knowledge; 11 rows corrected by hand"
+    },
+    {
+     "what": "Round two pages by kind",
+     "number": "Apple store 456, Google Play 62, add-on and other catalogues 192, code 165, patents 88, research 414, news 609, government and statistics 72, forums and launch sites 86, video 2, crowdfunding 0, web archive 0",
+     "how_counted": "Rules on site names. The leftover class (1,135) is about 25% too high, judged from a random sample of 45"
+    },
+    {
+     "what": "Pages where ordinary people talk to each other, round two",
+     "number": "about 15 to 20 of 3,354",
+     "how_counted": "86 forum and launch pages, less 57 from Hacker News, Product Hunt, Hunted.space, Devpost and Y Combinator, then read by eye"
+    },
+    {
+     "what": "Dead products and practices considered by the seven primary hunters",
+     "number": "459 (60+74+100+53+37+70+65)",
+     "how_counted": "considered_count in the results files. The eighth hunter re-read 285 earlier rejections"
+    },
+    {
+     "what": "Of the 459, from memory / from the project's own notes / from an opened list of dead products",
+     "number": "about 390 / 60 / 5 to 7",
+     "how_counted": "Each hunter's own statement of where its list came from, plus my reading of died-abroad.md"
+    },
+    {
+     "what": "Rows in the hunters' lists that carry a link or a 'verified' mark",
+     "number": "11 of 389, all in what-changed.md",
+     "how_counted": "Script over numbered table rows in hunters/*.md"
+    },
+    {
+     "what": "Statements by researchers of what they could not do",
+     "number": "528 (454 in the results files, 74 in the notes of inventors and hunters)",
+     "how_counted": "Script over the obstacle fields and the 'What I could not' sections. All are listed in the notes by idea, with pure repeats counted and not written out"
+    },
+    {
+     "what": "Obstacles by kind, in statements",
+     "number": "page refused or empty 165; no figure or study found 150; other detail not settled 97; read only as abstract or summary 85; language or country thin 60; source not searched 49; no hands-on test 31; paywall 11; search allowance ran out 7",
+     "how_counted": "Word rules, one statement can have several kinds; good to about 10 to 15%"
+    },
+    {
+     "what": "Reports that name each place as refused, thin or not tried",
+     "number": "Product Hunt 37, patents 31, Reddit 31, GitHub 19, WeChat mini-programs 19, Google Play 19, Apple search failures 16, Chinese app stores 15, Xiaohongshu 10, X 9, web archive 6",
+     "how_counted": "Word patterns per report. Product Hunt, Reddit and Google Play include the six inventors' notes; the others cover the 57 results without them"
+    },
+    {
+     "what": "Reports that say Reddit was not tried or not opened",
+     "number": "12 of the 31 that mention it",
+     "how_counted": "Read each statement"
+    },
+    {
+     "what": "Results that say which languages were used",
+     "number": "43 of 57; the six inventors and eight hunters do not say",
+     "how_counted": "languages and languages_searched fields"
+    },
+    {
+     "what": "Languages used, in results",
+     "number": "English 43, Japanese 41, Chinese 39, German 37, Korean 36, Spanish 35, French 35, Portuguese 32, Russian 29, Hindi 26, Turkish 12, Italian 10, Indonesian 9, Vietnamese 6, Dutch 6, Polish 3, Arabic 2, Thai 2, eight others 1 each",
+     "how_counted": "Script over the same fields; 'used' can mean a single store search"
+    },
+    {
+     "what": "Round two titles that carry a year",
+     "number": "1,257: 668 say 2025 or 2026, 98 say 2012 or earlier",
+     "how_counted": "Latest year found in each title"
+    }
+   ],
+   "gaps": [
+    {
+     "gap": "No systematic census of dead consumer software. The hunters judged what they could remember.",
+     "evidence": "round-two/research/hunters/*.md: six of seven lists say 'from recall' and the seventh is the project's own notes. 11 of 389 rows carry a link. About 13 small lists of dead products were opened, none with a verdict per row. The full 'Killed by Google' list was opened (reading-log.md line 3518) and the hunters' notes never mention it.",
+     "why_it_matters": "Memory favours famous American products whose needs large companies already took over. The less known good failures are the ones a memory search misses.",
+     "how_to_fill_it": "Four to six researchers, one register each: Google Play and Apple store snapshots, Wikipedia and Wikidata closures by year, start-up post-mortems, old browser add-ons, yearly 'best apps' lists. Load as data, keep items with past use that one person could use alone, write a one-line verdict on each row left.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Crowdfunding was never opened: no page of Kickstarter, Indiegogo, Makuake, Campfire, Wadiz or any other.",
+     "evidence": "0 of 4,675 log entries. hunters/wanted-and-let-down.md had crowdfunding first in its brief and reports two English and one Japanese web search. The report never mentions crowdfunding.",
+     "why_it_matters": "It is the one public record of strangers paying for a thing before it existed, with failure visible.",
+     "how_to_fill_it": "Two researchers with the public monthly dumps of Kickstarter and Indiegogo projects, one of them on Asian sites. Filter for software with many backers that was delivered badly or never.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Almost nothing from people asking for a thing in their own words.",
+     "evidence": "About 15 to 20 pages of 3,354 in round two. Zero for Stack Exchange, Quora, Zhihu, Yahoo Chiebukuro, Naver and Reddit. Three Ask MetaFilter pages, two V2EX wish threads and one 'What apps do you miss?' thread.",
+     "why_it_matters": "Repeated questions with no good answer are direct evidence of both a real need and no product.",
+     "how_to_fill_it": "Two to three researchers. Start with the open Stack Exchange data dump (Software Recommendations), then the Japanese, Korean and Chinese question sites.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Old platforms were never searched: Palm, Symbian, i-mode, webOS, Pebble, BlackBerry, old Firefox add-ons, Alexa skills, Facebook apps, old download sites.",
+     "evidence": "0 pages for each of these in the log. No researcher lists them as missing.",
+     "why_it_matters": "Ideas killed by their platform, and not by lack of demand, are what 'tried but failed, and something is different now' asks for. It also weakens every 'never done' claim.",
+     "how_to_fill_it": "Two researchers. Begin with the archive of about 19,000 old Firefox add-ons on GitHub (size from general knowledge), then phone software catalogues.",
+     "size": "large",
+     "tag": "verified"
+    },
+    {
+     "gap": "Reddit and Product Hunt were partly written off by instruction, and the report describes it as a wall.",
+     "evidence": "All six scripts in round-two/workflows say these sites often refuse; five add 'say so and move on'. 12 of 31 reports that mention Reddit say it was not tried or not opened. The report says 'Reddit and X were mostly blocked'.",
+     "why_it_matters": "These hold wish threads, complaints and mourned products. The reader is told the way is shut when often nobody tried.",
+     "how_to_fill_it": "One researcher tests permitted ways in (official interfaces, public archive dumps, Hunted.space, which opened 6 times), then two re-run the wish and 'what do you miss' searches. No getting round refusals.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Android was under-searched, and a working method was not shared.",
+     "evidence": "62 Google Play pages against 456 for Apple. 19 reports call it thin or not searched, and prove nine-seconds calls it 'the largest gap'. Three other reports did search it, two of them reading 761 and 855 descriptions.",
+     "why_it_matters": "Most phones in the world run Android, so a rival or a dead product there would be missed.",
+     "how_to_fill_it": "One researcher writes down the method that worked and re-runs every surviving idea on Google Play.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Patent searching was thin and rested almost wholly on Google Patents, which refuses after a few pages.",
+     "evidence": "72 Google Patents pages and none from Espacenet, WIPO, J-PlatPat, KIPRIS or Lens. 31 of 57 results name patents as an obstacle. Close patents were left unread, among them US 10,832,160 and US 11,574,339.",
+     "why_it_matters": "'Never done' needs prior art, and patents never built are a list of ideas somebody believed in.",
+     "how_to_fill_it": "One researcher with the open bulk data of the US patent office, plus the Japanese and Korean offices.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "The top pick, 'Since when?', was never tried on a real phone or with an assistant.",
+     "evidence": "deep since-when says someone 'should do this first'; prove since-when could not settle whether Ask Photos, Gemini or Siri already answers it. 22 results say nothing was run by hand.",
+     "why_it_matters": "An hour of trying could remove or strengthen the best candidate.",
+     "how_to_fill_it": "One person, about an hour, with one Android phone and one iPhone holding a real photo library. A researcher without a phone cannot do this.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Whole language areas had no real search for existing products.",
+     "evidence": "In searches for existing products, Arabic appears once (Google Play only). Bengali, Urdu, Persian, Swahili, Hausa and Tagalog appear in none. Tamil, Telugu, Marathi, Javanese, Amharic, Greek, Czech, Hungarian, Romanian and Hebrew were never used. No page came from an Egyptian, Saudi, Bangladeshi, Vietnamese, Thai, Iranian or Ukrainian web address.",
+     "why_it_matters": "Several ideas fell to small Korean, Chinese and Japanese apps, so unsearched markets may hold rivals or useful failures.",
+     "how_to_fill_it": "Two researchers: one for Arabic, Persian, Hebrew and Turkish; one for South and Southeast Asia. Eastern Europe could follow.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Search demand was not used: autocomplete, trends, 'people also ask'.",
+     "evidence": "3 pages in the log, all from Semrush. No researcher lists it as missing.",
+     "why_it_matters": "It shows what very many people ask without being surveyed, which speaks to 'the vast majority of people'.",
+     "how_to_fill_it": "One researcher collects common question openings in five or six languages and marks those with no product behind them.",
+     "size": "medium",
+     "tag": "verified"
+    },
+    {
+     "gap": "Video was not used as evidence.",
+     "evidence": "2 pages in round two: one YouTube search page and one TikTok page.",
+     "why_it_matters": "Workarounds with the hands, in the kitchen, in repair and in old age are shown, not written.",
+     "how_to_fill_it": "One researcher on titles, comments and transcripts of popular 'trick' and 'how I manage' videos.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "Institutional records of need were hardly touched: helplines, library enquiry desks, occupational therapists, assistive-product catalogues, complaint registers, grants, advice columns.",
+     "evidence": "0 pages for most of these kinds. The exceptions are small: 11 pages of one ombudsman, 5 of Japan's consumer centre, 1 grant page.",
+     "why_it_matters": "These record what people tell a person and never put in a survey.",
+     "how_to_fill_it": "One to two researchers.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "The results of the 14 inventors and hunters carry no field for obstacles or languages.",
+     "evidence": "In deepen-a to deepen-e-results.json those 14 results lack both fields. hunters/died-abroad.md also has no 'could not' section in its notes.",
+     "why_it_matters": "The stage that decided 'nothing passes' is the one whose blind spots are hardest to see.",
+     "how_to_fill_it": "No search needed. Add both fields to the instructions for the next round.",
+     "size": "small",
+     "tag": "verified"
+    },
+    {
+     "gap": "The reading log is not complete, and search queries are not logged.",
+     "evidence": "hunters/died-abroad.md says it read Wikipedia lists of closed sites in several languages; none is in the log.",
+     "why_it_matters": "A zero in the log cannot be told apart from a search that found nothing.",
+     "how_to_fill_it": "No search needed. Log every query with its number of results.",
+     "size": "small",
+     "tag": "verified"
+    }
+   ],
+   "top_picks": [
+    {
+     "item": "1. Old snapshots of Google Play and Apple's store (public datasets)",
+     "why": "Shows every app that had many installs or ratings and is now gone. Reach not tested; a dataset avoids page-by-page refusal."
+    },
+    {
+     "item": "2. Kickstarter and Indiegogo monthly dumps",
+     "why": "Software many people paid for and never got. The sites' own pages refused; the dumps are not tested."
+    },
+    {
+     "item": "3. Stack Exchange data dump, Software Recommendations first",
+     "why": "Frequent questions with no accepted answer: need and absence together. Not tested; it is an open dump."
+    },
+    {
+     "item": "4. Wikipedia and Wikidata, products by year of closure",
+     "why": "The widest free register of dead products. Wikipedia opens (24 pages logged), with one 'too many requests'."
+    },
+    {
+     "item": "5. Reddit wish and 'what app do you miss' threads",
+     "why": "Needs and mourned products in people's own words. Pages refused; public archive dumps not tested."
+    },
+    {
+     "item": "6. Archive of old Firefox add-ons, and removed Chrome extensions",
+     "why": "Useful features that browsers later broke. GitHub raw files open; chrome-stats refused."
+    },
+    {
+     "item": "7. Yearly 'best apps' lists, 2008 to 2020",
+     "why": "Praised apps that no longer exist. Many news pages open; Fast Company refused, and some lists survive only in the blocked web archive."
+    },
+    {
+     "item": "8. The web archive",
+     "why": "Makers' closing notices and old listings, the usual missing proof of why a product died. Blocked in 6 reports; ask whether access can be allowed."
+    },
+    {
+     "item": "9. Killed by Google, and similar lists for Microsoft, Amazon, Yahoo and Meta",
+     "why": "Give each row a verdict. The Google list already opened once from GitHub."
+    },
+    {
+     "item": "10. Start-up post-mortems: Failory, CB Insights, Autopsy, Loot Drop, inactive Y Combinator companies",
+     "why": "Consumer products with a stated cause of death. Failory, CB Insights and Y Combinator opened; the others are not tested."
+    },
+    {
+     "item": "11. Product Hunt, all years, through its official interface",
+     "why": "Launches with many votes that are now dead. Pages often refused; 15 opened, and Hunted.space opened 6 times."
+    },
+    {
+     "item": "12. Yahoo Chiebukuro and Naver Knowledge iN",
+     "why": "'Is there an app that...' in Japanese and Korean. Not tested."
+    },
+    {
+     "item": "13. Zhihu, Xiaohongshu, Douban, V2EX and Bilibili",
+     "why": "The same in Chinese, plus home-made uses of chatbots. V2EX opened twice; Zhihu came back empty; no way into Xiaohongshu was found."
+    },
+    {
+     "item": "14. Makuake, Campfire, Wadiz, Zeczec and Modian",
+     "why": "Paid-for ideas unknown in the West. Not tested directly; only one web search was made."
+    },
+    {
+     "item": "15. Palm, Symbian, i-mode, webOS, Pebble and BlackBerry catalogues",
+     "why": "Good ideas that died with their platform. Not tested; many copies sit in the blocked web archive."
+    },
+    {
+     "item": "16. Live Google Play, by script",
+     "why": "Android rivals to the ideas still alive. It worked for three reports, so share the method."
+    },
+    {
+     "item": "17. Patent bulk data, Espacenet, WIPO and the Japanese office",
+     "why": "Never-built ideas and prior art. Google Patents refuses after a few pages; one report found Espacenet and WIPO refused; bulk data not tested."
+    },
+    {
+     "item": "18. Assistive-technology catalogues and AppleVis",
+     "why": "Things made for a few that everyone needs in a weaker form. Not tested."
+    },
+    {
+     "item": "19. Proceedings of CHI, UIST, UbiComp and DIS, by title through OpenAlex",
+     "why": "Prototypes that worked and never shipped. ACM pages refused in 5 reports; OpenAlex and arXiv open."
+    },
+    {
+     "item": "20. Grant databases: SBIR, CORDIS, NSF, KAKEN",
+     "why": "Publicly paid consumer prototypes that stopped. One KAKEN page opened; the rest are not tested."
+    },
+    {
+     "item": "21. Recipe galleries: Shortcuts, IFTTT, Tasker, Zapier, spreadsheet templates",
+     "why": "What people build for themselves because no product does it. Not tested."
+    },
+    {
+     "item": "22. Autocomplete and search demand",
+     "why": "Common questions with no product behind them. Not tested; Semrush opened 3 times."
+    },
+    {
+     "item": "23. Complaint boards, consumer centres, and one- and two-star app reviews",
+     "why": "Failures that repeat and nobody fixes. Kokusen opened 5 times; Trustpilot refused in 3 reports and opened twice."
+    },
+    {
+     "item": "24. Helplines, library desks, occupational therapists and advice columns",
+     "why": "Needs people tell a person and not a survey. Not tested."
+    },
+    {
+     "item": "25. YouTube and TikTok titles, comments and transcripts",
+     "why": "Workarounds that are shown and not written. One search page and one TikTok page opened; transcripts not tested."
+    }
+   ],
+   "surprises": [
+    "The one full register of dead products that was opened, 'Killed by Google', left no trace in the hunters' notes.",
+    "The author's scripts told researchers to move on from Reddit and Product Hunt, and the report then called Reddit 'mostly blocked'.",
+    "One hunter was briefed on crowdfunding, petitions, waiting lists and wish threads. The log shows 0 crowdfunding pages, 4 petitions, 0 Reddit threads and 2 V2EX threads.",
+    "118 of the 459 'products and procedures' come from two hunters who listed practices, local services and research methods, so the number of dead products considered is below about 340.",
+    "One fresh test names 18 languages while the report says 'up to twelve'. Both figures hide that many languages got a single store search.",
+    "Round two moved from people to products: government and statistics pages fell from 245 to 72 while the log grew 2.5 times."
+   ],
+   "could_not_do": [
+    "Count how many of the 459 are different products. Many rows hold several names, and some names appear in more than one list.",
+    "Test whether any untested site or dataset opens, because no web access was allowed.",
+    "Judge how deep each 'language searched' went. The field does not say, except where a researcher added a note.",
+    "Check the sizes of registers and the numbers of speakers. They are from general knowledge and marked so in the notes.",
+    "Classify obstacles and kinds of site exactly. Both were done by word rules, with only a small sample checked by eye."
+   ]
+  }
+ }
+}
