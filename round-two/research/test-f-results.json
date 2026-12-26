@@ -1,0 +1,204 @@
+{
+ "run": "wf_d7f9d7ee-700",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 11:40",
+ "state": "complete",
+ "results": {
+  "test missing-history": {
+   "notes_file": "/home/user/wheee/round-two/research/test/missing-history.md",
+   "searches_used": 34,
+   "verdicts": [
+    {
+     "idea": "Who is missing from your photos: finds who is absent, says who probably holds the missing pictures, drafts the message asking for them, files what comes back",
+     "verdict": "stands as tried but failed",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 4,
+     "claimed_change": "What is different now. In iOS 27 Messages, if a contact asks for a photo, the receiver's own phone notices and offers the relevant pictures (MacRumors guide; iGeeksBlog says it needs iPhone 15 Pro or later and English). Google's own blog says Pixel's Magic Cue understands a friend's request for a photo and searches for the right image inside the conversation. So one ordinary text to one person can now trigger the search on their phone, with nothing to install. These features do not notice who is missing, do not pick whom to ask and do not file what returns. I did not test them on pictures many years old, and I read no Apple page on this myself.",
+     "missing_part": "Not found in any product: starting from a gap in your own library, naming one person who was there and one day, writing that request with one of your pictures as a reminder, and filing what comes back. The halves exist separately. 'Who's in Photos? Family Count' (8 Dec 2026, 0 ratings) shows who is missing. 'A Moment With' (page dated 22 Oct 2026) sends one named person a ready-made request that they can answer with a photo in the browser, but you must think of the question yourself.",
+     "nearest": [
+      {
+       "name": "Who's in Photos? Family Count",
+       "does": "Counts each family member per month, estimates who is always behind the camera, and shows which family members are missing from each event. Does not say who holds the pictures or write a request (full listing read by an earlier researcher).",
+       "use": "0 ratings in US and UK, first released 8 Dec 2026 (checked 26 Dec 2026)",
+       "address": "https://itunes.apple.com/lookup?id=6844037027&country=us"
+      },
+      {
+       "name": "A Moment With: Request a moment",
+       "does": "One person, a personal link and a ready line to paste; they answer with voice, video, photo or text in the browser, no app or account. No date, gap or library involved.",
+       "use": "No user numbers; page dated 22 Oct 2026; 5 free requests, then from A$9.99 a month",
+       "address": "https://amomentwith.com/blog/request-a-moment/"
+      },
+      {
+       "name": "PicSee (Billion Hearts, India)",
+       "does": "Found your face in friends' camera rolls and swapped pictures both ways; both had to join",
+       "use": "Over 10,000 Google Play downloads; about 4.25 million dollars raised; launched Oct 2025, shut July 2026; no longer in the US, UK, India or Japan App Store",
+       "address": "https://newsletter.failory.com/p/send-pics"
+      },
+      {
+       "name": "Facebook Moments",
+       "does": "Grouped pictures by event and face, and offered to sync them with the friends in them, who could choose to sync back",
+       "use": "Over 600 million pictures shared by May 2016; Facebook would not give download numbers; closed 25 Feb 2019",
+       "address": "https://techcrunch.com/2019/01/24/facebook-is-shutting-down-moments-heres-how-to-save-all-your-photos"
+      },
+      {
+       "name": "AirSwap AI",
+       "does": "Asks friends' phones for pictures of you; friends must also join",
+       "use": "81 US ratings, 1 UK, no update since 18 Aug 2025 (checked 26 Dec 2026)",
+       "address": "https://itunes.apple.com/lookup?id=6741516040&country=us"
+      },
+      {
+       "name": "Spotted: Easy Photo Sharing",
+       "does": "Shared albums that fill themselves with pictures of you together, from everyone's phones",
+       "use": "1 US and 2 UK ratings; released 24 Dec 2025, updated 21 Dec 2026",
+       "address": "https://itunes.apple.com/lookup?id=6755150879&country=us"
+      }
+     ],
+     "history": "Kooboodle MeFinder (Jan 2014) sold the same need, including to a mother who is in about ten of thousands of pictures; its end was not established. PicShareParty (2014) collected pictures by text with no app; its fate was not established. Rolly, Fhetch and Faceout are gone from the US, UK and India App Stores; no reason found.\n\nFacebook Moments (June 2015 to 25 Feb 2019): Facebook's own launch post describes this exact problem. It grew through News Feed promotion and Messenger notices. In June 2016 users were told by notices and emails that synced photos would be deleted on 7 July unless they moved to Moments or downloaded them. It went from the 90s to number one in the US App Store, and users tweeted anger at being made to install another app. In the EU and Canada it came a year late and without face recognition. Facebook's stated reason for closing: 'people weren't using it'.\n\nPicSee (Oct 2025 to July 2026): the reported reasons are that one user got nothing alone, so whole friend groups had to be won; that people already use WhatsApp and iMessage; and that the pain fades soon after the event. The founder said: 'We had the product. We just couldn't crack the distribution.'\n\nThe common cause (inference): nobody gained until friends joined too.",
+     "need_evidence": "Partly shown.\n\nShutterfly (April 2026, 1,001 US parents, sells photo products): 73% of mothers and also 67% of fathers say they are usually behind the camera; 51% of mothers say they are usually the one taking the photos; 15% of mothers and 23% of fathers feel they are in enough.\n\nCEWE (March 2026, 500+ UK mothers, baby's first year only, sells photo products): 58% rarely or never pictured, 88% usually take the pictures, 66% sad about it. Reasons given: 45% too difficult to include both, 44% unhappy with how they look, 34% forget.\n\nOnePoll for Buzz Bingo (2,000 UK adults, undated): 55% want more pictures with their mother.\n\nNo survey asks whether other people hold pictures of you that you have not seen, and most of CEWE's reasons suggest the picture was never taken. No independent rate was found for how often asking works. Anecdotes go both ways: one Mumsnet mother had already 'asked around' with no luck; a replier's relative recovered pictures because everyone sent theirs.",
+     "studies": [
+      {
+       "citation": "Aknin and Sandstrom 2024, People are surprisingly hesitant to reach out to old friends, Communications Psychology, https://doi.org/10.1038/s44271-024-00075-8 (found through PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "Seven studies, convenience samples in Canada, the UK and US; the sending studies had 453, 604 and 194 people",
+       "measured": "Whether people said they actually sent a message to an old friend they wanted to contact",
+       "result": "27.8% sent it in study 3. In study 4, 33.3% sent it with a message already written against 42.3% without one (difference not significant), so a ready draft did not raise sending. In study 7, 53% sent it after first messaging current friends, against 31%.",
+       "limits": "Self-reported sending; plain hello messages with no concrete reason; about old friends, not close family; replies not measured; Western countries only. Main text read, not the supplement."
+      },
+      {
+       "citation": "Fawns, Macleod and Quayle 2012, Social and Technological Influences on Engagement with Personal Memory Objects",
+       "read_in_full": false,
+       "who_and_how_many": "Six women who attended one UK wedding, interviewed about 18 months later; over 4,000 pictures",
+       "measured": "How pictures were taken, passed on and looked at",
+       "result": "Guests did pass sets of pictures to the couple; very little time was spent looking through or sorting them",
+       "limits": "Full text opened through a page-reading tool that returned a summary; tiny, similar group; the authors call it preliminary; says nothing on who is missing"
+      },
+      {
+       "citation": "Shutterfly, Who's Missing from Family Memories? The 2026 Family Photo Representation Study",
+       "read_in_full": true,
+       "who_and_how_many": "1,001 US parents, April 2026",
+       "measured": "Self-report only",
+       "result": "73% of mothers and 67% of fathers usually behind the camera; 15% and 23% feel they are in enough photos",
+       "limits": "Seller of photo products; questions not printed; method paragraph garbled"
+      },
+      {
+       "citation": "CEWE survey of UK mothers, March 2026, read through MadeForMums",
+       "read_in_full": false,
+       "who_and_how_many": "More than 500 UK mothers, about the baby's first year",
+       "measured": "Self-report only",
+       "result": "58% rarely or never pictured with their baby; 66% sad about it",
+       "limits": "CEWE's own page could not be read; seller of photo products; recruitment and questions not described"
+      }
+     ],
+     "strongest_form": "'Get back the pictures you are not in.' It reads the library once, picks about three gatherings where you were surely present and somebody else surely had a phone, and writes one ordinary text to one named person, with the day, the place and one picture from it as a reminder. They install nothing, and recent phones offer the right pictures by themselves. Family first, old friends last. Do not claim that showing who is missing is new.",
+     "argument_against": "The two things that decide success are unmeasured: whether such pictures exist on other phones, and whether people will press send. The nearest study found a ready-made message did not raise sending. The surveys suggest many of the pictures were never taken. It is a one-time job, and anyone can already type 'have you any of me from the lake?'. The new help on the receiving phone reaches only recent phones. Test by hand first: ten people, three messages each, counting sent, answered, and pictures never seen before.",
+     "where_looked": "Facebook's launch post; press from 2014 to 2026 (TechCrunch, Entrackr, CIOL, Failory, MacRumors, Cool Mom Tech); Google's blog and help pages; Apple's store catalogue (US, UK, India, one lookup in Japan); Mumsnet; one study in PubMed Central; web searches in English, German and Japanese. Not done: patents, Google Play directly, and reading user reviews of Moments (none could be opened)."
+    }
+   ],
+   "could_not_open": [
+    "CEWE's own survey page (came through as unreadable binary)",
+    "Digital Trends 2019 on why Moments closed (stored copy empty)",
+    "TechCrunch June 2015 and December 2015 on Moments (page budget)",
+    "Practices Surrounding Event Photos, INTERACT 2013 (HAL address behind a bot check; not relied on)",
+    "Rolly App Store page (page budget)",
+    "Inc42 on PicSee (page budget)",
+    "Tom's Guide on MeFinder (page budget)",
+    "san.com article on mothers absent from photos (redirects to front page)"
+   ]
+  },
+  "test rescue-need": {
+   "notes_file": "/home/user/wheee/round-two/research/test/rescue-need.md",
+   "searches_used": 31,
+   "could_not_open": [
+    "GeoCities, Vine and Photobucket: no page opened, so no figures given",
+    "techcrunch.com/2026/07/02 TV Time closing notice (refused by the shared page allowance; the 13 July follow-up was read)",
+    "shutdownlikeaboss.com (refused by the page allowance)",
+    "extinction.zkm.de Yahoo Groups page, a catalogue of platform closures (refused by the page allowance)",
+    "bnf.fr first Skyblog page (refused; the second BnF page was read)",
+    "Archive Team MySpace page (refused; NPR was read instead)",
+    "Daum article on Cyworld going offline in 2023 (refused)",
+    "Asia Business Daily on Cyworld, 4 August 2021 (redirected, not followed; a colleague had read the figures)",
+    "Gould and Wiseman 2022 and Wunder 2025 were not reopened; relied on a colleague's reading in things-deepen.md"
+   ],
+   "verdicts": [
+    {
+     "idea": "Closing-day rescue: learns from your mail which services hold your things, notices closings and idle-account deletions, says what is at stake and by when, and gets the things out in time",
+     "verdict": "stands as never done",
+     "claimed_change": "NEED ONLY was tested here; newness rests on earlier colleagues' searches. What is said to be new is that software can now press buttons for a person and that large assistants can read the letter. That touches the work, not the reason the nearest past products ended, which was that people do not pay for insurance (inference). Google's own help page (verified): personal accounts unused for two years may be deleted with everything in them. Warnings go to the account and to the recovery address if there is one. One use resets the clock.",
+     "nearest": [
+      {
+       "name": "SocialSafe, later digi.me",
+       "does": "Kept a person's posts and photos from many networks on their own device; no closing watch",
+       "use": "No user figure found; four reviews on a stored UK store page; gone from six country stores by December 2026 (a colleague's finding)",
+       "address": "https://blog.digi.me/2017/04/27/evolution-of-a-personal-data-start-up-the-digi-me-story/"
+      },
+      {
+       "name": "Backupify for people",
+       "does": "Copied a person's online accounts",
+       "use": "170,000 users, ended May 2013 (a colleague's finding)"
+      },
+      {
+       "name": "Shutdown Watch",
+       "does": "Public list of closing products with export dates and steps; not tied to a person's accounts",
+       "use": "88 coming closings listed, 26 December 2026; user count unknown (a colleague's finding)",
+       "address": "https://shutdownwatch.com"
+      },
+      {
+       "name": "Paperweight",
+       "does": "Finds your accounts from your inbox, for deleting; no closing notices or export",
+       "use": "No user figure found (a colleague's finding)"
+      }
+     ],
+     "history": "Nobody was found who joined the parts, so nothing has died of exactly this. The nearest, SocialSafe/digi.me (2009 to about 2024) and Backupify for people (2009 to 2013), kept people's online things safe. Both turned to firms, because firms paid and people did not (stated for Backupify; for SocialSafe the reason is inference).",
+     "need_evidence": "Nobody has measured how many people a year lose things this way, and no service was found that published how many users took the export. ESTIMATE (inference, could be wrong by ten times either way): perhaps 1 to 3 in 100 ordinary adults a year are using a service when it closes, and perhaps 1 to 10 in 1,000 are badly hurt. Basis: 25 of 55 self-chosen heavy users had ever lived through a closing (Gould and Wiseman), and only a third of people who went looking for a lost website called the loss major (CACM 2009). Scale of single events: Yahoo Groups, 5.6 million groups and about 2.1 billion messages (verified, volunteers' estimate). Skyblog, 12,607,289 blogs still online at the end (verified, BnF). TV Time, 26.4 million lifetime installs and a petition with over 25,000 names (verified). MySpace, 50 million songs by 14 million artists, with no warning (reported). Flickr's cut touched under 3% of free members (its own post says more than 97% had fewer than 1,000 pictures). Cyworld, 2.18 million of a reported 32 million members came to see how many photos were left (a colleague's finding). Google idle deletions: no count exists beyond an unsourced headline of 'millions'. Accounts: about 53 unused a person, nearly 40% of all they made (Bumiller 2026). WOULD A WATCHER HAVE SAVED THEM: yes for Google+, Yahoo Groups, Skyblog and TV Time where the mail address still worked; no for MySpace. In the 52-person study owners were rarely warned, so a watcher of mail alone would have missed many.",
+     "studies": [
+      {
+       "citation": "Marshall, McCown and Nelson 2007, Evaluating Personal Archiving Strategies for Internet-based Information",
+       "read_in_full": true,
+       "who_and_how_many": "52 people already trying to recover a lost website (34 their own); 7 interviewed, plus 12 older interviews",
+       "measured": "Self-reported causes of loss, warning and habits",
+       "result": "Service discontinued 17 of 52; provider's rules 10; dormant or lost account 4; disk failure 3. Rarely warned. Almost 65% of owners noticed within a week. Six months later, those who meant to start keeping copies had not.",
+       "limits": "Self-chosen, all had lost something, 19 years old, says nothing on how common loss is; read through a page reader that summarises"
+      },
+      {
+       "citation": "McCown, Marshall and Nelson 2009, Why Web Sites Are Lost (and How They're Sometimes Found), CACM, preprint",
+       "read_in_full": true,
+       "who_and_how_many": "The same 52 people",
+       "measured": "Copies kept, recovery, how serious the loss felt",
+       "result": "59% never made a copy; almost half of the 33 who finished got back most or nearly all; 52% said an important part was gone; a third called the loss major, two-thirds less severe or minimal",
+       "limits": "Same sample and limits; read through a page reader that summarises"
+      },
+      {
+       "citation": "Bumiller and others 2026, Too Many Zombies, CHI 2026",
+       "read_in_full": true,
+       "who_and_how_many": "Two United States paid-panel surveys, 120 and 100 people",
+       "measured": "Unused accounts recalled from a list; reasons to delete or keep",
+       "result": "About 53 unused accounts a person, nearly 40% of all made; 4 of 100 spoke of loss from deletion; 8 of 100 kept accounts for fear of loss",
+       "limits": "Scaled up from groups of about 10; self-report; misses forgotten accounts; not about closings"
+      },
+      {
+       "citation": "Gould and Wiseman 2022, Dealing with Digital Service Closure, CSCW",
+       "read_in_full": false,
+       "who_and_how_many": "55 people from Reddit and Twitter",
+       "measured": "Experience of closings and ranked wishes",
+       "result": "25 of 55 had been using a service when it closed; a chance to download ranked first",
+       "limits": "Read by a colleague, not reopened here; not a fair sample; loss itself was not counted"
+      },
+      {
+       "citation": "Wunder and others 2025, Achieving Resilience, CHI 2025",
+       "read_in_full": false,
+       "who_and_how_many": "1,423 adults in the United States, Britain and Germany",
+       "measured": "Loss of data on devices",
+       "result": "46% had lost data at least once; causes were disks, slips, falls and theft",
+       "limits": "Read by a colleague, not reopened here; about devices, no figure for closed services"
+      }
+     ],
+     "strongest_form": "One quiet duty of a helper that already reads the mail, not a product alone. No account scan and no sign-ins at the start. It watches for last-day letters, checks public closing lists as well, says one line, and walks the person through the service's own export. It also warns before the two-year idle limit, where one sign-in prevents the loss; that is the cheapest and surest part.",
+     "argument_against": "It is insurance against something that badly hurts perhaps a few in a thousand people a year. It asks for the whole mailbox, and later sign-ins, years ahead. Two-thirds of those who lost a website and went looking called the loss less severe or minimal. Some of the worst losses came with no letter. The larger, measured problem is broken disks, slips and lost phones. Large assistants are beginning to point out such letters unasked. It does not meet 'valuable to the vast majority of people'.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 3,
+     "where_looked": "Web searches in English, Japanese, Korean, French and Chinese for surveys, counts of closings, export figures and users' accounts. Opened: maker posts (Flickr, Google help), Archive Team pages on Yahoo Groups and Google+, France's national library, NPR, TechCrunch, Korean and Japanese press, a user forum, survey pages and three academic papers. App stores were not searched; the question was need only."
+    }
+   ]
+  }
+ }
+}
