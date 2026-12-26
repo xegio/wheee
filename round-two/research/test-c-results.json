@@ -1,0 +1,571 @@
+{
+ "run": "wf_b1b41596-e18",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 10:41",
+ "state": "complete",
+ "results": {
+  "test quick-people": {
+   "notes_file": "/home/user/wheee/round-two/research/test/quick-people.md",
+   "searches_used": 34,
+   "could_not_open": [
+    "Cause for all but the StyleForge page: the page-opening budget shared by all researchers ran out after the first eight tries; the researcher re-tried a few times, spaced out, and only SenSim opened",
+    "labusinessjournal.com, EverySignal Changes Station (why it left consumers)",
+    "test.de and dr-datenschutz.de on Werbestopper.de",
+    "App Store pages for ClipSaver and MyHairCode; Product Hunt page for FreshCut",
+    "StyleForge 3D Barber Assistant (failed at its own site, not the budget)",
+    "App Store pages for Kenning: Household Memory, HippoCam, Noat, Note Share",
+    "softwarerecs.stackexchange.com/questions/4045 (the original request for idea 6 and its one answer)",
+    "Seen in results but never tried: US patent 12718835, Athmer SchallApp, Noscroll, PaperKarma"
+   ],
+   "verdicts": [
+    {
+     "idea": "1. A once-a-day letter carrying only the real life news of people you know, from every network",
+     "verdict": "died",
+     "nearest": [
+      {
+       "name": "EverySignal (2012)",
+       "does": "Mainly a daily email of friends' life events (family, health, housing, work, relationship and more) filtered from Facebook and LinkedIn",
+       "use": "No user count given; claimed 70 percent open rate in a two-month test, US, 2012 (verified)",
+       "address": "https://techcrunch.com/2012/10/30/everysignal-is-like-google-alerts-for-your-social-feeds"
+      },
+      {
+       "name": "Facebook Highlights test (2014)",
+       "does": "A 'cheat sheet to your friends' lives' (title only, not opened)",
+       "use": "unknown; a test",
+       "address": "https://techcrunch.com/2014/02/21/facebook-highlights/amp/"
+      },
+      {
+       "name": "Facebook Friends tab (2025)",
+       "does": "Friends-only feed (title only); whether it picks out life events was not checked",
+       "use": "unknown",
+       "address": "https://about.fb.com/news/2025/03/bringing-magic-of-friends-back-to-facebook/"
+      },
+      {
+       "name": "Noscroll (April 2026)",
+       "does": "Bot that does your scrolling for you (title only; coverage of friends' news not checked)",
+       "use": "unknown",
+       "address": "https://techcrunch.com/2026/04/23/meet-noscroll-an-ai-bot-that-does-your-doomscrolling-for-you/"
+      }
+     ],
+     "history": "EverySignal launched 30 October 2012, seven people, backed by Science in Santa Monica (verified). It later switched focus from consumers to businesses (headline only; reasons and date not read).",
+     "strongest_form": "A letter once a day, silent on days with no news, that reads plain posts and messages from every network and reports only births, deaths, moves, jobs and illness.",
+     "argument_against": "Networks now give outside programs little access to friends' posts, and people post less of such news where a program may read it (inference).",
+     "where_looked": "General web search in English, Spanish and German, which returned App Store and press pages; GitHub search. Google Play not searched directly.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "2. Answers every unwanted letter, text and call with the legal opt-out by itself, checks obedience, keeps the proof",
+     "verdict": "few users",
+     "claimed_change": "Spunky sends removal requests to text spammers, logs each later message as a violation and builds a case file with dates, counts and estimated sum. Calls and voicemails must be added by hand; letters are not covered; Israel only (verified, except that the page's silence on letters is the basis for that point).",
+     "nearest": [
+      {
+       "name": "Spunky",
+       "does": "Removal requests, violation log and evidence file for spam texts under Israeli law",
+       "use": "Too few ratings to show, Israel; first version 18 February, year probably 2026 (verified, year inferred)",
+       "address": "https://apps.apple.com/cd/app/spunky/id6759181532"
+      },
+      {
+       "name": "Werbestopper.de",
+       "does": "German service against advertising letters (title only)",
+       "use": "unknown",
+       "address": "https://www.test.de/Unerwuenschte-Werbung-Werbestopperde-Kundensegen-oder-unserioes-5121654-0/"
+      },
+      {
+       "name": "PaperKarma",
+       "does": "Stops junk mail, US (title only)",
+       "use": "not read",
+       "address": "https://apps.apple.com/us/app/id1231098843"
+      },
+      {
+       "name": "DoNotPay",
+       "does": "Help against robocalls and spam (title only)",
+       "use": "not read"
+      }
+     ],
+     "history": "Separate services for letters, texts and calls. Headlines say a German competition body took Werbestopper to court; not read.",
+     "need_evidence": "Anyone with a phone and a letterbox would want it; German and French consumer bodies and governments keep pages on the subject (titles only). No figure for the need was gathered.",
+     "strongest_form": "One thing for letters, texts and calls, acting unasked, that proves whether each sender obeyed. No such all-in-one was found.",
+     "argument_against": "Answering a criminal sender confirms the number is live, and honest senders already obey STOP. Blocking is less work (inference).",
+     "where_looked": "General web search in English, German and French; App Store pages; GitHub search.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 6
+    },
+    {
+     "idea": "3. Your good haircut kept: a scan turned into measurements any barber can work from",
+     "verdict": "part only",
+     "missing_part": "True lengths by zone of the head, taken from a scan of the finished cut. Phone photographs do the rest. This gap is unconfirmed, because ClipSaver, MyHairCode, FreshCut and StyleForge could not be opened.",
+     "nearest": [
+      {
+       "name": "MyHairCode",
+       "does": "Appears to record a cut (title only, unread)",
+       "use": "unknown",
+       "address": "https://apps.apple.com/us/app/myhaircode/id6742143147"
+      },
+      {
+       "name": "ClipSaver",
+       "does": "Appears to save clipper settings or cuts (title only, unread)",
+       "use": "unknown",
+       "address": "https://apps.apple.com/ag/app/clipsaver/id1643980057"
+      },
+      {
+       "name": "StyleForge 3D Barber Assistant",
+       "does": "Unknown; page failed to open",
+       "use": "unknown",
+       "address": "https://apps.apple.com/us/app/-/id6520393091"
+      },
+      {
+       "name": "HAIR U",
+       "does": "Names styles and says what to tell the barber; page does not say it records lengths or saves your present cut",
+       "use": "28 ratings, average 4.4, US App Store, copy of 15 November 2026 (verified)",
+       "address": "https://apps.apple.com/app/id6758652012"
+      },
+      {
+       "name": "TheUsual",
+       "does": "Haircut logging app on GitHub, 2018",
+       "use": "0 stars (verified, GitHub listing)",
+       "address": "https://github.com/sean6bucks/TheUsual"
+      }
+     ],
+     "strongest_form": "A one-minute scan the day after a good cut that gives a barber a plain chart of lengths and pictures from every side.",
+     "argument_against": "Four photographs and a clipper number already work for most short cuts, and hair length is hard to measure from outside (inference).",
+     "where_looked": "General web search in English, German and French, which returned mostly App Store pages; GitHub search.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "4. A note said once at the fuse box, boiler or router that returns when anyone points a phone at it",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Camma (about 2018)",
+       "does": "Photograph an object, type a note; the note appears when the camera recognises the object; notes can be sent to others",
+       "use": "1 follower, 0 reviews on Product Hunt (verified); current state not checked",
+       "address": "https://www.producthunt.com/p/camma"
+      },
+      {
+       "name": "Kenning: Household Memory",
+       "does": "Name suggests a close match; page refused, must be opened",
+       "use": "unknown",
+       "address": "https://apps.apple.com/app/id6823290760"
+      },
+      {
+       "name": "HippoCam: Remember Every Thing",
+       "does": "Name suggests a close match; page refused, must be opened",
+       "use": "unknown",
+       "address": "https://apps.apple.com/app/id6745417251"
+      },
+      {
+       "name": "ar-sticky-notes-roomplan",
+       "does": "Scans a room, restores its map later, attaches notes to surfaces",
+       "use": "6 stars, GitHub, March 2026 (verified, listing)",
+       "address": "https://github.com/gaolebaigao/ar-sticky-notes-roomplan"
+      },
+      {
+       "name": "Canary - Home Scanner",
+       "does": "Scans appliances and tracks when they are due; page does not say earlier notes return",
+       "use": "No ratings, 2026 (verified)",
+       "address": "https://apps.apple.com/app/id6763911562"
+      }
+     ],
+     "history": "Camma did nearly the whole idea about 2018 by photo and typing rather than speech. Why it did not spread was not found.",
+     "need_evidence": "Would suit any shared home where one person understands the boiler. No measure of the need was found.",
+     "strongest_form": "Speak once at the thing; anyone in the home points any phone and hears it, with no labels or set-up.",
+     "argument_against": "A paper label or a code sticker does the same for nothing, and works for visitors with no app (inference).",
+     "where_looked": "General web search in English and French, which returned mostly App Store pages; Product Hunt; GitHub search. Only two languages, not three.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "5. Two devices, one on each side of a door or wall, that tell how much of your speech is understood",
+     "verdict": "not found",
+     "nearest": [
+      {
+       "name": "QuietScore - Soundproof Test",
+       "does": "Speaker plays tones, iPhone measures, gives a sound-blocking score; does not claim to measure understood speech",
+       "use": "Too few ratings to show, copy of October 2026 (verified)",
+       "address": "https://apps.apple.com/app/id6761410662"
+      },
+      {
+       "name": "US patent 12718835",
+       "does": "Titled 'Certifying room privacy levels and user steering based on privacy requirements'; not read",
+       "use": "unknown",
+       "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12718835"
+      },
+      {
+       "name": "Athmer SchallApp",
+       "does": "German door-seal maker's sound app (title only; maker's trade is inference)",
+       "use": "unknown",
+       "address": "https://apps.apple.com/de/app/athmer-schallapp/id1344726976"
+      },
+      {
+       "name": "Building Acoustics Pro",
+       "does": "Building acoustics app from a maker of professional meters (title only)",
+       "use": "unknown",
+       "address": "https://play.google.com/store/apps/details?id=com.svantek.ba2"
+      }
+     ],
+     "need_evidence": "People who take medical, legal or work calls at home, therapists and flatmates would want it. The only evidence is indirect: professional masking products and papers on speech privacy exist (titles only).",
+     "strongest_form": "Talk normally for a minute; the other device shows the very words it could make out, and tells you which door seal or background sound would fix it.",
+     "argument_against": "Leave a phone recording on the other side and listen, or read its transcript: nothing new needed, and it is done once per room. A machine's word count may also give false comfort (inference).",
+     "where_looked": "General web search in English, German and Japanese, which returned App Store, one Google Play and patent pages; GitHub search. A light search, not proof of novelty.",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "6. Drive a simulated version of the train or bus you are on, scored against the real driver by the motion sensor",
+     "verdict": "not found",
+     "nearest": [
+      {
+       "name": "SenSim - Train Simulator",
+       "does": "Driving game on filmed footage; page mentions no motion sensor or real train",
+       "use": "38 ratings, average 4.2, US App Store; last version February 2023 (verified)",
+       "address": "https://apps.apple.com/us/app/sensim-train-simulator/id1390241909"
+      },
+      {
+       "name": "RideComfort (2017)",
+       "does": "Research using phones to measure train ride comfort (title only)",
+       "use": "research project",
+       "address": "https://dx.doi.org/10.3389/fbuil.2017.00003"
+      },
+      {
+       "name": "Holoride",
+       "does": "Virtual reality matched to a car's motion (title only)",
+       "use": "not checked",
+       "address": "https://www.audi.com/en/innovation/development/holoride-virtual-reality-meets-the-real-world.html"
+      }
+     ],
+     "need_evidence": "Train lovers, children and bored commuters. The only evidence is one public request on Software Recommendations with 41 votes, 1,216 views and one answer, not accepted (from this project's own ledger; the page and its answer were not read).",
+     "strongest_form": "Open it on any train; it knows the line, you brake and accelerate, and at each stop it shows who drove more smoothly and stopped closer to time.",
+     "argument_against": "A novelty for a small group. Without the signals and limits the contest is unfair, and a hand-held phone mixes the hand's motion with the train's (inference).",
+     "where_looked": "General web search in English, Japanese and German, which returned mostly App Store pages; GitHub search. A light search, not proof of novelty.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 2
+    }
+   ]
+  },
+  "test map-prove-2": {
+   "notes_file": "/home/user/wheee/round-two/research/test/map-prove-2.md",
+   "searches_used": 36,
+   "could_not_open": [
+    "Maply PRO's paid 'Automatic alignment tools': the button cannot be checked without buying it, and the maker's store text and privacy page do not say what it does",
+    "Microsoft Store page for 'Mapsnap GPS' (needs a script)",
+    "trailhead-maps.com (the page only forwards elsewhere)",
+    "Springer chapter 'Automated Georeferencing of Topographic Maps via OCR and In-Context Multimodal LLM Reasoning' (server error)",
+    "Google patents US9467660B1 and US11928835B2 (refused)",
+    "About half of 45 App Store searches in 13 countries (refused, too many requests)",
+    "Overpass name counts for 9 to 11 further zoos and parks (timeouts, or run stopped)",
+    "The large assistants, AllTrails, Gaia, Komoot, OruxMaps and Google Maps were not run, only their store or help pages were read"
+   ],
+   "verdicts": [
+    {
+     "idea": "Photograph the map on the sign: one picture of a map board, the phone lines it up with the real world by itself and shows your moving dot on that picture",
+     "verdict": "not found",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 3,
+     "nearest": [
+      {
+       "name": "Maply - Turn Images into Maps (iPhone)",
+       "does": "Photo of a park, zoo or campus map laid over Apple Maps with a live dot. The paid tier lists 'Automatic alignment tools' without explaining them. Its own pictures show the steps import, 'match it to the GPS map', save, with drag handles and a magic-wand button. Whether the wand works with no taps is unsettled.",
+       "use": "Ratings on 26 Dec 2026: us 0, gb 0, de 0, jp 0, it 1. First version 6 Jun 2026, last version 7 Jun 2026.",
+       "address": "https://apps.apple.com/it/app/maply-turn-images-into-maps/id6764419885"
+      },
+      {
+       "name": "Maplocate (William and Mary GeoLab)",
+       "does": "Web page: upload your own photo of a map, press Begin. It reads the place names, matches them to coordinates and lines the map up with no taps. It outputs a map file, with no moving dot and no phone app.",
+       "use": "No user count shown. Method published Nov 2021, code dated Dec 2021 to 2023, page still up in Dec 2026.",
+       "address": "https://maplocate.geolab.wm.edu/"
+      },
+      {
+       "name": "Custom Maps (Android)",
+       "does": "Same result by hand: pick two points on the picture and the same two on Google Maps, then see your dot. Names park brochures as its use.",
+       "use": "100K+ installs and 1.49K reviews on Google Play, last updated 27 Jul 2025",
+       "address": "https://play.google.com/store/apps/details?id=com.custommapsapp.android"
+      },
+      {
+       "name": "Map Over Pro (Android)",
+       "does": "Same result by hand with two points. Names zoo and amusement park maps.",
+       "use": "100K+ installs and 431 reviews on Google Play, updated 15 Jun 2025",
+       "address": "https://play.google.com/store/apps/details?id=com.coresoftwaredesign.mapover.pro"
+      },
+      {
+       "name": "youAreHere by RyanFunk021 (open web app)",
+       "does": "'Put a live GPS dot on a photo of any trail map.' Two or more taps. Only PDFs that already carry coordinates line up with no taps.",
+       "use": "0 stars, created 9 Nov 2026",
+       "address": "https://github.com/RyanFunk021/youAreHere"
+      },
+      {
+       "name": "Matchy Maps (iPhone)",
+       "does": "Photo of a paper map or a board at a park, zoo or theme park, aligned by hand to a digital map, then a live dot.",
+       "use": "Ratings on 26 Dec 2026: us 7, gb 2, de 0. $3.99. 12 Mar 2026 to 17 Jun 2026.",
+       "address": "https://apps.apple.com/app/id6759603627"
+      }
+     ],
+     "missing_part": "No checked product lines up a photographed board with no taps on a phone and then shows a moving dot on it. The parts exist separately. Reading names and lining up with no taps exists on the web and desktop (Maplocate; Map Boundary Builder; Magic Georeferencer, once you have moved to the rough area). The dot on a photo exists in at least 14 small phone or web apps, all aligned by hand where the method is described. Navigate Any Map is settled as by hand ('calibrate it using openstreetmaps.org'). On Google Play the name 'mapsnap' belongs only to an unrelated geography puzzle and a camera-stamp app.",
+     "history": "2009: PhotoMap (Germany and Lancaster) did it as a research prototype, aligned by hand, tested with 10 people. Its authors already proposed automatic alignment from the walker's own track. 2015 to 2021: Mapcha, You Are Here, Map Stretch, Map Snapper and GPS Trail Map each have 10 ratings or fewer in the us, gb and de stores. 2017: iTour (Taiwan), half automatic and run on a computer, tested with 16 people, never found as a product. 2021 to 2022: Maplocate automated the reading and matching half, and no walker's app followed. Since Nov 2025 at least nine new by-hand versions appeared: muaps, YouAreHere, Matchy Maps, Overlaid, NomadTracks, Maply, Paper Map GPS, Field Atlas and youAreHere. Most have no ratings. No source says why they stay small. Setup effort is a guess, not a finding.",
+     "claimed_change": "True in part and overstated. Apple's June 2026 session 241 says the iOS 27 on-phone model accepts pictures with text, and that an OCRTool backed by the Vision framework lets it 'extract structured text from images'. It says nothing about maps, coordinates or lining up a picture, so the app maker must still write the matching and fitting. Reading names off a map and matching them automatically already worked on the web in 2021 to 2022. What is new is that it can run on the phone without a server. In the 2021 paper, 67% of 333 clean country-level maps lined up within 5% of the map radius, and in simulation success at low accuracy fell to about 40% with only 10 names. Nobody was found to have tested phone photos of illustrated park boards.",
+     "need_evidence": "Weak. No count was found of how often a board shows what the phone's map lacks. iTour field study (2017): 11 of 16 people already switched between Google Maps and tourist maps, and they reported less mental effort with the dot on the tourist map. PhotoMap (2009): 93 public maps in 21 cities, 96% spatially correct, 62% with a 'you are here' dot, 14% gardens, parks and zoos, 16% hiking. Against the need: open map data already holds about 212 distinct names around San Diego Zoo, 539 around Berlin Zoo and 246 around Ueno Zoo, down to single animals (circles that include some things outside the gates). PistePal claims live maps for 6,000+ ski resorts.",
+     "studies": [
+      {
+       "citation": "Schoning, Cheverst, Lochtefeld, Kruger, Rohs, Taher. PhotoMap: Using Spontaneously taken Images of Public Maps for Pedestrian Navigation Tasks on Mobile Devices. MobileHCI 2009",
+       "read_in_full": false,
+       "who_and_how_many": "10 young adults walking a hospital area in Munster, plus a collection of 93 public maps from 21 cities in 8 countries",
+       "measured": "Whether a photographed board can carry a moving dot, trial time, error rate, and properties of public maps",
+       "result": "All participants finished all tasks. 96% of boards were spatially correct, 81% north-up, 62% had a 'you are here' dot. Alignment was by hand.",
+       "limits": "Tiny sample, 2009 phones, one place"
+      },
+      {
+       "citation": "Hsu et al. iTour: Making Tourist Maps GPS-Enabled. Proc. ACM IMWUT 1(4), article 139, Dec 2017",
+       "read_in_full": false,
+       "who_and_how_many": "30 people for the alignment tool, 16 newcomers for the field study",
+       "measured": "Effort to line up a tourist map; navigation with iTour against tourist map plus Google Maps",
+       "result": "Half-automatic alignment still took about 90 actions on average, against 260 by hand. In the field, iTour did at least as well as the two maps together and took less mental effort.",
+       "limits": "Students, one country, own system tested by its makers, alignment done on a computer"
+      },
+      {
+       "citation": "Bahgat and Runfola. Toponym-assisted map georeferencing. PLoS ONE 16(11): e0260039, Nov 2021",
+       "read_in_full": false,
+       "who_and_how_many": "333 real country-level maps and 6,430 simulated maps",
+       "measured": "Share of maps lined up automatically from the place names read off them",
+       "result": "67% of real maps within 5% of the map radius, about 82% within 100%. Simulated maps with only 10 names succeeded about 40% of the time at low accuracy.",
+       "limits": "Clean scans of country maps, not phone photos of park boards"
+      }
+     ],
+     "strongest_form": "Take the photo. The phone uses its position to fetch nearby names and paths, reads the board, proposes a fit and shows honestly how good it is. If too few names match, it asks for one tap on the 'you are here' mark and then improves the fit as you walk, by comparing your track with the paths in the picture. Lined-up boards are shared, so the next visitor does nothing. That is a real improvement on a small, crowded, rarely used kind of app. At best it belongs under 'tried, and hardly anyone used it', with setup effort as the supposed but unproven cause. It should not be sold as 'never done'.",
+     "argument_against": "The method works best where it is needed least. Automatic alignment needs many names in open map data, and where those names exist an ordinary map app built on the same data already shows the place with a dot. Where they are missing, which is where the photographed board matters most, there is little to match and it falls back to tapping. About seventeen years of versions needing only a couple of taps, two of them with 100K+ installs, never became a habit, so removing two taps may not be the missing piece. It is occasional use for most people. An app released in June 2026 already advertises automatic alignment, so the 'never done' claim rests on an unopened button.",
+     "where_looked": "App Store lookups in us, gb and de, with some in jp, it, kr, id and ae. App Store search in 13 country stores, about half refused. Google Play search in English, Japanese, German, French, Spanish and Korean. GitHub search. Web search in English, German, French, Japanese and Chinese. Papers from 2009 to 2026. Patents only lightly: one readable (US8478516B2, which swaps a photographed paper map for a normal digital map with your position), two refused. Store and help pages of Avenza, Gaia, AllTrails, Komoot, OruxMaps, Locus and Google Maps mention no such feature, but those apps and the large assistants were not run. Apps of single zoos, campuses and hospitals were not checked one by one. Sureness that nothing does it with no taps: about 6 of 10, mainly because Maply's paid tool could not be tested."
+    }
+   ]
+  },
+  "test page-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/page-prove.md",
+   "searches_used": 24,
+   "verdicts": [
+    {
+     "idea": "Your own page: (1) numbered one-screen pages about your own life and town, teletext style; (2) say what you want each morning and one page is built from those sites, even without feeds",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "CEETEX",
+       "does": "Form one for open feeds: dial three digits, choose your own page numbers, titles and feeds by editing pages.json, offline cache, no account. Runs in a terminal. No sites without a feed and no trimming by a language model.",
+       "use": "1 point and 0 comments at its Hacker News launch, 27 Mar 2026",
+       "address": "https://github.com/ViciousSquid/CEETEX"
+      },
+      {
+       "name": "nirutoday",
+       "does": "Teletext-look numbered sections 101 to 106: own weather, local news first, alerts, electricity price for your area, own calendar, traffic near you. Swedish Linux desktop, one scrolling page.",
+       "use": "0 stars, created 24 Nov 2026",
+       "address": "https://github.com/nirucon/nirutoday"
+      },
+      {
+       "name": "Svensk Text-Tv",
+       "does": "One teletext-style page and widget with papers you choose, weather for your town, shares, hourly power price for your area, league tables and warnings. No account. Open feeds only; the description mentions no numbered pages.",
+       "use": "0 ratings in Sweden; only version 18 Oct 2026",
+       "address": "https://apps.apple.com/se/app/id6823085978"
+      },
+      {
+       "name": "WidgetWorks",
+       "does": "Takes data from any website or data source into a home-screen widget without code. You pick the data by hand, and it makes separate widgets rather than one page.",
+       "use": "9 US ratings; Nov 2023 to Dec 2025",
+       "address": "https://apps.apple.com/app/id1644843393"
+      },
+      {
+       "name": "WidgetAI, WidgeYou, Widgen and Palm",
+       "does": "Build a live widget (Palm also a page) from a sentence. None of the store texts read claims to extract any website you name.",
+       "use": "3 ratings (US), 0 (US and UK), 0 (Germany) and 6 (US). WidgetAI first shipped 28 Jun 2026, WidgeYou 4 Dec 2026, Widgen 17 Jun 2026, Palm Sep 2023",
+       "address": "https://apps.apple.com/gb/app/id6835236096"
+      },
+      {
+       "name": "Google Create My Widget",
+       "does": "Home-screen widget from an open prompt, for example 'Show me the next soccer game'. The help page does not state sources, named websites or refresh rate.",
+       "use": "Number of users not found. Only select phones, English, adults, in Australia, Canada, India, US and UK (help page read 26 Dec 2026)",
+       "address": "https://support.google.com/android/answer/18956860"
+      }
+     ],
+     "missing_part": "Nothing I could open combines all of this: a request in plain words, small local sites with no feed (school menu, pool hours, one club), a few checked lines with source and time, and one fixed page. Large assistants may do this when asked, but I could not open their help pages, so this is not settled.",
+     "claimed_change": "Partly true. A phone app already offers three-line summaries on the device (YomiAI's store text: iPhone 15 Pro or later, system 26 or later; a maker's claim I did not test). Google's help page confirms widgets from a sentence, but says nothing about reading a named site or how often it refreshes, and it tells users to check that responses are correct. On-device trimming does not remove the need to fetch each site. Sites that block automatic readers, change layout or need a login stay unsolved (inference).",
+     "history": "The claimed history (Ceefax, Teletext Ltd, Netvibes, iGoogle, My Yahoo) was not checked against a source. Verified instead: broadcaster teletext is alive where the broadcaster kept it. TextTV.nu has 12,399 ratings in Sweden, Teksti-TV mobile 4,051 in Finland, NOS Teletekst 1,031 in the Netherlands, Admeira TELETEXT 410 in Switzerland. Since 2023 small makers have shipped each half of the idea and almost nobody uses them. About ten 'teletext resurrected' projects were entered in one contest in Oct to Dec 2026, with 0 to 1 stars each.",
+     "need_evidence": "The numbered-page habit is real in Sweden and Finland, but for staff-edited pages people already knew. Teletext apps had 0 to 6 ratings each in the US, Japan, Korea and Brazil. Glance, a self-hosted page of your own feeds, has 38,812 GitHub stars, which shows demand among people who run servers, not the general public (inference). SchoolCafe has 113,324 US ratings, so some of the single items already have their own well-used apps.",
+     "studies": [],
+     "strongest_form": "Not 'nobody has made numbered pages' and not 'nobody builds widgets from a sentence'. The strongest honest form is one fixed page of about eight lines, asked for in plain words. It includes the small local sources with no feed, shows where and when each line was read, and says plainly 'not found today' when it fails. The unproven part is staying correct for months on such sites. It belongs at best under 'tried, almost nobody uses it', and the 'what is different' claim needs a test: about twenty real households' lists over thirty mornings, counting wrong or missing lines.",
+     "argument_against": "The new ability has already been used by several small apps in 2026, and none has more than a handful of ratings in the stores checked, so cheap summarising does not look like the missing ingredient. Most are only weeks or months old, so this is weak evidence rather than proof. Google already ships the sentence half on selected phones. Search result titles, which I could not open, suggest one large assistant now makes home-screen widgets and self-refreshing pages, that Google's daily brief is free in the US, and that Samsung has custom brief cards. If any of these reads a named site, the verdict moves towards 'many users'.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "where_looked": "24 web searches in English, German, Japanese, Korean, Chinese and Spanish; the non-English results were poor, so finding nothing there is weak evidence. Apple store searches in 14 countries: US, UK, Germany, Japan, Korea, Brazil, Netherlands, Sweden, Norway, Finland, Austria, Switzerland, Italy, Spain; the store refused a number of queries. About 23 GitHub repository searches and 8 Hacker News launch searches since January 2025. Not checked: Google Play installs, browser add-on stores, patents, research prototypes, bedside, television and smart-display screens."
+    }
+   ],
+   "could_not_open": [
+    "The shared page-reading allowance ran out early and answered only a few requests. The pages below were attempted and refused, or seen only as search result titles.",
+    "https://www.neoteo.com/en/claude-widgets-for-iphone-and-android-plans-setup-and-limits (a large assistant's home-screen widgets)",
+    "https://munderdiffl.in/blog/claude-widgets/",
+    "https://support.claude.com/en/articles/14729249-use-live-artifacts-in-claude-cowork (self-refreshing pages)",
+    "https://help.openai.com/en/articles/12293630-chatgpt-pulse",
+    "https://support.google.com/gemini/answer/17077455 (Google's Daily Brief)",
+    "https://9to5google.com/2026/09/08/gemini-daily-brief-free/",
+    "https://androidauthority.com/google-create-my-widget-features-restrictions-3733943",
+    "https://nothing.community/d/63586-essential-apps-update-october-2026",
+    "https://www.samsung.com/in/support/mobile-devices/how-to-create-now-brief-custom-cards-on-galaxy-devices/",
+    "https://support.apple.com/en-us/149045 (new in system 27)",
+    "Webstract, App Store id 6752309334: appears in search results, but the store returned no record for the US, UK or Germany",
+    "GitHub's repository details interface began refusing requests partway through, so the star counts for CEETEX and glanceboard were not obtained"
+   ]
+  },
+  "test rescue-prove-small": {
+   "notes_file": "/home/user/wheee/round-two/research/test/rescue-prove-small.md",
+   "searches_used": 27,
+   "could_not_open": [
+    "Paperweight's own page and readme (GitHub access limited to this session's repository; page budget exhausted)",
+    "Yorba's own feature pages",
+    "Find My Accounts, Chrome Web Store page",
+    "flaviocopes.com/shutdowns",
+    "sunsetproof.com/pro (its robots file did not answer)",
+    "github.com/danielrosehill/SaaS-Data-Export-Plugin (rate limited; only its description, dates and stars were read through the search interface)",
+    "vana.org page on DataConnect (only the repository description, dates and stars were read)"
+   ],
+   "verdicts": [
+    {
+     "idea": "Closing-day rescue",
+     "verdict": "not found",
+     "claimed_change": "Google's assistant app, help page on schedules (opened, stored copy of 2026-12-26). A 'Gmail monitor' runs a task 'when you receive an email that satisfies a Gmail filter'. Mail monitors are listed under the paid plans, with up to 50 active schedules (10 otherwise). It is not offered in the EEA, UK, Switzerland or Nigeria. So the noticing half can already be had by asking once. The page does not say whether a mail-triggered task may sign in to a third service and download files. It only links to separate articles on browser permissions and a remote computer. The rescue half is therefore not established either way, and nobody tested it here.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 4,
+     "history": "No earlier product that did the joined job was found, so there is no death to report. The parts recur. One-off rescue tools appear for each big closing: three for Microsoft To Do in Nov-Dec 2026, and several for Pocket in 2025. Inbox account finders keep being built for deleting accounts. Reminder-only efforts exist: Is it Takeout Tuesday (2024, 6 stars) and Digital Takeout Day (May 8 and November 8).",
+     "missing_part": "Not a 'part only' verdict, but for the judge: a large assistant can watch the mailbox if asked. Not seen anywhere: knowing beforehand what you hold in each service, starting the export unasked, waiting for the emailed link, and checking that the file is complete and readable.",
+     "nearest": [
+      {
+       "name": "Google's assistant app, Gmail monitors",
+       "does": "Runs a task when a mail matching a filter arrives. Covers noticing a closing or idle-deletion letter if the person sets it up. Rescue not documented on the page read.",
+       "use": "A large product; users not counted here. Not available in the EEA, UK, Switzerland or Nigeria (help page, Dec 2026)",
+       "address": "https://support.google.com/gemini/answer/17094710?hl=en"
+      },
+      {
+       "name": "SaaS-Data-Export-Plugin (danielrosehill)",
+       "does": "Assistant plug-in that requests your personal data exports from online services by driving the browser, or by guided manual steps. Its description mentions no closing or idle detection.",
+       "use": "0 stars; created 2026-11-22, last push 2026-12-06 (GitHub)",
+       "address": "https://github.com/danielrosehill/SaaS-Data-Export-Plugin"
+      },
+      {
+       "name": "Vana data-connect",
+       "does": "Open-source desktop app that exports your personal data from several platforms to local storage. No closure watching in its description.",
+       "use": "26 stars; created 2026-01-20, last push 2026-07-18 (GitHub)",
+       "address": "https://github.com/vana-com/data-connect"
+      },
+      {
+       "name": "Paperweight",
+       "does": "Local inbox scanner that lists your accounts and digital footprint for clean-up. Its own page was not opened, so a closing alert cannot be ruled out.",
+       "use": "Show HN 2026-03-11, 2 points; installs not counted",
+       "address": "https://github.com/wslyvh/paperweight"
+      },
+      {
+       "name": "GhostSweep",
+       "does": "Scans Gmail or Outlook for accounts, breaches and subscriptions and gives deletion links. The listing does not mention closures, idle deadlines or export.",
+       "use": "0 likes on AlternativeTo, listed Dec 2025; users not stated",
+       "address": "https://alternativeto.net/software/ghostsweep/about"
+      },
+      {
+       "name": "Digital Takeout Day",
+       "does": "Twice-yearly reminder to download your data everywhere, with manual guides. No matching to your accounts, no exporting.",
+       "use": "Not stated",
+       "address": "https://takeoutday.org/articles/service-shutdown"
+      }
+     ],
+     "need_evidence": "Moderate, not strong. In a 2022 questionnaire (55 complete answers) 25 people had a service close while using it. Being able to download their content ranked first of seven factors, and some said they may have missed closing notices. In a 2026 sample of 30 closings, 24 published export instructions and median notice was 90.5 days, so most people had time and a button. The shortest notices were consumer products: Humane Ai Pin 10 days, Cohost 22, Sora 33, Revue 35. No figure was found for how many people actually lose things.",
+     "studies": [
+      {
+       "citation": "Gould SJJ, Wiseman S. Dealing with Digital Service Closure. PACMHCI 6(CSCW2), 2022",
+       "read_in_full": false,
+       "who_and_how_many": "390 submissions, 55 complete and usable; recruited from Reddit and Twitter; 25 had a service close while using it",
+       "measured": "Experiences of and attitudes to closing services; ranking of seven factors",
+       "result": "Download of one's own content ranked most important (mean rank 2.818), then a year's notice (3.582). Some may have missed notices; some found moving too much effort and would start over. No tool was built or tested.",
+       "limits": "Small, self-chosen, mostly aged 25-44. First 100,000 of 106,510 characters read, through a reader that summarises. No export rate reported."
+      },
+      {
+       "citation": "5W Public Relations, Software Shutdown Notice Study, evidence observed 2026-11-21",
+       "read_in_full": false,
+       "who_and_how_many": "30 software and cloud closings, 2023 to Oct 2026",
+       "measured": "Days of notice, export instructions, refunds, migration help",
+       "result": "Median notice 90.5 days; 2 gave under 30 days; 24 of 30 published export instructions; 15 gave a dated export cutoff, none before the end of service",
+       "limits": "Chosen by search, not a fair sample; one coder; a PR agency with a commercial interest; prepared with a chat assistant; read through a summarising reader"
+      }
+     ],
+     "strongest_form": "A rescue that begins with the letter, not a scanner or a public list. When a closing or idle-deletion letter lands or is forwarded, it says in one line what you have there and the last day. It then starts the service's own export, waits for the download link that comes by mail, checks that the file opens and holds what it should, and leaves it in a form a person can look at. The checking and the readable result are what nobody was seen to do. It fires rarely for one person (my estimate: about once a year or less), so it fits better as one duty of a larger helper than as a product alone.",
+     "argument_against": "The closing service already writes to you, usually months ahead, and usually with an export button. People who ignore the letter may not care, and some prefer to start again. For each big closing a free single-service tool appears quickly. The whole job is one sentence to an assistant that reads mail and drives a browser, and the noticing half is already documented there. It also needs full mail access and signed-in sessions, a heavy thing to ask for a rare event. The export half by assistant plug-in appeared five weeks ago, so the joined version could appear at any time.",
+     "where_looked": "27 web searches in English, Japanese, Korean, Chinese, German and Spanish; GitHub repository search (names, descriptions, some readmes, including Japanese, Korean and Chinese terms); Hacker News stories; Product Hunt and browser add-ons only through web search; one patent search and one research-prototype search. Not done: no ratings or installs were counted in three countries' stores; no app store, add-on store, patent database, Gitee, Naver or Baidu was searched directly. A shared page-fetch budget refused most fetches, so the own pages of Paperweight, Yorba, Find My Accounts, SunsetProof and flaviocopes.com/shutdowns were not read. Any of these could hold a missed closing alert. Confidence that nothing small does the joined job: about 6 in 10."
+    }
+   ]
+  },
+  "test rescue-prove-assistants": {
+   "notes_file": "/home/user/wheee/round-two/research/test/rescue-prove-assistants.md",
+   "searches_used": 31,
+   "could_not_open": [
+    "Most failures: the shared page-fetch budget was spent. I did not fetch those pages another way. A second reader should open them before any 'nobody does this' claim is used.",
+    "https://shutdownwatch.com/ (does it offer a watchlist or mail matching?)",
+    "https://pixlrun.com/is-my-app-dying/",
+    "https://github.com/danielrosehill/SaaS-Data-Export-Plugin (description only: requests your data exports from SaaS providers by browser automation or guided steps)",
+    "https://news.ycombinator.com/item?id=47159090 (My-data.download)",
+    "https://unifybrowse.com/blog/apps-shutting-down-december-2026-january-2027-export-deadlines",
+    "https://johndamask.substack.com/p/use-claude-to-export-your-data-from",
+    "https://www.mcafee.com/learn/online-account-cleanup/",
+    "https://www.neowin.net/news/chatgpt-work-can-now-log-in-to-websites-and-complete-tasks-for-you/",
+    "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (the site refused the fetch tool)",
+    "Apple's App Store search service refused about half of the queries, so most products lack three countries of ratings",
+    "Not checked individually: Avast, Apple, Samsung, Outlook, Proton Mail, Fastmail. Google Play install counts were not collected."
+   ],
+   "verdicts": [
+    {
+     "idea": "Closing-day rescue",
+     "verdict": "part only",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 4,
+     "claimed_change": "Google (verified, blog.google, 14 Dec 2026): the new Gemini agent is free, first in the US, Canada, Australia and South Korea. It gives a morning rundown from inbox and calendar and nudges unasked, for example about an unpaid invoice before a late fee. It does not mention closures, idle accounts or downloads. Google's task help page (verified, copy of 30 Nov 2026): tasks run on schedules or events, use the person's signed-in desktop Chrome, ask for confirmation for each browsing task, and hand sign-in back if Google sign-in or Password Manager fails. They are not offered in the EEA, UK, Switzerland or Nigeria. A secondary source says Gmail monitors need AI Pro and that Google calls monitors unsuited to time-critical tasks (reported). ChatGPT: paid plans can fire a task on each new Gmail message, filtered by sender or subject; free accounts get timed tasks at most once a day (reported; the source does not say these tasks can browse or sign in). ChatGPT Work can sign in to websites (reported, headlines only). Claude in Chrome (verified, help page): downloads files from websites; scheduled browser work needs the computer awake; paid plans only. None of the pages I opened gives a closing-service or account-export example. I did not test any assistant live.",
+     "missing_part": "No assistant page I opened promises to notice a closure or idle-account warning, though Google's new agent probably flags some that arrive by mail (inference). Also missing: an inventory of which accounts hold which things; matching a person's accounts to public closing lists, so a closure that was never mailed is still caught; a tested export recipe for each service; and a check that everything was saved. Free ChatGPT users lack the mail trigger, and people in the EEA and UK lack Google's version.",
+     "nearest": [
+      {
+       "name": "Gemini agent and tasks (Google)",
+       "does": "Reads inbox and calendar, nudges unasked, runs scheduled or event tasks in signed-in Chrome. No closure or export example.",
+       "use": "App Store ratings, 26 Dec 2026: UK 273,535; Germany 318,061; Japan 1,055,876. First release 13 Nov 2024, latest 22 Dec 2026",
+       "address": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+      },
+      {
+       "name": "ChatGPT tasks with Gmail trigger, plus ChatGPT Work",
+       "does": "A task fires on new mail; Work can sign in to websites (reported). The person must think to set it up.",
+       "use": "App Store ratings, 26 Dec 2026: UK 1,665,353; Germany 2,054,110; Japan 3,022,095. First release May 2023, latest 17 Dec 2026",
+       "address": "https://claypier.com/en/chatgpt-scheduled-tasks-free-tier/"
+      },
+      {
+       "name": "Claude with Chrome extension and scheduled tasks",
+       "does": "Works in the person's browser and downloads files. A user post titled 'Use Claude to export your data from any website' suggests the retrieval half is done by asking (title only).",
+       "use": "App Store ratings, 26 Dec 2026: US 392,672; India 44,750. First release 1 May 2024, latest 24 Dec 2026",
+       "address": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome"
+      },
+      {
+       "name": "SaaS-Data-Export-Plugin (GitHub)",
+       "does": "Requests your personal data exports from online services, ChatGPT first, by browser automation or guided steps. No closure detection in its description.",
+       "use": "Not obtained; page could not be opened",
+       "address": "https://github.com/danielrosehill/SaaS-Data-Export-Plugin"
+      },
+      {
+       "name": "Shutdown Watch, pixlrun, bikoosh and UnifyBrowse lists",
+       "does": "Public lists of closing services; Shutdown Watch titles show dates, export steps and alternatives. No sign in titles of a link to a person's mail.",
+       "use": "Not obtained; pages could not be opened",
+       "address": "https://shutdownwatch.com/"
+      },
+      {
+       "name": "ByeData",
+       "does": "Scans Gmail or Outlook headers on the device, lists services that hold your address, gives deletion links. No closing notices, no export.",
+       "use": "No user count given; web only; Gmail and Outlook",
+       "address": "https://byedata.app/"
+      }
+     ],
+     "history": "I found no dead product that joined the parts. Close cases: Data Rescue Squad, launched 2026, rescues business records from dying software for 9,500 to 12,500 dollars and says it has no testimonials yet (verified). HasiniBalabommu/Digital-sunset, created 13 Sep 2026, tracks forgotten subscriptions and accounts with escalating reminders and has 0 stars (verified from the GitHub search record). Patents exist on finding services from mail (US12137117B2) and on automated unsubscribe and delete (US11848902), known here by title only.",
+     "studies": [],
+     "need_evidence": "Closures are frequent and still happening. Search results show Notion Mail (Sept 2026), OpenAI Agent Builder (30 Nov 2026), Tencent QClaw (24 Dec 2026, backup until 24 Mar 2027) and Weebly in 67 countries (download by 11 Jan 2027). At least four sites keep closing lists, and guides on what to do exist in English, Japanese and Korean (reported, mostly from titles). I found no measurement of how many people lose things this way, and no user report of an assistant rescuing an account.",
+     "strongest_form": "It should not be presented as 'never done'. The honest form is a rescue kit for a closing notice: a free local tool that reads only message headers, matches your senders to public closing lists and to idle-account warnings, and says what is at stake and by when. It then runs a tested recipe for that service, with an assistant as its hands if the person has one, and shows that the number of items saved equals the number online. The value is in the list, the recipes and the check of completeness. The watching itself is becoming a free default in the large assistants.",
+     "argument_against": "For any one person, a closure that hurts is rare. The notice usually arrives by mail already, often with an export link. Google's free agent now nudges people about mail with consequences, and a paid assistant can be told once to watch for closures and fetch the files. A tool that reads mail and also signs in to accounts asks for a great deal of trust for a rare event, and page-by-page recipes break often. (inference)",
+     "where_looked": "31 web searches in English, Japanese, Korean, German, Spanish and Chinese; assistant help pages and announcements; seven phrasings of the idea in GitHub repository search; App Store records for the US, UK, Germany, India and Japan, about half refused; patents by title; one search each for security and data-removal suites and for password managers. About 6 in 10 sure that no joined product exists, because about ten candidate pages could not be opened."
+    }
+   ]
+  }
+ }
+}
