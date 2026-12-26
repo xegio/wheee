@@ -1,0 +1,959 @@
+{
+ "run": "wf_fef19aaf-fee",
+ "script": "round-two/workflows/invent.js",
+ "saved_at_utc": "2026-12-26 13:13",
+ "state": "complete",
+ "results": {
+  "invent joy-looks-beauty": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-looks-beauty.md",
+   "searches_used": 25,
+   "ideas_written_down": 20,
+   "seed_findings": "In a sampling study read through PubMed (https://doi.org/10.1038/s41598-024-60091-w), people reported an aesthetic experience in the past hour 35% of the time, about four a day. Nature was named in 22% of cases, people in 20%, and pictures or visual art in only 2%, so an idle screen that hangs one more picture serves the smallest part. People buy and build light itself: lamps that imitate a low sun, prisms, home-made alignments with the sun, and a yearly public draw to stand in Newgrange at the solstice (mostly read as search titles only). Dozens of sun apps sell usefulness for plants or house-hunting and are unused; none seen sells the occasion. Face time-lapses made from an existing photo library are common, but nothing was found that does the same for places. The wardrobe and mirror half of the seed stayed thin because the page reader refused most tries, so it should not be treated as covered.",
+   "ideas": [
+    {
+     "name": "The same view",
+     "group": "never done",
+     "device": "television left idle, also lock screen and computer",
+     "what_it_is": "It goes through the photographs you already have and finds the views you took again and again without a plan: the kitchen window, the tree, the bay, your own front door. It lines them up exactly and lets the years and seasons run through one still frame on the television or lock screen.",
+     "ordinary_day": "You let it read your library once, and that evening the idle television shows your street through twelve winters. You would come across it through a friend's ten-second clip of their own garden. You would look again because it shows another of your places each day, because it adds pairs of pictures years apart that look alike, and because new photos join by themselves.",
+     "wanting": "The same thing for faces is already made and used: FaceFilm has 7,981 US ratings, and at least four recent open-source tools build a growing-up film from an existing library (the largest has 26 stars). Six new apps since 2025 help people re-shoot old views by hand, all with 0 to 6 ratings, which suggests makers feel the wish but re-shooting is too much work. Nature is the thing people most often find beautiful in daily life (22% of reported moments). There is no direct evidence of people asking for this.",
+     "exists_or_tried": "Not found as a whole, in web searches in English and Japanese, Apple's store data and GitHub. Nearest is Rephotograph (November 2026, 3 US ratings): it makes you go back and shoot again, lines up those returns, and accepts then-and-now pairs you bring yourself. Nitamono (Japan, 2020, 0 US ratings) finds lookalikes of one photo you name. A 2015 university project appears to have done this for landmarks from strangers' public photos (title only). Google Play and the browser add-on stores were not searched directly.",
+     "why_now_or_why_never": "A missing idea more than a missing tool: makers thought of faces, or of taking new pictures. It could work now because a phone or computer can compare a whole library privately, match a view across seasons, and correct for a different lens or angle, and because many people hold ten to fifteen years of photos in one place.",
+     "argument_against": "Many libraries may hold no view with ten usable pictures, and nobody has tested it on a real one. It may be one wonderful evening and then nothing. A large photo service already shows memories to a very large public and could add this in a season.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/app/id6822970775",
+      "https://apps.apple.com/us/app/nitamono/id1524403298",
+      "https://grail.cs.washington.edu/projects/timelapse/TimelapseMiningSIGGRAPH15.pdf",
+      "https://github.com/chr1shaefn3r/grow-up",
+      "https://doi.org/10.1038/s41598-024-60091-w"
+     ]
+    },
+    {
+     "name": "The sun's appointment",
+     "group": "never done",
+     "device": "phone, once, and then your own room",
+     "what_it_is": "You photograph a patch of sun on your wall once, and the phone works out exactly how your window faces. Then you name a day and a thing, and it tells you where to stick a paper star on the glass so that its shadow touches your parents' photograph at two o'clock on their wedding day.",
+     "ordinary_day": "On the first sunny day you set one up in ten minutes, and it can tell you what the sun will touch this week. After that the room does the work, and the phone speaks only on the morning when the shadow is due. You would come across it through a picture of somebody's star touching a photograph, and return to add another person or date.",
+     "wanting": "People enter a state-run draw each year to stand where the winter sun enters Newgrange, and crowds gather for sunsets down city streets. People do it by hand: a seven-step Instructables guide lines a thing up with the sun for one precise moment, and there are pages on a Stonehenge at home. Sunset lamps, prisms and suncatchers sell well. Most of this was read as search titles; no number of draw entries was opened.",
+     "exists_or_tried": "The occasion was not found, in searches in English, German and Japanese plus Apple's store data. The calculation exists and is unused: SunnyWindow (Spain, 2025, no rating shown) shows how far sun reaches into a room, Solis (May 2026, 1 US rating) moves it over a floor plan, and Sungrade (June 2026, 0) grades windows for plants. A project of 23 December 2026 lists sunset alignments for 37,224 British streets, so the street version is taken.",
+     "why_now_or_why_never": "Sun software was made for photographers, buyers of houses and plant owners, so nobody treated the sun in a room as something to give a meaning to. A phone's compass is also too rough. One photograph of a real sun patch at a known time avoids the compass. My own calculation for latitude 50 and a wall 3 metres back gives a shift of 2.5 cm a day in mid-February and 4.3 cm at the equinox, enough to see.",
+     "argument_against": "Clouds can spoil the one day that matters, and many homes have no useful window. Around the solstices the shadow hardly moves for a week or two, so a birthday in June or December is met only roughly, and every path comes twice a year. It is one lovely act followed by long silence, and dozens of unused sun apps suggest people love light but not sun software.",
+     "score_new": 7,
+     "score_use": 3,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/dk/app/sunnywindow/id6742850281",
+      "https://apps.apple.com/us/app/id6761963393",
+      "https://www.instructables.com/Sun-Position-for-a-Precise-Moment",
+      "https://heritageireland.ie/learn/newgrange-winter-solstice",
+      "https://github.com/Tristan-Hotham/street-henge",
+      "https://www.birdsoutsidemywindow.org/2009/03/20/stonehenge-at-home/"
+     ]
+    },
+    {
+     "name": "What colour was the door?",
+     "group": "never done",
+     "device": "earphones",
+     "what_it_is": "With eyes shut you hear forty seconds of a scene, and then a voice asks about things it never told you: what colour was the door, which hand was she using, was there a dog. You find that you know the answers, and at the end it paints your version from your answers alone.",
+     "ordinary_day": "You play one round of three minutes on the bus, in bed or in a queue, with nothing to look at. You would come across it because somebody asks you the ball-on-a-table question, which already travels from person to person. You would open it again for the next scene, and to see your own pictures collect into a small gallery of a place only you have seen.",
+     "wanting": "The one-question version (imagine a ball on a table, then: what colour was it?) is passed around and argued over in long threads; no count was found. Readers regularly complain that a film does not look the way they pictured it. Both were read as search titles.",
+     "exists_or_tried": "Not found in web searches in English and Japanese, Apple's store data (with one weak German query) or GitHub. Nearest is Visualization Training (July 2026, 0 US ratings): it speaks prompts and asks you to rate how vivid they were, but never asks what you saw and shows no picture on purpose. The other imagery apps are guides for people without inner pictures (0 and 1 ratings), and BrainHQ's exercise of a similar name appears to be another kind.",
+     "why_now_or_why_never": "Every picture tool shows people the machine's image; nobody turned it round to draw out the person's own. It could work now because speech is understood without touching the screen, questions can follow your answers, and a picture can be made from them in seconds.",
+     "argument_against": "A general voice assistant would play it if asked in the right words; the only protection is that nobody knows to ask, and how well the scenes are written. It may be a party trick after five rounds. The painting could spoil the picture in your head, and people who see no inner pictures get nothing.",
+     "score_new": 6,
+     "score_use": 4,
+     "score_build": 9,
+     "glasses_only": false,
+     "sources": [
+      "https://aphantasia.com/article/ball-on-the-table",
+      "https://itunes.apple.com/lookup?id=6788350226&country=us",
+      "https://YOURTANGO.COM/self/aphantasia-test-mental-images-blind-minds-eye",
+      "https://aphantasia.com/article/not-how-i-pictured-it"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The room nobody photographed",
+     "why": "You describe grandmother's kitchen and correct it until you can walk in; Synthetic Memories, a World Labs showcase and MIT's Re-Live surround it (titles only), and it is used once or twice in a life."
+    },
+    {
+     "name": "The wall removed",
+     "why": "The idle television shows what is outside behind the wall; other researchers here already hold two close forms."
+    },
+    {
+     "name": "Your street's own sunset day",
+     "why": "Published on 23 December 2026 for 37,224 streets in 377 British towns."
+    },
+    {
+     "name": "The people in the picture",
+     "why": "A painted household on the idle television that lives by your clock; Little Computer People, Little TRMNL People, My Little Life and Living Worlds already cover it (titles only)."
+    },
+    {
+     "name": "Rhymes",
+     "why": "Two of your own photos years apart that look alike; a passing smile alone, so folded into The same view."
+    },
+    {
+     "name": "The edition of your own mind",
+     "why": "A book illustrated only with what you pictured; the questions would interrupt the reading, so folded into the listening game."
+    },
+    {
+     "name": "Same things, better",
+     "why": "Rearranges the objects on your own shelf with nothing to buy; an assistant with pictures should do it from one photo (inference)."
+    },
+    {
+     "name": "Leaf light",
+     "why": "The television throws sun through leaves on the wall; free videos do it, and another researcher here dropped it too."
+    },
+    {
+     "name": "One painting, a month",
+     "why": "The lock screen crosses a single painting a little each day; pretty, but copied in a weekend. Not searched."
+    },
+    {
+     "name": "The late mirror",
+     "why": "A mirror four seconds behind, to see your own back; an app that shows your back had 0 ratings, by earlier notes."
+    }
+   ],
+   "could_not_open": [
+    "Iris Plaza survey on rearranging rooms (page budget used up)",
+    "Psychology Today, 93-country survey on time spent on beauty (page budget used up)",
+    "arXiv 2604.06773, a paper that turned up in the childhood-home searches (page budget used up)",
+    "aphantasia.com, ball on a table (page budget used up)",
+    "trmnl.com, Little TRMNL People (page budget used up)",
+    "Instructables guide: only the opening was served",
+    "Apple's store search failed for several phrases; Google Play and the browser add-on stores were not searched directly"
+   ]
+  },
+  "invent joy-music": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-music.md",
+   "searches_used": 25,
+   "ideas_written_down": 18,
+   "seed_findings": "In a four-day diary study (39 younger and 39 older adults, verified through PubMed, https://doi.org/10.1111/bjop.12639), music brought back about 8 and 6 personal memories per person, against about 5 for food. Over 90% of the music memories came unasked, mostly during work, chores and travel, when nobody has a chat window open. People seem to hold their voices back because others can hear them, not because they stopped wanting to sing: Japan sells mute microphones for flats, the car is reported as the place adults still sing, and China's WeSing has 6.4 million App Store ratings (the rating count is verified, the rest comes from search-result titles only). Recordings of a place turned into endless sound already exist several times over and are unused. Serious limit: the shared page reader refused every one of my requests and the web search returned titles only, so apart from the diary study, App Store entries and GitHub search entries the evidence is thin, and every 'never done' below is weaker than usual.",
+   "ideas": [
+    {
+     "name": "Murmur",
+     "group": "never done",
+     "device": "earphones with a phone, at night or in a flat",
+     "what_it_is": "You sing a song you love as softly as a murmur, and in your earphones you hear yourself singing it at full voice with the band. It swells when you push and holds the note when you hold it, and nobody in the next room hears a thing.",
+     "wanting": "In Japan people buy cup-shaped microphones that swallow the voice so they can sing at home (UTAET and copies; one page compares 15; reported, titles only, no sales figure found). Karaoke for one is common enough in Japan to have its own market reports (reported). Singers ask forums how to sing loud in an apartment, and Koreans complain online about neighbours who sing (reported). WeSing has 6,447,172 ratings in China, and voice-copy singing apps there have 16,169, 5,553 and 1,587 (verified, 26 Dec 2026).",
+     "ordinary_day": "The children are asleep; you put in your earphones, pick one song and murmur it while folding washing or lying in bed, and hear yourself sing it out loud. You would meet it as a short video of someone barely moving their lips beside what they hear. You would open it again because there is another song you love and another evening when you cannot sing aloud.",
+     "exists_or_tried": "Searched the web in English, Chinese, Japanese and Korean, Apple's stores in the US, China and Japan (about half the store searches failed), and GitHub. No product found that does it in the moment. Nearest: TeraStudio 'Karaoke in your own voice: hear the song before you sing it' (makes a guide recording; title only), Whispp (whisper to speech, not singing), real-time singing-voice conversion as a 2023 plug-in paper and as free code. OPEN DOOR: a Chinese brand called Qingchang, 'light singing' (ai-qingchang.com), has product, news and seller pages that I could not open. It may be exactly this and must be read before anyone says 'never done'.",
+     "why_now_or_why_never": "Inference: karaoke makers sell display to others, so they make recordings. Voice engineers chase live conversion and are stopped by the delay in wireless earphones. The way round is that the song is known beforehand: your own voice singing it is prepared from a short sample, and the murmur only steers when, how loud and how long. Good copies of one's own singing voice from a short sample are only a few years old.",
+     "argument_against": "Half the joy of singing is in the chest, and a murmur does not give it; you may feel that a machine sings while you mime. Your own murmur reaches you through your bones and may not match the voice in your ears. Songs need licences. Voice-copy apps suggest the first evening is a laugh and the tenth may never come. Singing in the car is free.",
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://www.ai-qingchang.com/prod.html",
+      "https://terastudio.co/blog/karaoke-in-your-own-voice/",
+      "https://mono.matomer.com/post/3946",
+      "https://github.com/Plachtaa/seed-vc",
+      "https://gearspace.com/threads/singing-loud-in-an-apartment.117570/",
+      "https://apps.apple.com/cn/app/id910513149"
+     ]
+    },
+    {
+     "name": "The last chord as you pull up",
+     "group": "never done",
+     "device": "car, or earphones on the walk home",
+     "what_it_is": "Your music ends exactly when you arrive: the last song rings out as you turn into your street. It follows the trip as it changes and chooses the closing song in the last few minutes, the way radio presenters time a record to end on the hour.",
+     "wanting": "Arriving just as a great song ends is number 910 on the blog '1000 Awesome Things' (2008), drivers ask each other whether they sit in the parked car to let the song finish, and 'driveway moment' is a known phrase for it (reported, titles only). So people already do it by hand, by waiting in the car. No survey figure was found.",
+     "ordinary_day": "You drive or walk home with your own music on, and the last chorus lands as you reach the door. You would meet it as a friend's passenger or in a ten-second video. It comes back unasked, because the trip home is made again tomorrow.",
+     "exists_or_tried": "English and German web searches, GitHub and patent titles; the App Store search failed on this question. At least six hobby programs make a playlist as long as a trip (Tripify, PlayTrip, trip-tunes, RoadMixify, TravelTunes, spotify-playlist), with 0 or 1 star each (verified); none is described as following the road. Patent applications 'Adjusting content playback to correlate with travel time' (US 2014/0281976) and 'Trip playlist management' (US 2014/0298169) are unread and may hold this very idea. Halfbakery has 'Driving time auto playlist'. The nearest living product by title is Ri Maps, 'every trip, counted in songs', unread.",
+     "why_now_or_why_never": "Inference: the map knows the arrival time and the player knows the songs, and they belong to different firms or departments. It also looks too small to be a product. An assistant can make a 25-minute playlist but does not follow the traffic.",
+     "argument_against": "It is one lovely second a day: a feature and not an app, which Spotify, Apple or a car maker could add quickly. Looking for a parking space spoils it, and after a week you may stop noticing. Fixed-length trip playlists have had no users for years. An outside app must play the music itself, which not every music service allows. No driver should ever drive to meet the song.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://1000awesomethings.com/2008/10/24/91-when-you-arrive-at-your-destination-just-as-a-great-song-ends-on-the-radio/",
+      "https://patents.justia.com/patent/20140281976",
+      "https://patents.google.com/patent/US20140298169",
+      "https://rimaps.app/",
+      "https://www.halfbakery.com/idea/Driving_20time_20auto_20playlist",
+      "https://www.tahoeyukonforum.com/threads/do-you-ever-sit-in-your-vehicle-to-let-the-song-finish.146609/"
+     ]
+    },
+    {
+     "name": "The cover is your life",
+     "group": "never done",
+     "device": "television, or a phone on its stand; a parked car's screen",
+     "what_it_is": "When a song plays, the screen shows your own photographs from the weeks you first or most played it, in place of the record's cover. Put on a song from 2017 and there is that kitchen, that haircut, that friend.",
+     "wanting": "In a diary study music called up personal memories about one and a half to two times a day, more than food did, over 90% of them unasked (verified, https://doi.org/10.1111/bjop.12639, found through PubMed). People already hold both halves by accident: dated photographs and dated plays. Looking back sells: Timehop has 188,714 US ratings (verified).",
+     "ordinary_day": "You cook or have dinner with your music on, and the television shows where you were when each song was yours. You would meet it at a friend's flat or as a clip. You would open it again because every song brings other pictures and you were going to play music anyway.",
+     "exists_or_tried": "Searched the web in English and Japanese, Apple's US and Japanese stores (several searches failed), and GitHub. Nearest: memory_machine, 'Aligning Spotify listening history with old photos' (GitHub, November 2025, 0 stars, verified). Apple Photos puts songs under its memory films (reported); whether it favours songs you played at that time I could not confirm, and it goes from photo to song. Mumark (15 US ratings) and NMNL (Japan, 0) are music diaries kept by hand (verified).",
+     "why_now_or_why_never": "Inference: one company holds the plays and another holds the pictures. Apple holds both but has gone only from picture to song. Long, exactly dated listening histories covering ten years or more are recent.",
+     "argument_against": "An exact play history has to be requested from the music service and can take days, so the first day may be thin; the phone alone gives mainly the date a song was added. Songs loved for years point to no particular weeks. Many photographs are receipts or an old love. While driving it would be a danger. Apple could do it in one update, and the hobby copy has no users.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://doi.org/10.1111/bjop.12639",
+      "https://github.com/Emerson-L/memory_machine",
+      "https://appleinsider.com/articles/21/06/07/memories-features-in-photos-app-gets-apple-music-integration-new-features-in-ios-15",
+      "https://apps.apple.com/us/app/id569077959",
+      "https://apps.apple.com/us/app/id6749660396",
+      "https://mylisteningrecord.com/"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Back in that place: seconds of sound in your own Live Photos and videos grown into an endless sound",
+     "why": "myLoop (0 US ratings since March 2026) and four near copies loop your own recordings; only the automatic search through the photo library is new, and nothing is different now."
+    },
+    {
+     "name": "The band comes in: start singing in the kitchen and the speaker joins in your key",
+     "why": "Several near products and an open project exist; it needs an always-open microphone that speaker makers do not hand to others."
+    },
+    {
+     "name": "The note of this room: hum the pitch at which a stairwell rings",
+     "why": "One lovely minute, no second time; close to 'In tune with the hum', already dropped."
+    },
+    {
+     "name": "Another seat: a different player brought forward each time you replay a known song",
+     "why": "Protected streams cannot be taken apart by an outside app, and song-splitting apps are widely used."
+    },
+    {
+     "name": "The song cellar: lay a loved song down so you cannot wear it out",
+     "why": "Pays after a year and gives nothing on the first day."
+    },
+    {
+     "name": "The singer who steps back: the recorded voice fades as you sing and returns when you falter",
+     "why": "Not searched; looks like a feature next to the voice slider Apple Music already has."
+    },
+    {
+     "name": "A round with yourself: your line returns four bars later as a second voice on a walk",
+     "why": "Loop recorders already do it."
+    },
+    {
+     "name": "The bells of the town you come from, on the hour, at home",
+     "why": "Chime apps exist, and it pleases mainly people who moved away."
+    }
+   ],
+   "could_not_open": [
+    "ai-qingchang.com product and news pages (decides whether Murmur exists)",
+    "patents.justia.com/patent/20140281976 and US 2014/0298169 (may be the arrival idea)",
+    "rimaps.app; its neighbour jeojeo.app music-map article was not tried",
+    "AppleInsider on how Photos chooses songs for memories",
+    "pewresearch.org on instruments played",
+    "studyfinds.com on singing in the car",
+    "eprints.whiterose.ac.uk paper on adults who stop playing",
+    "magic.pm/loop and Singium on Google Play",
+    "About half of the App Store searches returned errors, including all on arrival timing",
+    "Never tried: Google Play directly, Reddit, X, WeChat, Xiaohongshu"
+   ]
+  },
+  "invent joy-love-ritual": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-love-ritual.md",
+   "seed_findings": "The last ten minutes awake are already a private cinema: 73% of 281 Hungarian volunteers had fantasised before sleep in the past week, love is among the largest themes, and some carry one story on for years (verified, PubMed, https://doi.org/10.1038/s41598-024-83642-7). A partner's traces matter to the body: a loved one's scent alone raised sleep efficiency by more than 2% in 155 people (verified in the abstract, PubMed, https://doi.org/10.1177/0956797620905615), and in Japan falling asleep on an open phone line has its own word (reported). People already dig in their watch data by hand for the minute of a break-up or the moment a band came near, and show it to others. Small private rituals after losing a lover lowered grief in experiments, even for people who do not believe in them (verified in the abstract, PubMed, https://doi.org/10.1037/a0031772). The idea most people would love, 'we nearly met', got at least four iPhone apps in 2026, with 0 to 8 ratings each.",
+   "ideas": [
+    {
+     "name": "What your heart knew",
+     "group": "never done",
+     "device": "Watch or fitness band that already holds years of pulse, shown on the phone",
+     "glasses_only": false,
+     "what_it_is": "On the first evening it goes through the years of heartbeats your watch has already stored, throws out walking, stairs and sport, and shows the ten times you were sitting still and your heart leapt, each with the photo, place or calendar line of that minute. A second page shows whose company slows your heart.",
+     "ordinary_day": "A person sees a friend's 'top ten heartbeats', opens it one evening, and finds the first date, the phone call, the last minute of a match. After that it brings at most one fresh moment a week, unasked ('Tuesday, 20:14, sitting down, 118: what was that?'). They open it again after a concert, a date or a hard talk, and to see how their heart behaves around one person. No record to keep and nobody else needed.",
+     "wanting": "People do it by hand and publish it: the 2016 wristband graph of the minute a man was left made news worldwide, followed by a woman's watch graph of a break-up and a man's graph of his wife asking for a divorce (reported, headlines). In November 2026 a Japanese site wrote up a concert-goer's pulse jump when the band came near and taught readers how to look back, one day at a time (verified). Readers on China's Zhihu ask whether a watch can detect a secret crush (reported). No figure was found for how many people look back at their own pulse.",
+     "exists_or_tried": "Not found. Nearest is Pulse Tags (iPhone and watch, since December 2021, 24 US ratings): it notices a high pulse at rest and asks you to tag it, but its entry says nothing about finding old moments or photos. Heart Graph (1,212 ratings) is for sport; Liner Notes (Japan, August 2026, 1 rating) uses pulse as one input to an automatic diary; Pauser (3 ratings) serves a fainting illness. Looked in: web searches in English, Chinese and Japanese, Apple's US and Japanese stores (about half the queries refused), and GitHub (nothing). Google Play was not searched on its own.",
+     "why_now_or_why_never": "Missing idea: makers treat pulse as health or sport, so they look forward and warn, never back and with affection. It also needed years of stored data and dated photos on the same phone, which many watch owners have only had for a few years. A good reason to hesitate also exists: the finds can be painful, and the pulse never says why it rose.",
+     "argument_against": "A pulse says how much, never what: coffee, a cold, a bad dream or a loose strap look the same as love. Watches measure only every few minutes at rest, so short leaps are missed. The strongest finds may be someone's worst days, and it could harm people with panic or heart fear. The first evening may use up most of the pleasure, and only owners of a watch with years of data get the full gift. Pulse Tags could add it in a week.",
+     "score_new": 7,
+     "score_use": 6,
+     "score_build": 8,
+     "sources": [
+      "https://apps.apple.com/us/app/id1239297259",
+      "https://www.smartwatchlife.jp/100339/",
+      "https://globalnews.ca/news/2468274/mans-fitbit-records-the-exact-moment-he-is-dumped",
+      "https://www.aol.com/news/woman-shares-results-apple-watch-185920107.html",
+      "https://www.zhihu.com/tardis/jm/ans/1998419503739053764",
+      "https://apps.apple.com/us/app/heart-graph/id591655999"
+     ]
+    },
+    {
+     "name": "The other side of the bed",
+     "group": "tried but failed",
+     "device": "Phone, tablet or home speaker on the empty half of the bed",
+     "glasses_only": false,
+     "what_it_is": "Lay a phone or speaker on the empty pillow and there is a sleeper there: slow breath, a sigh, a turn, someone who stirs a little when you stir and slows as you slow. It can also use the breath and heartbeat recorded once, with consent, from someone you love.",
+     "ordinary_day": "Someone who sleeps alone, because of travel, a break-up, a death or by choice, puts the phone on the other pillow, turns the light off and hears company instead of silence or a podcast. They would find it by searching for sleep sounds or sleep calls, and open it the next night because the bed felt less empty.",
+     "wanting": "Japan has an ordinary word for falling asleep with a phone line open, and magazines explain the habit (reported; no share of the population found). According to PubMed, couples in a sleep laboratory had about 10% more dream sleep when sharing a bed (https://doi.org/10.3389/fpsyt.2020.00583), and 155 people slept measurably better with a partner's scent (https://doi.org/10.1177/0956797620905615). No study found shows this for sound.",
+     "exists_or_tried": "Tried as hardware. Pillow Talk by Little Riot (UK, press from about 2010, crowdfunding about 2015) sent a distant lover's heartbeat to a pillow speaker; its end could not be established (reported). Somnox, a breathing cushion, is still listed for sale, but it is a breathing guide. No software sleeper that answers your movements was found in English, Japanese or Korean web searches or in Apple's store. Fixed recordings of a sleeping partner surely exist on video and music sites (inference).",
+     "why_now_or_why_never": "Pillow Talk needed two people, two sets of hardware and both in bed at once; that this is why it stayed small is inference. Different now: one ordinary phone can hear breath and movement near the bed, make a breath that never repeats, and do it all on the device, for one person alone.",
+     "argument_against": "A looped recording is free and may be nine tenths as good. After a break-up or a death it may keep a wound open, and some will find it eerie. It asks for a microphone by the bed all night. The research is about real partners and scent, not simulated sound. The cause of Pillow Talk's end is not known, so the 'why it failed' is a guess.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 8,
+     "sources": [
+      "https://techcrunch.com/2014/11/04/pillow-talk-lets-you-send-your-heartbeat-to-your-lover-remotely",
+      "https://doi.org/10.1177/0956797620905615",
+      "https://doi.org/10.3389/fpsyt.2020.00583",
+      "https://crexgroup.com/ja/sleep/sleep-science/sleep-call-reasons-psychology/",
+      "https://thumbkiss.app/blog/sleep-calls-asmr-bonding",
+      "https://apps.apple.com/us/app/id1373626321"
+     ]
+    },
+    {
+     "name": "The one you smiled at",
+     "group": "tried but failed",
+     "device": "Phone (front camera and voice)",
+     "glasses_only": false,
+     "what_it_is": "When you are stuck between two things, the phone reads both aloud in a warm voice and watches your face while you listen. Then it plays back the second when your smile answered, and tells you which one it was.",
+     "ordinary_day": "Two films, two dishes, two names for a dog, whether to write to him or not: ten seconds, one answer, and the fun of seeing your own face give you away. It would spread by people showing the clip. The second use comes with the next small choice.",
+     "wanting": "Weakly shown. People toss coins and use wheels and pickers for small choices (one 'make the right face' game has 14,225 US ratings and a small decision picker 315), but nobody was found asking for this.",
+     "exists_or_tried": "Bentley's Inspirator (2015) chose a car design from the viewer's face; it was an advertisement for one maker (reported). TruthFace AI (0 ratings, July 2025) only names emotions, and DecideAI (9 ratings) picks at random (verified, store entries). No app was found that reads options aloud and watches the listener. Looked in web searches in English and Japanese, Apple's US store and GitHub.",
+     "why_now_or_why_never": "Earlier face readers scored the face alone. A study of 106 people from November 2025 (PubMed, https://doi.org/10.1038/s44271-025-00351-1) found that is no better than chance (54.2%), while how far the face echoed the speaker's predicted the choice in 66.5% of cases; echoed smiles to a recorded, unseen reader also went with the choice. That signal is new knowledge, and a phone camera can follow a smile.",
+     "argument_against": "The 66.5% came from electrodes and a live partner; with a camera and a machine voice it may fall to a coin's level. A coin is free and also shows you what you hoped for. It is a party trick with a serious face, people know they are being watched, and no demand was found.",
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 6,
+     "sources": [
+      "https://doi.org/10.1038/s44271-025-00351-1",
+      "https://www.autoblog.com/2015/10/24/bentley-inspirator-bentayga-configurator-app/",
+      "https://www.popsci.com/bentleys-new-facial-recognition-app-will-recommend-you-car",
+      "https://apps.apple.com/us/app/id6746169823",
+      "https://apps.apple.com/ee/app/decideai/id6566178598"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "We nearly met (closest two people came before they knew each other)",
+     "why": "At least four iPhone apps in 2026 (CrossedPaths 8 ratings, Chance 5, Invisible String 5, Almostmet 0), and it needs a second person's data."
+    },
+    {
+     "name": "The tale of today (your own day told back as a bedtime story)",
+     "why": "Night Night does it for children, automatic diaries gather the day, an assistant with the same access does it when asked, and no wish for it was shown."
+    },
+    {
+     "name": "Old words for this (blessings at first thunder, new moon, the sea)",
+     "why": "Brachot (230 ratings) and Sanctifull hold the blessings; Our Night Sky and Fourshadow (2026) already tie words to sky and season."
+    },
+    {
+     "name": "Closedown (the phone ends the night as television once did)",
+     "why": "Small goodnight apps exist (Good Night Bell, 1 rating); charming once, with no pull on the second night."
+    },
+    {
+     "name": "Your face when you talk about it (speak for a minute, let the machine score you)",
+     "why": "The 2025 study found a person's own face alone predicts choice no better than chance; reshaped into 'The one you smiled at'."
+    },
+    {
+     "name": "The dictionary of us (origins of a couple's private words)",
+     "why": "An assistant given the exported chat does it when asked."
+    },
+    {
+     "name": "Light from the night you met (which star's light left then)",
+     "why": "A once-a-year pleasure; not searched far."
+    },
+    {
+     "name": "Driveway (a proper ending when you stay in the parked car)",
+     "why": "Little can be done on a car screen without the car maker, and the need was not shown; not searched."
+    },
+    {
+     "name": "Someone says welcome home",
+     "why": "A home speaker's own routine does it (from general knowledge, not searched)."
+    },
+    {
+     "name": "The perpetual choir (join live sung prayer anywhere, any minute)",
+     "why": "World radio and live services come close, and the public is small; not searched."
+    }
+   ],
+   "ideas_written_down": 18,
+   "searches_used": 25,
+   "could_not_open": [
+    "https://www.pewresearch.org/religion/2025/02/26/religious-landscape-study-spiritual-experiences.md (page budget spent; no figures on people without religion given)",
+    "https://www.aol.com/news/woman-shares-results-apple-watch-185920107.html",
+    "https://crexgroup.com/ja/sleep/sleep-science/sleep-call-reasons-psychology/",
+    "https://english.tau.ac.il/node/3880 (the paper itself was read instead)",
+    "https://www.smartwatchlife.jp/102599/",
+    "https://www.zhihu.com/tardis/jm/ans/1998419503739053764",
+    "Apple's store search refused about half of the queries; Google Play was not searched on its own"
+   ]
+  },
+  "invent joy-laughter-food": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-laughter-food.md",
+   "seed_findings": "People have about 2.5 belly laughs a day and a laughing fit about every fourth day. Laughs come mostly with other people, rise towards evening, and are 'hardly remembered later' (52 people, 4 weeks, doi 10.3389/fpsyg.2024.1296955, found through PubMed). Eating is already mostly a pleasure: 1,044 meals and snacks averaged 77.6 of 100 for enjoyment, and the kind of food explained under a quarter of the difference (doi 10.1038/s41598-017-17262-9, PubMed). Food tastes better in company, and a mirror does the same for a person eating alone (doi 10.1016/j.physbeh.2017.05.022, PubMed, abstract only). The obvious laughter ideas are already built: Laughify finds laughs in your own videos and Live Photos (June 2026, 8 US ratings), and Reclip catches funny moments in the background (5,634 US ratings). What stayed open is the taste people say has changed. They complain about it loudly, consumer offices document it by hand, and dated ingredient lists sit in public records, but I found no shopper's tool that shows them.",
+   "ideas": [
+    {
+     "name": "Did they change it?",
+     "group": "never done",
+     "device": "phone",
+     "what_it_is": "When something you love tastes wrong, point the phone at the packet and it shows whether the recipe really changed, when, and what went in or came out. It then names what is still made closest to the old way, including for things no longer sold.",
+     "wanting": "Broad need, but the evidence is second-hand. Hershey put the old Reese's recipe back across products in 2026 after a public outcry (reported: Nosh, Fortune, AOL). 'Foods that don't taste like they used to' is a standing genre in Tasting Table, Chowhound, Mashed and Daily Meal. Hamburg's consumer office compares old and new recipes by hand and accused 40 makers (reported, Utopia), and foodwatch did the same for six brands in France in February 2024 (reported). Retail Brew's headline says worse recipes annoy shoppers more than smaller packs or higher prices; I could not open the article. I found no figure for how many people would look a product up.",
+     "ordinary_day": "They hear of it when a favourite is in the news, or search 'did they change the recipe of X'. On the first evening they scan the cupboard and find out which suspicions were right. They open it again the next time something tastes off, or when a favourite disappears from the shelf.",
+     "exists_or_tried": "No tool that shows a shopper the recipe history was found. Nearest: Shrunk (September 2026) and Price Truth (December 2026), both with 0 US ratings, which show pack size history only. GitHub has 82 projects for 'shrinkflation' and none for 'skimpflation'. The Open Food Facts app (147 US ratings) keeps every revision, but the part of its description I read does not mention past recipes. Its forum has threads titled 'Sneaky ingredient changes' and 'Product evolution support', which I could not open. A blog post by BrightUp Labs, 'Product Variants: tracking product changes over time', also would not open and is the likeliest thing to end this idea. Looked in: web searches in English, French, German and Japanese; Apple's store in the US, with Germany and France often refused; GitHub. Google Play was not searched separately.",
+     "why_now_or_why_never": "Food apps have been built around health scores, and newer ones around pack size, not taste (inference). The dated labels only recently became deep enough. I tested this on real records: one French sesame biscuit went from 11.6% sesame (revision of August 2021) to 10.6% (June 2022), and wholemeal flour came in. The hard part is telling a real change from a country version or an old jar typed in again; software that reads label photographs may now manage that, but this is untested.",
+     "argument_against": "It mostly brings bad news about a biscuit, so it may be one amusing evening and then forgotten. The records seldom go back before about 2015, so the true childhood taste is out of reach. The data is dirty: Nutella's French record flips between two recipes four times in the revisions I sampled, so a naive tool would raise false alarms and lose trust. One US wafer bar had only 11 revisions, so American depth may be thin, and I could not measure coverage. The two pack size checkers have no ratings yet. An assistant can already answer for famous cases such as Reese's. It is nearer to a problem than to a pleasure.",
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://world.openfoodfacts.org/api/v2/product/3175680011480",
+      "https://apps.apple.com/us/app/id6805856154",
+      "https://apps.apple.com/us/app/id6834396311",
+      "https://www.nosh.com/news/2026/hershey-restores-original-reeses-recipe-across-all-products-after-ingredient-backlash",
+      "https://utopia.de/news/netto-kaufland-knorr-verbraucherzentrale-wirft-40-herstellern-skimpflation-vor_831280",
+      "https://forum.openfoodfacts.org/t/sneaky-ingredient-changes/740"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Every laugh you own (finds the laughs in your own videos and Live Photos)",
+     "why": "Laughify does exactly this since June 2026 (8 US ratings), and Apple's Photos can search videos by sound (reported)."
+    },
+    {
+     "name": "What was so funny? (keeps only the half minute before a real laugh)",
+     "why": "Reclip does nearly this with 5,634 US ratings, and it records people who did not agree."
+    },
+    {
+     "name": "Life as a sitcom (studio laughter put in live, on the beat)",
+     "why": "Tried as an MIT art room in 2018 and as Audience AI in 2023 (5 ratings). It is a joke for one evening and thin for a person alone."
+    },
+    {
+     "name": "The crunch (earphones make your own chewing sound crisper)",
+     "why": "An MIT and Aarhus study app has 0 ratings. The delay of wireless earphones still blocks it (inference), so nothing is different now."
+    },
+    {
+     "name": "Comedy that hears you (a feed trained on whether you really laughed)",
+     "why": "Happi tried it with smiles in 2019 and has 2 ratings. It had no content of its own, and that has not changed."
+    },
+    {
+     "name": "The table companion (someone on the television who bites when you do)",
+     "why": "'Eat with me' videos already give the company; matching each bite adds little (inference)."
+    },
+    {
+     "name": "Ten years of Haha (your messages that made friends laugh)",
+     "why": "Needs a message export, and an assistant can do it once given the file. Checked only lightly."
+    },
+    {
+     "name": "The first three bites (the video waits until you have tasted your food)",
+     "why": "It scolds; people choose the video on purpose."
+    },
+    {
+     "name": "A score for this plate (music made for the food in front of you)",
+     "why": "Used for a decade in marketing events, with no sign that it became a habit."
+    }
+   ],
+   "could_not_open": [
+    "The page-opening tool refused every call but one because the shared budget was used up; that one returned only a block notice from wiki.openfoodfacts.org/Modified_products",
+    "https://forum.openfoodfacts.org/t/product-evolution-support/76",
+    "https://forum.openfoodfacts.org/t/sneaky-ingredient-changes/740",
+    "https://brightuplabs.web.app/blog/product-variants (decides the kept idea; check this first)",
+    "https://www.retailbrew.com/stories/why-skimpflation-irks-consumers-more-than-shrinkflation-or-price-hikes",
+    "https://www.nosh.com/news/2026/hershey-restores-original-reeses-recipe-across-all-products-after-ingredient-backlash",
+    "https://arts.mit.edu/the-laughing-room/",
+    "Martin and Kuiper 1999, the diary study with the table of what sets laughter off (ResearchGate PDF)",
+    "USDA FoodData Central interface (rate limit) and Open Food Facts search (503), so coverage of popular products is unmeasured"
+   ],
+   "ideas_written_down": 18,
+   "searches_used": 25
+  },
+  "invent joy-watching-reading": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-watching-reading.md",
+   "searches_used": 25,
+   "ideas_written_down": 20,
+   "seed_findings": "Evidence here is thin: the page tool refused nearly every request, so most findings rest on search listings and titles, and no diary or time-use study was opened. Three wishes stood out. People watching alone want a crowd: the opening-night sound of Avengers: Endgame went viral a year later, Japanese fans buy tickets for cheering screenings, and Chinese hobbyists built many watch-with-me assistants in 2026. People break long films up: a 'watch The Irishman as a mini-series' guide went viral in 2019. Readers' small delights, such as literature clocks, weather poems and book lines on the lock screen, already exist many times over. Correction needed: I logged six GitHub projects in reading-log.md before finding their pages were refused; I read only their one-line listings, and the notes name the six entries.",
+   "ideas": [
+    {
+     "name": "A full house",
+     "group": "never done",
+     "device": "Television or laptop, with the phone listening for sync and open earphones or a speaker behind the sofa carrying the crowd",
+     "what_it_is": "You watch a film alone at home, and a cinema audience is around you: it laughs, gasps, holds its breath and goes silent at the right moments. It follows the film by its sound, sits below the voices and never reacts before you could.",
+     "wanting": "In April 2020 the opening-night cinema sound of Avengers: Endgame went viral a year after the film, and Nerdist's headline invited readers to relive the film with it (reported, titles). Japanese fans buy tickets for cheering screenings (reported). In one experiment, viewers of a comedy clip with audience laughter perceived more humour than viewers without it (abstract read via PubMed, Yeo 2020, https://doi.org/10.1177/0963662520915359). Against that, at least four tools exist only to remove canned laughter.",
+     "ordinary_day": "Someone alone on a Friday puts on a comedy or a horror film, opens the phone, picks a small late show or a packed opening night, and presses play. They would meet it through a clip of a familiar scene with and without the crowd. They would open it again for the next comedy, horror film or match watched alone, because a different house changes the evening.",
+     "exists_or_tried": "No product found in six searches (four in English, one Japanese, one Chinese) plus GitHub listing searches. Nearest: Crowd Sounds, a board of buttons for laughter and gasps, 4 US ratings (page read); two research prototypes of a laughing audience for a lone viewer in a headset (CHI extended abstracts 2025, and doi 10.1145/3841189; titles only); a Chrome add-on called Laughtrack whose page no longer showed a listing; US patent 8,120,637, 'Virtual theater system for the home', not opened and possibly close. App store search was only through general web search.",
+     "why_now_or_why_never": "Mostly a missing idea: the trade treats canned laughter as an embarrassment, and shared-viewing products always added real friends, not a crowd for one. A film's words and sound can now be turned into a prepared map of reactions fairly cheaply, and sound matching can find the exact second at home, without touching the protected video (inference).",
+     "argument_against": "Canned laughter is a byword for cheapness, and software to remove it is commoner than software to add it. What people loved in the Endgame sound was that real people were really there. A false crowd may charm once and embarrass afterwards, and one laugh at the wrong second ruins a scene. Test it first with ten people and one hand-laid crowd track.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://nerdist.com/article/avengers-endgame-opening-night-audio/",
+      "https://bgr.com/2020/04/25/avengers-endgame-theater-reactions-go-viral-a-year-later-full-audio/",
+      "https://dl.acm.org/doi/10.1145/3706599.3719755",
+      "https://doi.org/10.1177/0963662520915359",
+      "https://apps.apple.com/us/app/crowd-sounds/id6760906945",
+      "https://patents.justia.com/patent/8120637"
+     ]
+    },
+    {
+     "name": "In two evenings",
+     "group": "never done",
+     "device": "Television, with the phone as the fallback",
+     "what_it_is": "Any long film becomes two or three evenings that each end where an evening should end, with a short reminder when you come back. Tell it when you want to be asleep and it says quietly, 'there is a good place to stop in four minutes'.",
+     "wanting": "A stranger's guide to watching The Irishman as a four-part series went viral in 2019, was covered by several outlets and has its own Know Your Meme page; the Irish Post reported how many did not finish it in one go (reported, titles, figures not read). RunPee has long lived on the narrower question of when to leave a cinema seat (reported). No survey of how many people split films was opened.",
+     "ordinary_day": "A tired parent has 80 minutes and a film of 165. They type the title or let the phone hear it, and get the break that keeps the tension and spares a cliffhanger at midnight. They would find it by searching 'where to pause' for one film, and return with the next long film.",
+     "exists_or_tried": "UNRESOLVED. A site called Film Parts (film.parts) came up in two searches and could not be opened in six attempts; it may already do this. FuzzTV Movie Spliter on the App Store could not be opened either; its name suggests a file cutter. RunPee covers cinema breaks only. A 2007 patent application covers pausing playback at suitable intervals (title only). Searched in English and German; the German search found only forum talk.",
+     "why_now_or_why_never": "Hand-made guides exist for a few famous films, but nobody could write them for every film. Subtitles and scene changes can now be read by machine to find where a scene thread closes (inference). Streaming firms gain from uninterrupted viewing, and directors object to cutting films up (inference).",
+     "argument_against": "People press pause when they are tired, and that works. A general assistant will name a rough stopping place when asked; only the exact minute and the quiet notice in time are added. Film Parts may already be this idea, so open it before spending anything more.",
+     "score_new": 3,
+     "score_use": 6,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://film.parts/",
+      "https://knowyourmeme.com/memes/irishman-miniseries-viewing-guide",
+      "https://www.irishpost.com/entertainment/number-netflix-users-failed-watch-irishman-one-go-revealed-176020",
+      "https://runpee.com/",
+      "https://patents.justia.com/patent/20070258704",
+      "https://apps.apple.com/fr/app/fuzztv-movie-spliter/id6758571148"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The novel on the lock screen: the next lines each time the phone lights up",
+     "why": "ReadBit (Korea) puts book reading on the lock screen, listed on Google Play in at least seven languages; it shows summaries, not a novel in order, but the form is taken."
+    },
+    {
+     "name": "Called it: your spoken suspicion sealed until the reveal",
+     "why": "A pencil does it, an assistant can hold a guess, and it suits whodunits only."
+    },
+    {
+     "name": "The second time: whispers during a rewatch about what you missed",
+     "why": "It is Vista (already judged, 1 rating) with another script, and exact-minute accuracy is the weak point."
+    },
+    {
+     "name": "How your heart watched it: the scenes where your pulse jumped",
+     "why": "Cardiogram showed it for Game of Thrones in 2017 and an app called Movie Pulse is listed; likely a one-time curiosity."
+    },
+    {
+     "name": "The hour, the weather, the moon: a literary passage that fits this moment",
+     "why": "Poetic Weather, Haiku Weather, many literature clocks and a device called Author Forecast exist."
+    },
+    {
+     "name": "The flyleaf: where you were when you read each book",
+     "why": "One evening's pleasure, and only for people with years of e-reader clippings; not searched."
+    },
+    {
+     "name": "The series goes on as described radio when you leave the sofa",
+     "why": "Streaming apps give no way in, so only their owners could build it; not searched."
+    },
+    {
+     "name": "The world goes on: fading postcards after a last episode",
+     "why": "Rights to the characters, and machine-written continuations are weak beside fan fiction; not searched."
+    },
+    {
+     "name": "You against the author: guess the next sentence, then see the real one",
+     "why": "Charming, but for a small audience; not searched."
+    },
+    {
+     "name": "Your line: a loved scene with one part muted for you",
+     "why": "Dubsmash and Chinese dubbing apps already had this with many users (from memory, not checked)."
+    }
+   ],
+   "could_not_open": [
+    "https://film.parts/ (decides the second idea)",
+    "https://apps.apple.com/fr/app/fuzztv-movie-spliter/id6758571148",
+    "https://patents.justia.com/patent/8120637 (may bear on the first idea)",
+    "https://doi.org/10.1145/3841189",
+    "https://www.researchgate.net/publication/391152885 (Embodied Laugh Track)",
+    "https://nerdist.com/article/avengers-endgame-opening-night-audio/",
+    "https://bgr.com/2020/04/25/avengers-endgame-theater-reactions-go-viral-a-year-later-full-audio/",
+    "https://www.irishpost.com/entertainment/number-netflix-users-failed-watch-irishman-one-go-revealed-176020",
+    "https://knowyourmeme.com/memes/irishman-miniseries-viewing-guide",
+    "https://readingagency.org.uk/adult-reading-research-report-2024/",
+    "https://yougov.com/en-us/articles/45591-how-often-and-why-do-americans-rewatch-tv-shows",
+    "https://play.google.com/store/apps/details?id=com.tmtmapp.readtw",
+    "https://play.google.com/store/apps/details?id=com.brom.app",
+    "https://chromewebstore.google.com/detail/laughtrack/ekhpepcdikmecnfjkikdfgbdfbjplonc (opened, but showed only the store's front page)"
+   ]
+  },
+  "invent joy-wonder": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-wonder.md",
+   "seed_findings": "The small studies point one way: the moment of noticing or wonder does the good, not simply being outdoors. In a cross-sectional survey of 491 people, nature was linked to wellbeing only through awe; a trial of 60 older adults on 15-minute walks, half told to look for awe, found more joy on the walks but no change in depression or life satisfaction. In a Japanese web survey of 1,000 people, 82% like walks at least somewhat, and what they most often remember is meeting someone or finding something unexpected. Four studies found that people underrate how much they will enjoy rediscovering their ordinary past days. Look-up behaviour is very large where the thing passes over you now (Flightradar24: 697,255 US ratings), but almost every small sky or nature app I found has 0 to 8 ratings. The evidence is thinner than asked: the page tool refused about four requests in five, I read studies as abstracts only, and I found no study of the questions people have in a day and let go.",
+   "ideas": [
+    {
+     "name": "The Same Window",
+     "group": "never done",
+     "device": "phone, watched on the phone or the television",
+     "what_it_is": "Your photo library already holds the same view again and again: from your window, the garden, a hill, the table at New Year. It finds those repeated views by itself, lines the pictures up and plays each one as a short film of the years.",
+     "wanting": "Anyone with years of phone pictures. Four studies (Zhang 2014, read as abstract) found that people underrate the pleasure of rediscovering ordinary days and later choose it over another fun activity. People already build the face version by hand: one free tool for home photo servers has 847 stars on GitHub, and four relatives exist. Counter-evidence: AgeLapse, the face version as an app, has only 20 US ratings.",
+     "ordinary_day": "On the first evening it works through the library and shows, say, 31 pictures of your own street in ten seconds, with trees growing and a shop changing. You come across it by seeing someone's film of their window. You open it again when a new picture extends a film, when it finds another view, or when you stand at a spot you have photographed many times. No record has to be kept.",
+     "exists_or_tried": "No tool found that finds the repeated views itself. Every near one asks for new pictures or works on faces: Rephotograph (16 Nov 2026, 3 US ratings) finds old photos near you, helps you retake them and aligns a set you pick; AgeLapse does faces; Framer (1 rating), Align (Japan, 0) and Memorygraph (Japan, 5) guide repeat shots; Omoide Gallery (Japan, 0) groups by trip and place. Looked in Apple listings (US, Japan), GitHub, and the web in English and Japanese. Google Play was not searched directly, nothing was installed, and I did not check whether the big photo services already make such films unasked.",
+     "why_now_or_why_never": "A missing idea (inference): photo tools sort by face, map point or date, and none treats the view itself as a thing to sort by. Matching one scene across years, seasons and slightly different spots can now run on a phone (inference, not tested).",
+     "argument_against": "It may be one lovely evening and no more. Many people have two or three views worth playing, some none, and a tree pulls less than a face. A large photo service could add it quickly, and the nearest app has 3 ratings.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 6,
+     "score_build": 8,
+     "sources": [
+      "https://apps.apple.com/app/id6822970775",
+      "https://github.com/ArnaudCrl/immich-automated-selfie-timelapse",
+      "https://doi.org/10.1177/0956797614542274",
+      "https://apps.apple.com/jp/app/id1621992557",
+      "https://apps.apple.com/app/agelapse/id6503668205",
+      "https://apps.apple.com/jp/app/id6809141277"
+     ]
+    },
+    {
+     "name": "Arrivals",
+     "group": "never done",
+     "device": "idle television or old tablet, with a tap on the watch",
+     "what_it_is": "A station arrivals board for the natural world, for your own spot, listing only things that are physically on their way to you: thunder in 14 seconds, the wave of a far earthquake passing unfelt under your chair in 11 minutes, air that left the Sahara on Tuesday, the hill's shadow at 17:05. The watch taps for the ones you choose.",
+     "wanting": "People who look up at planes, storms and rare skies. Flightradar24 has 697,255 US ratings and Windy 81,307; Hello Aurora claims 360,000 users. That this is curiosity and not travel or safety is inference. A Japanese rainbow-forecast mail service was called popular in a 2010 headline (page not opened).",
+     "ordinary_day": "It hangs on the idle screen like a station board and you glance at it with your coffee. After a flash it counts down to the thunder. A few times a month the watch taps and says the Earth is ringing under you now. The list differs every hour, which is the reason to look again.",
+     "exists_or_tried": "Not found as a whole, but most parts exist. A web page by Marius Comper traces your town's air ten days back, live. Earth Exhibit alerts for over 1,400 rare natural phenomena near you. Rainbow Predictor has 0 ratings. World dashboards are many (PlanetWatch, EarthPane, Sighted, seen in search only). Found nothing that says when a far earthquake's wave passes unfelt under your own place. Looked on the web in English and German, with Japanese for rainbows only, in Apple listings and on GitHub. The search on the earthquake part was thin.",
+     "why_now_or_why_never": "A missing idea (inference): these feeds are built for danger or for specialists, so nobody framed them as arrivals at your door. The data is open and free, and a browser can now compute an air path live, as the Comper page shows. The slow waves of a far quake take tens of minutes, longer than public lists need to post it (from memory, not checked).",
+     "argument_against": "It is a pretty dashboard, and those are looked at for a week. On a dull day nothing arrives. Its best line can be neither seen nor felt, only believed, and careless wording about earthquakes would frighten people. A judge may fairly call it a bundle of existing apps with few users.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://mariuscomper.uk/where-your-air-has-been/en/",
+      "https://earthexhibit.com/",
+      "https://apps.apple.com/app/id6745791110",
+      "https://apps.apple.com/app/id382233851",
+      "https://apps.apple.com/app/id933558423",
+      "https://apps.apple.com/app/id1457810302"
+     ]
+    },
+    {
+     "name": "The Far Ear",
+     "group": "tried but failed",
+     "device": "earphones that sense head movement",
+     "what_it_is": "Lie down, close your eyes and turn your head, and you hear live radio from the places that lie that way beyond the horizon, near ones first and farther ones as you wait. Your head is the tuning dial and there is no screen.",
+     "wanting": "People who enjoy roaming the world by radio. Radio Garden, the same material on a spinning globe, has 2,347 US ratings on one listing and is still updated. No direct evidence was found that people want to steer by direction.",
+     "ordinary_day": "In bed or on a bench, a person listens toward the sea, then toward the mountains, and stops at a voice they like. They would meet it through a friend handing over the earphones. They would return because another hour and another angle sound different.",
+     "exists_or_tried": "Foster's Radio Compass, a web page, does the heart of it: point the phone, set a distance, hear the nearest station that way. It shows no date and no usage. Sonic Compass (2 US ratings) gives only north by ear, and Spatial Radio (0 ratings) only hangs a radio in a room for a headset. Searches in English and German and on GitHub found no version steered by the head.",
+     "why_now_or_why_never": "The one copy found is a page nobody is led to, and it needs a hand, a screen and a set distance (inference). What differs now is that earphones reporting head movement are common and apps can read them. This has been possible on iPhones since about 2020 (from memory), so the change is real but not fresh.",
+     "argument_against": "The direction of a city beyond the horizon means nothing to most people, and radio is adverts and pop nearly everywhere. Earphones sense turning, not north, so the picture drifts. Rights may block stations by country. It could be a five-minute toy, and 'what is different now' is weak.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 7,
+     "sources": [
+      "https://radiocompass.lovable.app/",
+      "https://apps.apple.com/app/id1339670993",
+      "https://apps.apple.com/app/id6746952992",
+      "https://apps.apple.com/de/app/spatial-radio/id6477761855"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "What this place sounded like before the town",
+     "why": "The present-day half exists as toys (FirstLIGHT 0 stars, Aviary 4); the past half was found only for Manhattan, and wanting is thin."
+    },
+    {
+     "name": "Where this air has been",
+     "why": "Already a live web page for any town; kept as one line of Arrivals."
+    },
+    {
+     "name": "Look up now",
+     "why": "Earth Exhibit already sends alerts for rare natural phenomena near you."
+    },
+    {
+     "name": "Rainbow tap",
+     "why": "Rainbow Predictor has 0 ratings, and a Japanese mail service forecast rainbows in 2010."
+    },
+    {
+     "name": "The still things that move (camera shows movement too small to see)",
+     "why": "Two Android projects from autumn 2026 with 0 stars; a wonder for one afternoon."
+    },
+    {
+     "name": "One thing on your way (one unseen thing a day on your usual route)",
+     "why": "Close to the already judged story that follows your daily walk, and to many audio guides; not searched hard."
+    },
+    {
+     "name": "The wall made of glass (television shows the real horizon beyond the wall)",
+     "why": "Not searched; it would be a drawing and not the view, and star maps and window films come near."
+    },
+    {
+     "name": "The time dial (one lens from slower to faster than the eye)",
+     "why": "Slow motion and time-lapse are already in phone cameras; this is only a nicer handle."
+    },
+    {
+     "name": "The question you let go",
+     "why": "An assistant does it when simply asked."
+    },
+    {
+     "name": "Something from space went through your phone",
+     "why": "Science projects have done it for years (from memory, not searched); one night's wonder."
+    }
+   ],
+   "could_not_open": [
+    "https://www.j-cast.com/2010/07/14071052.html (rainbow forecast mail, Japan)",
+    "https://www.mapbox.com/blog/river-runner-how-i-built-it (logged in reading-log.md but not read)",
+    "https://www.sinus-institut.de/en/media-center/studies/naturbewusstseinsstudie-2023 (logged in reading-log.md but not read)",
+    "https://community.windy.com/topic/13135/age-of-wind",
+    "https://www.flightradar24.com/About",
+    "https://en.wikipedia.org/wiki/Radio_Garden",
+    "https://www.audubon.org/magazine/listen-birdsong-time-machine-resurrects-lost-sounds-new-york",
+    "Four GitHub project pages (immich-automated-selfie-timelapse, FirstLIGHT, Gaiascapes, hacktober-code-jam): logged in reading-log.md, but only their search-result lines were read",
+    "Apple search service: about half of the calls refused"
+   ],
+   "ideas_written_down": 18,
+   "searches_used": 25
+  },
+  "invent joy-play": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-play.md",
+   "searches_used": 25,
+   "ideas_written_down": 18,
+   "seed_findings": "Adults keep small private games for years with no maker and no screen: not stepping on cracks, the hand out of the car window that jumps poles, and spotting number plates 1 to 999 in order, which its author says may take 5 or 10 years (pages opened). In these games the player adds a rule, a bet or a figure to something that is moving anyway, while phone games replace the world (my inference). Waiting is a daily thing: 21 US adults reported 50 minutes a day on average, 18 minutes a wait; that study is small and did not measure regret. The shared daydreams are being turned into apps right now: two train-window runner apps appeared on 29 November and 4 December 2026 with 0 ratings in Japan, and four of five drawn raindrop races on GitHub date from October 2026 or later. My search was weaker than asked: the page tool refused about 20 times and Apple's store search mostly refused, so 'not found' here rests mainly on web and GitHub searches.",
+   "ideas": [
+    {
+     "name": "They're Off: a race out of anything that moves",
+     "group": "never done",
+     "device": "phone (camera and speaker or earphones)",
+     "what_it_is": "Point the phone at raindrops on a window, ducks on a pond, bags on the airport belt or traffic at a crossing, and it numbers what is moving. You draw a finish line with a finger, pick one, and a commentator calls the race until something crosses.",
+     "ordinary_day": "On a wet bus, at the baggage belt or by a pond, you prop up the phone for a minute, back drop number four and hear it called home. You would come across it in a short clip of somebody's raindrop race with a serious commentator. You would open it again because each new place is a new racecourse and the next wait comes tomorrow.",
+     "wanting": "People race raindrops and back things in their heads already. Five separate people put a drawn raindrop race on GitHub, four since October 2026, one with Taiwanese routes and one called 'a backseat raindrop race' (verified from names, dates and descriptions). Marble racing on video, with commentary, was covered by CBS Sports, NPR, OMR and Vice (reported, titles only, viewer figures not opened). Waiting came to 50 minutes a day in a study of 21 US adults (verified). There is no direct evidence that people want the camera version.",
+     "exists_or_tried": "Not found. I found drawn raindrop races with 0 stars, finish cameras for timed sport and security cameras that label moving things, but nothing that makes a bet and a commented race out of any moving thing. I looked in web search in English, German and Chinese, in GitHub and Hacker News, and made one broad query to Apple's store before it refused. Google Play was seen only through web search. That the GitHub races use no camera is inferred from their one-line descriptions, because I could not open the repositories.",
+     "why_now_or_why_never": "Inference: following many small, similar things live on a phone while speaking about them was research work until lately. Game makers also build worlds of their own and seldom borrow the real one. Phones can now follow many objects and speak as things happen.",
+     "argument_against": "Imagination already does this free and without lifting a phone, and that may be the whole charm. Raindrops, the best example, are the hardest to track because they are clear, small and merge. Filming passers-by is a privacy problem, so people must be left out. The five drawn races show makers' fondness and have no visible players. The commentary may tire after ten races.",
+     "glasses_only": false,
+     "score_new": 6,
+     "score_use": 4,
+     "score_build": 7,
+     "sources": [
+      "https://ar5iv.labs.arxiv.org/html/2404.02880",
+      "https://kottke.org/12/08/the-little-games-we-play",
+      "https://github.com/amendolajine/drops",
+      "https://github.com/charlie0213/raindrop-race",
+      "https://www.cbssports.com/general/news/why-marble-racings-popularity-is-soaring-while-other-sports-are-stopped"
+     ]
+    },
+    {
+     "name": "The Kitchen Bird",
+     "group": "never done",
+     "device": "an old phone or tablet left plugged in",
+     "what_it_is": "An unseen bird lives in an old phone in the kitchen and listens when you whistle or hum. Days later it tries out a scrap of your tune, badly and then better, mixes it with its own song, answers you, and sometimes starts by itself.",
+     "ordinary_day": "You whistle while cooking, and on Thursday the shelf sings back three notes of it, slightly wrong. You would come across it in a clip of a bird that has picked up its owner's tune. You come back without opening anything, because it acts unasked and its song keeps changing.",
+     "wanting": "People taught tunes to caged birds in the 18th century, with their own tune book and hand-cranked bird organs (reported). According to PubMed, three hand-raised cockatiels all learned a whistled melody and two joined in almost perfectly in time (Seki 2021, https://doi.org/10.1371/journal.pone.0256613). A headline says 86% of Britons enjoy singing in the shower (reported, sample not seen). I found no figure for how many adults whistle or hum at home.",
+     "exists_or_tried": "The exact thing was not found, but it has close relatives. Apps and toys repeat you at once (My Talking Parrot, Squawkers McCaw), DigiBirds sing when whistled to, and other apps teach a real parrot to talk. Talking Pierre may already store and remix what it hears; I could not open its page, so a tester should start there. I looked in web search in English, German and Japanese and in GitHub. I did not search Google Play or Apple's store directly for it.",
+     "why_now_or_why_never": "Inference: makers copied the instant-repeat joke because it works in ten seconds, and nobody made the slow version. Turning a hummed line into notes and a bird voice can now run on an old phone. An open project of November 2026 makes bird voices from a model of the bird's own vocal organ.",
+     "argument_against": "It needs a microphone that is always open in the kitchen, which many will refuse even if nothing leaves the device. Many adults never whistle. A bird that sings unasked is charming on day three and may be switched off by day thirty. Home speakers are unlikely to let an outside maker start sound by itself, so it needs a spare phone left plugged in. If Talking Pierre already remixes what it hears, little is new.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 7,
+     "sources": [
+      "https://doi.org/10.1371/journal.pone.0256613",
+      "https://colonialwilliamsburg.org/learn/deep-dives/the-bird-fancyers-delight",
+      "https://www.check-app.de/2015/08/01/talking-pierre-piep-piep-krawumm/",
+      "https://en.wikipedia.org/wiki/Squawkers_McCaw",
+      "https://play.google.com/store/apps/details?id=talking.toy.parrot&hl=en_US",
+      "https://github.com/jorch-wav/carol"
+     ]
+    },
+    {
+     "name": "What's in the Box",
+     "group": "never done",
+     "device": "phone, or a games console controller",
+     "what_it_is": "Once a day your phone behaves like a sealed box with something inside: a key, three marbles, half a glass of water. There is no picture; you tilt, shake and knock, feel and hear it move, say what it is, and then the lid opens.",
+     "ordinary_day": "In a queue you tilt the phone at your side without looking at it and decide it is a coin. You would come across it when a friend hands you a phone and says 'shake it'. You come back because there is a new box tomorrow, and because touch is a sense no other phone game uses.",
+     "wanting": "Shaking a closed box to learn what is in it is a real human skill, with at least five papers on it (reported, titles only). I searched for a survey on shaking presents and found none, so the wanting is weakly shown.",
+     "exists_or_tried": "The feeling is proven in research: Shoogle (Glasgow, 2007) made a shaken phone feel as if balls rolled inside, and Haptic Rattle (Inria) did similar work. A Japanese app of 2021 named 'What is in the box' is about opening boxes and not shaking, and has too few ratings to show (page opened). From memory and not checked, Nintendo's 1-2-Switch (2017) had one round of counting balls inside the controller, which is the heart of this idea. I looked in web search in English and Japanese and in GitHub.",
+     "why_now_or_why_never": "Inference: phones long had one crude buzzer, and the idea stayed in laboratories and in one console party game. Many phones and the newer controllers now give fine, separate taps that can be matched to sound.",
+     "argument_against": "It is close to one more daily puzzle, which the task warned against. Cheap Android phones buzz too coarsely, so the best of it reaches owners of better phones. Perhaps ten objects can be told apart, so it may run dry in a month. A single motor cannot show where in the box a thing struck. The wish is a whim and not a need.",
+     "glasses_only": false,
+     "score_new": 4,
+     "score_use": 3,
+     "score_build": 7,
+     "sources": [
+      "https://www.dcs.gla.ac.uk/~rod/publications/WilMurHug07.pdf",
+      "https://inria.hal.science/hal-03614072/document",
+      "https://apps.apple.com/us/app/id1552143759",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12830427/"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The runner outside the train window",
+     "why": "Made twice in the last month: Backseat: Window Runner (4 December 2026) and 車窓忍者 (29 November 2026), both with 0 ratings in Japan."
+    },
+    {
+     "name": "Three centimetres tall in your own room, on the television with a controller",
+     "why": "A lovely evening once, but scanning is a chore and scan-to-game lessons and tools abound; one search only, so not disproved."
+    },
+    {
+     "name": "When was this: your own photos put in order",
+     "why": "Exists as fotojaar-toolkit (September 2026, 0 stars) and sits close to photo ideas already judged."
+    },
+    {
+     "name": "A marble run through the drawer of old phones",
+     "why": "The layout trick exists since MIT's Junkyard Jumbotron (2011); few people have three charged phones to hand, so it is a party piece."
+    },
+    {
+     "name": "Find this wall: a detail within five minutes' walk",
+     "why": "Needs street pictures of every town and is close to photo treasure hunts; not searched."
+    },
+    {
+     "name": "The model village: your own town live on the television",
+     "why": "Live vehicle maps exist, and it is watching rather than play; not searched."
+    },
+    {
+     "name": "The crowd that holds its breath for a paper throw",
+     "why": "Air Basketball already meets the want, and a watch cannot know whether the paper went in."
+    },
+    {
+     "name": "The shell: lift the phone to your ear and hear a real shore now",
+     "why": "I believe open live microphones by the sea are few and often down; not searched."
+    },
+    {
+     "name": "Taking apart the kettle on screen",
+     "why": "The inside would be invented, so the curious would be misled."
+    },
+    {
+     "name": "Number plates 1 to 999 spotted by a camera",
+     "why": "The camera would remove the game."
+    }
+   ],
+   "could_not_open": [
+    "https://bbs.boingboing.net/t/secret-games-to-play-when-youre-bored-in-public/157166 (page budget used up)",
+    "https://metafilter.com/184594/How-to-play (page budget used up)",
+    "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12830427/ (page budget used up)",
+    "https://www.check-app.de/2015/08/01/talking-pierre-piep-piep-krawumm/ (page budget used up)",
+    "https://en.wikipedia.org/wiki/Jelle%27s_Marble_Runs (page budget used up)",
+    "https://solitaired.com/americans-want-less-screen-time (page budget used up)",
+    "https://apps.apple.com/us/app/-/id1607782584 (page budget used up)",
+    "https://inria.hal.science/hal-03614072/document (bot check)",
+    "Apple's store search service (refused most queries with 403; I stopped)",
+    "GitHub pages of single repositories (access not enabled; only search descriptions read)"
+   ]
+  },
+  "invent joy-making": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/joy-making.md",
+   "searches_used": 25,
+   "ideas_written_down": 18,
+   "seed_findings": "People repeat the noticing as much as the making. On one gardeners' forum, people say they go round their plants daily, at dawn with coffee, though nothing needs doing (a handful of voices, page opened). Crocheters do it to be creative (82%), to relax (79%) and to feel they accomplished something (75%), according to the abstract of a survey of 8,391 people in 87 countries (PubMed, https://doi.org/10.1177/1757913920911961). Two mass pleasures sit next to this seed: naming a bird by its sound (Merlin, 114,338 US ratings) and idle counts of one's own hands (WhatPulse, which only counts keys and clicks, 440,491 active users). Hearing or seeing birds goes with better mood that lasts a while: 1,292 people, 26,856 moments, a link and not a proof (PubMed, https://doi.org/10.1038/s41598-022-20207-6). Weak spots: the shared page tool refused most pages, so I read no diary or time-use study in full, the German and Japanese evidence is thin, and I found no trustworthy number on why people stop a hobby.",
+   "ideas": [
+    {
+     "name": "The dawn you slept through",
+     "group": "never done",
+     "device": "phone charging by the bed or on the windowsill (an old phone works too)",
+     "glasses_only": false,
+     "what_it_is": "Your phone listens at the window at first light while you sleep, and at breakfast plays you the best minute of what sang outside, with each bird named as it sings. On mornings without birds it gives you the owl, the fox, the first rain or the church bell instead.",
+     "wanting": "Naming birds by ear is already a mass pleasure: Merlin has 114,338 ratings in the US, 11,393 in Britain and 2,260 in Germany (App Store lookup, 26 Dec 2026); a headline says 42 million downloads (reported). People buy a separate box, the Haikubox, that listens to the garden while they are asleep or away. The best concert falls when people sleep: a German museum project has asked people since 2020 to get up and record one minute, and its app has only 8 US and 19 German ratings. Seeing or hearing birds goes with better mood that lasts a while (1,292 people, abstract read; a link, not a proof).",
+     "ordinary_day": "You put the phone on its charger by the open window and go to bed. Over coffee you tap once and hear sixty seconds: a robin at 4:52, a blackbird joining at 4:58, a car, then everything at once. People would come across it when someone sends them their own minute. They would open it again because every morning is different, and because one day there is a voice that was never there before.",
+     "exists_or_tried": "I found no product that hands an ordinary person one short piece of last night's real sound. The parts exist. BirdNET Live (June 2026, free; 16 ratings US, 7 Britain, 16 Germany) has a field-research mode that records around sunrise and keeps clips, but it asks for a station name and observer and gives a detection list. Its guide says iPhone background use is not yet validated. Haikubox is a garden box (app 80 US ratings) whose free phone part only listens live. Thicket (0 ratings) lets you scroll back two hours. Bird Rise (797 US ratings) plays stored birdsong as an alarm. Looked in: web searches in English, German and French; ten GitHub wordings; Apple's store in the US, Britain and Germany. The Japanese store search failed, and Google Play was reached only through web search.",
+     "why_now_or_why_never": "A missing idea more than missing technology. The makers are scientists and birders, who want a list of species, not a minute to enjoy. What is new is that naming thousands of species now runs on the phone itself without a connection (BirdNET Live, June 2026), so a night of bedroom sound need not leave the room.",
+     "argument_against": "Windows are shut in winter and birds are quiet for much of the year, so it may be a spring toy; a phone behind glass hears poorly, and in many city streets there is little to hear. A recording at eight may be a pale copy of being there at five. Merlin's makers could add it in weeks, and BirdNET Live is already one friendly screen away from it. The BirdNET V2.4 model is licensed for non-commercial use only. Many people will not want a microphone on all night by the bed.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "sources": [
+      "https://raw.githubusercontent.com/birdnet-team/birdnet-live-app/main/docs/user/aru-mode.md",
+      "https://apps.apple.com/us/app/birdnet-live/id6776168518",
+      "https://apps.apple.com/us/app/haikubox/id6790497087",
+      "https://apps.apple.com/us/app/dawn-chorus/id1557441003",
+      "https://itunes.apple.com/lookup?id=6811688564&country=us",
+      "https://doi.org/10.1038/s41598-022-20207-6"
+     ]
+    },
+    {
+     "name": "One thing is wrong here",
+     "group": "never done",
+     "device": "phone",
+     "glasses_only": false,
+     "what_it_is": "Hold up your phone wherever you are, and it shows the place in front of you with one thing quietly changed: a cup gone, a window moved, an extra flowerpot. You find it by looking up at the real place, not at a second picture.",
+     "wanting": "Finding the one thing that differs is among the most played quiet games: four such games alone have 136,670, 57,068, 52,357 and 36,668 US ratings, and the ones seen use the maker's pictures. Gardeners make daily rounds just to see what has changed. That people want it with their own surroundings is my inference; nobody was seen doing it by hand.",
+     "ordinary_day": "In a waiting room, on a train, in the garden or in your own kitchen you take one look through the phone and spend two minutes really looking at the place. People would come across it when someone beside them keeps glancing from phone to room and back. They would open it again because every place is a new puzzle, and because failing to see what is missing from your own kitchen is funny and a little shocking.",
+     "exists_or_tried": "Picture against picture exists with almost no use: Spot the Glitch (web, January 2026, no user figure given), a Japanese photo puzzle maker (4 ratings, June 2026) and a student game on GitHub (0 stars). I found no product that makes the real place one of the two pictures. The page of Spot the Glitch does not say how you compare, and I did not play it. Looked in: web searches in English, Japanese and German; GitHub; part of Apple's store.",
+     "why_now_or_why_never": "Until recently, changing a photograph convincingly and unasked took a person and an hour; now it takes seconds. Those who built it copied the printed puzzle with its two pictures and left out the step that makes you look up.",
+     "argument_against": "It is a small twist on something that exists and is unused: anyone can play it today by covering the first picture. An assistant will change one thing in a photograph when asked, though you must ask each time. Dull rooms make dull puzzles, people and light move while you look, and clumsy changes give the answer away. It may be a joke for a week.",
+     "score_new": 4,
+     "score_use": 5,
+     "score_build": 8,
+     "sources": [
+      "https://kenkawamoto.com/projects/reality-diff",
+      "https://itunes.apple.com/lookup?id=6767998994,6499434659&country=jp",
+      "https://apps.apple.com/us/app/id1618258678",
+      "https://permies.com/t/123811/visit-plants"
+     ]
+    },
+    {
+     "name": "The hands' day",
+     "group": "never done",
+     "device": "watch",
+     "glasses_only": false,
+     "what_it_is": "A step counter for your hands: the watch notices by itself the small repeated movements of your day, and in the evening tells you what they came to, such as 3,100 stitches, 240 chops of the knife and nine minutes of stirring. You press nothing and set no goal.",
+     "wanting": "People love idle counts of their own hands: WhatPulse, which only counts keys and clicks, shows 440,491 active users and 940 billion keys. Knitters already count rows with tapping counters on phone and watch, of which there are many. Three quarters of 8,391 crocheters said they do it for a sense of accomplishment (abstract read; recruited on social media, 99% women).",
+     "ordinary_day": "You knit in front of a film, cook, sweep and dig. At bedtime one line on the wrist says what your hands did. It would spread through people showing the number for a finished blanket or a holiday dinner. They would look again because the number is new each evening and makes unseen work visible.",
+     "exists_or_tried": "No product found. Row counters for watches appear to need a tap for every row (store titles). A 2019 research project at Carnegie Mellon had a modified watch tell 25 hand activities apart (reported; the paper would not open). Two small open-source projects record watch motion in the background. A 2005 news item describes needles that counted stitches (title only). Looked in: web searches in English and Japanese, five GitHub wordings, and part of Apple's store, where three of five searches failed.",
+     "why_now_or_why_never": "Watch makers count what serves health and sport, and nobody asked for the rest. Apple's watch can already hand an app the motion it recorded in the background, which open-source projects use, so nothing need be started. Little else is new, so the reason is mostly a missing idea.",
+     "argument_against": "It is a tracker, however charming, and close to what the person ruled out. The watch sits on the quieter hand, so chopping, hammering and painting are easily missed, and one plainly wrong number ends the pleasure. Nobody was found asking for it, watches are owned by fewer people than phones, and a number can turn a restful hobby into output.",
+     "score_new": 6,
+     "score_use": 4,
+     "score_build": 4,
+     "sources": [
+      "https://whatpulse.org/stats/overall/",
+      "https://dl.acm.org/doi/fullHtml/10.1145/3290605.3300568",
+      "https://doi.org/10.1177/1757913920911961",
+      "https://www.cnn.com/2005/TECH/08/03/smart.knitting/index.html"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The winter bed that shows its own June: your old photo hanging where it was taken",
+     "why": "Rephotograph (November 2026, 3 ratings) and older apps already find your photos nearby and walk you to the spot; already judged by the project."
+    },
+    {
+     "name": "The how-to video that waits for your hands",
+     "why": "Covered by the judged coach that speaks first; earlier notes hold the research prototypes."
+    },
+    {
+     "name": "Draw by ear: a voice describes a painting, you draw it on paper, then see it",
+     "why": "An old party game for two, and a voice assistant can do it when asked."
+    },
+    {
+     "name": "Your plant is moving now, tiny movements enlarged",
+     "why": "Time-lapse is on every phone, a plant camera is on sale with little use, and the pleasure is soon used up."
+    },
+    {
+     "name": "Work song: music that grows from the beat of your sanding or chopping",
+     "why": "Sister ideas driven by movement have 0 to 5 ratings."
+    },
+    {
+     "name": "The animal in the cloud, drawn in a few strokes",
+     "why": "Picture assistants do it when asked."
+    },
+    {
+     "name": "A year of the garden from the door camera",
+     "why": "Such cameras keep only weeks of pictures (from memory), and the makers already sell summaries."
+    },
+    {
+     "name": "Television you can follow with your eyes on your hands",
+     "why": "Turning on audio description already does it, free (from memory)."
+    },
+    {
+     "name": "Bet on the bud: guess the day it opens",
+     "why": "Needs a daily picture, so it is close to a tracker."
+    },
+    {
+     "name": "Where was I? Tells you the row you reached in a half-finished piece",
+     "why": "Only for people who follow patterns."
+    }
+   ],
+   "could_not_open": [
+    "https://www.crazypatterns.net/en/knit-crochet-survey-2025",
+    "https://www.lbc.co.uk/article/hobby-cost-survey-valuable-insurance-5HjdnQ2_2/",
+    "https://www.destatis.de/DE/Presse/Pressemitteilungen/Zahl-der-Woche/2025/PD25_12_p002.html",
+    "https://bird-watchers.com/2026/07/27/merlin-bird-id-app-downloads-surge-2026/",
+    "https://thicketbirds.com/",
+    "https://chrisharrison.net/projects/handactivities/HandActivities.pdf",
+    "https://www.anleitung-zum-haekeln.de/haekeln-in-zahlen-statistik-aus-deutschland-und-internationalen-studien/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8562863",
+    "https://www.tu-chemnitz.de/tu/pressestelle/aktuell/13580",
+    "https://www.natural-apptitude.co.uk/news/dawn-chorus-ai",
+    "Several Apple store searches returned errors, including the Japanese bird search and three of five watch searches"
+   ]
+  }
+ }
+}
