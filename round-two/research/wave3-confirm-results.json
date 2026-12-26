@@ -1,0 +1,2034 @@
+{
+ "draft": {
+  "file": "/home/user/wheee/round-two/research/wave3-outcome.md",
+  "new_ideas_that_pass": [],
+  "summary": "No new idea of the wave passes: of the nine judged in this round, W23 and W25 are near misses for all three judges and W4, W17, W3, W13, W15, W27 and W6 fall for all three, so the file has only the table, the rankings, what fell and the untested ideas. By the rule of two judges out of three, four older candidates still stand, which are S1, S2 and S3 as never done and S5 as tried but failed, while S4, S6 and S7 are near misses for every judge. W4 and W17, which passed in the earlier draft, fell after second tests found that djay already changes the key of Spotify songs and that Gibberin and SpokenLoop already offered answering at the exact point, and S7 also lost the two passes it had. Seven further ideas (W16, W21, W9, W7, W12, W1 and W2) were not judged again, so their verdicts and deciding facts are carried over from the earlier draft and marked as such. Two gaps are stated in the file: W24 and W26 were never tested and the judges did not see them this round, and neither the dossier nor the draft says what became of W5, W8, W10, W11, W14, W18, W19, W20 and W22."
+ },
+ "tests": {
+  "W4": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/t02-w4.md",
+     "idea": "W4. Any song in your own key",
+     "verdict": "part only",
+     "missing_part": "Setting the key automatically from the singer's own voice, on the original recording, while it plays in Spotify or Apple Music on the phone. Each half already ships. Simply Sing (519,505 US ratings) learns the voice and changes each song's key automatically, but only on its own cover versions. PitchShift: Song Key Changer sets the key from 10 to 20 seconds of singing, but only on imported songs. RippleFX and EffectDeck change the pitch of other apps' sound on iOS 27, but by hand. Only the join was not found.",
+     "nearest": [
+      {
+       "name": "Simply Sing: My Singing App",
+       "does": "Finds your voice range, then each song's key 'will automatically change to match your vocal range' (2023 review). Uses its own professionally produced covers, not original recordings or your music app. No uploads of your own songs.",
+       "use": "26 Dec 2026 ratings: US 519,505 (4.7), UK 72,664, Germany 15,376, Japan 2,060. First version 16 Jan 2022, latest 21 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id1592900217"
+      },
+      {
+       "name": "RippleFX: System-Wide Equalizer",
+       "does": "iOS 27 output-device app. Store text names Apple Music, Spotify and Amazon Music, and lists 'Pitch Control - Adjust audio pitch to your preference'. Set by hand, no voice range. Not tested on a phone.",
+       "use": "26 Dec 2026 ratings: US 14, India 5, Japan 1, Germany 1, UK 1, Brazil 1. First version 5 Nov 2026, latest 4 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6826358651"
+      },
+      {
+       "name": "EffectDeck",
+       "does": "iOS 27 effects over any player's sound. Its published effect list names Pitch Shifter and Pitch Shifter HQ; the upstream engine's manual gives -6 to +6 semitones with speed unchanged. Set by hand, no voice range. Not tested on a phone.",
+       "use": "26 Dec 2026 ratings: Japan 24, US 23, Germany 10, India 4, UK 2. First version 17 Sep 2026, latest 21 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6812467517"
+      },
+      {
+       "name": "PitchShift: Song Key Changer",
+       "does": "'Find my key: sing or hum 10 to 20 seconds and PitchShift moves the song to where your voice sits.' Also changes tempo and loops. Imported songs only (Files, Photos or a link).",
+       "use": "0 ratings in US, UK, Japan, India, Brazil and Australia on 26 Dec 2026. First version 3 Oct 2026, latest 7 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6776667955"
+      },
+      {
+       "name": "ToneBrowser - Live Pitch Shift",
+       "does": "iPhone browser (iOS 16 and up) that changes the key of music on 'any video or music site' live, with speed control, A-B loop, vocal remover and male/female key presets. Set by hand. Not shown to work with the Spotify web player.",
+       "use": "26 Dec 2026 ratings: Japan 31, US 25, Korea 21, Brazil 4, Germany 3, UK 3. First version 1 Apr 2026, latest 23 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6761347305"
+      },
+      {
+       "name": "Transpose Pitch Speed Control (Android app)",
+       "does": "Key, speed and loop for YouTube, web links and own files. Semitones set by hand; Spotify not named.",
+       "use": "10K+ installs, 160 to 194 reviews, rating 4.0 to 4.2, updated 9 Dec 2026 (Google Play, Singapore view). The brief says the Chrome add-on has 1M users; not rechecked.",
+       "address": "https://play.google.com/store/apps/details?id=com.hybridmediastudio&hl=en_SG"
+      }
+     ],
+     "history": "Roni Music's Amazing Slow Downer (App Store since March 2009, still sold, 467 US ratings, 3.9) could slow and re-key Spotify songs. The maker's store text confirms the loss: 'According to Spotify, third party apps will not any longer have access to streaming Spotify content in a way that works for slowing down / pitch change audio starting September 1, 2022.' It also says pitch change is not available for Apple Music songs. The Spotify forum quotes in the brief could not be opened. What was cut was a practice tool for musicians and dancers, and the app itself survives. No product that set songs to the singer's own voice was found to have died; the closest to that wish, Simply Sing, has a very large user base. So 'tried but failed' does not fit this idea.",
+     "claimed_change": "iOS 27's Media Device framework lets an app appear as an output in the system picker and receive 'real-time audio and video samples' (Apple's page, availability iOS 27.0). That does allow changing the key of another app's sound, and store apps already do it. Limits: (1) Apple describes it as making 'your playback hardware available to the system', and the entitlement page says 'The container app's sole purpose must be the delivery and installation of the media device extension' and that such an app can hold no other managed entitlements. A singing app strains that wording, although several sound-effect apps are in the store. (2) Delivery is in real time. I found nothing that lets the receiver slow the source or go back, so the idea's slow-down and repeat promise does not follow without storing the stream (my inference). (3) EffectDeck's maker says Spotify cannot connect while Canvas is on, and YouTube video may disconnect it.",
+     "need_evidence": "The broad wish is strong: an app promising 'finds your voice type, adjusts songs to you' has 519,505 US, 72,664 UK and 15,376 German ratings (26 Dec 2026). The wish in this exact form (original recordings in your own player) is thin. It rests on one Spotify ideas-board post whose vote count I could not see. ToneBrowser, which changes the key of streamed music live, has 25 US, 31 Japanese and 21 Korean ratings after nine months. PitchShift, with automatic 'Find my key', has none after nearly three months. The two iOS 27 apps with pitch control have 14 and 23 US ratings.",
+     "strongest_form": "An iOS 27 output app that hears you sing once, works out where the singer's melody sits in whatever Spotify or Apple Music is playing, shifts it by the right few semitones by itself, and remembers the shift for each song. Drop the promise to slow down or repeat streamed songs. Present it as joining two shipped features, not as a first and not as a revived failure. It must also solve the first play of each song: the app does not know the song's highest note until it has been heard, unless it has a lookup table of song ranges (my inference).",
+     "argument_against": "Every ingredient ships today, and RippleFX, EffectDeck or PitchShift could join them in one update. People who most want songs in their key already have Simply Sing, and choosing -2 or -3 semitones by hand is easy. The route is fragile (Canvas, YouTube, picking the output each time), iPhone-only, and outside the plain wording of Apple's entitlement. The new iOS ability does not clearly bring back slowing and looping, which is what the 2022 users lost. Small apps offering the same benefit on files or web video have drawn almost nobody.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 5,
+     "where_looked": "Apple's store search and lookup (US, Japan, Korea and Germany searches; ratings also from UK, India, Brazil, France, Australia); about a dozen store searches were refused with error 403. Web searches in English, Japanese, Korean and Chinese covering apps, browser add-ons, patents, Spotify and Apple Music features, and Android. GitHub readme files for EffectDeck, its passthrough sample and the EffeTune manual. Apple's developer pages for Media Device, real-time samples and the entitlement. One Google Play listing and one Simply Sing review. No Spotify or Apple Music key control was found, but the Apple Music evidence is headlines only. Large assistants were not tested. No app was run on a phone. My confidence that no product does the exact join is about 6 in 10.",
+     "searches_used": 20,
+     "studies": [],
+     "could_not_open": [
+      "Singing Carrots browser add-on listing (only the store's front page came back)",
+      "Apple developer forum thread 844017",
+      "American Songwriter review of Simply Sing",
+      "Spotify ideas board 5794066, page 2 (vote count)",
+      "igen.fr article on EffectDeck, December 2026",
+      "9to5mac on Apple Music in iOS 27.3, 14 December 2026",
+      "US patent 12412593 'Audio transposition'"
+     ],
+     "leads_not_opened": [
+      "Singing Carrots add-on, 'Find optimal transposition for any song': may already join voice range and streamed songs on a computer",
+      "US patents 5296643, 5477003 and 5641927 on automatic karaoke key adjustment, and 11580944 on adjusting accompaniment music",
+      "KR960038955A automatic key regulator for accompaniment players",
+      "Spotify developer forum thread 5416477, pages 42 and 43",
+      "The Next Web: Spotify AI remix tool planned for early 2027",
+      "Music Business Worldwide: Deezer in-app remix feature",
+      "Browser add-ons PitchPilot, Tunnie, KeyPitch and Capo",
+      "VoicePitch: Vocal Tuner & Key (Google Play)",
+      "Singing Carrots blog: Simply Sing vs Singing Carrots (2026)",
+      "github.com/evanhu1/transposify"
+     ]
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c1-w4-second.md",
+     "idea": "W4. Any song in your own key",
+     "verdict": "falls",
+     "nearest": [
+      {
+       "name": "djay - DJ App & AI Mixer (Algoriddim)",
+       "does": "Plays the whole Spotify catalogue inside its own app on iPhone, iPad, Mac, Android and Windows. Its Spotify page lists 'loops, tempo & pitch changer'. The iPhone manual says 'djay lets you control the key of any track' and 'you can change the tempo without changing the pitch'. With Spotify only stem separation, recording, batch analysis and track matching are listed as unavailable. It never measures your voice or suggests a key. Not tested on a phone. Not established whether key shift is free or needs the Pro subscription.",
+       "use": "Ratings on 26 Dec 2026: US 79,264 (4.7), UK 16,625, Japan 10,713, Germany 10,503, Brazil 3,092, India 1,429. '80+ Million Downloads' is the maker's own figure. These are ratings of a DJ app; how many people sing or practise with it is unknown.",
+       "address": "https://www.algoriddim.com/spotify"
+      },
+      {
+       "name": "Transpose: pitch, speed, loop (Chrome add-on)",
+       "does": "Changes key and speed and loops sections on YouTube, Spotify and other sites, in a computer browser. The key is set by hand.",
+       "use": "1M users, 4.0 from 1.1K ratings, updated 15 Dec 2026. Read in the Chrome Web Store on 26 Dec 2026.",
+       "address": "https://chromewebstore.google.com/detail/ioimlbgefgadofblnajllknopjboejda"
+      },
+      {
+       "name": "Simply Sing",
+       "does": "Learns your voice range and changes each song's key by itself, but only on its own cover versions. Taken from the first test, not reopened.",
+       "use": "519,505 US and 72,664 UK ratings on 26 Dec 2026, according to the first test.",
+       "address": "https://apps.apple.com/us/app/id1592900217"
+      },
+      {
+       "name": "Tini: Equalizer & Bass Booster (new, missed by the first test)",
+       "does": "iOS 27 output app for 'the sound of every app', naming Spotify and YouTube. Its paid tier has 'Pitch (change the key without changing the speed)'. No looping, no voice measurement.",
+       "use": "First version 4 Dec 2026. 0 to 2 US ratings, UK 1, Germany 1, and none in Japan, India, Brazil or Korea on 26 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6837731861"
+      },
+      {
+       "name": "RippleFX and EffectDeck (iOS 27 output apps)",
+       "does": "RippleFX's store text: 'Pitch Control - Adjust audio pitch to your preference', across Apple Music, Spotify and Amazon Music. EffectDeck offers over 100 effects on other apps' sound; its store text does not name a pitch shifter. Neither offers speed, looping or voice fitting for songs.",
+       "use": "RippleFX, first version 5 Nov 2026: US 14, India 5, UK 1, Japan 1, Germany 1, Brazil 1, Korea 0. EffectDeck, first version 17 Sep 2026: Brazil 41, Japan 24, US 23, Germany 10, India 4, UK 2, Korea 2. All read on 26 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id6826358651"
+      },
+      {
+       "name": "Vocal Coach: Sing in Tune, and PitchShift: Song Key Changer",
+       "does": "Both learn your voice and move a song into your range by themselves, but only for songs stored as files on the phone.",
+       "use": "Vocal Coach first version 14 Dec 2026, PitchShift 3 Oct 2026. 0 US ratings each on 26 Dec 2026.",
+       "address": "https://apps.apple.com/app/id6826898573"
+      }
+     ],
+     "missing_part": "No product found chooses the semitones from your own voice while the original recording plays from Spotify or Apple Music. djay, Transpose, RippleFX and Tini change the key only by hand. Simply Sing, PitchShift and Vocal Coach fit the key by themselves, but only on their own versions or on files. Also, djay plays Spotify inside its own app rather than in the Spotify app.",
+     "claimed_change": "Read on Apple's own pages. Media Device (iOS 27.0) 'lets you make your playback hardware available to the system. People can then stream to it from any iOS app', and an extension may 'receive real-time audio and video samples'. So an app can change the pitch of what another app plays, and three shipped apps do. Nothing on those pages lets the receiving app slow the player or send it back. An app could only slow or repeat sound it has already buffered, falling behind the player (inference), and no shipped app offering this was found. The permission page says: 'The container app's sole purpose must be the delivery and installation of the media device extension', and the app can hold no other managed entitlements. A singing or practice app falls outside those plain words, although equalizer apps with extras have been approved. Spotify with Canvas on cannot connect, and YouTube may disconnect. The larger point is that the 2022 loss was a matter of permission from the music service, and that permission has since been given again to djay. The iOS 27 route is therefore not what brings the lost ability back.",
+     "need_evidence": "Counts read from the pages on 26 Dec 2026. Spotify idea 'Ability change speed/pitch of song' (4 Jan 2024): 220 votes, 49 comments, 87,228 views, still 'Live Idea'. The quoted singer's comment on it scored 1. 'Change playback speed when listening to music' (29 Jul 2019): 656 votes, 95 comments. 'Pitch Adjustment' (14 Jul 2026): 0 votes, 96 views. Developer thread on losing Amazing Slow Downer (12 Aug 2022): score 557, 946 replies, 201,523 views. In 150 of its posts sampled, a rough word count finds about 82 naming instruments, learning, teaching or dance and about 12 naming singing, vocals or key. Deezer 'Pitch shift/transpose music up or down' (30 Nov 2021, to 'better fit my vocal range'): 2 votes, 321 views, 3 replies. Apple Music: two discussion threads seen by title only. YouTube Music: no countable request found. Demand for speed and practice is real and counted. Demand for your own key on streamed originals is barely counted, though Simply Sing shows the broad wish.",
+     "history": "Amazing Slow Downer (Roni Music, App Store since 27 March 2009, 467 US ratings, 3.9) lost Spotify on 1 September 2022. The maker's first post says the old kit 'makes it possible to access the raw audio samples' and 'With your new SDK this is not possible', and also 'We have many users that uses Spotify. Many users switch from other streaming services ... just to be able to slow down streaming music in real time.' A user wrote on 15 December 2022: 'The lack of any official response on this thread is really disappointing.' No Spotify reply appeared in the 5 of 32 thread pages read. The app lives on and now streams Apple Music, but 'Pitch change' does not work there.\n\ndjay had Spotify from 2014 and lost it on 1 July 2020 ('it's been a great journey, but soon it will be time to say farewell'). It has Spotify again, now on phones too, from djay version 5.6; no source opened gave the return date.\n\nCapo never had streaming. Its maker says: 'if an app can \"look inside\" the song, it can also make a full copy of it. That's the core issue here'.\n\nAnytune is alive (since 10 March 2011, 8,595 US ratings, 4.8). Whether it ever had Spotify is not established, because its help pages refused. Riffstation's end is also not established: no maker statement was found and the archive was blocked.",
+     "strongest_form": "There is no honest 'tried but failed' form. Giving back key change and slowing down is what people actually voted for, but djay already offers it for Spotify on phones and Transpose offers it in browsers. The only form with something left is the automatic fit: sing once, and each original song in your music app moves by the fewest semitones that suit your voice, and is remembered. That is a small convenience joining two shipped halves, not a first and not a revival. It should drop any promise to slow or repeat streamed songs. It would also have to deal with Sony's 2025 patent on this very method and with Apple's 'sole purpose' rule. A plainer use of the finding is simply to tell singers that djay can already change the key of their Spotify songs.",
+     "argument_against": "The thing said to have died is on sale again, with Spotify's consent, in an app with 79,264 US ratings. Three iOS 27 apps already change the key of any app's sound, and any of them could add a voice test in one update. Sony holds US patent 12412593 (priority 16 June 2020, granted 9 September 2025, expected expiry January 2042). It claims real-time comparison of a song's vocal range with that of 'a user that is singing' and the 'smallest transposition' that reduces effort, including on the original recording. Whether a given design would infringe is a legal question not settled here. The singer's wish on Spotify's board scored 1 and Deezer's equivalent got 2 votes. Apps that fit songs to the voice on files have no ratings, and people who want this most have Simply Sing. The route is iPhone-only and breaks with Canvas. On Android, Spotify blocks sound capture.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 5,
+     "studies": [
+      {
+       "citation": "US patent 12412593B2, 'Audio transposition', Sony Group Corp, priority 16 June 2020, granted 9 September 2025. A patent, not a study; the idea rests on no study.",
+       "read_in_full": false,
+       "who_and_how_many": "No people studied",
+       "measured": "Nothing measured. It claims a method.",
+       "result": "Claim 1: in real time, separate a recording into voice and accompaniment, compare the song's vocal range with that of 'a user that is singing', and transpose by the smallest amount that reduces the singer's effort. Claim 6: the output may be the original recording. The text names a smartphone as a possible device.",
+       "limits": "Claims 1 to 19 were read, and the description only in part. No Sony product using it was found. Its reach over a particular design is a legal question."
+      }
+     ],
+     "where_looked": "Spotify's community board and developer thread, with counts read from the pages' own data. Apple's developer pages for Media Device and its entitlement. Apple's store lookup in the US, UK, Japan, Germany, India, Brazil, Korea, France and Turkey, and store searches in the US, Japan and Korea (about fifteen searches refused with 403). Chrome Web Store, Google Play search and pages, F-Droid and the Microsoft Store. Algoriddim's Spotify page and iPhone manual, Capo's help pages, MusicRadar, the Deezer community and Music Business Worldwide. GitHub readmes for EffectDeck and RootlessJamesDSP, Google Patents and the Hacker News search. Web searches in English, Japanese, Korean and Chinese; a Spanish search was made only on Google Play.",
+     "searches_used": 30,
+     "could_not_open": [
+      "Apple developer forum threads 844017, 840821, 838802, 832161 and 850435 (empty without scripts; for 844017 the page tool also refused for lack of budget)",
+      "Anytune help pages 360049787831, 4410003256973 and 360048937411 (403)",
+      "AppleVis thread on changing speed and pitch of Spotify music (403)",
+      "Archived play.riffstation.com page from August 2018 (blocked by network policy)",
+      "Singing Carrots add-on in the Chrome Web Store (only the store frame came back)",
+      "Firefox add-on Match My Tone (client challenge)",
+      "Japanese patent JPH03164799A on Google Patents (refused)",
+      "Apple discussion threads 255384919 and 256256801 (text not served)",
+      "evanhu1/transposify readme (404)",
+      "About fifteen Apple store searches, including Chinese, German and Portuguese ones (403)"
+     ],
+     "leads_not_opened": [
+      "Reddit r/truespotify 1tl03op: 'Spotify now allows you to change the speed/BPM of' songs (about May 2026); a community user says it was removed soon after, and another in September 2026 mentions a tempo fader in the song settings",
+      "US patents 9818385, 9916821 and 10127897, 'Key transposition' (the first was downloaded as a scan and not read)",
+      "US patents 5296643, 5477003, 5428708 and 11580944 on karaoke key adjustment",
+      "JP4184227B2",
+      "YouTube Music support thread 195954535, 'vote for feature requests, top issues'",
+      "Chrome add-ons Easy Transpose, Song Shifter and Pitch Shifter",
+      "rekordbox and Serato DJ, which may also offer Spotify again",
+      "The date djay's Spotify support returned on phones, and whether key shift needs djay Pro"
+     ]
+    }
+   }
+  ],
+  "W17": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/t01-w17.md",
+     "idea": "W17. Answer as you listen",
+     "verdict": "part only",
+     "missing_part": "WhatsApp has a one-tap reply button that appears once you start listening (Android beta, December 2024; general release not checked), pause and resume of your own recording, and resuming a half-heard message. In the sources opened, it does not: (1) stop the message because you start speaking, (2) go on by itself when you finish, or (3) join several spoken answers, in order, into one voice message. Whether a received message can be played while your own recording is paused is not stated and was not tested.",
+     "nearest": [
+      {
+       "name": "TalkBack (MIT Media Lab, 2003)",
+       "does": "Stops a voicemail at pauses, records the listener's answer, goes on, and joins all answers into one reply, with short clips of the original between them. The telephone version could be interrupted at any point by pressing a key, not by speaking. Same mechanism, prototype only.",
+       "use": "Laboratory test with 8 people, 4 of whom also tried the telephone version. Never a product as far as found.",
+       "address": "https://www.media.mit.edu/speech/papers/2003/lakshmipathy_UIST03_talkback.pdf"
+      },
+      {
+       "name": "Gibberin (app launched October 2011; patent US9065925B2, provisional 2010-09-24)",
+       "does": "The patent covers pausing a received voice message to record a reply linked to that point, by button, with voice commands also described. Replies stay separate files and are not joined. Whether the shipped app had this feature is NOT confirmed: GeekWire's launch article does not mention it.",
+       "use": "No user count found. Apple's lookup returns 0 results in US, DE, BR, GB and IN on 2026-12-26.",
+       "address": "https://patents.google.com/patent/US9065925"
+      },
+      {
+       "name": "WhatsApp voice messages",
+       "does": "Quick reply microphone button shown once you start listening; pause and resume a recording; preview a draft; pick up a half-heard message.",
+       "use": "7 billion voice messages a day (WhatsApp, 2022-03-30). Quick reply button: some Android beta testers, 2024-12-10.",
+       "address": "https://wabetainfo.com/whatsapp-beta-for-android-2-24-26-6-whats-new/"
+      },
+      {
+       "name": "Overtalk",
+       "does": "Raise the phone to hear a message, then speak your reply after a tone. The reply comes only after the whole message, and both people need the app.",
+       "use": "3 ratings US, 0 in DE, BR, GB, IN (2026-12-26). First version 2019-12-09, last 1.1 of 2020-07-06.",
+       "address": "https://apps.apple.com/us/app/overtalk/id1454037978"
+      },
+      {
+       "name": "Reply Smarter to WhatsApp Voice Notes (designer's prototype)",
+       "does": "Splits a long voice note into key moments, each with its own Reply button. Same problem; no pausing by voice and no joining mentioned.",
+       "use": "Browser prototype, no usage figures; page footer 2026.",
+       "address": "https://www.hovavnuriel.com/thoughts/reply-smarter-to-whatsapp-voice-notes"
+      },
+      {
+       "name": "Reply Voice AI (ReplyVoice)",
+       "does": "Reads incoming chats from the screen and drafts replies in a brand's tone. Its page says nothing about received voice messages. Not the same thing.",
+       "use": "3 points on Product Hunt, launched about January 2026.",
+       "address": "https://www.producthunt.com/posts/reply-voice-ai"
+      }
+     ],
+     "need_evidence": "Thin for this exact behaviour. The searches run found no one asking for it. The only direct sign is the 2003 test: all 8 said they would definitely use it, 6 of 8 wanted it on a mobile phone, and the two reported telephone testers missed 3 of 32 questions, against 11 with ordinary voicemail. The Bitkom 2024 and Irish Times figures were NOT re-checked, because the shared page budget was used up. As quoted in the proposal, they show that long messages annoy and points get forgotten, not that people want to talk back during playback.",
+     "history": "2003: Lakshmipathy, Schmandt and Marmasse at the MIT Media Lab built and tested TalkBack; the paper does not say why no product followed. 2010-2011: Dave Ferguson, a former Microsoft engineer, filed the patent now assigned to Gibberin, Inc., and launched a voice messaging app in the week of 19 October 2011 with five people, self-funded and then with friends-and-family money (GeekWire). The app is no longer found in Apple's store in five countries. How much it was used, and when and why it faded, is not known, so no cause of failure may be claimed and 'tried but failed' is not supported either.",
+     "claimed_change": "The proposal's 'why now' (on-phone speech detection solves the 2003 troubles) is its own inference and was not verified. The paper only partly supports it: 7 of 8 people preferred ending a recording by touch, because silence detection cut them off while they were thinking, and better speech detection does not tell a thinking pause from an ending. The 'false stops' came from the machine guessing where to break, which this idea avoids. Two corrections: four people, not two, tried the telephone version (two were set aside because of their mood), and they interrupted by key press, not by speaking.",
+     "studies": [
+      {
+       "citation": "Lakshmipathy, Schmandt, Marmasse: TalkBack: a conversational answering machine, UIST 2003",
+       "read_in_full": true,
+       "who_and_how_many": "8 subjects aged 16-35, colleagues and friends of the authors, plus 2 evaluators who recorded the messages; 4 of the 8 later tried a telephone version",
+       "measured": "Five-point ratings, interviews, reply length, and questions answered, compared with ordinary voicemail",
+       "result": "All 8 said they would definitely use it; 6 of 8 wanted it on a mobile phone. TalkBack replies were longer for all but one message. On the telephone version two people spoke 315% and 182% longer and missed 3 of 32 questions, against 11 with voicemail.",
+       "limits": "The authors call the telephone data extremely small and set aside two of its four testers because of their mood. Messages came from strangers in a laboratory. Users wanted an overall idea of the message before answering, and felt they might then not have needed to interrupt."
+      }
+     ],
+     "strongest_form": "A small share-sheet tool for long voice messages from people who only have WhatsApp: hear the message or a short overview first, then go through it, tap or speak to stop, and get one joined reply in your own voice. It must be offered as an old laboratory idea, later patented and not found in the big messengers, not as 'never done'. The honest novelty is the joined single reply plus the other person needing nothing. Touch should be the main way to end a recording. Someone should check the Gibberin patent before building; no legal opinion is given here.",
+     "argument_against": "The mechanism is 23 years old, and a patent on pausing a voice message to record a linked reply is held by a company that launched a voice app in 2011. The one study says people prefer to hear the whole message first and may then not need to interrupt, which undercuts the core. Replies get longer, though long messages are what people dislike. WhatsApp already has the parts and could join them in one release, while an outside app adds sharing steps both ways. No one was found asking for it.",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 3,
+     "where_looked": "Web search in English, German, Spanish, Portuguese and Japanese (22 searches). Apple's store: about 14 queries answered across US, DE, ES, IT and FR, several others refused (including both Brazilian ones), judged only from names and the first 110-130 characters of descriptions. Apple lookups in US, DE, BR, GB, IN. Hacker News in four wordings; Product Hunt; Google Patents; WABetaInfo; WhatsApp's blog. HOLES: GitHub was effectively not searched (its interface refused this session); Google Play was reached only through web search; browser add-on stores, Telegram and earphone makers' features were not checked specifically; no large assistant was tested; the WhatsApp tap count on iPhone and Android was not measured and no source for it was found. Side note for the coordinator: the researchers share one scratch folder. An edit meant for the researcher's own script changed another researcher's as.py (pause 3 to 9 seconds) and was put back within minutes; an earlier write to as.py or lk.py may also have overwritten someone's file.",
+     "could_not_open": [
+      "https://www.gibberin.com/howItWorks.aspx (site rules file unreadable, tried twice; decides whether the shipped app had the feature)",
+      "https://www.prnewswire.com/news-releases/gibberin-inc-launches-gibberin-web-access-211437951.html (page budget used up)",
+      "https://appadvice.com/app/gibberin/480042141 (site rules file unreadable)",
+      "Web archive copies of gibberin.com and of the 2012 App Store page (archive blocked for the page tool)",
+      "https://patents.google.com/patent/US7610202 (page budget used up)",
+      "https://www.bitkom.org/Presse/Presseinformation/Mehrheit-erhaelt-gerne-Sprachnachrichten (page budget used up)",
+      "US9065925B2, last 15,346 of 115,346 characters not read"
+     ],
+     "leads_not_opened": [
+      "github.com/xyzsanatadk-a11y/overtalk (best lead for a very recent copy)",
+      "https://vimeo.com/112107611 'Gibberin - Send Friends Spoken Messages'",
+      "https://www.crunchbase.com/organization/gibberin",
+      "US20140343937 'Interrupt mode for communication applications'",
+      "US7738637 'Interactive voice message retrieval'",
+      "US20050210393 'Asynchronous collaboration via audio/video annotation'",
+      "EP2255520B1 'System and method for replying to voice messages left by callers'",
+      "Irish Times article on voice notes, 2024-03-04 (named by the proposal, not re-checked)"
+     ],
+     "searches_used": 22
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c2-w17-second.md",
+     "idea": "W17. Answer as you listen",
+     "verdict": "part only",
+     "nearest": [
+      {
+       "name": "Gibberin (Gibberin, Inc., Kirkland, 2011 to at least 2014)",
+       "does": "A voice messaging service with an iPhone app and, from 2013, a web version. Its own page said listeners could \"interrupt message playback and record responses to specific topics within the larger message\". By its patent this is done with a button, playback may resume afterwards, and each reply is a separate file linked to its point, not joined. Messages could also go to an email address or by text message.",
+       "use": "No user count found. Alive from October 2011 to at least 3 October 2014. The old pages now answer 404 and the address leads to SpokenLoop.",
+       "address": "http://gibberin.com/gibberinVision.aspx"
+      },
+      {
+       "name": "SpokenLoop",
+       "does": "Tap any moment of a received voice message and your spoken reply is pinned there. The conversation is shown as a picture. Works in the browser, and friends without an account can listen. Replies are separate, not joined into one. The page does not say whether playback goes on by itself.",
+       "use": "No user count found. Live on 26 December 2026; the page file is dated 28 October 2026. No store app yet.",
+       "address": "https://spokenloop.com/"
+      },
+      {
+       "name": "TalkBack (MIT Media Lab, 2003)",
+       "does": "Stops a voicemail at pauses, or when the listener touches the screen or presses any phone key. It records the answer, goes on by itself after silence, and joins all answers into one reply with short snippets of the original in between.",
+       "use": "Laboratory prototype: 8 people, 4 of whom also tried the telephone version. No product found.",
+       "address": "https://www.media.mit.edu/speech/papers/2003/lakshmipathy_UIST03_talkback.pdf"
+      },
+      {
+       "name": "SynVoice (Fujimura and Rekimoto, MobileHCI 2025)",
+       "does": "A voice messaging app that records the listener's spoken reactions while the message plays and layers them over the original. It gives back an overlay, not a joined reply.",
+       "use": "Research prototype, preliminary study with 12 people, 2025.",
+       "address": "https://doi.org/10.1145/3737821.3749556"
+      },
+      {
+       "name": "VOQL",
+       "does": "Announced iPhone voice messenger: listen while the friend is still recording, search what was said, reply to the exact moment. A network of its own.",
+       "use": "Waiting list only; 'coming soon' on 26 December 2026.",
+       "address": "https://voql.app/"
+      },
+      {
+       "name": "ReplyLingo",
+       "does": "Share a voice message in, hear it translated, record one reply, share the voice reply back. No answering during playback.",
+       "use": "2 ratings in the US Apple store; first release 13 August 2026.",
+       "address": "https://itunes.apple.com/lookup?id=6796236720&country=us"
+      }
+     ],
+     "missing_part": "No single product was found with all four parts: (1) the message stops because you start speaking, (2) it goes on by itself when you finish, (3) all answers are joined in order into one voice message, and (4) the message comes from, and the reply goes back to, an ordinary messenger, with nothing needed on the other side. Gibberin and SpokenLoop let you answer at the exact point, but by button or tap and as separate linked replies. TalkBack did (2) and (3), in a laboratory only, and stopped at pauses or on a key press, not on speech.",
+     "claimed_change": "The proposal says on-phone speech detection, earphones and the share button now make this possible. TalkBack's telephone version already worked in 2003 with any key press and silence detection, so the technology was not what was missing. Seven of eight testers preferred ending a recording by touch, because silence detection cut them off while they were thinking; better speech detection does not settle that. The real change is that messengers can now hand a voice message out and take one back, and ReplyLingo (August 2026) already ships that round trip for translation. Linking this to why Gibberin faded is only an inference, because no cause was found.",
+     "need_evidence": "Thin for this exact behaviour. Bitkom, Germany, telephone survey, weeks 4 to 7 of 2024, re-read: 44% usually answer voice messages later than texts, 75% find long ones annoying, 35% sometimes find it hard to remember everything, 30% would like a written summary. These shares are of 773 smartphone users, not of the 1,005 people called, as the proposal says. Irish Times, March 2024, re-read: one woman 'usually takes notes as the recording plays, so she doesn't forget what points to respond to'; she dislikes voice notes. TalkBack 2003: all 8 said they would definitely use it and 6 of 8 wanted it on a mobile phone. Its two reported telephone testers missed 3 of 32 questions, against 11 with voicemail. Nobody was found asking to answer during playback. A Telegram suggestion with 58 votes asked only for pausing one's own recording.",
+     "history": "1) 2003, TalkBack (Lakshmipathy, Schmandt, Marmasse, MIT Media Lab). No follow-up is named on its project page. Sixteen later papers are listed as citing it, and none looks like a successor by title. The paper does not say why no product came. 2) 2010 to 2014, Gibberin. Dave Ferguson, a former Microsoft engineer, filed a provisional patent on 24 September 2010 and the application on 14 June 2011. GeekWire covered the launch on 19 October 2011: five people, self-funded, then friends and family. A web version followed on 13 June 2013 and an iOS update on 3 October 2014. After that nothing dated was found. No user numbers and no statement by the makers about an end were found, so the cause is unknown. 3) The patent US9065925 is listed as active, with the 4th-year and 8th-year fees paid. gibberin.com now redirects to SpokenLoop, which has the same central idea. That the same maker relaunched it is an inference; the SpokenLoop page names nobody. 4) 2025, SynVoice (Tokyo), a preliminary study with 12 people.",
+     "studies": [
+      {
+       "citation": "Lakshmipathy, Schmandt, Marmasse: TalkBack: a conversational answering machine, UIST 2003",
+       "read_in_full": true,
+       "who_and_how_many": "8 people aged 16 to 35, colleagues and friends of the authors, plus 2 evaluators who recorded the messages; 4 of the 8 also tried the telephone version",
+       "measured": "Ratings on a five-point scale, interviews, reply length, questions left unanswered, and how well the automatic stopping points matched human judgement",
+       "result": "All 8 said they would definitely use it; 6 of 8 wanted it on a mobile phone; 7 of 8 preferred ending a recording by touch. Replies were longer for all but one message. On the telephone version two people spoke 315% and 182% longer and missed 3 of 32 questions, against 11 with voicemail. About 40% of the automatic stopping points were uninteresting to listeners.",
+       "limits": "The authors call the telephone data extremely small and set aside two of its four testers because of their mood. The messages came from strangers. Users wanted to know the whole message before answering and felt they might then not need to interrupt. The receiver of a reply needs context from the original, and one evaluator wanted more of it."
+      },
+      {
+       "citation": "Fujimura, Rekimoto: SynVoice: Integrating Synlogic Interactions into Asynchronous Voice Messaging, MobileHCI 2025 (late-breaking work)",
+       "read_in_full": false,
+       "who_and_how_many": "12 participants",
+       "measured": "Empathy, understanding and closeness when a listener's spoken reactions are layered over the sender's message",
+       "result": "The abstract reports promising improvements in empathy, understanding and interpersonal closeness.",
+       "limits": "Only the abstract was read; the paper is closed. The authors call the study preliminary. It tests overlaid reactions, not a joined reply."
+      },
+      {
+       "citation": "Bitkom press release on voice messages, Germany, 2024",
+       "read_in_full": true,
+       "who_and_how_many": "1,005 people aged 16 and over called; the voice message shares refer to 773 smartphone users",
+       "measured": "Agreement with statements about voice messages",
+       "result": "44% answer later than texts, 75% annoyed by long ones, 35% sometimes find it hard to remember all, 30% want a written summary",
+       "limits": "Press release, not the full table. It does not ask about answering during playback."
+      }
+     ],
+     "strongest_form": "A small tool or a feature, not a headline idea. Share a long voice message in from the messenger you already use, hear it through or see its points first, then tap or speak to answer each point. The tool puts a very short cue before each answer ('about Saturday:') and gives back one voice message, with nothing needed on the other side. It must be offered as an old idea that never reached the messengers people use, not as never done. As written, with only the listener's own voice, the reply may puzzle its receiver, so the cue matters. By the person's own words it belongs in neither group. It is not 'never done', because the heart of it was a product feature by 2014 at the latest and is on offer again now. It is not 'tried but failed', because nobody knows why Gibberin faded, so nothing can be said to have changed about the cause.",
+     "argument_against": "Stopping a friend's voice message to answer that very point was already described on Gibberin's own product page, is patented with the fees kept up, is on offer again at SpokenLoop and is announced by VOQL. The joined single reply was built and tested in 2003. What is left is a combination, not a new idea. People in the one full study wanted to hear the whole message first and thought they might then not need to interrupt. Replies grew much longer, though 75% of German smartphone users dislike long messages. Glued answers without the questions are hard to follow. Nobody was found asking for it. Pause and record already exist in WhatsApp, which could join the pieces in one release, while an outside tool adds sharing steps both ways.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 3,
+     "where_looked": "28 web searches in English, German, Spanish, Portuguese, Chinese, Japanese and Korean. Google Play: nine searches in seven languages, judged by app names only; two of the apps that came up were not opened. Play's rules file asks programs not to use its search address; the researcher saw this only after running them and then stopped, so it should not be repeated. Apple's store: two of nine searches answered (US and Japan), plus lookups of single apps. Opened: Gibberin's product page (stored copy), its 2013 and 2014 releases, GeekWire, Rescuecom, the patent (through the page tool's reading, both parts), SpokenLoop, VOQL, VocalRep, the MIT project page and full paper, Bitkom, Irish Times, Voxer, Zinc and the Telegram suggestion board. Also OpenAlex, Semantic Scholar and Hacker News. Housekeeping: a patent download was saved as p.pdf in the shared scratch folder and may have overwritten another researcher's file of that name.",
+     "could_not_open": [
+      "github.com/xyzsanatadk-a11y/overtalk: the page tool was rate-limited twice and GitHub's public interface is closed to this session. Still unread, and it may be a very recent copy",
+      "Web archive copy of Gibberin's 'How it works' page (18 April 2026): it exists, but the archive is blocked from here",
+      "https://www.gibberin.com/howItWorks.aspx: the live address gives nothing",
+      "Full text of the SynVoice paper (closed; the publisher's page failed)",
+      "EP2255520B1: the shared page budget had run out each time",
+      "PDF files of US9065925, US7995711 and US5717741: downloads were cut off"
+     ],
+     "leads_not_opened": [
+      "EP2255520B1 'System and method for replying to voice messages left by callers'",
+      "US7738637 'Interactive voice message retrieval'",
+      "US7610202 'Integrated system and method for mobile audio playback and dictation'",
+      "US7995711 'Method and apparatus for voice mail notes'",
+      "US5889840 'Voice mail reply command system'",
+      "US20140343937 'Interrupt mode for communication applications'",
+      "Google Play: 'ReplyVoice' (com.nibrasapps.ses) and 'Voice Reply: Hands-Free Chat' (com.salman.handsfreechat), seen by name only",
+      "EscutaZap (Apple store, Brazil, id6479568542)",
+      "Roads Audio: Voice Threads (Apple store, id6443961864)",
+      "SpokenLoop's app behind its sign-in: whether playback goes on by itself after a reply"
+     ],
+     "searches_used": 28
+    }
+   }
+  ],
+  "W3": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c3-w3.md",
+     "idea": "W3. The article with what you already know greyed out",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "read smart (Chrome extension)",
+       "does": "Same job, matched by meaning. It takes what you read earlier from a memory service, then rewrites the open article to remove what you already know and stress what is new. It rewrites the page instead of greying it in place, and it needs the user's own two service keys.",
+       "use": "7 users worldwide (the Chrome store gives no country split), no ratings, version 1.2, updated 9 July 2025. First release date not shown. ExtScope shows it down 2 users in a week, December 2026.",
+       "address": "https://chromewebstore.google.com/detail/read-smart/olnlgaelfmochoclgedpdijpillcjcmj"
+      },
+      {
+       "name": "Sotome and Aida, University of Tokyo: detecting and showing already-read contents in web browsers",
+       "does": "The exact mechanism. A Firefox extension records what you read, compares it with later pages on other sites, and restyles the repeated parts. One listed style moves the text colour towards the background, which is greying. Several news sites covering one event is a named use. It matches letters, not meaning.",
+       "use": "Research prototype, 10 March 2017. No public release found and no user study.",
+       "address": "https://ipsj.ixsq.nii.ac.jp/record/178275/files/IPSJ-DC17104009.pdf"
+      },
+      {
+       "name": "Smarticles, Guardian Mobile Innovation Lab",
+       "does": "A story page that showed returning readers only the parts new to them, judged from their last visit. One paper's own stories only, not across papers.",
+       "use": "Three trials of about three days each, 2017-18: 11,295, 1,214 and 6,685 users. The lab wrapped up in March 2018.",
+       "address": "https://www.niemanlab.org/2018/02/what-the-guardian-has-learned-trying-to-build-a-more-intelligent-story-format-one-that-knows-what-you-know/"
+      },
+      {
+       "name": "NewsGator: News Aggregator (iPhone, iPad, Mac)",
+       "does": "Merges every article on one event into a single story with a living summary, so you 'read each event only once'. Runs on the device. Works on whole stories, not on sentences of the original page.",
+       "use": "Ratings: US 1, UK 0, Japan 0. First released 10 October 2026, updated 11 December 2026.",
+       "address": "https://apps.apple.com/app/id6816198546"
+      },
+      {
+       "name": "NewsJunkie (Microsoft Research)",
+       "does": "Ranks whole articles by how new they are compared with what the user has read. Does not mark sentences.",
+       "use": "Research system, 2004. No public product found.",
+       "address": "https://archives.iw3c2.org/www2004/proceedings/docs/1p482.pdf"
+      },
+      {
+       "name": "Nunus, Fresh News, Fresh Fresh, Already Seen (Firefox)",
+       "does": "Grey or fade headlines, links or page items already seen. Not article sentences, and not across papers.",
+       "use": "Firefox daily users, December 2026: 0, 0, 0 and 3. Created 2026, 2020, 2018 and 2019.",
+       "address": "https://addons.mozilla.org/en-US/firefox/addon/nunus"
+      }
+     ],
+     "claimed_change": "The claim is that small models on the reader's own machine can now compare sentences by meaning. The idea's researcher marked this as untested, and it was not tested here. It would touch the obstacles the 2017 Tokyo paper states: about 3 minutes a page inside the browser, comparison by letters only, and the privacy of sending one's reading to a server. But read smart already matches by meaning, through online services, and has 7 users.",
+     "history": "Tokyo, 2017 (paper read in full): Sotome and Aida built the extension. They wrote that the browser-only version could take tens of seconds to minutes and was not a practical system. With a server it took about 2 seconds, which raised privacy concerns. They ran no user trial, and no release was found.\nThe Guardian, 2017-18: Smarticles was tried three times. The lab, funded by a 2.6 million dollar Knight Foundation grant, 'wrapped up its work' in March 2018. Why the format was not continued is not known, because the closing article does not mention it.\nread smart, updated July 2025: still listed, 7 users.\nCirca, named by the idea's researcher, closed in June 2015. Its founder said it could not 'close a significant investment prior to becoming resource constrained' and called the audience 'modest'. The source does not say Circa tracked what each reader knew.",
+     "missing_part": "Nothing found does all of this together: grey sentences in place, by meaning, across papers, on its own, with no service keys, starting from browser history. That is a better version of read smart and the Tokyo prototype, not a new thing.",
+     "need_evidence": "For: in the Guardian trials, 77% of those who answered found it useful to see only what was new to them. 92% found the format as useful as normal articles or more so, and 69% wanted more stories in it. Only 15-25% of people sent the survey answered, by their own choice. NewsGator's maker says he was 'tired of skipping articles I had already read somewhere else' (October 2026).\nAgainst: the public tools nearest to the idea have 0 to 7 users. The one quoted complaint (Hacker News, 11 September 2019) is real, but it comes from someone asking for a weekly digest. No payments or votes were found.",
+     "studies": [
+      {
+       "citation": "Sotome T., Aida H., A Study of Methods for Detecting and Showing Already-read Contents in Web Browsers, IPSJ SIG Technical Report, Vol.2017-IFAT-125 No.9, 10 March 2017 (in Japanese)",
+       "read_in_full": true,
+       "who_and_how_many": "No human subjects. Test pages were a Wikipedia article and a site that republishes it.",
+       "measured": "Whether copied text was detected, and how long detecting and restyling took",
+       "result": "By page element, all copied content was detected. By punctuation unit, only about 2 in 10 pieces were. The browser-only version took about 172 seconds a page, and the server version about 2 seconds.",
+       "limits": "Tested on copied text, not reworded news. Compares letters, not meaning. The authors say a trial with a broad range of people is still needed to judge the display."
+      },
+      {
+       "citation": "Gabrilovich E., Dumais S., Horvitz E., Newsjunkie: Providing Personalized Newsfeeds via Analysis of Information Novelty, WWW 2004",
+       "read_in_full": false,
+       "who_and_how_many": "111 judgements on 12 news topics, about 9-10 per topic",
+       "measured": "Which set of articles people judged most novel after reading a first story",
+       "result": "Both novelty measures beat time order (p < 0.001).",
+       "limits": "Main sections read, not every page. The authors call it preliminary. It ranks whole articles, not sentences, and they warn that novelty scores should not be the only selection criterion."
+      },
+      {
+       "citation": "Guardian Mobile Innovation Lab, report on three Smarticles trials, Nieman Lab, February 2018",
+       "read_in_full": false,
+       "who_and_how_many": "11,295, 1,214 and 6,685 users in three trials. 15-25% of those surveyed answered.",
+       "measured": "Self-reported usefulness and satisfaction",
+       "result": "77% found seeing only what was new to them useful. 92% found the format as useful as normal articles or more so.",
+       "limits": "Read through the page tool's detailed extract. Written by the makers, with self-chosen answerers, trials of about three days, and one paper's own stories."
+      }
+     ],
+     "strongest_form": "Not 'never done'. At most it is a refinement. When you open a second article about the same event, a strip says, for example, '4 of 31 sentences are new to you'. The rest is greyed in place and never hidden, and a sentence is never greyed if a number, name or date in it differs. It works on the reader's own machine and starts from browser history. That suits heavy news readers at a computer and is thin for most people. It does not meet 'tried but failed' either: the best-tested attempt ended for an unknown reason, and read smart, which already works by meaning, has 7 users.",
+     "argument_against": "It has been built at least twice, and almost nobody uses the public version. It also cannot really know what is new to the reader. It sees only pages opened in that browser, not what was heard, watched or read in an app, and not whether an opened page was actually read. A wrongly greyed sentence could hide the one changed fact. Story-merging news apps already deal with the repetition by showing each event once: Particle has 1,274 US ratings, 125 UK and 16 in Japan.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3,
+     "where_looked": "About 23 web searches in English, Japanese, German, Chinese and Spanish. Mozilla's add-on interface (5 wordings and 4 look-ups). Chrome store pages. GitHub repository search (about 15 wordings, nothing relevant). Hacker News search. Apple's store: two US searches before it refused, then look-ups by id in the US, UK and Japan. One patent search. Google Play was not searched directly.\nAnswers to the judges: the store page of Marshall Kirkpatrick's 'What's Up With That?' (441 users, 5.0 from 3 ratings, updated 20 December 2026) says it highlights 'game-changing details' and says nothing about earlier reading. The NewsArc launch report (Axios, 5 August 2025) describes no such marking, but NewsArc's own pages were not opened. Nobody has shown that a tool can judge correctly what is new to a reader.",
+     "could_not_open": [
+      "US patent 8881007, visual cues for an ordered set of documents (page tool refused, shared limit used up)",
+      "Google's help page on its assistant in Chrome, 16716225 (same reason), so whether a large assistant does this from browsing history when asked is not settled",
+      "Apple store search after two queries (refused, error 403)",
+      "Wikipedia's page on Circa News (rate limit)"
+     ],
+     "leads_not_opened": [
+      "US patent 7293019 (NewsJunkie) and US application 20050138540 (user-specific document change highlighting)",
+      "The Guardian lab's Medium posts on Smarticles, which may say why it stopped",
+      "twit.tv and siliconflorist articles on What's Up With That?",
+      "NewsArc press release on Business Wire",
+      "WWW 2017 companion paper p311",
+      "Obsidian plugins knowgrove and nutegg",
+      "Apple store apps Ripple News, KeepMePosted Platipus, Signal News, Mor",
+      "read smart's developer site, anunay.dev"
+     ],
+     "searches_used": 23
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c3-w3-second.md",
+     "idea": "W3. The article with what you already know greyed out",
+     "verdict": "few users",
+     "claimed_change": "The claim is that small models on the reader's own machine can now compare sentences by meaning. This is partly borne out: DejaRead (June 2026) already records what you really read and matches it by meaning on the device. It has 5 users. The change eases speed, cost and privacy. It does not touch low demand, reading inside apps, or the fact that people themselves disagree on which sentences are new.",
+     "nearest": [
+      {
+       "name": "read smart (Chrome extension)",
+       "does": "Same job, matched by meaning. It takes earlier reading from a memory service and rewrites the open article. Found and opened by the first test; not reopened here.",
+       "use": "7 users worldwide, no ratings (first test's figure)",
+       "address": "https://chromewebstore.google.com/detail/read-smart/olnlgaelfmochoclgedpdijpillcjcmj"
+      },
+      {
+       "name": "Sotome and Aida, University of Tokyo, 2017 prototype",
+       "does": "Records what you read and marks already-read content on later pages, across sites, comparing by letters. Found by the first test.",
+       "use": "Research prototype. No release and no user trial found by the first test."
+      },
+      {
+       "name": "What's Up With That? (Marshall Kirkpatrick)",
+       "does": "Marks what is really new in an article against the state of its field. TWiT reports a 'Personal Research Memory' of articles you analysed, so later ones can be checked against them. It covers only articles you choose to analyse, and no page found says it greys text.",
+       "use": "Chrome: 441 users, 5.0 from 3 ratings, updated 20 December 2026 (worldwide). Firefox: 45 daily users.",
+       "address": "https://chromewebstore.google.com/detail/whats-up-with-that/ehlhamminealbhbdneajefojgidklleo"
+      },
+      {
+       "name": "DejaRead (Chrome extension)",
+       "does": "Records pages you really spend time on and indexes key passages by meaning on the device, for search. It has the memory half of the idea but does not mark new articles.",
+       "use": "5 users, no ratings, version 1.0.2, 1 June 2026 (worldwide)",
+       "address": "https://chromewebstore.google.com/detail/epoedmegjmgikegmepmnfcemhneejkpe"
+      },
+      {
+       "name": "Mark Price's 'My Knowledge Base' prompt",
+       "does": "A method, not a program. A large assistant holding your own notes is asked 'Is it new to me?' about an article and returns the ideas new to you.",
+       "use": "Published 16 December 2026; no counts shown",
+       "address": "https://profmarkprice.substack.com/p/stop-reading-everything-start-reading"
+      },
+      {
+       "name": "Tell Me More (Iacobelli, Birnbaum, Hammond, 2010)",
+       "does": "Given one news story, finds stories from other sources and picks out the snippets that add new information. The same comparison across papers, turned the other way.",
+       "use": "Research prototype; abstract only read",
+       "address": "https://doi.org/10.1145/1719970.1719982"
+      }
+     ],
+     "missing_part": "No product found greys sentences in place, by meaning, across papers, by itself, starting from browser history. That gap is one of display and convenience. The memory, the matching and the 'new to you' output each already exist separately.",
+     "history": "Tell Me More (2010, abstract only) picked out new information across news sources. The Tokyo prototype (2017) was never released as far as the first test found.\n\nGuardian Smarticles (2017-18): three runs of about three days with 11,295, 1,214 and 6,685 users, each run by a team of four. The lab's own Medium post, opened here, says it 'will keep adjusting and testing the format beyond these three experiments' and that two more were run. It does not say why the work stopped, so the cause of the end stays unknown.\n\nKaffae (Firefox, 2019-2020) recorded reading by itself and pointed to similar articles read before. It now has 1 daily user. SeenIt Gray News (April 2025) greys items already seen and has 0 daily users.",
+     "need_evidence": "For: in the Guardian trials 77% of those who answered found it useful to see only what was new to them, and 92% found the format as useful as articles or more so. Only 15-25% of those asked replied. Mark Price's post of 16 December 2026 states the same wish.\n\nAgainst: in the same trials only 63% were satisfied with what they found on each return, and no return-visit figure was published. The lab said people rarely go back to an article. Every public tool close to the idea has 0 to 7 users; the busiest relative, which does a different main job, has 441. No payments or votes were found.",
+     "studies": [
+      {
+       "citation": "Soboroff I., Harman D., Novelty Detection: The TREC Experience, 2005, https://aclanthology.org/H05-1014/",
+       "read_in_full": false,
+       "who_and_how_many": "50 topics in 2003 and 50 in 2004 from newswire, each judged separately by two people",
+       "measured": "Whether people agree on which sentences are relevant and new in a stream of articles, and how well systems find them",
+       "result": "Median agreement on new sentences was 0.56 in 2003 and 0.35 in 2004 (events 0.65 and 0.45). In 2004 systems marked 41% of sentences new, the human judge 8.4%. When given the relevant sentences, most systems did only slightly better than calling everything new.",
+       "limits": "Read through the page tool's detailed extract. Methods are 20 years old. 'New' was tied to 'relevant to a topic', and it was not one person's own reading history."
+      },
+      {
+       "citation": "Guardian Mobile Innovation Lab, three Smarticles trials: Nieman Lab, 27 February 2018, and the lab's own Medium post",
+       "read_in_full": false,
+       "who_and_how_many": "11,295, 1,214 and 6,685 users in three runs of about three days; 15-25% of those surveyed answered",
+       "measured": "Page views, notification sign-ups and survey answers",
+       "result": "77% found seeing only what was new useful; 92% found it as useful as articles or more so; 69% wanted more stories this way; 63% were satisfied with what they found on each return; 3.5-11% of eligible readers signed up for notices.",
+       "limits": "Read through the page tool's detailed extracts. Written by the makers, self-chosen answerers, one paper's own hand-built stories. No return-visit or time-spent figures."
+      },
+      {
+       "citation": "Iacobelli F., Birnbaum L., Hammond K., Tell me more, not just 'more of the same', 2010, doi 10.1145/1719970.1719982",
+       "read_in_full": false,
+       "measured": "A preliminary evaluation of a system that finds new information in other papers' stories",
+       "result": "The authors say that sorting new information by kind (quotes, people, figures) is more useful than a plain new or not-new mark.",
+       "limits": "Abstract only; preliminary evaluation by its makers."
+      }
+     ],
+     "strongest_form": "When you open a second article about an event you have already read about, a strip says how many sentences look new and marks those. A sentence is never greyed if a name, number or date in it has changed. Everything runs on your own device and starts from browser history. This is a refinement of read smart and the Tokyo prototype for heavy news readers at a computer. It is not a never-done idea and not broadly useful, and nothing shows the earlier attempts failed for a reason that has now gone, so it does not fit the second group either.",
+     "argument_against": "It has already been built in weak forms and almost nobody uses them. There is also no agreed right answer to grey against: in the TREC trials two people agreed on which sentences were new only about 35-56% of the time. The tool cannot see what was read in apps, heard or watched. A wrongly greyed sentence could hide the one changed fact. A person who wants this can already ask an assistant that holds their notes.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3,
+     "where_looked": "20 web searches in English, Japanese, Chinese, German, Korean and French, including one limited to Google Play and one for patents. Mozilla's add-on interface: 10 wordings and 3 look-ups. GitHub repository search: 26 wordings, nothing relevant. Hacker News search: 12 wordings. Apple look-ups by id; Apple's search refused 4 of 5 queries. OpenAlex: 7 topic searches plus the lists of papers citing the TREC and Newsjunkie studies. arXiv: a few queries. 12 pages opened with the page tool. Chinese and Korean stores were reached only through web search.",
+     "searches_used": 20,
+     "leads_not_opened": [
+      "US patent 6370551, displaying references to a user's document browsing history within a new document (closest patent title found)",
+      "US patent 7293019 (NewsJunkie) and US application 20050138540",
+      "siliconflorist article on What's Up With That?",
+      "NewsArc press release",
+      "Google Play apps newswipe and Newsfacts.info",
+      "NewsBlur's story clustering post (March 2026)",
+      "The nature of novelty detection (2006)",
+      "Obsidian plugins knowgrove and nutegg"
+     ],
+     "could_not_open": [
+      "US patent 8881007 (not retried; page budget was used up for much of the session)",
+      "Ripple: Personalized AI News (Apple's lookup returned nothing in five countries)",
+      "Apple store search (4 of 5 queries refused)",
+      "Last sixth of US20080141126A1 (abandoned; the part read is about paced highlighting, not already-read text)"
+     ]
+    }
+   }
+  ],
+  "W13": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c4-w13.md",
+     "idea": "W13 The night you can hear",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Sono - Time Telling by Sound (RCR Solutions)",
+       "does": "The same principle. Any of the 24 hours gets its own ambient sound, with a crossfade on the hour, and it plays with the phone locked. The maker calls it a 'glance-free sense of time'. Version 2.0 includes Night Insects and Dawn Chorus, so the idea's ordinary day can be set up by hand (inference from the store text; the app was not run). Missing: counting back from a rising time, and gradual change within the night.",
+       "use": "Ratings on 26 December 2026: US 1, UK 3, Germany 0, Japan 0. First version 5 October 2014, latest 3 November 2026. US$0.39.",
+       "address": "https://apps.apple.com/app/id920781402"
+      },
+      {
+       "name": "Ambient Clock & Alarm (AmbiClock), Android",
+       "does": "The same promise to the same sleeper, by light instead of sound: 'Wake up in the middle of the night and want to know you still have time to keep sleeping without stressing out about the time?' The screen edge goes from green (plenty of time) to orange to red, by minutes or by percentage of the time remaining. The eyes must be open.",
+       "use": "50+ installs on Google Play (US page, one worldwide count). Dates on the page: 2 June 2026 (apparently the release) and 4 December 2026 (update).",
+       "address": "https://play.google.com/store/apps/details?id=com.ambiclock"
+      },
+      {
+       "name": "Drowze: Sleep Sounds & Relax, 'Sleep Journeys'",
+       "does": "'Multi-phase timelines that change through the night', each segment with its own sound mix, light colour and duration, with crossfades. Not tied to a rising time in its text, and not offered as a way to know the time.",
+       "use": "Ratings on 26 December 2026: US 9, UK 0, Germany 0, Japan 0. First version 16 March 2026, latest 12 December 2026.",
+       "address": "https://apps.apple.com/us/app/id6760303814"
+      },
+      {
+       "name": "ZZZZ - Go back to sleep",
+       "does": "Shows only 'ZZZZ' until shortly before your own rising time (45 minutes by default), so you know there is still time without seeing the hour. Screen only.",
+       "use": "Ratings: US 3, UK 0, Germany 0, Japan 0. First version 30 January 2015, last 16 December 2016.",
+       "address": "https://apps.apple.com/us/app/id960288055"
+      },
+      {
+       "name": "Endel",
+       "does": "Takes your wake-up time and plays a sleep soundscape all night, but by its help page the waking change begins only five minutes before. No page found says the sound tells how much night is left.",
+       "use": "Ratings on 26 December 2026: US 34,023, UK 3,584, Germany 5,110, Japan 2,096. First version 21 June 2018, latest 21 December 2026.",
+       "address": "https://endel.zendesk.com/hc/en-us/articles/4402033723154-You-want-to-use-Endel-as-an-alarm"
+      },
+      {
+       "name": "Soundscape clock (Ismailogullari and Ziemer, ICAD 2019)",
+       "does": "Published prototype: a changing nature scene that lets listeners tell the rough time of day without looking. Made for offices, not for sleep.",
+       "use": "Research demo only. The authors say it still 'has to be evaluated by users'.",
+       "address": "https://doi.org/10.21785/icad2019.034"
+      }
+     ],
+     "missing_part": "No ready-made setting was found that counts the night's sound back from the person's own rising time and shades it gradually, and says so. That is one setting on top of products that already exist.",
+     "claimed_change": "None is claimed, and none was found. Changing a sound by the hour with the phone locked has been on sale since 2014.",
+     "history": "Sono has offered hourly ambient sounds since October 2014 and was rebuilt in November 2026, with 0 to 3 ratings per country looked up. ZZZZ (2015 to 2016) hid the time until near rising and got 3 US ratings. Circlo (2012 to 2017) had an ambient soundtrack that followed the time of day and has 5 US ratings. A 2019 conference paper described a nature-soundscape clock. No maker or author gives a cause for the small use, so the cause is not known. 'Tried but failed' therefore cannot be documented, and nothing new was found that touches a cause.",
+     "need_evidence": "Small but real. One direct request was found, which the idea's researcher had missed. On Ask MetaFilter, 8 January 2021, someone wrote: 'I need to know whether it's before or after 4am, without knowing anything else about the time.' About eleven people answered, the most liked answer (32) being children's 'OK to wake' clocks. The asker was satisfied with a small light on a timer under a cover, and nobody proposed sound. Makers' own words show they know the want: AmbiClock, ZZZZ, and MoonDial ('wondering how much time you have left to sleep'; US 297, UK 42, Germany 10 ratings, but it simply shows the time). Against it, direct attempts have only 0 to 5 US ratings or about 50 installs. The Ohayon counts are quoted correctly (35.5% of 8,937 Americans wake at least three nights a week; 16.1% of 22,740 Europeans have trouble resuming sleep). They measure waking, not a wish to know how much night is left.",
+     "studies": [
+      {
+       "citation": "Tang, Schmidt, Harvey 2007, Sleeping with the enemy: clock monitoring in the maintenance of insomnia, doi 10.1016/j.jbtep.2005.07.004",
+       "read_in_full": true,
+       "who_and_how_many": "Experiment 1: 30 good and 30 poor sleepers. Experiment 2: 38 people with diagnosed insomnia. Oxford, UK.",
+       "measured": "Pre-sleep worry and time to fall asleep (diary and wrist movement) when told to watch a clock, against not looking (1) or watching a look-alike display of random digits (2).",
+       "result": "Experiment 1: clock watchers worried more and took longer by diary (33 against 8 minutes for good sleepers, 60 against 35 for poor) and by wrist movement (10.0 against 7.3 and 24.2 against 12.8). Experiment 2: more worry about not getting enough sleep (4.7 against 1.9 of 10) and longer by diary (36.6 against 23.9 minutes), but no difference by wrist movement (12.3 against 12.8).",
+       "limits": "About falling asleep at bedtime, under instruction, with exact minutes, on one night. Not about waking at night or a rough cue. The authors call the objective results mixed and the sample small."
+      },
+      {
+       "citation": "Dawson et al. 2023, Use of Sleep Aids in Insomnia: The Role of Time Monitoring Behavior, doi 10.4088/PCC.22m03344",
+       "read_in_full": true,
+       "who_and_how_many": "4,886 adult patients of one private sleep centre in New Mexico, 2003 to 2013",
+       "measured": "Questionnaires on clock-watching and its frustration, insomnia severity, and use of sleep medication",
+       "result": "Clock-watching and the frustration with it went with worse insomnia and, through that, more sleep medication. The authors name the mental sums about 'sleep still to be achieved' as part of the harm, and cite the standard advice to turn the clock around or remove it.",
+       "limits": "Self-report and cross-sectional; the authors say it 'cannot address causality'. They think frustration matters at least as much as the behaviour, which leaves a small opening for a gentler cue."
+      },
+      {
+       "citation": "Ismailogullari and Ziemer 2019, Soundscape clock: soundscape compositions that display the time of day, ICAD 2019, doi 10.21785/icad2019.034",
+       "read_in_full": true,
+       "who_and_how_many": "No participants",
+       "measured": "Nothing; a design and a 12-minute demo",
+       "result": "Four nature scenes stand for four quarters of a 12-hour clock, a bell gives the hour and birdsong the quarter hour.",
+       "limits": "Not tested with users; meant for offices by day."
+      },
+      {
+       "citation": "Ohayon 2008, doi 10.1016/j.jpsychires.2008.02.001, and Ohayon 2009, doi 10.1016/j.jpsychires.2009.01.011",
+       "read_in_full": false,
+       "who_and_how_many": "8,937 American adults; 22,740 people in five European countries, by telephone",
+       "measured": "Frequency of night waking; difficulty resuming sleep",
+       "result": "The figures quoted in the idea match the abstracts (read through PubMed).",
+       "limits": "Abstracts only. Neither abstract mentions knowing the time at night."
+      }
+     ],
+     "strongest_form": "A free track or setting inside an existing sleep-sound app: say when you get up, and the birds come only in the last hour, so no birds means go back to sleep. One cue, good news by default, and no measure of how much is left. It is a pleasant feature rather than a candidate of its own. It would first need a small test with people who wake at night, comparing the same sound with and without the cue.",
+     "argument_against": "The principle has been on sale since 2014 with almost no ratings, and nothing has changed since. No study was found showing that knowing the night is young calls people back to sleep. The nearest experiment and standard advice point towards hiding the time, and a cue that shades steadily towards morning supplies the very input for counting the sleep still left. The one person found asking for it was content with a cheap light on a timer. Any sleep-sound app could add it as one track.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3,
+     "where_looked": "22 web searches in English, German, Japanese and Chinese, including two for patents. Apple store search (6 of 11 queries refused) and record look-ups in the US, UK, Germany and Japan. Five Google Play pages, GitHub (6 queries), Hacker News (3 queries), PubMed, and the help pages of Endel and site of Drowze. Not covered: browser add-on stores, running any of the apps, and asking a large assistant for it. Fairly sure (about 8 of 10) that no widely used product does the exact thing. An unknown tiny copy is quite possible, since neither store can be searched completely.",
+     "searches_used": 22,
+     "could_not_open": [
+      "Wakey, Wakey (App Store 1170282194): the record look-up returned nothing and the page tool was over its shared budget",
+      "comebacktoyourbody.substack.com, 'What to Do at 3 a.m. Instead of Checking the Time': page tool over budget",
+      "Sleep Defender (907737933) and Sleep Clock (499640006): no record returned by the look-up",
+      "Six Apple store search queries refused with error 403"
+     ],
+     "leads_not_opened": [
+      "Wakey, Wakey, Microsoft Store page 9nblggh5v7sr",
+      "Drowze inside the app: how long the ten Sleep Journeys last and whether one ends at dawn",
+      "Noctura inside the app: whether 'evolve with the hour' can be heard as the time",
+      "Chronoroom Clock: peripheral time awareness through sound localization (ICAD 2011)",
+      "myNoise 'From Darkness to Dawn'",
+      "British Library Sound Archive 'From Dusk Until Dawn' (NTS)",
+      "earth.fm long-form listening recordings",
+      "Sleep-audio patents seen by title only: US4047377, US10963146, US10653856, US11420011"
+     ]
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c4-w13-second.md",
+     "idea": "W13. The night you can hear",
+     "verdict": "few users",
+     "claimed_change": "None is claimed and none was found. Changing a sound by the hour with the phone locked has been on sale since 2014 (Sono). A soundscape that turns to morning birds before the sleeper's own set wake time was described in a patent with a 2016 priority date.",
+     "nearest": [
+      {
+       "name": "Sono - Time Telling by Sound (RCR Solutions)",
+       "address": "https://apps.apple.com/app/id920781402",
+       "does": "Same principle. Its store text says it 'turns a changing ambient soundtrack into a glance-free sense of time'. Any of the 24 hours gets a sound, with a crossfade. The sounds include Night Insects and Dawn Chorus, and it can play with the phone locked. It is set up by hand and not counted back from a rising time.",
+       "use": "Ratings on 26 December 2026: US 1, UK 3. First version 5 October 2014, updated 3 November 2026."
+      },
+      {
+       "name": "US11420011B2 'Sleep assistance device' (Bose, now held by Drowsy Digital, maker of Ozlo Sleepbuds)",
+       "address": "https://patents.google.com/patent/US11420011",
+       "does": "NEW FIND. Before the set wake time, a gentle wake-up slowly changes the masking sound: 'sound records associated with morning songbirds are introduced', taking the place of owls or crickets. The purpose is to wake the sleeper. It does not say that a person who wakes can tell how much night is left.",
+       "use": "Priority 16 September 2016, granted 23 August 2022. Whether this feature shipped is unknown. The Ozlo app's store text does not mention it; ratings: US 3,095, UK 291, Germany 55, Japan 4 (26 December 2026)."
+      },
+      {
+       "name": "Drowze: Sleep Sounds & Relax, 'Sleep Journeys'",
+       "address": "https://getdrowze.app/",
+       "does": "'Multi-phase timelines that change through the night', each segment with its own sound mix, light colour and duration. Neither the site nor the store text says that one ends at dawn or tells the time.",
+       "use": "US 9, UK 0 ratings (26 December 2026). First version 16 March 2026."
+      },
+      {
+       "name": "Nocturne: Sleep Sounds That Never Loop",
+       "address": "https://apps.cihat.dev/blog/sleep-sounds-snore-tracker-app/",
+       "does": "'12 scenes that change slowly all night', plays to morning, with a wake window and a rising sunrise sound. The time itself is shown on a dim bedside clock.",
+       "use": "Use unknown: not found in Apple's store search. Blog post dated 15 October 2026."
+      },
+      {
+       "name": "Noctura: Sleep Sounds & Focus",
+       "address": "https://apps.apple.com/us/app/noctura-sleep-sounds-focus/id6786475727",
+       "does": "Generated soundscapes that 'evolve with the hour', and a sound that swells before the alarm. It does not claim to tell the time.",
+       "use": "US 0, UK 0 ratings (26 December 2026). First version 2 August 2026."
+      },
+      {
+       "name": "SleepBetter.ai: Sleep Sounds",
+       "address": "https://apps.apple.com/us/app/sleepbetter-ai-coach-sounds/id6761134842",
+       "does": "'Choose All night to fade near your wake-up time', plus a Sleep Journey that changes as you listen. The sound is tied to the rising time, but no time cue is claimed.",
+       "use": "US 2 ratings (26 December 2026). First version 26 March 2026."
+      }
+     ],
+     "missing_part": "No product was found that joins the two known parts and says so: a sound counted back from your own rising time, offered as a way to hear, on waking at night, how much of it is left. That is a new sentence about known parts, not a new product.",
+     "need_evidence": "No new request for this was found in English, Japanese, Chinese, Korean or German searches, beyond the one 2021 Ask MetaFilter question that the first test reports. Clock-watching itself is common among poor sleepers. According to PubMed abstracts, about 25% of 96 insomnia patients scored above the good-sleeper cut-off for time monitoring (Vochem 2019, https://doi.org/10.1016/j.sleep.2019.01.022). In 548 Koreans, time monitoring went with insomnia severity, r = 0.59 (Chung and Krakow 2026, https://doi.org/10.1016/j.sleep.2025.108741). These are associations. They support hiding the time at least as much as telling it softly. Direct or near attempts have 0 to 9 US ratings.",
+     "history": "Sono has offered hourly ambient sounds as a way to tell time since October 2014, was rebuilt in November 2026 and is still on sale with 1 US and 3 UK ratings. Bose described the crickets-to-songbirds change before a set wake time in a patent with 2016 priority. The patent now belongs to the Ozlo Sleepbuds maker, and whether the feature shipped is unknown. A 2019 conference paper described a nature-soundscape clock for offices with no user test. No maker's account of an end or a failure was found, so 'tried but failed' cannot be documented. Why nobody joined the parts (inference): sound makers use the morning change to wake people, and sleep advice is to hide the time. Nothing technical was missing.",
+     "studies": [
+      {
+       "citation": "Rahman et al. 2020, Manipulating sleep duration perception changes cognitive performance, J Psychosom Res, https://doi.org/10.1016/j.jpsychores.2020.109992 (via PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "16 healthy adults, mean age 24.2, in a laboratory, 8 against 8 in each comparison",
+       "measured": "Reaction time, sleepiness and brain waves by day, after false clocks implied 8 or 5 hours in bed",
+       "result": "Reactions were up to about 22 ms slower when people believed they had slept less. Felt sleepiness did not differ. About 81% reported the sleep length the clock implied.",
+       "limits": "The authors call it preliminary and exploratory. They say the effect was mostly one way: believing in short sleep harms, but it is not clear that believing in long sleep helps. It did not test falling back asleep."
+      },
+      {
+       "citation": "Woods et al. 2009, The clock as a focus of selective attention in primary insomnia, Behav Res Ther, https://doi.org/10.1016/j.brat.2008.12.009 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "22 people with insomnia and 22 normal sleepers",
+       "measured": "Reaction times to clock times shown on a computer screen",
+       "result": "People with insomnia were slower to turn their attention away from the clock (p<0.05).",
+       "limits": "Abstract only. A screen task, not a night in bed."
+      },
+      {
+       "citation": "Tang, Schmidt, Harvey 2007, Sleeping with the enemy, J Behav Ther Exp Psychiatry, https://doi.org/10.1016/j.jbtep.2005.07.004 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "30 good and 30 poor sleepers; then 38 people with primary insomnia",
+       "measured": "Worry before sleep and time to fall asleep while watching a clock",
+       "result": "Clock watchers worried more and reported taking longer to fall asleep.",
+       "limits": "Abstract only here; the first test read it in full. It is about bedtime, not waking in the night."
+      },
+      {
+       "citation": "Ismailogullari and Ziemer 2019, Soundscape Clock, ICAD 2019, https://repository.gatech.edu/server/api/core/bitstreams/265c7be8-e098-46cf-9f34-969c12862f2f/content",
+       "read_in_full": false,
+       "who_and_how_many": "No participants",
+       "measured": "A design and a demonstration only",
+       "result": "Nature scenes, bells and birdsong show the time of day. Offices are named as the main use.",
+       "limits": "No user test. Read through a page tool that summarises."
+      }
+     ],
+     "strongest_form": "One free track or switch inside an existing sleep-sound app: birds only in the last hour before you get up, so no birds means go back to sleep. It is a pleasant feature, not a candidate of its own. It would first need a small test with people who wake at night, comparing the same sound with and without the cue.",
+     "argument_against": "Both halves are old: Sono has sold time by ambient sound since 2014 to almost nobody, and a 2016 Bose patent already describes crickets giving way to songbirds before the sleeper's own wake time. Nothing has changed since. No study was found showing that knowing the night is young helps anyone fall asleep again. The nearest evidence points to hiding the time, and suggests that believing you have slept little does harm. Any sleep-sound app could add this as one track.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3,
+     "where_looked": "20 web searches in English, Japanese, Chinese, Korean and German, including patents, adult 'OK to wake' clocks, Hatch, myNoise and iPhone Shortcuts. Apple store search (13 queries, 5 refused, both Japanese ones among them) and store texts of about 45 apps, many first released in 2026. GitHub (12 queries), Hacker News (5 queries) and PubMed. Six pages opened with the page tool: Noktis, Drowze, Nocturne, Soundscape Clock, DreamTide on Google Play, and the Bose patent. Google Play was reached only through web search and that one page. Confidence that the verdict is right: 8 of 10.",
+     "could_not_open": [
+      "Claims of US11420011: the page tool's copy ends before them",
+      "Wakey, Wakey (App Store 1170282194), Sleep Defender (907737933) and Sleep Clock (499640006): no record returned in the US or UK",
+      "Chronoroom Clock (ICAD 2011): searched twice, no text found",
+      "Apple forum thread on Background Sounds shortcuts (discussions.apple.com/thread/255295193): redirected to the support home page"
+     ],
+     "leads_not_opened": [
+      "Inside Drowze: what the ten Sleep Journeys contain and whether one ends at dawn",
+      "Whether Bose Sleepbuds or Ozlo ever shipped the songbird change before waking",
+      "myNoise 'From Darkness to Dawn' (mynoise.net/NoiseMachines/acousticDroneAmbientMusic.php)",
+      "iPhone Shortcuts: a time-of-day automation that changes the built-in Background Sound",
+      "Wakey, Wakey, Microsoft Store page 9nblggh5v7sr",
+      "comebacktoyourbody.substack.com, 'What to Do at 3 a.m. Instead of Checking the Time'",
+      "Patents seen by title only: US4047377, US5243568 (Bioclock), US6888779, US10384032, US10963146, US10653856",
+      "TU Wien thesis 2025 (Stoschitzky), truncated title about a prototype of a smart device",
+      "British Library 'From Dusk Until Dawn' (NTS) and earth.fm long recordings"
+     ],
+     "searches_used": 20
+    }
+   }
+  ],
+  "W15": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c5-w15.md",
+     "idea": "W15. Your own channel: the television plays your own old phone videos continuously, with sound and with nothing to choose",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Home Video Channel (Sebastian Marek Birlet / Banana Systems)",
+       "address": "https://apps.apple.com/au/app/home-video-channel/id6760552052",
+       "does": "Apple TV app that 'turns your Apple TV into a continuous stream of videos from your personal media library'. Plays at random or in sequence, with channels for people, places, albums, dates and seasons, and a minimum length filter. Needs the owner's own Immich home server. Code is open.",
+       "use": "0 ratings in the US, UK, Germany, Japan and Australia on 26 December 2026. First version 22 March 2026, latest 18 September 2026. US$4.99. 7 stars on GitHub."
+      },
+      {
+       "name": "Reel Time by Chatbooks",
+       "address": "https://apps.apple.com/us/app/id1484884781",
+       "does": "Phone app that picks videos from the camera roll and 'strings them together (at random) for an endless video stream of family fun'. AirPlay to a television. Nothing to choose.",
+       "use": "29 US ratings (average 4.69), 2 in Canada, 0 in the UK, Germany and Australia on 26 December 2026. First version 15 May 2020, last version 30 May 2020. Still listed, free."
+      },
+      {
+       "name": "Cassette: Home Video Player (Creative Interactions Limited)",
+       "address": "https://apps.apple.com/us/app/id6475023019",
+       "does": "Groups the phone's own videos into tapes by year and album, then 'autoplays through your content', with AirPlay to a nearby screen. Recently added 'limit clip duration'. You choose a tape. No Apple TV version is listed.",
+       "use": "Ratings on 26 December 2026: US 223 (average 4.86), Germany 33, UK 26, Australia 20, Canada 18, France 9, Japan 5. First version 12 August 2025, latest 10 October 2026."
+      },
+      {
+       "name": "iReels",
+       "address": "https://apps.apple.com/us/app/id545199364",
+       "does": "'Play your camera roll videos in sequence or random order', 'Continuous auto-play', filters by date and place, AirPlay to Apple TV.",
+       "use": "5 US ratings, 5 German, 0 UK on 26 December 2026. First version 21 August 2012, latest 24 February 2026. Free."
+      },
+      {
+       "name": "Immich for Android TV",
+       "address": "https://github.com/giejay/Immich-Android-TV",
+       "does": "Slideshow and screen saver of one's own photos and videos on the television, with a setting to play the sound of videos. Needs a home server.",
+       "use": "963 stars on GitHub on 26 December 2026, since January 2024. Installs not read."
+      },
+      {
+       "name": "Iris for Apple TV",
+       "address": "https://apps.apple.com/app/id6772183081",
+       "does": "'Tap Surprise Me! and Iris will take you on a random journey through your library with an endless stream of forgotten favorites'. Photos and videos. Needs its Mac programme.",
+       "use": "0 ratings in the US, UK and Japan on 26 December 2026. One version, 27 May 2026."
+      }
+     ],
+     "history": "Chatbooks, a photo book company, released Reel Time on 15 May 2020. It was the same experience on the phone, with AirPlay to the television. Its last version came 15 days later, and it has 29 US ratings. No account of why it stopped was found, so the cause is not known. iReels has offered continuous random play of camera roll videos in some form since 2012 and has 5 US ratings. Cassette (August 2025) got wide technology press coverage (seen in search results), is alive and well rated, and is still small at 223 US ratings. Home Video Channel put it on the television itself in March 2026 and has no ratings in five countries.",
+     "missing_part": "None of the pages opened describes all of this together: a television app that needs neither a phone nor a home server, starts in the middle of a clip, and cuts the dull parts by itself. Each piece alone is small polish on a known thing.",
+     "claimed_change": "The researcher named no hard change, only that picking the good half-minute on the device is easier, marked as inference. Apple's tvOS 26 guide says the Photos app can play an album as a shuffled, repeating slideshow; it does not say what happens to videos. Whether outside apps on Apple TV reach the full iCloud library was not checked at Apple's developer pages.",
+     "need_evidence": "The need is real but mild. Direct signs: Cassette's 223 US ratings at 4.86 in 16 months, and Reel Time's 29 ratings at 4.69, whose maker-chosen quotes include 'Now, they can't stop watching them!'. More than ten phone apps from July to December 2026 turn one's own photos and videos into an endless random feed, with 0 to 2 ratings each in the German and Japanese stores, which shows makers' interest rather than users'. Forum requests for continuous or random video play exist at Plex, Jellyfin and Apple but were seen by title only. The Plex votes concern films and were not rechecked. No figure was found for how many hours of video an ordinary library holds. By arithmetic only, 500 clips of 20 seconds is 2.8 hours, which would repeat within three days at an hour a day.",
+     "studies": [
+      {
+       "citation": "Understanding videowork (Microsoft Research)",
+       "read_in_full": false,
+       "result": "Seen in search results only; not relied on."
+      },
+      {
+       "citation": "Understanding Video Rewatching Experiences",
+       "read_in_full": false,
+       "result": "Seen in search results only; not relied on."
+      }
+     ],
+     "strongest_form": "The strongest honest form is a television app that reads the ordinary phone cloud library directly, needs no phone in hand and no home server, opens in the middle of a clip with sound, and leaves out dull stretches. It would have to be offered as a better version of a thing that already exists, not as never done. It does not make a good 'tried but failed' entry either: Reel Time's cause of death is unknown, Cassette is alive, and nothing found shows that better clip picking touches the reason so few people use these apps. The researcher would drop it from both groups.",
+     "argument_against": "It has been done at least four times: 2012, 2020, 2025, and on the television itself in March 2026. Three were free to download and one had wide press, yet the most used has 223 US ratings. The likely limit is the library, not the player: most people have few hours of video, so the channel repeats quickly (inference). Phone and television makers already show memories on the screen and could add this at any time.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3,
+     "where_looked": "24 web searches in English, German and Japanese. Apple's store data for the US, UK, Germany and Japan, and for some apps Australia, Canada and France. GitHub in 15 wordings, Hacker News in 4, patents by one search (titles only), and Apple's tvOS 26 guide. Gaps: Apple's search for Apple TV apps returned nothing or an error for every wording tried, so that list is incomplete. Google Play, Roku, Fire TV and Samsung stores, browser add-on stores and the large assistants were not checked directly. The shared page reader refused most requests, so the large-maker question (does Google Photos on Samsung, Apple TV Photos or Fire TV play one's videos continuously with sound?) is not settled. If one does, the verdict would move to 'many users' or 'part only', which is worse for the idea.",
+     "searches_used": 24,
+     "could_not_open": [
+      "https://support.google.com/photos/answer/16996534?hl=en (Google Photos on television; would decide the large-maker question)",
+      "https://www.samsung.com/de/support/tv-audio-video/how-to-use-google-photos-on-your-2026-samsung-smart-tv/",
+      "https://techcrunch.com/2025/08/12/cassettes-new-app-turns-your-videos-into-retro-vhs-like-home-movies/",
+      "https://9to5mac.com/2025/08/12/cassette-brings-vhs-nostalgia-to-your-iphones-camera-roll/",
+      "https://www.iphonejd.com/iphone_jd/2025/08/review-cassette.html",
+      "https://dc.watch.impress.co.jp/docs/review/special/20120828_554562.html (Buffalo Omoidebako)",
+      "https://www.ifun.de/in-dauerschleife-chill-zones-bringt-eigene-videos-auf-apple-tv-233525/",
+      "https://dblabsapps.com/research/iphone-photo-habits-study-2026/ (library size figures, from a seller of photo cleaning apps)"
+     ],
+     "leads_not_opened": [
+      "https://discussions.apple.com/thread/254044089 and https://discussions.apple.com/thread/254927305 (videos inside Apple TV slideshows)",
+      "https://forums.plex.tv/t/please-add-continuous-video-playback-and-random-video-playback-within-a-folder-to-the-tv-app/618604",
+      "Jellyfin forum: Shuffle/Play all option for videos in Android TV",
+      "https://www.projectorstream.com/ (home videos on the television)",
+      "Aerial Views and Fotoo on Google Play (install counts; own videos on Android TV)",
+      "FamilyAlbum (Mitene) on televisions: whether it plays videos continuously",
+      "Patents US8745531B2, US6774926B1, US9419978B2",
+      "https://cura.14x.app/en/blog/average-iphone-photo-library-size-2026",
+      "Studies: Understanding videowork; Understanding Video Rewatching Experiences"
+     ]
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c5-w15-second.md",
+     "idea": "W15. Your own channel",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Home Video Channel (Others Oriented LLC); a different maker from the app of the same name in the first test",
+       "does": "Free Apple TV app that needs no phone and no server. It 'turns your Photos library into a simple, lean-back Apple TV experience': 'Choose an album or smart channel and let your photos and videos play continuously', for 'the quiet background joy of seeing your own memories instead of another blank TV screen'. Shuffle, repeat, sound or mute, hide and skip. The text says nothing of opening straight into play, starting inside a clip, or cutting dull parts.",
+       "use": "0 ratings in the US, UK and Germany on 26 December 2026. First released 13 June 2026, version 1.1 on 13 July 2026.",
+       "address": "https://apps.apple.com/us/app/id6779818388"
+      },
+      {
+       "name": "PixFolio (Brian Wood, Snapwood Apps)",
+       "does": "iPhone, iPad and Apple TV. Automatic slideshow of a whole account: 'Play videos, muted or unmuted', 'Shuffle (randomize)', 'Auto start slide show when app starts'. iCloud is free. One customer says it plays snippets rather than whole videos; another runs 80,000 iCloud photos shuffled on Apple TV. It is made for photos and videos mixed, not as a video channel.",
+       "use": "26 December 2026: US 443 ratings (4.38), Japan 168, Germany 86, UK 52, China 51, South Korea 40, Canada 39, France 36, Australia 29; 944 in nine countries, phone and tablet included. Out since October 2022, updated 19 December 2026.",
+       "address": "https://apps.apple.com/us/app/id1624072761"
+      },
+      {
+       "name": "Cassette: Home Video Player",
+       "does": "Own videos on iPhone and iPad, played on and on, with shuffle and a button that drops you at a random spot in the collection (per a MacStories review). Reaches the television only by AirPlay.",
+       "use": "US 223 ratings (4.86) and UK 26 on 26 December 2026. Out since August 2025.",
+       "address": "https://apps.apple.com/app/6475023019"
+      },
+      {
+       "name": "MotionHub",
+       "does": "Apple TV app that plays own videos from the Photos library in an endless playlist. Family videos on the living-room television all day is one of its named uses. The videos are chosen by hand.",
+       "use": "0 ratings in the US and Japan on 26 December 2026. Out since July 2025.",
+       "address": "https://apps.apple.com/jp/app/motionhub/id6748297165"
+      },
+      {
+       "name": "Chill Zones: Loop videos",
+       "does": "Apple TV app that loops own videos, imported one by one; meant for scenery.",
+       "use": "US 53 ratings (4.60), UK 8, Germany 7, Japan 2 on 26 December 2026. Out since August 2020.",
+       "address": "https://apps.apple.com/us/app/id1515920737"
+      },
+      {
+       "name": "90sTV and RetroGuide.TV",
+       "does": "Always-on channels joined in the middle, from a Plex or Jellyfin library. For films and series, and they need a server.",
+       "use": "90sTV: 2 US ratings (August 2026). RetroGuide.TV: 8 US ratings (October 2026). Read on 26 December 2026.",
+       "address": "https://apps.apple.com/us/app/id6816213425"
+      }
+     ],
+     "missing_part": "No page opened shows one app that opens in the middle of a clip and picks the good stretch of it. PixFolio's 'snippets' (one customer's word) are not said to be chosen for quality. Everything else in the idea is already on Apple TV, free, with no phone or server.",
+     "claimed_change": "The researcher named no hard change. The open technical question looks settled: a PixFolio customer (14 September 2024) reports a randomized slideshow of 80,000 iCloud photos on Apple TV, and Home Video Channel's text says it plays from the Photos library there. So outside apps can reach a large library, and could before 2026. This is reported, not tested. Easier picking of the good half-minute remains inference.",
+     "need_evidence": "Better than the first test had. Of 46 written Cassette reviews returned by Apple's feeds for six countries, three ask for an Apple TV app: 16 August 2025; 19 August 2025 ('I'd love to be able to play old videos during holiday gatherings'); 7 November 2026 ('really it should be an Apple TV 4K app'). PixFolio has 944 ratings in nine countries, and reviewers describe the pleasure directly, such as a German customer on 28 April 2024 whose pictures and videos run through on Apple TV: 'Endlich schau ich die alten Schätze wieder an' (at last I look at the old treasures again). Weaker than claimed: the Plex thread the first test listed by title is about music videos and names home videos as what the writer does not want mixed in. The two television apps closest to the idea have no ratings.",
+     "history": "Chill Zones looped own videos on Apple TV from August 2020. PixFolio added shuffled photos and videos with sound that start by themselves from October 2022, and is alive. MotionHub (July 2025) has no ratings. Two unrelated makers released an Apple TV app called Home Video Channel in 2026: one in March (from the first test) and one in June. Nothing found in this test died, so there is no maker's account of an end to weigh.",
+     "studies": [
+      {
+       "citation": "Understanding videowork, Microsoft Research",
+       "read_in_full": false,
+       "who_and_how_many": "12 families and a focus group of 7 teenagers (abstract)",
+       "measured": "What people do with home video, from making it to using it",
+       "result": "Abstract only: describes a 'videowork' lifecycle and two broad types of video use. Not relied on, and the idea does not rest on it.",
+       "limits": "The page has no paper to download."
+      }
+     ],
+     "strongest_form": "A television app that puts videos, not photos, first: it opens already playing, inside a clip, with sound, picks the lively half-minute by itself, and remembers what was shown so that nothing repeats for weeks. It must be offered as a better version of a known thing, since a free app already does the core. It fits neither group: it has been done, and nothing found shows it failed for a cause that has since changed.",
+     "argument_against": "Anyone who wants this can have it tonight, free, on an Apple TV: Home Video Channel, or PixFolio set to shuffle and start by itself. What is left to add is polish. Small libraries would still repeat quickly (inference), and Apple or Google could add it to the photo features already on televisions.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4,
+     "where_looked": "19 web searches in English, Japanese, Chinese, Korean and German. Apple's store data for the US, UK, Germany, Japan, South Korea, China, Canada, Australia and France. Customer reviews of PixFolio and Cassette. GitHub in 18 wordings (two failed), Hacker News briefly, one patent search (titles only), Google's help page for Photos on television, makers' sites, and one Google Play page. Gaps: Apple's search refused several wordings, so the list of Apple TV apps is incomplete. Google Play was barely covered. Roku, Fire TV, Samsung and LG stores were not searched. No app was run, so playing behaviour comes from makers' and customers' words.",
+     "searches_used": 19,
+     "could_not_open": [
+      "https://patents.google.com/patent/US8745531B2/en (several tries refused by the page tool)",
+      "https://discussions.apple.com/thread/254044089 (redirects to Apple's support front page)",
+      "https://www.ifun.de/in-dauerschleife-chill-zones-bringt-eigene-videos-auf-apple-tv-233525/ (page budget used up)",
+      "https://acolytelabs.com/usbtv/ (page budget used up)",
+      "Full text of Understanding videowork (no download on the page)"
+     ],
+     "leads_not_opened": [
+      "USBTV: Turn Your Own Videos into Live TV Channels, https://acolytelabs.com/usbtv/ (by its title, very close to the idea)",
+      "https://discussions.apple.com/thread/254927305",
+      "Patent US6774926B1, Personal television channel system",
+      "Patent US10779042, Automatically generated personalized media channel",
+      "Photo Slideshow, Digital Frame on Google Play (kr.devdad.picdock)",
+      "Photo Gallery and Screensaver for Android TV (furnaghan)",
+      "SoloSlides for Google Photos, App Store id 1457515550",
+      "Pixette for Android and television (GitHub Pixette/pixette-android, November 2026)",
+      "https://cura.14x.app/en/blog/average-iphone-photo-library-size-2026"
+     ]
+    }
+   }
+  ],
+  "W27": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c6-w27.md",
+     "idea": "W27. The book that waits",
+     "verdict": "part only",
+     "missing_part": "No product found (1) goes back to the moment the OTHER person began to speak: Sony and Google react to the wearer's own voice; (2) works with any earphones instead of two makers' dearer models; (3) puts pause-on-talk and sentence-aware rewind in one phone player. The rest is on sale: Pixel Buds Pro and Pro 2 pause when you speak and resume after, Sony pauses or mutes, and Overcast has jumped back a few seconds to a silence between words since 2018. That the two work well together is inference; nobody was found who tested the pair.",
+     "nearest": [
+      {
+       "name": "Google Pixel Buds Pro / Pro 2, Conversation Detection",
+       "does": "Switches to transparency and pauses media when the wearer begins to speak; media resumes when the conversation ends. Does no rewind of its own. Not on Pixel Buds 2a or A-Series.",
+       "use": "Number of users not found",
+       "address": "https://support.google.com/googlepixelbuds/answer/7685360?hl=en"
+      },
+      {
+       "name": "Sony Speak-to-Chat (WF-1000XM4 guide read; other Sony models have it too)",
+       "does": "Pauses or mutes when the wearer speaks; ends about 15 seconds after the last word (adjustable). Some apps may not support the pausing or the resuming. Does no rewind of its own.",
+       "use": "Its control app Sony | Sound Connect: 75,633 ratings US, 16,655 UK, 52,149 Japan (26 Dec 2026); first 2017-02-28, latest 2026-11-26. These are app ratings, not users of this feature",
+       "address": "https://helpguide.sony.net/mdr/wf1000xm4/v1/en/contents/TP1000428692.html"
+      },
+      {
+       "name": "Overcast, Smart Resume",
+       "does": "Since March 2018 jumps back up to a few seconds after a pause and lands in the silence between spoken words. Does not hear talk.",
+       "use": "48,687 ratings US, 6,226 UK, 5,331 Germany, 729 France (26 Dec 2026); first 2014-07-16, latest 2026-12-03",
+       "address": "https://daringfireball.net/linked/2018/03/14/overcast-smart-resume"
+      },
+      {
+       "name": "BookPlayer, Smart rewind",
+       "does": "Player for the user's own audiobook files with a smart rewind. Its listing says nothing about hearing talk.",
+       "use": "20,471 ratings US, 3,108 UK, 4,438 Germany, 1,122 France (26 Dec 2026); first 2016-09-02, latest 2026-12-14",
+       "address": "https://apps.apple.com/gb/app/bookplayer/id1138219998"
+      },
+      {
+       "name": "AirPods Conversation Awareness",
+       "does": "Lowers the media volume when the wearer speaks and raises it afterwards. Apple's page does not say it pauses anything.",
+       "use": "Number of users not found",
+       "address": "https://support.apple.com/ur-in/104979"
+      },
+      {
+       "name": "ImHear and Intermission-App (GitHub)",
+       "does": "ImHear: Mac menu bar app that pauses or lowers media when it hears someone talking nearby. Intermission-App: pauses media when you talk, resumes when you are done. No rewind mentioned in the one-line descriptions; the full pages could not be opened.",
+       "use": "3 stars (first 2026-04-06) and 0 stars (first 2026-02-02), read 26 Dec 2026",
+       "address": "https://github.com/tlqhrm/ImHear"
+      }
+     ],
+     "need_evidence": "Thin, and the direct quotation fails. The Hacker News comment (48890441, 13 July 2026) says the writer finds himself \"in some unknown place\" when listening in a FOREIGN LANGUAGE, where he \"can't even tell why I lost track\". It is not about interruptions by people. The 7 interruptions an hour come from a pilot study of care in one Toronto children's intensive care unit; nobody there was listening to anything. What remains: two posts on AntennaPod's forum (Feb 2025, 119 views) asking for a small skip back after an interruption. One is from a delivery driver who listens at work and wants at least 20 seconds, not the exact sentence. Spotify Community ideas for a 5 or 15 second rewind were seen by title only. All of these ask for a rewind. No request for a player that hears talk was found.",
+     "claimed_change": "The idea says good on-device speech detection now makes this possible without special earphones. That claim was not checked at a maker's developer page. The pause itself is not new: Google's and Sony's help pages show earphones on sale doing it. Detecting a voice also does not tell a player that the voice is meant for the listener, which is the hard part in a shop (inference). The thought of going back to the exact moment is already patented for a neighbouring case: US 11,366,633 B2 (Avnera, filed 2018, granted 2022, listed as active) rewinds by the delay between an earphone leaving the ear and the pause.",
+     "history": "No failed product with a documented story was found, so it cannot move to \"tried but failed\". The nearest open-source copies are Mac tools from 2026 with 0 to 3 stars, not dead products.",
+     "studies": [
+      {
+       "citation": "Chemali et al., Describing drug and fluid therapy in the paediatric intensive care unit: A pilot study, Journal of Critical Care 2019;52:53-57 (found through PubMed), https://doi.org/10.1016/j.jcrc.2019.04.004",
+       "read_in_full": false,
+       "who_and_how_many": "42 health workers, 12 family members of 13 patients, 12 patients recorded, one intensive care unit in Toronto",
+       "measured": "Clinical activities and interruptions, from video recording and audio annotation",
+       "result": "Interruptions occurred on average 7 times per hour",
+       "limits": "Abstract only; the full text was not read. A small pilot in one unit. Nothing about listening to audio, shops or ordinary work, so it cannot support this idea."
+      }
+     ],
+     "strongest_form": "A setting inside an existing player for open podcasts and the user's own files, not a product: with any earphones, when the wearer speaks, stop, and on resuming go back to where the voices began. That is slightly better than today's earphones plus a rewinding player, and helps people with cheap earphones. It is a small comfort that needs a microphone open all day, and a fixed rewind of 10 to 20 seconds gives most of the benefit without listening to anybody. As a stand-alone candidate for \"never done\" and exciting, there is no strong form.",
+     "argument_against": "Pixel Buds Pro owners already have a book that stops when they speak and starts again by itself, and Sony owners have nearly the same. With Overcast or another rewinding player they should also get the lost words back (inference: the pair was not tested). The only new part is reacting to the other person's voice, which is the unreliable part in a busy shop. The one quoted wish was about something else, and the only working listener found asks for a longer fixed rewind.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "where_looked": "23 web searches in English, German, French and Japanese; about 20 wordings in GitHub's repository search; Apple's store lookup for ratings in the US, UK, Germany, France and Japan; Apple's store search (most queries refused with error 403); one patent search; Hacker News search; AntennaPod's forum; help pages of Sony, Google and Apple. Seven pages opened with the shared tool. Google's Play store could not be searched directly, so a small Android app could exist. Sureness that no single phone app joins both halves: about 7 of 10.",
+     "searches_used": 23,
+     "could_not_open": [
+      "SpeakStop, Chrome Web Store page (users, whether it rewinds): https://chromewebstore.google.com/detail/speakstop-voice-auto-paus/nadnifjjhphfkaapmokidhpmkhainhio",
+      "JBL, What is Smart Talk?: https://support.jbl.com/gb/en/howto/what-is-smart-talk-emea/000040144.html",
+      "LibrePods readme (31,415 stars; does it pause or lower on conversation?): https://github.com/librepods-org/librepods",
+      "Full text of the intensive care study",
+      "Full readmes of ImHear, Intermission-App and media-manager on GitHub"
+     ],
+     "leads_not_opened": [
+      "US 11,175,887: Methods, systems, and media for rewinding media content based on detected audio events",
+      "US 11,822,367 and US 12,314,631: Method and system for adjusting sound playback to account for speech detection",
+      "US 12,443,388 B2 (came up for the same searches)",
+      "Spotify Community idea 7411199: audiobook pause go back 15 seconds",
+      "Spotify Community idea 7053731: 5 Second Auto Rewind",
+      "Pocket Casts: Intelligent Playback Resumption (general settings help page)",
+      "Samsung forum: Auto-Pause and Play for Galaxy Buds2 Pro; Musik Wiedergabe automatisch stoppen",
+      "SoundGuys: 3 earbud features I immediately turn off",
+      "Technics EAH-AZ100: One-touch Conversation Mode",
+      "Smart AudioBook Player for Android: auto-rewind and number of installs"
+     ]
+    }
+   }
+  ],
+  "W6": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/c7-w6.md",
+     "idea": "W6. The page that plays back: write on ordinary paper with any pen while the phone records, photograph the page afterwards, touch a line and hear that moment",
+     "verdict": "falls",
+     "nearest": [
+      {
+       "name": "Notability",
+       "does": "Handwriting on a tablet joined to a sound recording; touch the ink to hear the moment. The same job, but not on paper.",
+       "use": "Ratings for the whole app, Apple lookup 26 Dec 2026: US 469,648, Germany 67,971, South Korea 65,647, UK 42,593, Japan 13,845. On sale since April 2010, updated 21 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id360593530"
+      },
+      {
+       "name": "点亮笔记 (id 6777436473)",
+       "does": "Real paper with a dot-pattern pen and sound recording; tap old handwriting to replay that moment, and add photos of boards or slides. A new attempt at the smartpen this year. Needs its pen.",
+       "use": "1 US rating and 0 in China, 26 Dec 2026. First release June 2026, latest version 4 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id6777436473"
+      },
+      {
+       "name": "Livescribe pens, now sold as inq",
+       "does": "Camera pen and dotted paper; touch the ink to hear the moment. The original.",
+       "use": "400,000 pens by July 2010 (from the idea's text, not rechecked). Sold to Anoto in Nov 2015 for 15 million dollars, about its estimated 2015 sales. Anoto's retail revenue in 2025 was 13.8 million kronor, down 24 percent.",
+       "address": "https://inq.ai/ir-documents/2026/05/Anoto-Group-AB-2025-Annual-Report-EN.pdf"
+      },
+      {
+       "name": "Plaud (Highlights, multimodal input)",
+       "does": "Takes photos and typed notes during a recording and keeps them with it. Photos cannot be added afterwards, and its help page mentions no matching of written lines.",
+       "use": "Not counted",
+       "address": "https://support.plaud.ai/hc/en-us/articles/50609128298521-Highlights-Multimodal-Input"
+      },
+      {
+       "name": "Chronink",
+       "does": "Handwriting on a tablet; tap a mark beside a note to replay the sound from just before it was written.",
+       "use": "0 ratings in the US, UK, Germany, Japan and South Korea, 26 Dec 2026. First release 2 Aug 2026.",
+       "address": "https://apps.apple.com/us/app/id6795796809"
+      },
+      {
+       "name": "Notibo",
+       "does": "Markets itself as a Livescribe alternative without a smartpen. Reads a scan of your notes and the recording, but says itself that the two are not linked and that there are no time stamps.",
+       "use": "Not counted. Runs in the browser; page dated 18 Dec 2026.",
+       "address": "https://notibo.net/de/blog/livescribe-alternative-deutsch"
+      }
+     ],
+     "missing_part": "Notability and similar tablet apps do not work with ordinary paper and any pen. No product was found that links a photo of paper notes, taken afterwards, to a recording line by line.",
+     "claimed_change": "Not checked at source: Apple's page on reading documents could not be opened, so the claim that an outside app can read a photographed handwritten page line by line is unverified here. Even if it holds, a photo taken afterwards holds no record of when a line was written. The moment would have to be guessed by comparing words on the page with the transcript in page order. By inference, that fails for drawings, single names, arrows, lines added later and the writer's own thoughts.",
+     "history": "Livescribe was founded in 2007, raised at least 68 million dollars, and was sold to Anoto in November 2015 for 15 million dollars (Gear Diary, 6 Nov 2015). Anoto's 2025 report says retail revenue fell 24 percent. It names \"the deliberate phase-out of inventory and sales of legacy pen and stationery models\", the late start of inq and less discounting, with liquidity \"constrained\". The 2016 report gives no cause for Livescribe's consumer sales. In both reports the last 20,000 of 120,000 characters were not read. No statement by management that price, pen or special paper held it back was found. The only insider account is a former employee on Hacker News, 15 Jan 2025: \"undone by a combination of bad internal decisions combined with a market that changed from underneath them\". One owner did hate the notebooks (2018), but moved to Notability on an iPad, not to a freer paper. The cause the idea needs is therefore not known, and the documented one is not touched by the change.",
+     "need_evidence": "The link between ink and sound is liked: owners call it \"incredibly useful\" (2012), and Notability has 469,648 US ratings, though those are for the whole app. For paper the evidence is thin. In the Irish study most students kept using the pen while studying, but 35 of 38 (92.1 percent) did not expect to go on after graduation, partly because offices hold no lectures. The idea's text left this out. Nobody was found asking for a pen-free version in the web and Hacker News searches.",
+     "studies": [
+      {
+       "citation": "Ahern, smart pens for students with disabilities, RESNA conference 2016, https://resna.org/sites/default/files/conference/2016/Cac/ahern.html",
+       "read_in_full": false,
+       "who_and_how_many": "74 pens lent over four years at one Irish university; 38 students with experience of the pen studied, and 18 staff answered a questionnaire",
+       "measured": "Focus groups, three interviews, questionnaires, and progression taken from student records",
+       "result": "Most students kept using the pen during their studies. 35 of 38 (92.1 percent) did not expect to use it after graduation. Drawbacks are listed without counts: bulkiness, a noticeable support, asking permission, several speakers, technical knowledge, memory limits, no coloured pads, ink cartridges.",
+       "limits": "The author says participants were \"likely self-selecting power users\" and that no strong link to academic progress can be drawn. How often they replayed the sound is not reported. Read through a page reader that summarises, not word for word."
+      }
+     ],
+     "strongest_form": "A small feature inside a recorder or a general assistant, for students who insist on paper: photograph the page, and each readable line gets a \\\"probably here\\\" mark in the recording, with unsure lines shown as unsure. It is a convenience for a narrow group and not an idea for most people. As \\\"tried but failed\\\" there is no honest form, because the pen and paper are not the documented cause.",
+     "argument_against": "The best-placed witness blames bad decisions and a changed market, and that market moved to tablets, where Notability already does the job at scale. Without a pen nothing records when a line was written, so the central trick becomes a guess, and it is weakest on the cryptic notes people most need explained. Permission to record and several speakers, both listed as drawbacks by smartpen users, remain. In the one study used as evidence, nearly all users expected to stop once lectures ended.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 2,
+     "where_looked": "24 web searches in English, German, Japanese, Korean and Chinese, covering apps, patents, research prototypes, assistants and Livescribe's history. GitHub search in 17 wordings, and the Hacker News search. Apple lookup by number in up to five countries. Apple's store search worked for only a few wordings and refused the rest. Google Play and the browser add-on stores were not searched directly, and no assistant was tested with a photo and a recording. So \\\"no pen-free version exists\\\" is only moderately sure; the verdict does not depend on it.",
+     "leads_not_opened": [
+      "Patents US20050281437A1 (Talking paper), US20100039296A1 (System and method for recalling media), US20030095708A1 (Capturing hand motion)",
+      "NoteSync, tangurano/cs371m-mobile-computing on GitHub: Android student project of 2013 whose description says it synchronises lecture recordings with notes; kind of notes unknown",
+      "SmartScribe AI on Google Play (com.claritysystems.smartscribe_ai)",
+      "Earnote on Product Hunt",
+      "Hikkio, hikkio.com",
+      "Genio Notes (formerly Glean): whether a photo of paper notes can be placed on the sound line",
+      "ophaya.com: Is Livescribe still in business, October 2026",
+      "Fast Company 2013 on the Livescribe 3",
+      "Stifelman, The Audio Notebook, CHI 2001; Whittaker and others, Filochat, CHI 1994; Dynomite"
+     ],
+     "could_not_open": [
+      "Apple developer page on RecognizeDocumentsRequest (page budget exhausted)",
+      "Anoto 2017 annual report (page budget exhausted)",
+      "Anoto January to December 2015 report, globenewswire 808353 (page budget exhausted)",
+      "SFGate interview with Jim Marggraff (page budget exhausted)",
+      "Wikipedia article on Livescribe (interface answered 429)",
+      "Most Apple store searches (403)",
+      "File listing of tangurano/cs371m-mobile-computing on GitHub (403)"
+     ],
+     "searches_used": 24
+    }
+   }
+  ],
+  "W23": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/t05-w23.md",
+     "idea": "W23. Half an ear: live commentary that murmurs until something happens",
+     "verdict": "not found",
+     "claimed_change": "iOS 27 route: only the one-line description on Apple's page could be read: \"Provide a way for people to find, connect to, and control your media device by adding a device extension in your iOS app\" (verified). Search titles show small makers already using it for system-wide equalisers, e.g. SoundMaXXer and EffectDeck (reported). A sound-only effect therefore looks like a use beyond the stated purpose (inference). Permissions, limits, and whether the output must be chosen again after a restart were not read.",
+     "history": "No one was found who tried this exact thing. Nomadic Radio (MIT, about 1997-2000) is a research lead on wearable audio that moves between background and foreground. I saw it only as search results, so whether it covers live broadcasts is not known.",
+     "nearest": [
+      {
+       "name": "SportNaad (unresolved, not opened)",
+       "does": "Tagline: \"Stay in the game, even when you can't watch\". What it actually does is not known. It is the lead most likely to break the idea.",
+       "use": "Not known: the store page and the site were both refused",
+       "address": "https://play.google.com/store/apps/details?id=com.sportnaad.app"
+      },
+      {
+       "name": "Cricket Radio: Live Commentary",
+       "does": "Machine-made ball-by-ball audio from match data, for people working, driving or multitasking. The listing mentions no murmur and no rise on excitement.",
+       "use": "3 ratings in the US; 0 in Britain, India, Germany and Australia (Apple lookup, 26 December 2026). First and latest version 9 July 2026.",
+       "address": "https://apps.apple.com/us/app/id6759027334"
+      },
+      {
+       "name": "Commentary: We Speak Sports",
+       "does": "Live audio commentary by fans. Nothing in the listing about quiet or excitement.",
+       "use": "0 ratings in the US, Britain and India; 1 in France (26 December 2026). First version 1 December 2025, latest 27 October 2026.",
+       "address": "https://apps.apple.com/us/app/id6755534418"
+      },
+      {
+       "name": "talkSPORT, as an ordinary radio turned low",
+       "does": "Live sports talk that the listener can simply turn down. This is the real rival.",
+       "use": "2,517 ratings in the US store (26 December 2026). Britain was not checked by me.",
+       "address": "https://apps.apple.com/us/app/talksport/id373079007"
+      },
+      {
+       "name": "GoalAlert",
+       "does": "Goal alerts made from match data, no commentary",
+       "use": "2,773 ratings in the US store (26 December 2026). Other countries not checked.",
+       "address": "https://apps.apple.com/us/app/id484990052"
+      },
+      {
+       "name": "Commentary Off (Chrome add-on, title only)",
+       "does": "By its title, removes commentary and keeps the game sound: the opposite wish",
+       "use": "Not known: page refused",
+       "address": "https://chromewebstore.google.com/detail/commentary-off-%E2%80%94-remove-c/lebnjckiniemeoakbkplpncbigapofpa"
+      }
+     ],
+     "missing_part": "Among what could be opened, nothing keeps commentary unintelligible and then clears it, with a short step back, when the voices rise.",
+     "need_evidence": "Thin. No one was found asking for it in 23 web searches or 5 Hacker News searches, and no one was found saying a quiet radio is enough. The habit of following matches at work is hinted at by products such as FootballPen, a radio pen sold in France for secret listening at work (search title only). The Qlik survey was not opened by me. By the researcher's own account it covers fans only and did not ask about sound alone.",
+     "studies": [
+      {
+       "citation": "Xu, Sarkar, Raj, Gunawan. Audio for Sports Highlight Detection: A Comparative Empirical Study. arXiv 2609.17923, 15 September 2026",
+       "read_in_full": false,
+       "who_and_how_many": "The SV-Highlights benchmark; size not given in the abstract",
+       "measured": "How well audio alone finds highlights, and which part of the sound helps",
+       "result": "Audio alone does strongly. Voice tells more than background, and both together do best. Highlights are louder but overlap heavily with the rest, so loudness alone is not enough (abstract only).",
+       "limits": "Full text refused, so do not rely on it. The abstract mentions no live use, delay, false-alarm rate or listeners."
+      },
+      {
+       "citation": "arXiv 2501.16100 (source of the 89% figure)",
+       "read_in_full": false,
+       "result": "Not opened; the figure is unchecked"
+      }
+     ],
+     "strongest_form": "A setting inside a radio or match app that already carries the live stream, not a separate app: \\\"murmur until it matters\\\", triggered by match data as well as by the voices. Before building, play about ten people one recorded match both ways, murmur and plain low volume, and count goals missed, false rises and which they would choose. No such test was found and I ran none. If plain low volume does as well, nothing is left of the idea.",
+     "argument_against": "Nobody was found asking for it. A radio turned low and goal alerts are free and already used. Laughter, adverts and excited talk would set off false rises, and the 2026 study's abstract says loudness alone does not separate highlights. That same finding also weakens the claim that a quiet radio is enough, so the question is open. Slipping back a few seconds puts the listener behind the live match, so a phone alert can arrive first (inference).",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 3,
+     "where_looked": "About 65% sure, because the search was weaker than asked. Done: 23 web searches in English, German, Spanish, French and Japanese (two worded for patents, one limited to Google Play); Apple's store, 5 wordings answered in the US and 2 in Britain before it refused; GitHub, 17 wordings on names and descriptions only; Hacker News, 5 wordings. The page tool refused 17 of 20 requests, so only three pages were opened. Not done: the German and Spanish stores, browser add-on stores directly, Google Play install counts, and what large assistants do when asked.",
+     "searches_used": 23,
+     "could_not_open": [
+      "https://www.sportnaad.com/",
+      "https://play.google.com/store/apps/details?id=com.sportnaad.app",
+      "https://arxiv.org/pdf/2609.17923v1",
+      "https://developer.apple.com/documentation/mediadevice/creating-a-media-device-extension.md",
+      "https://interruptions.net/literature/Sawhney-TOCHI00-p353-sawhney.pdf",
+      "https://www.media.mit.edu/speech/papers/1999/sawhney_CHI99_nomadic_radio.pdf",
+      "https://eureka.patsnap.com/patent/JP2026063043A",
+      "https://chromewebstore.google.com/detail/commentary-off-%E2%80%94-remove-c/lebnjckiniemeoakbkplpncbigapofpa",
+      "https://www.qlik.com/us/news/company/press-room/press-releases/qlik-survey-us-workers-plan-to-watch-the-world-cup-on-the-clock-and-use-ai-to-catch-up",
+      "https://www.lukesblog.org/2011/01/ashes-nights.html"
+     ],
+     "leads_not_opened": [
+      "SportNaad (open first)",
+      "Nomadic Radio, MIT, about 1997-2000",
+      "Patents US11025985B2, US20190372541, US20160149547, US6736728, US6458033",
+      "Football Lover FM, So Foot with BETC: https://betc.com/en/socit/football-lover-fm-en",
+      "FootballPen: https://www.neozone.org/insolite/footballpen-le-stylo-radio-a-mettre-dans-la-bouche-pour-ecouter-le-foot-discretement-au-boulot",
+      "EffectDeck: https://github.com/satomasahiro2005/effectdeck",
+      "SoundMaXXer: https://github.com/hreinssondev/SoundMaXXer",
+      "iOS 27 AVSystemRouting article: https://antongubarenko.substack.com/p/ios-27-avsystemrouting-framework"
+     ]
+    }
+   },
+   {
+    "which": "Second test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/t05-w23-second.md",
+     "idea": "W23. Half an ear: live commentary that murmurs until something happens",
+     "verdict": "stands as never done",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 3,
+     "nearest": [
+      {
+       "name": "AudioStreamer (MIT, CHI 1995)",
+       "address": "https://www.media.mit.edu/speech/papers/1995/schmandt_CHI95_audiostreamer.pdf",
+       "does": "Three recorded news streams play at once. At a salient moment (story boundary, or change of speaker plus pause) a background stream gets a tone and a 10 dB rise that fades over about 5 seconds. Same core move, for news, with no excitement trigger and no step back found (verified through the page tool).",
+       "use": "Laboratory prototype. No formal user test; informal reactions were split."
+      },
+      {
+       "name": "US patent 9693030, Generating alerts based upon detector outputs",
+       "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9693030",
+       "does": "Playback stays muted or low. The volume rises when chosen words appear in a watched part of the picture, then drops again. The trigger is on-screen text, not voices, and no step back was found (verified through the page tool).",
+       "use": "Patent only; no product found. Owner not shown on the page."
+      },
+      {
+       "name": "US patent 7982806, Broadcast receiver",
+       "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7982806",
+       "does": "Listens to a second channel's sound for highlight scenes such as scoring and swaps that channel, picture and sound, to the front (verified through the page tool).",
+       "use": "Patent only; no product found. Owner and dates not shown on the page."
+      },
+      {
+       "name": "HypePulse",
+       "address": "https://www.producthunt.com/p/hypepulse-live-cricket-hype-alerts/hypepulse",
+       "does": "Chrome extension for cricket fans who are working. It sends a notification only at the most intense moments, worked out from match data. It plays no commentary (verified).",
+       "use": "Almost no votes on Product Hunt; launched about 9 months before the page was read. Installs not known."
+      },
+      {
+       "name": "SportNaad",
+       "address": "https://apps.apple.com/us/app/sportnaad/id6798741106",
+       "does": "Machine-spoken ball-by-ball T20 cricket made from the live score, for people at work, on the bus or in the kitchen. Every ball is spoken clearly, with no murmur and no step back. The first test's main open lead is not the thing (verified).",
+       "use": "0 US ratings, 26 December 2026; first release 30 November 2026."
+      },
+      {
+       "name": "AudioLiveScore",
+       "address": "https://play.google.com/store/apps/details?id=com.audiolivescore.app&hl=en_US",
+       "does": "Spoken live football commentary in six languages. Nothing about murmur or rising (verified).",
+       "use": "100+ downloads on Google Play worldwide, page updated 8 December 2026."
+      }
+     ],
+     "missing_part": "Nothing found joins the three parts: real commentators kept unintelligible, brought clear when their voices rise, after a short step back. The low-then-louder move alone exists in a 1995 prototype and in a patent, with other triggers.",
+     "need_evidence": "Still thin. In two rounds nobody was found asking for it. Makers do sell to the same moment, following a match while working or cooking: SportNaad (0 US ratings, 26 December 2026) and HypePulse (almost no votes). That shows makers believe in the need, not that users do. The Qlik survey was not opened by this researcher; by the idea's own account it did not ask about sound alone.",
+     "history": "No product attempt was found. AudioStreamer (Schmandt and Mullins, MIT, 1995) did the background-to-foreground move for recorded news. Its authors report no formal study; some listeners found it exciting and valuable, others confusing, tiring and impenetrable. Why it went no further was not found. Nomadic Radio (Sawhney and Schmandt, 2000) let a news broadcast play in the background, but messages came forward, not moments of the broadcast; two novice users tried it for 2 to 3 hours over 3 days.",
+     "claimed_change": "Partly confirmed. Sound Relay Equalizer (released 11 November 2026, 20 US ratings, needs iOS 27) passes any app's sound through its own equaliser once chosen in Control Center (verified from its store description). So a small maker can alter another app's sound on an iPhone. It must be running, and after a restart it must be opened once or started by a Shortcut. It does not support AirPlay speakers such as HomePod. Apple's own rules were not read. The change does not explain why Android, web or broadcaster apps, which hold their own stream, never did it (inference).",
+     "studies": [
+      {
+       "citation": "Audio for Sports Highlight Detection: A Comparative Empirical Study, arXiv 2609.17923",
+       "read_in_full": true,
+       "who_and_how_many": "317 videos of 8 sports, about 2 hours each, cut into 2-second clips. No listeners.",
+       "measured": "How well sound, voice, background and picture find the clips used in official highlight reels, offline.",
+       "result": "Best sound-only model: mean average precision 41.79 and overlap 27.49; voice only 37.39, background only 33.52. Highlights average only about 1.5 dB louder. The best sound model marks 21.58% of clips when 7.53% are highlights, 2.87 times too many. That would be about 26 minutes of clear speech in two hours, not ten short bursts (inference).",
+       "limits": "Read through the page tool's account of the whole paper, not page by page. Offline; no live use, delay, missed-goal count or listeners. The authors say fixed thresholds do not suffice."
+      },
+      {
+       "citation": "Football highlight detection from sound and picture, arXiv 2501.16100",
+       "read_in_full": true,
+       "who_and_how_many": "About 700 five-second football sound pieces, half highlight and half not. No listeners.",
+       "measured": "Accuracy of a small sound model on a balanced test split.",
+       "result": "89% accuracy. At a real-match rate of about 7.5% highlights, roughly 4 in 10 flagged moments would be real (inference, own arithmetic).",
+       "limits": "Read through the page tool's account. Offline, small, design withheld under a secrecy agreement. The authors list chants after goals as false alarms and quiet crowds as misses."
+      },
+      {
+       "citation": "Schmandt and Mullins, AudioStreamer, CHI 1995",
+       "read_in_full": true,
+       "who_and_how_many": "No formal study; informal listeners, number not given.",
+       "measured": "Informal reactions to three simultaneous news streams with automatic rises.",
+       "result": "Split: exciting and valuable to some, confusing, tiring and impenetrable to others.",
+       "limits": "Read through the page tool's account. News, not sport; three streams at once."
+      }
+     ],
+     "strongest_form": "A switch inside an app that already carries live commentary: murmur until it matters. Match data decides that something happened, because that is reliable for goals and wickets; the sound decides where to step back to and when to sink again. The listener sets how often it may surface. Sell it as calm company, not as never missing a goal. First play about ten fans one recorded match both ways, murmur and plain low volume, and count goals missed, false rises and which they would keep. If low volume does as well, drop it. Two claims should go: \"ten clear bursts and miss no goal\" has no support, and the public is sports fans who like commentary, not the vast majority of people.",
+     "argument_against": "A radio turned low and free goal alerts already do most of it, and nobody was found asking for more. The studies suggest a sound trigger would surface almost three times too often, so staying quiet and missing nothing pull against each other. In 1995 some listeners found shifting background voices confusing and tiring. Stepping back also puts the listener behind the match, so an alert may arrive first (inference).",
+     "where_looked": "About 70% sure no product does this. 20 web searches in English, Japanese, Korean, Chinese, French and Spanish, including patents, research, browser add-ons and one limited to Google Play. 12 pages opened, two of which came back without text. Apple's store: 11 wordings, 5 refused; India, Korea and China answered with no results. GitHub: 18 wordings on names and descriptions only. Hacker News: 5 wordings. No Chinese Android store and no Korean or Chinese forum was searched directly.",
+     "leads_not_opened": [
+      "US7817017 Television audio monitor method and system (page had no text; open first)",
+      "US11910060",
+      "US11025985 (crowd noise in sports television)",
+      "US10148928",
+      "Mullins thesis 1996 on AudioStreamer: https://www.media.mit.edu/speech/papers/1996/mullins_thesis96_AudioStreamer.pdf",
+      "Cricket Voice Commentary, Google Play",
+      "Google Play editorial feature: Hear every goal while on the move",
+      "SleepSafe Sound Audio Normalizer (Firefox add-on)",
+      "Apple forum thread 865530, System audio taps on iOS",
+      "FootballPen",
+      "Football Lover FM"
+     ],
+     "could_not_open": [
+      "https://www.sportnaad.com/ (shared page budget spent; the full store description was read instead)",
+      "https://antongubarenko.substack.com/p/ios-27-avsystemrouting-framework (budget spent)",
+      "https://patents.google.com/patent/US11910060 (budget spent)",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/11025985 (budget spent)",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/7817017 (no text in the page)",
+      "https://www.media.mit.edu/speech/old/papers/1997/sawhney_ICAD97_spatialized_audio.pdf (budget spent)"
+     ],
+     "searches_used": 20
+    }
+   }
+  ],
+  "W25": [
+   {
+    "which": "First test",
+    "result": {
+     "notes_file": "/home/user/wheee/round-two/research/wave3-tests/t08-w25.md",
+     "idea": "W25. The voice she can hear: an app that reshapes the caller's own voice on its way out so a relative with hearing loss can follow it on an ordinary phone",
+     "verdict": "not found",
+     "claimed_change": "Claimed change: the help moves to the caller's app, so no operator is needed. That does avoid the cost of running a mobile network, which touches the documented insolvency of Audacious (inference). Nothing new had to arrive, though. Apps that alter the caller's voice on calls to ordinary numbers have been in Apple's store since 2012 (IntCall) and 2018 (MagicCall). A 2012 patent, US8918197B2, already describes storing the hearing profiles of people you call 'in order to correct the outgoing calls'. Apple's Voice Isolation has worked on ordinary calls since iOS 16.4 (March 2023), but only removes background noise (reported, from headlines). By inference, an ordinary line carries only about 300 to 3,400 Hz, so higher consonant energy cannot reach her, and an app must place its own internet call.",
+     "history": "The first researcher's 'tried but failed' label does not hold as written. What died was a different product: help on the listener's own line, for every caller, tuned to the listener's own hearing test.\n\nAudacious Mobile Ltd (UK company 11412602, formerly Goshawk Mobile Ltd) resolved to wind up on 19 May 2020 and was dissolved on 9 April 2026. The directors' statement of affairs of 13 May 2020 shows 8,102,676 pounds owed to unsecured creditors, against assets expected to raise 136,975. The creditors include:\n- Goshawk Communications: 3,747,423\n- Digitalk: 141,792 in arrears plus a 1,929,288 termination penalty\n- Manx Telecom: 1,904,501\n\nThe liquidators wrote that the company 'has benefitted from financial support throughout trading with support being provided by other group companies'. No filed paper I read says why that support stopped. The directors' SIP 6 report of 14 May 2020 is cited but not public. No customer number was found. So insolvency is documented, and the reason behind it is not known.\n\nMT clearSound (Isle of Man, September 2018 to November 2022): Manx Telecom said it had been in dispute with the technology owner since Audacious closed. Goshawk's Matthew Turner said 'there is no commercial dispute', 'just a difference of opinion'. iomtoday adds that Manx Telecom's shareholding was withdrawn after Basalt bought Manx Telecom in 2019.\n\nGoshawk Technology Ltd is still active. Its technology is offered to operators through Radisys Engage Clarity, on the listener's side.",
+     "missing_part": "Every well-used product found works on the listener's side (captions, amplifiers, hearing aids), only removes noise (Voice Isolation), or changes the caller's voice for fun or disguise. None shapes the caller's voice for a listener with hearing loss.",
+     "nearest": [
+      {
+       "name": "MT clearSound / Audacious (Goshawk)",
+       "does": "Processed all incoming calls inside the phone network, tuned to the listener's own hearing test. Listener's side, not the caller's.",
+       "use": "UK and Isle of Man, 2018 to 2022; no user number found. Trustpilot: 64 reviews, 4.5 of 5; those seen date from December 2019 to February 2020. Trials of 41 and 56 people.",
+       "address": "https://www.ideasforears.org.uk/blog/clinical-trial-to-new-phone-solution/"
+      },
+      {
+       "name": "Call Voice Changer - IntCall",
+       "does": "Alters the caller's own voice on calls to ordinary numbers, for fun or disguise. Same mechanism, different purpose.",
+       "use": "Ratings on 26 Dec 2026: US 5,533, UK 1,137, Germany 141, Japan 76. First version 31 Aug 2012, latest 3 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id535048805"
+      },
+      {
+       "name": "MagicCall - Voice Changer App",
+       "does": "Alters the caller's own voice on calls, for fun.",
+       "use": "Ratings on 26 Dec 2026: US 808, UK 64, Germany 4, Japan 4. First version 24 Jan 2018, latest 1 Dec 2026.",
+       "address": "https://apps.apple.com/us/app/id1324524338"
+      },
+      {
+       "name": "Apple Voice Isolation for phone calls",
+       "does": "Caller's side, built in since iOS 16.4 (March 2023): removes background noise. Not found to shape speech for hearing loss.",
+       "use": "Built into iPhones; number who use it not found (reported, headlines only).",
+       "address": "https://support.apple.com/en-asia/101993"
+      },
+      {
+       "name": "Patent US8918197B2 (Avraham Suhami, priority 13 June 2012)",
+       "does": "Describes network correction for the receiving party, and callers keeping hearing profiles of people they call to correct outgoing calls.",
+       "use": "Listed as expired for unpaid fees; no product by the inventor found.",
+       "address": "https://patents.google.com/patent/US8918197B2/en"
+      },
+      {
+       "name": "Hecttor",
+       "does": "Real-time speech clarity and speed adjustment for contact centres. Its desktop app page was not opened, so which side it processes is unconfirmed.",
+       "use": "No user number found.",
+       "address": "https://hecttor.ai/"
+      }
+     ],
+     "need_evidence": "The need behind it is real. US App Store ratings on 26 December 2026 for listener-side help: InnoCaption 13,254, Rylo 6,012, CaptionCall 3,892, ClearCaptions 2,173. In the second Isle of Man trial (56 people aged 41 to 91, ended 12 September 2018), 90% found calls easier to hear and understand, and those finding calls tiring fell from 61% to 16%; these are self-reports. One Audacious customer wrote in January 2020 of 'access to the telephone for the first time in many years'.\n\nDemand for this form is thin. Searches in English, French, German and Japanese found no request for software on the caller's side. Advice pages for callers and an Ask MetaFilter thread, 'Help me help my grandmother hear on the phone', were seen by title only.",
+     "studies": [
+      {
+       "citation": "Moore, Shaw, Griffiths, Stone, Sherlock. Evaluation of a system for enhancing mobile telephone communication for people with hearing loss. Int J Audiol 2019;58:417-426. https://doi.org/10.1080/14992027.2019.1590655 (abstract via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "53 participants with varying degrees of hearing loss",
+       "measured": "Four questionnaires before, during and after use on their own mobile phones, plus understanding of challenging sentences",
+       "result": "The great majority reported clearer calls and less listening difficulty; intelligibility scores improved significantly.",
+       "limits": "Processing was in the network and tuned to each listener's own hearing profile, so it does not test caller-side shaping. One author worked for Goshawk. Effect size and stated limits not seen: the page reader's shared budget was used up."
+      },
+      {
+       "citation": "Roup, Poling, Harhager, Krishnamurthy, Feth. Evaluation of a telephone speech-enhancement algorithm among older adults with hearing loss. J Speech Lang Hear Res 2011;54:1477-83. https://doi.org/10.1044/1092-4388(2011/10-0181) (abstract via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "30 older adults with sensorineural hearing loss",
+       "measured": "Speech recognition over the telephone with and without processing: two tests in quiet, one in noise",
+       "result": "Significant gains on two of three tests (SPIN and QSIN), larger in noise. Authors call preprocessing 'a viable method of improving speech recognition via the telephone'.",
+       "limits": "Test material, not everyday calls. The abstract does not say whether the processing was the same for every listener. Full text is behind payment."
+      },
+      {
+       "citation": "Terry, Bright, Durian, Kepler, Sweetman, Grim. Processing the telephone speech signal for the hearing impaired. Ear Hear 1992;13:70-9. https://doi.org/10.1097/00003446-199204000-00002 (abstract via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "16 people with sensorineural hearing loss, then 16 more with high-frequency loss",
+       "measured": "Consonant test through headphones in a simulated telephone band; then preference among processed signals",
+       "result": "Both processing techniques gave significant improvements of 15-30%. In the second test most preferred a simple 6 dB per octave treble emphasis.",
+       "limits": "Simulated telephone band, not real calls. The first experiment's processing was fitted to each person's loss."
+      },
+      {
+       "citation": "Zorila, Stylianou, Flanagan, Moore. Evaluation of near-end speech enhancement under equal-loudness constraint. J Acoust Soc Am 2017;141:189. https://doi.org/10.1121/1.4973533 (abstract via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "Listeners with normal hearing and with mild-to-moderate loss; numbers not in the abstract",
+       "measured": "Intelligibility of speech enhanced before noise was added, at equal loudness",
+       "result": "Methods with dynamic-range compression gave the largest gains for both groups and both kinds of background.",
+       "limits": "Laboratory noise, not the telephone. Full text is behind payment."
+      }
+     ],
+     "strongest_form": "One switch for voice messages first and calls second: a modest treatment that is the same for every listener (treble lift, loud and soft evened out, optional slowing for messages only), with a two-minute check in which she says which version is easier to follow. Voice messages avoid the narrow phone line, the per-minute cost and the strange number. It should be offered as never done, not as a revived failure, and as something for families with a relative who hears badly, not for nearly everybody. It rests on one unproven step: that untuned shaping at the caller's end helps on real calls.",
+     "argument_against": "The services that were tested or sold worked for every caller and were tuned to her own hearing. This version gives up both, and no study was found of shaping at the caller's end on everyday calls. The parts have been available since at least 2012 and nobody was found asking for it, which suggests weak demand. It needs a special app, may cost money per minute and may show an unfamiliar number, while captions, amplified phones and hearing aids already help her with everyone. It serves only people with a relative who hears badly, not the vast majority.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 3,
+     "where_looked": "Web searches in English, Japanese, German and French. Apple's store search: 10 wordings tried, 5 answered (4 US, 1 Japan), 4 refused, and the French one returned nothing. Apple lookup of ratings in the US, UK, Japan and Germany. Google Play only through one web search limited to the two stores, so it is the weakest spot. GitHub (9 wordings), Hacker News (3 wordings), patents, PubMed, and the UK company register, including Audacious Mobile's liquidation filings read as scans. Browser add-on stores were not searched, and no large assistant was tested. Moderately sure nothing with real use was missed; a tiny recent app could exist.",
+     "searches_used": 25,
+     "could_not_open": [
+      "https://www.tandfonline.com/doi/full/10.1080/14992027.2019.1590655 (free full text of the 2019 study; page reader's shared budget used up, refused four times)",
+      "https://kb.osu.edu/server/api/core/bitstreams/ae0b6910-b15c-51c1-a688-c6bba4d4ca52/content (budget refusal, then site error)",
+      "https://techcrunch.com/2007/03/07/speak-up-sonny-grandma-cant-hear-you/ (budget)",
+      "https://ask.metafilter.com/157045/Help-me-help-my-grandmother-hear-on-the-phone (budget)",
+      "Directors' SIP 6 report on Audacious Mobile Ltd, 14 May 2020 (not on the public register)",
+      "Full texts of Roup 2011 and Zorila 2017 (listed as subscription required)"
+     ],
+     "leads_not_opened": [
+      "https://iris.audio/blog/enhancing-phone-channel-for-elderly",
+      "https://hecttor.ai/hecttor-desktop-app",
+      "https://kb.osu.edu/server/api/core/bitstreams/bb98a62e-0690-50fd-aaf4-4eac54e69ac9/content (real-time hardware version of the telephone speech algorithm)",
+      "https://patents.google.com/patent/US8892232B2/en (social network with enhanced audio for the hearing impaired)",
+      "https://patents.google.com/patent/US8891738",
+      "https://patents.justia.com/patent/11259116 (sound processing for remote conversation)",
+      "https://www.linkedin.com/pulse/audacious-launching-start-up-nick-rawlings",
+      "https://hearinglosshelp.com/blog/voice-amplified-phones-for-people-with-weak-voices",
+      "https://www.amplifon.com/au/hearing-aids/living-with-hearing-aids/communicating/talking-on-the-phone-with-hearing-impaired",
+      "https://hearinghealthmatters.org/thisweek/2026/innocaption-ai-accessibility-features-hearing-loss/",
+      "Goshawk Technology Ltd accounts for 2019 and 2020 at Companies House (company 08280973; the 2020 accounts were downloaded but not read)"
+     ]
+    }
+   }
+  ]
+ },
+ "panel": {
+  "person": {
+   "verdicts": [
+    {
+     "id": "S1",
+     "name": "Talk that melts",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 7,
+     "score_people_would_use": 4,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "Four searches found nothing, and it sits on something many people already do every night, so it could become part of a day without a new habit. The reservation: nobody asked for it, a volume fade is free, and it is untested whether melting words calm people or make them strain to follow."
+    },
+    {
+     "id": "S2",
+     "name": "Since when?",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "Everyone understands the question at once and the answer can matter a great deal, but it comes up only a few times in a life. I would not still have it open in a month; I would be glad it existed on the day I needed it, most likely inside my photo app."
+    },
+    {
+     "id": "S3",
+     "name": "The room that dings",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "A delight for one evening. Propping up the phone and marking twenty things before starting is more work than tidying to music, and moving a pile to the bed would score, so I doubt a second week."
+    },
+    {
+     "id": "S4",
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "A charming first night, but the walk works in your own head for free, and the nearest studies suggest a voice adds nothing. Once the route is learnt the app has no job."
+    },
+    {
+     "id": "S5",
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 4,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "The earlier products are reported to have died because others had to join or did not use them, and here the other person only gets an ordinary message, so the change touches the cause. Any parent sees the point at once, but it is mostly a one-time job, and whether the pictures exist and people press send is unmeasured."
+    },
+    {
+     "id": "S6",
+     "name": "A radio station of real voices, made for one listener",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 4,
+     "score_people_would_use": 4,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "It is the one idea of its group that could fill part of every day, and earlier versions had loyal listeners. But the owners mostly gave no reason for ending them, so the cause is not known, and the small apps of 2026 that already use the claimed change are ignored."
+    },
+    {
+     "id": "S7",
+     "name": "The adverts turn to rain (live radio on the iPhone)",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 5,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "The cause of failure is well documented, but the change removes only part of it and leaves what listeners will pay untouched. An ordinary listener changes station or puts up with the adverts, and a free American service that skips them drew few people."
+    },
+    {
+     "id": "W4",
+     "name": "Any song in your own key",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 5,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "I would enjoy this one and might keep it, but what is said to have died is on sale again in djay (79,264 US ratings), and three iPhone apps already change the key of any app's sound. Only the automatic fit to your voice is left, which is a small convenience and neither a first nor a revival."
+    },
+    {
+     "id": "W17",
+     "name": "Answer as you listen",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 3,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "The joined reply was built and tested in 2003, and answering at the exact point was sold by Gibberin and is offered again by SpokenLoop, so it is not never done, and why Gibberin ended is unknown. Pressing pause is easier than sharing a message out and back, and the replies get longer."
+    },
+    {
+     "id": "W3",
+     "name": "The article with what you already know greyed out",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 2,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "It exists as a browser add-on with 7 users and as a 2017 prototype, and no known cause of failure has gone away. Most people read news in apps it cannot reach and would skim instead."
+    },
+    {
+     "id": "W13",
+     "name": "The night you can hear",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 3,
+     "score_can_be_built": 9,
+     "needs_glasses": false,
+     "reason": "Telling time by a changing sound has been on sale since 2014 with almost no ratings, and nothing has changed since. It is a pleasant extra track in a sleep app, and the sleep evidence leans towards hiding the time."
+    },
+    {
+     "id": "W15",
+     "name": "Your own channel",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 4,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "Families would like this, but free Apple TV apps already do the core of it, so it is neither new nor a documented failure. Most people's videos would soon repeat."
+    },
+    {
+     "id": "W27",
+     "name": "The book that waits",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 4,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "Earphones on sale already stop when you speak and resume afterwards, and common players already jump back a few seconds. What is left is reacting to the other person's voice, the unreliable part in a busy place, and it cannot reach Audible or Spotify books."
+    },
+    {
+     "id": "W6",
+     "name": "The page that plays back",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 5,
+     "score_people_would_use": 2,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "The best witness blames bad decisions and a changed market, not the special pen, so removing the pen does not touch the known cause. A photo taken afterwards does not hold when a line was written, and 35 of 38 students did not expect to go on after graduating."
+    },
+    {
+     "id": "W23",
+     "name": "Half an ear: live commentary that murmurs until something happens",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "Two searches found no product, and the next match is a natural reason to return, so it is the best of the new ideas. But it is for sports fans only, a radio turned low does most of it because commentators shout at goals, and the studies suggest it would surface almost three times too often."
+    },
+    {
+     "id": "W25",
+     "name": "The voice she can hear",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "The need is moving and returns with every call, and one test found no product on the caller's side. But it serves only people with a relative who hears badly, the strange number may go unanswered, and no study shows it helps on everyday calls."
+    }
+   ],
+   "never_done_ranking": [
+    "S1",
+    "S2",
+    "W23",
+    "S3",
+    "W25",
+    "S4"
+   ],
+   "tried_but_failed_ranking": [
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "how_many_pass": "Never done: two pass, both with a reservation (S1, S2). Tried but failed: one passes, with a reservation (S5). None passes cleanly, and none of the new ideas passes. The near misses are W23, S3, W25 and S4 in the first group, and S6 and S7 in the second. Only S1 could become part of a day for many people. S6 could too, if its cause of failure were known. S3 and S4 are a delight for one evening. S2 and S5 are useful once or a few times.",
+   "overall_pick": "S1, Talk that melts",
+   "overall_why": "It is the only idea that is both apparently new after four searches and attached to something a great many people already do every night. They would not need to remember to use it: they put on the same show as always. It also works for one person alone and can be explained by a half-minute recording. My doubt is whether an ordinary person would go looking for it when a sleep timer is free.",
+   "test_that_would_change_my_mind": "Give about twenty people who already fall asleep to talk their own usual programme for three weeks at home: one week as it is, one with a plain volume fade, one with the melt, in mixed order. Then leave all three available for two more weeks and see which they choose unasked. If most go back to the fade or the plain programme, or say that the melting words kept them listening harder, I would drop it.",
+   "untested_worth_a_test": []
+  },
+  "doubter": {
+   "verdicts": [
+    {
+     "id": "S1",
+     "name": "Talk that melts",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 7,
+     "score_people_would_use": 4,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "Four researchers failed to find it, and it attaches to a habit that is already nightly and very common, so it has a built-in reason to be opened again. The reservation is serious: nobody asked for it, a free volume fade may do as well, and half-understood speech may keep a listener awake."
+    },
+    {
+     "id": "S2",
+     "name": "Since when?",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "The need is real but comes a few times in a life, and the answer will often be 'cannot tell'. It is one more question for the companies that already hold the photo library and already cut out faces by date, so it is a feature and not something people would go looking for."
+    },
+    {
+     "id": "S3",
+     "name": "The room that dings",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "Three researchers found only a laboratory prototype with three toys, and the task is daily, nearly universal and useful alone. It passes barely: marking things first adds work at the hardest moment, the phone cannot tell 'moved' from 'put right', and no evidence shows that the pleasure lasts."
+    },
+    {
+     "id": "S4",
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 7,
+     "score_people_would_use": 2,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "The nearest evidence goes against it: the trial of 495 poor sleepers found no gain for falling asleep from a story told by a voice, and the technique works by doing the picturing yourself. It is complete without a product, and a learnt route ends the use."
+    },
+    {
+     "id": "S5",
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 4,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "This is the only revival where the change touches a documented cause: earlier products needed whole groups to join, and here the other person gets one ordinary message. The reservation is that it is mostly a one-time job and nobody has measured whether the pictures exist or whether people press send."
+    },
+    {
+     "id": "S6",
+     "name": "A radio station of real voices, made for one listener",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 3,
+     "score_people_would_use": 4,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "The need and the history are well documented, but the small apps of 2026 already use the claimed change and are ignored with 0 to 84 US ratings. By the person's own rule, a difference that does not touch the cause does not make the list."
+    },
+    {
+     "id": "S7",
+     "name": "The adverts turn to rain (live radio on the iPhone)",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 4,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "The cause is well documented, but the new iPhone route leaves untouched the part about what listeners will pay for, and a free rival drew only 752 US ratings in five years. It serves live radio listeners with a recent iPhone, not most people, and advert detection on unknown stations is unproven."
+    },
+    {
+     "id": "W4",
+     "name": "Any song in your own key",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 5,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "The thing said to have died is on sale again: djay (79,264 US ratings) changes the key of Spotify songs, and several iPhone apps already change the key of any app's sound. Only the automatic fit to your voice is left, which is one update away for any of them and is described in a granted Sony patent."
+    },
+    {
+     "id": "W17",
+     "name": "Answer as you listen",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 3,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "The joined reply was built and tested in 2003, answering at the exact point was sold by Gibberin from 2011, and SpokenLoop offers it now. That ends 'never done', and because no cause of Gibberin's fading is known it cannot be 'tried but failed' either."
+    },
+    {
+     "id": "W3",
+     "name": "The article with what you already know greyed out",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 2,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "It exists as a browser extension with 7 users and as a 2017 Tokyo prototype, and why the best-tested attempt ended is unknown. In the TREC trials people agreed on which sentences are new only about 35 to 56% of the time, so there is no dependable answer to grey against."
+    },
+    {
+     "id": "W13",
+     "name": "The night you can hear",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 3,
+     "score_can_be_built": 9,
+     "needs_glasses": false,
+     "reason": "Sono has sold the principle since 2014 to almost nobody, for no known cause, and nothing has changed since. The nearest evidence favours hiding the time at night, and any sleep-sound app could add this as one track."
+    },
+    {
+     "id": "W15",
+     "name": "Your own channel",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 3,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "A free Apple TV app already plays your own photo library as a lean-back channel, and PixFolio does nearly the same with 443 US ratings. What is left is polish, and no failure with a known cause was found."
+    },
+    {
+     "id": "W27",
+     "name": "The book that waits",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 4,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "Google's and Sony's earphones already pause when the wearer speaks, and large players already step back after a pause. The only new part, reacting to the other person's voice, is the unreliable part, and it would not work inside Audible or Spotify."
+    },
+    {
+     "id": "W6",
+     "name": "The page that plays back",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 5,
+     "score_people_would_use": 2,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "The special pen and paper are not the documented cause of Livescribe's decline; the best-placed witness blames bad decisions and a changed market, which moved to tablets. Without a pen nothing records when a line was written, so the central trick becomes a guess."
+    },
+    {
+     "id": "W23",
+     "name": "Half an ear: live commentary that murmurs until something happens",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "It stands as new after two tests, but it serves only people who follow live sport, and a radio turned low plus free goal alerts already does most of it. The best sound-only method marked almost three times too many moments, so it would keep surfacing for nothing."
+    },
+    {
+     "id": "W25",
+     "name": "The voice she can hear",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "No product was found that shapes the caller's voice for a listener with hearing loss, and small studies suggest that simple shaping of telephone speech helps. It has had one test, serves only people with a relative who hears badly, was asked for by nobody, and calls may cost money and arrive from a strange number."
+    }
+   ],
+   "never_done_ranking": [
+    "S1",
+    "S3",
+    "W25",
+    "S2",
+    "W23",
+    "S4"
+   ],
+   "tried_but_failed_ranking": [
+    "S5",
+    "S6",
+    "S7"
+   ],
+   "how_many_pass": "Never done: two pass, both with a reservation (S1 and S3); W25, S2, W23 and S4 are near misses. Tried but failed: one passes, with a reservation (S5); S6 and S7 are near misses. None passes cleanly. Of the eight new ideas none passes: W25 and W23 are near misses, and W4, W17, W3, W13, W15, W27 and W6 number among the ideas judged here as falling, apart from those two. That gives three honest passes in all, not ten.",
+   "overall_pick": "S1, Talk that melts",
+   "overall_why": "It is the only idea that is still new after four hostile searches, works for one person alone, can be understood from a thirty-second clip, and attaches to something many people already do every night. That last point answers the commonest weakness here, delight for one evening. Its risk is whether it helps at all, which can be tested cheaply before anything is built.",
+   "test_that_would_change_my_mind": "Take about twenty people who already fall asleep to talk and give them their own usual programme for two weeks, with the melt on some nights and a plain slow volume fade on others, in mixed order. Ask each morning how long they lay awake and whether the change pulled them back, and at the end let them keep only one. If most keep the plain fade, or several say the melting words made them strain to follow, I would drop it, and no idea here would then be strong enough to be an overall pick.",
+   "untested_worth_a_test": []
+  },
+  "brief": {
+   "verdicts": [
+    {
+     "id": "S1",
+     "name": "Talk that melts",
+     "group": "never done",
+     "passes": "passes",
+     "score_new_or_different": 7,
+     "score_people_would_use": 4,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "Four researchers tried to find it and failed, the reason nobody did it is stated (a missing idea), and the habit it joins is nightly and very common. The open point is whether dissolving words soothe or make people strain to follow; nobody has tested it."
+    },
+    {
+     "id": "S2",
+     "name": "Since when?",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "The search was wide (two researchers, 149 sources) and there is a good reason why nobody did it: outside the face, marks are too small in ordinary photos. The need is real for almost anyone but comes only a few times in a life, the answer will often be 'cannot tell', and it fits a large photo service better than an app."
+    },
+    {
+     "id": "S3",
+     "name": "The room that dings",
+     "group": "never done",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "Three researchers found only a laboratory prototype with three toys, and the reason is stated (the technology was not ready). It is broad and fun, but marking things first adds work, 'changed' is not 'put right', and it risks being a one-evening delight."
+    },
+    {
+     "id": "S4",
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "Four researchers did not find it, so it is new. But the nearest studies suggest a voice adds nothing, the technique is free and complete without a product, and regular trouble falling asleep affects about one adult in seven, so 'broadly useful' is not shown."
+    },
+    {
+     "id": "S5",
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "passes": "passes with a reservation",
+     "score_new_or_different": 6,
+     "score_people_would_use": 4,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "It is the only candidate where who, when, what happened and why are documented and the change touches the cause: Facebook Moments and PicSee needed others to join, and here the other person only gets an ordinary message. Reservations: it is mostly a one-time job, and whether the pictures exist and whether people press send are unmeasured."
+    },
+    {
+     "id": "S6",
+     "name": "A radio station of real voices, made for one listener",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 4,
+     "score_people_would_use": 4,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "The attempts are well listed, but the large ones were mostly ended by their owners without a stated reason, so the cause is not known. Small apps of 2026 already use the claimed change and are ignored, so it does not visibly touch the cause."
+    },
+    {
+     "id": "S7",
+     "name": "The adverts turn to rain (live radio on the iPhone)",
+     "group": "tried but failed",
+     "passes": "near miss",
+     "score_new_or_different": 5,
+     "score_people_would_use": 3,
+     "score_can_be_built": 4,
+     "needs_glasses": false,
+     "reason": "Adblock Radio's failure is well documented by its own maker, and the new iPhone route eases two of his three causes, but not the third: what listeners will pay. It also needs a recent iPhone, live radio with adverts and unproven advert detection, which is far from the vast majority."
+    },
+    {
+     "id": "W4",
+     "name": "Any song in your own key",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 5,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "What died in 2022 is on sale again: djay plays Spotify with key change and has 79,264 US ratings, and three iOS 27 apps already change the key of any app's sound. Only the automatic fit to your voice is left, and that joins two shipped halves."
+    },
+    {
+     "id": "W17",
+     "name": "Answer as you listen",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 3,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "The joined reply was built and tested in 2003, and answering at the exact point was offered by Gibberin from 2011 and is offered by SpokenLoop now, so 'never done' does not hold. Why Gibberin ended is unknown, so it cannot be 'tried but failed' either."
+    },
+    {
+     "id": "W3",
+     "name": "The article with what you already know greyed out",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 3,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "A public extension already does the job by meaning and has 7 users, and a 2017 Tokyo prototype had the exact mechanism. No cause of failure is documented, and people themselves agree poorly on which sentences are new."
+    },
+    {
+     "id": "W13",
+     "name": "The night you can hear",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 3,
+     "score_can_be_built": 9,
+     "needs_glasses": false,
+     "reason": "Sono has sold telling time by ambient sound since 2014 to almost nobody, for no known reason, and nothing has changed since. Sleep evidence points towards hiding the time, not telling it softly."
+    },
+    {
+     "id": "W15",
+     "name": "Your own channel",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 2,
+     "score_people_would_use": 4,
+     "score_can_be_built": 7,
+     "needs_glasses": false,
+     "reason": "Free Apple TV apps already play your own photo library's videos as a continuous channel, and PixFolio does nearly the same with 443 US ratings. It has been done, and no documented failure was found."
+    },
+    {
+     "id": "W27",
+     "name": "The book that waits",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 3,
+     "score_people_would_use": 4,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "Pixel Buds Pro already pause when you speak and resume afterwards, and players such as Overcast already jump back after a pause. What is left is a convenience, its one quoted wish was about something else, and its own researcher says it is not exciting."
+    },
+    {
+     "id": "W6",
+     "name": "The page that plays back",
+     "group": "neither",
+     "passes": "falls",
+     "score_new_or_different": 4,
+     "score_people_would_use": 2,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "The only insider account blames bad decisions and a changed market, not the special pen and paper, so the claimed change does not touch the documented cause. Without the pen nothing records when a line was written, so the central trick becomes a guess."
+    },
+    {
+     "id": "W23",
+     "name": "Half an ear: live commentary that murmurs until something happens",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "needs_glasses": false,
+     "reason": "Two tests found no product and the reason is plausible, so it is the strongest new idea on 'never done', though the researchers were only about 65 to 70% sure. It misses on breadth: it serves people who follow live commentary by sound, a quiet radio does much of it, and the best sound model would surface almost three times too often."
+    },
+    {
+     "id": "W25",
+     "name": "The voice she can hear",
+     "group": "never done",
+     "passes": "near miss",
+     "score_new_or_different": 6,
+     "score_people_would_use": 3,
+     "score_can_be_built": 6,
+     "needs_glasses": false,
+     "reason": "Its single test found nothing on the caller's side, and the need behind it is serious. But it serves only people with a relative who hears badly, not the vast majority, and the claimed failure belonged to a different product, so 'tried but failed' does not apply."
+    }
+   ],
+   "never_done_ranking": [
+    "S1",
+    "S2",
+    "S3",
+    "W23",
+    "W25",
+    "S4"
+   ],
+   "tried_but_failed_ranking": [
+    "S5",
+    "S7",
+    "S6"
+   ],
+   "how_many_pass": "Never done: three pass (S1 cleanly, S2 and S3 with a reservation), with W23, W25 and S4 as near misses. Tried but failed: one passes, with a reservation (S5), with S7 and S6 as near misses. That is four in all, not ten. None of the nine new ideas passes, and none of the ideas needs camera glasses.",
+   "overall_pick": "S1",
+   "overall_why": "Talk that melts has the cleanest claim to 'never done': four researchers tried to break it and could not. It also joins a habit that very many people already have every night, so it does not need a new reason to be opened in the second week. It works for one person alone, can be shown in thirty seconds, and a small maker can build a first version as its own player. Its use score stays at 4 because nobody has asked for it and nobody has tried it.",
+   "test_that_would_change_my_mind": "Give about fifteen people who already fall asleep to talk their own usual programme for two weeks, in three versions on alternating nights: unchanged, a plain volume fade, and the melt. Ask each morning whether the change was noticed, disturbed them or let worry back in, and at the end which version they would keep. If the melt is not chosen clearly more often than the plain fade, or if several people say they strained to follow the words, I would drop it and pick S5.",
+   "untested_worth_a_test": []
+  }
+ }
+}

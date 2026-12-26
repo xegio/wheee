@@ -1,14 +1,14 @@
-# Round two: the candidates (second report, after the exhaustive search)
+# Round two: the candidates (after the exhaustive search and a third wave)
 
-Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
+Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). **Updated the same day at 14:45 MST (21:45 UTC) after a third wave of search.** New since the morning: the one-page summary, a note at the top of three entries, a line above each ranking and above the pick, and Part 9. Everything else stands as written in the morning. This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
 
 Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. Nothing here has been tried on real people.
 
 ## One-page summary
 
-**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you four and three.** One of the seven is clearly the strongest. Six independent judges, three before the tests and three after, all put it first.
+**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you three and one.** That is fewer than this morning, when I gave you four and three. You then said to keep searching. The third wave found no new idea that passes, and two fresh panels of judges no longer let three of the morning's seven pass. Part 9 tells what happened.
 
-**My pick: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Four researchers in turn tried to prove that it exists, and none found it. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
+**My pick is unchanged: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Four researchers in turn tried to prove that it exists, and none found it. All nine judges of three panels put it first. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
 
 **Never done (ranked)**
 
@@ -17,28 +17,26 @@ Every score is out of 10 and is a judgment, not a measurement. Claims are marked
 | 1 | Talk that melts | The show you fall asleep to keeps its voices and slowly loses its words. | 7 | 4 | 7 |
 | 2 | Since when? | You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates. | 5 | 3 | 5 |
 | 3 | The room that dings | A phone on the shelf watches you tidy. Each thing you put away flashes clean with a note, and the hour ends as a ten-second film. | 6 | 3 | 5 |
-| 4 | The walk you know by heart | In bed, a slow quiet voice walks you along a real route you know by heart, corner by corner, with longer and longer silences. | 7 | 3 | 7 |
 
-No fifth passes. The nearest is "the dog that is only a sound".
+No fourth or fifth passes. The nearest are "Half an ear" (new: live sports commentary that drops to a murmur until something happens), "The walk you know by heart" (counted this morning), "The voice she can hear" (new) and "the dog that is only a sound".
 
 **Tried but failed (ranked)**
 
 | # | Name | What it is | Who tried | Different now | Use | Build |
 |---|------|------------|-----------|---------------|-----|-------|
 | 1 | Get back the pictures you are not in | The family's photographer is hardly in any picture. It finds the days you were surely there and writes one ordinary message to the people who were with you. | Facebook Moments, 2015 to 2019. PicSee, 2025 to 2026. | 6 | 4 | 6 |
-| 2 | A radio station of real voices, made for one listener | You press play and it talks, cut from real podcasts and broadcasts. You choose nothing. | Nine attempts since 2013, among them NPR One and Spotify's Daily Drive. | 4 | 4 | 5 |
-| 3 | The adverts turn to rain | On live radio, in the app you already use on an iPhone, the advert break fades to rain and the show comes back. | Adblock Radio, 2015 to 2019. faidr, 2021 to now. | 5 | 4 | 4 |
 
-No fourth or fifth passes. The nearest are "your own page" and "Called It".
+No second passes. The nearest are "The adverts turn to rain" and "A radio station of real voices" (both counted this morning), then "your own page" and "Called It".
 
 **What you should know before choosing**
 
-- **"Use" is low everywhere, 3 or 4 out of 10.** For none of the seven did anyone find people asking for it. That is the common weakness of the whole list.
-- **Only one idea passes cleanly.** The strictest of the three final judges passes two "never done" ideas (Talk that melts, Since when?) and one "tried but failed" (the pictures you are not in). The other two pass four, and three or four. I side with them, with the reservations written under each idea.
-- **Camera glasses:** only three of the 88 new ideas need them, and none came near the top.
-- **The first step, if you choose Talk that melts,** is a listening test before any building: twenty people who already fall asleep to talk, the melt against a plain fade on alternating nights, then a free choice. All three final judges named this test.
+- **"Use" is low everywhere, 3 or 4 out of 10.** For none of the four did anyone find people asking for it. That is the common weakness of the whole list, and three waves of search have not cured it.
+- **How firmly each one stands.** Three panels of three judges have now read these candidates, nine judges in all. Talk that melts and the pictures you are not in passed nine times of nine. Since when? passed eight times and The room that dings seven. I count only what most of the nine let pass. The adverts turn to rain passed four times, The walk you know by heart twice and A radio station of real voices twice.
+- **The third wave started from wanting, and from failures whose cause is known.** Eighteen researchers brought 28 ideas, and fresh researchers made 22 tests of the best. The two that looked strongest fell at their second test: one because a well-used app had already brought the dead thing back, the other because it was built in 2003 and sold from 2011.
+- **Camera glasses:** none of the 28 new ideas needs them, and of the 88 before only three did. None came near the top.
+- **The first step, if you choose Talk that melts,** is a listening test before any building: about twenty people who already fall asleep to talk, the melt against a plain fade on alternating nights, then a free choice. All three panels named this test. The two endings you suggested, pink noise and a warm heartbeat, can be tried in it.
 
-**How the search was done.** A census of 35,886 dead products and wishes, 88 newly invented ideas, and about 150 researchers and judges in all: 66 of them tried to prove that the best ideas already exist, or read their history and their studies. None knew anything about you. The details are in Part 5 and in the files listed at the end.
+**How the search was done.** A census of 35,886 dead products and wishes, 116 newly invented ideas in two waves, and about 200 researchers and judges in all, of whom 88 tried to prove that the best ideas already exist, or read their history and their studies. None knew anything about you. The details are in Parts 5 and 9 and in the files listed at the end.
 
 ---
 
@@ -140,6 +138,8 @@ This is the leading idea of the first report. Nothing in the new search changed 
 
 ### 4. The walk you know by heart
 
+**After the third wave: no longer counted.** Two later panels of three judges each read this entry, and all six called it a near miss. Their deciding fact is one this entry already gives: in a trial of 495 poor sleepers, a story told by a voice did no better for falling asleep than an unrelated feature of the same app, and the walk in your own head works without any product. I kept the idea in the morning against that evidence, which was too lenient.
+
 **1. What it is.** In bed, a slow quiet voice walks you along a real route you know by heart, such as the way to your first school, one corner at a time. The gaps between its words grow until it stops.
 
 **2. Who needs it, and the evidence.** People who lie awake. The evidence is for the technique, and partly against the product.
@@ -175,6 +175,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### Ranking of this group
 
+**After the third wave** the ranking is: 1 Talk that melts, 2 Since when?, 3 The room that dings. Four of the six later judges put Since when? above The room that dings. The walk you know by heart is now a near miss, behind a new near miss called Half an ear. What follows is the ranking as written in the morning.
+
 1. Talk that melts. 2. Since when? 3. The room that dings. 4. The walk you know by heart. The first is well ahead. The other three are close together and each has a serious reservation: needed rarely, may not work well, may not help.
 
 ---
@@ -205,6 +207,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### 2. A radio station of real voices, made for one listener
 
+**After the third wave: no longer counted.** All six judges of the two later panels called it a near miss. Their reason: the large attempts were mostly ended by their owners without a stated reason, so the cause of the failure is not known, and the small apps of 2026 that already use the claimed change have 0 to 84 ratings in the United States.
+
 **1. What it is.** You press play and it talks: the news, the best few minutes of a long interview, a piece on something you care about, cut from real podcasts and broadcasts in the voices of the people who made them. You choose nothing and it learns from what you skip.
 
 **2. Who needs it, and the evidence.** People who want speech without choosing. NPR One's users listened for nearly 2.5 hours a week, and more than twice the usual share were still there after 30 days. About 30 posts mourn Spotify's Daily Drive as a one-press habit for the drive to work. Against: 88% of podcast listeners give at least half their time to one favourite show (1,205 people, September 2026), and those who want speech without choosing already have the radio.
@@ -220,6 +224,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 **7. My confidence.** Something is truly different 4. Use 4. Build 5.
 
 ### 3. The adverts turn to rain (live radio on the iPhone)
+
+**After the third wave: on the border, and no longer counted.** Two of three judges let it pass in each of the first two panels, and none in the third. Their reason: of the three causes its maker named, the new iPhone route eases two and leaves the third untouched, which is what listeners will pay for, and a free American service that skips adverts has 752 ratings after five years. The third wave added one fact, given in Part 9: Apple's rules for the new sound route may not allow an app of this kind.
 
 **1. What it is.** You listen to live radio in the app you already use. When the adverts start they fade to rain, and the show comes back when they end.
 
@@ -249,11 +255,15 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### Ranking of this group
 
+**After the third wave** one candidate is left in this group: Get back the pictures you are not in. The adverts turn to rain is the nearest miss, and A radio station of real voices the next. What follows is the ranking as written in the morning.
+
 1. Get back the pictures you are not in. 2. A radio station of real voices. 3. The adverts turn to rain. The first has the best history and the clearest change. None of the three is strong.
 
 ---
 
 ## Part 3. Which one I would pick, and why
+
+**After the third wave the pick stands.** All three judges of both later panels chose Talk that melts again, and each named a listening test of the same kind as the step that would decide it.
 
 **Talk that melts.**
 
@@ -324,7 +334,35 @@ Things you can check yourself:
 4. *"Exists with little use" is a sign of weak demand.* It is why "the same view" and several others fell, and why "use" is 3 or 4 everywhere.
 5. *Prefer a benefit that comes the same day and needs no record kept.* Talk that melts and the adverts give their benefit the first night. The pictures need one evening. The room that dings needs marking first, and I counted that against it.
 
+## Part 9. The third wave (afternoon of 26 December)
+
+**Why it was run.** After the second report you said to keep searching. Every candidate was weak on wanting, and the "tried but failed" list had fallen again and again on a cause of failure that nobody could name. So the third wave started from those two ends.
+
+**What was done.** Eighteen researchers worked in three groups.
+
+- Seven each took one cause of failure that may no longer hold, and looked for the products that died of it: it needed a crowd; every use cost the maker money; the phone would not allow it; the hardware was wrong; an owner of data or content said no; people were not ready; it did not work well enough.
+- Five read places where wanting can be counted: the most-installed browser add-ons, home-made automations, things people do on paper or buy as small gadgets, requests that large products have refused for years, and wishes in languages not read before.
+- Six invented inside daily habits: messaging, scrolling, bed, watching sport, family at a distance, and work away from a desk.
+
+They handed back 28 ideas. Three judges ranked them. Fresh researchers then tested fifteen of them (counting two near-identical ideas as one), seven of those twice, which makes 22 tests. Two panels of three judges ranked the survivors together with the seven candidates of this report. In all 51 researchers and judges worked on the wave, and none knew anything about you.
+
+**What it found: no new idea passes.**
+
+- **Any song in your own key** looked like the cleanest "tried but failed" of the whole search. An app lost the ability to change the key of Spotify songs in 2022, as its maker says in his own words, and the new iPhone sound route goes round that refusal. The second test found the dead thing alive: an app called djay plays Spotify songs, its manual says it can change their key, and it has 79,264 ratings in the United States (the researcher read the ratings and the maker's pages, and did not try the app).
+- **Answer as you listen** lets you talk back to a long voice message at each point you want to answer, and sends one joined reply. It fell because a laboratory built and tested it in 2003, a company sold something very close from 2011 to at least 2014, and nobody could find why that ended.
+- **Half an ear** is the nearest miss: live sports commentary that drops to a murmur until something happens. Two researchers found no product that does it. The judges doubt it because a radio turned low does most of the job, and because the best method in a 2026 study marked almost three times too many moments.
+- **The voice she can hear** reshapes a caller's voice for a relative who hears badly. One researcher found nothing like it. The judges say it serves too few people.
+- **Twelve more fell.** Four exist already with almost no users, and nothing has changed that would help them. The others fell to a product that already does most of the job, to a thin need, or to a failure whose cause is not the one that changed. Each is listed with its deciding fact in `research/wave3-outcome.md`.
+
+**What it changed in this report.** The two later panels judged the morning's seven candidates again, by the same words of your brief. Counting all three panels, nine judges: Talk that melts and the pictures you are not in passed nine times of nine, Since when? eight, The room that dings seven, The adverts turn to rain four, The walk you know by heart two, A radio station of real voices two. I now count only what most of the nine let pass. That takes three candidates off the lists I gave you in the morning. For two of them the reasons were already written in this report and I had kept them anyway, which was too lenient. One caution: the later panels read a shortened text of each entry, and judges differ from one run to the next.
+
+**One new risk for the pick.** A researcher read Apple's rules for the sound route that Talk that melts would use on an iPhone. They say that the app's "sole purpose" must be to deliver that connection. Apps that change sound on that route are in the store today, so Apple allows some of them. It is a risk to check before any building. Whether another route exists on other devices has not been checked.
+
+**Is the search finished?** In my judgment, yes, for this kind of search. You left it to me to decide when to stop. Three waves have looked at 35,886 dead products and 116 invented ideas. The third was aimed at the known weakness and found nothing that passes, and its best finds fell to the same two walls as before: a living product, or a cause of death that nobody recorded. What every candidate lacks is evidence from real people, and no search of this kind can supply it. The next useful step is a small test with people.
+
 ## Where the notes are
+
+Third wave: `research/wave3-outcome.md` (the outcome, written by a researcher from the records; I checked its verdicts and the facts quoted in this report against the records, and not every line), `research/wave3-outcome-draft.md` (the same before the confirming round), `research/wave3-results.json` and `research/wave3-confirm-results.json` (everything the researchers and judges returned), `research/wave3/` and `research/wave3-tests/` (their notes), `workflows/wave-three.js` and `workflows/wave-three-confirm.js` (their instructions).
 
 - This pass: `04-what-was-not-searched.md` (the audit), `research/wave-one-outcome.md` and `research/tests-outcome.md` (the census and its tests), `research/invent-ideas.md` (all 88 ideas), `research/judge-results.json` (first judges), `research/tests2-outcome.md` and `research/test2-results.json` (25 tests), `research/finalists-results.json` (11 second tests and the final panel), `research/test2/` (every researcher's notes).
 - The scripts that ran the researchers are in `workflows/`.
