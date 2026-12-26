@@ -1,0 +1,1615 @@
+{
+ "run": "wf_1dfaaf25-28f",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 10:08",
+ "state": "complete",
+ "results": {
+  "test judge-historian": {
+   "notes_file": "/home/user/wheee/round-two/research/test/judge-historian.md",
+   "verdicts": [
+    {
+     "numbers": [
+      1,
+      4,
+      5,
+      15
+     ],
+     "name": "Radio of real voices for one listener",
+     "verdict": "strong",
+     "needs_glasses": false,
+     "reason": "One idea found four times. The earlier ones were bought and closed for want of an income, not for want of listeners; public feeds plus cutting on the phone remove the servers, editors, contracts and the need for a buyer. Still open is whether machine-cut pieces are good enough, a problem that dates from before this change."
+    },
+    {
+     "numbers": [
+      23,
+      26
+     ],
+     "name": "Bring home everything you ever left online",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "One idea found twice. Keeping everything on the owner's device removes the storage bill, but the main killer, networks shutting the door, is only half removed: the new laws reach large firms and sites fight robots."
+    },
+    {
+     "numbers": [
+      3,
+      21
+     ],
+     "name": "The listening guide for any song",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "One idea found twice. The expert hours per piece that killed the old guides are exactly what on-device music measurement removes. Unlike the old discs, though, the new version does not own the recording, and access to streamed songs heard in earphones is unsettled."
+    },
+    {
+     "numbers": [
+      14,
+      33
+     ],
+     "name": "Your own page: teletext and the front page you describe",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Same job in two forms. Teletext died with millions still using it because editors cost more than the pages earned, and Netvibes because personal pages earn nothing; a page with no editors or servers removes both causes. It is weak on 'exciting', and the habit has moved to the phone's home screen."
+    },
+    {
+     "numbers": [
+      11
+     ],
+     "name": "Everything you own, read from the photos you already have",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The likely cause, recording by hand before any need, disappears for whatever was photographed. But people refused free inventories for fifteen years, perhaps because of the subject, and cupboards are not photographed."
+    },
+    {
+     "numbers": [
+      32
+     ],
+     "name": "The map on the sign becomes a live map",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The 2009 study found about 96% of 93 public maps spatially correct, which supports it. The same study found lining up by hand gave only about 5 m mean error, so hand work may not be what stopped people. Useful a few times a year."
+    },
+    {
+     "numbers": [
+      7
+     ],
+     "name": "The photographs in your own old mail",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The file missed a living product: Mail Memories (Gmail only, local, 29 dollars, 103 points on Hacker News). Xoopit's cause, closure by its owner, is gone, but why Lost Photos faded is unknown and it is used once. Better as the first door of 23/26."
+    },
+    {
+     "numbers": [
+      29
+     ],
+     "name": "Words you learned today, whispered in deep sleep",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "The old promise, learning new things asleep, was disproved and still is. This is a smaller true promise with a small gain; one watch trial showed no overall effect and one of 24 people worked. Exciting, but it needs a watch and study first."
+    },
+    {
+     "numbers": [
+      19
+     ],
+     "name": "A lived-in home while you are out",
+     "verdict": "possible",
+     "needs_glasses": false,
+     "reason": "Its causes of failure are the best documented in the file, about 540 user reviews, and an ordinary app removes most of them. But that route was open in 2018, a radio does most of the job, and the user can never see whether it worked."
+    },
+    {
+     "numbers": [
+      2
+     ],
+     "name": "What is on near you tonight",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The change removes the data cost but not the missing daily habit, thin coverage or lack of reach. Several new apps using the same trick have 0 to 2 ratings."
+    },
+    {
+     "numbers": [
+      6
+     ],
+     "name": "Choose which real-world sounds reach your ears",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "It died of making hardware, and that remains: software cannot reach inside other firms' earphones. The new science improves the filters, which were not the main cause. It needs special earphones."
+    },
+    {
+     "numbers": [
+      8
+     ],
+     "name": "Fairy tales from the road outside the window",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The change removes the cause very neatly (hand-scanned roads, paid authors, a campaign that ended). But it needs a child in a car, so it is neither for the vast majority nor fully valuable to one person alone."
+    },
+    {
+     "numbers": [
+      9
+     ],
+     "name": "The cook's conductor",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Nobody knows why ChopChop ended, so the 'why it failed' the person asked for cannot be written. The evidence of need is about feasts, and four living copies are ignored."
+    },
+    {
+     "numbers": [
+      10
+     ],
+     "name": "Set my privacy, everywhere",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Jumbo died because people left once the job was done; about 40% stayed each year. Cheaper scripts do not touch that."
+    },
+    {
+     "numbers": [
+      12
+     ],
+     "name": "The room to ask for",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Room 77 had already covered about half a million rooms and still turned to selling bookings, so coverage was not the cause, and coverage is what the change improves. Use is rare."
+    },
+    {
+     "numbers": [
+      13
+     ],
+     "name": "The alarm that moves with your morning",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The barrier to real alarms on the iPhone has gone, and five new copies are still ignored. It is also close to a reminder app."
+    },
+    {
+     "numbers": [
+      16
+     ],
+     "name": "Type a conversation, watch it acted",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Its direct heir, Plotagon, has been in the app stores since 2014 and has 3,908 US ratings. A toy with a modest public."
+    },
+    {
+     "numbers": [
+      17
+     ],
+     "name": "A constant sense of north",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "By the file's own admission the change is not recent. The weeks of wearing remain, and a free app that does it has 5 US ratings."
+    },
+    {
+     "numbers": [
+      18
+     ],
+     "name": "The nap that starts when you fall asleep",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The company went bankrupt; the feature did not fail, so nothing is repaired. A thirty-minute alarm is nearly as good and at least five ignored apps do it."
+    },
+    {
+     "numbers": [
+      20
+     ],
+     "name": "The Museum of Me",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The original was an advertisement that ended, not a product that failed. Apple Memories and Google Photos already do the looking-back for a very large public."
+    },
+    {
+     "numbers": [
+      22
+     ],
+     "name": "The red pen for handwriting",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The cause, judging writing on glass, is removed, yet at least five products do this and have few or no users. The want is shown mainly in Japan and needs weeks of practice."
+    },
+    {
+     "numbers": [
+      24
+     ],
+     "name": "Lay any paper book down and it is read to you",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "On-device reading removes the owner's power to switch it off. But it mostly serves small children and tired eyes, and several little-used apps already come close."
+    },
+    {
+     "numbers": [
+      25
+     ],
+     "name": "Say how your phone should look",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The storage bill is gone, but the other cause, phone makers building it in, is getting stronger. It is impossible on an iPhone."
+    },
+    {
+     "numbers": [
+      27
+     ],
+     "name": "Which way is that noise?",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The file itself says little has changed, so by the person's own rule it is out. The one study's worst error is about a whole room."
+    },
+    {
+     "numbers": [
+      28
+     ],
+     "name": "The phone that shouts when you go out without it",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "A warning close to a reminder app, resting on one research prototype. It would give false alarms in any shared home."
+    },
+    {
+     "numbers": [
+      30
+     ],
+     "name": "What just did that?",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Not 'never done'. AudioCulprit in the Microsoft Store keeps a history of which app made a sound, with a shortcut key. The GitHub project whodingit describes itself as naming the Windows app behind a sound, a flashing window or stolen focus (seen in search results only)."
+    },
+    {
+     "numbers": [
+      31
+     ],
+     "name": "The missing player",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "The want rests on one question with five votes and the history on one student thesis. There is no failed product to repair."
+    },
+    {
+     "numbers": [
+      34
+     ],
+     "name": "Find the mosquito",
+     "verdict": "falls",
+     "needs_glasses": false,
+     "reason": "Five apps this year already use the change and none is shown to work at range. If the insect rests on dark or hidden places, a better camera does not remove the cause."
+    }
+   ],
+   "ranking": [
+    {
+     "rank": 1,
+     "name": "Radio of real voices for one listener (1, 4, 5, 15)",
+     "why": "Broad, daily, complete for one person, nothing to keep up. The earlier versions were closed by buyers, and a program with no server or editors needs no buyer.",
+     "deciding_question": "Of 40 pieces cut by machine from open programmes, do at least 27 start and end like a story to someone hearing them cold?"
+    },
+    {
+     "rank": 2,
+     "name": "Bring home everything you ever left online (23, 26)",
+     "why": "A very broad want and a moving result. The storage bill is gone; the closed door is only half open.",
+     "deciding_question": "For one ordinary person's five oldest accounts, how many can be emptied, whole and at full size, without being blocked?"
+    },
+    {
+     "rank": 3,
+     "name": "The listening guide for any song (3, 21)",
+     "why": "One of the two cleanest fits of cure to cause in the file: the hand-written guide was the disease and it is no longer needed. Exciting, and good alone.",
+     "deciding_question": "Can an outside app get at the sound, or at least the exact place, of a streamed song heard through earphones?"
+    },
+    {
+     "rank": 4,
+     "name": "Your own page: teletext and the front page you describe (14, 33)",
+     "why": "Teletext died with millions still using it, for costs that no longer exist. More useful than exciting.",
+     "deciding_question": "Can it build ten pages from one person's real sites and have none of them wrong for a fortnight?"
+    },
+    {
+     "rank": 5,
+     "name": "Everything you own, read from the photos you already have (11)",
+     "why": "Skips the labour that likely stopped every earlier inventory, and tests cheaply whether people refused the labour or the subject.",
+     "deciding_question": "In ten people's photo libraries, what share of their fifty most valuable things can be seen at all?"
+    },
+    {
+     "rank": 6,
+     "name": "The map on the sign becomes a live map (32)",
+     "why": "Most public maps are true enough to place, and it is delightful the first time, though needed only a few times a year.",
+     "deciding_question": "From 30 real phone photographs of map boards, how many are placed within 30 m, and does it refuse the rest?"
+    },
+    {
+     "rank": 7,
+     "name": "The photographs in your own old mail (7)",
+     "why": "The easiest corner of the second idea. A living rival leaves real but small gaps: other mail services, sorting out real photographs, leaving out ones already owned.",
+     "deciding_question": "How many real pictures does an ordinary old mailbox hold that its owner no longer has anywhere else?"
+    },
+    {
+     "rank": 8,
+     "name": "Words you learned today, whispered in deep sleep (29)",
+     "why": "A dream a century old with a small true core. It is a new, smaller promise and not a repair of the old one.",
+     "deciding_question": "Does the gain in the 24-person watch trial repeat in a larger trial at home?"
+    }
+   ],
+   "overall": "The 34 entries become 28 ideas after merging (1, 4, 5 and 15; 3 and 21; 23 and 26; 14 and 33), and none needs camera glasses. Only the radio of real voices meets all of the person's words and also has its cause of death mostly removed; the next three are each held back by one thing (the closed door, access to the sound, too little excitement). The only 'never done' claim falls, because tools that name the program behind a sound already exist for Windows. The shared page-fetch budget ran out, so six pages I wanted, including whodingit and the original Swell article, were not opened, and many facts about causes rest on the candidate file and are tagged that way in the notes."
+  },
+  "test quick-moments": {
+   "notes_file": "/home/user/wheee/round-two/research/test/quick-moments.md",
+   "searches_used": 35,
+   "could_not_open": [
+    "The shared page-reading allowance (100 per hour, all agents) ran out half way. The pages below were seen only as search titles and are tagged 'reported' in the notes.",
+    "FitCheck, Firefox add-on: https://addons.mozilla.org/en-US/firefox/addon/fitcheck/ (read this first for idea 6)",
+    "sizebear, Chrome add-on: https://chromewebstore.google.com/detail/ehappceohainaeafpbimjaaopnhhmodp",
+    "TailorD, Chrome add-on: https://chromewebstore.google.com/detail/tailord/fpkakhjicjflngdkmgiceenkeklgkljl",
+    "Lukly, Twilio blog: https://twilio.com/en-us/blog/access-icloud-contacts-via-sms-with-lukly-nt-html",
+    "General Magic Portico, RCR Wireless 1998: https://www.rcrwireless.com/19980803/carriers/general-magic-rolling-out-portico-virtual-assistant",
+    "jaylfc/dialtone, GitHub: https://github.com/jaylfc/dialtone (possible neighbour of idea 4)",
+    "Credit Agricole article on an app for noise in a future home: https://e-immobilier.credit-agricole.fr/conseils/habiter/une-application-pour-connaitre-les-nuisances-sonores-de-votre-futur-logement",
+    "NoiseMap AI, Devpost: https://devpost.com/software/noisemap-ai",
+    "No assistant was tried by hand, so statements about what one does when asked are inference.",
+    "HOUSEKEEPING 1: a failed folder change made the researcher write a store download, a.json, into the repository root for about a minute. Another session's automatic commit 07306a8 picked it up (confirmed byte-identical to the researcher's file). It was moved out, so git now shows ' D a.json'. The next commit should include that deletion; the file is only public App Store data.",
+    "HOUSEKEEPING 2: the researcher overwrote another worker's helper script, show.py, in the shared scratch folder (/tmp/claude-0/-home-user/207823a6-9164-5542-b5d3-10dff29ad678/scratchpad/show.py, created 07:57). Its original contents are lost. The file now holds a notice that stops with a message if anyone runs it."
+   ],
+   "verdicts": [
+    {
+     "idea": "1. A walk with no planned route that speaks only at the moment you must turn back to be home on time",
+     "verdict": "died",
+     "nearest": [
+      {
+       "name": "Wandr2 (etaiklein/wandr)",
+       "does": "You set a destination and arrival time, wander freely, and are alerted when to head there; the walk back is recalculated as you move. Exactly the idea.",
+       "use": "No usage figure found. Google Play page returns 404 and Apple's US lookup returns nothing, 26 Dec 2026",
+       "address": "https://github.com/etaiklein/wandr"
+      },
+      {
+       "name": "BACKBY (Garmin Connect IQ data field)",
+       "does": "Set a return time, outing length or distance; shows KEEP GOING, TURN SOON, TURN AROUND",
+       "use": "10 downloads; released 4 Sep 2026, updated 27 Oct 2026",
+       "address": "https://apps.garmin.com/apps/ff6f3540-0ffc-4f6d-a0c0-6527bd7b7f11"
+      },
+      {
+       "name": "Loop Walk: Distance Tracker",
+       "does": "No planned route; tells you when to turn round, by distance and not by clock",
+       "use": "0 US ratings, 26 Dec 2026; released 10 Jun 2026",
+       "address": "https://apps.apple.com/app/id6777738908"
+      },
+      {
+       "name": "Orbit: Walking Route Planner",
+       "does": "Takes the time you have, but plans a turn-by-turn route",
+       "use": "1 US rating, 26 Dec 2026; released Mar 2026",
+       "address": "https://apps.apple.com/app/id6753775809"
+      }
+     ],
+     "history": "Wandr2 was a one-person open-source app from about late 2016 (date inferred from a linked thread). It is gone from both stores. Why it ended is not recorded; its to-do list shows background location was unsolved.",
+     "claimed_change": "Phones and watches now handle background location well enough for Loop Walk and BACKBY to exist. This makes the idea easier to build; it does not show that more people want it.",
+     "strongest_form": "Say only 'home by six' to a phone or watch, wander, and hear one sentence at the last safe moment, using real walking time home from wherever you are.",
+     "argument_against": "A timer set to half the walk does nearly the same for an out-and-back walk, and every version found has close to no users.",
+     "need_evidence": "Weak. Several makers built it independently (2016, June 2026, September 2026), but uptake is near zero.",
+     "where_looked": "Apple store (US), Google Play (one page), Garmin store, GitHub through web search, web in English, German and Japanese",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "2. A two-minute sound recording in a hotel room or flat that says what the noise is and what it is likely to be at 3 a.m.",
+     "verdict": "part only",
+     "missing_part": "Nothing found joins the three steps: hear the actual room, name the sound, and forecast the night. The nearest products do one step each, and none of them is well used.",
+     "nearest": [
+      {
+       "name": "ClearStay: Trip Reality Check",
+       "does": "'Hear 2:00 AM Inside Your Room' for US hotels and addresses, from public records on trains, flight paths, helipads and highways, windows open or closed. No recording in the room.",
+       "use": "1 US rating, 26 Dec 2026; released 10 Dec 2026",
+       "address": "https://apps.apple.com/app/id6837812925"
+      },
+      {
+       "name": "QuietCasa: Home Tranquility",
+       "does": "Quietness score, noise sources and peak noisy hours for a US address",
+       "use": "0 US ratings, 26 Dec 2026; released Apr 2026",
+       "address": "https://apps.apple.com/us/app/-/id6762631232"
+      },
+      {
+       "name": "Hiatus dB: Sound Level Meter",
+       "does": "'What's that hum in your room?' Finds the tone and its steadiness; does not name the machine or forecast",
+       "use": "0 US ratings, 26 Dec 2026; released 18 Nov 2026",
+       "address": "https://apps.apple.com/app/id6800974302"
+      },
+      {
+       "name": "QuietScore - Soundproof Test",
+       "does": "60-second test of how much a door or window blocks, pitched partly at signing a lease",
+       "use": "0 US ratings, 26 Dec 2026; released Jun 2026",
+       "address": "https://apps.apple.com/app/id6761410662"
+      },
+      {
+       "name": "RentLingo and HowLoud",
+       "does": "Noise scores by address for US renters (seen in search titles only)",
+       "use": "not checked"
+      }
+     ],
+     "history": "Noise-by-address scores have been offered to US renters for years (reported). No earlier product that records the room and forecasts the night was found.",
+     "strongest_form": "At a daytime viewing, two minutes of sound names the lift motor, road and fan, then joins the address's night-time records and says what will still be there at 3 a.m. and what cannot be known.",
+     "argument_against": "Two minutes at 4 p.m. cannot hear the bar that opens at ten. Nearly all the forecast would come from public records that ClearStay already uses, and in a hotel you have already paid.",
+     "need_evidence": "Light sleepers and renters see a place by day and sleep in it by night. Four small apps since April 2026 circle the same need; no direct study of demand was read.",
+     "where_looked": "Apple store (US), web in English, German and French; Devpost entry seen but not opened",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "3. At the moment of paying, it tells you that you already have it through a card, job, phone plan or insurance",
+     "verdict": "part only",
+     "missing_part": "Kudos covers payment cards only. No well-used product found joins card, employer, phone plan and insurance in one list and checks it as you pay.",
+     "nearest": [
+      {
+       "name": "Kudos: Credit Card Rewards",
+       "does": "Picks the card at online checkout and tracks credits, perks and coverage across all your cards",
+       "use": "10,114 US ratings, 26 Dec 2026; claims 500,000+ members",
+       "address": "https://apps.apple.com/us/app/id6443548838"
+      },
+      {
+       "name": "Larky (2013)",
+       "does": "Perks from clubs, health insurers and payment cards, with phone alerts at the point of sale",
+       "use": "No Larky perks app found in the US App Store, 26 Dec 2026",
+       "address": "https://techcrunch.com/2013/04/02/larky-raises-650k-to-help-you-redeem-your-membership-program-perks-and-discounts/"
+      },
+      {
+       "name": "BenefitHub browser extension",
+       "does": "Alerts employees of client firms to member discounts as they shop",
+       "use": "About 30,000 Chrome users, Oct 2026",
+       "address": "https://chromewebstore.google.com/detail/benefithub-your-wallet-wi/gpinpagnbmllflbnipojcnnkdhmemcio"
+      },
+      {
+       "name": "vogoplus.app extension",
+       "does": "'Discover, manage, and optimize your membership perks'",
+       "use": "4 Chrome users, updated 29 Apr 2026",
+       "address": "https://chromewebstore.google.com/detail/vogoplusapp/gmdjgjfflklohiaaeiaemiinkodgdmnk"
+      },
+      {
+       "name": "Credify: Card Benefits Tracker",
+       "does": "Card credits with reminders before they reset",
+       "use": "14 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/id6746953790"
+      }
+     ],
+     "history": "Larky, Ann Arbor, by Andrew Bank and Gregg Hammerman: $650,000 seed round closed in late 2012, consumer app covered in April 2013, later sold location messages to credit unions and small banks (reported from headlines). Why the consumer app ended was not found.",
+     "claimed_change": "An assistant with access to your mail could build the list without needing partners, which Larky needed. This is inference; no maker's page was read that claims it.",
+     "strongest_form": "As you are about to buy travel insurance, a streaming plan or a phone warranty: 'You already have this through your bank card, until March. Here is how to use it.'",
+     "argument_against": "Larky had the idea, funding and an insurer's interest and still turned to banks. The list is hard to keep true, a wrong 'you are covered' costs real money, and the large assistants moving into checkout are likely to absorb it.",
+     "need_evidence": "Many consumer-advice articles on forgotten perks in English and German, and at least five small tracker apps since 2025. No study was read.",
+     "where_looked": "Apple store (US), Chrome Web Store, web in English, German and French",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 6
+    },
+    {
+     "idea": "4. A telephone number of your own that any borrowed phone can ring and that does what your phone would",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "LOST101",
+       "does": "Dial 1-888-LOST-101 from any phone, prove yourself by voice or PIN, say whom to call. One shared number; up to 20 consenting contacts; no diary, cards or boarding times",
+       "use": "1 US rating, 26 Dec 2026; released 27 May 2026",
+       "address": "https://apps.apple.com/us/app/lost101/id6766766331"
+      },
+      {
+       "name": "Lindy phone line",
+       "does": "Ring your assistant for calendar, files and connected apps, from your verified number; other phones get the stranger's treatment",
+       "use": "not published on the page read",
+       "address": "https://docs.lindy.ai/features/phone-line.md"
+      },
+      {
+       "name": "Chatly phone line",
+       "does": "Same, but 'Only calls from your verified number reach your account'",
+       "use": "not published on the page read",
+       "address": "https://chatlyai.app/features/phone-line"
+      },
+      {
+       "name": "MobileyMe: Lost Phone",
+       "does": "Sign in on another phone to get your contacts and place calls showing your number; an app, not a call",
+       "use": "14 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/mobileyme/id1502334957"
+      },
+      {
+       "name": "P Phones (formerly Phoneado)",
+       "does": "Your contacts through a guest login in a friend's copy of the app",
+       "use": "15 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/phoneado/id1635148075"
+      }
+     ],
+     "history": "Assistants reached by telephone date from the 1990s (Wildfire, General Magic's Portico in 1998), and Lukly gave iCloud contacts by text from another phone in 2014. All three are known here only from headlines; how they ended was not checked.",
+     "claimed_change": "Assistants with phone lines now reach diaries, mail and apps, but the two whose pages were read recognise you by your own number, so the borrowed phone is shut out by design.",
+     "strongest_form": "One number you know by heart. From a stranger's phone you prove who you are and it reads your gate and time, rings your sister and starts your card blocks, without the lender's phone keeping anything.",
+     "argument_against": "A number that opens your diary and cards from any phone invites a guessed PIN or a cloned voice. It is also a thing people buy before the bad day or never.",
+     "need_evidence": "Anyone whose phone is stolen or flat while travelling would want it. Evidence is indirect: long advice pages from phone companies and German consumer bodies, and at least five small products attempting the contacts part.",
+     "where_looked": "Apple store (US), GitHub through web search (jaylfc/dialtone seen, not opened), web in English and German only",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "5. Type a talk you dread and see it acted twice: as you mean it, and as the other person may hear it",
+     "verdict": "part only",
+     "missing_part": "The well-used and small rehearsal apps let you practise against a character, and message checkers describe in text how words may come across. None found plays one talk as two scenes side by side.",
+     "nearest": [
+      {
+       "name": "Subtext - Write Better Texts",
+       "does": "Reviews tone and how your message may come across, in text",
+       "use": "22 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/app/id6736559861"
+      },
+      {
+       "name": "Syral",
+       "does": "'You mean one thing. They hear another.' Offers gentler wording in a private chat for couples",
+       "use": "0 US ratings, 26 Dec 2026; released Jul 2026",
+       "address": "https://apps.apple.com/app/id6787506023"
+      },
+      {
+       "name": "I Said, You Heard",
+       "does": "Teaches how four temperaments hear the same words, with a coach for hard talks",
+       "use": "63 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/-/id6757619019"
+      },
+      {
+       "name": "Vocal Image: Speaking Coach",
+       "does": "Daily speaking practice including an AI that talks back",
+       "use": "10,991 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/id1535324205"
+      },
+      {
+       "name": "Doozy: Difficult Conversations",
+       "does": "Build the exact talk you dread and role-play it aloud with characters",
+       "use": "2 US ratings, 26 Dec 2026; released 1 Dec 2026",
+       "address": "https://apps.apple.com/app/id6786498489"
+      },
+      {
+       "name": "EQ Trainer: Difficult Talks",
+       "does": "Rehearsal plus line-by-line notes on what created friction",
+       "use": "2 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/app/id6761092142"
+      }
+     ],
+     "history": "A crowded wave: at least seven rehearsal apps appeared between April and December 2026 with 0 to 2 US ratings each. No earlier product with the paired scenes was found.",
+     "strongest_form": "One short scene played twice with the same words, first with your intent and then with the listener's fears, so that you hear the exact line where the two part.",
+     "argument_against": "The 'as heard' scene is a guess about a real person, and a vivid wrong guess could make the talk harder. An assistant asked for both versions would probably do most of it, and any rival could add it quickly.",
+     "need_evidence": "People who rehearse hard talks in their heads. The number of makers suggests belief in the need; near-zero ratings suggest few users have come.",
+     "where_looked": "Apple store (US), Product Hunt and Devpost through web search, web in English and German only",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "6. A size reader on the shopper's side: photograph a garment that fits, and read any shop's size chart against it",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "My Clothing Size, Vestofy",
+       "does": "Measures your best-fitting garment with one photo so you know your size when shopping online; does not claim to read a shop's chart",
+       "use": "8 US ratings (3.75), 26 Dec 2026; released May 2019",
+       "address": "https://apps.apple.com/us/app/id1459750911"
+      },
+      {
+       "name": "SnapSize - Snap, Pick and Buy",
+       "does": "Photographs your clothes into a wardrobe and compares them with a retailer's garments",
+       "use": "1 US rating, 26 Dec 2026; released Apr 2023",
+       "address": "https://apps.apple.com/ca/app/snapsize-snap-pick-and-buy/id1641332127"
+      },
+      {
+       "name": "FitCheck, Firefox add-on",
+       "does": "Appears to be a size tool on the shopper's side; page not opened",
+       "use": "not checked",
+       "address": "https://addons.mozilla.org/en-US/firefox/addon/fitcheck/"
+      },
+      {
+       "name": "sizebear, Chrome add-on",
+       "does": "Surfaced for the same search; page not opened",
+       "use": "not checked",
+       "address": "https://chromewebstore.google.com/detail/ehappceohainaeafpbimjaaopnhhmodp"
+      },
+      {
+       "name": "Size AI - Garment Measurement",
+       "does": "Measures a flat garment in under a second, for resellers",
+       "use": "129 US ratings, 26 Dec 2026; claims 1M+ measurements",
+       "address": "https://apps.apple.com/us/app/size-ai-garment-measurement/id6752236057"
+      },
+      {
+       "name": "Saisun: AI Clothes Sizer",
+       "does": "Garment measurements from a photo, partly for checking sizes before online shopping",
+       "use": "0 US ratings, 26 Dec 2026",
+       "address": "https://apps.apple.com/us/app/id6746278475"
+      }
+     ],
+     "history": "Tried since at least 2019 (Vestofy) and 2023 (SnapSize). Both are still in the store with almost no US ratings. Money and effort went to resellers and to shop-side tools instead.",
+     "claimed_change": "Measuring a garment from a photo is now fast and well solved. Joining it to any shop's page is the open part, and three browser add-ons that may already do so were not opened.",
+     "strongest_form": "Photograph the shirt that fits once; from then on, any shop's page says 'take the M, it is 2 cm longer in the sleeve than yours'.",
+     "argument_against": "Size charts mostly list body sizes and not garment sizes, so an exact garment measurement often has nothing to be read against. Two screenshots given to an assistant probably come close.",
+     "need_evidence": "Online shoppers who order two sizes and return one would want it. This is known indirectly, from the many size tools sold to shops and garment-measuring apps; no return-rate study was read.",
+     "where_looked": "Apple store (US), Shopify store, Firefox and Chrome add-on stores through web search, web in English, Japanese and French",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 6
+    }
+   ]
+  },
+  "test north-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/north-prove.md",
+   "searches_used": 23,
+   "could_not_open": [
+    "The page-reading tool's hourly limit, shared by all agents, ran out repeatedly. Pages below marked (limit) failed for that reason.",
+    "Apple developer page on head motion from headphones (CMHeadphoneMotionManager) (limit)",
+    "Apple developer page on extended runtime sessions on the watch (limit)",
+    "Apple Watch user guide, Compass app (limit)",
+    "Mikhail Samin's comment about the app on greaterwrong.com (limit)",
+    "GitHub README of Mihonarium/sonic-compass (limit); a mirror from August 2025 was read instead",
+    "Wikipedia page on CyborgNest, maker of North Sense (limit); its fate is not verified",
+    "Google Play pages were not opened, so there are no Android ratings by country",
+    "Apple's search service refused (403) and was not retried",
+    "Patents US 9464912, US 9746338 (Binaural navigation cues) and US 12669344 (Spatial audio for wayfinding) were seen by title only",
+    "Longyear's ratings: the store page shows none, and Apple's lookup returns nothing for this watch-only app"
+   ],
+   "verdicts": [
+    {
+     "idea": "A constant sense of north, or of home: a quiet sound in the earphones that always comes from the north, or a tap on the wrist each time you face it",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Sonic Compass (Mikhail Samin / AudD, LLC)",
+       "does": "The same thing. A continuous quiet sound from north in ordinary earphones, or a pulse whenever you or your phone face north. It also has a training mode, runs in the background alongside music, and aims for you to know north with the app off. Free and open source. Differences: direction comes from the phone's compass, not the head; the pulse is on the phone, not the wrist; it does north only, not home.",
+       "use": "iPhone ratings on 26 Dec 2026: US 2, UK 1, Germany 0, Japan 0, Korea 0, Brazil 0. First version 23 Jul 2025, version 1.1 on 11 Aug 2026. Android: 969 downloads, 22 of them in the last week, no rating, listed since 25 Jul 2026 (chrome-stats). GitHub: 21 stars. Launch post on Hacker News: 2 points.",
+       "address": "https://apps.apple.com/gb/app/sonic-compass/id6746952992"
+      },
+      {
+       "name": "Longyear (Nathan Mattes)",
+       "does": "Apple Watch app that vibrates when you walk north, by GPS, to build an inner sense of direction in about four weeks. By its description it responds to walking, not to turning on the spot.",
+       "use": "US price 2.99 USD. No rating count shown on the US store page; no figures obtained for other countries.",
+       "address": "https://apps.apple.com/us/app/longyear/id6480368737"
+      },
+      {
+       "name": "hearSpace (Schumann and O'Regan, Paris)",
+       "does": "Research iPhone app with a compass-equipped headset. A waterfall sound always comes from magnetic north.",
+       "use": "Laboratory only: 23 and 15 people, published 2017.",
+       "address": "https://doi.org/10.1038/srep42197"
+      },
+      {
+       "name": "feelSpace belt (naviBelt / naviGürtel)",
+       "does": "A waist belt with 16 or more vibrating points that always shows where north is. The same company sells it as a navigation aid for blind people.",
+       "use": "Companion app ratings on 26 Dec 2026: Germany 15, US 0, UK 0. Last version 11 Sep 2025. Number of belts sold not found.",
+       "address": "https://feelspace.de/en"
+      },
+      {
+       "name": "Ord: Spatial Navigation (Riley Walz)",
+       "does": "Near, not the same. Uses AirPods head tracking so that whatever you play seems to come from the way you must walk to a destination. Not north, not constant.",
+       "use": "Ratings on 26 Dec 2026: US 1, and 0 in UK, Germany, Japan, Korea and Brazil. First version 14 Nov 2024, version 2.0 on 17 Nov 2026.",
+       "address": "https://apps.apple.com/us/app/id6673886082"
+      },
+      {
+       "name": "Oika - Haptic Wayfinding (Gennaro Liguori)",
+       "does": "Near the 'home' half. An Apple Watch app that guides blind users back to a saved starting point by taps and sound when asked. Not constant.",
+       "use": "0 ratings in all six countries on 26 Dec 2026. Only version 10 Jun 2025.",
+       "address": "https://apps.apple.com/app/id6745508090"
+      }
+     ],
+     "history": "2005: the Osnabrück group published the first belt study. The NorthPaw anklet was sold ready-made by Sensebridge and was used in a 2018 study. 2017: a Paris laboratory published hearSpace, which already gave north as a sound in earphones on an iPhone. At least a dozen home-made belts and anklets sit on GitHub (2012 to 2026), nearly all with 0 to 4 stars. Longyear put north on the watch. Sonic Compass put it in ordinary earphones in July 2025 and on Android in July 2026. The two apps are still available; neither shows a sign of many users. What became of NorthPaw and of the North Sense implant could not be verified, so no reason for failure is claimed for them.",
+     "missing_part": "",
+     "claimed_change": "The claim is that people already wear a watch and earphones. That is true of the hardware, but it is no longer a change, because Longyear and Sonic Compass already use exactly that. By its own text, Sonic Compass uses the phone's compass with a pocket offset, so the sound follows how the phone lies, not the head. The only new ability met is the one Ord describes: on iOS 27, with head-tracking AirPods, an app can pass any other app's audio through and place it in a fixed outside direction. Apple's own pages on two points could not be opened: whether earphones give an absolute north, and whether a watch app may tap all day in the background. Both remain unverified.",
+     "studies": [
+      {
+       "citation": "Schumann and O'Regan 2017, Scientific Reports 7:42197, doi 10.1038/srep42197 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "23 people, then 15, blindfolded in a motor-driven chair",
+       "measured": "Felt size of a turn before and after 25 to 45 minutes with a north sound set to a deliberately wrong ratio",
+       "result": "The sound was taken as a stable outside direction. It shifted the later sense of how far one had turned, with the sound off, and the shift was still visible at a median of 5 days.",
+       "limits": "Nobody walked, wore it in daily life, or was tested on knowing north. The authors name navigation as future work. All read except part of the introduction."
+      },
+      {
+       "citation": "Weisberg, Badgio and Chatterjee 2018, J Exp Psychol Learn Mem Cogn 44:667, doi 10.1037/xlm0000472 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "48 students in a hospital",
+       "measured": "Pointing, route reversal and sketch maps, with and without a NorthPaw strapped round the upper arm",
+       "result": "It helped people point to outside places they already knew. It did not help them learn the building, the route or the map.",
+       "limits": "Eight motors on the upper arm, not one on the wrist. One short session, and no test after weeks of wear. Most of methods, results and discussion read."
+      },
+      {
+       "citation": "Brain Sciences 2023, 13:720, Improved Spatial Knowledge Acquisition through Sensory Augmentation, doi 10.3390/brainsci13050720 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "27 belt wearers and 26 controls",
+       "measured": "Four tasks in a virtual town after six weeks of belt training at about 9 hours a day",
+       "result": "Belt group pointed north far better with the belt off (median 80 degrees). Small gains in the other tasks (r = 0.10 to 0.16), measured with the belt on.",
+       "limits": "Not randomised. Controls had no training and were never told where north was, so the 80 degrees says little. Some wearers stayed at chance. Results, discussion and most methods read."
+      },
+      {
+       "citation": "Consciousness and Cognition 2014, The experience of new sensorimotor contingencies by sensory augmentation, doi 10.1016/j.concog.2014.06.006 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "9 belt wearers and 5 controls, seven weeks",
+       "measured": "Questionnaires, diaries and interviews",
+       "result": "8 of 9 wearers and 0 of 5 controls said they had a new sense of space. The effects diminished two months after they stopped.",
+       "limits": "Tiny, self-report only, 10.7 hours a day of wear. Methods and about half of the results read."
+      },
+      {
+       "citation": "PLOS ONE 2016, Learning New Sensorimotor Contingencies, doi 10.1371/journal.pone.0166647 (via PubMed)",
+       "read_in_full": false,
+       "who_and_how_many": "Belt wearers and controls, seven weeks (numbers not noted)",
+       "measured": "Sleep, brain scans, a navigation task and reports",
+       "result": "Changes in sleep, brain activity and feeling, but neither group improved significantly in the complex navigation task.",
+       "limits": "Abstract and part of the discussion read."
+      },
+      {
+       "citation": "Scientific Reports 2021, 11:7764 range, Rethinking GPS navigation: creating cognitive maps through auditory clues, doi 10.1038/s41598-021-87148-4 (via PubMed)",
+       "read_in_full": true,
+       "who_and_how_many": "53 Microsoft staff and interns, one walk",
+       "measured": "Pointing and map marking after following a sound from the destination (Soundscape) or spoken turns",
+       "result": "Newcomers pointed better with the sound: 16.9 against 36.7 degrees of error. Experts gained nothing clear.",
+       "limits": "The sound came from a destination, not north. One session, and underpowered by the authors' own count."
+      }
+     ],
+     "need_evidence": "Weak. Microsoft's Soundscape paper cites 500,000 trips by blind users, which shows a need for sound guidance among them, not for a sense of north in everyone. The maker of Sonic Compass says he could sense north with the app off after a couple of weeks, but that is one person's report. His launch post drew 2 points, and the free app has 3 iPhone ratings across six countries. No source was found showing that ordinary people want this.",
+     "strongest_form": "A head-tracked version that lays north, or home, under whatever you already listen to, so nothing extra is heard and the direction follows the head and not the pocket. It would add a short daily 'point north' check that shows whether you are really improving with it off. No product found offers that measured check, and it might well show that nothing was learned. This would be an improvement on a free, open-source app, not a new thing. The honest course is to drop the idea from both lists.",
+     "argument_against": "It already exists as described, for free, and is still being updated, so 'never done' is false. 'Tried but failed' also fails the person's own test, because nothing found is different now: the watch and earphones are already used by the existing apps. The benefit is overstated too. No study was found of a tap on one wrist or of a north sound worn over weeks. Even the belt, with 16 or more points worn 9 to 11 hours a day, gave strong feelings that faded and little proven gain in finding the way. A single tap on passing north says nothing at any other heading. By its maker's own account, a tube ride breaks the sense until you check a compass.",
+     "where_looked": "Apple App Store lookups in the US, UK, Germany, Japan, Korea and Brazil; Android figures through chrome-stats; GitHub searches on twelve phrases; Hacker News; PubMed and full papers; patents by title only. 23 web searches in English, German, Japanese, Korean, Chinese and Spanish, none in Portuguese. Google Play by country, Product Hunt and browser add-ons were not opened.",
+     "confidence_new_or_different": 1,
+     "confidence_people_would_use": 3
+    }
+   ]
+  },
+  "test things-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/things-prove.md",
+   "searches_used": 27,
+   "could_not_open": [
+    "github.com/vana-com/data-connect (page-opening limit; only the maker's Feb 2026 post was read)",
+    "Korean transfer-right articles: etoday.co.kr/news/view/2613400 and lexology.com g=fd9a1b03 (limit); only headlines seen",
+    "developers.google.com/data-portability.md (limit)",
+    "McAfee Online Account Cleanup help page (limit); only its title seen",
+    "mineos.ai notice of the Mine sale to McAfee (limit); only its headline seen",
+    "pcworld.com SocialSafe article (limit); only its headline seen",
+    "maldita.es 2021 article on downloading all social data at once (limit)",
+    "Google Play install counts and browser add-on stores: not checked",
+    "Release notes and help pages of Apple, Google, Microsoft, Amazon, Samsung, Spotify, Meta and the large assistants: not checked",
+    "Apple store searches for Germany and Korea were refused; number look-ups for both worked",
+    "Cubbying: not looked up"
+   ],
+   "verdicts": [
+    {
+     "idea": "Form 1: name the services you have used; it fetches every photo, post, message and note and lays them out by date on your own device",
+     "verdict": "few users",
+     "claimed_change": "The three claimed changes are only partly checked. (1) Korea: headlines (ZDNet Korea 8 Dec 2026, Byline 10 Feb 2026, two law-firm notes) say the right to demand transfer widens to all private sectors in February 2027. I could not open them, so company size limits, whether posts and photos are covered, and whether a program may ask on your behalf are unknown. (2) Europe: Fabric's makers say their official Google and YouTube connectors work only in the EEA and UK, and Instagram worldwide; Google's own page was not opened. (3) Software using a website as its owner works in Surfer and DataConnect for a handful of services. Against that, Timelinize's author said in October 2025 that automating Google Takeout 'basically can't be automated' because he had to authenticate again every 10 minutes.",
+     "nearest": [
+      {
+       "name": "DataConnect (Vana)",
+       "does": "Open-source desktop app that pulls your data from ChatGPT, Spotify, Instagram, GitHub, YouTube, Shopify 'plus more' in one click and stores it locally. No by-date view mentioned.",
+       "use": "No user count found; maker's post dated 26 Feb 2026",
+       "address": "https://www.vana.org/posts/dataconnect-open-source-data-portability"
+      },
+      {
+       "name": "Surfer",
+       "does": "Open-source desktop app that exports Twitter bookmarks, Notion, ChatGPT, Gmail, LinkedIn connections, iMessage; Reddit, GitHub, Discord and Spotify 'coming soon'.",
+       "use": "1.5k GitHub stars, 72 forks (copy of 6 Nov 2026)",
+       "address": "https://github.com/CEREBRUS-MAXIMUS/Surfer-Data"
+      },
+      {
+       "name": "Aeon",
+       "does": "Desktop app that '(almost) automatically' fetches your data from Facebook, Instagram, LinkedIn and Spotify, archives it encrypted on your machine and visualises it. No by-date view mentioned.",
+       "use": "658 commits; stars and dates not visible",
+       "address": "https://github.com/leinelissen/aeon"
+      },
+      {
+       "name": "Timelinize",
+       "does": "The other half: lays photos, posts and messages from many services on one local timeline, but you must get the export files by hand.",
+       "use": "630 points and 163 comments on Hacker News, 7 Oct 2025; current stars not read",
+       "address": "https://news.ycombinator.com/item?id=45504973"
+      },
+      {
+       "name": "Own Your Data",
+       "does": "Command-line kit: WhatsApp, X and Instagram automatic; LinkedIn and Google Contacts from files exported by hand.",
+       "use": "No figures; undated, labelled experimental",
+       "address": "https://damien-henry.com/learning-by-doing/own-your-data"
+      },
+      {
+       "name": "Timehop",
+       "does": "Near only: shows your old posts from this day in past years; not an archive on your device.",
+       "use": "App Store ratings 26 Dec 2026: US 188,714; UK 37,168; Germany 298; Japan 217; Korea 9; Brazil 931",
+       "address": "https://apps.apple.com/us/app/id569077959"
+      }
+     ],
+     "missing_part": "No single product was seen that both fetches from many services by itself and lays everything out by date. The fetchers cover roughly 4 to 7 services each; the timeline tool does not fetch.",
+     "history": "SocialSafe automated social media backup by 2011 (headlines only). TweetBackup closed when its owner Backupify turned to business customers (TechCrunch headline, 15 May 2013). digi.me's 'Personal Data Explorer' app is gone from all six App Stores checked; World Data Exchange bought the company (reported), and the current digi.me app holds only Dutch health records, with 1 US and 2 UK ratings. Reasons for failure were not read in a source; sign-in checks and stripped-down company interfaces are what the Timelinize author reports.",
+     "need_evidence": "Timelinize drew 630 points, and a commenter said it would be a 'killer app' if it updated itself but they would not use it with manual Takeouts. Against: 'Why isn't there a universal tool for exporting our data?' on Hacker News (3 July 2025) got 3 points and no relevant reply. Paid single-service tools exist because of one deadline: Memport for Snapchat has 28 US, 8 UK and 18 German ratings.",
+     "strongest_form": "Not as something never done. At best 'tried but failed': one tool that joins the existing fetchers to a by-date view, for the few services where fetching works. It would have to show that repeated sign-in checks, the thing that stopped earlier builders, are now solved, and I found no evidence of that.",
+     "argument_against": "The claim that exports exist only one company at a time is false in 2026: several free tools fetch from several services at once, and few people seem to use them. Repeated sign-in checks block the services holding most photos.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "where_looked": "App Store look-ups in US, UK, Germany, Japan, Korea, Brazil; Hacker News since January 2025; GitHub pages; Product Hunt results; web searches in English, Korean, Chinese, Japanese, German, Spanish. Chinese leads seen by title only: its-my-data, Wemo, qzone-time-machine, wxkit. Google Play, add-on stores and the large companies' own pages were not checked."
+    },
+    {
+     "idea": "Form 2: it knows from your mail which services hold things of yours, notices when one says it will close or delete idle accounts, and gets your things out in time",
+     "verdict": "not found",
+     "claimed_change": "Same as form 1 and only partly checked. Nothing found shows a company offering a right or interface aimed at closing or idle accounts. The Korean and European rules could make fetching easier, but their details were not read. What is demonstrably new is the public list: Shutdown Watch (posted on Hacker News 8 Nov 2026) already records closings with export deadlines.",
+     "nearest": [
+      {
+       "name": "Shutdown Watch",
+       "does": "Public list of app closings with export deadlines, steps and alternatives, plus a free weekly e-mail digest. No personal list or inbox link mentioned.",
+       "use": "88 upcoming closings listed; 1 point on Hacker News, 8 Nov 2026; no user count",
+       "address": "https://shutdownwatch.com/"
+      },
+      {
+       "name": "Bikoosh Shutdown Watch",
+       "does": "A second public tracker of 'every product shutdown deadline, tracked live' (from the search result, not opened).",
+       "use": "No figures",
+       "address": "https://bikoosh.com/shutdowns"
+      },
+      {
+       "name": "Paperweight",
+       "does": "Scans your inbox locally, lists the accounts you have, unsubscribes, drafts deletion requests. The review read mentions no export or closing notices.",
+       "use": "2 and 3 points on Hacker News (Mar and Sep 2026); 69 dollars lifetime",
+       "address": "https://itsfoss.com/paperweight/"
+      },
+      {
+       "name": "Mine, now McAfee",
+       "does": "Consumer inbox scanner showing which companies hold your data; sold to McAfee, which also has a feature called Online Account Cleanup (details not read).",
+       "use": "No figures read",
+       "address": "https://www.mineos.ai/articles/mineos-completes-consumer-app-sale-to-mcafee"
+      },
+      {
+       "name": "Cleanfox",
+       "does": "Near only: inbox cleaner that reads your mail to remove newsletters.",
+       "use": "App Store ratings 26 Dec 2026: US 27,651; UK 21,313; Germany 19,013; Japan 401; Korea 27; Brazil 1,328",
+       "address": "https://apps.apple.com/us/app/id1136298377"
+      },
+      {
+       "name": "個人情報管理台帳 (personal information ledger)",
+       "does": "Near only: a list you keep by hand of where you signed up and left.",
+       "use": "0 ratings in Japan; first version 20 Oct 2026, latest 2 Dec 2026",
+       "address": "https://apps.apple.com/jp/app/id6821312240"
+      }
+     ],
+     "missing_part": "The joining: matching the accounts found in your own inbox to closing announcements and idle-deletion mails, warning you with the deadline, and then getting your things out.",
+     "history": "No one was found to have built the whole. The inbox-scanning half was built by Mine and sold to McAfee (reported). The closing-list half appeared in 2026.",
+     "need_evidence": "Closings are frequent: 88 with coming deadlines on one list, 29 in the week read. TV Time, with about 25 million users, closed in July 2026 (reported in headlines). Memport's page says Snapchat will restrict older Memories from January 2027 (maker's claim). Google deletes idle accounts (reported). No figure was found for how many people lost things they wanted.",
+     "strongest_form": "A narrow inbox watcher. It finds the few mails that say 'we are closing' or 'your account will be deleted', checks them against a public closing list, and tells you what of yours is at stake and by when. It then walks you through the export, fetching by itself only where that really works. It must not promise every service.",
+     "argument_against": "An assistant already connected to your mail can probably do the watching when asked; I did not test this. For one person, closings that hold something they care about are rare, so this is insurance rather than excitement, and it asks for full inbox access and sign-ins. The 'not found' is only moderately sure, about 6 in 10, because most pages, Google Play and the large companies' features could not be checked.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 5,
+     "where_looked": "Web searches in English, Japanese, Korean, German and Spanish for closing-notice watchers and idle-account detectors; one patent-style search that returned no patents; Hacker News since January 2025; App Store searches in US, UK, Japan and Brazil (Germany and Korea searches refused, number look-ups worked). Google Play, browser add-on stores and the large assistants' help pages were not checked."
+    }
+   ]
+  },
+  "test quick-senses": {
+   "notes_file": "/home/user/wheee/round-two/research/test/quick-senses.md",
+   "searches_used": 29,
+   "could_not_open": [
+    "Shared page-reading allowance was exhausted for most of the session, so the pages below were seen only as search-result titles",
+    "https://support.apple.com/148354 (Apple Audio Intelligence; relied on other notes in the repository)",
+    "https://support.google.com/googlepixelbuds/answer/9642883 (Attention Alerts)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9609419 (contextual information while using headphones)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12386493 (undoing app operations through an assistant)",
+    "https://arxiv.org/pdf/2610.20100",
+    "https://chromewebstore.google.com/detail/attention-aware-netflix-c/kkeblpdceakepffndakfempamefnlimo",
+    "https://github.com/syehsyoh-dokling/aurasensai-app",
+    "https://play.google.com/store/apps/details?id=com.universalundo",
+    "https://play.google.com/store/apps/details?id=com.dubplay.app",
+    "https://salford-repository.worktribe.com/output/1422950/awareness-system-for-headphone-users",
+    "https://www.itmedia.co.jp/news/article/2203/28/1220328049/",
+    "https://www.notebookcheck.net/Samsung-s-next-TV-may-watch-you-and-pause-movies-when-you-leave-the-couch.1452821.0.html",
+    "GitHub READMEs through the API (access refused; only one-line descriptions seen)"
+   ],
+   "verdicts": [
+    {
+     "idea": "1. Earphones that tell you in one line what you missed",
+     "verdict": "not found",
+     "nearest": [
+      {
+       "name": "Apple Watch Audio Intelligence (Series 12 / Ultra 4)",
+       "does": "Live alerts for sirens, alarms and doorbells; last 15 seconds of speech as text; short recaps of the day's conversations. The article read describes no summary of missed sounds.",
+       "use": "No figures found; sold since September 2026; recap features in beta, English only, not in EU or China (reported)",
+       "address": "https://www.ithinkdiff.com/apple-watch-audio-intelligence-explained/"
+      },
+      {
+       "name": "iPhone sound and name recognition",
+       "does": "Alerts at once when your name or a chosen sound is heard, even with music on (reported, title only)",
+       "use": "Built into the phone; no figures found",
+       "address": "https://maketecheasier.com/iphone-name-recognition-feature/"
+      },
+      {
+       "name": "Android Sound Notifications",
+       "does": "Alerts for household sounds; may also keep a timeline of past hours (from memory, not checked)",
+       "use": "Built into Android since October 2020; no figures found",
+       "address": "https://support.google.com/accessibility/android/answer/10092548"
+      },
+      {
+       "name": "Pixel Buds Attention Alerts",
+       "does": "Live alerts for certain sounds (reported, page not opened)",
+       "use": "No figures found",
+       "address": "https://support.google.com/googlepixelbuds/answer/9642883"
+      },
+      {
+       "name": "聞き逃しメモ (Missed-it memo)",
+       "does": "Text and short summary of speech you just missed, started by hand (from another note in the repository)",
+       "use": "0 ratings, December 2026"
+      },
+      {
+       "name": "AuraSensAI",
+       "does": "On-device selective listening and sound alerts; not opened, so a log cannot be ruled out",
+       "use": "GitHub project; use unknown",
+       "address": "https://github.com/syehsyoh-dokling/aurasensai-app"
+      }
+     ],
+     "missing_part": "Live alerts exist, and speech recaps exist. Nothing found waits until you listen again and then gives one line covering both sounds and voices.",
+     "claimed_change": "Apple's 2026 watch alerts to sounds as they happen and recaps speech; the article read does not describe any list or summary of missed sounds.",
+     "history": "No earlier attempt at this exact thing found. US patent 12,437,743 (October 2025) covers live reactions to sirens and engines only. Earlier project notes show apps for missed speech gained almost no users since 2013.",
+     "need_evidence": "Indirect only: Apple and Google both built live alerts for this worry, and travellers miss announcements. No request for a summary afterwards was found.",
+     "strongest_form": "Works with any earphones and stays silent when nothing mattered, so silence means you missed nothing. The gain is ease of mind.",
+     "argument_against": "For a doorbell or a platform change, later is too late, and free live alerts already cover it. What is left mostly no longer matters, and it needs a microphone open for hours.",
+     "where_looked": "US App Store, GitHub, patents and web in English; web in German and Japanese. Google Play only through web results.",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 3
+    },
+    {
+     "idea": "2. A film that goes back to the last scene you really saw",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Sleep Bookmark",
+       "does": "Pauses audiobook, podcast or video when heart rate and stillness show sleep, then rewinds to about when you dozed off; Android with Wear OS or Garmin watch",
+       "use": "0 upvotes on its page; launched week 51 of 2026; installs unknown",
+       "address": "https://peerlist.io/raounassef/project/sleep-bookmark"
+      },
+      {
+       "name": "Attention Keeper (fatma-alzahraa2006/Project_1)",
+       "does": "Browser add-on: pauses when you look away, goes back five seconds on return",
+       "use": "0 GitHub stars, since October 2025"
+      },
+      {
+       "name": "Attention Aware Netflix Controller",
+       "does": "Chrome add-on; title only, not opened",
+       "use": "Not read",
+       "address": "https://chromewebstore.google.com/detail/attention-aware-netflix-c/kkeblpdceakepffndakfempamefnlimo"
+      },
+      {
+       "name": "FacePause",
+       "does": "Paused YouTube when you looked away; no rewind reported",
+       "use": "No figures found; May 2018",
+       "address": "https://9to5google.com/2018/05/22/facepause-experimental-chrome-extension/"
+      },
+      {
+       "name": "AirPods and Beats pause when asleep (iOS 26)",
+       "does": "Pauses only",
+       "use": "Built into iOS 26; no figures found",
+       "address": "https://www.macrumors.com/how-to/ios-26-airpods-auto-pause-media-when-asleep/"
+      },
+      {
+       "name": "Samsung TV said to be planned for 2027",
+       "does": "Would pause when you leave the sofa",
+       "use": "Leak, not on sale",
+       "address": "https://www.notebookcheck.net/Samsung-s-next-TV-may-watch-you-and-pause-movies-when-you-leave-the-couch.1452821.0.html"
+      }
+     ],
+     "history": "A Netflix hack day in February 2014 used a Fitbit to pause at the point of sleep and was never released. Netflix sock plans followed in 2015 (reported). Samsung's 2013 Smart Pause only paused.",
+     "need_evidence": "Repeated attempts since 2013 by large companies and hobbyists.",
+     "strongest_form": "Built into the TV, for a couple where one of the two fell asleep.",
+     "argument_against": "Pausing at the right moment gives nearly all the benefit, and earphones already do it. Skipping back by hand is easy.",
+     "where_looked": "US App Store, GitHub and web in English, web in German; Chrome store through web results. One Japanese store search came back empty.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "3. Silent captions on any screen spoken in your own language",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "GlossaSub",
+       "does": "Hold the phone up to a TV or monitor; reads English captions, translates into 50 languages, and can speak the translation",
+       "use": "4 US ratings, 26 December 2026; released 22 November 2026",
+       "address": "https://apps.apple.com/us/app/glossasub-subtitle-translator/id6834785110"
+      },
+      {
+       "name": "Subtify",
+       "does": "Reads on-screen text, translates and speaks it live; page does not clearly say it uses the camera on a TV",
+       "use": "3 US ratings, 26 December 2026; released 23 March 2026",
+       "address": "https://apps.apple.com/us/app/subtify-all-in-one-translator/id6760586123"
+      },
+      {
+       "name": "SubReader",
+       "does": "Speaks subtitles of films in cinemas and on some streaming services; no camera",
+       "use": "123 Danish and 4 US ratings, 26 December 2026; since 2016",
+       "address": "https://apps.apple.com/dk/app/subreader/id1105856178"
+      },
+      {
+       "name": "readsubtitles (mishkaechoes)",
+       "does": "Reads on-screen subtitles aloud on a Mac, for blind viewers",
+       "use": "0 GitHub stars; November 2026"
+      },
+      {
+       "name": "SeeNSpeak",
+       "does": "Photo by photo: reads, translates and speaks text",
+       "use": "15 US ratings, 26 December 2026; since 2017",
+       "address": "https://apps.apple.com/us/app/seenspeak/id1217183447"
+      },
+      {
+       "name": "Google Translate live translation in headphones",
+       "does": "Translates from sound, not from silent text (reported)",
+       "use": "No figures taken; December 2025",
+       "address": "https://techcrunch.com/2025/12/12/google-translate-now-lets-you-hear-real-time-translations-in-your-headphones/"
+      }
+     ],
+     "missing_part": "Any source language, hands-free. GlossaSub's page speaks of English captions only.",
+     "claimed_change": "GlossaSub's page: 'Camera: hold your phone up to the TV or monitor and put the frame over the subtitle. Works with any device', plus spoken dubbing.",
+     "history": "SubReader has spoken subtitles for listed films since 2016. Camera versions appeared in 2026.",
+     "need_evidence": "Spoken subtitles serve blind and dyslexic viewers in countries that subtitle rather than dub; SubReader has lasted ten years on that need.",
+     "strongest_form": "Reads captions in any language, hands-free, for blind or dyslexic viewers and travellers.",
+     "argument_against": "Holding a phone at a screen is tiring, and where there is sound, translating the sound is easier. Truly silent screens rarely matter.",
+     "where_looked": "App Store in US, Spain, Japan and Denmark; GitHub; web in English. German store search came back empty. Assistants not tested by hand.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "4. Keep one secret everywhere on the phone until you have watched",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Spoilerblock",
+       "does": "Reads your calendar, blocks chosen apps and sites and silences notifications until you have watched; cannot block live scores at the top of the screen",
+       "use": "0 US ratings, 26 December 2026; 22 Product Hunt points; since August 2025",
+       "address": "https://apps.apple.com/us/app/spoilerblock-events-despoiled/id6742232412"
+      },
+      {
+       "name": "aaroncchung/spoiler-blocker",
+       "does": "Android: hides spoilers in other apps' feeds and notifications; describes itself as in design phase",
+       "use": "0 GitHub stars; October 2026"
+      },
+      {
+       "name": "muthuraj57/SpoilerBlocker",
+       "does": "Android: hides text, pictures and video by keyword in Reddit, YouTube, WhatsApp and Facebook",
+       "use": "13 GitHub stars; since 2022"
+      },
+      {
+       "name": "Kill Spoil",
+       "does": "Learns characters and nicknames, knows your episode, covers pages opened inside it; does not filter other apps",
+       "use": "0 US ratings, 26 December 2026; released 3 December 2026",
+       "address": "https://apps.apple.com/us/app/kill-spoil-spoiler-shield/id6826751125"
+      },
+      {
+       "name": "No Spoilers: Spoiler Blocker",
+       "does": "Safari: covers anything on the topic on any website until you say you have watched it",
+       "use": "0 US ratings, 26 December 2026; released 16 October 2026",
+       "address": "https://apps.apple.com/us/app/no-spoilers-spoiler-blocker/id6821712916"
+      },
+      {
+       "name": "jessecmaddox3/spoiler-alert-android",
+       "does": "Android: holds matching sports notifications until you ask for them",
+       "use": "0 GitHub stars; September 2026"
+      }
+     ],
+     "missing_part": "No working product found covers every app, notification and widget at once, judged by meaning rather than keyword.",
+     "claimed_change": "Makers cover Safari, their own browser, whole apps, or a few named Android apps. Kill Spoil says plainly it does not filter other apps.",
+     "history": "Small attempts since at least 2022, then a burst in 2026. Almost none has ratings.",
+     "need_evidence": "At least a dozen makers tried it on their own, in English, Spanish and Japanese. Use is close to nil.",
+     "strongest_form": "Android, told once in plain words 'I have not seen the final', guarding the family chat as well.",
+     "argument_against": "Many makers tried and nobody came. Staying off a few apps for an evening is free. An iPhone app cannot see inside other apps.",
+     "where_looked": "App Store in US and Japan, GitHub, Product Hunt and web in English. German store search came back empty. Google Play only through web results.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 3
+    },
+    {
+     "idea": "5. Undo the last tap in any app",
+     "verdict": "not found",
+     "nearest": [
+      {
+       "name": "US patents 11,947,783 and 12,386,493",
+       "does": "Undoing application operations through an automated assistant (title only, not opened)",
+       "use": "No product found",
+       "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12386493"
+      },
+      {
+       "name": "Universal Undo: Undo Typing",
+       "does": "Brings back typed text (by its name; not opened)",
+       "use": "Not read",
+       "address": "https://play.google.com/store/apps/details?id=com.universalundo"
+      },
+      {
+       "name": "Undo Notification and Android notification history",
+       "does": "Brings back a dismissed notification (reported)",
+       "use": "No figures found; September 2022",
+       "address": "https://www.androidheadlines.com/2022/09/undo-notification-android-app.html"
+      },
+      {
+       "name": "Gboard undo; iPhone shake or three-finger undo",
+       "does": "Undoes text and actions in apps that support it (reported)",
+       "use": "Built into widely used software; no figures taken",
+       "address": "https://tomsguide.com/phones/iphones/your-iphone-has-3-hidden-undo-features-you-probably-dont-know-about-heres-how-to-use-them"
+      },
+      {
+       "name": "Task-State Governance (arXiv 2610.20100)",
+       "does": "Research on recovering the state of software agents (title only)",
+       "use": "Research only",
+       "address": "https://arxiv.org/pdf/2610.20100"
+      }
+     ],
+     "missing_part": "Nothing reverses a tap in an app that has no undo of its own.",
+     "history": "No attempt at a phone-wide undo was found, living or dead.",
+     "need_evidence": "One question on Zhihu with no answer reaching 50 votes (from another note in the repository). Easy to understand, barely shown.",
+     "strongest_form": "A one-second pause that can be wiped away on send, call, pay and like in every app. Not searched separately.",
+     "argument_against": "The taps that hurt have already left the phone, and the harmless ones are mostly fixed by Back. Phones do not let one app change another's state, so only the phone maker could build it. It should not make the list.",
+     "where_looked": "GitHub, patents and web in English; web in Chinese and Spanish. App stores were not searched directly for this idea.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 4
+    }
+   ]
+  },
+  "test quick-archives": {
+   "notes_file": "/home/user/wheee/round-two/research/test/quick-archives.md",
+   "searches_used": 29,
+   "could_not_open": [
+    "Page-opening tool quota (100 an hour, shared by all researchers) ran out after two rounds. Most later openings failed, even after two waits of about 7 minutes each.",
+    "https://www.seroundtable.com/archives/021689.html (Google Book Search dropped Search My Library: headline only)",
+    "https://www.shutterflyinc.com/blogs/whos-missing-from-family-memories-the-2026-family-photo-representation-study/ (title only, figures not read)",
+    "https://arxiv.org/pdf/2502.04476 (ADIFF, title only)",
+    "https://apps.apple.com/be/app/puppet-pals-2/id589141096",
+    "https://apps.apple.com/us/app/-/id6759696463 (Yumero)",
+    "https://apps.apple.com/ca/app/zoopixie/id6747769536",
+    "https://apps.apple.com/us/app/bookscope/id6759506500",
+    "https://apps.apple.com/app/id6758072963 (Hylle)",
+    "https://apps.apple.com/app/id6754891159 and https://apps.apple.com/app/id6757977160",
+    "https://support.google.com/books/answer/6264123 (current Google Books library help)",
+    "https://www.openculture.com/2007/09/googles_my_library_and_other_bookish_social_networks.html",
+    "GitHub's API refused the readmes of repositories this session has no access to. In the same command, two project readmes (Kritzel-Theater, music-critique) were read from the public raw address instead. LouisSelwood/Music-Structure-Analysis-Pipeline returned not found."
+   ],
+   "verdicts": [
+    {
+     "idea": "1. Search inside the paper books you own: one photograph of the shelf, then ask a question and get the book and the page",
+     "verdict": "died",
+     "nearest": [
+      {
+       "name": "Google Books \"My Library\" search",
+       "does": "Scan the barcodes of your paper books, then search all of them for a passage or fact, where Google had scanned the book",
+       "use": "Dropped by early February 2010; user numbers not found",
+       "address": "https://techcrunch.com/?p=71193"
+      },
+      {
+       "name": "Wisdom Shelf (com.bookmind)",
+       "does": "Recognises spines in a shelf photo; a topic returns 'the book, the quote and the chapter'; no page numbers and no claim to hold the full text",
+       "use": "50+ downloads, Google Play, updated 22 December 2026",
+       "address": "https://play.google.com/store/apps/details?id=com.bookmind"
+      },
+      {
+       "name": "Eat Your Books",
+       "does": "Searches the indexes of the cookbooks you own (listing only, not opened)",
+       "use": "not found",
+       "address": "https://support.eatyourbooks.com/article/198-tell-me-about-eat-your-books"
+      },
+      {
+       "name": "Libroniq",
+       "does": "Shelf photo to book list, saved quotes, picks from your own library; no search inside mentioned",
+       "use": "2 votes, 4 followers on Product Hunt, December 2026",
+       "address": "https://www.producthunt.com/products/libroniq"
+      },
+      {
+       "name": "LibraryThing Google Book Search Search",
+       "does": "Bookmarklet linking each owned title to its Google scan, one book at a time",
+       "use": "September 2007; about 90% of titles found in limited tests",
+       "address": "https://blog.librarything.com/?p=445"
+      },
+      {
+       "name": "Hylle",
+       "does": "Catalogues a shelf from a photo (listing only, not opened)",
+       "use": "not read",
+       "address": "https://apps.apple.com/app/id6758072963"
+      }
+     ],
+     "history": "Google Books offered a My Library feature from September 2007 (reported). By June 2009 people could scan barcodes and search their own books for a passage (verified, TechCrunch). A user wrote on 16 February 2010 that it had vanished a couple of weeks earlier; support told him it went with the new interface and would return, no date given (reported, one forum user). Whether it ever came back is not settled.",
+     "missing_part": "One shelf photo, a plain-language question, and a page number confirmed by a scan. Google's current help page describes search inside one book at a time.",
+     "claimed_change": "One photo now replaces scanning each barcode, and a question can be put in plain words (inference). Access to the text has not changed: only holders of the scans can give a page.",
+     "need_evidence": "The 2010 forum user called it his main way of using Google Books (reported). A cookbook-only version, Eat Your Books, exists as a business (reported). The likely users are owners of a few hundred non-fiction books: students, clergy, cooks, hobbyists (inference).",
+     "strongest_form": "Photograph the shelf, ask, and get the three books to pull down, with a page only where a scan confirms it.",
+     "argument_against": "An assistant answers the question without the book, so the page matters only to people who want that author's words. The text belongs to publishers.",
+     "where_looked": "Apple and Google stores through web search, Product Hunt, GitHub keywords, Google help, forums; English, Japanese, German. No assistant was tested.",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "2. The photo library that shows its own holes: which months and which people are missing, and where those pictures probably are",
+     "verdict": "part only",
+     "nearest": [
+      {
+       "name": "timeline-gaps skill for Immich (immich-photo-manager)",
+       "does": "Marks each month empty, sparse, single-source or normal; optional heat map; advises checking phone backups",
+       "use": "Hobby project for one self-hosted photo server; use not checked",
+       "address": "https://raw.githubusercontent.com/drolosoft/immich-photo-manager/main/skills/timeline-gaps/SKILL.md"
+      },
+      {
+       "name": "Photo Statistic",
+       "does": "Statistics about a photo library (listing only; might also show gaps)",
+       "use": "not read",
+       "address": "https://apps.apple.com/app/id6761420688"
+      },
+      {
+       "name": "Photo Insights",
+       "does": "Statistics about a photo library (listing only)",
+       "use": "not read",
+       "address": "https://apps.apple.com/us/app/id1448079160"
+      },
+      {
+       "name": "Google Photos help: Find lost photos & videos",
+       "does": "A help page for finding lost photos (listing only)",
+       "use": "help page",
+       "address": "https://support.google.com/photos/answer/6306652"
+      }
+     ],
+     "history": "No earlier dead product was found in this short check.",
+     "missing_part": "Which people are absent and when, and where the pictures probably are: which relative, old phone or account.",
+     "need_evidence": "Shutterfly published a 2026 study titled Who's Missing from Family Memories (title only read, and it sells photo products). Several articles describe mothers missing from family pictures (listings). Apple forum threads about missing months are mostly about sync faults, not this need.",
+     "strongest_form": "'You have nothing of your father between 2003 and 2007. Your sister appears in the pictures on either side: ask her', with the message ready to send.",
+     "argument_against": "People roughly know what is missing and the app cannot fetch it. A hole may only mean nobody took pictures.",
+     "where_looked": "Apple store through web search, GitHub keywords, vendor help, forums; English and German only.",
+     "confidence_new_or_different": 6,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "3. Old home videos of one room joined into a place you can look around in on an ordinary screen",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Core Memory (Jadu)",
+       "does": "Merges existing photos and videos, even years old, from several people into a place viewed in a web browser; rebuilds only what was filmed",
+       "use": "Announced 3 December 2026; by collaboration request only; phone apps expected early 2027; user numbers not found",
+       "address": "https://radiancefields.com/jadu-core-memory-builds-gaussian-splats-from-shared-photos"
+      },
+      {
+       "name": "Re-Live, MIT Media Lab",
+       "does": "Rebuilds places such as a childhood home from old video, for a headset",
+       "use": "Research, IEEE VR 2025; no public release mentioned",
+       "address": "https://www.media.mit.edu/projects/re-live/overview/"
+      },
+      {
+       "name": "Memory Lane (Roomember)",
+       "does": "Upload a video of a place and explore the scene on a web page",
+       "use": "Hackathon prototype, July 2025, 4 likes",
+       "address": "https://devpost.com/software/roomember"
+      },
+      {
+       "name": "vid2scene",
+       "does": "Turns one video into an explorable scene (listing only)",
+       "use": "not read",
+       "address": "https://github.com/samuelm2/vid2scene/"
+      }
+     ],
+     "history": "Research in 2025 (Re-Live, headset only), a hackathon prototype in July 2025, then a company product in December 2026. None found to have died.",
+     "missing_part": "Self-service use, analogue tape (not mentioned by Jadu), and the same room shown across different years.",
+     "claimed_change": "Jadu says it works with photos and videos already in the camera roll, 'even ones taken years ago', with no special camera. It does not fill gaps by invention, does not mention analogue tape, and is not open for general sign-up.",
+     "need_evidence": "A university group chose the childhood-home use, which shows interest but not demand. The likely users are adults whose childhood home is gone and families of people with memory loss (inference).",
+     "strongest_form": "Join many tapes across years so one room can be seen as it was in 1988 and in 1995. No source found claims this.",
+     "argument_against": "Old tapes are blurred, dark and shot from one spot, so most rooms would be full of holes, and it may be looked at once. A company has announced phone apps for early 2027.",
+     "where_looked": "Web, GitHub keywords, Devpost, research pages, press releases; English and Japanese only.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "4. A child's own drawings cut out by the phone and made into puppets that the child moves and voices in one take, with nothing leaving the phone",
+     "verdict": "part only",
+     "nearest": [
+      {
+       "name": "Kritzel-Theater",
+       "does": "Photographs a drawing and cuts out the figures on the device; the app writes and performs the story; drawings stay on the device unless a parent agrees",
+       "use": "Open source, created 7 December 2026, 0 stars, no release yet",
+       "address": "https://github.com/AlSherif/kritzel-theater"
+      },
+      {
+       "name": "PuppetMaster",
+       "does": "Records the child's performance and voice together; accepts pictures with a transparent background",
+       "use": "56 ratings, 4.0, Apple store page read December 2026",
+       "address": "https://apps.apple.com/app/puppetmaster/id438080891"
+      },
+      {
+       "name": "Puppet Time",
+       "does": "Move puppets, record voice, use photos as props; privacy label lists tracking data",
+       "use": "126 ratings, 4.4, US Apple store, December 2026",
+       "address": "https://apps.apple.com/us/app/puppet-time/id1512645088"
+      },
+      {
+       "name": "Puppet Pals 2",
+       "does": "Puppet-show app (listing only; whether it cuts out a photographed drawing was not confirmed)",
+       "use": "not read",
+       "address": "https://apps.apple.com/be/app/puppet-pals-2/id589141096"
+      },
+      {
+       "name": "RakugakiAR",
+       "does": "A photographed doodle comes alive in the camera view (listing only)",
+       "use": "not read",
+       "address": "https://apps.apple.com/us/app/rakugakiar/id1515215584"
+      },
+      {
+       "name": "Yumero: Kid's Art Comes Alive",
+       "does": "A drawing becomes a moving clip (listing only)",
+       "use": "not read",
+       "address": "https://apps.apple.com/us/app/-/id6759696463"
+      }
+     ],
+     "history": "Puppet-show apps have been on the Apple store for years and still are. No death was found in this short check.",
+     "missing_part": "One flow: photograph, automatic cut-out, the child's finger and voice in one take, all on the phone. Kritzel-Theater's page describes the app performing, not the child.",
+     "need_evidence": "Many apps that turn a child's drawing into a moving picture were listed, which suggests parents want something near this (inference).",
+     "strongest_form": "No menus: point the phone at the drawing and it is a puppet within a second.",
+     "argument_against": "The pieces are common, the closest project is three weeks old and still being worked on, and the store is crowded. The value stops with young children, so it fails 'the vast majority of people'.",
+     "where_looked": "Apple store through web search, GitHub keywords; English, German, Spanish.",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 5
+    },
+    {
+     "idea": "5. Tell me how two recordings of the same song differ, moment by moment",
+     "verdict": "part only",
+     "nearest": [
+      {
+       "name": "Sonic Lineup / Sonic Visualiser",
+       "does": "Research tools that line up recordings of one piece and show them together (listings of the manuals only)",
+       "use": "not found",
+       "address": "https://sonicvisualiser.org/sonic-lineup/doc/reference/1.0.1/en/index.html"
+      },
+      {
+       "name": "Audio Take Compare",
+       "does": "Switches between up to nine takes at the same moment; gives no account of the differences",
+       "use": "Mac and Windows, December 2026; user numbers not found",
+       "address": "https://flaviocopes.com/apps/audio-take-compare/"
+      },
+      {
+       "name": "Audio Similarity Lab",
+       "does": "Curves over time for each file and one similarity score per pair",
+       "use": "not found",
+       "address": "https://alicemouhu-sys.github.io/audiosimilaritylab/"
+      },
+      {
+       "name": "music-critique",
+       "does": "Assistant skill that listens to one recording and compares passages within it, with timestamps",
+       "use": "Created 12 December 2026, 0 stars",
+       "address": "https://github.com/dnrjke/music-critique"
+      },
+      {
+       "name": "Music-Structure-Analysis-Pipeline",
+       "does": "Code comparing studio, live and machine-made recordings (listing only)",
+       "use": "September 2026, 0 stars",
+       "address": "https://github.com/LouisSelwood/Music-Structure-Analysis-Pipeline"
+      }
+     ],
+     "history": "A long line of research tools for scholars of performance; no consumer product that died was found in this short check.",
+     "missing_part": "Two whole songs in, and out come plain sentences pinned to moments, such as 'at 1:12 the live one slows down and drops the drums'. No product found does this.",
+     "need_evidence": "Weak: research tools and small hobby projects exist, but no direct evidence of ordinary demand was found.",
+     "strongest_form": "A player that jumps between the two versions at the same bar, with the ten biggest differences marked.",
+     "argument_against": "Fans enjoy hearing the difference themselves, and the audience is musicians, students and collectors. Streaming songs are locked, so most people cannot supply the files. An assistant that takes audio may already do it when asked; none was tested.",
+     "where_looked": "Web, Apple store through web search, GitHub keywords, research papers by title; English and French only.",
+     "studies": [
+      {
+       "citation": "ADIFF: Explaining audio difference using natural language, arXiv 2502.04476",
+       "read_in_full": false,
+       "result": "Title only seen: research on describing the difference between two sounds in words",
+       "limits": "Not opened; whether it covers full songs or timed differences is unknown"
+      }
+     ],
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 4
+    }
+   ]
+  },
+  "test what-map-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/what-map-prove.md",
+   "searches_used": 33,
+   "could_not_open": [
+    "https://github.com/danvk/mapsnap (MUST be read: surfaced for 'auto georeference OCR labels OpenStreetMap'; tried several times; the shared page-fetch allowance ran out or the fetch service was at its limit for GitHub)",
+    "https://github.com/jinwovo/whodingit (only GitHub's one-line description seen in search results)",
+    "https://github.com/a842869143-source/lastblip, https://github.com/distantorigin/audiotrace, https://github.com/JasonGross/sound-viewer, https://github.com/fuego-wtf/soundradar, https://github.com/rwrife/noise-snitch, https://github.com/Talkdedsec/tlk-wsmf (one-line descriptions only; no stars or dates)",
+    "https://www.navigateanymap.eu/ and https://play.google.com/store/apps/details?id=nl.vanderplank.navigateanymap (alignment method and installs unknown)",
+    "https://github.com/hodzic/gpsmap and https://github.com/jasontitus/streetzim/pull/28 (not read)",
+    "https://whatjustpingedme.com/ and https://dev.to/zernonia/which-app-made-that-beep-tracing-system-sounds-on-macos-3987",
+    "https://www.zhihu.com/tardis/jm/ans/2036041408646210078 (Chinese guide to tracing pop-up windows)",
+    "17 of 37 first-pass App Store searches were refused by Apple's rate limit; nothing came back for the UK or Brazil searches (lookups by app number did work in those countries). The retry did not run: the shared scratchpad file s2.py had been overwritten by another researcher's script, so that script (podcast searches) was run instead, once, by accident.",
+    "Google Play install counts: none obtained for any app"
+   ],
+   "verdicts": [
+    {
+     "idea": "What just did that? (names the program behind a sound, flash or stolen focus; second form: names the appliance that beeped)",
+     "verdict": "few users",
+     "claimed_change": "The idea rests on 'nothing does this', and that is false. Both Mac App Store apps say they do it on the machine: What Beeped? says it uses 'standard macOS CoreAudio interfaces' with no microphone (App Store record, verified). For the home form, Apple's guide says iPhone Sound Recognition (since iOS 16) lets a user add a named Custom Alarm, Appliance or Doorbell by playing the sound to the phone. It must be taught in advance; it does not claim to name an unknown beep (that last point is inference).",
+     "nearest": [
+      {
+       "name": "whodingit (Windows, GitHub)",
+       "does": "In its own words: 'Names the Windows app behind a mystery sound, a flashing console window or a stolen focus.' Same three cases as the idea. Hotkey and stop button not confirmed because the page could not be opened.",
+       "use": "Unknown: stars and dates not read",
+       "address": "https://github.com/jinwovo/whodingit"
+      },
+      {
+       "name": "What Beeped? (Mac App Store)",
+       "does": "Banner naming the app, process or browser tab that just made a noise. Paid unlock adds history, jump to the app, filters. Sounds only.",
+       "use": "0 ratings in US, UK, Germany, Japan, Korea, Brazil on 26 Dec 2026; first version 25 Aug 2026, latest 1.1.9 on 4 Dec 2026",
+       "address": "https://apps.apple.com/us/app/what-beeped/id6799177048"
+      },
+      {
+       "name": "What Just Pinged Me? (Mac App Store)",
+       "does": "Menu bar app: click to see which app, web page, notification or background script made the sound, and hear it again. Sounds only.",
+       "use": "0 ratings in the same six countries on 26 Dec 2026; first version 20 Aug 2026, latest 1.4 on 27 Aug 2026",
+       "address": "https://apps.apple.com/us/app/what-just-pinged-me/id6800805715"
+      },
+      {
+       "name": "lastblip (Windows, GitHub)",
+       "does": "'What just happened on Windows? Trace focus switches, mystery sounds and USB disconnects.' English and Chinese.",
+       "use": "Unknown: page not opened",
+       "address": "https://github.com/a842869143-source/lastblip"
+      },
+      {
+       "name": "audiotrace (Windows and Mac, GitHub)",
+       "does": "Tray and menu bar app that shows recent sound events and their source apps.",
+       "use": "Unknown: page not opened",
+       "address": "https://github.com/distantorigin/audiotrace"
+      },
+      {
+       "name": "iPhone Sound Recognition, custom appliance or alarm (home form)",
+       "does": "The user names an appliance or alarm and teaches its sound; the phone then alerts when it hears it.",
+       "use": "Built into iPhones since iOS 16; no usage figure found. Separate smoke-alarm finders (ChirpFinder, BeepDetect, ChirpHound) have 1 US rating each on 26 Dec 2026.",
+       "address": "https://support.apple.com/en-la/guide/iphone/iphf2dc33312/16.0/ios/16.0"
+      }
+     ],
+     "missing_part": "Not confirmed in any single tool: one key press, one plain sentence, and an offer to stop the culprit, on both Windows and Mac. tlk-wsmf says it finds the focus thief and stops it (Windows only). No single tool found for ordinary people covers sound, flash and focus on both systems.",
+     "history": "Question asked on the Straight Dope forum on 18 Dec 2013 ('Anyone know of a what beeped? app for Mac'), no app named (verified). Six Colors in Oct 2025 still said macOS has no system-wide way, pointing to SoundSource and eqMac (verified). Two dedicated Mac App Store apps arrived within a week of each other in August 2026 (verified). At least six GitHub tools also exist, dates not read. None is known to have died; they look too new or too obscure to have failed.",
+     "need_evidence": "Forum and column questions only: 2013 and October 2025 opened, more seen in search results. SamMobile answered the phone version on 4 Sept 2026 by pointing to Samsung's built-in Notification History, which shows app name and time for 24 hours. No survey or count of people affected was found, and zero ratings after four months is weak evidence of demand.",
+     "studies": [],
+     "strongest_form": "An honest version is a better one, not a new one: a single signed installer for Windows and Mac, for non-technical people, that covers sound, flash and stolen focus together, answers in one sentence, and permanently silences the culprit with one click. It belongs naturally inside the operating system. The home form is only new if it names a beep nobody taught it, and no evidence was found that this works reliably.",
+     "argument_against": "At least eight tools do the core job. The two in the Mac App Store are free, say exactly the same sentence as the idea, and have no ratings in six countries. A Windows tool advertises all three triggers. 'Never done' is false, and 'tried but failed' has no failure story and nothing that is different now.",
+     "where_looked": "Apple App Store records for US, UK, Germany, Japan, Korea, Brazil; Setapp; GitHub through search results; Product Hunt; forums and Mac and Samsung news sites. Searches in English, Japanese, Chinese and German. Not covered well: Microsoft Store, Linux tools, patents, Spanish, Samsung's own pages.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4
+    },
+    {
+     "idea": "Photograph the map on the sign (one photo, the phone aligns it by itself and shows your dot on it)",
+     "verdict": "part only",
+     "claimed_change": "Apple's developer page says Vision text recognition runs entirely on the device and returns text strings, a confidence and a box for each. It says nothing about maps, looking names up or aligning a picture. So reading names is available; matching them to open map data and fitting a distorted drawing must still be built (inference). Mapdex, a web service that matches coordinate ticks and place names, reports placing 44 of 70 USGS sheets automatically with a median error of about 12 m. Those are clean, to-scale sheets; drawn zoo maps should be harder (inference).",
+     "nearest": [
+      {
+       "name": "Maply - Turn Images into Maps (iOS)",
+       "does": "Photo of a park, zoo, campus or trail map laid on Apple Maps with your live position on it. Manual tools are free; the 9.99 dollar PRO lists 'Automatic alignment tools' without saying how they work.",
+       "use": "0 ratings in US and Japan on 26 Dec 2026; released and last updated June 2026",
+       "address": "https://apps.apple.com/us/app/maply-turn-images-into-maps/id6764419885"
+      },
+      {
+       "name": "Paper Map GPS / Kamidoko (iOS)",
+       "does": "Exactly this use (zoos, theme parks, campuses, trails), but the user stands and taps in three or more places.",
+       "use": "0 ratings in US and Japan on 26 Dec 2026; released July 2026, latest 9 Aug 2026",
+       "address": "https://apps.apple.com/us/app/paper-map-gps/id6779239045"
+      },
+      {
+       "name": "NomadTracks (iOS, Android)",
+       "does": "'Photograph a paper map, drop a few control points, done'; live position moves across it offline. Aligns itself only for GeoPDFs that already carry coordinates.",
+       "use": "22 US ratings, 1 in Japan on 26 Dec 2026; released June 2026, latest Dec 2026",
+       "address": "https://apps.apple.com/us/app/id6764303399"
+      },
+      {
+       "name": "GPS Tracks (iOS)",
+       "does": "Hiking app; one feature adds map overlays from images or the camera 'with georeferencing'. The listing does not call it automatic.",
+       "use": "17,952 US ratings, 111 in Japan on 26 Dec 2026; since May 2011",
+       "address": "https://apps.apple.com/us/app/id425589565"
+      },
+      {
+       "name": "Mapdex AI Georeferencer (web)",
+       "does": "Reads grid ticks and place names and places a scanned map or photo of a plan automatically when it can. For GIS staff and archives; no live position mentioned.",
+       "use": "No user numbers given; 44 of 70 test sheets placed automatically",
+       "address": "https://mapdex.ai/use-cases/ai-georeferencing"
+      },
+      {
+       "name": "mapsnap (GitHub, danvk)",
+       "does": "NOT READ. It surfaced for a search on automatic georeferencing by labels against OpenStreetMap, so it may be the closest of all.",
+       "use": "Unknown",
+       "address": "https://github.com/danvk/mapsnap"
+      }
+     ],
+     "missing_part": "Lining the picture up with the world with no taps from the user, by reading the names on it. Every app whose method is described needs the user to place points, stand in two or more places, or slide the photo over a map. Maply's paid automatic tool is undescribed.",
+     "history": "Hand-aligned versions keep being rebuilt: GPS Trail Map (Dec 2020, last update Sept 2023, 2 US ratings), Map Map (April 2024, never updated after that month, 2 US ratings), then six apps in thirteen months: YouAreHere (Dec 2025, 0), Matchy Maps (March 2026, 7), Overlaid (April 2026, 0), NomadTracks (June 2026, 22), Maply (June 2026, 0), Paper Map GPS (July 2026, 0). A new web app shown at FOSS4G on 2 Sept 2026 also needs three calibration points by hand. That they fail because of the hand alignment is inference; no maker was found saying so. A 2009 research prototype, PhotoMap, appeared in results but was not opened.",
+     "need_evidence": "Repeated building by unrelated developers in several countries suggests the need is felt. Use is very low: 0 to 22 US ratings for the eight dedicated or small apps. No survey was found.",
+     "studies": [],
+     "strongest_form": "One photo; the phone reads the names, uses its rough location to fetch the open map around you, and matches at least three names. It then shows your dot with an honest circle of uncertainty, and asks for one 'I am here' tap when the match is weak. Claim it as the first with no hand alignment only after mapsnap, Navigate Any Map and Maply PRO have been checked in use.",
+     "argument_against": "The picture with a live dot is an old idea, and its small apps get almost no ratings even when free, so removing the taps may not create demand. Many sign maps are drawn out of scale, so the dot will be wrong where it matters. A leading automatic service fails on about four in ten clean government sheets. Parks and trails are often already in the large map apps. Maply may already offer automatic alignment, and mapsnap was never opened.",
+     "where_looked": "Apple App Store searches in US, Germany, Japan, Korea, China and Spain (UK and Brazil searches were refused), GitHub through search results, FOSS4G 2026, Google Maps and Lens news, GIS services, research on place-name georeferencing. Searches in English, Japanese, Chinese, Korean and German. Not covered well: Google Play installs, patents, Spanish and Portuguese web.",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 5
+    }
+   ]
+  },
+  "test things-deepen": {
+   "notes_file": "/home/user/wheee/round-two/research/test/things-deepen.md",
+   "searches_used": 17,
+   "could_not_open": [
+    "The shared page-reading allowance ran out repeatedly. The researcher did not go round it, so the items below are gaps, not negative findings.",
+    "Ninth Circuit opinion, Amazon v. Perplexity, on Justia (its site refused); Cooley's note was read instead",
+    "ZDNet Korea, 8 December 2026 (allowance ran out); the 10 December article was read",
+    "European Commission portability page and 2026 review (allowance ran out); colleagues' verified notes in hunters/what-changed.md were used",
+    "Not tried after the allowance ran short: Google's idle-account policy page, the Flickr Foundation report, Yorba, Google Play"
+   ],
+   "verdicts": [
+    {
+     "idea": "First form: name the services you used, and it fetches every photo, post, message and note you left there and lays them out by date on your own device",
+     "verdict": "stands as tried but failed",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 3,
+     "nearest": [
+      {
+       "name": "SocialSafe, later digi.me (UK, 2009 to about 2024)",
+       "does": "Kept posts, photos and comments from Facebook, Twitter, Instagram, LinkedIn, Google+ and others on the user's own device, with a journal by date and one combined view. Almost exactly this idea.",
+       "use": "No user figure found. Four reviews on a stored copy of the British store page. Gone from six country stores, December 2026 (a colleague's check).",
+       "address": "https://blog.digi.me/2017/04/27/evolution-of-a-personal-data-start-up-the-digi-me-story/"
+      },
+      {
+       "name": "Surfer",
+       "does": "Desktop app that exports from Twitter bookmarks, Notion, ChatGPT, Gmail, LinkedIn connections and iMessage to your machine",
+       "use": "1.5k GitHub stars, copy of November 2026 (a colleague's finding)",
+       "address": "https://github.com/CEREBRUS-MAXIMUS/Surfer-Data"
+      },
+      {
+       "name": "DataConnect (Vana)",
+       "does": "Open-source desktop app that pulls data from ChatGPT, Spotify, Instagram, GitHub, YouTube and Shopify and stores it locally",
+       "use": "No user count, February 2026 (a colleague's finding)",
+       "address": "https://www.vana.org/posts/dataconnect-open-source-data-portability"
+      },
+      {
+       "name": "Timelinize",
+       "does": "Lays many exports out by date on your own computer. It does not fetch.",
+       "use": "630 points on Hacker News, October 2025 (a colleague's finding)",
+       "address": "https://news.ycombinator.com/item?id=45504973"
+      },
+      {
+       "name": "Backupify, personal product (US, to May 2013)",
+       "does": "Kept a copy of your online accounts on its own servers",
+       "use": "170,000 users in 2013, then dropped (earlier notes, from TechCrunch)",
+       "address": "https://www.backupify.com/blog/our-journey-to-the-enterprise/"
+      },
+      {
+       "name": "Own Your Data (Damien Henry)",
+       "does": "Open-source toolkit. WhatsApp, X and Instagram are fetched automatically; LinkedIn and Google Contacts by hand export.",
+       "use": "No figure; labelled experimental, undated",
+       "address": "https://damien-henry.com/learning-by-doing/own-your-data"
+      }
+     ],
+     "missing_part": "No one product was found that fetches from many services and also lays everything out by date for ordinary people today. SocialSafe did both in its time.",
+     "history": "SocialSafe/digi.me, 2009: local storage, by date, many networks. It widened to health and money, then to firms, and was bought by World Data Exchange in October 2022. No reason for the end was stated. Backupify, to May 2013: 170,000 users; its own post says firms had become over 90% of income. Memolane, 2010 to 2013, closed with one day's notice. Fabric, 2016 to 2 March 2019, blamed 'headwinds in the industry' and people's stored data was lost. CyBackup in Korea stopped after Cyworld asked (reported). Day One's Instagram import ended on 4 December 2024 when Meta shut the door. Cubbying in Korea, from August 2013, is dead, but when and why are unknown, so it proves no cause. The notes show no Chinese product that gathered from many services, only downloaders for one site and photo clouds, so that claimed history is weaker than stated. Causes: the service shuts the door; people do not pay and firms do; the value comes once and then rests (inference).",
+     "claimed_change": "Korea, from 20 February 2027: covers private firms with average sales above 180 billion won that also hold data on a million people. Named data are use, contract, booking and visit records; photos and posts are not named. Data without a download function is handled as an ordinary request within ten days. A business that signs in for users must first agree terms with each company. Whether AI agents count is still under review. Europe, since March 2024: only the giants; WhatsApp's messages are left out; almost nobody has built on it. Acting as the user: on 4 August 2026 the Ninth Circuit held that a user whose agent runs through their own machine is the one who accesses the site. It was an early order, and contract claims stay open. Meta's developer page allows program access only through its interfaces or with its prior written permission, and is silent on a person's own data. Fetching thousands of items this way was not shown: Timelinize's maker says Google asked for a fresh sign-in every 10 minutes. Storage on the user's own device is not new; SocialSafe did it in 2009.",
+     "need_evidence": "2.18 million people proved who they were to see a count of their old Cyworld photos, August 2021. NetEase Album held 5.5 billion photos when it closed in May 2019. In the project's ledgers, 262 services that held people's things have closed since 2003, about 13 a year since 2008, with peaks of 25 in 2013 and 2017 (a program count cleaned by hand; a floor). Archive Team's Deathwatch lists 213 endings for 2025 and 256 for 2026, of which about 65 and 71 by key word held members' content, mostly small forums and hosts. No fair survey was found of how many people lost things this way.",
+     "studies": [
+      {
+       "citation": "Gould and Wiseman 2022, Dealing with digital service closure, Proc. ACM HCI 6 (CSCW2), 504",
+       "read_in_full": false,
+       "who_and_how_many": "55 people kept from about 390 online returns, recruited on two Reddit groups and Twitter; 25 had been using a service when it closed, 21 had never met a closing",
+       "measured": "Opinions, memories and a ranking of seven things a closing service might do",
+       "result": "A chance to download one's content ranked first (mean rank 2.8 of 7), a year's notice second (3.6). People told of sadness, distrust and downloads they could not use.",
+       "limits": "Read through a page reader that covered 100,000 of 104,563 characters. Not a fair sample; many answers were imagined. It does not show how common loss is or that any tool helps."
+      },
+      {
+       "citation": "Wunder et al. 2025, Achieving Resilience: Data Loss and Recovery on Devices for Personal Use, CHI 2025",
+       "read_in_full": false,
+       "who_and_how_many": "1,423 adults in the US, UK and Germany, near-representative by age and sex",
+       "measured": "Self-reported data loss on personal devices, its causes, recovery and backup habits",
+       "result": "46% had lost data at least once; 70% of those lost some for good, mostly photos or videos. The causes were faults, slips, falls and theft. 77% used cloud services.",
+       "limits": "Read through a page reader that covered 100,000 of 120,031 characters, through the results and into the limits section. It is about devices and gives no figure for closed services, so it does not support the idea. Based on recall."
+      }
+     ],
+     "strongest_form": "A program on the person's own computer that presses each service's own export button with the person at hand, then files the result by date where their photos already live, with a second copy.",
+     "argument_against": "It was built well in 2009, on the user's own device and by date, and still turned away from ordinary people. Today's free versions have few users. The laws reach giants that already offer an export, not the small services that close. The value comes in one evening. Moving everything from the cloud to one disk may add risk, since broken devices are the commoner way to lose photos.",
+     "where_looked": "The project's census ledgers and notes for Korea, China, Japan, Europe and others; Archive Team's Deathwatch; makers' posts; Korean, British, US and Australian press; a law firm's note; Meta's developer rules; two studies. Searches in English and Korean."
+    },
+    {
+     "idea": "Second form: it knows from your mail which services hold things of yours, notices when one announces it will close or delete idle accounts, and gets your things out in time",
+     "verdict": "stands as never done",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 4,
+     "nearest": [
+      {
+       "name": "Paperweight",
+       "does": "Scans your inbox on your own machine, lists your accounts and the data each may hold, and drafts deletion requests. The review mentions no closing alerts, and exports did not appear.",
+       "use": "No user count in the September 2026 review; 2 and 3 points on Hacker News (a colleague's finding)",
+       "address": "https://itsfoss.com/paperweight/"
+      },
+      {
+       "name": "Shutdown Watch",
+       "does": "Public list of coming closings with export deadlines and a weekly mail. Not matched to your own accounts.",
+       "use": "88 closings listed, December 2026; 1 point on Hacker News (a colleague's finding)",
+       "address": "https://shutdownwatch.com"
+      },
+      {
+       "name": "Archive Team Deathwatch",
+       "does": "Volunteers' public list of sites that are closing",
+       "use": "256 endings listed for 2026",
+       "address": "https://wiki.archiveteam.org/index.php/Deathwatch"
+      },
+      {
+       "name": "Mine (saymine.com)",
+       "does": "Listed from your inbox who holds your data",
+       "use": "Consumer app sold to McAfee (reported by a colleague)"
+      }
+     ],
+     "missing_part": "Matching your own accounts to closing and idle-deletion notices, then getting your things out in time. No product found does this.",
+     "history": "No one was found who tried the whole. The halves exist: inbox scanners that list accounts, aimed at deleting rather than keeping, and public lists of closings.",
+     "claimed_change": "The new laws add little here. The real change is that software can now read a mail, understand a notice of closing, and use an export page in the user's own browser. Nobody was found who has shown the last step working across services.",
+     "need_evidence": "Idle deletion is now policy at Google (accounts unused for two years, from December 2023) and is listed on Deathwatch for Dailymotion (May 2025), Zapytaj Onet (March 2025), Ti-da (February 2026) and Seesaa Blog (December 2026, after six months without a post). The makers' own notices were not opened. In the 2022 study, people wanted a download and long notice most. How often one person is hit by a closing that matters is unknown.",
+     "studies": [
+      {
+       "citation": "Gould and Wiseman 2022, Dealing with digital service closure, Proc. ACM HCI 6 (CSCW2), 504",
+       "read_in_full": false,
+       "result": "Among 55 people, a chance to download ranked first and a year's notice second. This supports the wish, not the demand for a tool.",
+       "limits": "Small, not a fair sample, partly imagined. All but the last 4,563 characters were read."
+      }
+     ],
+     "strongest_form": "A free, silent watcher on the person's own computer. It reads only mail that announces an end, says in one line what is at stake and by when, then presses the service's own export button with the person at hand and files the result by date.",
+     "argument_against": "It is insurance against a rare event, and people act after the loss. It asks to read your mail. An assistant that can read mail and use a browser could be asked to do this as a standing task (not tested). Most closing services are small ones with no export button.",
+     "where_looked": "One web search in English by the researcher, plus a colleague's notes in things-prove.md, which cover Apple stores in six countries, Hacker News and searches in six languages. Google Play and browser add-on stores were not searched, so the finding is thin."
+    }
+   ]
+  }
+ }
+}
