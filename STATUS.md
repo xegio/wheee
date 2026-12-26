@@ -6,8 +6,8 @@ Kept current by Claude during the run. Read this first when resuming.
 
 - **Round two began on 2026-12-25 at 03:19 MST (10:19 UTC)** on Beast's new brief, `round-two/00-brief.md`. It adds to `model-prompt.md` and wins where the two differ. My plan is `round-two/01-plan.md`.
 - **Aim of round two:** ten candidates, five "never done" and five "tried but failed", in `round-two/03-candidates_round-two.md`. Then stop and wait for Beast to choose. No concept, design, review packet, Opus review or code before that, and `build-requirements.md` stays closed.
-- **Where round two is (20:58 MST on 25 December, 03:58 UTC on 26 December 2026):** the nine strands brought 79 new needs (`round-two/02-long-list_round-two.md`). The screening is in `round-two/research/screening_round-two.md`. Four batches of hard searches have run; each has its own account in `round-two/research/`: `first-batch-outcome.md`, `second-batch-outcome.md`, `third-batch-outcome.md` and `fourth-batch-outcome.md`. **Never done, standing after a fresh agent tried to prove each exists, but only in narrow forms and all weak on "people would use it":** "Since when?" (one feature of your face across your old photographs), "What You Told Sam" (your own past advice to a friend, from your real messages) and "Walk me back" (the detective's memory interview for everyday forgetting). **Not found anywhere but off the list:** "Did You Miss It?" (a good reason not to build it) and "Does this match what I already said?" (too thin). **Tried but failed: nothing passes**, after three hunters, four judges and about 285 dead or unused products; the nearest five and the sentence of the brief each fails are in `fourth-batch-outcome.md`. Dropped: the five of the first batch, "Can You Tell?", "What Was That?", "You used to" (KISEKI does it), "Nine Seconds of Dad" (Voice Excavation does it), "Straight Answer" (Contio and others), the television that goes quiet for adverts (AdHush), "An evening's eye" (eBird's quiz and others). Since Beast's decision at 16:11 MST the research agents run on the other model and the thread stays on its own. **A fifth, smaller batch is running since 20:50 MST** (`round-two/workflows/deepen-e.js`, run `wf_2cef4d47-9da`): three new hunters, a second reading of earlier rejections against the brief's own words, and second prove-it-exists tests for "Walk me back" and "What You Told Sam", whose first tests ran out of web searches. After it: the report.
-- **Pauses for session usage:** 03:30 to 06:02 MST, 08:15 to 14:41 MST (the second became a hold at Beast's request, lifted at 14:38 MST) and 15:53 to 19:33 MST on 25 December. The current five-hour window resets at 00:30 MST on 26 December (07:30 UTC). Beast's rule as restated at 14:38 MST: take a hard look at 90%, hard pause at 95%. At 20:43 MST the figures were 49% (session), 53% (weekly) and 77% (the thread's own weekly figure).
+- **Where round two is (21:55 MST on 25 December, 04:55 UTC on 26 December 2026): the report is written and pushed, and the run is stopped, waiting for Beast to choose.** The report is `round-two/03-candidates_round-two.md`, with a one-page summary on top, also posted in the thread. Its result: **fewer than five in each group.** Never done: two candidates, each only in a narrow form, "Since when?" (one feature of your face across your own old photographs) and "What You Told Sam" (your own past advice to a friend, from your real messages); a third, "Walk me back", is shown and not counted, because its second fresh test found it built at least seven times for lost things. Tried but failed: none passes, after seven hunters, four judges and a second reading of about 285 rejections (about 450 products and procedures in all); the eight nearest misses are in Part 2 of the report. My pick, if one must be picked: "Since when?" for the face only, with 3 out of 10 that people would use it. Five batches of deep research ran; each has its own account in `round-two/research/` (`first-batch-outcome.md` to `fifth-batch-outcome.md`), and every result is saved as returned in `deepen-a-results.json` to `deepen-e-results.json`. Since Beast's decision at 16:11 MST on 25 December the research agents ran on the other model and the thread stayed on its own.
+- **Pauses for session usage:** 03:30 to 06:02 MST, 08:15 to 14:41 MST (the second became a hold at Beast's request, lifted at 14:38 MST) and 15:53 to 19:33 MST on 25 December. The current five-hour window resets at 00:30 MST on 26 December (07:30 UTC). Beast's rule as restated at 14:38 MST: take a hard look at 90%, hard pause at 95%. At 21:45 MST on 25 December the figures were 69% (session), 56% (weekly) and 79% (the thread's own weekly figure).
 - **Round one ended at Stage 7.** Candidate 1 (working name Hindsight, packet 00) failed its review by a fresh agent on Opus 5.6 at the highest effort setting. The verdict was "do not build it" and I accepted it in `08-review-response_00.md`. Beast then dropped Hindsight.
 - **Packets:** packet 00 is the only one. The next would be `YYYYMMDD_01_review_packet.md`, and none is to be written until Beast chooses a candidate.
 
@@ -30,19 +30,21 @@ Round two, in the order of `round-two/01-plan.md`:
 2. Done: nine strands of new research; 79 new needs.
 3. Done: screening (`round-two/research/screening_round-two.md`) and four batches of shortlisted ideas.
 4. Done: a hard search on every shortlisted idea, and a fresh agent's attempt to prove that each survivor exists.
-5. Running: the fifth batch (see above). When it ends: save its results as `round-two/research/deepen-e-results.json`, write `fifth-batch-outcome.md`, and settle the final lists.
-6. Read in full, myself, any study a final candidate rests on.
-7. Write `round-two/03-candidates_round-two.md`, push it, post the one-page summary in the thread, and stop.
+5. Done: the fifth batch (`round-two/research/fifth-batch-outcome.md`).
+6. Done: I read in full, myself, six studies behind the three ideas in Part 1 of the report.
+7. Done: `round-two/03-candidates_round-two.md` is written and pushed, and the one-page summary is posted in the thread.
+8. **Stopped. Waiting for Beast to choose.** Until then: no concept, no design, no review packet, no review, no code, and `build-requirements.md` stays closed.
 
 ## Still uncertain
 
-- **No candidate is a clean gap.** Every search found the need partly met, or met by things almost nobody uses. The parts still open are open because recording one's own doing is a chore at the wrong moment, and more than thirty products aimed at these needs have closed or gone unused. The first reviewer may well say "do not build", in which case the run moves to the next candidate.
-- I did not re-open most sources myself. Each researcher opened its own and tagged every claim. I re-opened six key Stage 2 sources and the figures were there.
-- The evidence that people relearn rarely done tasks, and that misjudging time harms them, is indirect.
+- **Neither round two candidate is strong.** My confidence that people would use either is 3 out of 10, and 5 out of 10 that either is new.
+- Each "never done" means "not found in the places listed". Again and again in round two a fresh search found what an earlier one had missed, usually a small project a few weeks or months old with no users.
+- No app was run and no assistant was tried by hand. The verdicts on what exists are the researchers', from listings, descriptions and source code.
+- Round one's doubts about Hindsight no longer matter, because Beast dropped it.
 
 ## Needs from Beast
 
-- Nothing now. When the round two report is in, Beast chooses a candidate.
+- **A choice.** The round two report is in. Beast decides what happens next: one of the two candidates, the third idea, or something else. Nothing further is done until then.
 
 ## Notes for a resumed run
 
