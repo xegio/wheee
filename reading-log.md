@@ -7156,3 +7156,5 @@ Every source read during the run, in the order it was first read, with its title
 - [CarPlay Developer Guide (Apple, 2026 edition)](https://developer.apple.com/download/files/CarPlay-Developer-Guide.pdf)
 - [Reverb & Voice FX, App Store record](https://apps.apple.com/us/app/reverb-voice-fx-auv3-plugin/id6799000346)
 - [Spatial Scenes, App Store record](https://apps.apple.com/us/app/spatial-scenes/id1532491431)
+- [What's new in Android for Cars (Android Developers, May 2026)](https://developer.android.com/blog/posts/whats-new-in-android-for-cars-unifying-platforms-and-unlocking-premium-experiences)
+- [Radio Browser open station database (interface)](https://de1.api.radio-browser.info/json/stats)
