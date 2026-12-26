@@ -2,7 +2,7 @@
  "run": "wf_9846675a-beb",
  "script": "round-two/workflows/deepen-d.js",
  "saved_at_utc": "2026-12-26 03:51",
- "state": "still running: check one-place-only 2",
+ "state": "complete",
  "results": {
   "prove you-used-to": {
    "notes_file": "/home/user/wheee/round-two/research/prove/you-used-to.md",
@@ -6120,6 +6120,363 @@
     "Hindi (in Latin letters)"
    ],
    "sources_read": 37
+  },
+  "check one-place-only 2": {
+   "notes_file": "/home/user/wheee/round-two/research/prove/one-place-only-2.md",
+   "group_claimed": "never done",
+   "verdict": "falls: the same thing exists with little use",
+   "reason": "The same thing already exists, subject by subject, and mostly with little use.\n\n- Birds: eBird's free quiz has done it since March 2018. It shows a real photo, four closely related names, and the answer at once. It is the one version with heavy use: over 40,000 people and 17.9 million answers by October 2024.\n- Any living thing, any place: Second Nature (27 November 2026) does it with real lookalikes as wrong answers, a side-by-side view after a mistake, and your own species list if you want. It has 1 star. iNat Quiz (March 2026) is close.\n- Painters: Who's it by? (8 December 2026) trains the eye \"like an expert\" on 200,000 works. It has 3 ratings.\n- The exact method (whole pictures shown for 0.1 to 4 seconds, told at once, no features taught, any subject once you add pictures) was built around 2013 as \"Visual Learning\", with sister programs for reptiles and chemistry. It was free. The maker's site is gone and its web address is for sale.\n- An expired patent (priority 2001) claims the method for any category. Its text names birds, plant leaves and Renoir's brush strokes.\n\nWhat I did not find is one live product where you name any subject at all. That gap exists because checked pictures are scarce outside nature and museums.\n\nI would not move it to \"tried but failed\" either. The version that is \"different now\" already exists many times over and sits unused.\n\nOne limit: the shared web-search allowance was used up before I started, so several places were not searched. That cannot undo a finding that the thing exists.",
+   "narrower_form": "One place that does this for any subject a person names, in one sitting, stopping when they are fast and right. No live product found, but I could not search Google Play, the browser stores or Product Hunt. The obstacle is the lack of checked pictures outside nature and museum collections. The nature, bird and painter forms do not stand.",
+   "confidence_it_is_new_1_to_10": 2,
+   "matches": [
+    {
+     "name": "eBird Photo and Sound Quiz",
+     "maker": "Cornell Lab of Ornithology",
+     "kind": "feature of a large product",
+     "dates": "March 2018 to today",
+     "url": "https://arxiv.org/abs/2511.08512",
+     "what_it_does": "Shows a real bird photo with four names close to each other in the family tree plus 'none of the above', and tells you at once. You choose place and season. 83% of the pictures are never seen more than once.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "Birds only. Rounds of 20 questions. No speed target and no mastery rule. The 9 is for birds.",
+     "use_evidence": "Over 40,000 people and 17,859,392 answers between March 2018 and October 2024. Over half gave 100 or more answers, over 10% more than 1,000. Accuracy on a species rose 20% on average within its first 20 showings.",
+     "tag": "verified (from the 2025 paper; the quiz page itself was not opened)"
+    },
+    {
+     "name": "Second Nature",
+     "maker": "dmarquand1 (one developer)",
+     "kind": "open source",
+     "dates": "27 November 2026, updated 21 December 2026",
+     "url": "https://github.com/dmarquand1/second-nature",
+     "what_it_does": "Any group of living things, any place, or a pasted species list. Real photos. The wrong answers are species people really confuse, plus the ones you mixed up. Shows the confused pair side by side and brings it back.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "Living things only. Built for a few minutes a day, not one evening. Also gives a short description of each species.",
+     "use_evidence": "1 star on GitHub",
+     "tag": "verified"
+    },
+    {
+     "name": "Visual Learning: Plant Identification, and sister programs",
+     "maker": "Bruce Kirchoff, Metis LLC",
+     "kind": "dead product",
+     "dates": "in class use in 2013; the site is gone and the domain was for sale on 26 December 2026",
+     "url": "https://doi.org/10.1187/cbe.13-11-0224",
+     "what_it_does": "Shows whole pictures for 0.1 to 4 seconds, clears the screen, asks, and tells you at once. Asks whether two pictures side by side are the same kind. Deliberately does not teach features. Sister programs covered reptiles, organic chemistry, amino acids and Australian farm plants.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "Made for students. The maker had to supply the pictures for each subject.",
+     "use_evidence": "Tested in one course of 48 students and one veterinary course. Free to download. Reason for its end not found.",
+     "tag": "verified"
+    },
+    {
+     "name": "Who's it by?",
+     "maker": "Sebastiano Furlotti",
+     "kind": "product",
+     "dates": "8 December 2026",
+     "url": "https://apps.apple.com/jp/app/id6833265993",
+     "what_it_does": "Shows a painting and four names. Says it trains your eye to tell painters apart like an expert. More than 200,000 works, and compares painters who are easily confused.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Painters only. Gives reasons after each answer. Daily game with rankings.",
+     "use_evidence": "3 ratings in Italy, 0 in the 13 other countries where it showed",
+     "tag": "verified"
+    },
+    {
+     "name": "Species.app",
+     "maker": "one developer (Hacker News name jchiasson)",
+     "kind": "product",
+     "dates": "13 April 2026; offline for a move on 26 December 2026",
+     "url": "https://news.ycombinator.com/item?id=47750352",
+     "what_it_does": "Drills animals and plants by 'perceptual interleaving (showing you visually similar species back-to-back to train your eye)'.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Living things only. Flashcards on a schedule.",
+     "use_evidence": "3 points on Hacker News",
+     "tag": "verified from the launch post; the site was down"
+    },
+    {
+     "name": "iNat Quiz",
+     "maker": "tano_caperna",
+     "kind": "product",
+     "dates": "19 March 2026",
+     "url": "https://forum.inaturalist.org/t/inat-quiz-website-by-tano-caperna-to-train-on-species-identification/76794",
+     "what_it_does": "Quiz on any living group in any place, with random real photos from iNaturalist.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "The thread does not say the choices are lookalikes. No mastery rule.",
+     "use_evidence": "1,844 views and 29 posts in the forum thread",
+     "tag": "verified from the thread; the quiz site itself was not opened"
+    },
+    {
+     "name": "US 9,299,265 B2, System and method for adaptive perceptual learning",
+     "maker": "Kellman A.C.T. Services",
+     "kind": "patent",
+     "dates": "priority 14 December 2001; Expired - Fee Related",
+     "url": "https://patents.google.com/patent/US9299265B2/en",
+     "what_it_does": "Claims teaching any category from varied examples shown trial after trial, with the order set by speed and rightness. The text names birds, leaves of two plant species and Renoir's brush strokes.",
+     "closeness_1_to_10": 9,
+     "how_it_differs": "A patent, not a product.",
+     "use_evidence": "Used in medical teaching modules by the same group",
+     "tag": "verified"
+    },
+    {
+     "name": "Becoming the Expert: interactive machine teaching",
+     "maker": "Johns, Mac Aodha and Brostow, University College London",
+     "kind": "research prototype",
+     "dates": "2015",
+     "url": "https://arxiv.org/abs/1504.07575",
+     "what_it_does": "For any labelled set of pictures, picks the next picture to suit the learner, asks, then tells the answer. Tried on butterflies, leaves, the sea bed and Chinese characters.",
+     "closeness_1_to_10": 8,
+     "how_it_differs": "Never offered to the public as far as I found.",
+     "use_evidence": "25 to 35 paid online workers per group",
+     "tag": "verified, main parts read"
+    },
+    {
+     "name": "Motmot",
+     "maker": "Loek van Gent",
+     "kind": "product",
+     "dates": "13 March 2026",
+     "url": "https://apps.apple.com/jp/app/id6745144189",
+     "what_it_does": "Bird trainer. Drills your weak species and compares lookalikes side by side after a mistake.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Birds only.",
+     "use_evidence": "32 ratings across 15 countries",
+     "tag": "verified"
+    },
+    {
+     "name": "Nestling",
+     "maker": "Anton Rosler",
+     "kind": "product",
+     "dates": "7 August 2026",
+     "url": "https://apps.apple.com/us/app/nestling-learn-bird-id/id6791296459",
+     "what_it_does": "Teaches you to know birds yourself. Puts species that are easy to confuse side by side and adapts to the ones you mix up.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Birds only. Uses drawings made from photos and points out features.",
+     "use_evidence": "52 ratings across the countries checked. The maker claims over 3 million questions answered.",
+     "tag": "verified as a listing; the 3 million is the maker's claim"
+    },
+    {
+     "name": "Treely",
+     "maker": "Leon Cross",
+     "kind": "product",
+     "dates": "6 November 2026",
+     "url": "https://apps.apple.com/gb/app/treely-identify-uk-trees/id6804727184",
+     "what_it_does": "British trees from real photos of leaf, bark, bud and fruit. 'Stop mixing them up. Beech or hornbeam?'",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Trees only, ten questions a day, and gives the checks that settle a pair.",
+     "use_evidence": "11 ratings in Britain",
+     "tag": "verified"
+    },
+    {
+     "name": "Mush Quiz",
+     "maker": "Dali Dosso-Dautais",
+     "kind": "product",
+     "dates": "8 December 2026",
+     "url": "https://apps.apple.com/es/app/mush-quiz-setas/id6844380791",
+     "what_it_does": "164 European mushrooms from photos, lookalike pairs, a two-minute speed round, and missed species coming back.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Mushrooms only. Also teaches the feature that tells two apart.",
+     "use_evidence": "0 ratings",
+     "tag": "verified"
+    },
+    {
+     "name": "Plant judging practice for the Japanese gardeners' exam",
+     "maker": "SKILLS HARMONY INC.",
+     "kind": "product",
+     "dates": "21 December 2026",
+     "url": "https://apps.apple.com/jp/app/id6847436228",
+     "what_it_does": "A branch photo, 30 seconds, and lookalike trees as the choices, so that you learn to tell them apart. Missed species repeat.",
+     "closeness_1_to_10": 7,
+     "how_it_differs": "Exam practice for one trade.",
+     "use_evidence": "0 ratings",
+     "tag": "verified"
+    },
+    {
+     "name": "MetaSpotter for GeoGuessr (clues from Learnable Meta)",
+     "maker": "Soluciones IA Procursa",
+     "kind": "product",
+     "dates": "2 December 2026",
+     "url": "https://apps.apple.com/us/app/metaspotter-for-geoguessr/id6842146117",
+     "what_it_does": "Real Street View photos, four options, a short explanation, repeated until you know the country at sight. 'Champions don't guess. They recognise.'",
+     "closeness_1_to_10": 6,
+     "how_it_differs": "For players of one game. Teaches clues.",
+     "use_evidence": "1 rating. GeoGuessr itself has 32,310 US ratings.",
+     "tag": "verified"
+    },
+    {
+     "name": "PROOF: AI or Not?",
+     "maker": "Jeremy Truvillion",
+     "kind": "product",
+     "dates": "6 March 2026",
+     "url": "https://apps.apple.com/us/app/proof-ai-or-not/id6759580423",
+     "what_it_does": "Includes a swipe game that 'trains your eye to spot AI-generated photos' in easy, medium and hard rounds.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "One subject. The main product is a detector.",
+     "use_evidence": "13 US ratings",
+     "tag": "verified"
+    },
+    {
+     "name": "Meito Quiz (famous swords)",
+     "maker": "Kouki Ohta",
+     "kind": "product",
+     "dates": "25 November 2026",
+     "url": "https://apps.apple.com/jp/app/id6838190183",
+     "what_it_does": "Shows two museum swords side by side to train the eye for shape, ten questions a round.",
+     "closeness_1_to_10": 5,
+     "how_it_differs": "One subject. Asks about measured features, not names.",
+     "use_evidence": "0 ratings",
+     "tag": "verified"
+    }
+   ],
+   "facts_checked": [
+    {
+     "claim": "Nobody has built it for any subject by this method.",
+     "what_i_found": "The Visual Learning family did the method in several subjects around 2013, and its paper says new fields 'merely require new images'. It is dead. A 2015 research tool and a 2001-priority patent also cover any category. No live product that takes any subject a person names was found.",
+     "holds": "no",
+     "url": "https://doi.org/10.1187/cbe.13-11-0224"
+    },
+    {
+     "claim": "The small nature quizzes have few users, a sign of weak demand.",
+     "what_i_found": "True for the 2026 apps (0 to about 80 ratings each). Not true for birds: eBird's quiz had over 40,000 people and 17.9 million answers. The first researcher had listed that quiz only as 'reported', with no figure.",
+     "holds": "partly",
+     "url": "https://arxiv.org/abs/2511.08512"
+    },
+    {
+     "claim": "The small ones lack lookalike pairs and mastery.",
+     "what_i_found": "Second Nature, Motmot, Nestling, Treely, Mush Quiz and the Japanese gardeners' app all have lookalike choices or side-by-side pairs. Treely has 'Mastered' levels. Speed-based mastery was not found in any of them.",
+     "holds": "no",
+     "url": "https://github.com/dmarquand1/second-nature"
+    },
+    {
+     "claim": "The later patent (US 9,299,265) could not be opened and must be checked before building.",
+     "what_i_found": "Opened. Google Patents shows 'Expired - Fee Related'. It shares the 14 December 2001 priority date.",
+     "holds": "yes",
+     "url": "https://patents.google.com/patent/US9299265B2/en"
+    },
+    {
+     "claim": "Non-pilots after a short training read instruments as well as trained pilots at the start.",
+     "what_i_found": "The paper says so, but the group was four pilots and ten non-pilots, and its abstract says 1 to 2 hours of training. The notes left out the group size.",
+     "holds": "partly",
+     "url": "https://kellmanlab.psych.ucla.edu/wp-content/uploads/sites/357/2025/09/kellman_kaiser_1994.pdf"
+    },
+    {
+     "claim": "Students learned skin marks from 'fast pictures'.",
+     "what_i_found": "The gains are right. The pictures were not fast: each could stay up for 30 seconds and the target was an answer within 15 seconds.",
+     "holds": "partly",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10764053/"
+    },
+    {
+     "claim": "A heart-trace module was used by 381 students and trainee doctors between 2013 and 2015, with 415 pictures.",
+     "what_i_found": "The abstract gives 113, 156, 34, 41 and 37 people, which adds to 381, and 415 tracings. Full text not available to me.",
+     "holds": "yes",
+     "url": "https://doi.org/10.1002/aet2.10454"
+    },
+    {
+     "claim": "60% of British adults were interested in wildlife (2010) and 77% would like to learn more about identifying it (2025).",
+     "what_i_found": "Both figures are on the source pages. Both are what people said. The second is a OnePoll survey for a camping club. Nobody was asked about spending forty minutes on it.",
+     "holds": "yes",
+     "url": "https://www.campingandcaravanningclub.co.uk/media-centre/press-releases/2025/wild-lifestyle/"
+    },
+    {
+     "claim": "iNaturalist holds 170.7 million checked records with reusable photos, 25.7 million usable in paid products.",
+     "what_i_found": "25.7 million confirmed today. My own query for all reusable licences gave 180.5 million, probably because the filter differs.",
+     "holds": "partly",
+     "url": "https://api.inaturalist.org/v1/observations?quality_grade=research&photo_license=cc0,cc-by&per_page=0"
+    },
+    {
+     "claim": "Birds are well served: Smart Bird ID has 16,871 US ratings.",
+     "what_i_found": "Same number today.",
+     "holds": "yes",
+     "url": "https://apps.apple.com/us/app/id1271449623"
+    }
+   ],
+   "key_sources_reopened": [
+    {
+     "title": "Kellman and Kaiser 1994, Perceptual learning modules in flight training",
+     "url": "https://kellmanlab.psych.ucla.edu/wp-content/uploads/sites/357/2025/09/kellman_kaiser_1994.pdf",
+     "what_the_notes_claim": "Non-pilots, after one or two sessions of under an hour, read flight instruments as accurately as trained pilots had at the start, and faster.",
+     "what_it_says": "The same result, but from four pilots and ten non-pilots on the instruments, and four pilots and twelve non-pilots on the map task. The abstract says 1 to 2 hours of training. On the map task the speed advantage was only marginal.",
+     "measured_what_people_did_or_what_they_said": "What people did: right answers and speed on a screen, not in flight.",
+     "read_in_full": false
+    },
+    {
+     "title": "Kellman and others 2023, Connecting Adaptive Perceptual Learning and Signal Detection Theory in Skin Cancer Screening",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10764053/",
+     "what_the_notes_claim": "122 students, 100 counted; fast pictures beat 50 minutes of teaching video at once and a week later (effect 2.5 to 3.2).",
+     "what_it_says": "The numbers are right. The pictures were not fast: up to 30 seconds each, with mastery set at under 15 seconds. The makers of the method ran it. Students who scored over 30% at the start were left out.",
+     "measured_what_people_did_or_what_they_said": "What people did: right answers on a test, straight after and seven days later.",
+     "read_in_full": true
+    },
+    {
+     "title": "Krasne and others 2020, Mastering Electrocardiogram Interpretation Skills Through a Perceptual and Adaptive Learning Module",
+     "url": "https://doi.org/10.1002/aet2.10454",
+     "what_the_notes_claim": "415 pictures, 46 to 88 minutes, large gains that lasted to the next year, 381 people.",
+     "what_it_says": "The abstract agrees. The later test compared trained people with others who had not been trained; the abstract does not describe a random trial.",
+     "measured_what_people_did_or_what_they_said": "What people did: right answers, and right answers within 15 seconds.",
+     "read_in_full": false
+    },
+    {
+     "title": "Kirchoff and others 2014, Optimizing Learning of Scientific Category Knowledge: The Case of Plant Identification (new, not in the notes)",
+     "url": "https://doi.org/10.1187/cbe.13-11-0224",
+     "what_the_notes_claim": "Not in the notes. The first researcher did not find it.",
+     "what_it_says": "48 students, each compared with their own results on other plants. Genus from new photos: 80% right with the program, 55% without. Living plants: 81% against 73%. Twelve were tested again after six months and the gain held. Students may have spent more time on the program's plants, and the authors say so.",
+     "measured_what_people_did_or_what_they_said": "What people did in an exam, plus a short opinion survey.",
+     "read_in_full": true
+    },
+    {
+     "title": "Bossemeyer and others 2025, CleverBirds (new, not in the notes)",
+     "url": "https://arxiv.org/abs/2511.08512",
+     "what_the_notes_claim": "The notes list eBird's quiz only as 'reported', with no figure for use.",
+     "what_it_says": "Over 40,000 people gave 17,859,392 answers in the quiz between March 2018 and October 2024. Over half of them measurably improved.",
+     "measured_what_people_did_or_what_they_said": "What people did: every answer they gave in the quiz.",
+     "read_in_full": false
+    }
+   ],
+   "limited_searches_run": [
+    "Apple's search interface: 143 answers in 11 countries (us, gb, de, fr, es, mx, br, in, jp, kr, cn), 1,285 different apps, every description checked by script in nine languages; 18 further calls failed. Found Second Nature's rivals Motmot, Who's it by?, Treely, Nestling, Mush Quiz, the Japanese gardeners' exam app, the swords quiz, MetaSpotter and PROOF",
+    "Apple's lookup of rating counts for ten near matches in 15 countries: 0 to 81 ratings each in total for the 2026 apps",
+    "GitHub's search interface: about 45 wordings. Found Second Nature, Taxo-Trainer, Dendro, iNat quiz builders and GeoGuessr trainers, all with 0 to 15 stars",
+    "Hacker News: 29 wordings (12 general, 17 limited to Show HN). Found Species.app and Trogon",
+    "OpenAlex: about 17 queries. Found Visual Learning (Kirchoff 2014, Burrows 2014) and CleverBirds",
+    "arXiv: 9 queries. Found the machine teaching papers of 2015 and 2018 and DIFFusion (2025)",
+    "PubMed: 2 searches and 4 articles fetched",
+    "Patents opened by number: US 9,299,265 and US 2005/0196730 opened; US 7,052,277 refused twice",
+    "Web search: 3 tried, all refused because the shared allowance was used up. So Google Play, Chrome Web Store, Firefox, Edge, Product Hunt, Reddit, X and the Chinese stores were not searched"
+   ],
+   "assistants_checked": "Read directly: ChatGPT's release notes (interactive quizzes on any topic since 14 August 2026, flashcards in autumn 2026, all plans) and Gemini's release notes (quizzes since 20 May 2025, flashcards later). Neither says it draws in real, varied photographs to train the eye. So they cover any subject but not this method. Cornell's eBird ships the real thing for birds. Not checked, because web search was refused: Apple, Samsung, Microsoft, Meta, Amazon, ByteDance, Xiaomi, Huawei, and Google's products other than Gemini.",
+   "languages": [
+    "English",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "German",
+    "French",
+    "Spanish",
+    "Portuguese"
+   ],
+   "wordings_used": [
+    "train your eye",
+    "stop mixing them up / lookalikes",
+    "perceptual learning module",
+    "machine teaching of humans, visual categories",
+    "species quiz with lookalike answers",
+    "visual spaced repetition",
+    "identification trainer",
+    "real or AI quiz",
+    "鉴宝 眼力 / 分辨 相似 训练 / 鸟类 辨识 测试",
+    "樹木 見分け クイズ / 目利き トレーニング / 野鳥 識別 クイズ",
+    "수목감별 / 눈썰미 훈련 / 명화 퀴즈 화가",
+    "Artenkenntnis trainieren / Auge schulen",
+    "entraîner son oeil / quiz champignons confusion",
+    "entrenar el ojo / adivina el pintor",
+    "treinar o olho / quiz pintores",
+    "adaptive perceptual learning, sequencing by response speed and accuracy (patent wording)"
+   ],
+   "sources_read": 50,
+   "where_the_first_search_was_thin": "It searched by product, not by method, so it missed the Visual Learning programs, the machine-teaching research and Second Nature. It listed eBird's quiz without looking for its use, which is large. It could not open the later patent, which is also expired. Its Japanese and German web searches were one each, and it lists no French, Spanish or Portuguese ones. Its notes on the studies leave out that the pilot study had four pilots per task, and call the skin-mark pictures 'fast' when each could stay up for 30 seconds.",
+   "could_not_check": [
+    "Google Play, Chrome Web Store, Firefox and Edge add-ons, Product Hunt, Reddit, X, WeChat mini-programs, Xiaohongshu, Huawei and Xiaomi stores: web search was refused because the shared allowance was used up, and I did not put another search engine in its place",
+    "Keyword searches of patents (Google Patents, Espacenet, WIPO)",
+    "US 7,052,277 (Google Patents refused twice)",
+    "eBird's own quiz page, Merlin, iNaturalist's blog and Cornell's BirdWise page (blocked or not reachable)",
+    "Species.app itself (down for maintenance) and the reason Visual Learning ended",
+    "Full text of Krasne 2020, Lee 2026 and Burrows 2014 (abstracts only)",
+    "Apple, Samsung, Microsoft, Meta, Amazon, ByteDance, Xiaomi and Huawei announcements of the last six months"
+   ]
   }
  }
 }
