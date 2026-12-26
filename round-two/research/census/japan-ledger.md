@@ -1,3 +1,862 @@
-# Japan ledger: name | years | what it did | code
+# Japan ledger: services and apps that ended
 
-Status: in progress. Codes: B business, P needs others, L lives on, A phone or assistant does it, U unwanted, T list/planner/tracker/reminder, N narrow, G game/media/content, K keep, K? looked at closer.
+825 rows. Form: name | years (the year of the end, or of the announcement; a range where the register gives both) | what it did | code | register.
+
+Codes: B = business, developers or one trade. P = worthless unless others join. L = lives on in something with many users. A = the phone or a general assistant does it. U = unwanted. T = list, planner, tracker, reminder. N = narrow. G = game, media or pure content. K = keep (looked at closer; the note says what became of it).
+
+Counts: L 307, G 288, P 139, B 38, T 19, N 16, K 11, U 5, A 2.
+
+**How the codes were given, and how far to trust them.** 264 rows were coded one by one. 561 rows (marked *) were coded by a word rule on the name and the register's own description, for example "web comic" gives G and "message board" gives P. The list was then read through by eye once. A rule can be wrong on a single row, and for starred rows "what it did" is the rule's category, not a description. Names are as the register prints them; where the register gave only a headline, the start of the headline stands as the name.
+
+
+## INTERNET Watch (206)
+
+- ベッコアメ | 2026 | same job done by large services today | L
+- 米Amazon、旧型FireタブレットでのAmazonアプリストアの | 2026 | shop or delivery* | L
+- ODN Webメール | 2026 | mail host* | L
+- J:COMブックス | 2026 | e-book shop or reading site* | L
+- インド版Kindleストア、突然のサービス終了発表。購入済みコンテン | 2026 | e-book shop or reading site* | L
+- みんなの筆王 | 2026 | makes New Year cards | L
+- Microsoft To Do | 2026 | list, notes or tracker* | T
+- 何が起こった？ Appleの公式サポートコミュニティが閉鎖を発表。二 | 2026 | social network or community* | P
+- 年末調整控除申告書の作成用ソフト（年調ソフト） | 2026 | for firms, developers, schools or authors | B
+- uploader.jp | 2026 | same job done by large services today | L
+- Yahoo!きっず | 2026 | learning or pages for children | N
+- 20万円超えのスマートオーブン、クラウド機能の停止で基本機能以外の利 | 2026 | shop or delivery | N
+- 新R25 | 2026 | news, magazine or portal* | G
+- comico | 2026 | web comic or comic shop* | G
+- Jooto | 2026 | list, notes or tracker* | T
+- bokete | 2026 | for developers, firms or research* | B
+- plala（ドコモ光） | 2026 | network or telephone line* | L
+- jigブラウザ | 2026 | device support, browser or security | L
+- Digg | 2026 | social network or community* | P
+- みんなのごはん | 2026 | web site with its own content* | G
+- kikito | 2026 | shop or delivery* | L
+- ニフティニュース | 2026 | news, magazine or portal* | G
+- App Storeの代替アプリストアのひとつが早くも終了、導入済みア | 2026 | shop or delivery* | L
+- Microsoft Lens | 2026 | photo or file store* | L
+- Feedeen | 2026 | feed reader or bookmarks* | L
+- イカロス モバイルセキュリティ | 2025 | device support, browser or security | L
+- Google dark web report | 2025 | tells you if your data leaked | L
+- CGI RESCUE | 2025 | web site with its own content* | G
+- ぷらら光 | 2025 | network or telephone line* | L
+- goo | 2025 | news, magazine or portal* | G
+- Belkin、スマートホームデバイスから撤退。2026年1月でのサポ | 2025 | shop or delivery* | L
+- Pocket | 2025 | social network or community | L
+- 教えて！goo | 2025 | network, market or community | P
+- FC2WEB | 2025 | blog or home page host* | L
+- fabcross | 2025 | news, magazine or portal* | G
+- スラド | 2025 | network, market or community | P
+- Prime Try Before You Buy | 2025 | same job done by large services today | L
+- Moxie, talking robot for children (maker bankrupt) | 2024 | cloud robot that talks with a child | N
+- wena 3 | 2024 | device support, browser or security | L
+- Jコミ | 2024 | web comic or comic shop* | G
+- Amazon、Kindleの自費出版ユーザー向けの連載プラットフォー | 2024 | e-book shop or reading site* | L
+- LINE Notify | 2024 | for developers, firms or research | B
+- 177 | 2024 | same job done by large services today | L
+- iタウンページ | 2024 | same job done by large services today | L
+- HONZ | 2024 | web site with its own content* | G
+- LINE Pay終了発表の5時間前に関連サービスを発表したOKI、不 | 2024 | payment or money* | L
+- 講談社運営の電子書籍ストアがサービス終了、購入済み書籍はQUOカード | 2024 | e-book shop or reading site* | L
+- Yahoo!マップ | 2024 | map or location* | L
+- honto with | 2024 | finds a book in stock at nearby shops | K dug: L
+- デジタル庁、新型コロナワクチン接種証明書アプリを提供終了。機能停止バ | 2024 | official covid app or shared computing | N
+- ウォッチパーティ | 2024 | video or television content | P
+- Amazonコイン | 2024 | shop or delivery* | L
+- Yahoo!ロコ | 2024 | same job done by large services today | L
+- INSネット | 2024 | network or telephone line* | L
+- 選択と集中 | 2024 | 17 small functions of Google Assistant removed | A
+- Amazon Drive | 2023 | photo or file store* | L
+- Yahoo!テレビ | 2023 | video or television content | G
+- mopera U | 2023 | network or telephone line* | L
+- goo地図 | 2023 | map or location* | L
+- petapi | 2023 | makes pictures or video from words | L
+- Google Domains | 2023 | same job done by large services today | L
+- Alexa celebrity voices | 2023 | famous voices for Alexa | U
+- Qrio Smart Lock | 2023 | device support, browser or security | L
+- フレッツ光 | 2023 | network or telephone line* | L
+- 光ステーション | 2023 | network or telephone line* | L
+- フレッツ・ADSL | 2023 | network or telephone line* | L
+- zenly | 2023 | map or location | P
+- GYAO! | 2023 | game, video or content | G
+- wellnote | 2022 | private family photo diary | K dug: T/P
+- ドコモ光ミニ | 2022 | network or telephone line* | L
+- DMM動画 | 2022 | video or television content* | G
+- フレッツ 光ライト | 2022 | network or telephone line* | L
+- ワクチン接種枠お知らせサービス | 2022 | covid vaccine slots or certificate | N
+- Kindle | 2022 | e-book shop or reading site* | L
+- cakes | 2022 | network, market or community | P
+- アル | 2022 | web comic or comic shop* | G
+- Yahoo!ニュース | 2022 | news, magazine or portal | G
+- teacup. | 2022 | message board* | P
+- BLOGOS | 2022 | news, magazine or portal* | G
+- エンガジェット日本版 | 2022 | news, magazine or portal* | G
+- LINE Lite | 2022 | same job done by large services today | L
+- Alexa ranking | 2022 | traffic ranking of web sites | B
+- mixiモバイル | 2021 | network or telephone line* | L
+- Neowing電子書籍ストア | 2021 | e-book shop or reading site* | L
+- Google ブックマーク、サービス終了まで1週間。思い出のブックマ | 2021 | e-book shop or reading site* | L
+- Exciteメール | 2021 | mail host* | L
+- Kinza | 2021 | device support, browser or security | L
+- LINE家計簿 | 2021 | payment or money | T
+- Prime Now | 2021 | shop or delivery* | L
+- Amazonパントリー | 2021 | shop or delivery* | L
+- ハローページ | 2020 | same job done by large services today | L
+- ファッションチェックができるAmazonのスマートスピーカー、ひっそ | 2020 | shop or delivery | L
+- Twitterの更新をショートメールで通知する機能、正式告知を待たず | 2020 | mail host* | L
+- 歌詞タイム | 2020 | video or television content* | G
+- 忍者カウンター | 2020 | web site with its own content | B
+- mixi同級生 | 2020 | network, market or community | P
+- ATND | 2020 | network, market or community | P
+- はがきデザインキット | 2020 | makes New Year cards | L
+- Wunderlist | 2019 | list, notes or tracker* | T
+- Yahoo!ブログ | 2019 | blog or home page host* | L
+- freeml | 2019 | mail host | P
+- eBookJapan、6月27日をもって書籍の販売を終了。予定通り新 | 2019 | e-book shop or reading site* | L
+- ソフトバンク、ADSLサービスを2024年3月末で提供終了 | 2019 | network or telephone line* | L
+- 何かの予兆？ FlashAirの開発者向けIoTサービスが今年7月3 | 2019 | for developers, firms or research* | B
+- パブー | 2019 | e-book shop or reading site* | L
+- チケットぴあがフィーチャーフォンサイトの終了を表明。他プレイガイドの | 2019 | booking or restaurant guide* | L
+- Cydia Store | 2018 | shop or delivery | N
+- 名前を初めて聞いた | 2018 | messaging* | P
+- フレッツ・スポット | 2018 | network or telephone line* | L
+- はてブ | 2018 | same job done by large services today | L
+- 全セッションのたった0.01％ | 2018 | feed reader or bookmarks* | L
+- メディアマーカー | 2018 | record or tracker | T
+- Google+ | 2018 | network, market or community | P
+- myThings | 2018 | joins web services and devices (if this then that) | L
+- JALがフィーチャーフォンサイトを廃止へ、国内大手航空2社がそろって | 2018 | web site with its own content* | G
+- Path | 2018 | social network or community* | P
+- 100SHIKI | 2018 | web site with its own content* | G
+- はてなダイアリー | 2018 | blog or home page host* | L
+- yoyaQ.com | 2018 | booking or restaurant guide | L
+- Favstar | 2018 | for developers, firms or research | B
+- Apple、日本でもWi-Fiルーター市場から撤退へ | 2018 | network or telephone line* | L
+- Digital e-hon | 2018 | e-book shop or reading site* | L
+- Bフレッツ | 2018 | network or telephone line* | L
+- goo.gl | 2018 | same job done by large services today | L
+- 食べログコミュニティ | 2018 | social network or community* | P
+- リクルートの電子書籍ストアがサービス終了、他ストアへ引き継ぎも一部会 | 2018 | e-book shop or reading site* | L
+- メディバンパブリッシング | 2017 | for firms, developers, schools or authors | B
+- Live Dwango Reader | 2017 | e-book shop or reading site* | L
+- ヤフー、ディレクトリ型検索サービス終了へ、2018年3月で | 2017 | search or web directory* | L
+- Rakuten.FM | 2017 | internet radio* | G
+- Docs.com | 2017 | same job done by large services today | L
+- フレッツ・光プレミアム | 2017 | network or telephone line* | L
+- ヤフオク! | 2017 | dictionary, translation or encyclopedia* | L
+- Yahoo!翻訳 | 2017 | dictionary, translation or encyclopedia* | L
+- ハングアウト | 2017 | network, market or community | P
+- はてなブックマークプラス | 2017 | e-book shop or reading site* | L
+- Reader | 2017 | e-book shop or reading site* | L
+- Vine | 2017 | video or television content* | G
+- 着うた | 2016 | music* | L
+- @homepage | 2016 | blog or home page host* | L
+- ISDNのディジタル通信モードが2020年度にも終了へ、企業間の自動 | 2016 | network or telephone line* | L
+- モバツイ | 2016 | same job done by large services today | L
+- My Yahoo! | 2016 | start page, feeds or map | L
+- 楽天アプリ市場 | 2016 | shop or delivery* | L
+- Chromeアプリ | 2016 | for firms, developers, schools or authors | B
+- 楽天、オークションとDVDレンタルサービスを終了へ | 2016 | shop or delivery* | L
+- サンシャイン牧場 | 2016 | game or game service* | G
+- 関心空間 | 2016 | social network or community* | P
+- リコネ | 2016 | e-book shop or reading site* | L
+- My Yahoo!、9月29日でサービス終了 | 2016 | start page, feeds or map | L
+- TBSラジオクラウド | 2016 | internet radio* | G
+- ダイヤモンド社の電子書籍アプリ終了で、他社の単体アプリも閲覧不可が相 | 2016 | e-book shop or reading site* | L
+- '00年代のホームページ遺産（黒歴史を含む）2TB超が自動消滅の恐れ | 2016 | blog or home page host* | L
+- Bフレッツ ワイヤレスファミリータイプ | 2016 | network or telephone line* | L
+- フレッツ 光WiFiアクセス | 2016 | network or telephone line* | L
+- Skype Qik | 2016 | video or television content | P
+- Picasa | 2016 | photo or file store* | L
+- WAKWAKフォン | 2016 | network or telephone line* | L
+- ADSL セット | 2016 | network or telephone line* | L
+- Mailbox | 2015 | same job done by large services today | L
+- LISMO Book Store | 2015 | e-book shop or reading site* | L
+- LINE WOW | 2015 | shop or delivery* | L
+- Evernote Food | 2015 | mail, photo and food apps | L
+- Wuala | 2015 | photo or file store* | L
+- RSSユーザー減少？　FacebookがRSSフィードを廃止もほとん | 2015 | feed reader or bookmarks* | L
+- iKnow! | 2015 | same job done by large services today | L
+- バイドゥ、日本での検索サービスを終了、今後はSimejiなどモバイル | 2015 | network or telephone line* | L
+- comm | 2015 | messaging* | P
+- livedoor プロバイダ | 2015 | network or telephone line* | L
+- ロケタッチ | 2015 | map or location* | L
+- Google Code | 2015 | for developers, firms or research* | B
+- Twitter for iアプリ | 2015 | network or telephone line* | L
+- もっとTV | 2014 | video or television content* | G
+- メタルプラス電話 | 2014 | network or telephone line* | L
+- NicoSound | 2014 | video or television content* | G
+- ネタりか | 2014 | game, video or content | G
+- Twitpic | 2014 | photo or file store* | L
+- セイコーインスツル、電子辞書事業から撤退へ、スマホ普及で伸び期待でき | 2014 | dictionary, translation or encyclopedia* | L
+- livedoor Reader | 2014 | e-book shop or reading site* | L
+- Yahoo Directory | 2014 | same job done by large services today | L
+- MSN産経ニュース | 2014 | news, magazine or portal* | G
+- Orkut | 2014 | social network or community* | P
+- OCNブログ人 | 2014 | blog or home page host* | L
+- スポットノート | 2014 | map or location* | L
+- ダイヤルQ2 | 2014 | same job done by large services today | L
+- Groovy | 2014 | same job done by large services today | L
+- 106番 | 2014 | same job done by large services today | L
+- LogMeIn Free | 2014 | remote control of your own computer | L
+- Magalry | 2014 | for firms, developers, schools or authors | B
+- Skype | 2014 | network, market or community | P
+- KDDI、LISMOのオンラインDVDレンタル・CD通販サービスを3 | 2014 | shop or delivery* | L
+- ヤフー、オンラインDVDレンタルサービスも終了、経営資源集中のため | 2014 | shop or delivery* | L
+- Yahoo!メッセンジャー | 2014 | messaging* | P
+- mixiモール | 2013 | social network or community* | P
+- OCNホスティング メール＆ウェブ | 2013 | blog or home page host* | L
+- セカイカメラ、2014年1月22日にサービスを終了 | 2013 | notes hanging in the air through the camera | P
+- NAVER検索 | 2013 | search or web directory* | L
+- ZEROSTORE | 2013 | for firms, developers, schools or authors | B
+- JUSTインターネットセキュリティ | 2013 | same job done by large services today | L
+- gooメール | 2013 | mail host* | L
+- KDrive | 2013 | photo or file store* | L
+- NEC、スマートフォン事業から撤退 | 2013 | shop or delivery* | L
+- NTT Com、列車公衆電話からの104番と106番への通話サービス | 2013 | network or telephone line* | L
+- Google Latitude | 2013 | map or location* | L
+- MSN TV | 2013 | video or television content* | G
+- TechNetサブスクリプションサービス | 2013 | for firms, developers, schools or authors | B
+
+## Yahoo list (59)
+
+- Yahoo!きっずプチ | 2014 | learning or pages for children | N
+- Girls X | 2014 | magazine or themed content | G
+- Yahoo!グループ | 2014 | network, market or community | P
+- Yahoo!ヘッドライン | 2014 | reference or headlines | L
+- Yahoo!トピックス | 2014 | reference or headlines | L
+- 通勤タイマー | 2014 | counts down to your next train | L
+- アラームクロック | 2014 | weather | L
+- Yahoo!ホーム | 2014 | home screen, keyboard or tool collection | L
+- Yahoo!映画 上映スケジュールナビ | 2014 | magazine or themed content | G
+- Yahoo!テレビ 番組表 | 2014 | magazine or themed content | G
+- Step Chips | 2014 | record or tracker | T
+- つくるーぷ | 2014 | share or chat with friends | P
+- ロック学習帳 | 2014 | a vocabulary card each time you unlock | K? then L (many copies)
+- ネクストキッズ | 2014 | learning or pages for children | N
+- Yahoo!カードケース | 2014 | record or tracker | T
+- ヱヴァンゲリヲン検索ウィジェット | 2014 | magazine or themed content | G
+- 進撃の巨人 検索の巨人 | 2014 | magazine or themed content | G
+- LocoClip | 2014 | share or chat with friends | P
+- Yahoo!コミュカメラ | 2014 | share or chat with friends | P
+- Rent RoomS | 2014 | shopping, housing or coupons | L
+- HouseeS | 2014 | shopping, housing or coupons | L
+- Yahoo!英語 | 2014 | learning or pages for children | N
+- Pict Garage | 2014 | photo, video or decoration toy | L
+- わたし応援ワーク | 2014 | record or tracker | T
+- お薬手帳 (Yahoo!) | 2014 | record or tracker | T
+- Yahoo!懸賞 | 2014 | shopping, housing or coupons | L
+- Yahoo!プロフィール | 2014 | social network or community* | P
+- Yahoo!パートナー | 2014 | network, market or community | P
+- Yahoo! BEAUTY | 2014 | magazine or themed content | G
+- mobile R25 | 2014 | magazine or themed content | G
+- Homee | 2015 | home screen, keyboard or tool collection | L
+- icoron | 2015 | photo, video or decoration toy | L
+- Pairgram | 2015 | share or chat with friends | P
+- SmartSearch | 2015 | home screen, keyboard or tool collection | L
+- Yahoo!辞書アプリ | 2015 | reference or headlines | L
+- coneco.net | 2015 | shopping, housing or coupons | L
+- スポナビスコアボード | 2015 | magazine or themed content | G
+- クーポン from Yahoo!ロコ | 2015 | shopping, housing or coupons | L
+- カガミル | 2015 | mirror app | L
+- ペタットメモ | 2015 | note stuck on a picture | T
+- piqUp | 2015 | home screen, keyboard or tool collection | L
+- Yahoo!ゲーム 情報アプリ | 2015 | magazine or themed content | G
+- Yahoo!家庭の医学アプリ | 2015 | reference or headlines | L
+- Cocmel | 2015 | photo, video or decoration toy | L
+- Yahoo!トラベル 旅メモ | 2015 | record or tracker | T
+- iPortal | 2015 | home screen, keyboard or tool collection | L
+- Chatee | 2016 | share or chat with friends | P
+- mato*memo | 2016 | home screen, keyboard or tool collection | L
+- Yahoo!キーボード | 2016 | home screen, keyboard or tool collection | L
+- ポチレコ | 2016 | record or tracker | T
+- Yahoo!予約 飲食店アプリ | 2016 | shopping, housing or coupons | L
+- Chatomo | 2016 | share or chat with friends | P
+- 怪人百面相 | 2016 | photo, video or decoration toy | L
+- なりきろいど | 2016 | photo, video or decoration toy | L
+- X BRAND | 2016 | magazine or themed content | G
+- Yahoo!お見合い | 2016 | social network or community* | P
+- Yahoo!着メロ | 2016 | ringtones, picture mail, emoji | L
+- エンタメパック | 2016 | magazine or themed content | G
+- Yahoo!音声アシスト | 2016 | voice assistant | A
+
+## ja.wikipedia Yahoo! JAPAN (11)
+
+- Yahoo!ミュージック | 2012 | same job done by large services today | L
+- Yahoo!アバター | 2012 | social network or community* | P
+- Yahoo!くくる | 2012 | same job done by large services today | L
+- Yahoo!ケータイ動画 | 2012 | video or television content* | G
+- Yahoo!ブックス | 2011 | e-book shop or reading site* | L
+- Yahoo!チャイナモール | 2011 | shop or delivery* | L
+- Yahoo!バザール | 2013 | network, market or community | P
+- Yahoo!学習 | 2013 | learning or pages for children | N
+- Yahoo!デコレーション | 2013 | ringtones, picture mail, emoji | L
+- Yahoo!ビデオキャスト | 2013 | video or television content* | G
+- Yahoo!ブックマーク | 2018 | e-book shop or reading site* | L
+
+## ja.wikipedia LINE (11)
+
+- LINE Toss | 2015 | share or chat with friends | P
+- LINE MALL | 2016 | network, market or community | P
+- LINE Maps for Indoor | 2016 | route guidance inside shopping centres | K? then L (Google Maps)
+- LINE Tools | 2017 | home screen, keyboard or tool collection | L
+- LINE 天気 | 2017 | weather | L
+- LINE Greeting Card | 2017 | share or chat with friends | P
+- LINE SnapMovie | 2017 | photo, video or decoration toy | L
+- LINE Q | 2018 | share or chat with friends | P
+- LINE DECO | 2018 | photo, video or decoration toy | L
+- LINE Keep | 2024 | record or tracker | T
+- LINE VOOM | 2026 | network, market or community | P
+
+## ja.wikipedia NTT docomo / Hatena (15)
+
+- ポケットベル/クイックキャスト | 2007 | pager or short mail | L
+- 10円メール | 2008 | pager or short mail | L
+- モバチェメール |  | pager or short mail | L
+- プッシュトーク |  | pager or short mail | L
+- ナップスター (ドコモ) | 2010 | same job done by large services today | L
+- Bee TV | 2023 | video or television content* | G
+- みえる電話 | 2024 | shows the caller's words as text | K dug: L, A
+- iコンシェル | 2023 | phone butler that speaks first with local news | K dug: L (my daiz), A
+- ドコモ電子版お薬手帳 | 2022 | record or tracker | T
+- スマート家計簿 スマー簿 | 2024 | record or tracker | T
+- dゲーム | 2023 | game or game service* | G
+- d Wi-Fi | 2025 | network or telephone line* | L
+- ドコモ絵文字 | 2025 | ringtones, picture mail, emoji | L
+- iD 店舗検索 | 2025 | search or web directory* | L
+- ドコモ データ移行アプリ | 2024 | same job done by large services today | L
+
+## Hatena (131)
+
+- honto 本の通販ストア | 2023 | shop or delivery* | L
+- gooポータル | 2025 | news, magazine or portal* | G
+- POPOPO | 2026 | network, market or community | P
+- テレホーダイ | 2022 | network or telephone line | L
+- ウェルノート | 2022 | social network or community* | P
+- Sora | 2026 | makes pictures or video from words | L
+- キャシュふる | 2022 | same job done by large services today | L
+- 公衆Wi-Fi | 2025 | network or telephone line* | L
+- FOMA | 2024 | network or telephone line* | L
+- ワクチン接種証明アプリ | 2024 | covid vaccine slots or certificate | N
+- ZOZOSUIT | 2022 | suit and phone measure your body for clothes | K dug: near miss
+- ニンテンドーeショップ | 2022 | game or game service* | G
+- リモートデスクトップ | 2025 | same job done by large services today | L
+- Honda e | 2026 | car whose apps and assistant were switched off | N
+- 電脳奇談 | 2022 | web site with its own content* | G
+- 魔法のiらんど | 2025 | network, market or community | P
+- Xamarin | 2023 | for developers, firms or research* | B
+- オープンコースウェア | 2022 | web site with its own content* | G
+- Keep | 2024 | keeps chat items, or health readings | T
+- ニコニコ春画 | 2025 | game, video or content | G
+- 天穂のサクナヒメ～ヒヌカ巡霊譚～ | 2026 | game or game service* | G
+- Adobe XD | 2023 | same job done by large services today | L
+- スーパーマリオメーカー | 2024 | game or game service* | G
+- 超！A＆G+ | 2025 | internet radio* | G
+- 楽天ポイント | 2023 | payment or money* | L
+- にじボイス | 2025 | reads text in actors' voices; rights dispute | L
+- NHK ニュース・防災 | 2025 | news, magazine or portal* | G
+- LINE Pay | 2024 | payment or money* | L
+- メギド72 | 2024 | game, video or content | G
+- 将棋倶楽部２４ | 2025 | game or game service* | G
+- AWS Snowmobile | 2024 | for developers, firms or research* | B
+- どうぶつの森 ポケットキャンプ | 2024 | game or game service* | G
+- Yuzu | 2024 | web site with its own content | U
+- Teams | 2025 | same job done by large services today | L
+- Pokémon UNITE | 2026 | game, video or content | G
+- Echofon | 2023 | messaging* | P
+- ペイント 3D | 2024 | same job done by large services today | L
+- Link！Like！ラブライブ！ | 2026 | search or web directory | G
+- トワツガイ | 2024 | game or game service* | G
+- CONCORD（コンコード） | 2024 | for developers, firms or research | G
+- ブループロトコル | 2024 | game, video or content | G
+- エラーゲームリセット | 2023 | game or game service* | G
+- ゴルスタ | 2016 | network, market or community | P
+- DMM Okan | 2018 | housework by paid helpers; too much demand | P
+- どんなときもWiFi | 2020 | same job done by large services today | L
+- White Canvas | 2021 | network, market or community | P
+- ガルクロ！ | 2017 | game, video or content | G
+- サイボウズLive | 2017 | for developers, firms or research* | B
+- クラブニンテンドー | 2015 | game or game service* | G
+- ジセダイ | 2016 | web site with its own content* | G
+- テクテクテクテク | 2019 | game, video or content | G
+- ラブプラス | 2020 | game, video or content | G
+- JWordプラグイン | 2019 | search or web directory* | L
+- 東風荘 | 2017 | game or game service* | G
+- 本文検索 | 2021 | e-book shop or reading site* | L
+- わたしムーヴ | 2021 | keeps chat items, or health readings | T
+- livedoor クリップ | 2012 | for developers, firms or research* | B
+- スカッとゴルフ パンヤ | 2017 | game, video or content | G
+- メルカリ アッテ | 2018 | network, market or community | P
+- rooVeR | 2017 | game, video or content | G
+- くまのプーさんのホームランダービー！ | 2019 | game, video or content | G
+- トロとパズル | 2021 | game or game service* | G
+- フォートナイト | 2021 | social network or community | G
+- Googleドライブ | 2017 | photo or file store* | L
+- Stage6 | 2008 | video or television content* | G
+- 永遠の七日 | 2020 | game or game service* | G
+- Smooz | 2020 | one-hand gesture browser; closed over privacy | K? then L
+- count.json | 2015 | for developers, firms or research* | B
+- Latitude | 2013 | map or location* | L
+- 姫雀鬼 | 2021 | game or game service* | G
+- au one メール | 2012 | mail host* | L
+- Aipo | 2017 | for developers, firms or research* | B
+- Yahoo!地図 | 2017 | map or location* | L
+- 鬼殺の剣 | 2020 | game, video or content | G
+- Google ブックマーク | 2021 | e-book shop or reading site* | L
+- LISMO Music Store | 2011 | music* | L
+- Twitter for Mac | 2018 | same job done by large services today | L
+- App Inventor | 2011 | for developers, firms or research* | B
+- iTunes | 2019 | video or television content | L
+- ニコニコアプリ | 2010 | game or game service* | G
+- TRAVATAR | 2011 | your double travels the world | U
+- VLC Media Player | 2010 | same job done by large services today | L
+- potofoo | 2012 | shop or delivery* | L
+- はてなブックマーク | 2020 | blog or home page host* | L
+- 検索API | 2013 | search or web directory* | L
+- 246Padlock（ニーヨンロック パドロック） | 2014 | for firms, developers, schools or authors | B
+- Arukas | 2019 | for firms, developers, schools or authors | B
+- paymo | 2018 | network, market or community | P
+- ＬＩＮＥノベル | 2020 | e-book shop or reading site* | L
+- Winamp | 2013 | music player | L
+- EZアプリ | 2016 | same job done by large services today | L
+- ついっぷる | 2017 | photo or file store* | L
+- スマプレ！ | 2012 | video or television content* | G
+- pixiv PAY | 2020 | payment or money* | L
+- ドコモ口座 | 2021 | same job done by large services today | L
+- Skype au | 2014 | network, market or community | P
+- バンクに しらたま | 2017 | same job done by large services today | L
+- Tweetbot for Mac α | 2012 | same job done by large services today | L
+- アイドルコネクト | 2016 | game or game service* | G
+- アンドロイダー | 2017 | web site with its own content* | G
+- Google Earth API | 2014 | for developers, firms or research* | B
+- ハッカドール | 2019 | same job done by large services today | L
+- Video & TV SideView | 2025 | store photos; remote control for recorder | L
+- Video ＆ TV SideView | 2025 | video or television content | L
+- 終了 | 2024 | same job done by large services today | L
+- JR電話 | 2025 | network or telephone line* | L
+- 104 | 2024 | network or telephone line* | L
+- GeForce NOW | 2024 | game or game service* | G
+- dアカウント設定アプリによる2段階認証 | 2024 | network or telephone line* | L
+- 新作ドラマ・アニメガイド | 2025 | video or television content* | G
+- Wii U | 2025 | game or game service* | G
+- ポンパレモール | 2024 | shop or delivery* | L
+- 副回線サービス | 2026 | network or telephone line* | L
+- d払い（iD） | 2024 | same job done by large services today | L
+- ゼクシィ縁結び | 2025 | social network or community* | P
+- ぷらら | 2024 | same job done by large services today | L
+- JR電話サービス | 2025 | network or telephone line* | L
+- dポイントクラブ | 2024 | payment or money* | L
+- ソフトバンク衛星電話サービス | 2024 | network or telephone line* | L
+- 危篤、至急連絡されたし | 2023 | same job done by large services today | L
+- 3G回線 | 2026 | network or telephone line* | L
+- フレッツ・ＩＳＤＮ | 2023 | network or telephone line* | L
+- NTTグループカード | 2023 | payment or money* | L
+- フレッツ・ＡＤＳＬ | 2023 | network or telephone line* | L
+- PlayMemories Online | 2023 | store photos; remote control for recorder | L
+- おサイフリンク | 2022 | same job done by large services today | L
+- ワールドクエスト | 2026 | game or game service* | G
+- Edyチャージ | 2023 | same job done by large services today | L
+- スタディサプリ | 2025 | news, magazine or portal | B
+- WebMoney | 2025 | same job done by large services today | L
+- PlayMemories Camera Apps | 2023 | same job done by large services today | L
+
+## ja.dbpedia closed sites (227)
+
+- オムニ (雑誌) | 2003 | news, magazine or portal* | G
+- ヌーペディア | 2003 | news, magazine or portal* | G
+- タイケツ.COM | 2004 | web site with its own content* | G
+- Goatse.cx | 2004 | photo or file store* | L
+- 物語倶楽部 | 2004 | e-book shop or reading site* | L
+- Melma!blog | 2005 | network, market or community | P
+- Insex | 2005 | web site with its own content* | G
+- ワンダーオーシャン | 2006 | social network or community* | P
+- MSNスペース | 2006 | network, market or community | P
+- Ogrish.com | 2006 | news, magazine or portal* | G
+- 掲示板的コトバ宇宙「-宙 | 2006 | message board* | P
+- MSN毎日インタラクティブ | 2007 | news, magazine or portal* | G
+- 日記才人 | 2007 | blog or home page host* | L
+- あそむび | 2007 | web site with its own content* | G
+- マグネット (ウェブサイト) | 2007 | social network or community* | P
+- コミック・ガンボ | 2007 | web comic or comic shop* | G
+- Jenka.com | 2007 | social network or community* | P
+- ニコニコブックマーク | 2007 | e-book shop or reading site* | L
+- 答えてねっと | 2007 | questions and answers* | P
+- Deletionpedia | 2008 | news, magazine or portal* | G
+- ピザびより | 2008 | web comic or comic shop* | G
+- CasTY | 2008 | video or television content* | G
+- MAGNA | 2008 | web comic or comic shop* | G
+- COMIC SEED! | 2008 | web comic or comic shop* | G
+- Noritel | 2008 | social network or community* | P
+- 幻蔵 | 2008 | web comic or comic shop* | G
+- E-manga | 2008 | web comic or comic shop* | G
+- Megabbs | 2008 | message board* | P
+- TheSpoke | 2008 | social network or community* | P
+- Showgate RADIO | 2008 | internet radio* | G
+- タレコミ (掲示板) | 2009 | message board* | P
+- Enjoy korea | 2009 | message board* | P
+- Cafesta | 2009 | social network or community* | P
+- Endless.com | 2009 | web site with its own content* | G
+- 知識plus | 2009 | social network or community* | P
+- コミック三国志マガジン | 2009 | web comic or comic shop* | G
+- エピソードバンク | 2009 | network, market or community | P
+- マンガノベル | 2009 | web comic or comic shop* | G
+- ジオシティーズ | 2009 | blog or home page host | L
+- ミランカ | 2009 | video or television content* | G
+- Yahoo!コンテンツストア | 2009 | network or telephone line* | L
+- Wikitruth | 2009 | dictionary, translation or encyclopedia* | L
+- ジャンプデジタルマンガ | 2009 | web comic or comic shop* | G
+- ポケモンガーデン | 2009 | game or game service* | G
+- 列島情報「AREA21 | 2009 | news, magazine or portal* | G
+- S-ラジ | 2009 | internet radio* | G
+- AOLダイアリー | 2009 | blog or home page host* | L
+- GUBA | 2010 | video or television content* | G
+- Galge.com | 2010 | game or game service* | G
+- GOOG-411 | 2010 | network or telephone line* | L
+- RADIOすときゃ! | 2010 | internet radio* | G
+- うらたん | 2010 | web site with its own content* | G
+- Vox (ブログ) | 2010 | blog or home page host* | L
+- MiChao! | 2010 | web comic or comic shop* | G
+- CURURU | 2010 | social network or community* | P
+- ディズニーおさいふプラス | 2010 | payment or money* | L
+- らじろぐ | 2010 | internet radio* | G
+- 1ch.tv | 2010 | message board* | P
+- 研究開発支援総合ディレクトリ | 2011 | search or web directory* | L
+- コミックヒストリア | 2011 | web comic or comic shop* | G
+- Windows Live Spaces | 2011 | blog or home page host* | L
+- AlltheWeb | 2011 | video or television content* | G
+- 週2コミック! ゲッキン | 2011 | web comic or comic shop* | G
+- Yahoo!グルメ | 2011 | news, magazine or portal* | G
+- Hithit.com | 2011 | internet radio* | G
+- ウルトラジャンプエッグ | 2011 | web comic or comic shop* | G
+- Google Buzz | 2011 | social network or community* | P
+- 月刊4B | 2011 | news, magazine or portal* | G
+- Zoome | 2011 | video or television content* | G
+- ブープル | 2011 | e-book shop or reading site* | L
+- Yahoo! Days | 2011 | social network or community* | P
+- Google News Archive Search | 2011 | news, magazine or portal* | G
+- FlexComixネクスト | 2012 | web comic or comic shop* | G
+- FlexComixブラッド | 2012 | web comic or comic shop* | G
+- Google ソースコード検索 | 2012 | search or web directory* | L
+- MEGAUPLOAD | 2012 | photo or file store* | L
+- Picnik | 2012 | photo or file store* | L
+- PiXA | 2012 | social network or community* | P
+- ビーケーワン | 2012 | e-book shop or reading site* | L
+- Webコミックゲッキン | 2012 | web comic or comic shop* | G
+- Livedoor デイリー4コマ | 2012 | web comic or comic shop* | G
+- Google Health | 2012 | keeps your health record | T
+- スンスネオ | 2012 | social network or community* | P
+- 新s | 2012 | news, magazine or portal* | G
+- 月刊チャージャー | 2012 | blog or home page host* | L
+- Journal@rchive | 2012 | news, magazine or portal* | G
+- アスパラクラブ | 2012 | news, magazine or portal* | G
+- メディファクラジオ | 2012 | internet radio* | G
+- Yahoo!インターネット検定 | 2012 | quizzes and online examinations | P
+- Maglog | 2012 | blog or home page host* | L
+- Jaiku | 2012 | social network or community* | P
+- Yahoo!リクナビ | 2012 | map or location* | L
+- Knol | 2012 | blog or home page host* | L
+- Google ビデオ | 2012 | video or television content* | G
+- MobileMe | 2012 | network or telephone line* | L
+- GA Graphic | 2012 | news, magazine or portal* | G
+- 少年タケシ | 2012 | video or television content* | G
+- エルファネット | 2013 | video or television content* | G
+- Yahoo!みんなの検定 | 2013 | quizzes and online examinations | P
+- 第2日本テレビ | 2013 | video or television content* | G
+- BGameBox | 2013 | game or game service* | G
+- シルクロード (サイト) | 2013 | illicit or shock content* | U
+- みなくるビデオ | 2013 | video or television content* | G
+- Windows Live Home | 2013 | news, magazine or portal* | G
+- The WB | 2013 | video or television content* | G
+- われわれの館 | 2013 | job board* | P
+- IGoogle | 2013 | start page, feeds or map | L
+- IsoHunt | 2013 | web site with its own content* | G
+- Multiply | 2013 | social network or community* | P
+- Askville | 2013 | web site with its own content* | G
+- 愛生会内科・婦人科クリニック | 2013 | for developers, firms or research* | B
+- みなくるホーム | 2013 | network, market or community | P
+- 楽バス | 2013 | booking or restaurant guide* | L
+- みなくる | 2013 | social network or community* | P
+- ふりーぺ | 2013 | message board* | P
+- イベントカル | 2013 | news, magazine or portal* | G
+- AltaVista | 2013 | search or web directory* | L
+- Groklaw | 2013 | news, magazine or portal* | G
+- アニメワン | 2013 | video or television content* | G
+- トレビアンニュース | 2013 | message board* | P
+- Yahoo!掲示板 | 2013 | message board* | P
+- Yahoo!百科事典 | 2013 | search or web directory* | L
+- みなくるSTAGE | 2013 | network, market or community | P
+- Google リーダー | 2013 | start page, feeds or map | L
+- 月刊コミックラッシュ | 2014 | web comic or comic shop* | G
+- Justin.tv | 2014 | social network or community* | P
+- スーパーダッシュ&ゴー! | 2014 | game, video or content | G
+- ラフブロ | 2014 | blog or home page host* | L
+- WWE 24/7 | 2014 | video or television content* | G
+- Docking@Home | 2014 | official covid app or shared computing | N
+- Yorimo | 2014 | news, magazine or portal* | G
+- デジガールストア | 2014 | game or game service* | G
+- Fotopedia | 2014 | news, magazine or portal* | G
+- 葬儀サポートセンター | 2014 | for firms, developers, schools or authors | B
+- 署名TV | 2014 | video or television content* | G
+- アオハルオンラインbeta | 2014 | game, video or content | G
+- My Opera コミュニティ | 2014 | social network or community* | P
+- メンター・ダイヤモンド | 2014 | dictionary, translation or encyclopedia* | L
+- いちごびびえす | 2014 | message board* | P
+- マジックキャッスル (オンラインゲーム) | 2014 | game or game service* | G
+- 2典Plus | 2014 | message board* | P
+- JanJan | 2014 | news, magazine or portal* | G
+- Yahoo!チャット | 2014 | social network or community* | P
+- 台湾鉄道網 | 2014 | news, magazine or portal* | G
+- 画像ちゃんねる | 2014 | message board* | P
+- らじこん | 2015 | internet radio* | G
+- RapidShare | 2015 | photo or file store* | L
+- トレイン・トレイン (鉄道模型ウェブサイト) | 2015 | social network or community* | P
+- スタ☆ブロ | 2015 | network, market or community | P
+- PlayStation Home | 2015 | social network or community* | P
+- まいまいクラブ | 2015 | news, magazine or portal* | G
+- 特許電子図書館 | 2015 | e-book shop or reading site* | L
+- ネット広告ガイド | 2015 | news, magazine or portal* | G
+- 43 Things | 2015 | share life goals | T
+- 豊川地域ポータルサイト みてみン! | 2015 | social network or community* | P
+- Walker47 | 2015 | news, magazine or portal* | G
+- Friendster | 2015 | social network or community* | P
+- OTONaMazu | 2015 | social network or community* | P
+- Kuro5hin | 2016 | news, magazine or portal* | G
+- あめぞう仮 | 2016 | message board* | P
+- Panoramio | 2016 | map or location* | L
+- OCNフォトフレンド | 2016 | social network or community* | P
+- プロレスTIME | 2016 | news, magazine or portal* | G
+- Examiner.com | 2016 | news, magazine or portal* | G
+- こえ部 | 2016 | social network or community* | P
+- UnionBBS | 2016 | message board* | P
+- クラブサンデー | 2016 | web comic or comic shop* | G
+- GameTrailers | 2016 | game or game service* | G
+- Shelfari | 2016 | social network or community* | P
+- 前略プロフィール | 2016 | social network or community* | P
+- 少年アルケミスト | 2016 | e-book shop or reading site* | L
+- LiveStation | 2016 | internet radio* | G
+- AOL Instant Messenger | 2017 | messaging* | P
+- 新雑誌研究所 | 2017 | news, magazine or portal* | G
+- キッズgoo | 2017 | learning or pages for children | N
+- コミックスアライアンス | 2017 | web comic or comic shop* | G
+- Google マップメーカー | 2017 | map or location* | L
+- Miiverse | 2017 | game or game service* | G
+- ダイパーズ・ドット・コム | 2017 | same job done by large services today | L
+- Muzie | 2017 | music* | L
+- IRroid | 2017 | for developers, firms or research* | B
+- GREEキャリア | 2017 | social network or community* | P
+- Club Penguin | 2017 | game or game service* | G
+- Rotten.com | 2017 | news, magazine or portal* | G
+- Delicious | 2017 | social network or community* | P
+- 全国新聞ニュース網 | 2017 | news, magazine or portal* | G
+- DMOZ | 2017 | search or web directory* | L
+- Amebaなう | 2017 | network, market or community | P
+- チャンピオンクロス | 2018 | web comic or comic shop* | G
+- 漫画村 | 2018 | web comic or comic shop* | G
+- Yahoo! Messenger | 2018 | for developers, firms or research* | B
+- Backpage | 2018 | news, magazine or portal* | G
+- ジャスクリ | 2018 | internet radio* | G
+- コミック・ダンガン | 2018 | web comic or comic shop* | G
+- Champion タップ! | 2018 | web comic or comic shop* | G
+- 自治体特選ストア | 2018 | shop or delivery* | L
+- スポナビライブ | 2018 | video or television content* | G
+- GAZOO METAPOLIS | 2018 | social network or community* | P
+- Yahoo!カテゴリ | 2018 | search or web directory* | L
+- はこてんパラダイス | 2018 | social network or community* | P
+- ランティスウェブラジオ | 2018 | internet radio* | G
+- YNN | 2019 | video or television content* | G
+- Niconare | 2019 | network, market or community | P
+- GameRankings | 2019 | game or game service* | G
+- Yahoo!辞書 | 2019 | search or web directory* | L
+- Google URL Shortener | 2019 | web site with its own content* | G
+- ひま部 | 2019 | social network or community* | P
+- 赤い部屋 (ウェブサイト) | 2019 | web site with its own content* | G
+- DeepDotWeb | 2019 | news, magazine or portal* | G
+- スマート千葉 | 2019 | blog or home page host* | L
+- ニコニコまとめ | 2019 | questions and answers* | P
+- NAVERまとめ | 2020 | questions and answers* | P
+- 小田急バーチャル鉄道博物館 | 2020 | web site with its own content* | G
+- アットゲームズ | 2020 | social network or community* | P
+- KissAnime | 2020 | web comic or comic shop* | G
+- Fooooo | 2020 | video or television content* | G
+- Yahoo!みんなの政治 | 2020 | news, magazine or portal* | G
+- セルバンテス (小説投稿サイト) | 2020 | e-book shop or reading site* | L
+- Mixer | 2020 | video or television content* | G
+- J's GOAL | 2020 | for developers, firms or research* | B
+- チャクウィキ | 2020 | wiki* | P
+- ヤプログ! | 2020 | blog or home page host* | L
+- BBstation | 2021 | internet radio* | G
+- LiveLeak | 2021 | video or television content* | G
+- Goat.at | 2022 | network, market or community | P
+- AutoPage | 2022 | network, market or community | P
+- アレクサ・インターネット | 2022 | for developers, firms or research | B
+
+## Wikidata (163)
+
+- こちら三河放送局 | 2008- | video or television content* | G
+- ABS-CBN | 1946-1972 | news, magazine or portal* | G
+- 日経MIX | 1987-1997 | network, market or community | P
+- セガチャンネル | 1994-1998 | game, video or content | G
+- サテラビュー | 1995-2000 | game or game service* | G
+- SixDegrees.com | 1997-2000 | social network or community* | P
+- X.com | 1999-2000 | payment or money* | L
+- ケイシー・ニコル | 1999-2001 | blog or home page host* | L
+- インターネット博覧会 | 2000-2001 | game, video or content | G
+- Audiogalaxy | 1998-2002 | web site with its own content* | G
+- モバイルシステムGB | 2001-2002 | network or telephone line* | L
+- シュメール文学電子テキストコーパス | 1997-2006 | e-book shop or reading site* | L
+- ウィークリー・ワールド・ニュース | 1979-2007 | news, magazine or portal* | G
+- AllofMP3.com | 2000-2007 | web site with its own content* | G
+- Singingfish | 1999-2007 | web site with its own content* | G
+- Rimo | 2007-2008 | plays YouTube like television, no choosing | K dug: near miss
+- はてなマップ | 2005-2008 | start page, feeds or map | L
+- CNET | 1994-2008 | news, magazine or portal* | G
+- 楽天リンクス | 2006-2010 | social network or community* | P
+- フォーサイト | 1990-2010 | news, magazine or portal* | G
+- はてなRSS | 2005-2010 | start page, feeds or map | L
+- Bomis | 1996-2010 | news, magazine or portal* | G
+- プレミア | 1987-2010 | news, magazine or portal* | G
+- Myu | 2000-2011 | social network or community* | P
+- Library.nu | 2004-2012 | web site with its own content* | G
+- Google Wave | 2009-2012 | for developers, firms or research* | B
+- iTunes Ping | 2010-2012 | social network or community | L
+- Google ノートブック | 2006-2012 | e-book shop or reading site* | L
+- OpenFeint | 2009-2012 | social network or community* | P
+- gooホーム | 2007-2012 | social network or community* | P
+- ストーリー311 | 2012-2013 | web comic or comic shop* | G
+- NACSIS Webcat | 1997-2013 | search or web directory* | L
+- RIAノーボスチ | 1941-2013 | news, magazine or portal* | G
+- WiiConnect24 | 2006-2013 | game or game service* | G
+- Wapedia | 2004-2013 | web site with its own content* | G
+- ally | 2010-2013 | social network or community* | P
+- ホラー&ファンタジー倶楽部 | 2009-2013 | web comic or comic shop* | G
+- うごメモはてな | 2008-2013 | video or television content* | G
+- WEBコミックハイ! | 2008-2013 | web comic or comic shop* | G
+- BrowserChoice.eu | 2010-2014 | web site with its own content* | G
+- コミック アース・スター | 2011-2014 | web comic or comic shop* | G
+- ニンテンドーWi-Fiコネクション | 2005-2014 | game or game service* | G
+- Wikipedia:ウィキメディア・ツールサーバー | 2014 | news, magazine or portal* | G
+- オールゲーム | 1992-2014 | game or game service* | G
+- The Button | 2015-2015 | network, market or community | P
+- Yahoo! Pipes | 2007-2015 | same job done by large services today | L
+- Netlog | 2004-2015 | social network or community* | P
+- Xinmsn | 2015 | web site with its own content* | G
+- 近代デジタルライブラリー | 2002-2016 | same job done by large services today | L
+- European Library | 2005-2016 | e-book shop or reading site* | L
+- Freebase | 2007-2016 | questions and answers* | P
+- Homestuck | 2009-2016 | web comic or comic shop* | G
+- Cure (SNS) | 2001-2016 | social network or community* | P
+- ぽこぽこ | 2011-2016 | web comic or comic shop* | G
+- Wii Street U powerd by Google | 2013-2016 | game or game service* | G
+- Windows Live Mail | 2006-2017 | news, magazine or portal* | G
+- Open Directory Project | 1998-2017 | search or web directory* | L
+- ビールのリスト | 2008-2017 | blog or home page host* | L
+- カンボジア・デイリー | 1993-2017 | news, magazine or portal* | G
+- App.net | 2012-2017 | social network or community* | P
+- Javapedia | 2003-2017 | for developers, firms or research* | B
+- まりんこゆみ | 2012-2017 | web comic or comic shop* | G
+- CodePlex | 2006-2017 | web site with its own content* | G
+- ニンテンドーDSiウェア | 2009-2017 | game or game service* | G
+- BEWE | 2006-2017 | social network or community* | P
+- ABCnews.com.co | 2016-2017 | news, magazine or portal* | G
+- Miitomo | 2016-2018 | social network or community* | P
+- BIBSYS | 1972-2018 | for developers, firms or research* | B
+- Wikipedia Zero | 2012-2018 | news, magazine or portal* | G
+- Microsoft Classroom | 2016-2018 | for firms, developers, schools or authors | B
+- グーグル+ | 2011-2019 | social network or community* | P
+- Wii ショッピングチャンネル | 2006-2019 | game or game service* | G
+- Yahoo!ブックストア | 2003-2019 | e-book shop or reading site* | L
+- Wiiウェア | 2008-2019 | game or game service* | G
+- Google Allo | 2016-2019 | network or telephone line* | L
+- はてなキーワード | 2003-2019 | dictionary, translation or encyclopedia* | L
+- はてなグループ | 2004-2019 | for developers, firms or research* | B
+- はてなハイク | 2007-2019 | blog or home page host* | L
+- ウィキトリビューン | 2017-2019 | news, magazine or portal* | G
+- ユダヤ・ウォッチ | 1998-2019 | web site with its own content* | G
+- アマゾン中国 | 1999-2019 | web site with its own content* | G
+- JAIRO | 2008-2019 | web site with its own content* | G
+- Amazon Storywriter | 2015-2019 | for firms, developers, schools or authors | B
+- Freedb | 2001-2020 | music* | L
+- 100日後に死ぬワニ | 2019-2020 | web comic or comic shop* | G
+- Google Play Music | 2011-2020 | video or television content* | G
+- WEBコミックアクション | 2011-2020 | web comic or comic shop* | G
+- Hooky | 2015-2020 | web comic or comic shop* | G
+- 地獄楽 | 2018-2021 | web comic or comic shop* | G
+- HARBOR BUSINESS Online | 2021 | news, magazine or portal* | G
+- Yahoo! Answers | 2005-2021 | questions and answers* | P
+- 外科医エリーゼ | 2017-2021 | web comic or comic shop* | G
+- Periscope | 2015-2021 | video or television content* | G
+- TV.com | 2005-2021 | video or television content* | G
+- Oil in Life | 2010-2021 | music* | L
+- ライブリーク | 2006-2021 | web site with its own content* | G
+- メトロリリック | 2002-2021 | music* | L
+- goo Wikipedia記事検索 | 2006-2021 | news, magazine or portal* | G
+- 立場新聞 | 2014-2021 | news, magazine or portal* | G
+- 映画大好きポンポさん | 2017-2021 | web comic or comic shop* | G
+- i-revo | 2006-2022 | news, magazine or portal* | G
+- 男子高校生を養いたいお姉さんの話 | 2018-2022 | web comic or comic shop* | G
+- 新型コロナウイルス接触確認アプリ | 2020-2022 | official covid app or shared computing | N
+- 左ききのエレン | 2017-2022 | web comic or comic shop* | G
+- YouTube Vanced | 2017-2022 | video or television content* | G
+- タコピーの原罪 | 2021-2022 | web comic or comic shop* | G
+- それは霊のしわざです | 2020-2022 | web comic or comic shop* | G
+- 蘋果日報 | 2003-2022 | news, magazine or portal* | G
+- ねこホーダイ | 2022-2022 | flat fee for borrowing cats | U
+- モスクワのこだま | 1990-2022 | internet radio* | G
+- OxfordDictionaries.com | 2022 | dictionary, translation or encyclopedia* | L
+- ノーヴァヤ・ガゼータ | 1993-2023 | news, magazine or portal* | G
+- バスネット | 2006-2023 | web site with its own content* | G
+- txti | 2014-2023 | web site with its own content* | G
+- Paravi | 2023 | video or television content* | G
+- Google Stadia | 2019-2023 | game or game service* | G
+- Yahoo! JAPAN | 2019-2023 | news, magazine or portal* | G
+- ZOWA | 2023 | video or television content* | G
+- 週刊女性PRIME | 2023 | web site with its own content* | G
+- LINE LIVE | 2015-2023 | video or television content* | G
+- 終末のハーレム | 2016-2023 | web comic or comic shop* | G
+- LINE BLOG | 2014-2023 | social network or community* | P
+- プレイス | 2017-2023 | for developers, firms or research* | B
+- Omegle | 2009-2023 | for developers, firms or research* | B
+- Surviv.io | 2017-2023 | game or game service* | G
+- Oryx (ウェブサイト) | 2013-2023 | web site with its own content* | G
+- TVerプラス | 2024 | video or television content* | G
+- ゲーム・インフォーマー | 1991-2024 | game or game service* | G
+- ICQ | 1996-2024 | social network or community* | P
+- マンガクロス | 2018-2024 | web comic or comic shop* | G
+- Ask.fm | 2010-2024 | social network or community* | P
+- エンシクロペディア・リブレ | 2002-2024 | dictionary, translation or encyclopedia* | L
+- ニンテンドーネットワーク | 2024 | game or game service* | G
+- 新型コロナワクチン接種証明書アプリ | 2021-2024 | official covid app or shared computing | N
+- エムキャス | 2015-2024 | video or television content* | G
+- Google ジャムボード | 2017-2024 | network or telephone line* | L
+- 父娘ぐらし 55歳独身マンガ家が8歳の娘の父親になる話 | 2021-2024 | web comic or comic shop* | G
+- HAKUNA Live | 2018-2024 | video or television content* | G
+- ロシア大百科事典 | 2004-2024 | dictionary, translation or encyclopedia* | L
+- Microsoft Start | 2021-2024 | feed reader or bookmarks* | L
+- Cure WorldCosplay | 2024 | social network or community* | P
+- クリー語版ウィキペディア | 2004-2025 | wiki* | P
+- ノーフォーク語版ウィキペディア | 2025 | wiki* | P
+- goo辞書 | 1999-2025 | search or web directory* | L
+- ファイブサーティエイト | 2008-2025 | news, magazine or portal* | G
+- Rockstar Games Social Club | 2008-2025 | social network or community* | P
+- サヤーム・ギーラー | 1985-2025 | news, magazine or portal* | G
+- サヤーム・ラット | 1950-2025 | news, magazine or portal* | G
+- gooブログ | 2004-2025 | blog or home page host* | L
+- 緑のgoo | 2007-2025 | web site with its own content* | G
+- COVIDtests.gov | 2025 | web site with its own content* | G
+- ウィキニュース | 2004-2026 | news, magazine or portal* | G
+- iモード | 1999-2026 | network or telephone line* | L
+- YggTorrent | 2017-2026 | web site with its own content* | G
+- Amazon Mechanical Turk | 2005-2026 | web site with its own content* | G
+- menu | 2018-2026 | network or telephone line* | L
+- 藍渓鎮 | 2019-2026 | web comic or comic shop* | G
+- Salon.com | 1995-2026 | web site with its own content* | G
+- Tripod | 1992-2026 | blog or home page host* | L
+- デイリー・ストーマー | 2013-2026 | web site with its own content* | G
+- 15.ai | 2020-2026 | same job done by large services today | L
+- VEVO | 2009-2027 | video or television content* | G
+- SkyShowtime | 2022-2027 | video or television content* | G
+
+## added by search (2)
+
+- Backseat Driver (Toyota) | 2011-? | child steers a toy car along the real drive | K dug: near miss, N
+- RoadMovies (Honda) | 2012-2021 | makes a 24-second film of your day | K dug: L (came back as RoadMovies+)
