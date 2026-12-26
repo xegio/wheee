@@ -1,0 +1,2966 @@
+{
+ "run": "wf_f393633a-a57",
+ "script": "round-two/workflows/judge.js",
+ "saved_at_utc": "2026-12-26 13:44",
+ "state": "complete",
+ "results": {
+  "judge judge-person": {
+   "notes_file": "/home/user/wheee/round-two/research/judge/judge-person.md",
+   "verdicts": [
+    {
+     "ids": [
+      "A1"
+     ],
+     "name": "Since when?",
+     "verdict": "possible",
+     "reason": "Everyone has asked it about a mole, but only a few times in a life. Useful, not exciting."
+    },
+    {
+     "ids": [
+      "A2"
+     ],
+     "name": "What You Told Sam",
+     "verdict": "falls",
+     "reason": "Needs an exported chat, and people already know what they once advised."
+    },
+    {
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "verdict": "strong",
+     "reason": "Two surveys show the sadness is real, and the other person installs nothing. Each new gathering renews the need."
+    },
+    {
+     "ids": [
+      "A4"
+     ],
+     "name": "A radio station of real voices",
+     "verdict": "possible",
+     "reason": "Fits the drive and the kitchen, but ordinary people already have the radio, and small copies have no users."
+    },
+    {
+     "ids": [
+      "A5"
+     ],
+     "name": "Closing-day rescue",
+     "verdict": "falls",
+     "reason": "The need strikes a handful in a thousand a year. Nobody installs for that."
+    },
+    {
+     "ids": [
+      "A6"
+     ],
+     "name": "Bring home everything you left online",
+     "verdict": "falls",
+     "reason": "One evening's value, and sign-in checks block the services that matter most."
+    },
+    {
+     "ids": [
+      "A7"
+     ],
+     "name": "Photograph the map on the sign",
+     "verdict": "falls",
+     "reason": "A few days a year, and following the painted map by eye is good enough."
+    },
+    {
+     "ids": [
+      "A8"
+     ],
+     "name": "You already have it",
+     "verdict": "possible",
+     "reason": "Saving money is understood by all, but it comes up rarely and one wrong answer is costly."
+    },
+    {
+     "ids": [
+      "A9"
+     ],
+     "name": "Your own page",
+     "verdict": "falls",
+     "reason": "Setting up pages from named sites is work only enthusiasts do."
+    },
+    {
+     "ids": [
+      "B1"
+     ],
+     "name": "Always morning",
+     "verdict": "possible",
+     "reason": "A lovely sentence that asks nothing, but most people want their own station and may smile once. Same family as B59 and B66."
+    },
+    {
+     "ids": [
+      "B2"
+     ],
+     "name": "Where this air has been",
+     "verdict": "possible",
+     "reason": "Charming on a dust day; on most days it says the sea and nobody can act on it."
+    },
+    {
+     "ids": [
+      "B3"
+     ],
+     "name": "The driver's window",
+     "verdict": "possible",
+     "reason": "Children would love it, but only on filmed railway lines with a signal."
+    },
+    {
+     "ids": [
+      "B4"
+     ],
+     "name": "The voice behind the camera",
+     "verdict": "possible",
+     "reason": "Deeply wanted after a death, then opened a few times a year. Two computer tools already do the core."
+    },
+    {
+     "ids": [
+      "B5"
+     ],
+     "name": "You used to / Forgotten favourites",
+     "verdict": "falls",
+     "reason": "Tells people what they know, and the list is used up after two looks."
+    },
+    {
+     "ids": [
+      "B6"
+     ],
+     "name": "Eye and paper",
+     "verdict": "possible",
+     "needs_glasses": true,
+     "reason": "A true gain for learners, but it needs camera glasses and most people do not draw."
+    },
+    {
+     "ids": [
+      "B7"
+     ],
+     "name": "You are standing in a painting",
+     "verdict": "falls",
+     "needs_glasses": true,
+     "reason": "Same idea as B86 in glasses form. Good matches on ordinary streets are rare, and the photo library version gives the pleasure better."
+    },
+    {
+     "ids": [
+      "B8"
+     ],
+     "name": "The paper book with a score",
+     "verdict": "falls",
+     "needs_glasses": true,
+     "reason": "Needs glasses, and readers in its own study mostly prefer quiet."
+    },
+    {
+     "ids": [
+      "B9"
+     ],
+     "name": "What Tom means",
+     "verdict": "falls",
+     "reason": "A good joke for one evening, used up after about four friends."
+    },
+    {
+     "ids": [
+      "B10"
+     ],
+     "name": "What you haven't told her",
+     "verdict": "possible",
+     "reason": "The weekly call brings it back, but it is blind to what was said aloud."
+    },
+    {
+     "ids": [
+      "B11"
+     ],
+     "name": "You keep saying that",
+     "verdict": "falls",
+     "reason": "A mirror looked into once, with a risk of false alarms about health."
+    },
+    {
+     "ids": [
+      "B12"
+     ],
+     "name": "Lean",
+     "verdict": "possible",
+     "reason": "Drivers know the annoyance and it works on each guided drive, but it cannot say which lane or exit."
+    },
+    {
+     "ids": [
+      "B13"
+     ],
+     "name": "Walk towards your own music",
+     "verdict": "falls",
+     "reason": "A free, well-made version has one US rating, and new routes on foot are rare."
+    },
+    {
+     "ids": [
+      "B14"
+     ],
+     "name": "What Was That?",
+     "verdict": "falls",
+     "reason": "It must mostly answer 'I cannot tell', so nobody asks twice."
+    },
+    {
+     "ids": [
+      "B15"
+     ],
+     "name": "The shelf that remembers",
+     "verdict": "possible",
+     "reason": "Everyone loses things, but rarely on the shelf being watched, and a camera indoors puts homes off."
+    },
+    {
+     "ids": [
+      "B16"
+     ],
+     "name": "The hall that speaks before the door shuts",
+     "verdict": "possible",
+     "reason": "The daily pat of the pockets is universal, but false alarms and one door only will wear it out."
+    },
+    {
+     "ids": [
+      "B17"
+     ],
+     "name": "How loud you were",
+     "verdict": "falls",
+     "reason": "Those who need it will not install it, and free versions were ignored."
+    },
+    {
+     "ids": [
+      "B18"
+     ],
+     "name": "The dog that is only a sound",
+     "verdict": "possible",
+     "reason": "People would tell a friend, but nothing to see or stroke makes a month doubtful."
+    },
+    {
+     "ids": [
+      "B19"
+     ],
+     "name": "What crosses this window",
+     "verdict": "possible",
+     "reason": "Good surprises unasked, but many windows face walls and people switch notices off."
+    },
+    {
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "verdict": "strong",
+     "reason": "The wish needs no explaining and each advert break proves it. Held back because it needs a new iPhone system and a pick after every restart."
+    },
+    {
+     "ids": [
+      "B21"
+     ],
+     "name": "By the end you just see it",
+     "verdict": "possible",
+     "reason": "A satisfying evening game, but most people never needed to tell hornbeam from beech."
+    },
+    {
+     "ids": [
+      "B22"
+     ],
+     "name": "The take you never played",
+     "verdict": "possible",
+     "reason": "Moving for learners, but players are a minority."
+    },
+    {
+     "ids": [
+      "B23"
+     ],
+     "name": "One word through the years",
+     "verdict": "possible",
+     "reason": "The best shared family moment in the file, limited to families with old videos and clear speech."
+    },
+    {
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "verdict": "strong",
+     "reason": "Bad nights are universal, it is told in one sentence, and everyone has dozens of walks."
+    },
+    {
+     "ids": [
+      "B25"
+     ],
+     "name": "The spoon test",
+     "verdict": "possible",
+     "reason": "Everybody is tired, but two or three naps answer the question."
+    },
+    {
+     "ids": [
+      "B26"
+     ],
+     "name": "The stranger's letter",
+     "verdict": "possible",
+     "reason": "The daily dilemma may hold people; the clever part appears rarely and may be recognised."
+    },
+    {
+     "ids": [
+      "B27"
+     ],
+     "name": "A week in the other life",
+     "verdict": "falls",
+     "reason": "Large moves are rare, and messages about a train you are not on tire quickly."
+    },
+    {
+     "ids": [
+      "B28"
+     ],
+     "name": "The Prompter",
+     "verdict": "possible",
+     "reason": "Real help to emigrants and families with two languages; full translation in earphones satisfies most others."
+    },
+    {
+     "ids": [
+      "B29"
+     ],
+     "name": "The excuse-maker",
+     "verdict": "possible",
+     "reason": "People would retell it at once, but the joke is probably stale in two weeks."
+    },
+    {
+     "ids": [
+      "B30"
+     ],
+     "name": "Best of my takes",
+     "verdict": "falls",
+     "reason": "People record again or send the stumble, which sounds more sincere. Same family as B22."
+    },
+    {
+     "ids": [
+      "B31"
+     ],
+     "name": "News of your old life",
+     "verdict": "strong",
+     "reason": "Everyone has an old school and an old street, and it arrives by itself each week."
+    },
+    {
+     "ids": [
+      "B32"
+     ],
+     "name": "Receive it first",
+     "verdict": "possible",
+     "reason": "A fine one-sentence idea, but needed a few times a year, and it can be done by texting yourself."
+    },
+    {
+     "ids": [
+      "B33"
+     ],
+     "name": "The room that dings",
+     "verdict": "possible",
+     "reason": "The mess returns daily in every country; whether the phone still gets propped up in week three is the doubt."
+    },
+    {
+     "ids": [
+      "B34"
+     ],
+     "name": "The string picture",
+     "verdict": "falls",
+     "reason": "One amusing evening, and most kitchens are a few steps wide."
+    },
+    {
+     "ids": [
+      "B35"
+     ],
+     "name": "Captions only when you would miss it",
+     "verdict": "strong",
+     "only_platform_owner_can_build": false,
+     "reason": "A nightly complaint in many homes that it cures unasked. An outsider can build it for a computer browser; on the television, where most people watch, only the maker could."
+    },
+    {
+     "ids": [
+      "B36"
+     ],
+     "name": "The mirror that takes the itch away",
+     "verdict": "falls",
+     "reason": "Scratching is free, a mirror does the same, and the proof is one small study."
+    },
+    {
+     "ids": [
+      "B37"
+     ],
+     "name": "The voice that walks around you",
+     "verdict": "falls",
+     "reason": "Untested whether anyone turns, and a wandering voice may just annoy."
+    },
+    {
+     "ids": [
+      "B38"
+     ],
+     "name": "The sink story",
+     "verdict": "falls",
+     "reason": "Most people do not want their own book withheld, and pressing play is easy."
+    },
+    {
+     "ids": [
+      "B39"
+     ],
+     "name": "Up next",
+     "verdict": "falls",
+     "reason": "A person at rest presses cancel and soon removes it."
+    },
+    {
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "verdict": "possible",
+     "reason": "Everybody has such a voice in mind; the mute button is the rival."
+    },
+    {
+     "ids": [
+      "B41"
+     ],
+     "name": "How it ended",
+     "verdict": "falls",
+     "reason": "Pleasant twice a year, and people do not seek old bad news."
+    },
+    {
+     "ids": [
+      "B42"
+     ],
+     "name": "The way you were going",
+     "verdict": "possible",
+     "reason": "Everyone has turned the wrong way out of a shop, but a wrong turn costs a block and the arrow must always be right."
+    },
+    {
+     "ids": [
+      "B43"
+     ],
+     "name": "The city above your train",
+     "verdict": "falls",
+     "reason": "Only for cities with an underground, and wallpaper after three rides."
+    },
+    {
+     "ids": [
+      "B44",
+      "B49"
+     ],
+     "name": "The song lands when you do",
+     "verdict": "possible",
+     "only_platform_owner_can_build": true,
+     "reason": "Merged: two inventors found it independently. A loved small moment that would come back daily, but it lives inside the music service and the map, and is a feature."
+    },
+    {
+     "ids": [
+      "B45",
+      "B57"
+     ],
+     "name": "The same window / The same view",
+     "verdict": "strong",
+     "reason": "Merged: two inventors found it independently. Understood in one glance, needs no effort, and new pictures extend it by themselves."
+    },
+    {
+     "ids": [
+      "B46"
+     ],
+     "name": "The sun's appointment",
+     "verdict": "falls",
+     "reason": "One beautiful act, then silence, and clouds decide the day."
+    },
+    {
+     "ids": [
+      "B47"
+     ],
+     "name": "What colour was the door?",
+     "verdict": "possible",
+     "reason": "A question that travels from person to person, but probably a party trick after five rounds."
+    },
+    {
+     "ids": [
+      "B48"
+     ],
+     "name": "Murmur",
+     "verdict": "possible",
+     "reason": "Wanted where flats are thin-walled and karaoke is loved; elsewhere people sing in the car."
+    },
+    {
+     "ids": [
+      "B50"
+     ],
+     "name": "The cover is your life",
+     "verdict": "possible",
+     "reason": "Comes back with each song and moves everyone; getting the play history is the obstacle."
+    },
+    {
+     "ids": [
+      "B51",
+      "B75"
+     ],
+     "name": "What your heart knew / did last night",
+     "verdict": "possible",
+     "reason": "Merged: both read stored pulse backwards, one by moment, one by evening. A striking first evening, but only for owners of a watch with years of pulse, and it may bring up the worst days."
+    },
+    {
+     "ids": [
+      "B52"
+     ],
+     "name": "The other side of the bed",
+     "verdict": "possible",
+     "reason": "Many sleep alone and would use it nightly, but a looped recording is nearly as good and some find it eerie."
+    },
+    {
+     "ids": [
+      "B53"
+     ],
+     "name": "The one you smiled at",
+     "verdict": "falls",
+     "reason": "A coin is quicker, and the signal is unproven with a camera."
+    },
+    {
+     "ids": [
+      "B54"
+     ],
+     "name": "Did they change it?",
+     "verdict": "possible",
+     "reason": "Every shopper has said it tastes different now, but the records are too dirty and shallow to be trusted."
+    },
+    {
+     "ids": [
+      "B55"
+     ],
+     "name": "A full house",
+     "verdict": "falls",
+     "reason": "Most people are glad to be rid of canned laughter."
+    },
+    {
+     "ids": [
+      "B56"
+     ],
+     "name": "In two evenings",
+     "verdict": "possible",
+     "reason": "Tired parents would use it, but pause works, and the site Film Parts may already do it."
+    },
+    {
+     "ids": [
+      "B58"
+     ],
+     "name": "Arrivals",
+     "verdict": "falls",
+     "reason": "A dashboard looked at for a week, with a best line that cannot be felt."
+    },
+    {
+     "ids": [
+      "B59"
+     ],
+     "name": "The Far Ear",
+     "verdict": "falls",
+     "reason": "The direction of a far city means nothing to most people."
+    },
+    {
+     "ids": [
+      "B60"
+     ],
+     "name": "They're Off",
+     "verdict": "falls",
+     "reason": "People do this in their heads for free, and rain is the hardest thing to follow."
+    },
+    {
+     "ids": [
+      "B61"
+     ],
+     "name": "The Kitchen Bird",
+     "verdict": "possible",
+     "reason": "Acts unasked and is worth telling, but many adults never whistle and the microphone stays open."
+    },
+    {
+     "ids": [
+      "B62"
+     ],
+     "name": "What's in the Box",
+     "verdict": "falls",
+     "reason": "A daily puzzle that runs dry in a month and needs a good phone motor."
+    },
+    {
+     "ids": [
+      "B63"
+     ],
+     "name": "The dawn you slept through",
+     "verdict": "possible",
+     "reason": "A new minute each morning unasked, but poor in winter, in cities and behind shut windows."
+    },
+    {
+     "ids": [
+      "B64"
+     ],
+     "name": "One thing is wrong here",
+     "verdict": "possible",
+     "reason": "A huge, well-known kind of game set in your own room, but dull rooms and moving light spoil it."
+    },
+    {
+     "ids": [
+      "B65"
+     ],
+     "name": "The hands' day",
+     "verdict": "falls",
+     "reason": "It is a tracker, on the wrong hand."
+    },
+    {
+     "ids": [
+      "B66"
+     ],
+     "name": "Elsewhere",
+     "verdict": "possible",
+     "reason": "A delightful thing to tell, but most drivers want words they understand."
+    },
+    {
+     "ids": [
+      "B67"
+     ],
+     "name": "The band falls in",
+     "verdict": "possible",
+     "reason": "Everyone hums and it would amaze, but wrong chords and delay would end it on the first evening."
+    },
+    {
+     "ids": [
+      "B68"
+     ],
+     "name": "Your own places, to sleep and work to",
+     "verdict": "possible",
+     "reason": "Used nightly if the sound is good, but short windy clips lose to stock rain."
+    },
+    {
+     "ids": [
+      "B69"
+     ],
+     "name": "The barber chair",
+     "verdict": "falls",
+     "reason": "A pleasure for a small group, already served by free videos."
+    },
+    {
+     "ids": [
+      "B70"
+     ],
+     "name": "True size",
+     "verdict": "possible",
+     "reason": "Any child's question starts it, but people came once for the earlier animals."
+    },
+    {
+     "ids": [
+      "B71"
+     ],
+     "name": "Blindfolded",
+     "verdict": "falls",
+     "reason": "Funny three times."
+    },
+    {
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts",
+     "verdict": "strong",
+     "reason": "Merged, and the file says two further colleagues wrote it down too. A nightly habit already exists and nothing has to be learned. B72 is the better form because a podcast player works on any phone."
+    },
+    {
+     "ids": [
+      "B73"
+     ],
+     "name": "The whisperer",
+     "verdict": "possible",
+     "reason": "Most of the world hears songs in a language it does not follow, but talking over a loved song may be unbearable."
+    },
+    {
+     "ids": [
+      "B74"
+     ],
+     "name": "The guesser you never answer",
+     "verdict": "falls",
+     "reason": "One wonder; afterwards pressing 'yes' is faster."
+    },
+    {
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "verdict": "strong",
+     "reason": "People already do the action aloud, and the show returns daily."
+    },
+    {
+     "ids": [
+      "B77"
+     ],
+     "name": "The hole in the wall",
+     "verdict": "falls",
+     "reason": "People sit still in front of a television, and a second viewer breaks it."
+    },
+    {
+     "ids": [
+      "B78"
+     ],
+     "name": "In tune with the song",
+     "verdict": "falls",
+     "reason": "A toy for people at computers, and many will find it spoils the song."
+    },
+    {
+     "ids": [
+      "B80"
+     ],
+     "name": "The bird table",
+     "verdict": "possible",
+     "reason": "Asks nothing and changes by itself, like a much loved cat game, but widget pets are soon unseen."
+    },
+    {
+     "ids": [
+      "B81"
+     ],
+     "name": "At its true speed",
+     "verdict": "possible",
+     "reason": "Unfinished stories bring people back, but why the earlier one died is not known."
+    },
+    {
+     "ids": [
+      "B82"
+     ],
+     "name": "Coming into focus",
+     "verdict": "possible",
+     "reason": "No effort and new each day, but your own pictures are guessed by mid-morning."
+    },
+    {
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "verdict": "strong",
+     "reason": "Nobody needs it explained, and later pictures arrive by themselves. The hour with the album is the price."
+    },
+    {
+     "ids": [
+      "B84"
+     ],
+     "name": "Who gave you that word",
+     "verdict": "falls",
+     "reason": "Its claim is often false, and it is one funny evening."
+    },
+    {
+     "ids": [
+      "B85"
+     ],
+     "name": "The old way home",
+     "verdict": "possible",
+     "only_platform_owner_can_build": true,
+     "reason": "People love going back, but the street pictures belong to one firm and start in 2007."
+    },
+    {
+     "ids": [
+      "B86"
+     ],
+     "name": "Accidental old master",
+     "verdict": "strong",
+     "reason": "Same idea as B7 without the glasses. Made for showing to others, with a new pair each day; good only if the pairs are truly funny or beautiful."
+    },
+    {
+     "ids": [
+      "B87"
+     ],
+     "name": "The tune in what she said",
+     "verdict": "possible",
+     "reason": "Touching for a handful of clips, then the charm is spent."
+    },
+    {
+     "ids": [
+      "B88"
+     ],
+     "name": "The pen comes back",
+     "verdict": "falls",
+     "reason": "Once a letter has written itself, it has been seen, and few people hold many."
+    }
+   ],
+   "ranking": [
+    {
+     "rank": 1,
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts",
+     "group": "never done",
+     "why": "Falling asleep to voices is already a nightly habit, so it returns without effort. One sentence and one sound sample explain it.",
+     "deciding_question": "Do people who fall asleep to podcasts, played a hand-made melting episode for a week, choose it again over a plain sleep timer?"
+    },
+    {
+     "rank": 2,
+     "ids": [
+      "B57",
+      "B45"
+     ],
+     "name": "The same window",
+     "group": "never done",
+     "why": "Everybody with old phone pictures understands it at once, nothing has to be learned, and one clip shown to a friend sells it.",
+     "deciding_question": "In twenty ordinary photo libraries, how many hold at least three views with ten usable pictures over five years?"
+    },
+    {
+     "rank": 3,
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "group": "tried but failed",
+     "why": "Shouting at quiz shows crosses ages, classes and countries, and the show is on again tomorrow.",
+     "deciding_question": "With a phone on a sofa and a real quiz playing, what share of shouted answers does it hear and judge correctly?"
+    },
+    {
+     "rank": 4,
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "why": "Bad nights are universal, it needs no skill or record, and 'it walked me home from school' is a sentence people repeat.",
+     "deciding_question": "Do poor sleepers still use it on the tenth night, or does a voice wake them just as it works?"
+    },
+    {
+     "rank": 5,
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "group": "tried but failed",
+     "why": "The most moving idea in the file, and later pictures arrive by themselves.",
+     "deciding_question": "Can children's faces in undated prints be dated closely enough that families accept the parent's stated age?"
+    },
+    {
+     "rank": 6,
+     "ids": [
+      "B31"
+     ],
+     "name": "News of your old life",
+     "group": "never done",
+     "why": "Everyone has an old school and an old street, it comes weekly unasked, and it gives a reason to write to someone.",
+     "deciding_question": "For thirty people from several countries, how many issues out of eight hold one item they are glad to have read?"
+    },
+    {
+     "rank": 7,
+     "ids": [
+      "B35"
+     ],
+     "name": "Captions only when you would miss it",
+     "group": "never done",
+     "why": "Mumbled dialogue is a complaint heard in many homes, and it would work every evening untouched. An outsider reaches only the computer, not the television.",
+     "deciding_question": "Do viewers prefer lines that pop up now and then to full captions, or does the surprise pull the eye more?"
+    },
+    {
+     "rank": 8,
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "group": "tried but failed",
+     "why": "Nobody has to be persuaded to dislike adverts, and each break shows it working.",
+     "deciding_question": "On an iPhone with iOS 27, how often does it silence a real sentence in an hour of ordinary radio or podcast?"
+    },
+    {
+     "rank": 9,
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "why": "Mothers and fathers know this sadness without explanation, and each new gathering gives it work.",
+     "deciding_question": "When twenty people send the ready messages, how many get at least one picture of themselves back?"
+    },
+    {
+     "rank": 10,
+     "ids": [
+      "B86"
+     ],
+     "name": "Accidental old master",
+     "group": "never done",
+     "why": "Made to be shown to someone, funny without knowing art, and tomorrow's pair is a surprise.",
+     "deciding_question": "In a real library, how many of the best thirty pairs make a stranger laugh or gasp?"
+    },
+    {
+     "rank": 11,
+     "ids": [
+      "B50"
+     ],
+     "name": "The cover is your life",
+     "group": "never done",
+     "why": "It rides on music people play anyway, and each song brings other pictures.",
+     "deciding_question": "Can an outside app give a good first evening from the phone alone, without a play history sent days later?"
+    },
+    {
+     "rank": 12,
+     "ids": [
+      "B33"
+     ],
+     "name": "The room that dings",
+     "group": "never done",
+     "why": "Housework returns daily everywhere, and the short film sells it.",
+     "deciding_question": "After two weeks, do people still prop the phone up before clearing the kitchen?"
+    },
+    {
+     "rank": 13,
+     "ids": [
+      "B23"
+     ],
+     "name": "One word through the years",
+     "group": "never done",
+     "why": "The strongest shared family moment here, playable aloud with a child or grandparent.",
+     "deciding_question": "In ten families' videos, how many common words can be found at three or more ages?"
+    },
+    {
+     "rank": 14,
+     "ids": [
+      "B70"
+     ],
+     "name": "True size",
+     "group": "tried but failed",
+     "why": "Any child's question or news item starts it, and it needs no account or history.",
+     "deciding_question": "Is a plain outline at true size enough to bring people back, when solid animals were not?"
+    },
+    {
+     "rank": 15,
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "group": "tried but failed",
+     "why": "Almost everyone can name the voice, and people laugh and want it when told.",
+     "deciding_question": "Can a phone beside the set recognise one chosen voice within two seconds without silencing others?"
+    }
+   ],
+   "never_done_list": [
+    "B72",
+    "B57",
+    "B24",
+    "B31",
+    "B35"
+   ],
+   "tried_but_failed_list": [
+    "B76",
+    "B83",
+    "B20",
+    "A3"
+   ],
+   "overall": "Ten ideas are strong for ordinary people once duplicates are merged, and the best of them ride on something people already do: fall asleep to voices, watch a quiz, look at old pictures. Five honestly pass for \"never done\" today, with B86 in reserve, but each rests on its own inventor's search and some will probably fall; B72 stands for B72 with B79, and B57 for B57 with B45. Only four pass for \"tried but failed\": the nearest fifths, B70 and B40, have a guessed cause of failure and a thin history. No idea that needs camera glasses reached the best fifteen, and the commonest reason for \"falls\" was one fine evening followed by nothing. The judge made five quick searches and read result titles only: none ended an idea, the doubt over Film Parts (B56) stays open, and a tester should check whether Jeopardy PlayShow takes spoken answers before trusting B76."
+  },
+  "judge judge-doubter": {
+   "notes_file": "/home/user/wheee/round-two/research/judge/judge-doubter.md",
+   "verdicts": [
+    {
+     "ids": [
+      "A1"
+     ],
+     "name": "Since when?",
+     "verdict": "strong",
+     "reason": "The only broad 'never done' idea that has already survived a fresh search; it lives in a photo store a chat window lacks. Rare use, and the photo library's owner could add it.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A2"
+     ],
+     "name": "What You Told Sam",
+     "verdict": "falls",
+     "reason": "The nearest experiments found no gain, and a chat must be exported first.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "verdict": "strong",
+     "reason": "Two dead products with known causes and a real change: the other person installs nothing. Mostly one use.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A4"
+     ],
+     "name": "A radio station of real voices",
+     "verdict": "possible",
+     "reason": "Small apps of 2026 already have the claimed new advantage and still have almost no users, so 'what is different' is weakly answered.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A5"
+     ],
+     "name": "Closing-day rescue",
+     "verdict": "falls",
+     "reason": "Not found, but by the file's estimate it badly matters to 1 to 10 people in 1,000 a year, which fails 'vast majority'.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A6"
+     ],
+     "name": "Bring home everything you left online",
+     "verdict": "falls",
+     "reason": "Sign-in checks stop it at the services that hold most of the material.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A7"
+     ],
+     "name": "Photograph the map on the sign",
+     "verdict": "possible",
+     "reason": "Survived two tests, but it is needed only where open map data is poor, which is also where lining up fails.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A8"
+     ],
+     "name": "You already have it",
+     "verdict": "falls",
+     "reason": "A wrong 'you are covered' costs money, and the owner of the mail and wallet is better placed.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "A9"
+     ],
+     "name": "Your own page",
+     "verdict": "falls",
+     "reason": "Small apps of 2026 already build such pages and have almost no users.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B1"
+     ],
+     "name": "Always morning",
+     "verdict": "possible",
+     "reason": "The 2014 site is a real earlier try and translation is a real change, but nothing shows that it died or why. Shares its core with B66 and B59.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B2"
+     ],
+     "name": "Where this air has been",
+     "verdict": "possible",
+     "reason": "B58's entry names a web page that already traces a town's air ten days back, so only the glance is new.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B3"
+     ],
+     "name": "The driver's window",
+     "verdict": "possible",
+     "reason": "Real place and motion, but only for train passengers on filmed lines, using other people's films.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B4"
+     ],
+     "name": "The voice behind the camera",
+     "verdict": "possible",
+     "reason": "Voice Excavation and MediaFind already do the function on computers; only the hands-off phone form is open.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B5"
+     ],
+     "name": "You used to / Forgotten favourites",
+     "verdict": "falls",
+     "reason": "KISEKI covers both halves, and a photo assistant can probably be asked the same in one sentence.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B6"
+     ],
+     "name": "Eye and paper",
+     "verdict": "possible",
+     "reason": "The value needs the eye moving between subject and page, which only glasses see; the maker with the audience already has a prototype on them.",
+     "needs_glasses": true,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B7"
+     ],
+     "name": "You are standing in a painting",
+     "verdict": "falls",
+     "reason": "B86 gives the better half of the same match without glasses, and good matches on an ordinary street are rare.",
+     "needs_glasses": true,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B8"
+     ],
+     "name": "The paper book with a score",
+     "verdict": "falls",
+     "reason": "Shown on glasses in 2025, and most readers in the cited study preferred quiet.",
+     "needs_glasses": true,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B9"
+     ],
+     "name": "What Tom means",
+     "verdict": "falls",
+     "reason": "One exported chat and one question is what an assistant does today, and the joke lasts an evening.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B10"
+     ],
+     "name": "What you haven't told her",
+     "verdict": "possible",
+     "reason": "The return before each call is good, but it cannot hear speech, so it is most wrong about those closest to you. It is B11 improved.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B11"
+     ],
+     "name": "You keep saying that",
+     "verdict": "falls",
+     "reason": "A mirror looked into once, and false patterns about health do harm.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B12"
+     ],
+     "name": "Lean: your song slides to the side of your turn",
+     "verdict": "possible",
+     "reason": "A moment chat cannot give, but an unread 2007 patent application has nearly this wording and the map owner could ship it. On iPhones the permission is doubtful.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B13"
+     ],
+     "name": "Walk towards your own music",
+     "verdict": "falls",
+     "reason": "Ord 2.0 already removed the claimed obstacle, free, and has one US rating.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B14"
+     ],
+     "name": "What Was That?",
+     "verdict": "falls",
+     "reason": "The inventor's own test explained about 2 of 12 bangs.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B15"
+     ],
+     "name": "The shelf that remembers",
+     "verdict": "falls",
+     "reason": "Last Seen does nearly all of it, and lost things are mostly not on the shelf.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B16"
+     ],
+     "name": "The hall that speaks before the door shuts",
+     "verdict": "possible",
+     "reason": "It speaks at the right second, but guards one door and sits close to the reminder the brief rules out.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B17"
+     ],
+     "name": "How loud you were against your usual level",
+     "verdict": "falls",
+     "reason": "Free private versions have existed since 2022 with few users.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B18"
+     ],
+     "name": "The dog that is only a sound",
+     "verdict": "possible",
+     "reason": "A sensory thing outside any chat window, with no walked version found. Whether ordinary earphones make a believable dog is unknown.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B19"
+     ],
+     "name": "What crosses this window",
+     "verdict": "possible",
+     "reason": "Needs only a place and open data, but SkyWindow has part of it and the search was thin.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "verdict": "strong",
+     "reason": "The clearest dated change in the file: other apps' sound opened to outside apps in iOS 27. Apple holds the key, and it is iPhone only.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B21"
+     ],
+     "name": "By the end you just see it",
+     "verdict": "possible",
+     "reason": "Second Nature already runs the daily form for wildlife, almost unused.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B22"
+     ],
+     "name": "The take you never played",
+     "verdict": "possible",
+     "reason": "The judge's search also found nothing for learners, but 17% of US adults played last year, so the public is narrow.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B23"
+     ],
+     "name": "One word through the years",
+     "verdict": "possible",
+     "reason": "Strong material, but the words parents want most are those software hears worst.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "verdict": "possible",
+     "reason": "People do it by hand and the need is nightly, but an assistant with a voice comes near today; only true streets and silences protect it.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B25"
+     ],
+     "name": "The spoon test",
+     "verdict": "possible",
+     "reason": "The sensing was shown in 12 people, but one nap cannot honestly give the promised diagnosis.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B26"
+     ],
+     "name": "The stranger's letter",
+     "verdict": "possible",
+     "reason": "Not knowing is what an assistant cannot give when asked, but about half saw through the nearest experiment.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B27"
+     ],
+     "name": "A week in the other life",
+     "verdict": "possible",
+     "reason": "Lives in a moment on the wrist, but the serious use comes once in years.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B28"
+     ],
+     "name": "The Prompter",
+     "verdict": "possible",
+     "reason": "A withdrawn Korean app may be exactly this, and earphone makers could add it as a setting.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B29"
+     ],
+     "name": "The excuse-maker",
+     "verdict": "possible",
+     "reason": "Funny and unasked, but it needs an open microphone every drive and may last two weeks.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B30"
+     ],
+     "name": "Best of my takes",
+     "verdict": "falls",
+     "reason": "Descript and VoiceCut have the function; what is left is a button for a messaging firm.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B31"
+     ],
+     "name": "News of your old life",
+     "verdict": "falls",
+     "reason": "The file concedes that an assistant given the list and asked for a weekly report would do it.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B32"
+     ],
+     "name": "Receive it first",
+     "verdict": "possible",
+     "reason": "Neat and not a chat answer, but it is a delayed text to yourself with no evidence that it helps anyone send.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B33"
+     ],
+     "name": "The room that dings",
+     "verdict": "possible",
+     "reason": "A live game on your own mess was not found and needs a camera, not a chat; dirt that a shelf camera cannot see is the risk.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B34"
+     ],
+     "name": "The string picture",
+     "verdict": "falls",
+     "reason": "One evening, and minutes saved at best.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B35"
+     ],
+     "name": "Captions only when you would miss it",
+     "verdict": "possible",
+     "reason": "One of the widest needs here and a nightly one, but televisions and protected sound shut most of it to outsiders; laptops and home film servers are open.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B36"
+     ],
+     "name": "The mirror that takes the itch away",
+     "verdict": "falls",
+     "reason": "A household mirror gives the main trick free, and the evidence is about 20 young men.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B37"
+     ],
+     "name": "The voice that walks around you",
+     "verdict": "falls",
+     "reason": "Listeners need not turn to understand a voice, so the central step is only a hope.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B38"
+     ],
+     "name": "The sink story",
+     "verdict": "possible",
+     "reason": "Mosey and Cardio have the lock for walking; only the housework trigger is new.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B39"
+     ],
+     "name": "Up next",
+     "verdict": "falls",
+     "reason": "One press of cancel ends it, and most watching is on screens an add-on cannot reach.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "verdict": "strong",
+     "reason": "A 2011 recipe with wide press, a written request in 2025, and a 2026 app whose listing says a phone can lower many sets. The person's own voice as the trigger was not found.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B41"
+     ],
+     "name": "How it ended",
+     "verdict": "falls",
+     "reason": "An assistant that may read the browser history does it when asked, and that history may be short.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B42"
+     ],
+     "name": "The way you were going",
+     "verdict": "possible",
+     "reason": "An assistant cannot know how you walked in, but waking at the right second with little battery use is unproven.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B43"
+     ],
+     "name": "The city above your train",
+     "verdict": "falls",
+     "reason": "Only for underground riders, and Subwhere holds most of the parts.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B44",
+      "B49"
+     ],
+     "name": "The song ends as you arrive",
+     "verdict": "possible",
+     "reason": "The same moment found twice. B44, which moves inside a streamed song, mostly needs the music service; B49, which only picks the last song, can be built but is a feature, with patents unread.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B45",
+      "B57"
+     ],
+     "name": "The same view",
+     "verdict": "strong",
+     "reason": "The same idea found by two inventors; the judge's search saw no tool that finds the repeated views by itself. A listing called Stack Photos is unread.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B46"
+     ],
+     "name": "The sun's appointment",
+     "verdict": "possible",
+     "reason": "Beautiful and not found, but one act, dependent on one clear day.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B47"
+     ],
+     "name": "What colour was the door?",
+     "verdict": "falls",
+     "reason": "A voice assistant would play this today when asked; good writing is the only protection.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B48"
+     ],
+     "name": "Murmur",
+     "verdict": "possible",
+     "reason": "A real need in thin-walled flats, but the Chinese 'light singing' brand may be exactly this.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B50"
+     ],
+     "name": "The cover is your life",
+     "verdict": "possible",
+     "reason": "Two dated stores joined well, but one phone owner holds both, and a hobby copy has no users.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B51"
+     ],
+     "name": "What your heart knew",
+     "verdict": "possible",
+     "reason": "The most exciting use of a store already on the wrist, but a listing the inventor missed, Heart Peaks History, may by its name do the first half, and the pulse never says why.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B52"
+     ],
+     "name": "The other side of the bed",
+     "verdict": "possible",
+     "reason": "A phone that answers your stirring was not found, but a free loop may do nearly as well.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B53"
+     ],
+     "name": "The one you smiled at",
+     "verdict": "falls",
+     "reason": "The 66.5% needed electrodes and a live partner; a coin is free.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B54"
+     ],
+     "name": "Did they change it?",
+     "verdict": "possible",
+     "reason": "Outsiders can build it on open records, but those records flip between recipes and rarely reach childhood.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B55"
+     ],
+     "name": "A full house",
+     "verdict": "possible",
+     "reason": "No home product found, but canned laughter is remembered as a fault.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B56"
+     ],
+     "name": "In two evenings",
+     "verdict": "falls",
+     "reason": "Film Parts, by name, may be this, and an assistant names a rough stopping place today.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B58"
+     ],
+     "name": "Arrivals",
+     "verdict": "falls",
+     "reason": "By its own account a bundle of parts that mostly exist. B2 is one line on its board.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B59"
+     ],
+     "name": "The Far Ear",
+     "verdict": "falls",
+     "reason": "Foster's Radio Compass does the heart, and the new part has been possible since about 2020.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B60"
+     ],
+     "name": "They're Off",
+     "verdict": "possible",
+     "reason": "A live camera toy not found, but its best subject, raindrops, is the hardest to follow.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B61"
+     ],
+     "name": "The Kitchen Bird",
+     "verdict": "possible",
+     "reason": "Slow learning is a fresh turn; an always-open microphone and an unread close relative stand in the way.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B62"
+     ],
+     "name": "What's in the Box",
+     "verdict": "falls",
+     "reason": "A daily puzzle with perhaps ten answers.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B63"
+     ],
+     "name": "The dawn you slept through",
+     "verdict": "possible",
+     "reason": "The value is in a place and an hour, but BirdNET Live is one screen away and the season is short.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B64"
+     ],
+     "name": "One thing is wrong here",
+     "verdict": "falls",
+     "reason": "An assistant changes one thing in a picture when asked, and you can cover the original today.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B65"
+     ],
+     "name": "The hands' day",
+     "verdict": "falls",
+     "reason": "A tracker, on the hand that does less of the work.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B66"
+     ],
+     "name": "Elsewhere",
+     "verdict": "possible",
+     "reason": "Outsiders can build it from open lists and it starts with the car, but most drivers want words they understand.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B67"
+     ],
+     "name": "The band falls in",
+     "verdict": "possible",
+     "reason": "Many people hum and chat cannot do it, but there is no sign yet that it runs in time on a phone.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B68"
+     ],
+     "name": "Your own places, to sleep and work to",
+     "verdict": "possible",
+     "reason": "myLoop does it by hand with no ratings, and phone clips are short and windy.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B69"
+     ],
+     "name": "The barber chair",
+     "verdict": "falls",
+     "reason": "A niche pleasure already served by free recordings.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B70"
+     ],
+     "name": "True size",
+     "verdict": "possible",
+     "reason": "An endless shelf is a real change, but it is the kind of thing a phone or search owner adds in one release.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B71"
+     ],
+     "name": "Blindfolded",
+     "verdict": "falls",
+     "reason": "A trick for an evening; a quiet table gives it almost nothing.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts",
+     "verdict": "strong",
+     "reason": "The same idea, reached independently at least twice; a nightly habit, buildable on open podcast feeds, and none of the three sleep-audio products the judge opened alters the words of a chosen show. B79's any-app form needs Apple's permission.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B73"
+     ],
+     "name": "The whisperer",
+     "verdict": "falls",
+     "reason": "The service that owns the lines, timing and rights can add it in weeks; an outsider needs a licence.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": true
+    },
+    {
+     "ids": [
+      "B74"
+     ],
+     "name": "The guesser you never answer",
+     "verdict": "possible",
+     "reason": "A real surprise that lives in the hand and that chat cannot give, but no one has tried it as a game.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B75"
+     ],
+     "name": "What your heart did last night",
+     "verdict": "possible",
+     "reason": "Useful only as a page of B51; there is no known open list of scene times.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "verdict": "strong",
+     "reason": "94% in one publicity survey shout at quizzes, and earlier tries needed hand scoring or one maker's show. Hearing two voices at once decides it.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B77"
+     ],
+     "name": "The hole in the wall",
+     "verdict": "falls",
+     "reason": "About ten recent makers, almost no use, and a sitting viewer's head is still.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B78"
+     ],
+     "name": "In tune with the song",
+     "verdict": "falls",
+     "reason": "A toy for people who type to music on a computer.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B80"
+     ],
+     "name": "The bird table",
+     "verdict": "possible",
+     "reason": "A glance surface, not a chat, but A Bird A Day has half the charm and no visible users.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B81"
+     ],
+     "name": "At its true speed",
+     "verdict": "possible",
+     "reason": "Timebound is an honest earlier try, but its cause of death is unknown, so 'what is different' is a guess.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B82"
+     ],
+     "name": "Coming into focus",
+     "verdict": "falls",
+     "reason": "Existing memory widgets give the pleasure at once, and solo photo guessing is unused.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "verdict": "possible",
+     "reason": "The best story in the file: undated prints dated by the child in them. 'Recollection' may already have the chain, and the sibling apps are too young to call failed.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B84"
+     ],
+     "name": "Who gave you that word",
+     "verdict": "falls",
+     "reason": "The claim will often be false, and two products called Idiolect are unread.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B85"
+     ],
+     "name": "The old way home",
+     "verdict": "falls",
+     "reason": "The street pictures belong to one firm whose documented interface does not serve them by date.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": true
+    },
+    {
+     "ids": [
+      "B86"
+     ],
+     "name": "Accidental old master",
+     "verdict": "strong",
+     "reason": "Nothing found searches a whole library for its accidental paintings, and outsiders can build it. Art Like This is one update away.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B87"
+     ],
+     "name": "The tune in what she said",
+     "verdict": "possible",
+     "reason": "Songify is an honest earlier hit that faded, but a very large music maker is one step away.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    },
+    {
+     "ids": [
+      "B88"
+     ],
+     "name": "The pen comes back",
+     "verdict": "falls",
+     "reason": "Few people hold much old handwriting, and the stroke order is a guess.",
+     "needs_glasses": false,
+     "only_platform_owner_can_build": false
+    }
+   ],
+   "ranking": [
+    {
+     "rank": 1,
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts",
+     "group": "never done",
+     "why": "A habit people already have every night, one person, no setup, and nothing a chat window can do. The podcast form needs only open feeds.",
+     "deciding_question": "When ten people who already sleep to podcasts hear the melted version for a week, do they choose it over a plain fade, or does half-understood speech wake them?"
+    },
+    {
+     "rank": 2,
+     "ids": [
+      "B45",
+      "B57"
+     ],
+     "name": "The same view",
+     "group": "never done",
+     "why": "Its material may already sit in many phones, the result shows itself in ten seconds, and no tool was seen that finds the views by itself. Found twice.",
+     "deciding_question": "Run on twenty ordinary libraries, how many hold at least three views with ten usable pictures across years? (Read the Stack Photos page first.)"
+    },
+    {
+     "rank": 3,
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "group": "tried but failed",
+     "why": "The behaviour already happens in front of an existing screen, and shows announce the answer, so no broadcaster is needed.",
+     "deciding_question": "With a phone on the sofa, can it pick a viewer's answer out from under the contestant's voice and judge at least nine in ten rightly over a whole real show?"
+    },
+    {
+     "rank": 4,
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "why": "Already tested, the cause of failure is known, and it gives what no assistant holds: pictures on other people's phones.",
+     "deciding_question": "When twenty people send the messages, how many get back a picture of themselves they had never seen?"
+    },
+    {
+     "rank": 5,
+     "ids": [
+      "B86"
+     ],
+     "name": "Accidental old master",
+     "group": "never done",
+     "why": "It searches everything you have, where rivals match one picture, and each pair is made to be shown.",
+     "deciding_question": "From a real library of 10,000 photos, do strangers find at least twenty of the best thirty pairs striking, by pose and light and not by subject?"
+    },
+    {
+     "rank": 6,
+     "ids": [
+      "B51",
+      "B75"
+     ],
+     "name": "What your heart knew",
+     "group": "never done",
+     "why": "Years of a private record that nobody has looked back at with affection. At risk from an unread listing.",
+     "deciding_question": "Does Heart Peaks History, or another app, already list old peaks at rest with movement removed and the photo or place beside them?"
+    },
+    {
+     "rank": 7,
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "group": "tried but failed",
+     "why": "Funny in one sentence, useful every evening, and it holds the volume, which a chat does not.",
+     "deciding_question": "How many seconds does a phone need to know a chosen voice through a real set's speaker, and how often does it silence the wrong person?"
+    },
+    {
+     "rank": 8,
+     "ids": [
+      "A1"
+     ],
+     "name": "Since when?",
+     "group": "never done",
+     "why": "Tested and still standing. When the question comes it matters, and only old photos hold the answer.",
+     "deciding_question": "Do the photo libraries' own assistants, given one spot on a face today, already return it dated across the years?"
+    },
+    {
+     "rank": 9,
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "group": "tried but failed",
+     "why": "The best 'what is different now': a door that did not exist before September 2026.",
+     "deciding_question": "Will Apple grant the sound permission for this use, and do the five most used radio and podcast apps let their sound through it?"
+    },
+    {
+     "rank": 10,
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "group": "tried but failed",
+     "why": "A picture that arrives on the day you reach your parent's age is not something one would think to ask for. At risk from an unread project.",
+     "deciding_question": "What does the 'recollection' project do, and does it date undated prints or deliver on the day?"
+    },
+    {
+     "rank": 11,
+     "ids": [
+      "B22"
+     ],
+     "name": "The take you never played",
+     "group": "never done",
+     "why": "Real, moving and absent from the judge's search; held down only by its narrower public.",
+     "deciding_question": "From twenty minutes of a real beginner's stumbling, can software join a whole piece that the player accepts as his own?"
+    },
+    {
+     "rank": 12,
+     "ids": [
+      "B74"
+     ],
+     "name": "The guesser you never answer",
+     "group": "never done",
+     "why": "Astonishing in the hand, costs a web page to test, and one person is enough.",
+     "deciding_question": "Of twenty ordinary people, how many give a sway that names the animal without being coached?"
+    },
+    {
+     "rank": 13,
+     "ids": [
+      "B35"
+     ],
+     "name": "Captions only when you would miss it",
+     "group": "never done",
+     "why": "Among the widest needs in the file, every evening, though televisions are closed to outsiders.",
+     "deciding_question": "Do twenty viewers prefer ten sudden lines an hour to steady captions?"
+    },
+    {
+     "rank": 14,
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "why": "People do it by hand and it uses real streets from one's own life; the wall against assistants is thin.",
+     "deciding_question": "Asked plainly, does a large voice assistant today lead someone along the true streets of a named route with long silences?"
+    },
+    {
+     "rank": 15,
+     "ids": [
+      "B18"
+     ],
+     "name": "The dog that is only a sound",
+     "group": "never done",
+     "why": "The most original use of earphones here, on walks already being taken.",
+     "deciding_question": "Do ten people on ordinary earphones believe that the dog is beside them, and take it out again the next day?"
+    }
+   ],
+   "never_done_list": [
+    "B72",
+    "B45",
+    "B86",
+    "A1"
+   ],
+   "tried_but_failed_list": [
+    "B76",
+    "A3",
+    "B40",
+    "B20"
+   ],
+   "overall": "Four ideas honestly pass in each group today, not five; B51 (never done) and B83 (tried but failed) would be the fifths, but each waits on one unread product. B72 stands for B72 with B79, and B45 for B45 with B57. Only A1 and A3 of these eight have already faced fresh researchers, so going by earlier rounds perhaps three of the other six will fall. All five searches were used; the pages of Heart Peaks History (which the B51 inventor missed) and Stack Photos could not be opened because the shared page-opening allowance ran out, so both must be read before the lists are published. The commonest weakness is not that a thing exists but that it delights for one evening; the survivors attach to something people already do daily or draw one item at a time from a store that is already full, and none of the eight needs glasses."
+  },
+  "judge judge-brief": {
+   "notes_file": "/home/user/wheee/round-two/research/judge/judge-brief.md",
+   "verdicts": [
+    {
+     "ids": [
+      "A1"
+     ],
+     "name": "Since when?",
+     "verdict": "strong",
+     "reason": "Everyone has a face and old photos, it works for one person alone, and it is the only front-runner a fresh researcher has already looked for and not found. Rare use is a weakness, but the brief does not ask for daily use."
+    },
+    {
+     "ids": [
+      "A2"
+     ],
+     "name": "What You Told Sam",
+     "verdict": "possible",
+     "reason": "The join was tested and not found, but the nearest experiments found no gain and a chat must be exported first, so \"fully valuable\" is unproven."
+    },
+    {
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "verdict": "strong",
+     "reason": "The best documented failure in the file: two real products closed, one because a single user got nothing, and the change (the other person installs nothing) touches that reason. The value still waits on a friend who has the pictures and answers."
+    },
+    {
+     "ids": [
+      "A4"
+     ],
+     "name": "A radio station of real voices",
+     "verdict": "possible",
+     "reason": "The large ones were ended by their owners, and a phone that needs no owner touches that. But several 2026 apps already use the new thing and have almost no users."
+    },
+    {
+     "ids": [
+      "A5"
+     ],
+     "name": "Closing-day rescue",
+     "verdict": "possible",
+     "reason": "Tested and not found, but by the file's own estimate 1 to 10 people in 1,000 a year are badly hurt, and a notice about a closing service is not exciting."
+    },
+    {
+     "ids": [
+      "A6"
+     ],
+     "name": "Bring home everything you left online",
+     "verdict": "falls",
+     "reason": "What stops it, the sign-in checks at the services that hold most, has not changed. By the brief's own rule it does not make the list."
+    },
+    {
+     "ids": [
+      "A7"
+     ],
+     "name": "Photograph the map on the sign",
+     "verdict": "falls",
+     "reason": "Two tests agree that lining up fails where the board is the only map, so the new thing does not reach the place where it is needed."
+    },
+    {
+     "ids": [
+      "A8"
+     ],
+     "name": "You already have it",
+     "verdict": "falls",
+     "reason": "Useful but not exciting, a wrong answer costs real money, and today's versions already have the new means and 4 users."
+    },
+    {
+     "ids": [
+      "A9"
+     ],
+     "name": "Your own page",
+     "verdict": "falls",
+     "reason": "The difference, a model that builds the page from any site, is already in several 2026 apps that nobody uses."
+    },
+    {
+     "ids": [
+      "B1"
+     ],
+     "name": "Always morning",
+     "verdict": "possible",
+     "reason": "A lovely idea for anyone, but the inventor could not show that the 2014 site died or was unused, so \"tried but failed\" is not established. Same family as B59 and B66."
+    },
+    {
+     "ids": [
+      "B2",
+      "B58"
+     ],
+     "name": "Where this air has been / Arrivals",
+     "verdict": "falls",
+     "reason": "B58's inventor found a live web page that traces your town's air ten days back, which breaks B2's \"never done\". What is left is a dashboard of things mostly not felt, and nobody can act on it."
+    },
+    {
+     "ids": [
+      "B3"
+     ],
+     "name": "The driver's window",
+     "verdict": "falls",
+     "reason": "Only for people on trains, and only on filmed lines: not the vast majority."
+    },
+    {
+     "ids": [
+      "B4"
+     ],
+     "name": "The voice behind the camera",
+     "verdict": "possible",
+     "reason": "Moving, and nearly everyone will one day want it, but two computer programs already find one person's voice in your files. It is not \"never done\", and they are too new to be \"tried but failed\"."
+    },
+    {
+     "ids": [
+      "B5"
+     ],
+     "name": "You used to",
+     "verdict": "falls",
+     "reason": "Its own inventor found both halves built, and it tells people what they know."
+    },
+    {
+     "ids": [
+      "B6"
+     ],
+     "name": "Eye and paper",
+     "verdict": "possible",
+     "needs_glasses": true,
+     "reason": "A real new help for people who draw, but it needs glasses, and wanting live correction is not shown."
+    },
+    {
+     "ids": [
+      "B7",
+      "B86"
+     ],
+     "name": "You are standing in a painting / Accidental old master",
+     "verdict": "strong",
+     "needs_glasses": false,
+     "reason": "One idea found twice: B86 is the better form and needs no glasses; B7 alone needs them. Everyone has the photos, nothing need be kept, and tomorrow's pair is a surprise. Deciding fact: a small maker already has both halves (Art Like This, Photos Like This), but you must pick the photo."
+    },
+    {
+     "ids": [
+      "B8"
+     ],
+     "name": "The paper book with a score",
+     "verdict": "falls",
+     "needs_glasses": true,
+     "reason": "Needs glasses, and in the one study read most readers said they do not like music while reading."
+    },
+    {
+     "ids": [
+      "B9"
+     ],
+     "name": "What Tom means",
+     "verdict": "possible",
+     "reason": "Funny, new and clear in one line, but about four friends use it up, and the chat must be got out of the messaging app."
+    },
+    {
+     "ids": [
+      "B10"
+     ],
+     "name": "What you haven't told her",
+     "verdict": "possible",
+     "reason": "A good turn of the idea, but it cannot hear what you said aloud, so it is wrong about the people closest to you."
+    },
+    {
+     "ids": [
+      "B11"
+     ],
+     "name": "You keep saying that",
+     "verdict": "falls",
+     "reason": "Looked into once, no evidence of wanting, and the nearest maker saw a 93% pattern fall to 0% when checked."
+    },
+    {
+     "ids": [
+      "B12"
+     ],
+     "name": "Lean",
+     "verdict": "possible",
+     "reason": "New, and heard on every guided drive without talk over the music. An old patent application with nearly this wording is unread, and complex junctions defeat it."
+    },
+    {
+     "ids": [
+      "B13"
+     ],
+     "name": "Walk towards your own music",
+     "verdict": "falls",
+     "reason": "The new door is already used, well and free, by an app with 1 rating, and byEar removed the same cause in 2020 without success. Nothing left is different."
+    },
+    {
+     "ids": [
+      "B14"
+     ],
+     "name": "What Was That?",
+     "verdict": "falls",
+     "reason": "The inventor's own test explained about 2 bangs in 12. The unclaimed part is the part with no answer."
+    },
+    {
+     "ids": [
+      "B15"
+     ],
+     "name": "The shelf that remembers",
+     "verdict": "falls",
+     "reason": "A thing on its usual shelf is not lost, and a working copy appeared this week."
+    },
+    {
+     "ids": [
+      "B16"
+     ],
+     "name": "The hall that speaks before the door shuts",
+     "verdict": "possible",
+     "reason": "Speaks first about an untagged thing it saw, which seems new, but it is a reminder at heart, needs a lens in the hall and covers one door."
+    },
+    {
+     "ids": [
+      "B17"
+     ],
+     "name": "How loud you were",
+     "verdict": "falls",
+     "reason": "Free private versions have existed for four years and almost nobody took them; nothing is different."
+    },
+    {
+     "ids": [
+      "B18"
+     ],
+     "name": "The dog that is only a sound",
+     "verdict": "strong",
+     "reason": "Exciting in one sentence, for one person alone, on a walk they take anyway, with ordinary earphones. Whether \"broadly useful\" is met rests on it being company and not a ten-minute trick."
+    },
+    {
+     "ids": [
+      "B19"
+     ],
+     "name": "What crosses this window",
+     "verdict": "possible",
+     "reason": "A fresh angle on sky apps, but many windows see little, and what reaches you is a notification."
+    },
+    {
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "verdict": "strong",
+     "reason": "Everyone hears adverts, earlier tools needed their own player, a station model or a microphone, and the phone's new sound route removes exactly that. Weak on breadth: one maker's newest phones, by special permission."
+    },
+    {
+     "ids": [
+      "B21"
+     ],
+     "name": "By the end you just see it",
+     "verdict": "possible",
+     "reason": "Real method and honest payoff, but why the old one died is a guess, and today's one-subject copies are ignored."
+    },
+    {
+     "ids": [
+      "B22"
+     ],
+     "name": "The take you never played",
+     "verdict": "possible",
+     "reason": "A beautiful idea, but players are a minority: 17% of US adults played in the past year."
+    },
+    {
+     "ids": [
+      "B23"
+     ],
+     "name": "One word through the years",
+     "verdict": "possible",
+     "reason": "Very moving and not found, but only for people with children on film, and speech recognition is weakest on small children."
+    },
+    {
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "verdict": "strong",
+     "reason": "Everyone has a bed and a remembered street, people already do it by hand (one film of the trick passed 2 million views), and no product was found, nor by my own search. The wall is thin: a talking assistant asked well can attempt it."
+    },
+    {
+     "ids": [
+      "B25"
+     ],
+     "name": "The spoon test, done by the phone",
+     "verdict": "possible",
+     "reason": "Over half of adults are tired some days and the answer comes the same afternoon. One nap is a noisy measure, so the honest answer may be \"cannot say\"."
+    },
+    {
+     "ids": [
+      "B26"
+     ],
+     "name": "The stranger's letter",
+     "verdict": "strong",
+     "reason": "The most original turn in the file: an assistant cannot do it when asked, because not knowing is the point. All rests on people failing to recognise their own trouble."
+    },
+    {
+     "ids": [
+      "B27"
+     ],
+     "name": "A week in the other life",
+     "verdict": "possible",
+     "reason": "New and imaginative, but few people have a move in mind, and messages about a train you are not on may tire by day two."
+    },
+    {
+     "ids": [
+      "B28"
+     ],
+     "name": "The Prompter",
+     "verdict": "possible",
+     "reason": "Useful to people who live in two languages, but a withdrawn Korean app sounds the same and must be read first."
+    },
+    {
+     "ids": [
+      "B29"
+     ],
+     "name": "The excuse-maker",
+     "verdict": "possible",
+     "reason": "Funny, instantly understood and unfound, for nearly every driver, but it needs an open microphone all drive and may be stale in two weeks."
+    },
+    {
+     "ids": [
+      "B30"
+     ],
+     "name": "Best of my takes",
+     "verdict": "possible",
+     "reason": "Everybody has a hard message to say, but the function exists for studios and a stumble is what makes an apology sound true. Same mechanism as B22."
+    },
+    {
+     "ids": [
+      "B31"
+     ],
+     "name": "News of your old life",
+     "verdict": "possible",
+     "reason": "Everyone has a past and a test found news for ten of twelve places, though most of it was noise. But a news alert or an assistant given the list does it, so \"never done\" is shaky."
+    },
+    {
+     "ids": [
+      "B32"
+     ],
+     "name": "Receive it first",
+     "verdict": "possible",
+     "reason": "New, told in one sentence and tried in a minute, but one can text oneself and no test shows that it helps anyone send."
+    },
+    {
+     "ids": [
+      "B33"
+     ],
+     "name": "The room that dings",
+     "verdict": "strong",
+     "reason": "Housework is nearly universal, cleaning as play has millions of players, and nobody was found doing it live. Changes the chore while it happens and is not a list."
+    },
+    {
+     "ids": [
+      "B34"
+     ],
+     "name": "The string picture",
+     "verdict": "falls",
+     "reason": "One evening's fun, a saving of minutes at best, and no sign of anyone wanting it."
+    },
+    {
+     "ids": [
+      "B35"
+     ],
+     "name": "Captions only when you would miss it",
+     "verdict": "possible",
+     "only_platform_owner_can_build": false,
+     "reason": "The broadest everyday need here, but most watching is on televisions, where only the maker can build it; an outsider has the laptop browser only."
+    },
+    {
+     "ids": [
+      "B36"
+     ],
+     "name": "The mirror that takes the itch away",
+     "verdict": "possible",
+     "reason": "Everyone itches and it looks like magic, but the proof is one study of about 20 men and a household mirror does it free."
+    },
+    {
+     "ids": [
+      "B37"
+     ],
+     "name": "The voice that walks around you",
+     "verdict": "falls",
+     "reason": "The core is untested, and people follow a voice well without turning to face it."
+    },
+    {
+     "ids": [
+      "B38"
+     ],
+     "name": "The sink story",
+     "verdict": "possible",
+     "reason": "Chores are universal and the cliffhanger is a good lure, but the walking versions are nearly unused and could add it."
+    },
+    {
+     "ids": [
+      "B39"
+     ],
+     "name": "Up next",
+     "verdict": "falls",
+     "reason": "It hands a tired person a duty in the place of a treat. It is a reminder in a new coat and reaches only computer watching."
+    },
+    {
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "verdict": "possible",
+     "reason": "Funny, wanted and now buildable, and the change touches the cause. But the only thing \"tried\" was a soldering recipe, which is thin as a failure."
+    },
+    {
+     "ids": [
+      "B41"
+     ],
+     "name": "How it ended",
+     "verdict": "falls",
+     "reason": "An assistant with a browser's history does it, and that history may hold only about 90 days."
+    },
+    {
+     "ids": [
+      "B42"
+     ],
+     "name": "The way you were going",
+     "verdict": "possible",
+     "reason": "A small help everyone would understand, but opening a map takes five seconds, and phones limit the all-day location it needs."
+    },
+    {
+     "ids": [
+      "B43"
+     ],
+     "name": "The city above your train",
+     "verdict": "falls",
+     "reason": "Only for cities with an underground: not the vast majority."
+    },
+    {
+     "ids": [
+      "B44",
+      "B49"
+     ],
+     "name": "The Song Lands When You Do / The last chord as you pull up",
+     "verdict": "possible",
+     "only_platform_owner_can_build": true,
+     "reason": "Found independently twice, same source and same moment. Everybody knows the feeling, but the music services own the sound, so for streamed songs only they can build it, and it is a feature."
+    },
+    {
+     "ids": [
+      "B45",
+      "B57"
+     ],
+     "name": "The same view / The Same Window",
+     "verdict": "strong",
+     "reason": "Found independently twice. Anyone with ten years of photos has it already and need keep nothing. My search found only tools that make you go back and shoot; Photos Like This finds the same tree in earlier years, but from a picture you choose, with no film."
+    },
+    {
+     "ids": [
+      "B46"
+     ],
+     "name": "The sun's appointment",
+     "verdict": "possible",
+     "reason": "The most poetic idea here, but one lovely act a year, and many homes have no useful window."
+    },
+    {
+     "ids": [
+      "B47"
+     ],
+     "name": "What colour was the door?",
+     "verdict": "possible",
+     "reason": "Good surprise for one person with nothing to look at, but any voice assistant can play it, and people without inner pictures get nothing."
+    },
+    {
+     "ids": [
+      "B48"
+     ],
+     "name": "Murmur",
+     "verdict": "possible",
+     "reason": "Exciting for those who love to sing. A Chinese product whose name means \"light singing\" is unread and may be it."
+    },
+    {
+     "ids": [
+      "B50"
+     ],
+     "name": "The cover is your life",
+     "verdict": "possible",
+     "reason": "Broad, alone and warm, with no effort after set-up. A hobby copy exists, and the play history comes late and by request."
+    },
+    {
+     "ids": [
+      "B51",
+      "B75"
+     ],
+     "name": "What your heart knew / What your heart did last night",
+     "verdict": "strong",
+     "reason": "B75 is a page of B51: its own failed relatives aimed at horror fans, and little has changed. B51 makes people want to look at once, and my search found no such app. It is only for owners of a watch with years of data."
+    },
+    {
+     "ids": [
+      "B52"
+     ],
+     "name": "The other side of the bed",
+     "verdict": "falls",
+     "reason": "The end of the earlier product could not be established and why it stayed small is a guess, so the \"tried but failed\" rule is not met; a loop is free."
+    },
+    {
+     "ids": [
+      "B53"
+     ],
+     "name": "The one you smiled at",
+     "verdict": "falls",
+     "reason": "The earlier try was an advertisement, no wanting was found, and the 66.5% came from electrodes and a live partner."
+    },
+    {
+     "ids": [
+      "B54"
+     ],
+     "name": "Did they change it?",
+     "verdict": "possible",
+     "reason": "Everyone eats and has had the suspicion, but the records are patchy and flip between countries, so false alarms are likely."
+    },
+    {
+     "ids": [
+      "B55"
+     ],
+     "name": "A full house",
+     "verdict": "possible",
+     "reason": "Exciting and wholly for a person alone, but canned laughter is disliked, and one laugh in the wrong second spoils a scene."
+    },
+    {
+     "ids": [
+      "B56"
+     ],
+     "name": "In two evenings",
+     "verdict": "falls",
+     "reason": "A site called Film Parts may already be it, an assistant names a stopping place, and pausing when tired works."
+    },
+    {
+     "ids": [
+      "B59"
+     ],
+     "name": "The Far Ear",
+     "verdict": "falls",
+     "reason": "A web page does the heart of it, and earphones have been able to do the rest since about 2020, so nothing is different now."
+    },
+    {
+     "ids": [
+      "B60"
+     ],
+     "name": "They're Off",
+     "verdict": "possible",
+     "reason": "Real charm in any queue, but imagination does it free, and raindrops are the hardest thing to follow."
+    },
+    {
+     "ids": [
+      "B61"
+     ],
+     "name": "The Kitchen Bird",
+     "verdict": "possible",
+     "reason": "The slow learning is a truly new touch, but it wants an always-open microphone and a person who whistles."
+    },
+    {
+     "ids": [
+      "B62"
+     ],
+     "name": "What's in the Box",
+     "verdict": "falls",
+     "reason": "A console party game already had the heart of it, and it is one more daily puzzle."
+    },
+    {
+     "ids": [
+      "B63"
+     ],
+     "name": "The dawn you slept through",
+     "verdict": "possible",
+     "reason": "A lovely minute at breakfast, but a free bird recorder with a sunrise mode is one screen away, and winter and city streets are silent."
+    },
+    {
+     "ids": [
+      "B64"
+     ],
+     "name": "One thing is wrong here",
+     "verdict": "possible",
+     "reason": "Very wide taste for such games, and every place is a new one, but it is a small twist on something that exists and is unused."
+    },
+    {
+     "ids": [
+      "B65"
+     ],
+     "name": "The hands' day",
+     "verdict": "falls",
+     "reason": "A tracker, which the brief leaves out, and a watch on the quieter hand misses much of it."
+    },
+    {
+     "ids": [
+      "B66"
+     ],
+     "name": "Elsewhere",
+     "verdict": "possible",
+     "reason": "The best of the three radio ideas and new on its own terms, but most drivers want words they understand."
+    },
+    {
+     "ids": [
+      "B67"
+     ],
+     "name": "The band falls in",
+     "verdict": "possible",
+     "reason": "Perhaps the most exciting sentence in the file and for everyone who hums. Whether a phone can follow a wandering hum in time is unshown."
+    },
+    {
+     "ids": [
+      "B68"
+     ],
+     "name": "Your own places, to sleep and work to",
+     "verdict": "possible",
+     "reason": "Material everyone holds, but the hand-made version has 0 ratings and a stock sea sounds better."
+    },
+    {
+     "ids": [
+      "B69"
+     ],
+     "name": "The barber chair",
+     "verdict": "falls",
+     "reason": "A niche pleasure by the inventor's own account."
+    },
+    {
+     "ids": [
+      "B70"
+     ],
+     "name": "True size",
+     "verdict": "strong",
+     "reason": "Anyone, alone, and exciting at the first whale. The old versions held a few dozen models; now any size in any sentence will do, and that touches the likely cause, though the cause is inferred."
+    },
+    {
+     "ids": [
+      "B71"
+     ],
+     "name": "Blindfolded",
+     "verdict": "falls",
+     "reason": "A trick for one evening by its inventor's own account; a quiet table gives it nothing to go on."
+    },
+    {
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts / The voice stays, the words go",
+     "verdict": "strong",
+     "reason": "Written down independently by three inventors. Falling asleep to talk is already a nightly habit for many, no other user is needed, and an assistant cannot do it. My search found an app of freshly made nonsense in a stock voice, but none that melts the show you chose."
+    },
+    {
+     "ids": [
+      "B73"
+     ],
+     "name": "The whisperer",
+     "verdict": "possible",
+     "reason": "New in form, but talking over a loved song may be hated, and the words need a licence."
+    },
+    {
+     "ids": [
+      "B74"
+     ],
+     "name": "The guesser you never answer",
+     "verdict": "possible",
+     "reason": "A true wonder that works with one phone, but one wonder, with no use after it."
+    },
+    {
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "verdict": "strong",
+     "reason": "Nearly everyone shouts at quizzes (94% in a publicity survey), the failed versions made you keep the score by hand or served one broadcaster, and a phone that hears both you and the programme removes exactly that."
+    },
+    {
+     "ids": [
+      "B77"
+     ],
+     "name": "The hole in the wall",
+     "verdict": "falls",
+     "reason": "People sit still before a television, and a still head sees a still picture. Ten recent makers of the effect have no users."
+    },
+    {
+     "ids": [
+      "B78"
+     ],
+     "name": "In tune with the song",
+     "verdict": "possible",
+     "reason": "Charming, but it needs a computer, and people who work to music often want less sound."
+    },
+    {
+     "ids": [
+      "B80"
+     ],
+     "name": "The bird table",
+     "verdict": "possible",
+     "reason": "Broad taste and nothing lost if ignored, but the nearest widget has no visible users after eight months."
+    },
+    {
+     "ids": [
+      "B81"
+     ],
+     "name": "At its true speed",
+     "verdict": "possible",
+     "reason": "The need is shown by dated mailings, but nobody knows why the 2017 app closed, so \"what is different\" is a guess."
+    },
+    {
+     "ids": [
+      "B82"
+     ],
+     "name": "Coming into focus",
+     "verdict": "possible",
+     "reason": "Simple, for everyone and alone, but the phone's own memory widget gives the picture at once, and similar guessing games are unused."
+    },
+    {
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "verdict": "strong",
+     "reason": "Nearly everyone can feel it, and the child whose birthday you know dates the print, which is a clever and new key. It is not a fair \"tried but failed\", because the failed apps compared small siblings; an unread project may have done the rest."
+    },
+    {
+     "ids": [
+      "B84"
+     ],
+     "name": "Who gave you that word",
+     "verdict": "falls",
+     "reason": "Its central claim will often be false: the word was heard long before anyone typed it."
+    },
+    {
+     "ids": [
+      "B85"
+     ],
+     "name": "The old way home",
+     "verdict": "possible",
+     "only_platform_owner_can_build": true,
+     "reason": "Strong feeling and well-shown habit, but one firm owns the pictures and offers no request by date, so only it can build this."
+    },
+    {
+     "ids": [
+      "B87"
+     ],
+     "name": "The tune in what she said",
+     "verdict": "possible",
+     "reason": "Songify's joke wore off, and leaving the voice alone touches that. A very large music maker is one step away, and the charm may fade after five clips."
+    },
+    {
+     "ids": [
+      "B88"
+     ],
+     "name": "The pen comes back",
+     "verdict": "falls",
+     "reason": "Few people hold many old papers, and once a letter has written itself it has been seen."
+    }
+   ],
+   "ranking": [
+    {
+     "rank": 1,
+     "ids": [
+      "B72",
+      "B79"
+     ],
+     "name": "Talk that melts",
+     "group": "never done",
+     "why": "A habit many people already have every night, alone, with nothing to set up or keep. Three inventors reached it separately. It can be sold with a thirty-second sample.",
+     "deciding_question": "Do ten people who sleep to podcasts fall asleep sooner, or at least choose it again on the third night, or does half-understood speech keep them awake?"
+    },
+    {
+     "rank": 2,
+     "ids": [
+      "B86",
+      "B7"
+     ],
+     "name": "Accidental old master",
+     "group": "never done",
+     "why": "Everyone's own photos, a daily surprise, made to be shown but whole without sharing. The old selfie craze shows the pull.",
+     "deciding_question": "Run over one real library of 10,000 photos, are the best thirty pairs startling, and does Art Like This already choose photos by itself?"
+    },
+    {
+     "rank": 3,
+     "ids": [
+      "B24"
+     ],
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "why": "A free trick that many people already pass on, turned into something that knows your real street. Bedtime is universal.",
+     "deciding_question": "Is there any sleep app or voice skill, on the Android store or in Chinese or Korean, that leads you along your own route?"
+    },
+    {
+     "rank": 4,
+     "ids": [
+      "B76"
+     ],
+     "name": "Called It",
+     "group": "tried but failed",
+     "why": "The cleanest match to the \"tried but failed\" rule in Part B: common habit, unused hand-scoring apps, and a change that removes the hand scoring.",
+     "deciding_question": "From a sofa with the set on, does a phone catch enough of the shouted answers to score one real quiz fairly?"
+    },
+    {
+     "rank": 5,
+     "ids": [
+      "B45",
+      "B57"
+     ],
+     "name": "The Same Window",
+     "group": "never done",
+     "why": "Found twice. The film is already lying in the library of anyone who photographs the same garden or window.",
+     "deciding_question": "In twenty ordinary libraries, how many hold at least three views with ten usable pictures, and do the big photo services already make such films unasked?"
+    },
+    {
+     "rank": 6,
+     "ids": [
+      "A1"
+     ],
+     "name": "Since when?",
+     "group": "never done",
+     "why": "The only one of these whose \"never done\" has survived a fresh researcher. Useful to anybody, and an answer nobody could get before.",
+     "deciding_question": "For an ordinary spot on a face, in how many of ten real libraries can it give a dated answer?"
+    },
+    {
+     "rank": 7,
+     "ids": [
+      "B20"
+     ],
+     "name": "The adverts turn to rain",
+     "group": "tried but failed",
+     "why": "A universal annoyance, a delightful answer, and a real new door.",
+     "deciding_question": "Will the phone maker grant this sound permission to an advert silencer, and do the main radio and podcast apps let their sound through?"
+    },
+    {
+     "rank": 8,
+     "ids": [
+      "A3"
+     ],
+     "name": "Get back the pictures you are not in",
+     "group": "tried but failed",
+     "why": "Real need with survey figures, two real failures with known causes, and a change that touches one of them.",
+     "deciding_question": "Of twenty people who send the drafted message, how many get at least one picture back?"
+    },
+    {
+     "rank": 9,
+     "ids": [
+      "B51",
+      "B75"
+     ],
+     "name": "What your heart knew",
+     "group": "never done",
+     "why": "Hard not to want to see your own top ten. The data is already there and needs no keeping.",
+     "deciding_question": "In five real watch histories, are the ten still-sitting peaks events that people recognise, or coffee, colds and loose straps?"
+    },
+    {
+     "rank": 10,
+     "ids": [
+      "B26"
+     ],
+     "name": "The stranger's letter",
+     "group": "never done",
+     "why": "Truly new, for one person alone, and not something a chat window can give.",
+     "deciding_question": "Do people fail to recognise their own disguised trouble, yet find the advice still fits? And what is the unread project solodox?"
+    },
+    {
+     "rank": 11,
+     "ids": [
+      "B70"
+     ],
+     "name": "True size",
+     "group": "tried but failed",
+     "why": "Child, reader or shopper, anyone can use it at once, and the endless shelf answers the small shelf that failed before.",
+     "deciding_question": "Why did use of the 3D animals fall away: was the shelf too small, or was looking three times enough?"
+    },
+    {
+     "rank": 12,
+     "ids": [
+      "B33"
+     ],
+     "name": "The room that dings",
+     "group": "never done",
+     "why": "Takes a chore nearly everyone has and makes it feel like the game people pay for.",
+     "deciding_question": "Can a fixed phone tell tidied from moved well enough that the note sounds at the right moment?"
+    },
+    {
+     "rank": 13,
+     "ids": [
+      "B18"
+     ],
+     "name": "The dog that is only a sound",
+     "group": "never done",
+     "why": "The most joyful idea for a walk, with no screen and no guilt.",
+     "deciding_question": "With ordinary earphones, does the dog seem to be beside you, and do people ask for the second walk?"
+    },
+    {
+     "rank": 14,
+     "ids": [
+      "B83"
+     ],
+     "name": "Exactly your age",
+     "group": "never done",
+     "why": "A picture that arrives on the very day has an emotional force the others lack, and the dating trick is new.",
+     "deciding_question": "What does the project recollection already do, and does any scanning service send the picture when the age is reached?"
+    },
+    {
+     "rank": 15,
+     "ids": [
+      "B40"
+     ],
+     "name": "Turn him down",
+     "group": "tried but failed",
+     "why": "Makes people laugh and want it, and answers a real tiredness.",
+     "deciding_question": "Is there any real product, not a recipe, that tried this and failed, and does a phone know the voice within two seconds?"
+    }
+   ],
+   "never_done_list": [
+    "B72",
+    "B86",
+    "B24",
+    "B57",
+    "A1"
+   ],
+   "tried_but_failed_list": [
+    "B76",
+    "B20",
+    "A3",
+    "B70"
+   ],
+   "overall": "This is a charming set more than a useful one: most entries are lovely for an evening, and \"broadly useful\" is the word they fail most often. The best share one shape, something already lying in your own photos, nights or habits that no one had thought to hand back to you, and several were reached by two or three inventors separately (B72 with B79, B45 with B57, B44 with B49, B7 with B86, B51 with B75). On the person's words five pass for \"never done\" and four for \"tried but failed\" (B70 with a reservation, because the cause of the old failure is inferred), so the second list should be given as four unless a researcher finds a real failed product behind B40. Of those five only A1 has had its \"never done\" tested by a fresh researcher, and about half of such claims have fallen before, so I would expect two or three of the five to stand after a proper search. The nearest danger to both B86 and B57 is one small maker (Art Like This, Photos Like This), and that is where I would send the first researcher; my own five searches were a light check and prove nothing absent."
+  }
+ }
+}
