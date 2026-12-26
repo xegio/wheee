@@ -6,6 +6,8 @@ How rows were chosen: 20,909 papers fetched, 5,928 of them say in the abstract t
 
 A few most cited rows (up to about 1,000 citations) set aims for a kind of product and not one product; they are coded by that kind.
 
+Counts: 565 rows. B 37, P 61, L 177, A 37, U 54, T 67, N 84, G 35, K 13.
+
 - VizWiz: nearly real-time answers to visual questions (UIST 2010) | 1038 citations | L
 - Developing a context-aware electronic tourist guide: some issues and experiences (CHI 2000) | 1033 citations | L
 - Design requirements for technologies that encourage physical activity (CHI 2006) | 1005 citations | T

@@ -2,7 +2,7 @@
 
 One line per row: name | years | what it did | code. Codes: B business, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T planner or tracker, N narrow, G game, media or content, K keep, K? looked at more closely.
 
-Rows: 624. B 65, P 150, L 199, A 31, U 40, T 5, N 33, G 92, K or K? 9. Years with a question mark come from memory and were not checked. In the sections by country, rows marked [memory] were in no list that was opened: 32 of them.
+Rows: 624. B 65, P 150, L 199, A 31, U 40, T 5, N 33, G 92, K or K? 9. After the closer look: L 204, A 32, U 41, N 35, K 0, the rest unchanged. Years with a question mark come from memory and were not checked. In the sections by country, rows marked [memory] were in no list that was opened: 32 of them.
 
 The codes are a judgement from the register's own line, not from a search on each row.
 
@@ -381,7 +381,7 @@ The codes are a judgement from the register's own line, not from a search on eac
 - Modajenik | 2011 | clothes | L [memory]
 - Pabbuc | 2000s | shoes | L [memory]
 - Paramini | 2010s | baby sales | L [memory]
-- Haberturk list: 17 further shops shown only as pictures without a name in text | 2000-2017 | small online shops | L
+- Haberturk list: about 25 further shops, not named or not read | 2000-2017 | small online shops | L
 - 0.facebook | 2010-2010s | Facebook with no data charge | L
 
 ## Israel

@@ -1,3 +1,853 @@
 # Wishes in Chinese: ledger
 
-Work in progress.
+806 rows. Notes: [wishes-zh.md](wishes-zh.md).
+
+Form: the wish | how many people | code. Codes: B = business, developers, one trade. P = worthless unless others join. L = a product with many users does it. A = a general assistant or the phone does it when asked. U = one voice. T = list, planner, tracker, reminder. N = narrow; N* = a thing or material, not software. G = game, catalogue, content. K = keep. K? = kept for a closer look, then dropped; the notes say why for the best of them.
+
+Counts: L 393, T 205, B 66, G 53, P 29, K 23, A 18, N 14, U 5. Total 806.
+
+**How far to trust the codes.** Part 1 (134 rows) was coded one by one after reading the wish. Part 2 (672 rows, marked R) was coded by a word rule on the title, for example "bookkeeping" gives T and "novel" gives G, and then read through by eye, not corrected row by row. A rule row can be wrong. In particular L in part 2 is the rule's default for a request for a common kind of program, and no search was made for each one. 68 titles that the rule could not place were left out and are not counted.
+
+**The numbers.** V2EX and Douban: replies. Appinn: views. Zhihu: votes, added over the answers in the dataset, which holds only answers with 50 votes or more. "thread 190" means the wish is one reply in a thread with 190 replies, and has no count of its own.
+
+## Part 1. Wishes read and coded one by one (134)
+
+
+### V2EX 348721: what do you want on your phone that it does not have? (190 replies, 2017)
+
+- battery that never needs charging | thread 190 | N*
+- dual SIM and a memory slot | thread 190 | L
+- start chats with single women nearby automatically | thread 190 | P
+- record calls with one tap, photograph with the screen off | thread 190 | L
+- answer nuisance calls itself and play loud music at them | thread 190 | L
+- see how long each app was used | thread 190 | L
+- set any song as ringtone without a computer | thread 190 | L
+- feed fake data to apps that demand permissions | thread 190 | L
+- turn a recording into a funny remix | thread 190 | L
+- lock every app behind a fingerprint | thread 190 | L
+- filter fraud and junk text messages | thread 190 | L
+- weather compared with yesterday, and what was worn yesterday | thread 190; same wish in V2EX 898708 | L
+- open an app at once, without the splash screen, with cold fingers | thread 190 | L
+- vibrate when the other side picks up | thread 190 | L
+- automatic daily check-in for small coins | thread 190 | U
+- control the phone by thought | thread 190 | N
+- offline speech recognition for every app | thread 190 | A
+
+### V2EX 678222: I quit, what app would you like? (177 replies, 2020)
+
+- hide things already seen when the same search is made again (shops, novels) | thread 177 | K?
+- long background recorder that works like a dashcam and keeps the last hours | thread 177 | K?
+- fridge that knows what is in it by camera and barcode | thread 177 | T
+- menu for the day from taste and portions, with local prices | thread 177 | A
+- post to every blog platform at once | thread 177 | B
+- describe and store who is related to whom at work | thread 177 | N
+- comments from one music service shown on another | thread 177 | U
+- scan a barcode, get value, origin and a recommendation | thread 177 | L
+- count the days of a love affair, both must install | thread 177 | P
+- turn payment screenshots into a ledger | thread 177 | T
+- block recalled messages and read marks at work | thread 177 | N
+- computer parts shown in 3D before building | thread 177 | N
+- eye rest breaks on the tablet | thread 177 | T
+- simulate extensions in the tablet browser | thread 177 | N
+
+### V2EX 231889, 195553, 223195, 481609, 34898, 262233, 404899
+
+- how to do any government errand, in steps | thread 14 | A
+- make notes on any web page without losing the layout | thread 14 | L
+- a smart gravestone with pictures and a like button | thread 63 | U
+- a door without lock or handle, opened by a tablet | thread 63 | L
+- harmonica-style holder that frees the hands from the phone | thread 63 | L
+- make any wired device wireless | thread 63 | L
+- decide each day where and what to eat | thread 116; V2EX 748487 has 99 replies | A
+- search the full text of everything ever seen in the browser | thread 116 | K?
+- search local and web files in one box | thread 116 | L
+- learn words that look alike together | thread 116 | L
+- fake incoming call that plays a recorded voice | thread 129 | L
+- filter notifications by rule on the iPhone | thread 129 | L
+- alert when a stranger joins the home network | thread 129 | L
+- a ruler on the screen | thread 129 | L
+- photo with date and note printed on it | thread 129 | L
+- read a QR code without opening it | thread 129 | L
+- a phone that thinks some things through for me | thread 27 | A
+- wallpaper that follows the phone case | thread 32 | U
+
+### V2EX 1012973 and 1049288: more wish threads (68 and 287 replies, 2024)
+
+- the halfway point by public transport for friends who meet | thread 68 and 287 | P
+- what can I cook from what I have | thread 68 | A
+- a list of programs with filters: free, offline, no login | thread 68 | A
+- change one thing in a photo by asking | thread 68 | A
+- of these near-identical pictures, which one is sharpest? | thread 68 | L
+- record every payment by itself, bank, cards and transit | thread 287 | T
+- did Lu Xun really say that? Is this story true? | thread 287 | A
+- an app that puts me to sleep by hypnosis (asked twice) | thread 287 | L
+- disable shake-to-open adverts | thread 287 | L
+- correct my spoken English | thread 287 | A
+- pause and blur the TV when the child sits too close | thread 287 | N
+- find a free parking place nearby | thread 287; V2EX 667134 has 23 | P
+- all parcels of the family in one place | thread 287 | L
+- back up every post on every platform and move it | thread 287 | K?
+- a phone app a 70-year-old can use without thinking | thread 287 | L
+- tell me when the last bus really comes and how to get home | thread 287 | L
+- share membership cards with strangers | thread 287 | P
+- move a phone number from all accounts to a new one | thread 287 | K?
+- karaoke pictures from the words of a song | thread 287 | A
+- live voice interpreting | thread 287 | A
+- which shares gain from today's news | thread 287 | A
+- tell me each day what I should do | thread 68 | T
+
+### V2EX: single threads read whole
+
+- find the mosquito in the room with the camera (226089) | 92 replies | K
+- drive mosquitoes away or lure them with the phone (125052) | 11 replies | L
+- haircut without selling, waiting or talking (466080) | 88 replies | K?
+- jeans that keep shape and colour (536750) | 148 replies | N*
+- blind-box lunch: choose and order for me (748487) | 99 replies | A
+- meet the dead again through old recordings (65 replies, 281063) | 65 replies | L
+- nuisance callers get a machine that chats with them (163146) | 22 replies | L
+- hear my own microphone in my earphones (258273) | 18 replies | L
+- retake an old photo from the same place (452415) | 11 replies | K?
+- glasses that ring when a short-sighted person cannot find them (515749) | 0 replies | K?
+- only let one voice through the noise (455149) | 16 replies | L
+- even out the loudness of everything that plays (641567) | 11 replies | L
+- find things inside apps, across apps (688531; also 1021877) | 10 and 10 replies | K?
+- use up the data allowance that expires tonight (232252) | 61 replies | U
+- personal information screen on the desk (524980) | 73 replies | L
+- sort the good photos from a trip (980257) | 0 replies | L
+- which credit card gives the longest credit today (476073) | 16 replies | A
+- homes within a fixed travel time of my work (372487) | 12 replies | L
+- learn Hokkien (346522) | 55 replies | L
+- review site for snacks (886454) | 30 replies | P
+- alarm for bad tap water (1146004) | 0 replies | N*
+- wake me only for messages that matter (387101) | 18 replies | L
+- draw a word or picture with a running route (671631) | 15 replies | L
+- place histories side by side in time (562439) | 25 replies | G
+
+### Zhihu: whole questions read in the dataset (votes = sum over the answers held, each answer has 50+)
+
+- mosquito hums in the dark, light on, cannot find it (35376374) | 18,147 votes, 26 answers | K
+- the same, asked again (24320021, 23761555, 1941880024006374631) | 7,545 votes, 30 answers | K
+- why does the mosquito hum just as I fall asleep (318956095) | 31,142 votes, 7 answers | K
+- automatic finder and killer for mosquitoes in a room (25272520); what radar would find one (628281297) | 449 votes, 1 answer; none held | K
+- how does a man tell the barber what he wants (27019406) | 85,831 votes, 33 answers | K?
+- being talked into things by barbers (32092633) | 54,149 votes, 56 answers | K?
+- weigh yourself on a phone (364279082) | 5,826 votes, jokes | N
+- old man cannot leave the picture feature while calling 120 (2081520300924069807) | 52,270 votes, 48 answers | L
+- apps' shake-to-open adverts: how to turn them off (604272136) | 7,961 votes, 14 answers | L
+- is the phone listening to us? (278139455, 38284774) | 48,735 votes, 45 answers | K?
+- how can I get out of my filter bubble (493477576, 424898089) | 32,051 votes, 51 answers | K?
+- parents glued to their phones (60306346) | 7,305 votes, 8 answers | P
+- undo on the phone, like Ctrl+Z (565070564) | no answer with 50+ votes | K?
+- tell me what I sleep-talk (361023688) | 86,905 votes, stories | L
+- girlfriend says one thing and means another: translator | 1,898 votes | A
+- try clothes on my own scanned body | 172 votes | A
+- hair-braiding machine | 457 votes | N*
+- no keys at all, everything opens by finger | 2,036 votes | L
+- show the password rules at the login box | 2,520 votes | B
+- one messenger that talks to all others | 1,056 votes | P
+- blocked people vanish everywhere, also from others' threads | 190 votes; Douban 330523262 has 66 replies | K?
+- send my position when I call the emergency number | 90 votes | L
+- tree of all human knowledge, with my own lit branches | 102 votes | T
+- better umbrella; pan; quilt; bed; battery | 77 to 2,323 votes each | N*
+- laws and public offices (asset lists, leave, heating) | 143 to 3,544 votes each | P
+- dream or inner film shown as pictures | 273 votes | A
+- anti-dawdling machine that knows I am not studying | 927 votes | T
+- alarm when someone copies my article | 941 votes | B
+
+### Douban: single wishes
+
+- a phone that can be used with the eyes shut (283938843) | 44 replies | K?
+- one celebrity gone from every app (269791287) | 21 replies | K?
+- block words in Douban (505405027) | 16 replies | K?
+- prove that a diary page was written that day (305416486) | 34 replies | N
+- power-off at bedtime that cannot be undone (264328639, 310186750) | 19 and 38 replies | L
+- stop old people installing junk (257276439) | 23 replies | L
+- sound that is shut out completely (202327247) | 51 replies | L
+- machine that washes hair (301831646) | 30 replies | N*
+- switch any air conditioner (256486538, 268148313) | 28 and 18 replies | L
+- when did I last do this? (334861839) | 22 replies | T
+- an app to let off steam that nobody can answer (256654051) | 65 replies | T
+
+## Part 2. Thread titles by replies or views, coded by rule (672)
+
+
+### V2EX, by replies (286)
+
+- 辞职了打算在家写 app 休息下， iOS/macOS 都可以，有啥想要的功能不？ | 173 | L R | 678222
+- 你在 macOS 下用哪个输入法？ | 131 | L R | 387948
+- 迫于辣鸡百度输入法，求个好用的手机端输入法 | 123 | L R | 598884
+- [Windows]有不流氓的中文输入法推荐吗？ | 118 | L R | 458046
+- 求一款 mac 上好用的下载工具 | 109 | L R | 664008
+- 有没有真正匿名的聊天工具？ | 98 | P R | 638353
+- 有没有办法，可以屏蔽国产 app 启动时加载的广告？ | 98 | L R | 243320
+- 求一个可以代替微信或 QQ 之类的 APP 用作工作内部交流 | 88 | L R | 581191
+- win 有没有什么好用的能放弃 xx 卫士的好软件 | 88 | L R | 162293
+- ios 上有没有好用的看小说 app | 88 | G R | 594013
+- 三个屌丝做了一个免费轻量级的 bug 管理工具，不知道有没有人用 | 87 | B R | 246796
+- 现在所有 app 都有启动广告,有没有感觉像苍蝇? | 85 | L R | 408074
+- 新买的 mac，建议安装哪些 app？ | 85 | L R | 485329
+- 有没有办法自动下载健康码然后上传到打卡软件？快被逼疯了 | 83 | T R | 836899
+- V2EX 为什么不采用sina app，有没有可能性移植到sina engine上去？ | 73 | L R | 3762
+- 有好的记账软件推荐吗 | 69 | T R | 473132
+- 现在最方便的类似"个人网站"+"笔记本"的组合有没有？ Windows Live Writer？ Notion？各种笔记 | 67 | T R | 737328
+- 有没有那种能让手机快速发热的 APP？ | 67 | L R | 314720
+- 为什么没有和苹果完全一样硬件的笔记本电脑 | 67 | T R | 620555
+- 求助有没有软件看起来像是安装了 360 卫士的样子 | 65 | L R | 404489
+- 求一款简单记账软件 | 65 | T R | 439400
+- 目前国内外有哪些比较好的模拟中学实验的软件？如果找不到好用的，有没有人有兴趣来造个轮子？ | 63 | L R | 292709
+- 国内的 Android 应用市场哪个是你最愿意推荐的？ | 63 | L R | 119859
+- 有没有人愿意开发一款 APP 用以跑光即将过期的流量 | 61 | L R | 232252
+- 有没有一款可以定时精确到秒的闹钟 app | 60 | T R | 527464
+- 开脑洞开发了个 iOS App，可以给手机桌面留白。 | 60 | B R | 350931
+- 万能的 V2 我想知道 iPhone 有没有隐藏照片视频的 app | 60 | L R | 543167
+- 终端软件 大家有什么核心需求吗？ | 59 | B R | 1205213
+- 有没有浏览器插件可以把视频教程直接变成文本？ | 58 | L R | 782409
+- 求一款聊天软件，不知道有没有，要求如下 | 57 | P R | 162328
+- 开发的 iOS App 只自己用，有没有办法能让 App 一直能用，就是绕过证书问题（主要是觉得没必要出那 99 刀） | 57 | B R | 540295
+- 求一款特别好用的随身记账 app | 55 | T R | 331257
+- 大家有没有Mac下想买，但又由于各种原因没买的软件么？ | 55 | L R | 26899
+- 为什么没有学习闽南语的 App.. | 55 | L R | 346522
+- 有没有这样通知类的 app，如果开发一个你会用吗 | 54 | L R | 895296
+- 想做一个影院/视频 app 有没有钱途 | 54 | L R | 540652
+- iPad 有什么必装软件可以推荐吗 | 54 | L R | 471022
+- 请问有没有 win10 能用的解决 dns 污染的工具？ | 53 | L R | 668074
+- 求一款能批量修改图片大小的软件，如果顺带压缩就更好了 | 53 | L R | 515669
+- 求一个 iOS 软件，可以播放 NSA（家庭云存储）上面的图片和视频 | 53 | L R | 170285
+- 有没有能做 APP 的。做个上门服务的 APP | 53 | L R | 509918
+- windows 下拼音输入法，除了 google 和搜狗外，有没有推荐 | 48 | L R | 464538
+- 求一款比较专业的 ftp 软件 | 46 | L R | 463222
+- 有没有什么 app 可以提示起身活动，不要坐太久？？ | 46 | L R | 200695
+- 做一个网站/APP 送给妹子, 有没有什么好的点子或者参考? | 46 | L R | 483986
+- Android 国产手机输入法有没有推荐的？ | 45 | L R | 505624
+- 迫于入坑了 IOS，有没有好用的 app 和游戏推荐 | 44 | G R | 628580
+- 有没有魔改后的搜狗拼音输入法，最好公开魔改内容 | 44 | L R | 383881
+- 一直找不到适合自己的笔记应用，为什么没有“完美”的笔记应用？ | 44 | T R | 600750
+- 有没有这种收到短信立即转发的应用？ | 42 | L R | 95548
+- 有没有能彻底禁止手机安装 APP 的办法 | 42 | L R | 857860
+- 有没有真正的跨平台聊天软件？ | 42 | P R | 340707
+- 有没有一个软件可以打开所有格式的文件？ | 42 | L R | 721412
+- 截图软件有没有不冻屏的？ | 42 | L R | 391596
+- #有没有好的简洁的输入法呢？推荐推荐吧？ | 42 | L R | 268095
+- utool 好用不 有没有类似更好的软件 | 41 | L R | 849607
+- 一个我觉得挺有用的点子，不知道有没有这样的 app 了，一句话来说就是在到达指定位置后发出提醒 | 40 | T R | 619597
+- 这社会到底怎么了，连快递单打印软件都要收费。求一款开源的快递单打印软件 | 39 | B R | 599364
+- 求一款干净的来电黑名单软件 | 39 | L R | 425521
+- 有没有神器，可以将整个文件夹里的图片截成一张图片 | 38 | L R | 234377
+- 寻一个有经验的 iOS 工程师一起合作开发一个 App | 38 | B R | 288769
+- 哪个软件可以截出这样的带阴影的背景透明的窗口截图呢？ | 38 | L R | 19147
+- Windows 下有没有啥好用的流量监控工具？ | 38 | L R | 333637
+- Mac OS X 下有没有比较方便的输入法呢？ | 38 | L R | 110250
+- 有没有简介好用的倒数日（纪念日）app | 37 | T R | 680516
+- 想要个深度阅读的东西 | 36 | G R | 34536
+- 寻找一款“基于特定条件，自动切换情景模式”的手机应用 | 36 | L R | 886645
+- 有没有这么一个 OS X 软件，可以快速切换工作环境 | 35 | L R | 203090
+- 有没有用来追美剧的 App？ | 35 | G R | 384555
+- 大家觉得,日常生活中随手记账有必要吗?{顺便求推荐一款APP,支持支付宝账单导入的} | 35 | T R | 92023
+- 目前手机耳机有没有外置音效增强的插件（硬件，非软件）？ | 34 | L R | 365899
+- 求助：有没有人抓包过掌上电力这个 APP？ | 34 | B R | 556405
+- 有没有玩滑板或者对街头运动比较感兴趣的呢？在做一个针对滑手的 App！ | 34 | L R | 149276
+- iPhone 上有没有这样的加密软件？ | 34 | L R | 429283
+- 求一个自动转发短信的安卓 APP | 33 | L R | 391054
+- 有没有类似 Pocket 这样的软件 | 33 | L R | 216153
+- 有没有不发红包不搞营销活动没有启动 splash 图片的国产良心 app？ | 33 | L R | 256729
+- 到底有没有一个 app 可以拍照把照片存在 app 里，不存到相册里 | 33 | L R | 739087
+- 求一款记账软件 | 32 | T R | 485844
+- 有没有跨浏览器的收藏夹插件？ | 32 | L R | 451993
+- 有没有像抢火车票那样的医院挂号 APP？或者 web 端？ | 32 | L R | 449459
+- 有没有什么体重秤可以自动把数据同步到 iOS 健康 app 的？ | 32 | L R | 711144
+- 有没有 Win 下好用的 OCR 工具推荐？ | 32 | L R | 429592
+- 如果有离线对讲机 App 手机端 | 32 | P R | 160521
+- 用 Jekyll(Octopress) 写博客，有没有什么方案可以把这个 markdown 文件做同步到 Dropbox | 31 | B R | 118612
+- 有没有这样一款旅行类的 app？ | 31 | L R | 688751
+- 求个 macOS 能替代 utorrent 的 torrent 软件 | 30 | L R | 601606
+- 有什么轻量一点的同步软件吗？顺便推荐一款 markdown 软件 | 30 | B R | 565446
+- 为什么没有人做一个零食评测网站呢？ | 30 | P R | 886454
+- macOS 上的邮件 App 有没有简单优雅收发 Gmail、Outlook 邮件的方式？ | 30 | L R | 445563
+- 有没有可以根据地点提示的待办事项的软件? | 29 | T R | 405894
+- 有没有什么 APP 能配合大王卡一起使用，能够保证腾讯的流量都允许通过，非腾讯的流量就禁止 | 29 | L R | 385692
+- 请问大佬们，有没有可以整点提醒的安卓 app。我只需要滴一声就好。 | 28 | T R | 451837
+- 请问在 Mac App Store 里有没有推荐的 卸载清理软件？ | 28 | L R | 588969
+- 有没有可能在别人的一个小程序上增加收款功能? | 28 | B R | 667319
+- 有没有可能做一个硬件级的远程电脑控制装置？ | 28 | L R | 758654
+- 付费求一个能抓包分析 app 的源 ip 的程序猿， | 28 | B R | 275244
+- 有没有这样的阅读软件 | 27 | G R | 630380
+- 有没有旧手机改监控摄像头的 app？ | 27 | L R | 878296
+- 有没有安卓系统的电纸书，可以随便安装 app 的那种 | 27 | L R | 471939
+- 有没有什么比较稳定的正向代理软件 | 27 | B R | 671215
+- 当服务端没人做，怎么接 android 项目外包 | 27 | B R | 246566
+- 在国内，良心软件（企业）有没有可能把流氓软件（企业）给打趴？ | 27 | B R | 307419
+- 目前电脑有没有监听音频，然后进行实时翻译的软件？ | 26 | L R | 477357
+- 求一款短信转发软件,非 ifttt | 26 | L R | 393973
+- 求一款 Mac 窗口管理软件, 支持 3/4 覆盖 | 26 | T R | 867634
+- 有没有这种软件，在 mac 和 win 之间共享剪贴板 | 26 | L R | 136464
+- 有没有这样一种用程序来玩的游戏 | 26 | G R | 209484
+- 有没有这样一款 APP？ | 26 | L R | 545414
+- 有没有好用的人脉经营类 APP 推荐？ | 26 | P R | 761658
+- 有没有一款能记录今天做了哪些事项的 app？ | 26 | T R | 648170
+- 寻狗类 APP，有可行性吗？ | 26 | L R | 175681
+- win to go 怎么安装？有没有使用过的，对硬件有啥要求？ | 26 | L R | 767773
+- Windows 有没有类似于 chrome 时时抓包当前 http 请求的软件？ | 26 | B R | 509909
+- Mac 有没有限制 CPU 频率的功能或者软件？类似 Win 的节能，平衡，高性能 | 26 | L R | 494821
+- 有没有这种接口中转的服务？ | 25 | B R | 758881
+- 有没有软件可以快速打开 word 文档 | 25 | L R | 498342
+- 有没有哪款软件可以记录打卡时间的 | 25 | T R | 289655
+- 有没有一种方法能检测 app 应用图标 | 25 | L R | 835540
+- 有没有一款简单的记账 APP， IOS | 25 | T R | 341301
+- 打算入 6s Plus，有什么需要注意的吗？（主要是加不加 Apple Care） | 25 | L R | 321877
+- iPhone 有没有不闪退的第三方输入法？ | 25 | L R | 602203
+- 请问各位 V 大有没有什么开源 APP 分享一下？详情见正文： | 24 | B R | 288573
+- 有没有一款根据位置或 wifi 自动启动某 app 的软件？ | 24 | L R | 246711
+- 有什么好用的 app 软件或者游戏可以推荐一下😁 | 24 | G R | 437487
+- 提个需求：我有很多Excel表格中的数据，还有规定好的报告模板，有没有自动化软件可以实现自动出报告的？ | 24 | L R | 92418
+- 寻找 app 开发外包的建议 | 24 | B R | 480658
+- 安卓手机端有没有基于 ADB 的投屏控制软件？ | 24 | L R | 632788
+- 关于安卓的某些 APP，不小心点到了就开始自动下载，有没有什么好的办法可以在下载前阻止？ | 24 | L R | 567296
+- windows 有没有好用的桌面搜索软件？ | 24 | L R | 627692
+- V 友们， Win 下有没有什么好用的悬浮工具条软件推荐 | 24 | L R | 535684
+- Clover 居然恶心成这样？有没有类似的轻量级替代软件？ | 24 | L R | 331063
+- 请问 ios 上有没有这样的 app, 可以隐藏其他的 app。 | 23 | L R | 239336
+- 有没有软件能识别照片是否 PS 过？ | 23 | L R | 145545
+- 有没有什么办法限制设备使用热点的流量使用 | 23 | L R | 255467
+- 有没有 开源的聊天工具 | 23 | B R | 73461
+- 哪个杀毒软件的自我保护最强？ | 23 | L R | 661754
+- 为什么没人做租车位的 app | 23 | P R | 667134
+- windows下有没有类似于things这种简单的GTD软件?不要网页版的 | 23 | T R | 16786
+- iPhone 上双拼输入法大家都用的哪个？ | 23 | L R | 342941
+- 求一款视频编辑软件 | 22 | L R | 71151
+- 求一款 instagram 图片下载 app | 22 | L R | 463355
+- 求一款 Windows 11 截图软件 | 22 | L R | 957457
+- 求一个可以代替 iPhone 上 sparrow 的 app. | 22 | L R | 140554
+- 有没有这样一种文档管理软件 | 22 | T R | 642424
+- 有没有能够自动定时抓取某个网站数据的软件或工具？ | 22 | L R | 122510
+- 有没有监测蓄电设备电量低于设定值后自动充电的东西？ | 22 | L R | 645681
+- 有没有想一起做 APP 的朋友，大家踊跃起来，，， | 22 | L R | 478713
+- 有没有免费的网页快照收藏类的工具？ | 22 | B R | 359547
+- 有没有一种软件，可以将图片置于桌面顶层的 | 22 | L R | 505282
+- 有没有 app，可以在手机和电脑之间互发文件和文字并且不需要注册登录？ | 22 | L R | 424469
+- 对付骚扰电话，有没有人能做一个这样的应用？ | 22 | L R | 163146
+- win7 下输入法经常卡顿的不行，有不卡的输入法推荐吗 | 22 | L R | 284898
+- App 需要记录轨迹，比较费电，有没有什么好的解决办法 | 22 | T R | 478618
+- Android app有没有办法可以干净的卸载？ | 22 | L R | 80062
+- 请问有没有一款这样的软件： Android 手机 WIFI 网络模拟数据网络 | 21 | L R | 165801
+- 请教有没有这样一款管控 iPad 的软件？ | 21 | L R | 863362
+- 有没有更给力的移动端网页适配工具？ | 21 | B R | 124405
+- 有没有可以提取书籍主要内容的软件 | 21 | L R | 843229
+- 有没有什么软件脚本能自动检测并移除纯色背景？ | 21 | L R | 492990
+- 有没有什么八电极的体脂秤可以自动把数据同步到 iOS 健康 app 的？ | 21 | L R | 1035215
+- 有没有 mac 上面不带广告的收音机软件？ | 21 | G R | 342866
+- 有人需要一个行李跟踪的 App 吗？（iBeacon） | 21 | L R | 112755
+- 寻找一个浏览器插件 | 21 | L R | 846027
+- 哪个 app 能下载网页上的视频？ | 21 | L R | 327485
+- 准备用 php 给 app 写接口，以前没做过，请问大家有没有项目给予参考，谢谢 | 21 | B R | 147191
+- 那么多教微信做产品的，为什么没人教迅雷做产品？？ | 20 | L R | 622262
+- 有没有虚拟机办公设备这样的相关产品呢？ | 20 | B R | 433349
+- 有没有看油管时候同步翻译出中文并显示成字幕的浏览器插件? | 20 | L R | 803499
+- 有没有用电脑发短信的软件 | 20 | L R | 42644
+- 有没有比较好的网盘搜索工具? | 20 | L R | 474783
+- 有没有什么办法单独为 mail.app 设置代理 | 20 | B R | 194087
+- 有没有一款软件可以把我的网络切换成全国各地的？ | 20 | L R | 141524
+- 找一个满足我需求的原型软件好难 | 20 | B R | 141040
+- mac下还有没有类似Dash这样的工具 | 20 | L R | 50523
+- 软件工程有没有帮助？ | 19 | L R | 630512
+- 请问有没有一款可以添加图片作为备注的记账软件？ | 19 | T R | 1203027
+- 求一款 iOS App，需求很奇葩！ | 19 | L R | 151107
+- 求一个 OS X 下的屏幕录制软件（保存为 gif） | 19 | L R | 178591
+- 有没有能一次性更新所有 mac App（非 store）的东西 | 19 | L R | 554806
+- 有没有彩票中奖提醒的工具？ | 19 | T R | 631696
+- 有没有大佬知道这种 gif 是用什么软件做出了的？ | 19 | L R | 524947
+- 有没有嗅探工具？或者可以将 ts 格式转成可以正常播放的工具？ | 19 | L R | 453959
+- 有没有临时会话的移动 APP? | 19 | L R | 103397
+- utools 中的 json 格式化插件有没有其他替代品？ | 19 | B R | 875873
+- [试收] 想要个电视安卓盒子，要求不高能看国内 app 手机投屏就行 | 19 | L R | 593031
+- OSX 下有没有类似 360 的流量监控这种可以看每个应用实时流量的软件？ | 19 | L R | 289453
+- 突发奇想有没有这样的工具或网站服务：追踪各个（开源）软件的新版本 | 18 | B R | 649673
+- 求一款英语学习软件 | 18 | L R | 569622
+- 有没有这样的软件：记录家里有哪些菜、我经常吃的食谱、做一道菜自动减去菜的库存、定期提醒要购买缺少的菜 | 18 | T R | 896903
+- 有没有这样的短信 App？ | 18 | L R | 387101
+- 有没有这样的 APP：可以对着麦克说话，同时把麦克输入的内容通过耳机同步播放出来？ | 18 | L R | 258273
+- 有没有监控网页关键字的软件/浏览器插件？ | 18 | L R | 369934
+- 有没有可以内网部署的“有道云笔记”软件？ | 18 | B R | 684318
+- 有没有办法快速切换输入法 | 18 | L R | 232419
+- 有没有一款可以代替迅雷的下载软件？ | 18 | L R | 550273
+- 有没有一款 Mac 软件可以保存当前打开的所有 APP 方便之后重新打开 | 18 | L R | 458505
+- 如果有现成的 web 网站，在找人开发 app 是不是简单一些？ | 18 | B R | 180859
+- 大家有没有好用的列清单的工具推荐？ | 18 | T R | 229011
+- Windows 平台有没有免费好用的 FTP 同步软件 | 18 | B R | 249458
+- 迫于生（ai）产（qi）力（yi），有没有好用的 iPad APP 推荐？ | 17 | L R | 575716
+- 求个能在 ios 上用艾斯艾斯的 app！！ | 17 | L R | 270545
+- 求个 windows 软件 | 17 | L R | 497483
+- 求一款 macOS 上解压速度最快的解压工具 | 17 | L R | 863146
+- 求一个 app，安卓上用的，可以看全球的各大股市的(实时)信息的！能够不依赖狗狗套件的。 | 17 | L R | 447592
+- 有没有自动接听电话的 app | 17 | L R | 217614
+- 有没有类似锤子阅读(现在叫珍新闻)的阅读 App 推荐 | 17 | G R | 790378
+- 有没有每隔 1 分钟报时一次的软件或者钟表？ | 17 | T R | 570466
+- 有没有办法查询手机号都注册过哪些软件？ | 17 | L R | 613304
+- 有没有 傻瓜式的软件可以在没有公网 ip 的情况 实现 微软 远程桌面 | 17 | L R | 885731
+- 有准备最近考驾照的朋友吗？刚做了个科目一理论考的 App，希望能帮到有需要的人 | 17 | L R | 262733
+- Windows 下有没有 Amphetamine 这样的软件？ | 17 | L R | 800209
+- Windows 上有没有这样一款软件，可以实现开机自动播放视频和短片？ | 17 | L R | 457313
+- V 友们有没有什么好用的 iOS 流量监控 app 推荐的？ | 17 | L R | 807787
+- M$有没有这样的 To-Do 提醒 App | 17 | T R | 541924
+- 询问下，有没有这种软件，能够记录笔记，最好支持Web连接，有点像有道云笔记网页版本的那种软件 | 16 | T R | 77393
+- 电视上有没有看美剧的 App, 在线看的那种 | 16 | G R | 535719
+- 求个录像的 app | 16 | L R | 822905
+- 有没有这样的软件（PC） | 16 | L R | 892166
+- 有没有这样的浏览器插件，可以再任何网页上做备注，后面可以显示备注。 | 16 | L R | 496988
+- 有没有这样的工具，http 反向代理，并监控捕获 http 请求/响应输出 | 16 | B R | 135353
+- 有没有把多个摄像头的画面融合成一个画面的硬件？ | 16 | L R | 748811
+- 有没有开源的 IM 软件？或者开发类似的一个软件项目，一般需要多少费用呢？ | 16 | B R | 482175
+- 有没有带代理功能的浏览器 APP？ | 16 | B R | 879505
+- 有没有可以让鼠标模拟触控板的软件？ | 16 | L R | 424671
+- 有没有 app 可以接听呼叫转移过来的电话？ | 16 | L R | 313773
+- 大半夜的 开个脑洞：什么方法能让 APP / Web 不被墙挡在外面？ | 16 | L R | 236942
+- 做几年的全职在家接外包，一直没有什么突破的。想做 APP，不知道有没有快速可以做好上架 app 平台的方法。 | 16 | B R | 470493
+- 求在北京做硬件的指导~~在北京做硬件外设，能找到的好点工厂全在深圳，有什么办法可以解决吗？ | 15 | B R | 253275
+- 求个在线运行软件的地址 | 15 | L R | 373636
+- 求一个可以自定义提前提醒日历事件的 app | 15 | T R | 463269
+- 有没有那种开源了的产品需求或者网站呢？ | 15 | B R | 627207
+- 有没有这样的下载工具？ | 15 | L R | 349766
+- 有没有这样一款适合英文阅读使用的 app？ | 15 | G R | 468607
+- 有没有这样一个软件，能规划骑行或者跑步路线呈某个字，或者图形？ | 15 | T R | 671631
+- 有没有类似微博 Twitter flomo 这种模式的本地开源软件？ | 15 | B R | 1037522
+- 有没有大佬关于 macos 软件开发的教程 | 15 | L R | 1036657
+- 有没有可以满足条件后通过 iPhone 通知我（sms、app 皆可） | 15 | L R | 499953
+- 有没有做windows软件的？求个合作！！！ | 15 | L R | 64423
+- 有没有一款拍照 app 是内建相册的？ | 15 | L R | 838213
+- 有没有一个这样的虚拟社交软件？ | 15 | P R | 706706
+- 撸了一个教学问答的工具，有没有老师进来看看 | 15 | B R | 406541
+- 我提个创意，有没有人能实现相关 app 呢？ | 15 | L R | 570492
+- 想问问有没有哪位 v 友纯用 react native 开发过一个完整 app 的？ | 15 | B R | 332059
+- 大家有什么好的配色网站或者软件推荐吗？ | 15 | L R | 525939
+- 因家庭问题求一款 ios android 通用的定位 app | 15 | L R | 664810
+- 关于双屏，有没有类似这样的控制软件？ | 15 | L R | 419273
+- 你觉得技术上最牛逼的 app 是哪个？ | 15 | L R | 297518
+- ios 有没有能播报通知内容的 app? | 15 | L R | 626227
+- ios 上有没有支持 socks5 代理账号和密码的软件呢？ | 15 | B R | 365145
+- iPhone 上有没有类似这种加密 app？ | 15 | L R | 527252
+- V2EX 有没有 APP？ | 15 | L R | 517385
+- Mac 自带的中文输入法有没有办法输入某一刻的日期/时间？ | 15 | L R | 149017
+- 针对 root 后的 Android 手机还有没有类似 container 的 app？ | 14 | B R | 407696
+- 网站能不能这样免于开发 APP,省不少成本啊？ | 14 | L R | 328244
+- 求一个追踪记录事件进展的 app | 14 | T R | 472409
+- 求一个小软件，付费 | 14 | L R | 886888
+- 求一个好用的图床软件工具。 | 14 | B R | 163825
+- 有没有这样一种工具，可以在WEB上编写产品说明书等文档，然后可保存为PDF文件？ | 14 | L R | 56233
+- 有没有这样一款记账软件？ | 14 | T R | 802676
+- 有没有类似今日头条，资讯类的开源小程序，学习下。 | 14 | B R | 429358
+- 有没有批量检测网址有效性的软件？ | 14 | L R | 134809
+- 有没有好的iphone 英语学习app推荐啊 | 14 | L R | 27024
+- 有没有同城沙龙、活动类的 app | 14 | P R | 684625
+- 有一个动画制作类的 iOS App，有没有人有兴趣免费帮忙体验一下？ | 14 | L R | 420892
+- 换固态有没有好用的系统迁移软件 | 14 | L R | 627615
+- 我想知道有什么视频压缩编辑剪辑软件？比如可以截掉一些视频的黑边，剪辑视频的某个段落，可以把一个 5 分钟视频压缩到 10 | 14 | L R | 280007
+- 寻找一款 mac 软件 | 14 | L R | 119948
+- 寻一个 UI 设计师合作开发一个 APP | 14 | B R | 235511
+- 如果要学习做硬件，会不会难度很大？有没有途径？ | 14 | B R | 181298
+- 你们有那些需求 想找一个 app 或者网站没找到的。互补一下 | 14 | L R | 231889
+- 为什么没有支持 Carplay 播放视频的 APP 呢？ | 14 | L R | 694874
+- mac系统下有没有一款方便管理快捷键的软件啊？ | 14 | T R | 29709
+- ios 上面有没有这样一款 app, | 14 | L R | 217701
+- 请问 Mac 下有没有一款类似 Windows 下 Beyond Compare 的软件？ | 13 | L R | 179588
+- 离线保护软件产品，有没有什么成熟的产品 | 13 | L R | 529003
+- 现在网盘关了，有没有可以替代网盘的方案，最好是硬件的！ | 13 | L R | 278394
+- 没人做 chrome 插件直接支持 shadowsocks 协议? | 13 | B R | 156713
+- 求个这样的打卡APP | 13 | T R | 81180
+- 求一款豆瓣电台类的软件 | 13 | L R | 12959
+- 求一款类似 UltraEdit 的软件 | 13 | L R | 134284
+- 求一款定时软件，或者说是计时软件。 | 13 | T R | 215616
+- 有没有这种浏览器插件，点击屏幕就翻页，不用老是用手指滑，看小说/长文太累人了 | 13 | G R | 696665
+- 有没有这样一种软件或者平台，可以短期交流，过了一段时间后自动删除好友 | 13 | L R | 287966
+- 有没有能在地址栏自动切换输入法的 chrome 插件？ | 13 | L R | 42490
+- 有没有美剧更新/提醒/推荐的 APP? | 13 | T R | 269065
+
+### Douban, three app groups, by replies (252)
+
+- 有没有这种分类的碎碎念app呀 | 188 | T R | 240437194
+- 不知道能不能分享的一个网站 安卓 | 176 | L R | 297735449
+- 请问一下uu们有没有记录密码的app | 151 | T R | 250520920
+- 换了新的安卓手机，希望大家分享必不可少的app | 141 | L R | 268229155
+- 求一个自带白噪音肝度不高的游戏app？？ | 139 | G R | 251789966
+- 有没有好用的姨妈记录软件 | 99 | T R | 236212330
+- 滴答清单有没有平替（已找到） | 84 | T R | 243687734
+- 有没有写日记好用的app？ | 82 | T R | 248722163
+- 有没有微博替代品？ | 80 | P R | 244770004
+- 有没有不需要会员的极简记账app | 79 | T R | 306818264
+- 求一个习惯打卡的APP | 72 | T R | 207475536
+- 有没有可以设置 未完成+日历视图+桌面插件的安卓app（已找到） | 71 | T R | 199506620
+- 有没有那种背书软件 | 71 | L R | 267325542
+- 有没有就是那种只是任务清单的那种APP | 69 | T R | 263598211
+- ios有没有能放在桌面的日历（带事件的） | 67 | T R | 243048347
+- 有没有可以手机电脑平板互传的app？ | 66 | L R | 244077805
+- 有没有记录身体不适的软件（iOS安卓） | 65 | T R | 263919521
+- 有没有电脑能用的好用的录屏软件 | 58 | L R | 264192060
+- 有没有一款这样的日程+待办app | 56 | T R | 263619604
+- 求一个学习效率APP | 53 | T R | 263978418
+- 有没有豆瓣私密组平替😭😭 | 52 | P R | 263602755
+- （已解决）求一个可以实时显示玩手机时间的app | 52 | L R | 264008143
+- 有没有专门推荐app的app | 51 | L R | 211390902
+- （已解决：喵一会)想要一个这样的清单软件 | 51 | T R | 241834674
+- 有没有类似单人推理游戏的APP，想锻炼一下自己的思维能力 | 50 | G R | 258797783
+- 请问有没有什么方便做人物关系图的app呀 | 49 | L R | 258350690
+- 有没有日历图片功能的软件（安卓） | 49 | T R | 289341929
+- 有没有能方便下载蓝奏云文件的（已解决 | 48 | L R | 257345554
+- 有没有给自己发信息的app | 47 | T R | 249227958
+- 想求一个微博替代品（安卓） | 47 | P R | 274964827
+- 有没有类似生活清单的清单APP | 46 | T R | 278142807
+- 有没有类似桌面组件是这种倒计时的APP？ | 46 | T R | 243230953
+- 求求了！有没有单纯的计划进度条 | 46 | T R | 257092776
+- 有没有一个可以分类收藏各种APP链接的APP（安卓） | 46 | T R | 264842006
+- 就是说，抄袭软件能不能不要来我组里打广告？？ | 45 | L R | 258563253
+- 有没有类似动森的手游（iOS/安卓） | 45 | L R | 265700067
+- 有没有什么废话篓app | 44 | T R | 247460131
+- 有没有好的记账APP | 44 | T R | 229302770
+- 很好用的安卓版极简日记平替，想要时间轴的小伙伴看过来（附使用心得） | 44 | T R | 236147618
+- ios 有没有记录吃饭➕统计菜名的app | 44 | T R | 264259875
+- 求一个苹果全家桶全平台同步写作软件 | 44 | L R | 285152700
+- 家人们，有没有能下油管视频的软件啊，这对我很重要 | 43 | L R | 257144026
+- 有没有app在小组件界面就可以打卡的 | 43 | T R | 277841776
+- 有什么样的软件/功能是你一直想要但是市面上没有的呢 | 42 | L R | 268697123
+- 有没有像曾经的豆瓣知乎B站一样的APP | 42 | L R | 280067492
+- 有没有类似的app | 41 | L R | 250106289
+- 有没有约饭软件呀！ | 41 | P R | 190976914
+- 有没有这样的任务管理app？（稍微整理了一下评论） | 41 | T R | 249289745
+- 求有年视图的习惯打卡 | 40 | T R | 280967020
+- ios想要一个all in one的软件：待办/日程/习惯/日记/记账 | 40 | T R | 269032679
+- 有没有能代替Q音的APP啊 ios的 | 39 | L R | 275729896
+- 有没有一个有视图的时间记录app | 39 | T R | 272652657
+- 安卓–想要时间轴类型的纯日记类软件🥺请大家推荐！ | 39 | T R | 277395545
+- 【iOS】有没有姐妹拖延症很严重，用过某个app之后有所改善，可以推荐一下的（已决定使用时光似金） | 38 | L R | 264433589
+- 求一个能存大视频和照片的app | 38 | L R | 293604027
+- 有没有这种规划日程的app | 37 | T R | 225758334
+- 不抱希望求一个书摘appಠ_ಠ | 37 | T R | 233671549
+- （全平台）有没有哪个App的小组件有一天时间轴形式的？（已解决） | 37 | T R | 264228916
+- 把微博卸载了 大家有没有一些看新闻的app？ | 37 | G R | 270103986
+- 有没有可以上下滑动浏览的阅读APP | 37 | G R | 199676574
+- 请问有没有好用的云盘APP | 36 | L R | 250921007
+- 各位刘亦菲请进！我想找一个这样的计划app | 36 | T R | 242645949
+- 有没有这样功能的待办清单类软件 | 36 | T R | 300027528
+- 有没有爱听书的朋友，有懂喜马拉雅的吗？ | 36 | G R | 301501204
+- ios有没有月视图任务+计时功能的app | 36 | T R | 264385464
+- （已解决，谢谢大家！）请问有没有什么能和外国人聊天的APP？（iOS安卓都可以） | 36 | P R | 265869289
+- 想求一个有及时反馈的APP～（安卓） | 36 | L R | 265814974
+- 请问有没有既能记账？又能写日记？还能记录体重及身体健康的APP | 35 | T R | 314424219
+- 有没有以私密帖子形式的app啊 | 35 | L R | 279854721
+- （已找到）究竟有没有不花钱也能补签的打卡APP啊！！（安卓） | 35 | T R | 281010414
+- 求一个小说APP | 35 | G R | 279781108
+- 请问安卓有没有可以在桌面上查看手机使用时间的小组件呢？（已找到） | 35 | L R | 274047822
+- 有没有适合记随想废话的APP | 35 | T R | 198747281
+- 有没有类似番茄的app | 34 | T R | 262063555
+- 有没有能把笔记朗读出来的app? | 34 | T R | 272759202
+- 有没有不限制导入次数并且听书声音自然的阅读app | 34 | G R | 305398438
+- 有没有夸夸的app（安卓） | 34 | L R | 264266494
+- 有没有这样一种 日历/日程/计划 APP（iOS+安卓） | 34 | T R | 276592210
+- 有没有免费的听歌app | 34 | G R | 297520331
+- IOS有没有好用的阅读器 | 33 | G R | 282512267
+- 有没有类似这样的APP，但是时间是像番茄钟一样计时的 | 33 | T R | 231049232
+- ipad2020能不能升级ios15呀 | 33 | L R | 248009317
+- ios求一个类似Dote Timer有计划专注的时间&实际专注的时间对比的功能 | 33 | T R | 272706027
+- 有没有可以收藏网址的app | 33 | T R | 274922313
+- 现在有没有广告少、可以生成高清pdf的扫描软件 | 32 | L R | 307191567
+- 有没有盯屏幕0.5小时就能提醒的APP呀(苹果安卓都可) | 32 | T R | 268685910
+- 求一个可以给英文段落自动挖空的app（安卓，ios皆可）（已找到） | 32 | L R | 268317565
+- iOS求一个能替代微信读书的阅读器app | 32 | G R | 266025581
+- 有没有能免费看电影的网站啊😭😭 | 32 | G R | 298451157
+- 有没有好用的本地视频播放器？ | 32 | L R | 298702543
+- 有没有可以修改英语作文的APP？（安卓） | 32 | L R | 283920633
+- 有没有旅行点亮地图的APP | 32 | L R | 199555970
+- 有没有一个什么软件，可以记录下来我去过哪些地方旅行？ | 32 | T R | 236468572
+- 有没有软件可以把pdf变成这样 | 31 | L R | 249611231
+- 还有没有没有广告的微博？ | 31 | L R | 289910039
+- 求问ios有没有一个软件记录书影剧，同时有日历视图展示 | 31 | T R | 281191915
+- 有没有iOS 买了滴答清单的姐妹 | 31 | T R | 264265939
+- 求一个iOS端可以写长评且有每集完成时间的影音类记录APP | 31 | T R | 283312470
+- 想要这样的一个记录软件 | 31 | T R | 271054518
+- 『安卓』想要一款可以导入微信支付宝账单，且统计类别有分级的记账app | 31 | T R | 266641933
+- 请问安卓有没有待办事项的app在桌面就可以划掉待办事项的呀? | 31 | T R | 267536829
+- 有没有记录为一件事情做多少时间的软件 | 30 | T R | 290658778
+- (已找到) 安卓 求一个记录屏幕使用时间和各个app使用时间的app | 30 | T R | 190439599
+- 组里有没有人推荐一下免费看电影的APP | 30 | G R | 304114971
+- ios求一个可以写每日总结的任务app | 30 | L R | 264382186
+- 有没有翻转手机后才能进入专注的效率app | 29 | T R | 266313171
+- 有没有mbti的交友软件 | 29 | P R | 263243432
+- 想要一个像爱时间（时间朋友）的时间追踪软件 | 29 | T R | 304284690
+- 有没有多平台收藏类app推荐，有网页快照一类的功能，原链接删除/失效后内容也可看的 | 29 | B R | 277265884
+- 有没有双链+块引用+手机电脑可同步+至少三个层级的APP？（iOS）（已解决） | 29 | L R | 264803981
+- 求一个可以设置清单+月示图+打卡的app（已解决）iOS安卓均可 | 29 | T R | 264389182
+- 有没有开空调的App | 28 | L R | 256486538
+- 有没有好用的相册APP | 28 | L R | 244416212
+- 更新结合Plash和Menubar的用法丨从Success到梦中情app：Tweek丨（缘起：希望小组件显示当日最重要的 | 28 | L R | 262759047
+- 想要可以标记支出是从卡里还是支付宝或是微信的记账app | 28 | T R | 236540647
+- 安卓 请问有没有GIF动图工厂平替 | 28 | L R | 267434837
+- （已解决）求一个可以缩放不同日程字体大小的安卓端日历app | 28 | T R | 309771020
+- 求一个电脑端可以悬浮的便签 | 28 | T R | 264140909
+- (安卓)求一个学习计时软件 | 28 | T R | 270021852
+- 安卓有没有像类似百度网盘一样可以存照片但是不泄露隐私？ | 28 | L R | 264569217
+- 求可以自由对话的英语口语App（安卓） | 28 | L R | 277840534
+- 希望找到一个可以记录每天吃了什么的app | 28 | T R | 224168239
+- 有没有什么好玩的音游 | 27 | G R | 300844998
+- 有没有日时间轴视图和月视图都免费的时间管理APP？ | 27 | T R | 297871894
+- 求一个ios地震预警app（已找到！） | 27 | L R | 299394275
+- 有没有学习语言的软件推荐呀 | 27 | L R | 275576170
+- 请问有没有那种记录每日心情的APP | 27 | T R | 276586490
+- 求一个替代 notion 的笔记软件 | 27 | T R | 278648067
+- 友友们 有没有哪种记录吃的的app | 26 | T R | 306669749
+- （已找到）记账app内卷，为什么没有同时满足以下功能的app！ | 26 | T R | 263096090
+- 有没有那种像发qq空间和朋友圈这样的app，但是仅自己可见 | 26 | L R | 249127707
+- 求一个能随机回顾某条笔记的ios轻量级笔记/便签app | 26 | T R | 262302408
+- 有没有能导入书籍、能导出笔记，且这两个功能不需要付费会员的读书APP？ | 26 | T R | 305161203
+- iOS 有没有类似发说说的日记本 | 26 | T R | 284693753
+- 想问uus有没有类似豆瓣小组/贴吧论坛发帖式的个人记录APP呀 | 26 | P R | 289912632
+- IOS/安卓 有没有qq和微信的小内存版本 | 26 | L R | 268215889
+- 安卓：求一个时间轴统计方式的APP（已解决） | 26 | T R | 271011363
+- 求一个屏幕共享看电影的app | 26 | P R | 264342980
+- 安卓 求一个记账APP | 26 | T R | 264278976
+- 有没有可以读外刊的app | 25 | L R | 236500261
+- 家人们有没有这样一个app | 25 | L R | 260351226
+- 有没有好用的电脑端ocr | 25 | L R | 265138741
+- （安卓）有没有会有虚拟人物安慰自己的app | 25 | L R | 269622476
+- 安卓 有没有记账时可以计入哪个支出的记账app | 25 | T R | 265693310
+- 安卓，求一个苹果阅读英语的“小A阅读”的代餐😭我的白月光 | 25 | G R | 270563672
+- 求一个可以锁住一个软件的APP | 25 | L R | 263159646
+- 有没有下载B站视频的工具？ | 24 | L R | 271078363
+- 有没有哪些APP上有大学教材资源 | 24 | L R | 247284832
+- 想要一个记录看过小说的app | 24 | T R | 262169543
+- 🍎有没有好用的喝水打卡app分享 | 24 | T R | 303637465
+- 安卓｜有没有可以设置每几分钟弹出提醒的软件 | 24 | T R | 267720384
+- 求一个集 倒数日+纪念日（正数日）+时间进度条3合1功能的APP（ios） | 24 | T R | 265337877
+- 求一个能写每日计划的app | 24 | T R | 235502094
+- 有没有app或者网站可以免费看知网？ | 23 | L R | 248060652
+- iOS有没有集合了ddl提醒和事项完成进度的App | 23 | T R | 288734709
+- 有没有一款好用的记笔记软件 | 23 | T R | 264018246
+- 请问有没有能够单独屏蔽一个网页的锁机app和电脑端锁机软件 | 23 | L R | 271271279
+- 【已解决】安卓 有没有无谷歌框架也可以使用的Notion版本 | 23 | L R | 266588446
+- 求一个时间轴带定位和时间的日记app | 23 | T R | 283252004
+- 求一个有月识图的记录日记类app（iOS） | 23 | T R | 266792414
+- 有没有提供穿衣指南的天气App | 23 | L R | 200204613
+- 求一个适合做读书笔记的app | 23 | T R | 207876480
+- 有没有可以替代可话的APP | 22 | P R | 313796815
+- 有没有这样的一个app或小程序？记录“非习惯”，追溯记录同一类事件 | 22 | T R | 334861839
+- 希望能有一个日程软件，在我生日那天会祝我生日快乐 | 22 | T R | 262318592
+- 想要一个拥有桌面便利贴小组件的app | 22 | L R | 230072956
+- 想要打卡社交app | 22 | P R | 247163512
+- 求问有没有做人物关系图的app | 22 | L R | 264123109
+- 有没有跟陌生人(正常人)对话聊天的app，好想倾诉 | 22 | P R | 275588261
+- 【鸿蒙】有没有能阻止玩悬浮窗的鸿蒙专注app | 22 | T R | 266632554
+- 有强烈的分享欲，但是觉得光自己说还是不带劲，求一个总会有人回复的app | 22 | T R | 277013864
+- 求一个安卓端能实现书签实时同步和视频悬窗功能的浏览器 | 22 | L R | 278795572
+- 求一个有四象限功能的待办 | 22 | T R | 264092117
+- 【开发者自荐】我自己开发的小熊频率App上架啦，希望朋友们支持下。 | 22 | B R | 298262157
+- 有没有可以免费下载电影的App? | 21 | G R | 286042270
+- 有没有写九宫格日记的app？ | 21 | T R | 246798932
+- 请问有没有阅读+整理pdf的软件 | 21 | T R | 262576115
+- (ios&android)有没有什么ui界面很好看的app | 21 | L R | 264641358
+- iOS到底有没有这样一种APP？我被青子记账伤到了 | 21 | T R | 281474880
+- 有没有可以让两个app来回切换更方便的功能 | 21 | L R | 269039524
+- 姐妹们求一个外刊做笔记的软件 | 21 | T R | 264652583
+- 想求一个可以写日记➕便签APP（安卓）评论区有推荐和简单评测 | 21 | T R | 265664376
+- 安卓，求一个补记时间方便的APP | 21 | L R | 266101270
+- 安卓有没有类似mysc.这样的记录软件呀😭😭真的爱死它的设计逻辑了 | 21 | T R | 275477107
+- 有没有可以云端上传的阅读app | 20 | G R | 295920405
+- 有没有电子存钱罐（1.17更新已找到） | 20 | T R | 281073336
+- 求安卓苹果多端同步的备忘录或笔记类app，想长期用，希望存储大点，能分类，能导出，有文字识别功能就更好了 | 20 | T R | 243410707
+- 想要一个一目了然看到未来什么时间要做什么的APP | 20 | L R | 270523283
+- 想要一个每天推荐一个好句子的app，像微信读书的桌面组件！ | 20 | L R | 254970485
+- 想要ipad上的休闲小游戏 | 20 | G R | 190098938
+- iOS uu们有没有专门记录会员的app推荐呢？ | 20 | T R | 291126280
+- 有没有能账号同步的记账软件啊？ | 20 | T R | 286815604
+- iOS有没有推荐下载的app | 20 | L R | 268417583
+- ios有没有这样的计划软件？ | 20 | T R | 269991381
+- 安卓-有没有类似习惯清单的小程序？找到，APP：nian | 20 | T R | 264816417
+- 安卓 有没有把图片变清晰的网站或APP呀 | 20 | L R | 265210999
+- 有没有PC端阅读软件，可以打开txt,pdf,epub等等各种格式的书🤧 | 20 | G R | 267677915
+- 奇妙搜索🈚了，大家还有没有这样的聚合搜索软件😭 | 20 | L R | 304166706
+- （ios）求一个可以把视频里面老师说的话转化为文本的APP | 20 | L R | 264385362
+- 求一个日语阅读器（iOS）【已歪👿】 | 20 | G R | 267345329
+- （自己已找到较合适的）iOS求一个好用的跑步记录app🥺 | 20 | T R | 268440324
+- 【自荐】我自己开发的小熊频率App上架啦，希望朋友们支持下。 | 20 | B R | 298262116
+- 有没有页面实时翻译软件 | 20 | L R | 299350444
+- 有没有自动安排时间的软件 | 20 | L R | 219029586
+- （已找到）有没有类似的音游运动app | 19 | G R | 262221514
+- 推荐一个安卓端简洁的n年日记app—AnnualDiary，想要五年日记视图的uu可以尝试一下 | 19 | T R | 260949345
+- window和ipad有没有互传文件的好办法？ | 19 | L R | 295071766
+- 有没有小众聊天app | 19 | L R | 277896186
+- 有没有那种可以按照程度（?打卡的app | 19 | T R | 283410273
+- ios有没有适合做错题本的app呢（考研党好需要哇）（已找到） | 19 | L R | 266554730
+- 有没有那种以发信息的方式碎碎念的app | 19 | T R | 276518990
+- 大家有没有饮食记录APP推荐？（安卓） | 19 | T R | 265385525
+- 有没有全平台的年月周日计划的规划app（ios+windows） | 19 | T R | 274724213
+- （已解决）有没有那种记录做一件事的间隔的那种app呀 | 19 | T R | 275934449
+- 有没有翻过来就可以计时又不锁机的安卓app | 19 | T R | 267662120
+- 有没有每日计划中可以有一些碎碎念空间的app啊 | 19 | T R | 268880876
+- 求一个PC端可以离线写作的码字软件 | 19 | L R | 264088945
+- 求一个可以自建题库刷题的软件 | 19 | B R | 273136320
+- 求一个PC端的番茄工作软件 | 19 | T R | 265465645
+- IOS，求一个锁定手机的软件，玩手机就扣钱那种 | 19 | L R | 265882632
+- ios/求一个能跳开屏广告的ios软件 | 19 | L R | 267135524
+- 求一个定时关机且不能取消的app！急需，不想再熬夜了 | 19 | L R | 264328639
+- （安卓&ios）想要白噪声app，界面简单一点的，求推荐 | 19 | L R | 266454149
+- 安卓有没有能同时在桌面显示有时间和没有时间的待办app | 19 | T R | 264489573
+- 有没有按小时分秒显示的倒计时app啊 | 19 | T R | 289021903
+- 有没有那种可以记录还剩多少钱的APP？ | 19 | T R | 212282775
+- 有没有这样的分类记账app | 18 | T R | 257623049
+- 有没有写作灵感随机生成器之类的app呀？ | 18 | G R | 297961261
+- 有没有类似Reko的记录时间和打卡APP | 18 | T R | 282314363
+- uu们有没有支持标签分类的日记笔记app | 18 | T R | 289832899
+- 有没有能下载软件的9apps | 18 | L R | 270749368
+- uu有没有可以附图片的打卡软件推荐？（🍎） | 18 | T R | 274812236
+- 【iOS】有没有用过vvebo的朋友 | 18 | L R | 263879734
+- Android有没有可以定时发钱的APP | 18 | L R | 267906497
+- 有没有可以开关任何场所空调的app | 18 | L R | 268148313
+- 有没有可以订阅小红书or其他Sns的某一些账号的软件？ | 18 | L R | 276179467
+- 求一个自我对话软件？ | 18 | T R | 283566870
+- 求一个可以自动规划当前应该先做的事 | 18 | T R | 277054040
+- 求一个适合医学生刷题的app | 18 | L R | 264347788
+- 求一个梳理事件时间轴的APP | 18 | T R | 264111850
+- 安卓求一个日常记录app | 18 | T R | 264421007
+- 【安卓】想要一个能在后台运行监控并分析手机各应用日常使用时间的APP | 18 | L R | 274293581
+- 有没有可以做记忆宫殿的APP | 18 | L R | 279453351
+- 有没有一款很好用的看新闻收集各类信息的app | 18 | G R | 262870732
+- 有没有记录账号密码的app啊 | 18 | T R | 216801669
+- 有没有能整理时间轴的app啊 | 17 | T R | 299340544
+- 有没有记录自己照片app | 17 | T R | 284350512
+- 有没有背医学英语的软件 | 17 | L R | 251513697
+- 有没有不压缩图片画质的日记笔记app | 17 | T R | 308362641
+- 有没有可以记录游戏游玩的app？ | 17 | T R | 307335212
+- （安卓）有没有推荐剧或者纪录片的app | 17 | G R | 270408012
+- 请问有没有iOS好使的解压缩软件？ | 17 | L R | 264372661
+
+### Appinn forum, help requests, by views (134)
+
+- 求 Android 录屏工具（支持音频内录） | 37,063 | L R | 3530
+- 【求推荐】【Android】视频播放器 - 支持外挂字幕（但字幕不出现方块乱码的） | 36,278 | L R | 1296
+- 安卓有没有应用可以在电量达到87%就让停止充电？ | 25,121 | L R | 17138
+- 消息称Edge将不支持epub阅读了，PC以后用哪个epub阅读器 | 23,401 | G R | 11434
+- 现在还有哪些国内能访问的类似google photos的网络相册？ | 21,571 | L R | 8648
+- 还有没有像石墨文档、腾讯文档之类的 app？ | 21,401 | L R | 9201
+- 求推荐 局域网 PC/Android 传文件工具 | 20,841 | B R | 14419
+- 安卓手机，大家是从哪里下载APP的？ | 20,802 | L R | 7404
+- 想找个记事本软件换掉notepad++（具体需求内详） | 19,441 | L R | 13644
+- 有没有类似Listary快速切换功能的软件? | 19,180 | L R | 3743
+- 求推荐理科人用的笔记软件 | 18,607 | T R | 29965
+- 求推荐ios上的本地阅读软件 | 18,481 | G R | 2762
+- 安卓模拟器BlueStacks 5代，求root的方法 | 17,891 | B R | 22705
+- 有没有类似于mybase的笔记软件 | 17,850 | T R | 10039
+- 【Android】有没有一款可以自动点击屏幕的安卓应用？ | 17,447 | L R | 683
+- 有哪些好用的输入法? | 17,260 | L R | 15145
+- 求一个记录时间次数的app | 17,153 | T R | 10391
+- 求推荐一个接近千千静听的支持WIN10高分屏纯本地音乐播放器 | 17,098 | G R | 10134
+- 求Windows端能舒服地输入英文符号的办法 | 17,070 | L R | 26834
+- 安卓上最好的应用市场是哪个？ | 16,037 | L R | 10296
+- 求助，有什么办法可以临时禁用win10系统下笔记本自带键盘 | 15,966 | T R | 3123
+- 求如何将cmd或python最小化到屏幕右下角 | 15,632 | B R | 18791
+- 有没有可以对视频文件批量定时截图/逐帧截图的软件或者播放器？ | 15,551 | L R | 6832
+- 求RSS阅读器推荐 | 15,542 | G R | 40782
+- 远程控制软件求推荐，Teamviewer被检测为商业版了。。 | 15,326 | L R | 7430
+- 有什么 Win 上的快速启动工具推荐吗？ | 15,319 | L R | 7367
+- 求类似onenote的笔记软件,不要国产不要云端 | 15,310 | T R | 12363
+- 求一个替代迅雷的下载软件 | 15,248 | L R | 8405
+- 求推荐一款视频播放器？ | 15,192 | L R | 17154
+- Evernote/印象笔记在2024年终归还是"倒闭"了，求替代品。 | 14,991 | T R | 51816
+- 求助一款软件：我在视频学习的时候想随手在任意位置做笔记。就像pdf那样的 | 14,461 | T R | 4514
+- 求一个干净，轻量的查看硬件温度的软件 | 14,279 | L R | 17678
+- 求推荐window平台webdav服务器懒人包 | 13,317 | B R | 12579
+- 求助：手机和电脑端 Telegram 自动退出且无法用密码登录，只往未登录设备发送验证码 | 13,244 | L R | 48641
+- 求一款pc端的能自定义铃声的闹钟软件。 | 12,935 | T R | 1868
+- 低配置的手机与低配置电脑互传文本及文件的软件有哪些？ | 12,861 | L R | 1882
+- 有没有什么免费或价格便宜的RSS阅读器 | 12,845 | G R | 18082
+- 有没有什么app可以给照片加笔记并分类？ | 12,802 | T R | 6834
+- 求寻回IOS一款计算器app | 12,782 | L R | 17523
+- 求一款定时提醒的电脑软件 | 12,539 | T R | 12617
+- 求一个带有 Checkbox 复选框的笔记工具 | 12,530 | T R | 11928
+- 求推荐一下鼠标点击后在屏幕上有显示的软件 | 12,495 | L R | 24211
+- 讯飞有声ios版似乎下架了，有哪些朗读软件可以替代？ | 12,381 | L R | 29975
+- 求助一个在手机其他软件内可以做笔记的软件 | 12,049 | T R | 9932
+- 求好用的看svg图的软件 | 11,820 | B R | 15376
+- 求推荐一款局域网代理软件 | 11,800 | B R | 9507
+- 有没有能拖入2张图片，进行叠加对比的软件？ | 11,730 | L R | 46820
+- 安卓手机有没有什么浏览器有像Safari那样的阅读模式？ | 11,726 | G R | 8147
+- 朋友们，有没有什么颜值比较高的看图软件推荐啊？ | 11,705 | L R | 8160
+- 有哪些迅雷的替代品 | 11,519 | L R | 29443
+- 求推荐 rss阅读器 | 11,514 | G R | 260
+- 有哪些让手机图片提升清晰度的方法..（放大尽可能保持清晰度） | 11,464 | L R | 9062
+- 求推荐Windows下，类似Synology Moments的照片管理软件 | 11,460 | T R | 15272
+- 求一款局域网传输到手机软件 | 11,414 | B R | 7681
+- 求推荐一款可离线使用的小众笔记软件 | 11,369 | T R | 25552
+- 【求推荐】有什么Windows和iOS平台同步的笔记应用 | 11,336 | T R | 3537
+- 有没有可以锁定win10各种文件默认程序的方法？ | 10,987 | L R | 3579
+- 求一款 好到震惊 的 图片标注工具 (Win) | 10,948 | L R | 3372
+- 纯文本临时记录软件求推荐 | 10,938 | T R | 18514
+- 2023年密码管理器的选择和建议/Android和iPhone双持选择哪一个比较好 | 10,751 | T R | 45039
+- 求能对 PDF 进行挖空记忆的 Mac、iOS 的 记忆 App | 10,750 | L R | 9856
+- Win10有没有办法指定软件(Chrome)使用特定网络(WiFi) | 10,651 | L R | 22555
+- TVBox有没有Win版或者干脆就是Web就能实现的项目？ | 10,636 | L R | 57512
+- iOS上有没有好用的文件管理App啊？ | 10,587 | T R | 9786
+- Windows下的视频播放器有哪些比较好的选择？ | 10,414 | L R | 21639
+- (已解决)求一个脱离鼠标仍可网页自动向下滚动的插件[Chrome] | 10,401 | L R | 8680
+- 有没有好用的资产管理软件？ | 10,379 | T R | 3199
+- 求推荐视频剪切软件（Windows平台） | 10,359 | L R | 1331
+- 求科学的本地音乐文件分类方法！ | 10,353 | G R | 2003
+- 有哪些可以免费商用的中英文字体？ | 10,314 | L R | 9795
+- windows下有没有能自动贴边隐藏的桌面便签（除了Ynote）？ | 10,255 | T R | 1606
+- 电脑版的搜狗拼音输入法时不时地卡顿, 有没有快速的拼音输入法? | 10,241 | L R | 10639
+- 有没有一个搜索软件? 可以搜索某个文件夹内所有txt文档里的文字啊? | 10,157 | L R | 8101
+- 求一个类似Eagle的图片&视频的浏览管理工具，但不破坏原目录结构！ | 10,156 | T R | 22890
+- 求推荐把带文件夹的html合并成一个html的工具（批量） | 10,090 | L R | 27817
+- 【求助】将电子文档转换为扫描样式的方法或软件？ | 10,078 | L R | 7107
+- 有没有自动跳过头尾的音频播放软件？ | 9,956 | L R | 19419
+- 有没有小巧好用的弹出式便签[Windows] | 9,952 | T R | 13176
+- 求一款能在文件夹内直接看到图片缩略图的软件 | 9,941 | L R | 10912
+- 求安卓浏览器: 看视频可以黑屏后台收听 | 9,711 | L R | 10192
+- 求一个闲置手机上的私有云（NAS）方案 | 9,648 | L R | 11478
+- 求助一个非常简约的码字软件，最好是直接桌面敲字的那种 | 9,537 | L R | 17906
+- 求安卓上的epub阅读器 | 9,499 | G R | 8450
+- 有没有 倒计时断网 的win10软件！？ | 9,390 | T R | 12108
+- 求一款安卓手机上的代码阅读软件 | 9,350 | B R | 17528
+- 有没有可能将桌面图标划分成两个区域？ | 9,331 | B R | 9935
+- Windows平台有没有保护笔记本电脑电池的软件呢？ | 9,310 | T R | 25288
+- 有没有办法用微软edge的朗读功能来读微信阅读的书，并自动翻页持续朗读？？ | 9,286 | G R | 31030
+- win8的平板屏幕太亮，跪求能让屏幕再暗一点的东东 | 9,215 | L R | 426
+- 非常喜欢simplediagrams软件绘画出来的效果，但苦于软件有使用时间限制，有没有解决方法或类似软件替代，谢谢 | 9,206 | L R | 36127
+- 求助-关于智能插座和自动充电 | 9,183 | L R | 7864
+- 向恶龙进击！求微信备份/同步工具！ | 9,113 | L R | 20689
+- 除了skype现在还有哪款网络电话可以用拨打固话？ | 9,111 | L R | 9521
+- 求安卓类似proxy switchyomega的app | 9,103 | L R | 8232
+- 有没有办法禁用Win10自带的Windows Sonic？ | 9,069 | L R | 15915
+- 求推荐，可以突破公司对一些网站的屏蔽的软件或方法 | 9,061 | B R | 22243
+- 只有一个html文件，打开里面是嵌入网页的加密pdf，有没有这种pdf的导出方法 | 9,050 | L R | 17768
+- 有没有合适记录家庭常备药的APP或着小程序？ | 9,030 | T R | 10518
+- 求推荐 文件夹的同步更新软件或方法 | 9,025 | L R | 22175
+- 什么样的加密软件才是一般人想要的? | 8,927 | L R | 6536
+- 有哪些好用的下载工具 | 8,918 | L R | 15248
+- 国内有哪些干净无广告且曲库丰富的音乐网站/软件呢？ | 8,885 | G R | 74714
+- 求 android 上类似 Union 这样的软件 | 8,839 | L R | 2671
+- 求一款手机和电脑局域网传输软件 | 8,829 | B R | 8026
+- 求助一言不合就自己写个程序的大佬，对游戏的整理，做个启动管理程序 | 8,781 | T R | 13061
+- 求电脑版电子书(pdf,epub,mobi)免费阅读和标注软件 | 8,686 | G R | 30948
+- 求最好的的流媒体（m3u8）下载工具或在线下载服务 | 8,663 | L R | 19416
+- 关于笔记软件的推荐 | 8,652 | T R | 27949
+- 需要一款轻量/占用小/适合老爷机的浏览器，请帮忙推荐下 | 8,624 | L R | 16849
+- 求一个系统通知区管理软件 | 8,616 | T R | 12328
+- 阿里云盘TV版最近无法登录了要求手机app扫码? | 8,574 | L R | 32119
+- Win平台下有没有类似“有数”一样的计算器 | 8,573 | L R | 34418
+- 求一款Android文件管理器软件，MiXplorer_6.56.6_Full_Silver | 8,519 | T R | 29129
+- 有没有什么方便切换窗口的工具 | 8,510 | L R | 33993
+- 正在中文翻译 OneCommander多标签页文件管理器，希望大家提点反馈意见 | 8,492 | T R | 25705
+- 有没有和everything一样优秀的开源软件？ | 8,410 | B R | 21676
+- 请求各位推荐一款 Android 平台云笔记软件 | 8,384 | T R | 47688
+- 求一款ios端在线漫画软件，能自己添加源的那种 | 8,287 | G R | 29229
+- 有没有可能在自己的计算机搭建rss服务 | 8,252 | G R | 16347
+- 寻找一个windows端比系统自带好用的文件资源管理器 | 8,209 | T R | 33343
+- 求大佬们推荐一款浏览器orz | 8,193 | L R | 13002
+- 求一款电脑垃圾清理的软件 | 8,181 | L R | 25876
+- 请推荐一个错题本这类的软件 | 8,117 | L R | 10616
+- 求一个win10下的 全文索引工具 | 8,092 | L R | 14092
+- 求一个生成本地文件目录的软件 | 8,068 | L R | 1268
+- 有替代FEED43的服务推荐吗？（制作RSS订阅源） | 8,051 | G R | 38480
+- 【求】win10环境下的unlocker型软件 | 7,991 | L R | 1377
+- 安卓模拟器哪个好？ | 7,990 | L R | 30872
+- Ditto 的数据库 Ditto.db 的大小是14GB，请问有没有可以查看单条记录大小的方法，用于删除精简 | 7,983 | B R | 31458
+- 求推荐点win下高颜值的资源管理器 | 7,948 | T R | 3246
+- 有没有什么RSS阅读器推荐 | 7,900 | G R | 12259
+- 求推荐极简在线(网络)音乐播放 | 7,870 | G R | 8679
+- 求安卓文字识别或者万能复制文字的相关软件 | 7,868 | L R | 10443
+- 请大家推荐一款流量监控的软件（Win下的） | 7,817 | L R | 7001

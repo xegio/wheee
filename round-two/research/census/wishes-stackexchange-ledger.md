@@ -1,6 +1,6 @@
 # Stack Exchange wishes ledger: wish | votes, views, how answered | code
 
-Status: in progress. Codes: B business or trade, P needs others, L a well-used product does it, A assistant or phone does it, U one voice, T list/planner/tracker/reminder, N narrow, G game/media/content, K keep.
+Status: finished, 26 December 2026. 701 rows. Counts: B 72, P 15, L 196, A 35, U 9, T 14, N 297, G 7, K 56. "Views" and "votes" are the sites' own figures. Codes: B business or trade, P needs others, L a well-used product does it, A assistant or phone does it, U one voice, T list/planner/tracker/reminder, N narrow, G game/media/content, K keep.
 
 ## A. Software Recommendations: the 400 highest by votes plus views/3000
 
@@ -573,3 +573,159 @@ Is it possible to use the camera without unlocking first? | 11 votes, 5971 views
 Is there any way to disable Direct Share on Android 6? | 11 votes, 5820 views, 1 answers | A
 How to stop dialogs telling me to turn on the ability of Google apps to access my location? | 11 votes, 4776 views, 1 answers | A
 Is it possible to know if an app has advertisements by analyzing permissions? | 11 votes, 1287 views, 1 answers | N
+
+## E. Ask Different: the 60 highest wish-like questions without an accepted answer
+
+Why is it not possible to use the "cut" command to manipulate a file in the Finder? | 212 votes, 202131 views, 12 answers | N
+Is there a keyboard shortcut to navigate one level up in Finder? | 148 votes, 92416 views, 1 answers | N
+Is there the dark mode (inverted colors) in the 'Preview' Application for PDF reading? | 106 votes, 133461 views, 8 answers | A
+What tool exists to identify the RGB value of a pixel? | 93 votes, 75562 views, 17 answers | L
+Looking for VNC client solutions that work reliably on a Mac running OS X 10.9.5 | 77 votes, 127448 views, 7 answers | L
+How can I get admin access to a Mac without knowing the current password? | 54 votes, 566177 views, 2 answers | N
+Where can I download Filemerge - the app for comparing two tools and merging them? | 70 votes, 184780 views, 4 answers | N
+Is there any way to set a MacBook Pro to not sleep when you close the lid? | 72 votes, 94844 views, 9 answers | L
+Are there keyboard shortcuts for Home, End, PageDown, and PageUp in OS X? | 68 votes, 103426 views, 6 answers | N
+Preview automatically password protects PDF when saving | 67 votes, 63218 views, 12 answers | N
+Repeatedly "trying to add a new helper tool" on each restart for same application(s) | 61 votes, 149748 views, 4 answers | N
+How to install apps which require a newer version of iOS on a 1st gen. iPad? | 29 votes, 713881 views, 4 answers | N
+Can I make a symlink (to a .app folder) in Applications directory show up in spotlight? | 61 votes, 29207 views, 11 answers | N
+Is there a way to detect what program is stealing focus on my Mac? | 58 votes, 24290 views, 9 answers | K
+Is there a way to show Spotlight indexing status/progress in Yosemite? | 53 votes, 122567 views, 2 answers | N
+How can I tell which band (2.4GHz or 5GHz) my iPhone's WiFi connection is on? | 33 votes, 505339 views, 5 answers | N
+How can I get two calculators going? | 54 votes, 37208 views, 7 answers | N
+What software is available (preferably free) to edit PDF files on Mac OS X? | 50 votes, 56285 views, 9 answers | L
+How do I install an older version of an app on an iPhone? | 26 votes, 472163 views, 5 answers | N
+Is there a way to fix, or disable, secure input? | 48 votes, 19327 views, 8 answers | N
+Is there any way to get the path of a folder in macOS? | 42 votes, 117778 views, 3 answers | N
+Is there a way to make paste as text only the default action in Office 2016? | 43 votes, 56800 views, 8 answers | N
+Any way to edit metadata of MKV files (without re-encoding)? | 36 votes, 157960 views, 6 answers | L
+Is there an image editor like Windows' Paint for OS X? | 40 votes, 54037 views, 10 answers | L
+Is there a backquote on the iPhone keyboard? | 39 votes, 62106 views, 3 answers | N
+Is there a free, lightweight text editor that isn't text-only but also isn't a heavyweight IDE? | 38 votes, 19157 views, 19 answers | L
+Is there a GUI for OS X LaunchAgents? | 36 votes, 42997 views, 6 answers | L
+Can I get windows 7 like window resizing on Mac OS X? | 36 votes, 38184 views, 7 answers | L
+How do I get Safari to stop launching an app automatically? | 25 votes, 248759 views, 9 answers | N
+Is there a floating-ruler app for macOS? | 33 votes, 55280 views, 7 answers | L
+Why does my dock's "Automatically Hide" keep getting re-enabled? | 34 votes, 15934 views, 2 answers | N
+How can I get the list of all active network interfaces programmatically? | 29 votes, 112482 views, 3 answers | N
+Books automatically deletes my books when offline, and when there is enough space on device | 30 votes, 80500 views, 12 answers | N
+How do I eject the Time Machine backup drive automatically after each backup? | 33 votes, 20422 views, 6 answers | L
+How can I set the priority of Wi-Fi networks on my iOS device? | 26 votes, 133983 views, 14 answers | A
+How can I make earphones with full inline controls work with VLC/Spotify? | 31 votes, 32969 views, 4 answers | N
+Add apps to "Files and Folders" permissions? | 31 votes, 28027 views, 4 answers | N
+Is there a sandboxing program like Sandboxie for Mac? | 28 votes, 70541 views, 2 answers | N
+Are there any keyboard shortcuts for using El Capitan Split View for Mac? | 30 votes, 29568 views, 6 answers | N
+How to automatically connect Mac's Wi-Fi to iPhone's hotspot | 29 votes, 48172 views, 8 answers | A
+Is it possible to merge two iTunes Store accounts so we can share apps and other purchases? | 25 votes, 120977 views, 4 answers | N
+Is it possible to change the menu bar's height? | 30 votes, 19857 views, 2 answers | N
+Is there a shortcut to change tabs on safari? | 27 votes, 74968 views, 0 answers | N
+Why does the OS X Software Update check take so long? | 29 votes, 13702 views, 2 answers | N
+Is there a good automatic time tracking tool for Mac OS X | 29 votes, 12167 views, 0 answers | T
+Are there third-party mechanical keyboards that strictly have the Apple layout? | 28 votes, 29777 views, 7 answers | N
+Is it possible to have my dock visible on all monitors in El Capitan? | 27 votes, 43486 views, 3 answers | N
+Is there a way to disable update notifications in Mojave? | 28 votes, 15435 views, 5 answers | N
+Is there something stronger than "Force Quit"? | 24 votes, 82538 views, 5 answers | N
+Why are there so many valid users on macOS? | 27 votes, 9435 views, 1 answers | N
+How can I make focus follow the mouse cursor? | 26 votes, 23052 views, 4 answers | L
+Is there any way to speed up my iPhone 3G since upgrading to iOS4 | 27 votes, 1399 views, 5 answers | N
+Are there adapters to use Thunderbolt Display with non-Thunderbolt computers? | 25 votes, 40237 views, 2 answers | N
+Is there a way to sync bookmarks between chrome and safari on an ongoing basis? | 24 votes, 56581 views, 4 answers | L
+Is there anything like OneTab available for Safari? | 23 votes, 65250 views, 8 answers | L
+Is there a way to completely disable Spaces in Yosemite? | 23 votes, 48394 views, 3 answers | N
+Is it possible to add other networked sources to the Apple Dictionary program? | 25 votes, 6058 views, 2 answers | N
+In Finder's List view, is there a keyboard shortcut to go to top/bottom of list? | 24 votes, 6827 views, 4 answers | N
+tool to remember window positions when I plug in/unplug an external display | 22 votes, 36001 views, 3 answers | L
+Is it possible to edit the path and view the folder path in the Finder? | 23 votes, 14959 views, 5 answers | N
+
+## F. Super User: the 40 highest wish-like questions without an accepted answer
+
+What are PATH and other environment variables, and how can I set or use them? | 419 votes, 1147176 views, 6 answers | N
+Is there a fix for the "Too many open files in system" error on OS X 10.7.1? | 269 votes, 365952 views, 13 answers | N
+Is there a way to move the current window to another desktop without using a mouse in OS X? | 193 votes, 260441 views, 27 answers | L
+Is there a way to edit a commit message on GitHub? | 147 votes, 212192 views, 7 answers | B
+How can I get an address bar in Finder? | 133 votes, 122034 views, 13 answers | N
+How can I make just one page of a Word document horizontal? | 87 votes, 900240 views, 3 answers | N
+Starting Outlook automatically in Windows 10 | 113 votes, 259211 views, 6 answers | N
+Is there any way to view Chrome browser notifications history? | 114 votes, 165684 views, 11 answers | N
+How to avoid keyboard layout automatically changing on Windows? | 100 votes, 210794 views, 12 answers | N
+How can I search for regular expressions within webpages using Google Chrome or IE? | 105 votes, 108601 views, 6 answers | L
+Are there keyboard shortcuts to scroll to the top and bottom of a document? | 97 votes, 107820 views, 10 answers | N
+Is it possible to use the IE10 App without making Internet Explorer the default browser? | 100 votes, 38577 views, 6 answers | N
+Aptitude vs. apt-get: Which is the recommended (aka the "right") tool to use? | 99 votes, 57873 views, 5 answers | B
+Wget/cURL alternative native to Windows? | 85 votes, 280588 views, 9 answers | B
+Is there a way to identify the busy (CPU-consuming) tab in Firefox? | 94 votes, 46075 views, 2 answers | A
+What is the best way to remove 100% of a software that is not yet installed? | 95 votes, 15712 views, 13 answers | U
+Is there a Chrome equivalent for Firefox's multi-account container extension? | 81 votes, 195258 views, 3 answers | L
+Is there any way to recover unsaved notepad++ docs? | 79 votes, 176900 views, 3 answers | L
+Is it possible to delete some pages of a PDF document? | 81 votes, 118972 views, 13 answers | L
+Is it possible to leave Firefox open when closing its only tab? | 86 votes, 18676 views, 1 answers | N
+Are there netcat-like tools for Windows which are not quarantined as malware? | 69 votes, 333098 views, 8 answers | B
+Is it possible to run Windows without GUI? | 80 votes, 108957 views, 10 answers | N
+Is there any command like time, but for memory usage? | 83 votes, 36622 views, 4 answers | B
+Looking for MD5 utility that integrates to Windows | 78 votes, 40898 views, 0 answers | N
+Windows RDP -- Possible to resize resolution on-the-fly? | 67 votes, 120471 views, 11 answers | B
+Is there a way to view Google Chrome browsing history past three months ago? | 58 votes, 262760 views, 9 answers | L
+Is it possible to take a screenshot of a web page as an SVG image? | 63 votes, 43040 views, 8 answers | N
+Is there any way of making Ctrl+f in Chrome use the selected text, as per Firefox? | 62 votes, 32330 views, 5 answers | N
+Two keyboards on one computer. When I write with A, I want a US keyboard layout, and when I use | 60 votes, 28492 views, 6 answers | L
+How to make Alsa pick a preferred sound device automatically? | 48 votes, 249919 views, 6 answers | N
+Is there a keyboard shortcut to alternate between color schemes in iTerm2 | 57 votes, 18780 views, 8 answers | N
+Is it possible to view a page in Firefox using "print" media type? | 55 votes, 39211 views, 5 answers | N
+Possible to disable spell checking in OneNote for a specific page only? | 53 votes, 74462 views, 5 answers | N
+How can I make wget rename downloaded files to not include the query string? | 54 votes, 42566 views, 10 answers | B
+United Kingdom keyboard (language) is added automatically | 53 votes, 57167 views, 11 answers | N
+How can I make my .bat file continue after an error | 49 votes, 114974 views, 4 answers | B
+How can I get the battery level of my Bluetooth headphone over a Windows PC? | 49 votes, 104759 views, 3 answers | L
+Is it possible to trace someone using Google during an online exam? | 50 votes, 75330 views, 11 answers | N
+Is there a way to eliminate the MacBook Pro “Caps Lock” delay? | 51 votes, 55037 views, 12 answers | N
+Is it possible to make the mouse in Windows click on the down press without the release? | 51 votes, 10429 views, 7 answers | N
+
+## G. One family across three sites: which program just did that?
+
+Picked by phrase search, accepted or not, because the accepted answers use expert tools (Process Monitor, fs_usage, a Terminal script). All K, as one wish.
+
+Find what app is causing popups, NOT in notification bar (android) | 11 votes, 185960 views, none accepted | K
+Preventing applications from stealing focus (superuser) | 221 votes, 132235 views, accepted | K
+How to tell what program is launching softwareupdated? (apple) | 19 votes, 113051 views, none accepted | K
+Finding out which app is using the webcam (superuser) | 59 votes, 107754 views, none accepted | K
+How can I determine which process owns a hotkey in Windows? (superuser) | 169 votes, 107312 views, none accepted | K
+Which application is currently using my camera on Windows 10? (superuser) | 16 votes, 107097 views, accepted | K
+How to know which program has just played sound? (apple) | 62 votes, 95428 views, accepted | K
+Determine which app is drawing on top of other apps? (android) | 24 votes, 70996 views, accepted | K
+Mystery radio station playing through headphones. How to find all sources of sound? (superuser) | 7 votes, 64302 views, accepted | K
+Find out what program is using a hotkey (superuser) | 43 votes, 56871 views, accepted | K
+CMD prompt window pops up and instantly disappears periodically (superuser) | 29 votes, 56645 views, accepted | K
+How can I find out what app is using my GPS from the background? (android) | 12 votes, 42688 views, accepted | K
+How can I find what program is preventing my Mac from going to sleep? (apple) | 42 votes, 35492 views, accepted | K
+Why is my MacBook Pro beeping when performing a keyboard shortcut? (apple) | 19 votes, 35135 views, none accepted | K
+How to find out which program a default beep is coming from in Windows 7? (superuser) | 13 votes, 34833 views, accepted | K
+How to identify which process is running which window in Mac OS X? (superuser) | 63 votes, 33512 views, accepted | K
+How to find out which app is trying to open spam websites? (android) | 18 votes, 32959 views, accepted | K
+Windows start menu pops up automatically without me pressing anything (superuser) | 2 votes, 29791 views, none accepted | K
+How to determine which program is making a certain sound in windows 7? (superuser) | 6 votes, 28006 views, accepted | K
+iPhone makes a random sound (not a notification sound) (apple) | 3 votes, 25677 views, none accepted | K
+Is there a way to detect what program is stealing focus on my Mac? (apple) | 58 votes, 24290 views, none accepted | K
+How can I find out what programs are using sound in Linux? (superuser) | 24 votes, 24023 views, none accepted | K
+Run As dialog pops up at Windows boot/login - What program is trying to run? (superuser) | 3 votes, 23164 views, accepted | K
+I changed my sim card - how do I find which app is sending sms messages to my old number? (android) | 8 votes, 23090 views, accepted | K
+How do I tell which app stole my focus in OS X? (superuser) | 45 votes, 19208 views, accepted | K
+Stop programs from stealing focus in Windows 7 (superuser) | 23 votes, 18949 views, none accepted | K
+How can I find out which application is stealing focus in Vista? (superuser) | 4 votes, 18012 views, accepted | K
+How to tell what program is using Windows Based Script Host? (superuser) | 3 votes, 16830 views, accepted | K
+How to find out which application is causing the computer to sleep? (superuser) | 5 votes, 16698 views, none accepted | K
+Which application is triggering a "To use the 'java' command-line tool you need to install a JD (superuser) | 2 votes, 15625 views, none accepted | K
+Windows 7: Disable applications stealing focus (superuser) | 11 votes, 15277 views, none accepted | K
+prevent any app from stealing focus in windows (superuser) | 19 votes, 14709 views, none accepted | K
+How do I find out what app is generating notification-like sounds on Windows 11 (superuser) | 5 votes, 13726 views, accepted | K
+How do I prevent applications from stealing focus when they startup on Mac OS X? (superuser) | 43 votes, 12995 views, accepted | K
+How to know which application uses my clipboard? (superuser) | 3 votes, 12269 views, none accepted | K
+iMac randomly wakes up from sleep (apple) | 8 votes, 10902 views, accepted | K
+How to determine which app is stealing (listening on) keystroke / key combination (Windows)? (superuser) | 18 votes, 10069 views, accepted | K
+How to identify which program has left a portion of its UI floating on my screen? (superuser) | 46 votes, 10067 views, accepted | K
+How to find out which application uses speakers? (superuser) | 1 votes, 9891 views, none accepted | K
+How can I tell what app is using the camera on my (Apple Silicon) MacBook Pro? (apple) | 3 votes, 9664 views, none accepted | K
+Find out which app is pushing ads in my notification bar? (android) | 14 votes, 9450 views, accepted | K
+Is there a way to find out which app on an iPhone just made a sound? (apple) | 3 votes, 5910 views, none accepted | K
+Detect which application is playing sound / video (android) | 2 votes, 2937 views, none accepted | K
+Pixel 4a makes a mystery sound with no notification (android) | 6 votes, 2494 views, none accepted | K
+Mystery "notification" sound (android) | 4 votes, 1014 views, none accepted | K

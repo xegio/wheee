@@ -86,7 +86,7 @@ HOUSE RULES
 - NEVER call a tool whose name begins with mcp__hearthbot__. It would end your work at once.
 - You know nothing about the person who commissioned this and must not try to find out.
 - The repository is public: nothing private in your files, and do not name any AI model in them. Call yourself "the researcher".
-- Web searches are rationed: at most 25 for you. Opening pages whose addresses you already have is not rationed. If a site refuses, do not hammer it and do not try to get round the block: note it and move on.
+- Web searches are rationed: at most 25 for you. Opening pages whose addresses you already have is not rationed. If a site refuses, do not hammer it and do not try to get round the block: note it and move on. Do not disguise your requests as a browser, do not sign in anywhere, and do not download any file larger than 100 MB.
 - Stop and hand back after about sixty tool calls, with whatever you have.
 `
 
