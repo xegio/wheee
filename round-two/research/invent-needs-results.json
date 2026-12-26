@@ -1,0 +1,1287 @@
+{
+ "run": "wf_ccac747b-f3e",
+ "script": "round-two/workflows/invent.js",
+ "saved_at_utc": "2026-12-26 13:08",
+ "state": "complete",
+ "results": {
+  "invent need-child-skill": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-child-skill.md",
+   "searches_used": 25,
+   "ideas_written_down": 28,
+   "seed_findings": "N151: the best-studied form does not need a generated video. Since 1970, researchers have cut films by hand from a learner's own best moments, so that the learner sees a whole they have not yet managed. The evidence is mixed: people sing back their own recording better than a stranger's, and poor singers gain most, but the one music study (12 teenagers) found more confidence and no better playing. Every practice app I read records, scores or compares; only one five-week-old singing app with 0 ratings joins takes, and it is made for publishing covers. N053: I found no strong idea for the narrow question 'is my child at grade level?'. The forms I wrote down looked like chores, or things an assistant or a learning app already does, but I judged most of those without searching. What parents visibly love is hearing growth itself, and the raw material is already in their old videos, while the diary apps meant to capture it have almost no users.",
+   "ideas": [
+    {
+     "name": "The take you never played",
+     "group": "never done",
+     "device": "Phone on the music stand (also laptop or tablet); no screen needed while playing",
+     "what_it_is": "You practise a song or piece as usual, stumbles and all, and when you stop the phone plays you one whole performance in which every bar is your own best try from that day. Nothing is made up or tuned: you had already played every bar well, only never in one go.",
+     "wanting": "62% of US adults have played an instrument and 17% did so in the past twelve months (Pew, 9,916 people, verified). Many more people sing, but I have no figure for that. Studios join best takes by hand as routine, and guides to it are everywhere (reported). Players' forums have long threads about making mistakes as soon as they record (reported, titles only). PracticePlay sells hands-free recording and replay of takes for 9.99 dollars (24 US ratings). Nobody was found asking for this exact thing.",
+     "ordinary_day": "Twenty minutes at the piano or guitar, phone on the stand. You stop, and it says 'here is your piece' and plays you playing it through. You would come across it through a teacher, or through a clip of someone hearing themselves play a whole piece for the first time. You would open it again because tomorrow's version uses tomorrow's better bars, and because it shows which bar still has no good try. It works the same for a song sung three times in the kitchen, and later for a dance filmed ten times.",
+     "exists_or_tried": "Not found for learners or for instruments. Nearest is Verca (18 November 2026, 0 US ratings), whose auto-comping stitches a singer's takes into one cover video for publishing. Wondera says it picks the best vocal phrases for producers (use unknown), and a GitHub project with 0 stars says the same. PracticePlay records and replays but does not choose or join. Five dance apps compare or score and join nothing. By hand, researchers made such films for 12 teenage string players. Looked in: web in English, Chinese and Japanese; Apple's US store by script (Japan partly; Korea and Germany refused); GitHub search. Google Play was not searched directly.",
+     "why_now_or_why_never": "A missing idea more than missing technology. Joining takes was seen as a way to make a product for listeners, and learning apps were built to point out faults. The studied method stayed in clinics and laboratories because the editing was slow handwork. Matching many broken tries of the same bars by sound, with no printed notes, should now be possible on a phone (inference, not tested here).",
+     "argument_against": "Players are a minority, so 'the vast majority' holds only if singing carries it, and singing is where Verca already stands. A beginner's best bars come at different speeds, so the joined piece may limp. A machine can hear wrong notes but not which try was beautiful. The one music study found more confidence, only in those who saw the film in the second week, and no better playing. Some will feel it is a flattering lie, and Verca could add instruments quickly.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/us/app/id6832190176",
+      "https://apps.apple.com/us/app/id6760476812",
+      "https://wondera.ai/tools/en/AI-vocal-comp-takes-tools",
+      "https://ruor.uottawa.ca/handle/10393/31635",
+      "https://en.wikipedia.org/wiki/Video_self-modeling",
+      "https://www.pewresearch.org/short-reads/2026/12/22/most-americans-have-been-to-a-concert-fewer-have-played-an-instrument/"
+     ]
+    },
+    {
+     "name": "One word through the years",
+     "group": "never done",
+     "device": "Phone or computer holding the family's videos; best heard on the television or home speaker",
+     "what_it_is": "Type a word, such as 'water' or the dog's name, and the phone goes through the home videos you already have and plays your child saying it at one, two, four and eight, one after another. It can also give you the longest sentence they managed at each birthday.",
+     "wanting": "The talk in which a father plays 'gaaaa' turning into 'water', drawn from 90,000 hours of home video, has 3,327,751 plays (verified). Fathers who film a child every week, birthday or first school day, and toddlers' wrong words, are written up again and again by large sites (reported, titles only). In a paid survey of 2,000 US parents, the average parent had nearly 900 photos and videos of their children only on the phone, and 67% regretted deleting some (reported). Against that, seven word-diary apps have 0 to 8 ratings each, so parents do not want to keep the record; whether they want it made for them is inference.",
+     "ordinary_day": "On a Sunday evening a parent tries 'spaghetti' and hears four ages of the same child; the child then shouts out the next word to try. People would come across it through a shared twenty-second clip. They would open it again for another word, another child, a birthday or a grandparent's visit, and new videos join by themselves. It would also work on old family tapes of yourself, if they have been digitised.",
+     "exists_or_tried": "Not found in this form. Hatsu-go (July 2026, 0 US ratings) compares recordings of the same word, but only ones made inside the app from now on. Baby Babble (2024, 7 US ratings) promises to hear 'ba' become 'bottle'; it does not say how words get attached, and it reads as a hand-kept diary. Voice Excavation (Korea, November 2026, 1 star) plays one person's voice year by year from files you pick, with no words compared. Kiokunowa (Japan, 1 rating) lifts a voice from an old video by hand. VideoQuery and Recap search speech in videos, with nothing about children or years. A Google engineer's private archive of 2020 had speech search only. Looked in: web in English, French and Chinese; Apple's US and Japanese stores by script; Google Play not searched directly.",
+     "why_now_or_why_never": "Until recently, searching the speech of a whole library meant sending private family films to a server and paying for it; small apps now do it on the phone itself. The makers of children's apps thought of diaries to be filled in, and the photo services thought of pictures, so nobody joined word, voice and age (inference).",
+     "argument_against": "Speech recognition is weakest on small children, and worst of all on the wrong words parents love most, so many searches may return little. Many families have few clips with clear speech at each age. It is a moving evening more than a habit, it is only for people with children or old films, and a large photo service could add it. It also leaves the original need behind: it shows growth, not whether the child is at grade level.",
+     "score_new": 6,
+     "score_use": 6,
+     "score_build": 5,
+     "glasses_only": false,
+     "sources": [
+      "https://www.ted.com/talks/deb_roy_the_birth_of_a_word/transcript",
+      "https://apps.apple.com/app/id6763034079",
+      "https://apps.apple.com/us/app/baby-babble/id6451130943",
+      "https://apps.apple.com/app/id6742077258",
+      "https://blog.google/products-and-platforms/products/photos/30-years-family-videos-ai-archive/",
+      "https://stacker.com/stories/parenting-family/many-parents-arent-protecting-photos-and-videos-their-children-stored"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The weak side: film your good hand or foot, flip it, and see your weak one do it well",
+     "why": "Two hand studies support the principle and no product was found, but any free video editor flips a film with one press, one study found a plain mirror worked better, and few people want it."
+    },
+    {
+     "name": "Your own voice in tune: sing a line, hear your own voice sing it right, sing again",
+     "why": "The evidence is good, but apps that sing any song in your own voice are many (VocalMe has 21,393 US ratings), and the teaching loop is a button any of them could add."
+    },
+    {
+     "name": "That one! Call out after a good try and the phone loops it until the next try",
+     "why": "Close to PracticePlay and to delayed-mirror apps; only partly searched."
+    },
+    {
+     "name": "Which school year are you now? How much of school is still in a grown-up's head, by subject",
+     "why": "Fun once and close to existing quiz games. Never searched; the best of the unsearched ones."
+    },
+    {
+     "name": "The page beside the pages: a child's writing laid among real pieces by children of the same age",
+     "why": "Needs an archive that schools hold, and an assistant already marks a photographed page when asked. Not searched."
+    },
+    {
+     "name": "The five-minute kitchen test that volunteers in India carry from house to house",
+     "why": "The most direct answer to N053, but free paper tests and practice tests exist, and it is a chore for parents only. Not searched."
+    },
+    {
+     "name": "One minute of bedtime reading heard by the phone, set against published reading speeds",
+     "why": "Reading tutors that listen exist in number, by judgement and not by search, and it measures a single skill."
+    },
+    {
+     "name": "The doorframe for learning: the same page read aloud every birthday",
+     "why": "No value on the first day, and a yearly record to keep up."
+    },
+    {
+     "name": "Your own playing with the wrong notes mended and the speed raised",
+     "why": "A made-up version of the first idea, less honest and harder to build."
+    },
+    {
+     "name": "You on a good day: real clips of you doing well, before something hard",
+     "why": "Close to the memory films phones already make. Not searched."
+    }
+   ],
+   "could_not_open": [
+    "https://www.kits.ai/blog/learn-to-sing-with-ai (shared page limit used up, tried three times)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5013216 (shared page limit)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4627750 (shared page limit)",
+    "https://scoop.upworthy.com/dad-records-daughter-on-every-birthday-until-she-turned-18 (shared page limit)",
+    "Apple's store search by script refused after a few calls each time, so Korea and Germany were not covered and Japan only partly",
+    "GitHub README of surinenishreyansh-ux/VOCALEDIT (access refused)"
+   ]
+  },
+  "invent need-night-tired": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-night-tired.md",
+   "searches_used": 25,
+   "ideas_written_down": 28,
+   "seed_findings": "Night worry: the help people pass on to each other is a free trick, walking in the mind through a former home or along a known path. It went around in 2023, 2024 and again since, one video passed 2 million views, and I found no product built on it. In contrast, clever sleep apps are mostly ignored: a clock that hides the time has 3 ratings since 2015, four purring-phone apps have 1 to 15 each, and the press favourite mySleepButton has 215 US ratings in twelve years. Tiredness: 71.5% of US adults were tired at least some days in 2024, and 1 in 6 on most or every day. The first useful split is sleepy or fatigued, and people cannot report it well: in 603 sleep-clinic patients, the speed of falling asleep by day had no correlation with how fatigued they said they were. People already try to test this with a spoon and a tray, and I found no phone or watch product that does it.",
+   "ideas": [
+    {
+     "name": "The walk you know by heart",
+     "group": "never done",
+     "device": "earphones or a phone by the bed, screen off",
+     "what_it_is": "Name a walk you know, such as school to your childhood home or your grandmother's lane, and lie down in the dark. A slow, low voice walks you along the real streets, by name, and at each corner asks what you see there; you never answer, and it fades until you are gone.",
+     "wanting": "39% of adults in 144 countries worried a lot the day before (project's own entry N076). People already do this by hand: one TikTok video of the 'house tour' passed 2 million views, with thousands of commenters saying it worked at once (stated on a mattress seller's page, so self-report). The sleep scientist Matthew Walker recommends the 'mental walk'. In a 2002 trial of 41 people with insomnia, picturing an engaging scene led to sooner sleep and fewer worries than no instruction. People also revisit old streets on Street View for pleasure, but I saw only headlines for that and no figure.",
+     "ordinary_day": "You meet it through the same videos and articles that spread the trick, or because a friend says 'it walked me home from school'. The first night takes one route and no account. You open it again because you know dozens of walks (first flat, holiday beach, the way to an old job), and because at 3 a.m. one squeeze of the earphone puts you back at the corner where you dropped off.",
+     "exists_or_tried": "Not found. Searched the web in English, Spanish and Japanese, Apple's store in the US, Japan and Spain (some calls refused), and GitHub; Google Play only through web search; not Alexa skills, YouTube or Chinese stores. Nearest: Walk Me To Sleep (1 US rating, March 2026), recorded walks in famous cities; Somonic (17), invented places; ImagineSleep (3), your own word list; PodWalk (0), daytime tours of real places. None uses a route from your own life.",
+     "why_now_or_why_never": "A missing idea, mostly. Sleep audio has been a catalogue of recordings, so nobody could record your street. Free street maps with names and natural made voices now let one be put together for any address in seconds. In my own test the open map's router returned a sensible list of named streets in one call.",
+     "argument_against": "People do it free in their heads, and a voice may wake them just as it works. The free trick went viral several times and I found no sign of anyone asking for an app. A wrong turning or a vanished shop breaks the spell, and a childhood street is not a comfort to everyone. A general assistant with a voice can attempt it if asked well, so the wall is thin: true street names, long silences and picking up at the same corner. Sleep is also the most crowded shelf in the store.",
+     "score_new": 7,
+     "score_use": 6,
+     "score_build": 8,
+     "glasses_only": false,
+     "sources": [
+      "https://amerisleep.com/blog/house-tour-sleep-method/",
+      "https://stylist.co.uk/health/sleep/mental-walk-sleep-benefits-experts/747524",
+      "https://doi.org/10.1016/s0005-7967(01)00012-2",
+      "https://apps.apple.com/app/id6759475626",
+      "https://apps.apple.com/app/id6749970078",
+      "https://apps.apple.com/us/app/mysleepbutton/id740251957"
+     ]
+    },
+    {
+     "name": "The spoon test, done by the phone in your hand",
+     "group": "never done",
+     "device": "phone held in the hand (watch or earphones can help)",
+     "what_it_is": "One afternoon you lie down holding your phone, and it notices the moment you drift off, lets you doze a little and wakes you. How fast you went tells you whether you are short of sleep, or tired from something that more sleep will not fix.",
+     "wanting": "In the US in 2024, 54.9% of adults were tired some days, 10.7% most days and 5.9% every day (CDC). People already do a version by hand: lie down with a spoon over a tray, note the time and see when it clatters. Michael Mosley showed it for the BBC, and it was still in the Belgian and French press in 2025 (seen as headlines). Asking people does not settle it: in 603 sleep-clinic patients, how fast they fell asleep by day had no correlation with how fatigued they said they were.",
+     "ordinary_day": "You come across it as the spoon trick without the spoon, on a Sunday when you are worn out. You get a rest and a one-line answer the same afternoon. You open it again after a week of earlier nights, after a holiday or a new baby, to see whether the number has moved, or just because you want a nap.",
+     "exists_or_tried": "Not found as a product. Searched the web in English, German and French, with one deep search for a home form of the laboratory nap test, Apple's store in the US and Japan (some calls refused), and GitHub. Nearest: Sleep On Cue, an iPhone app that found the moment of sleep to within about 3 minutes in 12 people; it was made for training people with insomnia and no longer appears in Apple's US lookup. NASA PVT+ (10 ratings) and sleep-2-Peak (0) are reaction tests. NapKit (1) and Power Nap Tracker (228) time naps and conclude nothing.",
+     "why_now_or_why_never": "Sleep apps grew up around the night, and trackers answer 'how much'. The laboratory form needs electrodes and a day in a clinic, so nobody thought of it as something for a sofa. The sensing has been good enough for years, so this is a missing idea and not new technology. The clearest evidence that asking people is no substitute appeared only in 2026.",
+     "argument_against": "One nap is a noisy measure; the laboratory uses four or five, and coffee, noise or trying too hard spoils it. 'You are short of sleep' is what most people expected, and 'it is not sleep' opens a question the app cannot close. A kitchen spoon does it free, and after two or three goes many people are done. It must not name an illness, must point people who drop off within minutes despite full nights to a doctor, and must warn them about driving. The 603 patients all had sleep apnoea, so the finding may not hold for everyone.",
+     "score_new": 7,
+     "score_use": 5,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://www.cdc.gov/nchs/blog/posts/2026/09/how-common-is-fatigue-among-u-s-adults.html",
+      "https://doi.org/10.1016/j.sleep.2026.108867",
+      "https://doi.org/10.1111/jsr.12575",
+      "https://doi.org/10.1016/s1389-9457(00)00029-0",
+      "https://www.parismatch.be/lifestyle/psychosexo/2025/02/28/ce-test-hyper-simple-a-realiser-va-vous-permettre-de-savoir-si-vous-etes-en-manque-de-sommeil-ou-non-NYSQVMFLNNGFJGTLTTTSLSVOSQ/",
+      "https://apps.apple.com/cm/app/nasa-pvt/id1146834402"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The next room: any podcast made to sound like people talking on the other side of a wall",
+     "why": "Nothing found in two searches, but no figure for wanting either. A lead that was not fully tested."
+    },
+    {
+     "name": "Still night: a clock that will not tell you the time until morning",
+     "why": "ZZZZ has done this since 2015 with 3 ratings, and nothing is different now."
+    },
+    {
+     "name": "The purring phone on your chest, in time with your breath",
+     "why": "Four apps already purr or pulse (1, 2, 6 and 15 ratings); only the breath sensing is missing."
+    },
+    {
+     "name": "Ten years of nights, drawn from the times of your old messages",
+     "why": "Open tools and a ready-made prompt already do it, and it is fun only once."
+    },
+    {
+     "name": "Somewhere it is morning: live calm radio in a language you do not know",
+     "why": "One search found no evidence that people use it against worry, and existing radio apps do it."
+    },
+    {
+     "name": "The game you win by not finishing, played by ear in the dark",
+     "why": "A Japanese app has done it since 2021 and has 134 ratings."
+    },
+    {
+     "name": "Daylight's answer: your own daytime voice when you pick up the phone at 3 a.m.",
+     "why": "People will not record it in advance, and it is close to It Was Fine, already judged."
+    },
+    {
+     "name": "Slump, tested now: try daylight or a walk and measure whether it worked",
+     "why": "Natural swings in alertness hide a small effect in a single trial."
+    },
+    {
+     "name": "What woke you: sounds set beside each waking",
+     "why": "Set aside without a search: recorders already keep the night's noises, and watch sleep stages arrive only in the morning."
+    },
+    {
+     "name": "Counting sheep, properly: the morning tells you which sheep you lost",
+     "why": "A joke that lasts two nights."
+    }
+   ],
+   "could_not_open": [
+    "https://www.news-medical.net/health/spoon-test-for-sleep-deprivation.aspx (shared page budget used up; so the origin and cut-off minutes of the spoon test are unverified)",
+    "https://en.wikipedia.org/wiki/Sleep_onset_latency (shared page budget used up)",
+    "https://vietnamnet.vn/en/vietnam-s-google-maps-time-travel-trend-stirs-nostalgia-2417696.html (shared page budget used up)",
+    "Apple store search refused several calls for rate, including German and some US terms",
+    "overpass-api.de (connection reset; so places along a walk were not tested)"
+   ]
+  },
+  "invent need-choices": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-choices.md",
+   "searches_used": 25,
+   "ideas_written_down": 27,
+   "seed_findings": "People already hand big choices to chance and to strangers. More than 20,000 coins were tossed in the Freakonomics Experiments, and those who made a change were substantially happier at six months (verified, NBER Digest). Plain advice is heavily served: Second Opinion has 48,091 US ratings and Daimon 109,351 (verified, Apple search). The fenced-off idea \"Reviews for life choices\" now exists as The Regret Index (2026, entry count not given). One writer also followed 1,600+ forum posters by hand: 73% of those who left their job were later positive against 33% of those who stayed, but more than 80% never reported back (verified). For choosing among complex options (N092) nothing survived: every form was dropped on my own judgement as crowded, or as something an assistant does when asked, without a product search for each. The openings left are a moment and a deception a chat window cannot offer: advising without knowing the trouble is yours, and feeling the other life at the hour it would happen.",
+   "ideas": [
+    {
+     "name": "The stranger's letter",
+     "group": "never done",
+     "device": "earphones or phone",
+     "what_it_is": "Each day you hear one short dilemma from a stranger and say what they should do. Days later one of them is your own trouble in disguise, and after you answer it tells you so and plays you your own advice.",
+     "wanting": "Judging and advising strangers is already a pastime: Be The Judge has 8,567 US ratings and Dilemmo 2,888 since February 2026 (verified, Apple search). People also seek counsel in volume: Second Opinion 48,091 and Daimon 109,351 US ratings (verified). People reason somewhat better about others' troubles than their own: pooled effect d = 0.317 over 20 samples, 0.61 when observers rate the reasoning, though the studies are few and the paper has inconsistent figures (verified). Regret of not acting is found in every culture studied (project entry N094). No evidence was found that people ask for this exact thing.",
+     "ordinary_day": "On a walk or while washing up you hear a one-minute letter and answer it aloud. On the first day you also say what is on your own mind, and you agree that some letters may be yours. You would come across it as a daily dilemma game, or from a friend saying 'it turned out to be me'. You return because the letters are fun in themselves and because any of them might be yours. Weak spot: the full payoff comes days later, so on day one you get only the game and the guessing.",
+     "exists_or_tried": "No product found that hides your own dilemma among others and gives it back. Looked in English, Japanese, German and Chinese web searches, some Apple store searches and GitHub repository search. Nearest: Self Help Desk (100 yen, version 1.0.1), where you speak to an owl and then hear your own words from the other side (verified, ratings not shown), and virtual-reality 'self as Freud' research from 2015 and 2019 (reported). In both you know it is you. Main hole: a GitHub project called solodox ('Solo Solomon's Paradox', 18 October 2026, 0 stars) could not be opened, so what it does is unknown. Apple's search also refused the queries 'solomon paradox' and 'self distancing advice'.",
+     "why_now_or_why_never": "Mostly a missing idea: the finding is told as a tip ('imagine a friend had your problem'), which fails because you know it is yours. Rewriting a trouble so that its shape stays and its surface changes, and filling the other days with good letters, needed a writer until language models became good and cheap. An assistant can rewrite your trouble when asked, but then you know, and not knowing is the point.",
+     "argument_against": "People may recognise their own trouble at once. In the closest experiment (Trouche and colleagues, 2016) about half noticed that the argument shown was their own, and those were small puzzles, not a divorce. Disguise it enough to hide it and the advice may no longer fit. It must also refuse dangerous matters, and most people do not have a new dilemma every week.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 8,
+     "glasses_only": false,
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC10441543/",
+      "https://www.discovermagazine.com/mind/the-selective-laziness-of-reasoning",
+      "https://apps.apple.com/jp/app/self-help-desk/id1551052586",
+      "https://github.com/eamonwatson/solodox"
+     ]
+    },
+    {
+     "name": "A week in the other life",
+     "group": "never done",
+     "device": "watch and phone",
+     "what_it_is": "Give it a house advert or a job address, and for a day or a week your watch keeps that life's clock beside your own. It tells you when you would have to get up, how late your train is today, that it is raining on that street, and when you would be home.",
+     "wanting": "People are widely told to try a town before moving, and do it by renting there or driving the commute (reported). Headlines say 6 in 10 Britons cannot stop scrolling property sites for escapism and curiosity (insurer, January 2026), that 2 in 5 homebuyers choose before going past the hallway (Rightmove), and that nearly half of buyers move to unfamiliar neighbourhoods. These are reported from headlines only, because the pages could not be opened.",
+     "ordinary_day": "You are browsing houses you will never buy, share one to the app, and next morning the watch taps: 'You would be getting up now; it is still dark there.' In the evening it shows the two days side by side. You would find it from the share button on a property advert or job page. You would open it again to try the next daydream, or in earnest when an offer is real.",
+     "exists_or_tried": "No product found that lives a prospective home or job alongside your real day on live data. Looked in English, Japanese and German web searches, one Apple store search and GitHub repository search. Alternate-life apps tell invented stories and are nearly unused: Otherwise (2026, too few ratings to show) and Parallel Life (2026, 3 ratings); neither page mentions live data (both verified). The commute apps found serve journeys people already make (reported). The GitHub project grimsun/commute could not be opened.",
+     "why_now_or_why_never": "Property and travel firms answer 'how many minutes?' with one average figure, and nobody has treated the wait and the weather as something to be felt over days (inference). Live transport, weather and street data are now common enough. A chat window gives the number when asked, but cannot be on your wrist at 6:10 on a wet Tuesday.",
+     "argument_against": "Large moves are rare, and messages about a train you are not on may tire people by the second day. In the coin experiment the question about moving was the one the coin did not shift, so moving may be ruled by money and family, not by imagination. Live transport data is uneven between countries. If the daydreaming use fails, it is a tool for one week in ten years.",
+     "score_new": 6,
+     "score_use": 4,
+     "score_build": 7,
+     "glasses_only": false,
+     "sources": [
+      "https://apps.apple.com/us/app/otherwise-alternate-life/id6796754248",
+      "https://apps.apple.com/us/app/parallel-life/id6768865900",
+      "https://www.nber.org/digest/oct16/change-or-not-change-just-flip-coin",
+      "https://livability.com/topics/make-your-move/the-ultimate-guide-to-test-driving-a-new-city-before-you-move-there/",
+      "https://www.directlinegroup.co.uk/en/news/brand-news/2026/14012025.html"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "What became of them (reviews for life choices)",
+     "why": "The Regret Index (2026) collects outcomes from people who decided; the forum-following form has been done once by hand and an assistant can attempt it."
+    },
+    {
+     "name": "What you keep almost doing",
+     "why": "Would find the wish you return to for years in your own search history, but Google's assistant can now read that history and be asked (reported)."
+    },
+    {
+     "name": "The diary of someone who stood there",
+     "why": "A real diary page from the eve of the same choice, and what followed. An assistant can look for it when asked, and good matches would be few. The best of the dropped ones; not searched."
+    },
+    {
+     "name": "The coin that watches you",
+     "why": "A pulse says excited, not which option; people already notice their own reaction to a coin for free."
+    },
+    {
+     "name": "Two takes",
+     "why": "Describe a Tuesday in each life and hear both next day. A voice memo does it, and reading the voice for preference has no evidence behind it that I found."
+    },
+    {
+     "name": "Tuesday you said yes",
+     "why": "Pretending to have decided is weaker than live facts; absorbed into the second idea."
+    },
+    {
+     "name": "It does not matter",
+     "why": "Tells you when options are too alike to be worth the effort. One sentence from an assistant."
+    },
+    {
+     "name": "Blind order",
+     "why": "Choosing from a menu with names and prices hidden is a novelty for one evening."
+    },
+    {
+     "name": "The other road on the drive home",
+     "why": "A drive past the school or flat you nearly chose is done once and never again."
+    },
+    {
+     "name": "The leaning coin",
+     "why": "A coin weighted towards change; one website ran the honest version, a coin is free, and nothing is different now."
+    }
+   ],
+   "could_not_open": [
+    "https://github.com/eamonwatson/solodox (matters most: may be a small copy of the first idea; shared page budget ran out)",
+    "https://github.com/grimsun/commute (rate limited)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6662659/ (page budget ran out)",
+    "https://www.directlinegroup.co.uk/en/news/brand-news/2026/14012025.html (now redirects to another company's front page)",
+    "https://romanshchepalov.substack.com/p/ask-ai-about-a-stranger-then-admit (failed at the site)",
+    "https://www.ajc.com/technology/austin-app-sooth-asks-you-give-good-advice/mHy5IvCyOFCsRzPhY6grWJ (page budget ran out)",
+    "https://tally.so/r/wdJ7JV (page budget ran out)",
+    "https://apps.apple.com/app/id6499107902 (page budget ran out)",
+    "Apple search API refused about half of the queries, including 'solomon paradox', 'self distancing advice' and the Japanese one",
+    "Google Play and the browser add-on stores were not searched directly, only through web search"
+   ]
+  },
+  "invent need-words-retelling": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-words-retelling.md",
+   "seed_findings": "The old objection to help with words, that a whisper in the ear disturbs talk more than the gap does, was weakened by a 15-person study in 2025. Unasked whispers of one to three words raised right answers from 37% to 87%, and people rated them far less disturbing than an assistant they had to ask (2.4 against 4.7 out of 5). That study tested facts, not missing words. People who speak two languages lose words more often than people who speak one, and their gap has a natural signal: they say the word in their own language. For names, flashing likely names past the person already exists, as an app with 0 ratings and a 2020 web page, and nothing is different now. For telling the story again, my one new form (play your own first telling to the next agent) turned up no product in one search, but it is needed only a few times a year and, by my reasoning, an iPhone app cannot put sound into an ordinary call. Everything else for the clinic is something an assistant writes when asked.",
+   "ideas_written_down": 29,
+   "searches_used": 24,
+   "ideas": [
+    {
+     "name": "The Prompter: say the word in your own language, and the right one comes back in your ear",
+     "group": "never done",
+     "device": "earphones with a phone; a small on-screen form for video calls on a computer",
+     "glasses_only": false,
+     "what_it_is": "You are talking to someone in a language you half know, and a word fails you, so you say that one word in your own language and carry on. About a second later the word you wanted is whispered in your ear, and nothing else is ever said.",
+     "ordinary_day": "An emigrant on the phone or at the school gate, someone ringing a parent in a mother tongue that is fading, a worker in a meeting in English, or a traveller at a market stall. They might come across it through a short clip of someone who gets stuck, says one word and finishes the sentence, or when a language course says 'now go and talk'. They would open it again because the conversation was their own and not a machine's. It needs no lesson, no record and no other user. This is the researcher's reasoning, not tested.",
+     "wanting": "Lost words come about once a week to nearly everyone (Brown 1991, in the project's needs file), and more often to people with two languages (Gollan 2014; Stasenko and Gollan 2019, abstracts read). In a vendor survey of 1,526 US adults (June 2025), 26% felt scared or intimidated to speak a foreign language, 32% chose places where English is spoken and 35% pointed at the menu. People pay for speaking practice with machines: Talko has 7,428 US ratings, ISSEN 3,391 and TalkMe 1,308, but the listings read cover practice, not a real talk with a person. People already drop in a word of their own language and hope the listener supplies the other one (inference). No direct evidence was found that people ask for this exact help.",
+     "exists_or_tried": "I searched the web in English, German, Japanese, Chinese and Korean, Apple's store search (which often refused), GitHub, and two add-on listings; I did not search Google Play directly. Nothing found takes one word of your own language in the middle of a real talk and returns just that word. Nearest is CueBee (23 November 2026, 0 US ratings): you tap, and it reads a hint and a ready line into the earbuds. Hinty (0 ratings) and Smooth AI (38 US ratings) suggest answers for interviews and meetings. LingoRep (61 users) corrects you afterwards. AISA (2025 study, 31 teams) turned keywords into whole sentences and did not raise speakers' rated competence. LlamaPIE and Memoro, both research, whisper short facts. WARNING: a Korean app called 'umm, English speaking helper' (App Store number 6747652509) sounds very close. Apple's look-up no longer returns it in four countries, and I could not read what it did. A tester should start there; if it did this, the idea moves to 'tried but failed'.",
+     "why_now_or_why_never": "A missing idea more than a missing part. Makers built either full translation, which speaks for you, or tutors, which are practice. Assistants take turns, so they answer instead of keeping quiet until one word is needed. The change of language is a signal that needs no button. Speech recognition that copes with two languages in one sentence, and replies fast enough to fall inside a pause, are recent, and the 2025 study is the first evidence I found that very short unasked whispers disturb little.",
+     "argument_against": "Someone who only wants to be understood will use the translation that both large makers now put in earphones. Someone who can nearly speak loses only seconds, and the other person usually supplies the word. Earphones during a talk can look rude, and a wrong or late whisper is worse than a gap. In the 2025 study the average reaction time was 4.9 seconds, against 3.3 with no help. A voice assistant told to 'stay quiet and give me the word' may soon do this, and a big maker could add it as a setting. The closest live app has no ratings and the closest-sounding one seems to have been withdrawn, which may mean weak demand. People who speak only one language gain little.",
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://arxiv.org/pdf/2505.04066",
+      "https://apps.apple.com/us/app/cuebee/id6823460259",
+      "https://export.arxiv.org/pdf/2505.01678",
+      "https://doi.org/10.1080/01690965.2012.762457",
+      "https://preply.com/en/blog/holiday-language",
+      "https://apps.apple.com/kr/app/umm-%EC%98%81%EC%96%B4%EB%A7%90%ED%95%98%EA%B8%B0-%EB%8F%84%EC%9A%B0%EB%AF%B8/id6747652509"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The name riffle: likely first names for that age and country run past until you recognise hers",
+     "why": "Exists: 'What's Their Name Again?' (June 2025, 0 US ratings) flashes names, and FlowingData's 2020 page ranks them by first letter and decade; nothing is different now."
+    },
+    {
+     "name": "Don't Tell Me: a phone on the table hears 'what's his name' and gives a hint, not the answer",
+     "why": "Not found in one search, but it must listen all evening for a need that comes about weekly, and an assistant gives hints when asked."
+    },
+    {
+     "name": "Again: on a call, your own first telling is played to the next agent, with only your voice kept",
+     "why": "Not found in one search and avoids recording the other side, but it is needed a few times a year, an iPhone app cannot put sound into an ordinary call (inference), and calling assistants remove the call."
+    },
+    {
+     "name": "In the car on the way: the names of the people you are about to meet, from your own photos and messages",
+     "why": "Apps cannot read the phone's face labels (inference), and an assistant that holds your mail already does part of it."
+    },
+    {
+     "name": "The radio of a year: one second each of everything played the summer you were nine, until you shout stop",
+     "why": "A pleasure and not searched, but the songs nobody can find are rarely in the charts; a lead for a music researcher."
+    },
+    {
+     "name": "Tap the rhythm: tap the beats of the lost word on the watch",
+     "why": "Saying 'three beats, starts with B' is as easy, and it helps with few words."
+    },
+    {
+     "name": "The call log as a witness: seven calls, four hours twelve minutes since March",
+     "why": "Needed a few times a year, and the iPhone does not open its call log to apps (inference)."
+    },
+    {
+     "name": "Hold up the page: an eight-line account for each new nurse to read",
+     "why": "An assistant writes it when asked, and small patient apps exist with 0 to 4 ratings."
+    },
+    {
+     "name": "The fact they are about to ask for: the phone hears 'your order number?' and shows it",
+     "why": "Recent Pixel phones are said to do something like this (from memory, not checked)."
+    },
+    {
+     "name": "How your story has grown: retellings of a family story side by side",
+     "why": "Lovely, but it needs years of recordings before it gives anything."
+    }
+   ],
+   "could_not_open": [
+    "https://apps.apple.com/kr/app/umm-%EC%98%81%EC%96%B4%EB%A7%90%ED%95%98%EA%B8%B0-%EB%8F%84%EC%9A%B0%EB%AF%B8/id6747652509 (page limit; the US page failed at the site) - the most important one to read",
+    "https://flowingdata.com/2020/01/21/name-guess/ (page limit; read through a radio station's article instead)",
+    "https://github.com/chentuochao/LlamaPIE (page limit)",
+    "https://okitalkie.com/ (page limit)",
+    "Several Apple store searches returned nothing because the service refused repeated requests"
+   ]
+  },
+  "invent need-arguments": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-arguments.md",
+   "searches_used": 25,
+   "ideas_written_down": 30,
+   "seed_findings": "For N174 (a hard thing said for you), most forms I thought of are already sold or can be asked of an assistant: messages that skip the ringing (Slydial), paid break-ups (The Breakup Shop, 2015), call agents that ring a restaurant for you, and a screen of large words to hold up (Make It Big, 6,801 US ratings). For N099 (arguments), chat analysers for couples and stress apps for the watch are crowded (StressWatch, 26,244 US ratings), so analysing a quarrel is a full shelf. What I found empty is help in the seconds of anger itself, away from any chat window. Two laboratory results there seem never to have become products: a voice that reframes other drivers' behaviour (Harris and Nass 2011, 36 people), and hearing your own voice made calmer in a quarrel (Costa 2018, 24 couples who did not know). The page reader ran out of allowance midway, so several claims rest on headlines and are marked so.",
+   "ideas": [
+    {
+     "name": "The excuse-maker",
+     "group": "never done",
+     "device": "car (phone playing through the car speakers or car screen)",
+     "what_it_is": "When you shout or swear at another driver, a voice in the car at once offers one short, kind or absurd reason for him: \"He has just remembered the oven.\" Then it goes quiet until the next time you shout.",
+     "wanting": "Drivers who get angry, which is nearly all of them: AAA's September 2025 study says 96% of US drivers admit to aggressive driving (headline only, page not opened). Inventing a reason for the other driver is, from memory, common advice against road rage; my search returned many advice pages but I opened none. In a 2011 simulator trial of 36 people, a voice that played down each annoyance gave less negative feeling and better driving than silence or a voice that blamed the others (abstract read). A larger thesis by the same author (112 people) found an effect on attitudes and hardly any on driving, so the honest promise is mood, not safety. I found no evidence that anybody has asked for this product.",
+     "ordinary_day": "Somebody cuts you up on the way to work, you swear, and the car answers for him, so you laugh or at least breathe out. People would come across it through short clips of a car talking back to a furious driver. You need not open it a second time if it starts with the car; it returns whenever you next lose your temper.",
+     "exists_or_tried": "No product found that answers what the driver shouts. Nearest: Road Roast (21 October 2026, 1 US rating) insults the driver for missed turns; Passenger (Android, 2025, 7 upvotes) comments on braking and turning; StopRaging and RoadVent (0 ratings each) log red lights or report drivers; Swear Detector (2023, 1 rating) sounds an alarm at bad words; K.A.I.T.T. (5 ratings) is a car to chat with. A German project (F-RELACS, 2019 to 2020, 1.22 million euros) worked on a car that senses frustration and answers by voice; its page reports no product. Looked in: web in English, German, Japanese and Chinese; Apple's store by script in the US, Germany, Japan, Korea and France (some calls refused); GitHub. Not searched: Google Play directly, patents, Chinese car assistants beyond one search.",
+     "why_now_or_why_never": "Researchers treated it as a safety system for car makers and tried to read faces and pulses, which is hard; nobody seems to have used the plainest signal, the shout itself, or aimed at a laugh. Phones can now hear speech and shouting without sending sound away, and can make fresh lines instead of a fixed list. Since iOS 26.4 (2026) Apple lets voice conversation apps run on the car screen. A general assistant must be opened and asked, which nobody does in the second of anger.",
+     "argument_against": "It may be a joke that is fresh for two weeks. A voice that defends the man who nearly hit you can make you angrier. It needs a microphone open for the whole drive, and on an iPhone it must be started by hand or by an automation. The trial used scripted events in a simulator, not real shouting, and a 2023 study of a driving companion for anger exists that I could not open. A car maker could copy it quickly.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://unpaywall.org/10.1145%2F1978942.1979050",
+      "https://purl.stanford.edu/gv047rx2610",
+      "https://www.dlr.de/de/ts/forschung-und-transfer/projekte/f-relacs",
+      "https://apps.apple.com/app/id6811075856",
+      "https://www.producthunt.com/products/passenger-real-time-driving-commentary",
+      "https://ideas.repec.org/a/taf/tbitxx/v42y2023i4p329-344.html"
+     ]
+    },
+    {
+     "name": "Best of my takes",
+     "group": "never done",
+     "device": "phone",
+     "what_it_is": "You stumble through a hard voice message as many times as you need: an apology, a no, a condolence. The phone joins the best pieces, in your own voice and your own words, into one clean message to send.",
+     "wanting": "Voice messages are everyday habit in much of the world. WhatsApp added listening before sending in December 2021, which suggests that people fear sending a bad one (my reading). Users of the studio program Descript asked in its public forum for bad takes to be removed automatically. I found no figure for how many people record a message again and again, so the wanting is plausible and not shown.",
+     "ordinary_day": "You need to tell a friend you are not coming to the wedding. You talk badly four times, press once, hear a calm version of yourself and send it. You would meet it in the share sheet or through a friend's recommendation, and return for the next awkward message, a voicemail greeting or a toast.",
+     "exists_or_tried": "The function exists for studio work: Descript removes repeated takes, and VoiceCut (GitHub, July 2026, 14 stars) picks the best takes for narration. Voice Crush (2023, last updated September 2024, 4 US ratings) cleans noise and stutter from voice messages but does not join takes. Nothing found that does it for a message. Looked in: web in English only, Apple's store in the US and Germany (Brazil refused), GitHub. This one had a lighter search than the first.",
+     "why_now_or_why_never": "Tools for joining takes were built for podcasters with a script; nobody seems to have carried them to private messages, where there is no script and pieces must be matched by meaning. Matching loose takes and hiding the joins is now possible on a phone (my judgement). A chat assistant can write the words, but it does not send your own voice saying them.",
+     "argument_against": "A stumble is what makes an apology sound true, and a polished one may sound false. The messaging firms could add it at any time. The nearest small app has been ignored for three years. It may be a feature and not a product.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://www.descript.com/ai/remove-retakes",
+      "https://github.com/vectozavr/voicecut",
+      "https://apps.apple.com/app/id1670383196",
+      "https://9to5mac.com/2021/12/15/you-can-now-preview-whatsapp-voice-messages-before-you-send-them/",
+      "https://feedback.descript.com/feature-requests/p/automatically-edit-out-bad-takes"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Your calmer voice (earphones play your own voice back calmer during a hard call)",
+     "why": "Nobody sells it, but support is one trial of 24 couples who did not know; a second trial found no change in emotion, and wireless earphones are probably too slow."
+    },
+    {
+     "name": "Is it me? (one press on the watch says whether you were already wound up before they spoke)",
+     "why": "Watch stress apps are crowded, an assistant with health data can answer it, and a partner could use it as a weapon."
+    },
+    {
+     "name": "Read it four ways (a stinging text read aloud in four tones)",
+     "why": "A voice assistant does it when asked, and a Tilburg study (title only) says people mostly read the tone of texts correctly."
+    },
+    {
+     "name": "Tell them while I sit here (the phone rings the desk of the place you are in to complain)",
+     "why": "Call agents now ring restaurants when asked, and restaurants already object to such calls."
+    },
+    {
+     "name": "The house says it (the home speaker makes the request when the person walks in)",
+     "why": "Close to announcements on home speakers, and worth nothing to somebody living alone."
+    },
+    {
+     "name": "How you two make up (your messages show what ended earlier silences)",
+     "why": "Crowded with chat analysers for couples, and an assistant can do it from an exported chat."
+    },
+    {
+     "name": "Repeat after me (your own prepared sentences whispered a breath at a time)",
+     "why": "Prompter apps exist, and phones do not let an app speak into your ear during a normal call (inference)."
+    },
+    {
+     "name": "The olive branch (one press picks a picture of you both to break a silence)",
+     "why": "Photo apps find such a picture when asked; a small feature."
+    },
+    {
+     "name": "Turn the screen (the hard thing shown in large type)",
+     "why": "Make It Big does it, with 6,801 US ratings."
+    },
+    {
+     "name": "Twenty minutes (a pause that ends when your pulse has really dropped)",
+     "why": "A plain timer gives most of the value, and watch apps already tap you when tension rises."
+    }
+   ],
+   "could_not_open": [
+    "https://ideas.repec.org/a/taf/tbitxx/v42y2023i4p329-344.html (driving companion bot and anger; decides something for the first idea)",
+    "https://newsroom.aaa.com/wp-content/uploads/2025/09/FTS-Aggressive-Driving-and-Road-Rage-Summary.pdf",
+    "https://aaafoundation.org/aggressive-driving-and-road-rage/",
+    "https://swov.nl/en/publicatie/dont-be-upset-can-cars-regulate-anger-communication",
+    "https://www.kfz-auskunft.de/news/31312.html (server error)",
+    "https://www.deutsche-handwerks-zeitung.de/?p=147561",
+    "https://www.digitaltrends.com/?p=1364005",
+    "Apple store searches refused with 403: 'angry driver voice', 'road rage calm', 'text tone decoder' (US), 'editar audio whatsapp' (Brazil)"
+   ]
+  },
+  "invent need-contact": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-contact.md",
+   "searches_used": 25,
+   "ideas_written_down": 31,
+   "seed_findings": "People do not lack a reminder; they lack a reason that comes from outside. In a 2024 set of seven studies, 75 to 94% had lost touch with a friend. Yet only 28 to 37% sent a message, even when they wanted to and had the address. The top barrier was \"the friend may not want to hear from me\" (5.2 of 7), a friend's birthday was the best-rated reason, and encouragement did not help. Three minutes of writing to current friends first raised sending from 31% to 53%. Separately, people who imagine writing to someone expect less thanks than people who imagine receiving the same message report, and an independent replication found this too. For withdrawal (N095), nothing I invented survived: the best idea, a gentle way through months of unread messages, is now largely covered by RPLY, WhatsApp's own summaries and an assistant plug-in on the Mac.",
+   "ideas": [
+    {
+     "name": "News of your old life",
+     "group": "never done",
+     "device": "phone (or an e-mail, or a page on an e-reader), weekly; no app habit needed",
+     "what_it_is": "A small weekly paper about your own past: your old schools, streets, first employer, the café where you all sat, the band you saw at nineteen. When something happens to one of them, such as a closing, a rebuilding, a reunion tour or a teacher's death, you hear about it, and you suddenly have a real reason to write to the person you shared it with.",
+     "ordinary_day": "You name five things once (towns, schools, jobs, places, bands), or let the phone suggest them from where your old pictures were taken. The first issue comes the same day with the best of the last year: your old school is getting a new building, and the tavern by the campus closed last month. You read it for its own sake, as you would look up your old house on a map. Under a piece you can press 'who was there with me?' and send it to that person with one line. You come back because the next issue holds things you cannot guess, and some weeks it honestly says that nothing happened. People would find it through the sentence 'your old school was in the news this month', or because a friend sent them a piece.",
+     "wanting": "About one third of US adults over 30 have travelled to a childhood home. They mostly visit houses, schools and streets rather than people, and nearly all were glad they went (Burger, his own surveys, verified). A regional paper in north-east Germany writes a weekly letter only for people who moved away. It had about 5,500 readers in May 2022 (verified) and has passed its fifth year (reported). Threads about looking up every place one has lived on street maps, and about 'buildings you've been in that are now demolished', exist on forums (titles only, not opened). For contact, the 2024 study found that few situations give people a legitimate reason to write, and this supplies one.",
+     "exists_or_tried": "I found nothing that does this for one person's own list of places. I looked with web searches in English, German, Japanese, Spanish and Chinese, in the Apple stores of the US, Germany and Japan (about half the queries were refused), and briefly on GitHub and Hacker News. I did not search Google Play directly. The nearest are the Nordkurier letter (one region, the same letter for all), ZoomAtlas (New York; a map to pin memories and find old neighbours, no user figure found), Google Alerts (one typed search at a time) and the assistants' daily briefings (built from chats, mail and calendar, reported). I typed twelve ordinary places into the public Google News feed for the last year, and ten gave results. One tiny school gave 29, including three obituaries; another town's high school gave '... addition ... slated to open fall 2029'. Most hits were noise such as sports fixtures and weather closings.",
+     "why_now_or_why_never": "Mainly a missing idea: local news is built for people who live in a place, and nostalgia products only replay what you already have. The material was always there but buried in noise, and choosing the one line that matters to you from a hundred fixtures and honour rolls needed a person. Cheap language models can now do that choosing (my inference).",
+     "argument_against": "It is a news filter, and people may love the thought more than the fourth issue. Good hits are few for small places. Much local news has died or sits behind payment, and outside rich countries the feed is thin. A large assistant could add it in a day, and already would if you typed the list and asked for a weekly report; the only defence is that nobody thinks to ask. Some people do not want their past back.",
+     "score_new": 6,
+     "score_use": 6,
+     "score_build": 8,
+     "glasses_only": false,
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/",
+      "https://www.psychologytoday.com/us/blog/returning-home/201103/you-can-go-home-again-and-maybe-you-should",
+      "https://www.nordkurier.de/regional/mecklenburg-vorpommern/heimweh-newsletter-zieht-um-und-wir-nehmen-dich-mit!-1130355",
+      "https://legacy.xconomy.com/?p=50475"
+     ]
+    },
+    {
+     "name": "Receive it first",
+     "group": "never done",
+     "device": "phone lock screen (or watch)",
+     "what_it_is": "You write the message you cannot bring yourself to send: to an old friend, a sister, someone you owe an apology. A few hours later it arrives on your own lock screen as if they had sent it to you, plainly marked as yours, and only then do you choose to send it or let it go.",
+     "ordinary_day": "At night you write 'I know it has been six years. I walked past our old flat today.' The next day, while you are doing something else, your phone buzzes with the friend's name and picture and those words. You notice what you feel on getting it, which is usually gladness, and you press send. You would open it again for the next hard message: an apology, a thank-you, a first word after months of silence. People would hear of it by word of mouth, because it can be told in one sentence and tried in one minute.",
+     "wanting": "In the 2024 studies only 28 to 37% sent a message to an old friend, even when they wanted to and had the address; the highest barrier was that the friend might not want to hear from them. In other experiments, people asked to imagine writing expected less thanks than people asked to imagine receiving the same contact reported. The gap was larger between people who are not close, and an independent team replicated the basic finding in 2024 (both read as abstracts). It is also common to show a friend a draft and ask how it sounds (my inference, no figure).",
+     "exists_or_tried": "Not found, but the search was thin: one web search in English, seven store queries that answered in the US, German and Japanese Apple stores, and short GitHub and Hacker News queries. What exists is marketing previews, tone checkers, and joke tools that put an invented message on your lock screen (Faker 490 US ratings, Fake Messages Pro 173). Those jokes show that the mechanism works, but nobody seems to have used it so that the writer becomes the receiver. A chat window cannot do it, because the effect depends on the message arriving later, unasked, under the other person's name.",
+     "why_now_or_why_never": "A missing idea: message tools improve the words, while the fear is about how it will be received. The research on that gap between writer and receiver is recent (2022 to 2024). The technology has been ready for years.",
+     "argument_against": "It is one trick, needed perhaps a few times a year, and you can already text yourself. No study has tested whether it makes anyone send, and plain encouragement failed in the 2024 study. Seeing the name of someone you miss on a message that is not from them may hurt. The honest label that prevents this may also spoil the effect.",
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 9,
+     "glasses_only": false,
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11332216/",
+      "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%22surprise%20of%20reaching%20out%22&format=json&resultType=core"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "While you were gone: a gentle way through months of unread messages",
+     "why": "RPLY (about 1,000 paying users in 2025), WhatsApp's own summaries and an assistant plug-in for Messages on the Mac cover most of it; I believe other iPhone apps cannot read messages (inference)."
+    },
+    {
+     "name": "Pictures they never got: the good photos you hold of a lost friend as the first message",
+     "why": "Facebook Moments and Messenger's Photo Magic (2015), PicSee (2025) and Google's suggested sharing do most of it; what remains is close to ideas already judged."
+    },
+    {
+     "name": "The run-up: write to two current friends first, then the old one",
+     "why": "The best tested help (31% to 53% sent), but it is an exercise done once; better as a step inside something else."
+    },
+    {
+     "name": "Standing where we stood: the old photo appears where it was taken",
+     "why": "Exists many times: Memoir (2013), Flashbacks, PhotosHere, HerePix."
+    },
+    {
+     "name": "The walk with someone: talk to the friend in your earphones, get a two-minute voice letter",
+     "why": "Voice-note tools already record and tidy speech, and I found no evidence that people want this."
+    },
+    {
+     "name": "Quiz of the two of us, made from your old chat and sent instead of a hello",
+     "why": "Chat-analysis tools and quiz makers are plentiful, and exporting an old chat is work."
+    },
+    {
+     "name": "Five useful minutes: press once and be useful to a real person",
+     "why": "Needs many other people at the same moment, and machines now do most of the small jobs."
+    },
+    {
+     "name": "Same time, same faces: which nearby places have the same regulars at the same hour",
+     "why": "Needs phones to recognise other phones, which they now prevent by changing their addresses (inference)."
+    },
+    {
+     "name": "What came back: real messages sent after years, and the real answers",
+     "why": "Read once and finished."
+    },
+    {
+     "name": "Five minutes, nothing wrong: a call that shows its reason and length while it rings",
+     "why": "I believe large phone apps already show a reason for the call (from memory, unchecked)."
+    }
+   ],
+   "could_not_open": [
+    "https://wan-ifra.org/?p=21904 (figures on the Nordkurier letter for people who moved away; page budget refused)",
+    "https://www.nordkurier.de/regional/mecklenburg-vorpommern/die-besten-nachrichten-aus-der-alten-heimat-die-ihr-fast-uebersehen-haettet-4117456 (five years of the letter; page budget refused)",
+    "https://boards.straightdope.com/t/cruising-google-maps-for-all-the-places-youve-ever-lived-worked-or-often-stayed/1025176 (page budget refused)",
+    "https://thenextweb.com/news/chatgpt-imessage-plugin-apple-privacy (page budget refused)",
+    "https://www.vice.com/en/article/why-its-so-hard-to-text-people-back-during-the-pandemic/ (page budget refused)",
+    "About half of the Apple store search queries were refused; Google Play and the browser add-on stores were not searched directly",
+    "CASE survey of alumni magazine readers (would show how well read 'class notes' are): found but not opened"
+   ]
+  },
+  "invent need-food-housework": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-food-housework.md",
+   "searches_used": 25,
+   "ideas_written_down": 30,
+   "seed_findings": "Food: every form I invented for knowing what is in the house still needs a list, a daily photograph, or a camera on the bin. The bin was tried by GeniCan (2017) and Binit (2024), and I could not read why either stopped, or whether they did, so I hand back no food idea. Housework: I found at least ten tidying apps that turn one still photograph into a checklist or a score, with 0 to about 300 US ratings each. None of their store pages says it watches while you tidy. Meanwhile people buy cleaning as play: PowerWash Simulator has 21,558 US ratings after a year on iPhones, and a 4.99 dollar headset game puts pretend mess on your own real floor. The opening I see is making real housework feel good at the moment it is done, not planning it. Neither idea is proved to save much time, so N041 is answered only in part.",
+   "ideas": [
+    {
+     "name": "The room that dings",
+     "group": "never done",
+     "device": "phone standing on a shelf, with its picture sent to the television if there is one",
+     "what_it_is": "Your own messy room appears live on the screen, with everything out of place faintly shimmering. Each time you put one thing right, that patch flashes clean with a satisfying note and the percentage climbs, as in a cleaning game, and at the end you see the hour as a ten-second film.",
+     "ordinary_day": "After dinner you prop the phone on a shelf, press start and clear the kitchen until it reaches 100 per cent. You would come across it through somebody's ten-second film of a real room sparkling clean. You would open it again because the mess comes back every day and the notes and the film make starting easier. That second use is a guess, not evidence.",
+     "wanting": "People pay for cleaning as play. PowerWash Simulator reached iPhones in December 2025 and has 21,558 US ratings (store data, verified), and had over 7 million players by May 2023 (reported, headline). Room Service, a 4.99 dollar headset game, puts pretend mess on your own real floor, though it is rated 2.0 with one review (verified). Swish, a tidying app with 159 US ratings, offers time-lapse films of your own cleaning (verified). The need behind it is 16.4 billion hours of housework and care a day in 64 countries (from the project's own notes).",
+     "exists_or_tried": "I found no product that does this. I searched the web in English, Japanese and German, Apple's store in the US, Japan and Germany, and GitHub and Hacker News. About half the Apple searches were refused, and Google Play was not searched as a store. Photo-to-checklist or photo-to-score apps are many: Clean AI (303 US ratings), Clean Your Room (183), Swish (159), Peachy (98), Declutter (67), Mopkin (49), Casisu in Japan (3). All work before or after the tidying. Live relatives cover only floors: Dyson CleanTrace (2024, reported, for Dyson's own machine), Sweep (September 2026, 0 ratings) and Vacuume for Vision Pro (2025, 0 ratings). Assistants with live video (ChatGPT, Gemini Live, reported) could be asked to watch and cheer. By my reasoning they answer in speech after a pause and do not light the patch or keep a figure.",
+     "why_now_or_why_never": "Mostly a missing idea. Tidying apps copied the photo-in, checklist-out habit, and game makers build pretend rooms. A fixed camera needs little understanding: it compares each patch with the first picture once you step out of the way, and phones can now pick out objects without sending pictures away. This is my reasoning, not a tested build.",
+     "argument_against": "Chore games usually lose their charm within weeks, and this may too. Dust and grease do not show from a shelf, the phone sees one room from one side, and some people will not want a camera running at home. It makes housework pleasanter but does not shorten it. The photo apps' low ratings suggest that people who dislike tidying do not open tidying apps. Any of those apps could add a live mode in a month.",
+     "glasses_only": false,
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 6,
+     "sources": [
+      "https://www.meta.com/experiences/1394038333787120/",
+      "https://apps.apple.com/app/powerwash-simulator/id6477445344",
+      "https://apps.apple.com/app/id6756962683",
+      "https://apps.apple.com/app/id6756210653",
+      "https://play.google.com/store/apps/details?id=com.tecworks.watchme&hl=en",
+      "https://roadtovr.com/dyson-ar-vacuuming-app-iphone/"
+     ]
+    },
+    {
+     "name": "The string picture",
+     "group": "never done",
+     "device": "phone propped in a corner of the kitchen",
+     "what_it_is": "You cook one ordinary dinner while the phone watches from a corner, then it draws your walk as a coloured thread tangled across your own floor. It names the two or three things to move, and the next dinner shows how much of the tangle has gone.",
+     "ordinary_day": "One evening you film dinner, laugh at the tangle, and move the pans and the bin. You would come across it by seeing somebody else's thread picture. You would open it a second time to see the change, and later for another room or a new home. After that there is little reason to return.",
+     "wanting": "The evidence is weak. In the 1920s and 1930s kitchen reformers such as Lillian Gilbreth studied steps by hand, and articles on saving steps in the kitchen are still written (both reported, from titles only). I found nobody asking for the picture itself.",
+     "exists_or_tried": "I found nothing for homes, searching the web in English and Japanese, Apple's US store and GitHub. For factories, Spaghetti Chart (2015, 0 US ratings, drawn by hand, verified) and a Roboflow video tool (reported, title only) do it. A text skill called Kitchen Workflow Optimizer exists on ClawHub, but I could not open its page, so it may come nearer than I know.",
+     "why_now_or_why_never": "The method stayed in industry, and kitchen design software exists to sell new kitchens, so nobody earns from telling you to move a drawer. Following a body and placing its feet on the floor can now be done on an ordinary phone. Both points are my reasoning.",
+     "argument_against": "Many kitchens are so small that walking hardly matters, and the saving is probably minutes a day at best. It is a one-evening pleasure with a weak reason to return. A person who cooks daily has often already moved the pans.",
+     "glasses_only": false,
+     "score_new": 6,
+     "score_use": 3,
+     "score_build": 6,
+     "sources": [
+      "https://americanhistory.si.edu/ontime/saving/kitchen.html",
+      "https://apps.apple.com/ao/app/spaghetti-chart/id962295062",
+      "https://roboflow.com/ai/spaghetti-diagram",
+      "https://clawhub.ai/skills/kitchen-workflow-optimizer"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The bin that writes the list (old phone above the kitchen bin sees what runs out and what is thrown away)",
+     "why": "Best of the food ideas, but GeniCan (2017) and Binit (2024) came first and I could not read why they stopped, or whether they did; fresh food also leaves by plate and drain."
+    },
+    {
+     "name": "The scene of the crime (a detective story in the earphones that moves on as you tidy your own room)",
+     "why": "Nearest miss: one search found nothing for housework, though Zombies, Run! proves the form for running. It needs a large written script, and any podcast fills the same hour."
+    },
+    {
+     "name": "Dinner for one, on television (a cooking contest hosted for you with the food about to go off)",
+     "why": "An assistant can host it when asked, Meal of Fortune already draws the ingredients, and it is a weekly novelty at most."
+    },
+    {
+     "name": "Last look (your fridge's latest picture appears when you reach the shop)",
+     "why": "Free by hand, and it shows nothing unless you photographed the fridge that day."
+    },
+    {
+     "name": "Beat the kettle (hears the kettle or microwave and names a job that fits the wait)",
+     "why": "One search found nobody doing it, but it is a small joke worth about a week."
+    },
+    {
+     "name": "The watch that knows a mop (housework counted as exercise, unasked)",
+     "why": "Exists: Oura's housework mode, Fitbit's automatic recognition and ChoreFit (reported)."
+    },
+    {
+     "name": "Tap the bottle (knock on a gas cylinder and hear how full it is)",
+     "why": "Mopeka sells a sensor for this, hearing it from a knock alone is unproven, and only homes with bottled gas gain."
+    },
+    {
+     "name": "The house that remembers (sees everything put into and taken out of the cupboards)",
+     "why": "Glasses only, and fridges with cameras already do part of it."
+    },
+    {
+     "name": "What you really eat (told at the shelf, from old receipts)",
+     "why": "Receipts say what came in, never what was thrown away."
+    },
+    {
+     "name": "Unpack aloud (tell the kitchen speaker what you are putting away)",
+     "why": "Still a record that somebody has to keep up."
+    }
+   ],
+   "could_not_open": [
+    "https://techcrunch.com/2024/06/01/binit-is-bringing-ai-to-trash (shared page budget used up)",
+    "https://americanhistory.si.edu/ontime/saving/kitchen.html (shared page budget used up)",
+    "https://www.aol.com/articles/power-washing-pool-cleaning-mowing-000348067.html (shared page budget used up)",
+    "https://clawhub.ai/skills/kitchen-workflow-optimizer (shared page budget used up)",
+    "https://www.aol.com/articles/kitchen-organizing-method-save-steps-181000185.html (shared page budget used up)",
+    "https://roomlab.app/en/blog/best-ai-room-declutter-apps (not tried; a sceptic should open it first)",
+    "About half of the searches sent to Apple's store search service were refused"
+   ]
+  },
+  "invent need-body-senses": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-body-senses.md",
+   "searches_used": 24,
+   "ideas_written_down": 29,
+   "seed_findings": "The neck and posture market is all alarms and exercise lessons: the AirPods neck apps I found had 0 to 25 US ratings. Yet trials show that movement breaks cut the return of neck and back pain (44% to 21%), and that the gain from neck exercise is gone at 12 months. Many people watch with captions because they miss single lines, and viewers ask for one-line help such as captions on a short rewind; I found only all-or-nothing captions, captions after a rewind, or changes to the sound. According to PubMed, live video of your own body can ease itch by about a quarter and sore knees by 25 to 40% in very small studies, and I found no public app that does it. Humming a blocked nose clear is already sold as a tuned headband, and giving back lost birdsong exists with 3 US ratings. The page-opening tool refused every request I made, so patents, forums and news pages are known only from search results; Apple listings, GitHub and PubMed were read directly.",
+   "ideas": [
+    {
+     "name": "Captions only when you would miss it",
+     "group": "never done",
+     "device": "Laptop browser, or a television fed by a home film server",
+     "what_it_is": "The picture stays clean, and a line of text appears only when someone whispers, mumbles or is drowned out by music. One key says 'I missed that' or 'I did not need that', and it learns your ear.",
+     "ordinary_day": "You watch your evening episode as always, and about ten lines in an hour show up as text instead of six hundred (a guess, not measured). People would come across it when searching for how to stop needing subtitles, or in film-server forums. They would leave it on because it works by itself every evening.",
+     "wanting": "A 2025 US survey reported by NPR found that more than half of Americans use subtitles because the audio is muddled (headline read, page not opened). Another headline says 51% read along with their shows. Netflix made cleaner dialogue-only subtitles in April 2025, and Amazon sells clearer dialogue as a feature. One player's request list has two separate requests for captions on a short rewind, and the Plex forum has the same.",
+     "exists_or_tried": "Not found, after five searches in English and one each in Japanese and German, plus GitHub. Near things: Apple TV captions after a skip back or when muted, Netflix dialogue-only subtitles, Amazon Dialogue Boost, and add-ons that restyle or generate full subtitles. Two patents sit close (US11290786B2 on controlling closed captions, US20240414409 on the viewer's language profile), but I could not open them. A Straight Dope thread titled 'Subtitles for people who occasionally miss something' may describe the same wish and should be read first. Google Play and the Chrome store were seen only through web search.",
+     "why_now_or_why_never": "Captions grew up as an all-or-nothing duty to deaf viewers, and makers then worked on cleaner sound or cleaner text, not on choosing lines; it looks like a missing idea (my inference). A laptop can now separate voice from music and check line by line whether a speech recogniser agrees with the official text. That gives a cheap measure of how hard a line is to catch.",
+     "argument_against": "A line that pops up without warning may pull the eye harder than steady captions. Many people like reading along, or watch quietly at night, and would not switch. Skip-back captions already solve part of it. Copy protection may keep an add-on from hearing the sound, television apps are closed to outsiders, and Netflix or Apple could add it in one season. A test with twenty viewers could kill it.",
+     "glasses_only": false,
+     "score_new": 6,
+     "score_use": 7,
+     "score_build": 6,
+     "sources": [
+      "https://www.npr.org/2025/04/17/nx-s1-5346742/more-than-half-of-americans-use-subtitles-because-audio-is-muddled-survey-finds",
+      "https://github.com/edde746/plezy/issues/3319",
+      "https://forums.plex.tv/t/support-the-what-did-they-say-feature-of-tvos-mod-and-other-clients-show-subtitles-on-rewind/585220",
+      "https://boards.straightdope.com/t/a-modest-proposal-subtitles-for-people-who-occasionally-miss-something/850153",
+      "https://patents.google.com/patent/US11290786B2/en",
+      "https://www.macrumors.com/2025/04/24/netflix-debuts-dialogue-only-subtitles/"
+     ]
+    },
+    {
+     "name": "The mirror that takes the itch away",
+     "group": "never done",
+     "device": "Phone or laptop with its camera",
+     "what_it_is": "You scratch the arm that does not itch while the screen shows your itching arm being scratched, and the itch drops without harm to the bite. A second page shows a sore finger or knee growing longer as you gently pull it, which eases pain in small studies.",
+     "ordinary_day": "A mosquito bite or patch of eczema itches in the evening; you prop up the phone and scratch the good arm for a minute. People would meet it as a short video that looks like a magic trick. They would open it again at the next bite, or daily if they have eczema or sore hands.",
+     "wanting": "Everyone gets itches they are told not to scratch. In a German sample of 200, 22.6% had had lasting itch at some time; 7 to 17% of 2,489 Oslo 18-year-olds itched at the time asked. People buy devices for it: heat it, a bite heater that plugs into the phone, has 389 ratings in Austria and 245 in the US.",
+     "exists_or_tried": "According to PubMed, a 2013 study (https://doi.org/10.1371/journal.pone.0082756) used an ordinary webcam and monitor. Flipped video cut itch by a median 17.9 to 26.1%, against under 4% in the other conditions where the wrong arm was scratched. Knee illusions cut pain by 25%, and by 40% after ten repeats (https://doi.org/10.7717/peerj.5206). I found no public product in web searches in English and Japanese, the Apple store in the US, Germany and Japan, or GitHub. Mirror therapy apps for lost limbs and stroke exist, with 0 to 5 US ratings each.",
+     "why_now_or_why_never": "The itch finding is one small study that I found nobody following up, and it has no obvious buyer or patent, so it looks like a missing idea (my inference). The pain work was done with special live-video rigs. A phone can now flip, resize and follow a hand in live video without extra equipment, which was hard when the studies were done (my inference).",
+     "argument_against": "The evidence is thin: about 20 healthy young men, a pinprick itch, relief rated within seconds, scratching done by an experimenter. Really scratching works better and is free, and a household mirror gives the arm trick for nothing. It cannot reach bites on the back or face. A gentle pull without any picture also eased hand pain, and in one man the stretching picture increased knee swelling. It could be a wonder of one evening.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3873464",
+      "https://doi.org/10.7717/peerj.5206",
+      "https://doi.org/10.1016/j.msksp.2019.102080",
+      "https://doi.org/10.1093/rap/rky019",
+      "https://doi.org/10.1097/PR9.0000000000000795",
+      "https://doi.org/10.2340/00015555-0641"
+     ]
+    },
+    {
+     "name": "The voice that walks around you",
+     "group": "never done",
+     "device": "Earphones with head tracking, with a phone",
+     "what_it_is": "Your usual podcast sounds as if the speaker is in the room, and now and then the speaker strolls slowly to your left, your right and a little up. You turn to keep facing the voice, so your stiff neck moves through its range with no exercise to do.",
+     "ordinary_day": "You listen while washing up or resting your eyes from the screen, and turn towards the voice a few times an hour. People would meet it as a podcast player that is good for a stiff neck. They would come back because they were going to listen anyway, and the neck part asks nothing of them.",
+     "wanting": "Neck and back pain is among the most common bodily troubles, and backers put money into 124 posture projects on Kickstarter (105,174 backers, from this project's own census). According to PubMed, breaks and shifts of posture cut the return of neck and back pain in 193 office workers from 44% to about 20% (https://doi.org/10.1016/j.msksp.2021.102451). In another trial the gain from neck exercise was gone at 12 months (https://doi.org/10.1186/s12891-021-03945-y). That suggests a form nobody has to remember (my inference).",
+     "exists_or_tried": "Not found in English or Chinese web searches, the Apple stores, or GitHub. The AirPods neck apps are alarms, lessons or games: NeckGo (21 US ratings), Perch (25), HeadUp (1), NeckTilo (1). A 2025 study plays moving sound from a phone to people who neglect one side after a stroke; I saw only its title.",
+     "why_now_or_why_never": "Earphones that sense the head became common only from about 2020, and those who used the sensor built nagging posture tools (my inference). Moving a voice around the listener and checking whether the head follows is now ordinary phone programming.",
+     "argument_against": "The core is untested: people understand a voice without facing it, so they may simply not turn. A wandering voice may just annoy. No trial shows that slow turning eases a sore neck; the trials used real exercises and breaks. It cannot touch sound inside Spotify or Apple Music. Turning away is awkward at a desk and unsafe in traffic. Ten people wearing the sensor for an hour would settle it.",
+     "glasses_only": false,
+     "score_new": 7,
+     "score_use": 4,
+     "score_build": 8,
+     "sources": [
+      "https://doi.org/10.1016/j.msksp.2021.102451",
+      "https://doi.org/10.1186/s12891-021-03945-y",
+      "https://apps.apple.com/us/app/id1660505668",
+      "https://apps.apple.com/app/id6762262279",
+      "https://developer.apple.com/documentation/coremotion/cmheadphonemotionmanager.md",
+      "https://www.jmir.org/2025/1/e82442/PDF"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The sounds you have lost (crickets, swifts and small birds moved down into your hearing)",
+     "why": "Hear Birds Again does it for birds, 3 US ratings since 2022; needs a special headset to tell direction, and nothing found that changes this."
+    },
+    {
+     "name": "Hum your nose clear",
+     "why": "SONU sells sound treatment tuned to the face with an approved headband (234 US ratings), and anyone can hum for nothing."
+    },
+    {
+     "name": "The show inside your own eye",
+     "why": "Real wonder, but for one evening; likely already on web pages and in museums, and no reason to open it twice."
+    },
+    {
+     "name": "Learn to lip-read the five faces you know, from your own home videos",
+     "why": "Weeks of drill, and hearing-training firms already let a spouse record the lessons (from memory, not checked)."
+    },
+    {
+     "name": "The drifting window that shifts your posture unnoticed",
+     "why": "On a laptop screen the drift is probably too small to move a body; a laboratory needed a moving monitor (from memory)."
+    },
+    {
+     "name": "Your physiotherapy exercises hidden inside the film you watch",
+     "why": "Needs an exercise list and a film followed to the minute; close to a television companion already judged."
+    },
+    {
+     "name": "The fan that starts before the hot flush",
+     "why": "Needs a smart plug and a watch, and serves only part of life."
+    },
+    {
+     "name": "Your own back, throat or ear, seen alone with a chirping phone",
+     "why": "Needed a few times a year, and skin apps already guide the camera (from memory)."
+    },
+    {
+     "name": "The podcast that trains your ears with rising cafe noise",
+     "why": "Training of this kind exists, and gains outside the exercise are doubtful."
+    },
+    {
+     "name": "The clench tap (earphones notice a tight jaw)",
+     "why": "One more nag, and the sensor signal is doubtful."
+    }
+   ],
+   "could_not_open": [
+    "https://www.npr.org/2025/04/17/nx-s1-5346742/more-than-half-of-americans-use-subtitles-because-audio-is-muddled-survey-finds",
+    "https://boards.straightdope.com/t/a-modest-proposal-subtitles-for-people-who-occasionally-miss-something/850153",
+    "https://patents.google.com/patent/US11290786B2/en",
+    "https://patents.justia.com/patent/20240414409 (not tried, page tool was refusing)",
+    "https://eprints.whiterose.ac.uk/id/eprint/172824/",
+    "https://etheses.whiterose.ac.uk/id/eprint/36098/1/Hansford-208064143_Thesis.pdf (not tried, page tool was refusing)",
+    "Several Apple store searches (refused with 403), including 'itch mirror', 'hand pain illusion' and 'subtitles mumble'"
+   ]
+  },
+  "invent need-starting": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-starting.md",
+   "searches_used": 25,
+   "ideas_written_down": 28,
+   "seed_findings": "Avoidance of dreaded post, marked 'not quantified' before, now has a figure: in a UK survey of 2,000 adults aged 18 to 40 (autumn 2025), 70% said they had avoided opening bills or statements, and 36% of those named anxiety; it is self-report from a savings firm's release. By hand, people carry the envelope about unopened, have a neighbour read the post first, or (in Italy, where several press articles explain it) look up the code on the collection slip to guess the sender; an app for that has existed since June 2026 with 0 ratings. The current tools for starting that I found (step breakers, timers, blockers, rooms with a stranger) must themselves be started by the person, which is the step that fails. The best evidence for pulling someone into a start is holding a story hostage: gym visits rose 51% at first and 61% later chose to pay for the lock, though the effect faded within about two months. 'The opener' does not survive: an assistant reads the letter when shown it, and the hard act, taking it out of the envelope, stays with the person.",
+   "ideas": [
+    {
+     "name": "The sink story",
+     "group": "never done",
+     "device": "earphones with a phone on the counter; a watch makes the sensing surer",
+     "what_it_is": "A thriller that plays only while you are doing the housework: it starts by itself when it hears the tap run or feels you scrubbing, and stops soon after you sit down. You are left at the cliffhanger until there are dishes again, so you go to the sink to find out who did it.",
+     "wanting": "In a trial with 226 US students and staff (2011), people who could hear chosen page-turners only at the gym went 51% more often at first, and those merely told to hold back went 29% more; afterwards 61% chose to pay to have the audiobooks locked to the gym (full text read). Listening to books and podcasts during housework is a common habit, and Japanese audiobook guides are written about it (seen in search results only). I found no solid share of listeners who do it.",
+     "ordinary_day": "After dinner you put in your earphones and turn on the tap, and chapter 12 goes on from the cliffhanger with no button pressed; you wipe the counters too because the scene is not over. You would come across it as 'the book that only plays while I clean' in a short video or among audiobook apps. You open it a second time because you need the next scene, and that is only at the sink.",
+     "exists_or_tried": "The mechanism exists for walking, almost unused. Mosey (iPhone and Android) plays podcasts only while you walk; no user figure found. Cardio Audiobook Player (Google Play, updated 19 December 2026) plays only while you are 'walking or moving'; no rating seen. WalkStar (music, since February 2025) has 12 US ratings and 0 in the UK. Six GitHub projects have 0 to 3 stars. Alexa has been able to trigger a routine on running water since December 2021, but I found nobody offering a story that way. I found no player that recognises housework, starts itself and stops when the work stops. Looked in the App Store in six countries (rate limits refused about a third of the queries), Google Play, GitHub, Hacker News, and the web in English, German and Japanese.",
+     "why_now_or_why_never": "Mostly a missing idea: fitness makers gated audio on steps, which a person standing at a sink does not take. Sound recognition on phones and wrist sensing have matured; a 2025 research system running on the watch itself reports over 90% accuracy across more than 25 activities (abstract only read). Free recordings, own files and podcasts supply the stories; locked shop audiobooks would not work.",
+     "argument_against": "Pressing play is already easy, and most people do not want their own book refused to them. The study's effect faded in about two months, and WalkStar shows the general idea earning 12 US ratings in nearly two years. Mosey could add a housework mode in a month, and Cardio's 'or moving' may already half cover it. Dishwashers remove the best case in many homes, quiet work such as folding is hard to sense without a watch, and an always-on microphone will put some people off. It starts dull chores only, not the letter or the phone call.",
+     "glasses_only": false,
+     "score_new": 5,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://doi.org/10.1287/mnsc.2013.1784",
+      "https://heymosey.app/",
+      "https://play.google.com/store/apps/details?id=com.cardio.audiobook",
+      "https://apps.apple.com/app/id6736508282",
+      "https://www.engadget.com/amazons-alexa-can-tell-you-if-your-washing-machine-stops-or-water-is-running-102043428.html",
+      "https://arxiv.org/abs/2509.04736"
+     ]
+    },
+    {
+     "name": "Up next",
+     "group": "never done",
+     "device": "computer (browser); television and phone only in part",
+     "what_it_is": "When the episode or video ends on your computer, the countdown card shows your own unfinished thing instead of another episode: the half-written letter, chapter four, the guitar lesson. It starts in eight seconds unless you stop it, open at the very line where you left off.",
+     "wanting": "Over 95% of people who put things off wish they did it less, and about half of intentions are not acted on (both from the project's earlier notes). The end of an episode is a real hinge: Netflix users in an experiment had sessions about 18 minutes shorter with autoplay off. The Chrome store holds many tools that hide or stop autoplay, so people do fight that moment. Wanting for this exact form is my inference; I found nobody asking for it.",
+     "ordinary_day": "You watch one video at lunch; it ends, and the card says 'Up next: your letter to the landlord, two lines left, starts in 8'. You let it run, because letting it run is easier than deciding. You would come across it in a browser's add-on store or from a clip of the joke. You keep it if the first few picks are small and right.",
+     "exists_or_tried": "Not found. The Chrome store, read by script, shows only tools that hide or stop autoplay; GitHub shows nothing relevant for four queries. Nearest are Beginli (tiny steps for avoided tasks) and Beginbeat (notes on where you stopped; its page says opening a next action does not start a timer), and both must be opened by the person. Searched in English only, with two web queries aimed at it, so this is a fair look and not a hard one.",
+     "why_now_or_why_never": "A missing idea, with a fair reason behind it: autoplay belongs to the video sites, and they have no wish to hand the slot over. On a computer an add-on can take it. Choosing a sensible next thing from open tabs and drafts, without a list, has only lately become easy.",
+     "argument_against": "A person on a sofa presses cancel and removes it after the fourth time. A default works when it leads where someone is already leaning; this leads the other way, and the Netflix study proves nothing about that. Most watching happens on televisions and phones, where another firm's app mostly cannot be touched, so it reaches a minority. Picking the right unfinished thing from open tabs will often be wrong, and then it is just an annoying pop-up.",
+     "glasses_only": false,
+     "score_new": 6,
+     "score_use": 3,
+     "score_build": 7,
+     "sources": [
+      "https://news.uchicago.edu/story/uchicago-scientists-study-hidden-cost-netflixs-autoplay",
+      "https://arxiv.org/abs/2412.16040",
+      "https://www.shadowfetch.com/apps/beginbeat",
+      "https://apps.apple.com/cl/app/beginli-task-starter/id6779653795?l=en-GB&platform=ipad",
+      "https://dexterlane.substack.com/p/the-4-apps-i-use-to-start-tasks-with"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Circling: names what you keep going back to without doing, from your browser history",
+     "why": "openloops (open source, June 2026, 20 stars) does it, with a next step and a Resume button; nothing is different since."
+    },
+    {
+     "name": "The form walked ahead: every page, the time and the papers needed, before you begin",
+     "why": "An assistant can do much of it, an add-on named BeforeYouApply exists (not verified what it does), and made-up answers on official forms are a risk."
+    },
+    {
+     "name": "The opener: reads the dreaded letter first and says how bad and what next",
+     "why": "An assistant does it when shown the letter; getting it out of the envelope is still left to the person."
+    },
+    {
+     "name": "Who is this envelope from: the sender told from the slip or the outside",
+     "why": "ID Raccomandata (Italy, June 2026, 0 ratings) does it; free articles or an assistant with a photograph answer it."
+    },
+    {
+     "name": "Not until Monday: holds messages you can do nothing about while the office is shut",
+     "why": "Not found in one search, but a held urgent letter does more harm than a spoiled evening, and iPhones do not let an app do it."
+    },
+    {
+     "name": "The call that calls you: you pick up and the dentist is already ringing",
+     "why": "Schedule to Call Me does this for business, and assistants now make such calls for you."
+    },
+    {
+     "name": "What it really took: last year's return took you 47 minutes, read from old traces",
+     "why": "Useful about once a year, and the traces on many computers are gone after some 90 days."
+    },
+    {
+     "name": "The voice of you who has just done it, played the next time you hesitate",
+     "why": "Gives nothing on the first day and is a record to keep."
+    },
+    {
+     "name": "The rainy-day box: things kept for a rainy day come out when it rains and you are at home",
+     "why": "A reminder with a weather trigger; existing automation tools do it."
+    }
+   ],
+   "could_not_open": [
+    "https://socket.dev/chrome/package/lcknjppbbbdiedmgojhfklmgcpnobgga (refused; what BeforeYouApply does is not verified)",
+    "https://www.goodreads.com/topic/show/1343844-what-do-you-do-while-listening-to-audiobooks (empty answer)",
+    "https://siliconcanals.com/t-gym-audiobooks-temptation-bundling-trial/ (refused)",
+    "https://www.money.it/avviso-di-giacenza-codici-della-raccomandata (opened, but gave no text)",
+    "App Store search refused about a third of the queries because of its rate limit",
+    "The page opener's hourly allowance ran out once; the Netflix study was read as an abstract and a university news page only"
+   ]
+  },
+  "invent need-fake-news": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-fake-news.md",
+   "seed_findings": "Genuine or fake (N023): the older closure mostly holds. The moment of danger sits inside calls, messages and payments, which phone makers, carriers and banks control. The only free ground I found is physical things, and ping testers for coins already have users there (Precious Coin Tester, 538 US ratings). News (N091): the digest forms really are crowded. News Minimalist drew 556 points on Hacker News, and many small apps have 0 to 6 ratings. Less crowded is relief at the set itself: polls and forum posts suggest people avoid particular voices as much as the news, and today they do it with the mute button. The shared page allowance was spent for most of the work, so the 2026 news and fraud surveys were not opened. Figures from them are project notes or headlines.",
+   "ideas": [
+    {
+     "name": "Turn him down",
+     "group": "tried but failed",
+     "device": "Television or radio, with a phone or old tablet lying beside it",
+     "glasses_only": false,
+     "what_it_is": "Press one button when a voice on television wears you out, and from then on the set sinks to a murmur whenever that person speaks and comes back when someone else does. Afterwards one line on the phone tells you what was said, so you lose the voice and keep the news.",
+     "ordinary_day": "The evening news is on. The politician, pundit or presenter you cannot bear starts talking, the sound drops by itself, and the phone shows: 'Four minutes, car tariffs, nothing new.' You would come across it as a short clip that makes people laugh and want it. You would use it again because the same voice comes back every evening, and nothing has to be kept up.",
+     "wanting": "Verified: in March 2025 someone on the Arduino Forum asked for exactly this, and another replied 'Once you get it working I'll take one'. Verified: Trump-Filter, a 2015 browser add-on, has 163 GitHub stars. Reported from result lists or headlines only: the 2011 hobby version was covered by NBC, Time, The Register, Gizmodo and The Week; a poll story says 6 in 10 Americans try to avoid Trump-related news; an AP-NORC poll of December 2024 found about two-thirds of US adults tuning out political news. From project notes: 42% avoid the news sometimes or often, and 49% of UK football fans sometimes mute the commentary.",
+     "exists_or_tried": "No product found that knows a chosen person's voice. Tried: Enough Already (Make magazine, 2011), an Arduino recipe that read the captions and muted for 30 seconds when a name was said; one empty GitHub copy exists (0 stars). US patent 12,148,410 (filed July 2024 by two private inventors) claims it built into a television; no product found. Near things: PupQuiet (iPhone, 25 October 2026, 0 ratings) listens beside the set and lowers it for thunder and gunfire; faidr silences US radio presenters in general; many advert muters exist, the best on GitHub with 27 stars. Looked in English, German and Japanese web searches, GitHub, Hacker News, one App Store web search and Apple lookups. Google Play was not searched directly.",
+     "why_now_or_why_never": "It failed because it was a soldering project, not a product. It read names in captions, so it silenced people talking about the person, not the person, and it needed the old analogue TV signal, now mostly phased out. Different now: PupQuiet's listing says a phone can listen on the device, learn from corrections and lower LG, Roku, Google TV, Sonos and many Samsung and Sony sets over home Wi-Fi, with no added hardware. On-device speech-to-text can write the one-line summary (inference). An assistant in a chat window is not listening to the set and does not hold the volume.",
+     "argument_against": "The mute button is quicker and free, and someone who hates the voice can change channel. Two or three seconds always slip through. The set can only sink to a murmur, because in silence the phone cannot hear when he stops. Many people now meet these voices in phone videos, where an iPhone app generally cannot turn down another app. It could be a joke shown to friends once, or a tool that narrows minds. The US patent and state laws on voice profiles need a lawyer. PupQuiet, the nearest working relative, has no ratings yet.",
+     "score_new": 7,
+     "score_use": 5,
+     "score_build": 7,
+     "sources": [
+      "https://makezine.com/projects/enough-already/",
+      "https://forum.arduino.cc/t/muting-trumps-voice/1360039",
+      "https://patentsgazette.uspto.gov/week47/OG/html/1528-3/US12148410-20241119.html",
+      "https://apps.apple.com/app/id6821685259",
+      "https://www.theregister.com/2011/08/19/tvs_automatically_mute_when_content_annoys/",
+      "https://www.foxnews.com/media/tuning-out-many-americans-sick-news-especially-trump-news.print"
+     ]
+    },
+    {
+     "name": "How it ended",
+     "group": "never done",
+     "device": "Computer browser, or the phone's reading history",
+     "glasses_only": false,
+     "what_it_is": "It goes through the alarming headlines you opened over past months and years, picks twenty, and tells you how each one ended. You keep no list, because your browser already kept it.",
+     "ordinary_day": "On a quiet evening you press one button and read the endings: the strike that was called off, the virus that faded, the trial that ended last spring. You would find it through a friend's list of 'things I was sure would happen'. You might open it again a few times a year, or when a new headline frightens you.",
+     "wanting": "Thin. Journalists and readers complain about missing follow-up stories (Free Press Journal, NPR's public editor, seen as titles only). 58% worry about what is true in the news and 42% sometimes or often avoid it (project notes). I found no figure showing that people want endings.",
+     "exists_or_tried": "Not found as described. Near things: Browsing History to News (Chrome, 4 users, 2024) makes fresh summaries on topics from your history; Old News (iPhone, 2022, 0 ratings) catches you up after time away; history-echo-news (GitHub, October 2026, 0 stars) pairs today's news with precedents. News Storyline (Chrome) may be closer, but its page could not be opened. Looked in English, German and Japanese web searches, GitHub and Hacker News.",
+     "why_now_or_why_never": "Publishers earn from the next story, not from closing the last one, and matching hundreds of old headlines to their outcomes by hand was too costly. Language models with search can now do it cheaply (inference).",
+     "argument_against": "An assistant in the browser that may read your history could do it when asked, so all that remains is that nobody thinks to ask. Chrome is believed to keep only about 90 days of history (not checked), which would ruin 'past years' for most people. Many stories have no ending and some ended badly. It is one pleasant evening, perhaps twice a year.",
+     "score_new": 6,
+     "score_use": 3,
+     "score_build": 6,
+     "sources": [
+      "https://chromewebstore.google.com/detail/browsing-history-to-news/ljmlaieabbelajodndkdjoppakodcmcp",
+      "https://apps.apple.com/app/id1633491887",
+      "https://chromewebstore.google.com/detail/news-storyline/hicnhclaebdfajlinkaijciloachmfgk",
+      "https://www.freepressjournal.in/amp/analysis/who-killed-the-follow-up-story-the-readers-silent-role-in-journalisms-decline"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "Meanwhile there: the place in the headline, live on the television on an ordinary afternoon",
+     "why": "The best of the dropped, and not proved to exist. Free webcams are plentiful, but few places in the news have a good one, and it is a nice minute, not a habit."
+    },
+    {
+     "name": "There is no news tonight: a bulletin only as long as the day deserves",
+     "why": "News Minimalist already sends only what passes a significance mark (556 points on Hacker News)."
+    },
+    {
+     "name": "Real or not? Test things at home by knock, magnet and lens",
+     "why": "Coin ping testers have users (538 and 124 US ratings) and picture-only antique apps are many. The joined form would be wrong too often to trust."
+    },
+    {
+     "name": "What is it going to be? Stand at a boarded-up shop or building site and hear what is coming",
+     "why": "Already judged in the project: PlanWatch and Planning Signal, plus patchy permit data."
+    },
+    {
+     "name": "The same headline, earlier: today's fright beside its ancestors",
+     "why": "history-echo-news (October 2026, 0 stars) does it, and an assistant does it when asked."
+    },
+    {
+     "name": "Last week's paper: news a week late, without what turned out not to matter",
+     "why": "The Old News app (2022) has 0 ratings, weekly magazines do the job, and nothing is different now."
+    },
+    {
+     "name": "It rings your bank's true number while the caller waits",
+     "why": "Outside apps cannot join a call on most phones (inference), and banks and phone makers hold that channel."
+    },
+    {
+     "name": "The wrist taps when your pulse and speech rise on a stranger's call",
+     "why": "It would fire on every hard but honest call, and the wrist cannot tell fear from stairs."
+    },
+    {
+     "name": "Your spam folder performed as a weekly radio play",
+     "why": "A joke for one evening."
+    },
+    {
+     "name": "The spoon test: a fresh photo of the item on demand from a marketplace seller",
+     "why": "People can already ask for it themselves."
+    }
+   ],
+   "ideas_written_down": 28,
+   "searches_used": 25,
+   "could_not_open": [
+    "Digital News Report 2026 executive summary",
+    "AARP fraud awareness survey 2026",
+    "ConsumerAffairs on calls going to voicemail",
+    "News Storyline (Chrome store)",
+    "The Register 2011 on Enough Already",
+    "Fox News story on the poll about avoiding Trump news",
+    "Canberra Times on avoiding news about Trump",
+    "Free Press Journal on follow-up stories",
+    "Full text of US patent 12,148,410 on Google Patents (only the gazette page opened)",
+    "Apple App Store search (refused most queries; lookups by number worked)"
+   ]
+  },
+  "invent need-money-owed": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-money-owed.md",
+   "seed_findings": "None of the 23 forms of help I wrote down survived, so I hand back no idea. In other places and times the asking was not made politer but moved off the lender, onto a date (settling before the new year in China and Japan), a rhyme or joke (Indonesian pages list 30 to 75 hint lines for a WhatsApp status) or an object; the evidence for these is search-result titles only. The entry is only half right: in Zelle's 2026 survey 82% of Gen Z say owing money stresses them and 59% say being owed does, and a study of 971 people found that borrowers seemed unaware that unpaid lenders felt less close to them. My favourite was a debt that becomes a small creature, stays with the friend and gets homesick. It already exists almost word for word as Meow Debt, released 5 October 2026, with 2 US ratings and 0 in the six other countries I could query; that is too new to call a failure and nothing is different now, so it fits neither group. About 317 debt apps read by script are nearly all lender-side trackers, tone pickers or cute cards.",
+   "ideas": [],
+   "dropped": [
+    {
+     "name": "The homing duck (the debt is a creature staying with your friend, and you ask after it instead of the money)",
+     "why": "Exists: Meow Debt, 5 October 2026, 'the longer it's away, the more homesick it gets'; 2 US ratings. Its creature lives only on the lender's phone."
+    },
+    {
+     "name": "The split stick (the IOU as a card in the borrower's own phone wallet, coming up by itself on payday)",
+     "why": "Nearest to surviving: I found no product in 317 debt apps and the web. But the friend must accept it, it does nothing for old debts, a plain reminder does nearly the same, and nothing is different now."
+    },
+    {
+     "name": "Clean slate (on a chosen eve, the debtor sees everything he owes to people, found in his own messages and transfers, each with one button to put it right)",
+     "why": "Second nearest, and not searched as hard as it deserves. Reading messages is hard on an iPhone, it is a chore done once or twice a year, and people avoiding a debt do not go looking for it."
+    },
+    {
+     "name": "Who do I owe? (finds 'I'll pay you back' in your own messages)",
+     "why": "An assistant with message access does it when asked. Facebook Messenger tested a pay-your-friends-back prompt in 2016 (reported, page not opened)."
+    },
+    {
+     "name": "Someone covered you once (anonymous note with no name, sum or link, like clinics' partner notices)",
+     "why": "No product found, but it looks like a swindle, the sender is easy to guess, and few would use it twice."
+    },
+    {
+     "name": "The year of us (a picture book of your year with a friend, with the balance in the last line)",
+     "why": "A present with a bill in it reads as an insult, and an assistant makes the book when asked."
+    },
+    {
+     "name": "Only he can see it (a public-looking 'I am settling up' post visible to one person)",
+     "why": "Message services already allow it, so it is a trick, not a product."
+    },
+    {
+     "name": "Double or quits (a fair remote coin toss for the debt)",
+     "why": "Gambling, and a loser who already avoids paying now owes twice as much."
+    },
+    {
+     "name": "Let him get this one (a tap on the wrist at the till with the friend who is behind)",
+     "why": "The device does not know who is beside you, and people do this unaided."
+    },
+    {
+     "name": "The collector in a tailcoat (a comic figure asks for you)",
+     "why": "Humorous overdue-bill cards are already sold on paper, cat-picture bills exist in Splitin (1 rating), and a video can be made on request."
+    }
+   ],
+   "ideas_written_down": 23,
+   "searches_used": 25,
+   "could_not_open": [
+    "https://www.finder.com.au/news/out-of-pocket-from-a-mate-2026",
+    "https://consumerist.com/2016/09/22/facebook-testing-messenger-feature-that-prompts-you-to-pay-your-friends-back",
+    "https://www.telkomsel.com/jelajah/jelajah-lifestyle/30-kata-kata-lucu-sindiran-saat-menagih-hutang",
+    "https://www.woshipm.com/ai/5727992.html",
+    "https://spatie.be/docs/laravel-mobile-pass-go/v1/apple-wallet/pass-relevance",
+    "https://ideas.repec.org/a/eee/jobhdp/v169y2022ics0749597822000012.html",
+    "https://www.lifehacker.jp/article/120305-paidback/",
+    "Apple store search refused my Meow Debt query for Japan, Korea, Brazil, India and Australia"
+   ]
+  },
+  "invent need-inside-outside": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-inside-outside.md",
+   "searches_used": 25,
+   "ideas_written_down": 30,
+   "seed_findings": "Toilets: the App Store is full of finders. Flush has 10,954 US ratings; newer apps already show the nearest open toilet on the watch and along a route, with 2 to 15 ratings. The missing thing is data, not an app: of 532,472 toilets in OpenStreetMap only 28,697 (5.4%) carry opening hours, so any promise of \"the last open one\" would be a guess. Benches are well mapped (3,505,401), but nobody has shown that people want an app for them. Inside buildings: the systems I found need a mapped or equipped building, or someone who recorded the path first (Path Guide). The best evidence of wanting is about the moment of coming out: cities painted compasses outside station exits, and in Washington that idea won a public contest over more than 1,300 others. I found no survey of how many people walk off the wrong way.",
+   "ideas": [
+    {
+     "name": "The way you were going",
+     "group": "never done",
+     "device": "watch, with the phone in the pocket; phone lock screen for people without a watch",
+     "glasses_only": false,
+     "what_it_is": "You come up out of a station or out of a shop, and your watch taps once and shows one arrow: the way you were heading before you went in. After a train ride, when there is no earlier heading, it names what is ahead of you and what is behind; you type nothing and set no destination.",
+     "ordinary_day": "You go into a chemist halfway down a long street or mall, and on the way out you glance at your wrist and turn the right way. The same happens at an unfamiliar station exit or a big building with several doors. People would hear of it from a short video of the moment everybody knows. They would not have to open it a second time, because it acts by itself.",
+     "wanting": "Washington's metro asked the public for ideas: more than 1,300 came in, and the one winner was compass roses on the ground outside station exits (verified). New York's transport department put compass decals outside stations in 2007, and street artists had stencilled them before (reported, from search results). Bloomberg in 2015 described riders who notice after half a block that they are going the wrong way (verified, an anecdote). I found no count of how many people this happens to, and that shops cause it too is my inference.",
+     "exists_or_tried": "I found no product. I made web searches in English and Japanese and GitHub searches; the App Store search refused some of my queries. Nearest: BAKTRAK for Apple Watch (1 US rating), which needs a button press before you start; the watch's own Backtrack (from memory, not opened); and the sense of north or home judged earlier. Map apps show your heading when you open them. An assistant cannot do it when asked, because it does not know how you walked in.",
+     "why_now_or_why_never": "A missing idea, I think: makers treat finding the way as a journey to a destination, and this help has none. It also needs location kept in the background all day, which costs battery and trust. Now many people wear a compass on the wrist whose screen lights by itself (inference).",
+     "argument_against": "Opening a map gives the same answer in about five seconds, and a wrong turn usually costs one block. If the arrow is wrong because you left by another door or steel bent the compass, or if it comes late, people stop trusting it. Phone and watch systems limit background location, so it may not wake at the right second. The evidence is about stations; the shop half has none.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 5,
+     "sources": [
+      "https://ggwash.org/view/62284/metro-follows-through-on--winning-metrogreater-idea-will-add-compass-roses-outside-stations",
+      "https://www.bloomberg.com/news/articles/2015-06-18/designers-offer-wayfinding-solutions-for-exiting-disorienting-subway-stations",
+      "https://www.nyc.gov/html/dot/html/pr2007/pr07_92.shtml",
+      "https://nyc.streetsblog.org/2007/10/16/dot-unveils-sidewalk-compass-markings",
+      "https://apps.apple.com/app/id1664276125"
+     ]
+    },
+    {
+     "name": "The city above your train",
+     "group": "never done",
+     "device": "phone",
+     "glasses_only": false,
+     "what_it_is": "While you ride an underground line, the phone shows the streets, rivers and houses passing over your head at the real pace of the train, as if the tunnel had a glass roof. You see that you are under the park, then the river, then your friend's street.",
+     "ordinary_day": "A commuter with ten minutes and no signal looks up through the phone and learns what lies between two stations they have known for years. They would come across it over someone's shoulder or from a short video. They would open it again on a new line, in a new city or with a child; on the daily line it would probably fade.",
+     "wanting": "Thin. Transport for London launched an illustrated above-ground map of the Victoria line in 2014 (verified), but as a campaign for days out, with no figure for demand. People look out of train windows when there are any (inference). Against it: Subwhere AR, which looks the other way, down from the street at the trains, has 2 US ratings after five months (verified).",
+     "exists_or_tried": "No product found in English, German, Japanese and Chinese web searches. One prototype: a GitHub repository of May 2014, 0 stars, described as 'A panorama viewer for streets above subway lines' (I saw only the title and one line). Nearest live product: Subwhere AR (July 2026; London, Paris, Stockholm, Tokyo), whose 'ride mode' follows a train on a map but whose camera view works only above ground.",
+     "why_now_or_why_never": "The phone had no position underground. In November 2024 the Transit app was reported to follow trains from the phone's motion sensors without GPS. Whether that is precise enough between stations is not checked.",
+     "argument_against": "It works only in cities with an underground, so it is not for the vast majority. It is lovely three times and then wallpaper, competing with video and messages. Subwhere already holds most of the parts and could add it quickly. The demand evidence is weak.",
+     "score_new": 5,
+     "score_use": 3,
+     "score_build": 7,
+     "sources": [
+      "https://apps.apple.com/app/id6767013763",
+      "https://tfl.gov.uk/info-for/media/press-releases/2014/august/lu-launches-above-ground-map-of-the-victoria-line",
+      "https://github.com/XC-Zhang/viewer",
+      "https://www.macstories.net/linked/transit-can-now-track-underground-trains-without-gps/"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The walk-through film that walks with you (a first-person film of the route that moves on with your steps)",
+     "why": "Path Guide from Microsoft Research had one person record a path and another follow it; films cover few buildings and belong to others. I found no measured demand. The best of the dropped ones, searched only lightly."
+    },
+    {
+     "name": "The last one for a while (a tap when you pass the last open toilet, water or seat)",
+     "why": "Only 5.4% of mapped toilets have opening hours, so it would guess; PP Bathroom Finder already shows the nearest open toilet on the watch."
+    },
+    {
+     "name": "A route never more than some minutes from a toilet and a bench",
+     "why": "PP Bathroom Finder and RestMap plan routes with toilets, with 4 and 15 US ratings."
+    },
+    {
+     "name": "See through this wall (what stands outside a windowless room)",
+     "why": "Window View shows the view from inside a building, and a similar camera prototype exists (reported)."
+    },
+    {
+     "name": "The thread back (steps, turns and floors remembered from the door)",
+     "why": "Path Guide, BAKTRAK and the watch's own Backtrack; it must be started beforehand."
+    },
+    {
+     "name": "Bench radio (a voice that speaks only when you sit down outdoors)",
+     "why": "A location guide with a new trigger; bench data is rich but nothing shows that people want it. Not searched hard."
+    },
+    {
+     "name": "When to slip out (the best minutes to leave a play or match)",
+     "why": "RunPee does films; plays and matches have no open data on quiet minutes."
+    },
+    {
+     "name": "Your range (how far you go between rests, from old walks)",
+     "why": "Needs months of walking history, and it tells people how little they can do."
+    },
+    {
+     "name": "The word that lights up (the camera marks only the sign with your ward or gate)",
+     "why": "Sign readers exist in research and in aids for blind people, and a live camera assistant does it when asked."
+    },
+    {
+     "name": "The person on the bench (photograph the plaque, hear the life)",
+     "why": "An assistant does it from a photograph."
+    }
+   ],
+   "could_not_open": [
+    "https://www.nyc.gov/html/dot/html/pr2007/pr07_92.shtml",
+    "https://www.macstories.net/linked/transit-can-now-track-underground-trains-without-gps/",
+    "https://jafmate.jp/lifestyle/sp_20231118.html",
+    "https://san-tatsu.jp/articles/8333/",
+    "https://www.csmonitor.com/2006/0925/p18s02-hfes.html",
+    "https://www.gigazine.net/news/20241115-no-gps-location/",
+    "https://www.microsoft.com/en-us/research/project/path-guide-plug-play-indoor-navigation/",
+    "https://itp.nyu.edu/shows/thesis2014/?p=335",
+    "https://github.com/XC-Zhang/viewer (seen only as a search result)",
+    "OpenStreetMap Overpass counts of toilets in London (timed out)"
+   ]
+  },
+  "invent need-freetime-leaving": {
+   "notes_file": "/home/user/wheee/round-two/research/invent/need-freetime-leaving.md",
+   "searches_used": 24,
+   "ideas_written_down": 29,
+   "seed_findings": "For free time (N101), small changes to how a pleasure is broken up may matter without any extra time. In six experiments (Nelson, Meyvis and Galak 2009, opened), breaks often made viewing more enjoyable while viewers mostly expected the opposite, though the clips were short and people over 35 went the other way in one study. People already make their own endings by hand: they sit on in the parked car and stay to let a song finish (search results only, no percentage found). For leaving the house (N045), a device without a list must know what is unusual today, which is mostly only in the person's head, and what is in the bag, which cloth hides. All 13 forms I wrote lacked at least one of these, so I hand back nothing for N045. The shared page tool opened only three pages, so most \"exists\" findings rest on titles in search results.",
+   "ideas": [
+    {
+     "name": "The Song Lands When You Do",
+     "group": "never done",
+     "device": "car (through the phone); also earphones",
+     "what_it_is": "A few seconds before you arrive, the song you are listening to slips, on the beat, to its own last chorus and finishes just as you stop, instead of being cut off. You press nothing; if a red light holds you, the song has simply ended and the next one begins.",
+     "wanting": "The moment is already loved. 'When you arrive at your destination just as a great song ends on the radio' is number 910 on the 1000 Awesome Things list (2008). A car owners' forum has a thread of at least two pages titled 'Do you ever sit in your vehicle to let the song finish?', and other owners ask how to keep music on after the engine is off. Sitting on in the parked car was a feature in many papers in April and May 2026, but that is about wanting a pause and supports the idea only in part. All of this is from search results. I found no survey with a percentage, which is the weak spot.",
+     "ordinary_day": "You drive home with your usual music, and as you turn into your street the song reaches its big finish and ends as you stop. The same could happen in earphones at the last stairs or the office door. People would meet it in a friend's car or in a short video. It acts unasked on every trip, so there is nothing to reopen, only something to miss when it is switched off.",
+     "exists_or_tried": "I found nothing that sends the playing song to its own ending on arrival, in web searches in English, German, Japanese and Chinese and eleven GitHub name searches. The older half, a playlist that fits the trip, exists: AWTY (MIT Media Lab prototype, 2008; paper opened) rebuilds the list on the way but leaves the playing song alone. Tunelapse (iPhone, featured 12 December 2026), Nome, Music Journeys, Trip Tunes and Spotify's Soundtrack Your Ride (2019) are known to me from search results only. Not settled: Tunelapse's store page refused to open every time, so whether it re-fits live or touches the last song is unknown. A tester should read it first, then US patent 12,659,546 on synchronising content with future events. Mercedes Sound Drive and Porsche Soundtrack My Life, where music follows the driving, should also be checked for an arrival ending. Apple's store search refused requests, and Google Play was reached only through general search.",
+     "why_now_or_why_never": "My reasoning: navigation knows the arrival and the music service holds the sound, and those who joined the two built lists or driving effects. The missing idea is to change the song and not the list. The parts now exist separately: arrival times on every phone, timed lyrics that show where a chorus repeats, and open programs that find places where a song can jump to itself without a seam.",
+     "argument_against": "It is a five-second delight that nobody searches for, and no number shows how many want it. The music services own the sound: they may forbid it, or copy it in a month. The people who stay in the car do so to hear the whole song, so some will hate having it shortened. The jump must start 15 to 40 seconds before the engine stops, and a clumsy one is worse than a cut. A version free of the services works only with files people own, which few still keep.",
+     "score_new": 6,
+     "score_use": 5,
+     "score_build": 5,
+     "glasses_only": false,
+     "sources": [
+      "https://www.media.mit.edu/speech/old/papers/2008/AWTY-AUIC2008-final.pdf",
+      "https://apps.apple.com/us/app/tunelapse/id6774286823",
+      "https://1000awesomethings.com/2008/10/24/91-when-you-arrive-at-your-destination-just-as-a-great-song-ends-on-the-radio/",
+      "https://www.tahoeyukonforum.com/threads/do-you-ever-sit-in-your-vehicle-to-let-the-song-finish.146609/page-2",
+      "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12659546",
+      "https://gclef-cmu.org/static/pdfs/2025rise.pdf"
+     ]
+    }
+   ],
+   "dropped": [
+    {
+     "name": "The Interval: a film at home stops at the right scene break, with lights, music and a bell",
+     "why": "Breaks raised enjoyment in trials with short clips, but the pause button is free, opinion on intervals is split, and a Plex add-on named for it (0 stars, updated 25 December 2026, page not opened) seems to exist. I saw nothing different now."
+    },
+    {
+     "name": "The doorman: an old phone in the hall sees what you carry out",
+     "why": "Tried in research with tags (Gate Reminder and later porch systems). Cameras can now recognise things without tags, but closed bags hide them, it cannot know what is unusual today, and few want a camera in the hall."
+    },
+    {
+     "name": "The odd tune: the speaker plays different leaving music on an unusual day",
+     "why": "No list and no words, but the unusual thing is mostly in no data the device holds, so it stays silent on just those days."
+    },
+    {
+     "name": "Tie a knot: one press, nothing typed, and the phone looks wrong in the morning",
+     "why": "Knot (iPhone, 2013), Knot on F-Droid and Memory Knots turned up in search results, and it is a reminder anyway."
+    },
+    {
+     "name": "All clear: one evening sentence that nothing needs you until tomorrow",
+     "why": "An assistant with your mail and calendar can answer this when asked, and a false all clear does harm."
+    },
+    {
+     "name": "Driveway: one thing with a proper end for people who sit on in the parked car",
+     "why": "The habit looks real, but people already have the pause free, and adding a programme may spoil it."
+    },
+    {
+     "name": "Closedown: the evening ends like an old television station signing off",
+     "why": "Charming, but I judged it a nostalgia piece that video sites already serve. Not properly searched."
+    },
+    {
+     "name": "Hotel at home: on Friday the television greets you as a hotel guest",
+     "why": "One joke, good once. Not searched."
+    },
+    {
+     "name": "Found time: the watch notices a cancelled or early end and hands you the gap",
+     "why": "Close to the timed walk already judged, and an assistant can suggest what to do."
+    },
+    {
+     "name": "The foyer: ten minutes of talk about the film for the walk to bed",
+     "why": "Podcasts and the film companions already judged do most of it."
+    }
+   ],
+   "could_not_open": [
+    "https://apps.apple.com/us/app/tunelapse/id6774286823 (page budget used up; the page that matters most)",
+    "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/ (page budget)",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12659546 (page budget)",
+    "https://github.com/maxrogers/homebridge-plex-intermission (page budget; GitHub's service also refused this session)",
+    "https://gclef-cmu.org/static/pdfs/2025rise.pdf (page budget)",
+    "https://www.tahoeyukonforum.com/threads/do-you-ever-sit-in-your-vehicle-to-let-the-song-finish.146609/page-2 (page budget)",
+    "https://www.techbuzz.ai/articles/mercedes-benz-kills-music-syncing-feature-after-less-than-a-year (page budget)",
+    "Apple's iTunes search service (refused all eight queries, 403)"
+   ]
+  }
+ }
+}

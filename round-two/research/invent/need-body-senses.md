@@ -60,3 +60,60 @@ Notes of the researcher, 26 December 2026. Tags: verified (source opened and it 
 - GitHub, 26 December 2026: "airpods neck" six results, all posture trackers or exercise guides (0 to 3 stars); "subtitles intelligibility" none; "mirror therapy webcam" none; "body illusion pain" none. **verified**
 - **Captions**: more than half of Americans in a 2025 survey gave muddled sound as a reason for using subtitles (**reported**, NPR headline, page not opened). "51% of us read along" (**reported**, headline of 2023). Netflix began dialogue-only subtitles in April 2025 (**reported**). Apple TV shows captions when muted or for a skip back (**reported**, titles of forum threads asking others to copy it). Amazon's Dialogue Boost treats the sound instead (**reported**).
 - Searches in English (three), Japanese and German for captions that appear only on hard lines found none. Patents close to it: US11290786B2 (control of closed captioning), US20240414409 (subtitles by the viewer's language profile). Contents **not opened**.
+- One viewer program's request list has two separate requests for captions on a short rewind, "What did they say?", and the Plex forum has the same (titles only, **reported**). People ask for help with single lines, not only for captions all the time. **inference**
+
+## The ideas that were tested
+
+### A. Captions only when you would miss it: not found. Best of the set
+- **What.** The picture stays clean. The program listens to the sound track, and a line of text appears only when speech is whispered, mumbled, drowned by music or spoken over. Press one key when you missed something, or when a caption was not needed, and it learns your ear.
+- **Why not done.** Captions grew up as a duty towards deaf viewers, all or nothing; makers then put the work into cleaner sound (Dialogue Boost) and cleaner text (dialogue only). Until lately nobody could cheaply judge line by line how hard speech is to catch: now a laptop can separate voice from music and test whether a speech recogniser agrees with the official text. (**inference**)
+- **How to build it.** Browser add-on, or an add-on for home film servers, which hold both sound and subtitle file and can work it out ahead of time. A television's own streaming apps are closed to outsiders. (**inference**)
+- **Against.** An unexpected line pulls the eye harder than a steady one. Many of the people who leave captions on like reading, or watch quietly at night. The skip-back caption on some boxes solves part. The large services could add it in a season. Copy protection may hide the sound from an add-on. Patents near it were not read.
+- **Test that would kill it.** Twenty viewers, one episode each way. If more than half prefer all or none, drop it.
+
+### B. The mirror that takes the itch away: no public product found
+- **What.** Stand the phone up, put your two arms in front of it, and scratch the good arm. The screen shows the itching arm being scratched, and the itch drops, with no harm to the bite or eczema. Second page: a sore finger or knee seen growing longer while you pull it gently.
+- **Why not done.** The laboratory rigs were cabinets with mirrors; the itch paper is one small study that nobody followed with a product. The mirror apps are for lost limbs and stroke. No money, no patent, and no firm sells "scratching the wrong arm". (**inference**)
+- **Against.** The relief was a quarter at best, for seconds, in healthy young men with a pinprick itch, moved by somebody else's hand. Real scratching works better and is free. A household mirror does the arm for nothing. Bites on the back or face are out of reach. The pain half also works partly without any picture. Medical claims bring regulators. It may be a wonder of one evening.
+- **Test that would kill it.** Thirty people with fresh mosquito bites, picture flipped against picture not flipped, rated after one and ten minutes.
+
+### C. The voice that walks around you: no product found
+- **What.** Your ordinary podcast plays as if the speaker were in the room, and every quarter of an hour the speaker strolls slowly to your left, then your right, then a little up. You turn to keep facing the voice, and your stiff neck has moved through its range without an exercise.
+- **Why not done.** Head-tracked earphones are common only since about 2020, and those who used the sensor made alarms and exercise lessons. (**inference**)
+- **Against.** Hearing speech does not need you to face it, so people may simply not turn; that is the whole idea and it is untested. Moving voices annoy. It cannot touch sound in Spotify or Apple Music, only open podcasts and own files. Turning away from the screen at work or in traffic is awkward. No trial shows that slow turning eases a sore neck; the trials used real exercise and breaks.
+- **Test that would kill it.** Ten people, one hour, sensor on: does the head follow by 30 degrees or more without being told?
+
+### D. Hum your nose clear: falls
+SONU sells acoustic treatment tuned to the face with an approved headband. A guided hum would be free and is only partly the same, but humming apps exist and anyone can hum.
+
+## Every other idea, and why it was dropped
+
+| Idea | Why dropped |
+|---|---|
+| The drifting window | A laboratory did it with a moving screen (from memory, not checked); on a small laptop screen the drift is too small to move a body. |
+| Phone as a buzzer against a needle | The phone's motor is weak and cheap devices are sold for this; rare for most people. |
+| Green room | Plain colour screens and lamps exist; only for migraine. |
+| Your exercises inside the programme | Needs an exercise list and a film followed to the minute; near an idea already judged. |
+| Your own back, seen | Useful a few times a year; skin apps guide the camera already (from memory). |
+| The clench tap | One more nag; the sensor signal is doubtful. |
+| The fan before the flush | Needs a smart plug; for part of life only. |
+| The plane ear | Earplug makers offered this (from memory); a few flights a year. |
+| The other thumb | One-handed keyboards exist. |
+| Trace the zigzag | Migraine diaries do it; a record to keep. |
+| Cramp! | A home speaker answers when asked. |
+| The sounds you have lost | Hear Birds Again, 3 US ratings since 2022, and the SongFinder box before it. It needs a special headset with microphones to tell direction. Lovely, but for older bird lovers, and I found no change that repairs it. The best of the dropped ideas. |
+| The show inside your own eye | One evening of wonder; pages and museums show it. No reason for a second time. |
+| Learn to lip-read the five faces you know | Weeks of drill; hearing training firms let a spouse record the lessons (from memory). |
+| The podcast that trains your ears | Training of this kind exists; gains outside the exercise are doubtful. |
+| Glasses off | Judged earlier in the project. |
+| The one line you want | An assistant with a camera does it when asked. |
+| Games from across the room | Body games before a camera are popular already. |
+| The voice that suits your ears | Speed and voice can be set once. |
+| Your mishearing map | A test, seen once. |
+| Reading training hidden in what you read | GlassesOff and others did near-sight training (from memory); needs weeks of effort. |
+| The far sign | Zoom and translate apps do it. |
+| The page that lights itself | A button is as quick. |
+| What the room sounded like at twenty | Software cannot give lost hearing back; sad more than useful. |
+
+## Could not open
+The shared page tool refused every request during this work (its hourly budget was spent): the two caption patents, the NPR survey page, the Straight Dope thread "Subtitles for people who occasionally miss something" (its title asks for something near idea A, so read it first), the Hansford thesis on resizing illusions, and the Whiterose copy of a paper by Newport. Google Play was not searched by itself. About 24 web searches used.

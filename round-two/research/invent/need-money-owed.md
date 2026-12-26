@@ -43,7 +43,56 @@ Written down after the first reading, still before the product search on them:
 
 - China and Japan: debts were to be settled before the new year, so the date did the asking (reported, search results: South China Morning Post on paying debts at Chinese New Year; articles on Omisoka).
 - Indonesia: whole pages of funny or barbed rhymes and hints for asking a debtor, posted as a WhatsApp status. Telkomsel lists 30, Merdeka lists 75 (reported, page titles in search results). People make this by hand in large numbers (inference).
-- Britain, Europe: the tally stick, split so that both sides held a half (from general knowledge, not checked here).
+- Britain and Europe: the tally stick, split so that both sides held a half (from general knowledge, not checked here).
 - Spain: collectors in top hat and tails who follow the debtor (from general knowledge, not checked here).
 - The pattern (inference): old solutions never made the asking politer. They moved it from the lender to something else: a date, an object both can see, a third person, a joke.
 
+## What the search found
+
+Method: 25 web searches (English, Japanese, Korean, Chinese, Indonesian, Turkish, German) and a script that read about 1,530 app descriptions from Apple's public search in 11 countries, 317 of them about debts between people. Google Play was seen only through web results. GitHub: four searches, nothing relevant (one tool with 1 star for settling debts in a group).
+
+**The favourite, the homing duck, already exists almost word for word.** "Debt Tracker & IOU: Meow Debt", released 5 October 2026: "Meow Debt turns every IOU into a little coinling that goes off to play at your friend's place. The longer it's away, the more homesick (and mossy) it gets", and three mascots "say the awkward bit" (verified, Apple's store entry, https://apps.apple.com/id/app/debt-tracker-iou-meow-debt/id6818957798). It is offered in 18 languages. It has 2 ratings in the United States and 0 in Britain, Germany, France, Spain, Canada and Indonesia on 26 December 2026 (verified; the store refused my query for Japan, Korea, Brazil, India and Australia). It is under three months old, so this is not a failure yet, only no sign of use.
+What it lacks: the creature lives on the lender's phone, and the friend gets only a picture card (verified for what the description says; inference that nothing more is there).
+
+Other near things:
+- Kashikari Techo (Japan, 3 March 2026, 0 ratings): a "settlement card that does not cause friction", friend needs no app; also lent books and chargers (verified, store entry).
+- Splitin (4 November 2026, 1 rating): cat-picture bills in polite, angry or shady tone (verified, store entry).
+- Stop Breaking Promises (9 January 2026, 0 ratings): log the promise, send it, the friend needs no app (verified, store entry).
+- IOU Promise & Favor Tracker (26 May 2026, 0 ratings): favours as small coupons by link (verified, store entry).
+- Pay Up Sucka (April 2012, 2 ratings): a photograph of the moment, sent again until it is paid (verified, store entry).
+- YaOweMe (2014, 0 ratings): both sides sign the debt (verified, store entry). IOU Wallet (2026, 0 points on Product Hunt): a two-sided "virtual handshake"; despite the name, the page says nothing of a phone wallet card (verified).
+- Splitwise: 30,533 US ratings (verified, store entry). Kakao Pay's cute request card, since 2017 (from the long list).
+- Facebook Messenger tested a prompt to pay friends back in September 2016 (reported, search result title from Consumerist; page not opened).
+- Reading promises out of messages: guides for a desktop assistant and for Pally describe it (reported, search result titles); DayRecall, 30 October 2026, 1 rating, answers "What did I promise today?" from recorded speech (verified, store entry).
+
+## The verdicts
+
+1. The homing duck: dropped. Meow Debt is the same idea, with the same homesickness.
+2. The split stick in both phone wallets: nearest to surviving. In the 317 debt apps and the web searches I found none that puts the debt as a card into the borrower's own phone wallet, to come up by itself on the day. Dropped by me, because the friend must accept it, which breaks the rule that nobody has to be persuaded; it does nothing for money already owed; a plain reminder does nearly the same; wallet cards have been possible for years, so nothing is different now (inference).
+3. Who do I owe? Dropped. An assistant that can read your messages does it when asked, and one that cannot has nothing to read. The stress figures come from people who know that they owe.
+4. Someone covered you once: dropped. I found no product. But an unsigned message about money is what a swindler sends, the friend can guess the sender, and few would use it twice (inference).
+5. Only he can see it: dropped. The message services already let you choose who sees a status (general knowledge, not checked), so it is a trick and not a product.
+6. Settling day: dropped. A date works only if everybody keeps it.
+7. The year of us: dropped. A present with a bill in it reads as an insult, and an assistant makes the book when asked.
+8. Double or quits: dropped. It is gambling, and the friend who loses has twice as much to avoid.
+9. The penny: dropped. A trick that anyone can do in a bank app.
+10. Let him get this one: dropped. The phone does not know who is standing beside you at the till, and people do this by themselves.
+11. Pay me in kind: dropped. A message that an assistant writes when asked.
+12. The collector in a tailcoat: dropped. Comic cards for overdue bills are sold on paper (reported, search results: Swirly World), and a video of this kind can be made on request.
+13. The proverb: dropped. An assistant finds one when asked.
+14. The morning after payday: dropped. A timed message.
+15. Call it a present: dropped. No software is needed to forgive.
+16. You always pay: dropped. It feeds the grudge, and an assistant with bank access answers it when asked.
+17. The song list: dropped. A joke that works once.
+18. The phone that heard the promise: dropped. Recording apps such as DayRecall already answer it, and the friend has not agreed to be recorded.
+19. Sorry, that was my bank: dropped. Splitwise and Monzo reminders already do this.
+20. The house asks: dropped. Shames a guest in front of others.
+21. Clean slate: the second nearest. The debtor clears himself on a day he chose, as before the new year in China and Japan. Dropped: reading old messages is hard on an iPhone, it is a chore done once or twice a year, and people who avoid a debt do not go looking for it. Not searched as hard as it deserves.
+22. Very late, sorry: dropped. One sentence from an assistant.
+23. Good news only: dropped. A bank alert.
+
+**Handed back: none.** One lead for others: the asking has always been moved to an object, a date or a third party, and the software of 2026 is now trying the object. Meow Debt is worth looking at again in a year.
+
+## Pages I could not open
+
+The shared limit refused: the Finder survey of 2026 (tried once), Consumerist on Messenger, Telkomsel's Indonesian page, the account of a Chinese author who chased debts with an assistant (woshipm.com, search title: 3,000 lent, 350 recovered), and a guide to when wallet cards appear on the lock screen.

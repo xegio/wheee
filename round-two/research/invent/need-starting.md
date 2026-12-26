@@ -50,3 +50,80 @@ Notes of the researcher, 26 December 2026. Tags: [V] verified (source opened and
 
 ## 3. Searches and findings
 
+Allowance used: 25 of 25 web searches (English, Italian, German, Japanese), plus the App Store search (US, Japan, Germany, Italy, France, Korea), Google Play, GitHub, the Chrome store and Hacker News read by script. The App Store search refused about a third of my queries because of its rate limit, so that check is thin. The page opener's hourly allowance ran out once, and I then read pages directly.
+
+### How people live with it today
+
+- [V] In a British survey (2,000 adults aged 18 to 40, autumn 2025, weighted) 70% said they had avoided opening bills or statements, and 36% of those gave anxiety as the reason. This is the number N040 lacked. It is what people say, from a savings firm's release. https://www.onefamily.com/?p=128247
+- [V] By hand: people carry the envelope about unopened, or have the post sent to a neighbour who reads it first. https://boards.straightdope.com/t/anxiety-opening-mail-is-that-a-thing/816155
+- [R] In Italy whole articles in the general and money press explain how to tell the sender of a registered letter from the number on the collection slip, before fetching it (money.it, quifinanza.it, lexplain.it, aranzulla.it in one search). People want to know what it is before they open it. The one page I tried to read gave me no text.
+- [V] A 2026 round-up of apps to start a task names an assistant that sorts notes, a blocker, a single-task timer and a paid video room with a stranger. All of them are things you must first start. https://dexterlane.substack.com/p/the-4-apps-i-use-to-start-tasks-with
+- [V] Holding a story hostage works, and people want it. 226 students and staff at a US university, 2011: those who could hear chosen page-turners only at the gym went 51% more often at first, those merely told to hold back 29% more. The effect wore off, above all after the Thanksgiving break. Afterwards 61% chose to pay to have the audiobooks locked to the gym. Milkman, Minson and Volpp, https://doi.org/10.1287/mnsc.2013.1784 (full text read through PubMed)
+- [V] The end of an episode is a real hinge. In an experiment with Netflix users, sessions were about 18 minutes shorter with autoplay off. https://news.uchicago.edu/story/uchicago-scientists-study-hidden-cost-netflixs-autoplay . The study: https://arxiv.org/abs/2412.16040 (abstract only read).
+
+### S2, the story that begins when the tap runs
+
+- [V] Mosey, a podcast player that "only plays while you walk", iPhone and Android, free core. It pauses when you sit down, after a grace period. No user figure or date on its page. https://heymosey.app/
+- [V] Cardio Audiobook Player, Google Play, updated 19 December 2026: "your audiobook plays only while you are actively walking or moving". No rating shown in what I read.
+- [V] WalkStar, music only while you walk, since 4 February 2025, not updated since 17 February 2025. Ratings on 26 December 2026: US 12, Germany 3, Japan 1, UK 0.
+- [V] Six small GitHub projects on "temptation bundling" or music tied to movement, all with 0 to 3 stars, among them a geo-fenced Audible demo of 2016 and "keepdancing" of 2013.
+- [V] Alexa has been able to use "water running" as a trigger since December 2021 (Engadget). So a keen person could already start an audiobook that way [I]; I found nobody who offers it.
+- Not found: any player that recognises housework, starts by itself, and stops when the housework stops. Looked in the places named above, in English, German and Japanese. All three products above gate on steps, and a person at a sink takes no steps [I]. Cardio's words "or moving" leave a doubt.
+- [V] A research system running on the watch itself reports over 90% accuracy across more than 25 activities (WatchHAR, 2025, abstract only read, https://arxiv.org/abs/2509.04736). Whether that holds in an ordinary noisy kitchen is not known [I]. No assistant can do it when asked, because it must listen and feel all the time [I].
+- Verdict: part only. The mechanism exists for walking, with almost no users. The form for housework was not found.
+
+### S3, up next
+
+- [V] The Chrome store, read by script for "autoplay next task" and "YouTube to-do instead of recommendations", shows only tools that hide or stop autoplay. GitHub shows nothing for "netflix autoplay productivity" or "youtube autoplay todo".
+- [V] Near: Beginli (tiny steps for avoided tasks) and Beginbeat (notes on where you stopped; its page says opening a next action "does not automatically start a timer"). Both must be opened by the person. Llama Life moves on to the next task by itself [R], but only inside its own list.
+- Not found: anything that puts your own unfinished thing in the slot where the next episode would start and lets it start by default. My search was three web queries and the scripts above, all in English, so this is a fair look and not a hard one.
+- An assistant cannot do it when asked, because it is not in the player at the moment the credits roll [I].
+
+### S1, circling
+
+- [V] openloops, open source, created 14 June 2026, 20 stars: reads the browser history on the device, finds "a question you keep returning to", scores how alive it is, names a next step and has a Resume button. https://github.com/sholajegede/openloops . That is the idea. It is six months old and nothing is different since, so it goes in neither group.
+- What openloops does not do: show the minutes spent circling beside the minutes the job would take, or favour wishes over chores. A trimming, not an idea [I].
+
+### S4, the form walked ahead
+
+- [R] The Chrome store has held an extension named "BeforeYouApply, Form Prep Checklist" (seen in a listing at socket.dev, which refused me; the store page showed no text). Not verified what it does.
+- [I] For well-known forms an assistant lists the questions when asked, and browser agents can walk others. Walking an official form with made-up answers may break its rules or the law. Dropped on that ground more than on newness.
+
+### Quick checks
+
+- S5, the call that calls you: Schedule to Call Me rings your phone first and then connects the other side. [V] https://scheduletocall.me/help/faq . Made for business. Dropped: the thing exists, and assistants now make such calls for you [R].
+- O3, who is this envelope from: ID Raccomandata, Italy, 11 June 2026, 0 ratings: scan the slip, learn whether it is the tax office, a court or the town. [V] https://apps.apple.com/it/app/id-raccomandata/id6773016269 . Dropped: a free article or an assistant with a photograph answers it.
+- O4, not until Monday: Boomerang's Inbox Pause holds all mail by the clock [R]. Holding by whether anything can be done was not found in one search. Dropped: the dangerous mistake is the urgent letter held back, phones made by Apple do not let an app do it [I], and people in one thread said that looking in the evening calmed them [R].
+- O1, the opener: an assistant does it when shown the letter [I], and round one found many letter explainers. The needed act, getting it out of the envelope, is still the person's. Dropped.
+
+## 4. What I hand back
+
+### 1. The sink story (never done, with near copies for walking)
+
+A thriller that plays only while you do the housework. It starts by itself when it hears the tap or feels you scrubbing, stops soon after you sit down, and leaves you at the cliffhanger until there are dishes again.
+
+- For: the pull does the starting. You go to the sink because you want to know who did it. People already keep a podcast for chores; the study shows they will pay to have it locked.
+- Build [I]: phone on the counter, sound recognition on the device, sound going to the earphones; a watch makes it surer. Quiet work such as folding is hard without a watch. The microphone sign stays lit. Books: free recordings, own files, and podcasts, not Audible's locked files.
+- Against, hard: pressing play is already easy and most people will not want their own book refused to them. The study's effect faded in about two months. WalkStar shows the general idea getting 12 ratings in nearly two years. Mosey could add a housework mode in a month. The dishwasher has taken the best case away from many homes. It starts dull chores only, not the letter or the phone call.
+- Confidence: new 5, use 5, build 7.
+
+### 2. Up next (never done, as far as a fair look shows)
+
+When the episode or video ends on your computer, the countdown card shows your own unfinished thing, a half-written letter, chapter four, the guitar lesson, and it starts in eight seconds unless you stop it, open at the very line where you left it.
+
+- For: every other tool waits to be started. This one uses the one moment when something has ended and nothing has begun, and the default that is known to keep people watching. It takes the thing from tabs and drafts already open, so there is no list.
+- Against, hard: a person on a sofa presses cancel, and after the fourth time removes it. A default works when it leads where the person is already leaning; this leads the other way, and the study proves nothing about that. Most watching is on a television or phone, where another firm's app may not be touched. Guessing the right unfinished thing from open tabs will often be wrong.
+- Confidence: new 6, use 3, build 8 on a computer and 2 elsewhere.
+
+No third idea earned its place.
+
+## 5. Better ideas dropped, one line each
+
+- Circling: exists (openloops, 20 stars), nothing different now.
+- The form walked ahead: an assistant can do much of it, a named copy exists, and made-up answers on official forms are a risk.
+- Not until Monday: a held urgent letter is worse than a spoiled evening, and it is closed to iPhones.
+- Who is this envelope from: exists with 0 ratings; an assistant answers from a photograph.
+- The call that calls you: exists for business; assistants now make the call.
+- What it really took: a reminder of last year, once a year; the browser on many computers keeps only about 90 days [I].
+- The voice of you who has just done it: nothing on the first day.
+- The run-up: one song and a countdown do it free.
