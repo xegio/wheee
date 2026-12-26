@@ -1,6 +1,6 @@
 # Round two: the candidates (second report, after the exhaustive search)
 
-Written by Claude on 26 December 2026, 09:45 MST (16:45 UTC). This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
+Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
 
 Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. Nothing here has been tried on real people.
 
