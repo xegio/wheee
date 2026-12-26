@@ -1,0 +1,673 @@
+{
+ "run": "wf_107543af-949",
+ "script": "round-two/workflows/test.js",
+ "saved_at_utc": "2026-12-26 10:35",
+ "state": "complete",
+ "results": {
+  "test quick-screens": {
+   "notes_file": "/home/user/wheee/round-two/research/test/quick-screens.md",
+   "searches_used": 35,
+   "could_not_open": [
+    "Nearly every web page: the shared page-reading allowance was used up for the whole session, and only the RecallPoint page on Google Play got through",
+    "https://themewalk-web.fly.dev/ (idea 3, first thing a challenger should read)",
+    "https://sleeptrackaudio.com/ (idea 2)",
+    "https://patents.google.com/patent/US9690455 (idea 2, media guidance based on detected user events)",
+    "https://play.google.com/store/apps/details?id=com.tsuzukit.kokoboshi and com.kinhelp.app; Stepli on Product Hunt (idea 5)",
+    "https://www.androidauthority.com/gemini-live-guided-vision-2-3705480/ (idea 5)",
+    "https://techcrunch.com/2025/01/05/samsungs-new-tvs-can-find-recipes-for-dishes-in-shows and Samsung's own Vision AI Companion page (ideas 1 and 6)",
+    "Instructions (README files) of outside GitHub projects: access not enabled, only descriptions seen",
+    "Apple store search refused some German, French, Japanese and English queries"
+   ],
+   "verdicts": [
+    {
+     "idea": "1. A companion for any film or series on your own television that follows the sound to the exact minute and answers without spoiling",
+     "verdict": "few users",
+     "claimed_change": "Vista's store page: 'Vista seamlessly syncs to the dialogues', 'always spoiler-free and synced to your spot', and an 'instant, AI-powered summary of exactly what you missed'. Checked: the store page says so. The app was not tried. The part read does not say how many titles it covers.",
+     "nearest": [
+      {
+       "name": "Vista: AI Movie & TV Companion",
+       "does": "Syncs to the dialogue in a cinema, on the couch or on a laptop; spoiler-free questions; summary of what you missed. Checked on the store page",
+       "use": "1 rating US, 0 Britain, 0 Japan, 26 Dec 2026; out since July 2025; also on Google Play (reported)",
+       "address": "https://apps.apple.com/us/app/-/id6739714191"
+      },
+      {
+       "name": "Clypse",
+       "does": "Listens and gives title, episode and timestamp; no story questions. Checked",
+       "use": "5 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/us/app/clypse/id6752645514"
+      },
+      {
+       "name": "Voola",
+       "does": "Recognises titles and on-screen cast from clips. Checked",
+       "use": "29 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/us/app/id6737161303"
+      },
+      {
+       "name": "Samsung Vision AI Companion and Gemini on Google TV",
+       "does": "Talk to the television. Whether they know the exact minute or avoid spoilers was not established. Reported, titles only",
+       "use": "unknown",
+       "address": "https://www.techrepublic.com/article/news-samsung-vision-ai-companion/"
+      },
+      {
+       "name": "aside-tv",
+       "does": "Fire TV companion that answers questions about a film without spoilers. Description only",
+       "use": "1 GitHub star, Oct 2026",
+       "address": "https://github.com/JannetEkka/aside-tv"
+      },
+      {
+       "name": "spool-for-plex",
+       "does": "Spoiler-free second-screen companion for Plex. Description only",
+       "use": "0 GitHub stars, Dec 2026",
+       "address": "https://github.com/probablyricky/spool-for-plex"
+      }
+     ],
+     "history": "Second-screen apps that listened to the television were a wave around 2011 to 2013 (reported from titles). Vista has offered the full idea since July 2025 and has 1 US rating.",
+     "need_evidence": "Not measured. The questions are familiar, but nobody was found asking for a tool.",
+     "strongest_form": "One question, 'who is he again?', answered on the television itself by the maker of the set.",
+     "argument_against": "Vista has offered it for seventeen months and gathered one rating. People ask whoever is next to them, or search. Television makers can add it for nothing.",
+     "confidence_new_or_different": 1,
+     "confidence_people_would_use": 4,
+     "where_looked": "Apple store records (US, Britain, Japan), GitHub, web in English; German and French store searches refused or empty; Google Play by title only"
+    },
+    {
+     "idea": "2. An audiobook or podcast player that shows what was happening around you at each minute, so you can tap the last moment you remember",
+     "verdict": "few users",
+     "claimed_change": "NightChapter's store page: 'Find my spot' gives a one-line note for every half minute heard last night, a timeline of what you pressed, and the moment Apple Health says you fell asleep. Nothing there about phone unlocks, speech nearby or stairs by day. Checked on the store page, not tried.",
+     "nearest": [
+      {
+       "name": "NightChapter: Sleep Audiobooks",
+       "does": "Timeline of last night with notes, button presses and the moment of sleep; resume from there. Checked",
+       "use": "1 rating US; released 24 Nov 2026",
+       "address": "https://apps.apple.com/us/app/nightchapter-sleep-audiobooks/id6824665083"
+      },
+      {
+       "name": "SleepTrack Audio",
+       "does": "'Find Where You Fell Asleep Listening', Android. Reported from titles; how it works is unknown",
+       "use": "unknown",
+       "address": "https://sleeptrackaudio.com/"
+      },
+      {
+       "name": "Lull Player",
+       "does": "Apple Watch notices sleep and saves your place. Checked",
+       "use": "2 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/cr/app/lull-player-podcasts-books/id6775313582"
+      },
+      {
+       "name": "Sleepcast",
+       "does": "Motion-aware sleep timer with a history of sessions. Checked",
+       "use": "5 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/app/id6744658836"
+      },
+      {
+       "name": "RecallPoint",
+       "does": "Saves 60 seconds around a tap or spoken phrase. Checked",
+       "use": "10+ installs on Google Play, Dec 2026",
+       "address": "https://play.google.com/store/apps/details?id=com.recallpoint"
+      },
+      {
+       "name": "US patent 9,690,455",
+       "does": "Media guidance based on detected user events. Title only",
+       "use": "patent, not a product",
+       "address": "https://patents.google.com/patent/US9690455"
+      }
+     ],
+     "history": "Earlier notes in this repository: the 2011 study 'Now where was I?', Book Mower (2014, 55 ratings), Resonance (2026, 3 ratings), Sleep Bookmark (Dec 2026). None shows wide use.",
+     "need_evidence": "Earlier notes hold comments about pressing skip-back again and again. They show annoyance rather than a search for a tool. People who listen while doing chores, walking or falling asleep would want it.",
+     "strongest_form": "By day, no list: after someone speaks to you, the player offers once to go back to before they spoke. That daytime half was not found.",
+     "argument_against": "Reading one-line notes of what was said finds the place better than remembering which stair you were on, so the events add little.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "where_looked": "Apple store (US), Google Play and patents by title, GitHub, web in English, German and Japanese"
+    },
+    {
+     "idea": "3. A story for grown-ups that follows the walk you take every day and never repeats",
+     "verdict": "few users",
+     "claimed_change": "StoryPath makes a new invented story from real places on your route, but the part of its page that was read does not say one plot carries on. The Walk carries on one long plot by steps but does not use your streets. Checked on store pages.",
+     "nearest": [
+      {
+       "name": "StoryPath",
+       "does": "Invented audio stories (noir, horror, mystery) using real places on your route, including a daily commute or walk. Checked",
+       "use": "0 ratings US, Dec 2026; out since Feb 2026",
+       "address": "https://apps.apple.com/us/app/storypath/id6758101812"
+      },
+      {
+       "name": "ThemeWalk",
+       "does": "'Turn Any Walk Into a Living Story'. Title only; could be the exact idea",
+       "use": "unknown",
+       "address": "https://themewalk-web.fly.dev/"
+      },
+      {
+       "name": "vellum-drift",
+       "does": "Your walk writes the story from route, landmarks and atmosphere. Description only",
+       "use": "0 GitHub stars, begun 19 Dec 2026",
+       "address": "https://github.com/JorisLindhout/vellum-drift"
+      },
+      {
+       "name": "The Walk",
+       "does": "Long spy story for adults that advances with your steps; not tied to your streets. Checked",
+       "use": "792 ratings at 4.4 US; out since Dec 2013, last updated June 2024",
+       "address": "https://apps.apple.com/app/id678971662"
+      },
+      {
+       "name": "TreadQuest",
+       "does": "Turns walks into fantasy chapters written from your journal entries. Checked",
+       "use": "4 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/us/app/treadquest/id6763921264"
+      },
+      {
+       "name": "Mythonauta",
+       "does": "Walking distance opens chapters of known books; no real-world route. Checked",
+       "use": "0 ratings US; out since Nov 2026",
+       "address": "https://apps.apple.com/app/id6801308626"
+      }
+     ],
+     "history": "The Walk (2013, made with the British health service) showed a carried-on story can please walkers. In 2026 at least four small makers tried a neighbour of this idea; none has more than 4 ratings.",
+     "need_evidence": "Walkers liked The Walk. Nobody was found asking for their own streets in the plot. Those who would want it are daily walkers and dog owners bored of the same route.",
+     "strongest_form": "Something real on the route changes the plot: the shop that closed, the tree that came down. The same streets carrying one plot was not found working, but ThemeWalk was not read.",
+     "argument_against": "The rival is a podcast or audiobook by a good author. A machine-written story must beat that daily for months, and this year's attempts drew almost nobody.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 3,
+     "where_looked": "Apple store (US, Britain), Google Play by title, GitHub, Product Hunt by title, web in English and German"
+    },
+    {
+     "idea": "4. A comment section that shows only the comments that add something not already said",
+     "verdict": "not found",
+     "claimed_change": "An assistant that can see the page could probably list the comments that add facts or corrections. This is the researcher's reasoning and was not tested.",
+     "nearest": [
+      {
+       "name": "Algorithms and criteria for diversification of news article comments (RMIT)",
+       "does": "Research on showing comments that differ from each other. Title only",
+       "use": "research, no product seen",
+       "address": "https://research-repository.rmit.edu.au/articles/journal_contribution/Algorithms_and_criteria_for_diversification_of_news_article_comments/27472317"
+      },
+      {
+       "name": "Comment summarisers for YouTube and Hacker News (Firefox store)",
+       "does": "Give a digest in place of the comments. Reported",
+       "use": "not read",
+       "address": "https://addons.mozilla.org/addon/hackernews-summarize-comments/"
+      },
+      {
+       "name": "ClearComments",
+       "does": "Filters and searches YouTube comments. Reported",
+       "use": "not read",
+       "address": "https://chromewebstore.google.com/detail/clearcomments/eljodgeoipfpnkabafgnbjifgpkgllgl"
+      },
+      {
+       "name": "Comments Owl for Hacker News",
+       "does": "Marks comments new in time, not new in content. From memory",
+       "use": "not read",
+       "address": "https://addons.mozilla.org/firefox/addon/hn-comments-owl/"
+      }
+     ],
+     "history": "Comment Snob, a dead add-on, inspired the idea (earlier notes). Research papers on summarising comments date from 2011 and 2014 (titles only). No product that failed at exactly this was found.",
+     "need_evidence": "People who read long threads for the one person who knows more would want it. The evidence is indirect: a crowd of add-ons hides, filters or sums up comments, but no request for exactly this was found.",
+     "strongest_form": "A switch on any page: '14 of 312 comments add something', each marked correction, first-hand account, source or different view, with the rest one tap away.",
+     "argument_against": "Many people read comments for company, jokes and to see how many agree, so repetition is the point. Summaries serve the hurried reader. Hiding 'nothing new' also hides the tenth person with the same complaint, which is news. Add-ons mostly work on computers, while most reading is on phones.",
+     "confidence_new_or_different": 4,
+     "confidence_people_would_use": 4,
+     "where_looked": "Web, browser add-on stores by title, GitHub and Hacker News in English; web in French and Chinese. Thin: no add-on page could be opened"
+    },
+    {
+     "idea": "5. An arrow on the phone's own screen that points at the next thing to press, in any app",
+     "verdict": "few users",
+     "claimed_change": "The Japanese app's store page: show it a picture of your screen, say what you want, and it puts a red circle, a number and an arrow on the place to press, step by step and aloud. It works from still pictures, not live on top of other apps. Checked on the store page, not tried.",
+     "nearest": [
+      {
+       "name": "Koko oshite ne (Press here, please), TsuzuKit; also Tap Here: Phone Help with AI on Google Play",
+       "does": "Circle, number and arrow on your screenshot; reads steps aloud; remembers the goal as screens change. iPhone page checked, Android page by title only",
+       "use": "0 ratings Japan; released 19 Oct 2026; 980 yen a month",
+       "address": "https://apps.apple.com/jp/app/id6823032334"
+      },
+      {
+       "name": "gardi",
+       "does": "Say what you want to do in KakaoTalk; it highlights the exact button and explains aloud, one step at a time. Android, for older Koreans. Description only",
+       "use": "0 GitHub stars, Oct 2026",
+       "address": "https://github.com/spark318/gardi"
+      },
+      {
+       "name": "Copilot Vision with Highlights",
+       "does": "Shows where to click, on Windows computers in the US. Title only",
+       "use": "unknown; June 2025",
+       "address": "https://blogs.windows.com/windowsexperience/2025/06/12/copilot-vision-on-windows-with-highlights-now-available-in-us/"
+      },
+      {
+       "name": "Ourguide",
+       "does": "OS-wide guidance that shows you where to click. Title only",
+       "use": "unknown",
+       "address": "https://hn.svelte.dev/item/46769422"
+      },
+      {
+       "name": "Kinhelp",
+       "does": "Came up for this question on Google Play; what it does was not confirmed",
+       "use": "unknown",
+       "address": "https://play.google.com/store/apps/details?id=com.kinhelp.app"
+      },
+      {
+       "name": "Stepli",
+       "does": "Came up for this question on Product Hunt; what it does was not confirmed",
+       "use": "unknown",
+       "address": "https://www.producthunt.com/p/stepli"
+      }
+     ],
+     "history": "A 2022 research prototype, Synapse, guided older adults through phone apps by demonstration (title only). Small makers followed; no sign of wide use on phones was found.",
+     "need_evidence": "The Japanese page is written for older people and for families who get 'how do I do this?' calls. The need is familiar; the size was not measured.",
+     "strongest_form": "A live arrow on top of any app on an iPhone. The researcher believes Apple does not allow it (from memory).",
+     "argument_against": "Phones are starting to do the task themselves when asked: Gemini handles multi-step tasks in chosen Android apps (reported). Then nobody needs the arrow.",
+     "confidence_new_or_different": 1,
+     "confidence_people_would_use": 5,
+     "where_looked": "Apple store (US, Japan), Google Play and Product Hunt by title, GitHub, web in English, German and Chinese"
+    },
+    {
+     "idea": "6. Point the phone at any cooking programme and get the dish as a written recipe fitted to your kitchen",
+     "verdict": "part only",
+     "claimed_change": "Samsung televisions shown in January 2025 can find recipes for dishes in shows. Reported from headlines only; the pages could not be read.",
+     "missing_part": "Working from any television with the phone alone, and giving the programme's own recipe with its real amounts. A few seconds show the dish, not the amounts, so the result is only a likely recipe.",
+     "nearest": [
+      {
+       "name": "Samsung televisions (AI food feature, Vision AI)",
+       "does": "Find recipes for dishes seen in shows. Reported, titles only",
+       "use": "number of users unknown; shown Jan 2025",
+       "address": "https://techcrunch.com/2025/01/05/samsungs-new-tvs-can-find-recipes-for-dishes-in-shows"
+      },
+      {
+       "name": "Hemogry",
+       "does": "Recipe from a YouTube, Instagram or TikTok link, then changed to suit you. Checked",
+       "use": "6 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/us/app/hemogry-ai-recipes-from-video/id6748438087"
+      },
+      {
+       "name": "ReelCook",
+       "does": "Recipe from a pasted video link, plus a list of what is in your kitchen. Checked",
+       "use": "0 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/app/id6759049933"
+      },
+      {
+       "name": "Recipie",
+       "does": "Recipes from videos and from ingredients at home. Checked",
+       "use": "0 ratings US, Dec 2026",
+       "address": "https://apps.apple.com/us/app/-/id6758149726"
+      }
+     ],
+     "history": "A Food Network voice-speaker skill gave the recipes 'on TV right now' until about 2017, for one channel, and a user asked for it back (earlier notes in this repository).",
+     "need_evidence": "The user review of the lost Food Network skill, and the crowd of video-to-recipe apps. The eight looked up have 0 to 6 ratings each.",
+     "strongest_form": "Any television, phone only, giving that cook's real recipe and then swapping in what you have.",
+     "argument_against": "The programme's own recipe is usually on its website, free and right. A photo of the dish sent to any assistant probably gives a usable version (not tested).",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4,
+     "where_looked": "Apple store (US), GitHub, web in English and Spanish; Japanese store search refused"
+    }
+   ]
+  },
+  "test perks-holes-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/perks-holes-prove.md",
+   "searches_used": 30,
+   "verdicts": [
+    {
+     "idea": "You already have it (warns before you pay that a card, job, phone plan, membership or insurance already covers it)",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "vogoplus.app (browser add-on, Cardiff, UK)",
+       "does": "Its listing says it manages perks from bank accounts, credit cards, mobile plans, insurance, memberships and subscriptions, alerts while you browse, and flags duplicate cover. Same idea; employer benefits and reading mail are not mentioned.",
+       "use": "4 users, no ratings, version 0.2.6 of 29 April 2026 (Chrome store copy of 8 October 2026)",
+       "address": "https://chromewebstore.google.com/detail/vogoplusapp/gmdjgjfflklohiaaeiaemiinkodgdmnk"
+      },
+      {
+       "name": "PerkShift",
+       "does": "Shows subscriptions that your phone plan, card or membership already includes. You pick what you hold from a list; no warning at the moment of paying was described.",
+       "use": "No user count. US and UK, beta, 557 providers and 1,592 perks, last full check 16 December 2026",
+       "address": "https://www.perkshift.app/about"
+      },
+      {
+       "name": "LifQ",
+       "does": "You upload policies, warranties and employer-benefit documents and name your cards and memberships. It flags overlaps and unused benefits. No purchase-time alert is described.",
+       "use": "Private beta, 2026; no user count",
+       "address": "https://lifq.ai/"
+      },
+      {
+       "name": "CoverCheck",
+       "does": "Analyses insurance policies, bank account benefits and warranties, and detects overlap. Only the page's metadata could be read.",
+       "use": "UK; no user count",
+       "address": "https://cover-check.com/"
+      },
+      {
+       "name": "BenefitHub add-on",
+       "does": "Shows employer-programme discounts while you shop. Existing BenefitHub members only.",
+       "use": "About 30,000 users; 5.0 from 16 ratings (the page's counts conflict); version 1.49 of 1 October 2026",
+       "address": "https://chromewebstore.google.com/detail/benefithub-your-wallet-wi/gpinpagnbmllflbnipojcnnkdhmemcio"
+      },
+      {
+       "name": "Google Search AI Mode with Wallet connected",
+       "does": "Opt-in, read-only access to Wallet beside Gmail, Calendar and Photos. Google names 'maximize credit card benefits', travel perks and points. It answers questions; no warning before paying is described.",
+       "use": "Rollout began 23 November 2026; users and countries not stated on the page",
+       "address": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      }
+     ],
+     "missing_part": "No product was found that both builds the list from a person's own mail and speaks at the moment of paying. This is absence in a limited search, not proof.",
+     "claimed_change": "Partly supported. Google's own post says AI Mode can read a connected Wallet and names Gmail, Calendar and Photos as already connected. It does not mention insurance, employer benefits or memberships, and does not describe a warning at checkout. LifQ reads uploaded documents, not mail. Larky (2013) had documented about 2,000 organisations with only about ten partners, so working without partners is not new in itself.",
+     "history": "Larky (Ann Arbor, US) covered AAA, AARP, USAA, health insurers, Costco, Visa and American Express, and its phone app alerted users at the point of sale. It closed a $650,000 seed round in late 2012 (TechCrunch, 2 April 2013, opened). American Banker headlines say it then courted credit unions and small banks; those articles were not opened. Why and when the consumer app ended was not established.",
+     "need_evidence": "Not established by an opened source. Search results listed several surveys saying cardholders are unaware of built-in cover (CardRatings; a UK one in SecurityBrief), but none was opened, so no figure is given.",
+     "strongest_form": "A warning before paying for one of a few costly things (travel insurance, phone cover, breakdown cover, a streaming plan), built from the person's own mail and policy documents, that quotes the clause and says what is not covered. It belongs under 'tried but failed', not 'never done'.",
+     "argument_against": "The same thing is live with 4 users, and Larky did it in 2013. Google already reads Gmail and Wallet and could add the warning. Wrong advice about cover can do real harm.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 4,
+     "where_looked": "Web searches in English, German, Japanese, Korean and Chinese, one mixed Spanish and Portuguese query, and GitHub. Product pages opened came from the Chrome store, US Google Play, the App Store and makers' sites. The six national stores were not searched one by one and ratings were not compared across countries."
+    },
+    {
+     "idea": "The photo library that shows its own holes",
+     "verdict": "not found",
+     "nearest": [
+      {
+       "name": "The Memory Palace: Which years are missing from your photos?",
+       "does": "Free browser tool that counts photos per year, shows runs of empty years, and says gaps are usually in a box or with another family member. No people and no message drafting are mentioned.",
+       "use": "No user count; page in English, Dutch, German, French and Spanish; Leuven, Belgium",
+       "address": "https://www.thememorypalace.ai/timeline"
+      },
+      {
+       "name": "immich-photo-manager, timeline-gaps skill",
+       "does": "By its name, finds gaps in time in a self-hosted Immich library. Seen in search listings only; the page could not be opened.",
+       "use": "Not established",
+       "address": "https://raw.githubusercontent.com/drolosoft/immich-photo-manager/main/skills/timeline-gaps/SKILL.md"
+      },
+      {
+       "name": "Google Photos, 'ask friends for photos' for shared albums",
+       "does": "Headline only: in July 2021 Google was preparing a way to ask friends for photos in a shared album. Whether it shipped was not established.",
+       "use": "Not established for this feature",
+       "address": "https://9to5google.com/2021/07/14/google-photos-preps-ask-friends-for-photos-feature-for-shared-albums/"
+      }
+     ],
+     "missing_part": "Empty years already exist as a tool. Not found: people who vanish for years, people who are never in the picture, naming the relative likely to hold the pictures, and drafting the request.",
+     "claimed_change": "The claim that photo apps never show what you lack is wrong for time: The Memory Palace shows empty years. For people it was not disproved, but the help pages of Apple Photos, Amazon Photos and the family-history products were not opened.",
+     "history": "No earlier product that did the whole idea was found, and none that died.",
+     "need_evidence": "Shutterfly survey, April 2026: 73% of mothers and 67% of fathers say they are usually behind the camera, and one mother in five had not been in a photo with her children for several months.",
+     "studies": [
+      {
+       "citation": "Shutterfly, Who's Missing from Family Memories? The 2026 Family Photo Representation Study, 28 April 2026",
+       "read_in_full": false,
+       "who_and_how_many": "1,001 parents, described as a nationally fielded survey",
+       "measured": "Self-reported habits and feelings about family photos",
+       "result": "51% of mothers and 37% of fathers say they usually take the photos; 15% of mothers and 23% of fathers feel they are in enough photos with their children",
+       "limits": "Published by a company that sells photo products; self-reported; no margin of error, weighting or question wording. Read through a summarising tool."
+      }
+     ],
+     "strongest_form": "Lead with people, not time: who disappears, who was always behind the camera, who probably has those pictures, and the message ready to send. The claim that nobody shows gaps in time must be dropped.",
+     "argument_against": "It may be used once and then forgotten. Empty stretches are often undated scans or forwarded pictures. The time half is already free, and the large photo apps already group faces and could add the rest.",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 5,
+     "where_looked": "Web searches in English, German and Japanese, GitHub in English and one Korean query, and one patent query with nothing on point in the titles. Apple Photos, Amazon Photos, Ancestry, MyHeritage and FamilySearch help pages were not opened, so this 'not found' is only moderately sure."
+    }
+   ],
+   "could_not_open": [
+    "The page-reading budget shared by all researchers was exhausted on most attempts. The refused pages were not fetched by another route. Everything below is unread.",
+    "Kudos on the App Store: the claimed figure of about 10,000 US ratings is unchecked",
+    "Monda, Korean app whose title says 'automatic discount alert before paying': serious near match for the first idea, should be checked next (https://apps.apple.com/kr/app/id6444640171)",
+    "ChatGPT Wallet launch report (menafn.com)",
+    "Immich timeline-gaps skill page",
+    "SecurityBrief UK survey on cardholders unaware of built-in cover",
+    "WEB.DE insurance overview in the mailbox",
+    "Norte and Perky",
+    "Nostalgia - Family Archive on the App Store",
+    "Not attempted: IDA (getida.app), AskFin, the GitHub projects Unlockd and eligo, American Banker articles on Larky, and help pages of Apple Photos, Amazon Photos, Ancestry, MyHeritage and FamilySearch"
+   ]
+  },
+  "test home-mosquito-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/home-mosquito-prove.md",
+   "searches_used": 24,
+   "could_not_open": [
+    "https://bzigo.com/ (shared page-reading budget exhausted)",
+    "https://www.safewise.com/news/alexa-guard-no-longer-supported-what-you-need-to-know (budget exhausted, so the state of Alexa Guard in 2026 was not checked from a page)",
+    "https://tech.yahoo.com/home/articles/own-philips-hue-smart-bulb-154746534.html (budget exhausted; Hue not checked)",
+    "https://play.google.com/store/apps/details?id=com.androidshin.findmosquito (site error through the reading tool)",
+    "https://github.com/Cola968/Mueckenscout (404 today, seen only as a search result)",
+    "https://huggingface.co/stabilityai/stable-audio-open-small (model card needs sign-in)",
+    "Several Apple store searches in CN, BR, KR and JP (HTTP 403)",
+    "Google Home, Apple Home, Ring and Samsung help pages were not reached"
+   ],
+   "verdicts": [
+    {
+     "idea": "A lived-in home while you are out",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "KEVIN by mitipi (box, third generation)",
+       "does": "Television flicker, room light, moving silhouettes, and cooking, vacuuming, talking and music. The maker says the sound is 'Varied by AI so no day, evening or night ever repeats'. In a January 2026 review it starts by itself when the phone leaves a 250 to 300 m radius. No reaction to steps is mentioned.",
+       "use": "Maker claims 5,000+ protected buildings in Switzerland (US page, read 26 Dec 2026). No independent count of users found.",
+       "address": "https://mitipi.com/us/"
+      },
+      {
+       "name": "Guard Dog Security Alarm (Apple TV app)",
+       "does": "Software only: 25+ recorded sounds including dogs barking, conversations, appliances, doors and radio, at random or on a schedule, plus a television glow. Recordings, not generated speech.",
+       "use": "No ratings in US, GB, DE, JP, KR or BR (26 Dec 2026). Released 27 Jan 2025, never updated, 5.99 dollars.",
+       "address": "https://apps.apple.com/us/app/id6741009198"
+      },
+      {
+       "name": "Presence Simulation for Home Assistant",
+       "does": "Replays the home's own past week on lamps, blinds and media players, so it can sound as if someone is in. No generated voices.",
+       "use": "Not counted. Described by How-To Geek, 7 June 2026.",
+       "address": "https://www.howtogeek.com/home-alone-automation-makes-smart-home-look-lived-in/"
+      },
+      {
+       "name": "Presence Simulator (jamesecc) and CASPER for Home Assistant",
+       "does": "The first learns the home's week and varies it so the pattern does not repeat. The second schedules lamps, covers and media players with random variation. No voices.",
+       "use": "CASPER had 0 stars on GitHub (created 4 Dec 2026). Stars of the first were not recorded.",
+       "address": "https://github.com/jamesecc/ha-presence-sim"
+      },
+      {
+       "name": "Fake TV Light (Android)",
+       "does": "A phone by the window flickers like a television and stops at a set time. Light only.",
+       "use": "500+ downloads on Google Play, US page, released 30 Jan 2026.",
+       "address": "https://play.google.com/store/apps/details?id=com.dyina.fake_light"
+      },
+      {
+       "name": "Dennis Mellican's Raspberry Pi home",
+       "does": "Hobby build: a motion sensor can trip lamps, a sprinkler and a recorded dog bark on loudspeakers. Code is public.",
+       "use": "One home, January 2021.",
+       "address": "https://www.raspberrypi.com/news/deter-burglars-with-a-raspberry-pi-chatbot/"
+      }
+     ],
+     "missing_part": "Not found in one product: an ordinary old phone alone, making its own speech offline and free, that also reacts to steps outside. That is a cheaper form of something on sale.",
+     "claimed_change": "Partly true, and already used by the incumbent. Kokoro-82M (model card, version 1.0 of 27 January 2025) is a free speech model with 8 languages and 54 voices; the part read says nothing about old phones. Stable Audio Open Small (May 2025) is reported in search titles to make up to 11 seconds of sound in under 8 seconds on a smartphone; its card needs a sign-in, so which phones and how old was not checked. KEVIN's maker already sells non-repeating sound varied by AI, so the only change left is price and no box.",
+     "history": "The smart-speaker skills of 2017 and 2018 were seen only as search titles, so this check neither confirms nor refutes why they faded. Sound recordings sold for the same purpose also appeared, by title only. Hobby build with a reacting dog bark: January 2021. Harman holds a patent (US9928706B2, priority December 2014, listed active) in which a noise heard by a microphone makes the system play a radio, television or media player so the home seems occupied. Search titles say Alexa Guard is no longer supported; its page could not be opened.",
+     "studies": [
+      {
+       "citation": "Blevins, Kuhns and Lee, University of North Carolina at Charlotte, 2012, Understanding Decisions to Burglarize from the Offender's Perspective",
+       "read_in_full": false,
+       "who_and_how_many": "422 imprisoned burglars in Kentucky, North Carolina and Ohio; 1,513 invited, 28 percent answered",
+       "measured": "What burglars say deters them",
+       "result": "The text calls the presence of residents or workers, 'or noises indicating that someone was there', and dogs primary deterrents.",
+       "limits": "Self-report by prisoners. Read through a page-reading tool that could not extract the charts with the percentages. Not a test of imitated presence."
+      },
+      {
+       "citation": "Snook, Dhami and Kavanagh 2010, Law and Human Behavior, https://doi.org/10.1007/s10979-010-9238-0",
+       "read_in_full": false,
+       "who_and_how_many": "40 imprisoned burglars in St John's, Canada, 800 judgements of photographs of 71 homes",
+       "measured": "Which visible cues match real occupancy and which ones burglars use",
+       "result": "A vehicle was the best real cue (r = .30) and the first reason in 53 percent of cases; lights were 9 percent of first reasons. Mean accuracy 63 percent.",
+       "limits": "Photographs only; the authors note that sound was left out. Small, non-random sample. Read through a page-reading tool's extract."
+      }
+     ],
+     "need_evidence": "Convicted burglars name noise inside as a main deterrent, and a company sells a box for this. No trial was found that tests whether imitated sounds prevent a burglary.",
+     "strongest_form": "A free app for an old phone that does what a costly box does, in the person's own language (a January 2026 review faulted the box for mostly English speech), starts and stops with the person's own phone, and is offered as comfort, never as proven protection. It would be a cheaper version of a living product, so it cannot be called never done.",
+     "argument_against": "The non-repeating version is already on sale, and a software version with conversations and dogs has no ratings after almost two years. A small phone loudspeaker may hardly be heard through closed windows (inference, not measured). The strongest occupancy cue in the photograph study is a parked car, which a phone cannot supply. The person can never tell whether it worked, and a radio or timer lamp is nearly free.",
+     "where_looked": "Apple stores (US, GB, DE, JP, KR, BR, ES; some searches refused), Google Play US only, GitHub, Hacker News, one patent, and web searches in English, German, Japanese and Chinese. The help pages of Google Home, Apple Home, Ring, Samsung, Hue and Alexa were not read. Browser add-on stores were not searched.",
+     "confidence_new_or_different": 3,
+     "confidence_people_would_use": 3
+    },
+    {
+     "idea": "Find the mosquito",
+     "verdict": "few users",
+     "nearest": [
+      {
+       "name": "Find Mosquito (蚊子在哪, 蚊さがし, 모기 찾기), Pin Yi Chiang",
+       "does": "The sweep half exactly: an on-phone model trained for mosquitoes resting on walls draws circles in real time. Maker says yellow circles appear within 3 m on a white wall. Cannot find flying ones.",
+       "use": "One rating in Taiwan; none in US, GB, DE, JP, KR, BR, CN, IT, ES (26 Dec 2026). Released 14 Dec 2026, version 1.0.2 of 24 Dec 2026, free.",
+       "address": "https://apps.apple.com/us/app/id6846766890"
+      },
+      {
+       "name": "Mosquito Detector - Mogicam (Android)",
+       "does": "The shelf half exactly: a spare phone watches a ceiling or wall from 1 to 1.5 m, circles a mosquito-like spot, gives an alert and can save a picture. Runs on the phone.",
+       "use": "1K+ downloads, 4.0 stars, Google Play US. Released 26 June 2026, updated 6 Dec 2026.",
+       "address": "https://play.google.com/store/apps/details?id=com.thefacegood.mogicam"
+      },
+      {
+       "name": "Mosquito Finder, Ivan Vilar Ramirez",
+       "does": "Microphone, compass arrow and camera together; follows small moving things and keeps the box where the insect stopped.",
+       "use": "One rating in Spain; none in US, GB, DE, JP, KR, BR, TW, IT. Released 29 Nov 2026, updated 25 Dec 2026, free.",
+       "address": "https://apps.apple.com/us/app/id6839694404"
+      },
+      {
+       "name": "Mosquito Finder, Shenzhen Yuzhu",
+       "does": "Wall scan with a yellow ring, freeze and magnify, and a propped-up Monitor mode for landings.",
+       "use": "One rating, one star, US; none in GB, DE, JP, KR, BR. Released 23 June 2026, updated 19 Dec 2026, 0.99 dollars.",
+       "address": "https://apps.apple.com/us/app/id6773208493"
+      },
+      {
+       "name": "Mosquito Spotter, Hyeyoung Lee",
+       "does": "On-phone model boxes insects from 30 to 50 cm; the microphone hears wingbeats at 5 to 10 cm.",
+       "use": "No ratings in ten countries. Released 2 Nov 2026, free.",
+       "address": "https://apps.apple.com/us/app/id6829451026"
+      },
+      {
+       "name": "Bzigo Iris (shelf device)",
+       "does": "Infrared camera flags mosquito-like motion, confirms the resting insect, and points a red laser at it.",
+       "use": "349 dollars in 2026 according to one secondary page. No count of users or independent detection rate found.",
+       "address": "https://innotechinsider.com/future-tech/mosquito-repelling-gadgets-that-actually-work/"
+      }
+     ],
+     "claimed_change": "The ability is real and several makers already use it, but it is weaker than claimed. Only one maker claims 3 m, and only on a white wall for resting insects. Others give 1 to 1.5 m or 30 to 50 cm. These are makers' own words; no independent test of a phone app in a room was found, and no demonstration of a phone finding a flying mosquito at 2 to 3 m.",
+     "history": "Not dead but arriving: the working camera apps date from June to December 2026, with two open-source phone web pages in July and August 2026 (dannyreurich/FindMosquito and 蚊影探测) and a room-search script from September 2025 (CMLingyu/mozzyfindr). They are too young to count as tried and failed.",
+     "studies": [
+      {
+       "citation": "YOLito: A generalizable model for automated mosquito detection, preprint, November 2025, found through PubMed, https://doi.org/10.1101/2025.11.20.689454",
+       "read_in_full": true,
+       "who_and_how_many": "38,547 training pictures from 35 set-ups in six laboratories and public sets; 53 unseen test pictures",
+       "measured": "Finding mosquitoes in laboratory pictures and video",
+       "result": "Precision 0.95 and recall 0.91; an untrained stock detector got 0.47 and 0.33.",
+       "limits": "Laboratory cages and close views, tiny test set, run on a 24 GB graphics card. Not a phone, not a bedroom, not 3 m."
+      }
+     ],
+     "need_evidence": "At least five app makers across several countries, two hobby web pages and a 349-dollar device aim at the same moment, which suggests the annoyance is real. Use is still tiny: about 1,000 downloads for the largest camera app found.",
+     "strongest_form": "Only a measured version remains: the same camera search with a published hit rate and false-circle rate in real, lit bedrooms at stated distances. That is a contest on quality against free apps, not a new idea, so it has no place under never done.",
+     "argument_against": "It exists in both forms, free, on both big stores. Makers themselves warn that patterns, mouldings and edges give false circles and that dark rooms do not work. A torch and the eye are quick, and the person is half asleep.",
+     "where_looked": "Apple lookup in US, GB, DE, JP, KR, BR, TW, CN, IT, ES; Google Play US only; GitHub, Hacker News, PubMed; web searches in English, Chinese, Korean, German and Japanese. No independent Bzigo detection rate was found, and the maker's page could not be opened.",
+     "confidence_new_or_different": 1,
+     "confidence_people_would_use": 5
+    }
+   ]
+  },
+  "test owned-oldmail-prove": {
+   "notes_file": "/home/user/wheee/round-two/research/test/owned-oldmail-prove.md",
+   "searches_used": 27,
+   "could_not_open": [
+    "preloss.app (likeliest place for verdict 1 to change)",
+    "Google Ask Photos help page support.google.com/photos/answer/15318661",
+    "US patent 11861722 (Blueowl), US10885589B2, US20260087560A1: seen in search results, opening not attempted",
+    "blog.google Wardrobe announcement (the help page was opened instead)",
+    "proof-list.com fire loss inventory",
+    "box-track.com comparison of apps that list belongings from photos",
+    "Apple WWDC26 session 8011 and the third-party guide on image input to the on-device model: the claimed change is therefore unconfirmed",
+    "Linux Magazine on Lost Photos Found, PetaPixel on Lost Photos (2012)",
+    "mailmemories.com guide on bulk download of photo attachments",
+    "Reason: the page-opening allowance shared by all researchers was exhausted for most of the session"
+   ],
+   "verdicts": [
+    {
+     "idea": "Everything you own, read from the photos you already have",
+     "verdict": "part only",
+     "missing_part": "Google Photos Wardrobe goes through photos already taken and catalogues clothes only. It does not cover furniture, electronics or any other belongings. Its help page mentions no rough price and no first or last date seen (absence from the page, not proof of absence in the product). It scans only the last 4 years, in Brazil, India and the United States, for AI Pro/Ultra subscribers and other selected users.",
+     "nearest": [
+      {
+       "name": "Google Photos Wardrobe",
+       "does": "Verified on the help page: once started by hand, scans the library's last 4 years, extracts the clothes the owner wears, sorts them by type, offers outfits and virtual try-on. The same trick as the idea, for clothes only.",
+       "use": "Wardrobe users unknown. Google Photos app ratings on Apple's stores, 26 Dec 2026: US 1,770,002; UK 115,119; Germany 71,935; Japan 212,634; Korea 35,422; Brazil 564,401",
+       "address": "https://support.google.com/photos/answer/17125315?hl=en"
+      },
+      {
+       "name": "AI Home Inventory: StuffID",
+       "does": "Inventory app; the store text says existing pictures can be imported from the library and catalogued by AI. The text reads as importing chosen pictures, not a sweep of the library.",
+       "use": "Ratings 26 Dec 2026: US 1, Germany 1, UK/Japan/Korea/Brazil 0. First version May 2026, latest 30 Nov 2026",
+       "address": "https://apps.apple.com/us/app/-/id6762598494"
+      },
+      {
+       "name": "Photo Inventory Retinelle",
+       "does": "Turns a batch of chosen library photos into items; the owner picks the photos",
+       "use": "Ratings 26 Dec 2026: US 315, UK 39, Germany 12, Japan 10, Korea 1, Brazil 16. First version Dec 2020, latest 5 Dec 2026",
+       "address": "https://apps.apple.com/app/apple-store/id1543235495"
+      },
+      {
+       "name": "Published advice: ask a large assistant to list belongings from old photos (D. Bramante, 30 March 2026)",
+       "does": "The whole method by hand after a fire: collect interior shots from phone, iCloud and Google Photos, including holiday photos with the living room in the background, and have the assistant list the items",
+       "use": "unknown",
+       "address": "https://davidbramante.substack.com/p/lost-your-home-in-a-fire-use-ai-to"
+      },
+      {
+       "name": "MovingBox: AI Home Inventory",
+       "does": "Identifies and values items from pictures taken on purpose",
+       "use": "Ratings 26 Dec 2026: US 4, UK/Germany/Japan/Korea/Brazil 0. First version Apr 2025, latest 27 Oct 2026",
+       "address": "https://apps.apple.com/us/app/id6742755218"
+      },
+      {
+       "name": "Find My Everything",
+       "does": "Lists objects in pictures taken inside the app, with time and place, and searches for when and where something was last seen; not the existing library",
+       "use": "0 ratings in all six stores, 26 Dec 2026. First and latest versions March 2026",
+       "address": "https://apps.apple.com/us/app/-/id6759879201"
+      }
+     ],
+     "history": "Of about twenty inventory apps whose store text was read, all ask for new pictures, manual entry or hand-picked library pictures. No dead product that swept a whole existing library was found. Patents on personal property inventories exist (Blueowl 11861722 among them) but were not opened, so whether they claim use of existing photos is unknown.",
+     "claimed_change": "Not confirmed. The maker's own page on giving pictures to the on-device model could not be opened. Search results only showed third-party guides titled as covering image input in iOS 27. Its limits, speed over a large library and cost are unchecked. Separately, one secondary source reports that Siri in iOS 27 finds library photos by description and date after an indexing that took its author 72 hours, and that it picked a wrong, later date for a robot vacuum cleaner.",
+     "need_evidence": "The March 2026 advice to fire victims shows the job is real after a loss. No measured evidence of everyday demand was found. Most new inventory apps looked up have between 0 and 7 US ratings, which suggests weak pull for inventories in general (inference).",
+     "argument_against": "Inference: most belongings never appear in the background of a kept photo (drawers, cupboards, tools), so the list is thinnest where it matters. Objects may belong to others or be long gone, and one sofa in 300 photos must be recognised as one. Google already does the clothes version, holds the photos and could widen it in one release.",
+     "strongest_form": "A helper used after a fire, burglary or death, which sweeps the photos the household already has and gathers dated proof that particular things were there. It should be offered as proof of what can be seen, not as everything you own. The core technique is no longer new, only its use beyond clothes, with dates and prices.",
+     "confidence_new_or_different": 5,
+     "confidence_people_would_use": 4,
+     "where_looked": "27 web searches shared by both ideas: English, plus one each in Chinese (this idea), Japanese and German (old mail). Apple store search in the US, UK, Germany, Japan, Korea, Brazil, China and Spain: 601 apps filtered by words in their descriptions, not read singly; failed queries were not recorded. Five GitHub searches; one patent search, results not opened. Not covered: Google Play install counts, Product Hunt, browser add-on stores, Amazon Photos, Samsung Gallery, insurers' own apps; no Korean, Spanish or Portuguese web searches. Preloss and Ask Photos could not be opened and could change the verdict."
+    },
+    {
+     "idea": "The photographs in your own old mail",
+     "verdict": "few users",
+     "missing_part": "Mail Memories works with Gmail only and sorts by year, not by person. Its home page does not mention leaving out photos already in the library or separating photographs from logos (not proven absent). It saves to a folder that the owner then imports into a photo library.",
+     "nearest": [
+      {
+       "name": "Mail Memories",
+       "does": "Verified on its home page: Windows and macOS program that connects to Gmail from the person's own computer, finds photo attachments and saves copies in folders by year, ready to import into Apple Photos or Windows Photos. 100 oldest photos free, then 29 dollars once per address.",
+       "use": "No user count published. 103 points and 58 comments on Hacker News, about July 2026",
+       "address": "https://mailmemories.com/"
+      },
+      {
+       "name": "Gmail: save attached picture to Google Photos",
+       "does": "Saves pictures from an open message to Google Photos (search result titles, 2021; pages not opened). No sweep of old mail seen.",
+       "use": "not counted",
+       "address": "https://workspaceupdates.googleblog.com/2021/05/save-photos-from-gmail-messages.html"
+      },
+      {
+       "name": "Lost Photos (2012)",
+       "does": "Searched mail accounts for forgotten pictures (search result titles only; not opened)",
+       "use": "unknown; current status not established",
+       "address": "https://petapixel.com/2012/08/06/lost-photos-an-app-that-searches-your-emails-for-forgotten-pictures/"
+      },
+      {
+       "name": "Lost Photos Found",
+       "does": "Open-source tool for digging photos out of mail (search results only; not opened)",
+       "use": "unknown",
+       "address": "https://www.linux-magazine.com/Online/Blogs/Productivity-Sauce/Dig-up-Photos-Buried-in-Emails-with-Lost-Photos-Found"
+      },
+      {
+       "name": "extrator-anexos-email",
+       "does": "Python script to recover photo attachments from Gmail and Yahoo Mail (search result description; not opened)",
+       "use": "unknown",
+       "address": "https://github.com/Caio-Hernandes/extrator-anexos-email"
+      }
+     ],
+     "history": "Lost Photos appears in 2012 press coverage; when and why it ended was not established. Xoopit was not checked. Mail Memories' maker says it was first launched as a web service, then rebuilt as a fully local desktop program (verified on Hacker News, about July 2026). Objections there: the price, free ways already exist, Gmail only, unsigned installer.",
+     "claimed_change": "Not confirmed from the maker's page, which could not be opened. By inference it matters little here: size, shape and repeat count already separate most logos from photographs, and matching pictures against a library is an old technique. Mail Memories does the core job locally and advertises that it uses no AI.",
+     "need_evidence": "103 points and 58 comments on Hacker News show interest among technical readers. No survey or usage figure was found.",
+     "argument_against": "It exists, on sale, running locally. The remaining gaps are features, not a new idea. The job is done once and never again, so there is little reason to return or pay (inference). Nothing important has changed that explains why earlier tools faded, so on the project's own rule it should not make the list.",
+     "strongest_form": "A free one-time step inside a larger family photo project, covering several mail providers and comparing with the library first. There is no strong form as a product by itself.",
+     "confidence_new_or_different": 2,
+     "confidence_people_would_use": 4,
+     "where_looked": "Web searches in English, Japanese and German on mail photos, including one on Gmail with Gemini and one on Yahoo Mail, Outlook and Apple Mail (result lists only). Apple store searches on mail photos in the US, Japan, Korea, Germany, Brazil, China and Spain; no app doing the job surfaced. GitHub: two thin searches. 'Few users' is an inference: Mail Memories publishes no count. Not covered: Google Play, browser add-on stores, Outlook's and Yahoo's own help pages."
+    }
+   ]
+  }
+ }
+}
