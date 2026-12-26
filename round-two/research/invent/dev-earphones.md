@@ -41,3 +41,47 @@ Notes of the researcher, 26 December 2026. Tags: verified (source opened), repor
 - Idea 7: RjDj (2008) and Hear (2016) existed; Yo a o (yo-a-o.com, "Reactive Audio App") exists now. reported.
 - Idea 2: Chinese and English searches gave accompaniment added after recording (Apple's Music Memos of 2016; web tools; Appcompanist, where a hand sets the pace). No product that starts by itself when you start singing. reported.
 - Idea 5: Japanese search gave fixed ear-cleaning recordings and a studio plug-in, none that waits for the head. reported.
+
+## Facts
+
+- Any iPhone app (iOS 14 on), and Mac and Watch apps, can read the head's movement from motion-capable Apple earphones through CMHeadphoneMotionManager, with the user's permission, and can hear when they connect or disconnect. verified: https://developer.apple.com/documentation/coremotion/cmheadphonemotionmanager.md (stored copy of 22 December 2026). The page names no compass heading.
+- Since June 2024 an app can place its sounds in a space that stays still while the head turns, and use the wearer's own spatial profile; both need an entitlement. The newest AVFAudio update item is still that of June 2024. verified: https://developer.apple.com/documentation/updates/avfaudio.md (stored copy of 18 December 2026).
+- Apple also documents a headphone activity manager (walking, running, still). reported (title only).
+- A developer request titled "System audio taps on iOS, iPadOS and tvOS (FB26040184)" suggests that iPhone apps still cannot listen to other apps' sound. inference from a title: https://developer.apple.com/forums/thread/865530. An earlier note in this project says an app can on iOS 27 pass other apps' audio through and place it; the two were not reconciled.
+- iOS 27 (2026) added a custom equaliser and heart rate from the earphones without a watch. reported (titles): https://9to5mac.com/2026/06/08/ios-27-gives-airpods-custom-eq-and-heart-rate-sync/
+- iOS 26 gave other apps the Audio Mix tools of Photos, which set speech and background apart. reported (title): https://www.idownloadblog.com/?p=1042817
+- December 2026: Google opened Magenta RealTime 3, a music model that plays along with live audio on a laptop. Titles give "40ms" and "320 ms look-ahead". A phone version was not found. reported (titles): https://huggingface.co/google/magenta-realtime-3 ; https://comfyui-wiki.com/en/news/2026-12-08-magenta-realtime-3 ; https://www.orcarouter.ai/blog/magenta-realtime-3-release
+- How many people own such earphones, and what Android gives an ordinary app: not established. The pages could not be opened.
+
+## Handed back
+
+### A. The band falls in (idea 2). Never done, as far as found.
+You start humming or singing while you cook or walk, and after a bar or two a band comes in under you, in your key, at your speed; slow down and it slows down; stop and it ends with you.
+- Why earphones: the band is only in your ears, so the microphone hears you alone and the song keeps going without feedback. The band must play ahead of time to cover the wireless delay, which a steady beat allows. inference.
+- Before: Apple's Music Memos (2016) put drums and bass under a recorded idea afterwards. reported (sspai.com/post/32700 title). Appcompanist needs a hand. reported. Karaoke always asks the singer to follow the track. inference.
+- What is different: an open model of December 2026 that listens and plays at once. reported.
+- Wanting: singing alone in shower and car is common talk and there are surveys, but the figure could not be opened. A wide public pays for karaoke apps and machines. inference, no number. This is the weakest part.
+- Against: many people do not want a clear hearing of their own thin voice. Hummed pitch wanders, so the wrong chord will come often. The model is reported as running on laptops, not phones. Using the earphones' microphone may lower the sound quality. Playing a known song's chords needs rights. And since the model is weeks old and open, a dozen people may be building this now.
+
+### B. Your own places, to sleep and work to (idea 1). A small copy exists for the hand-made form.
+The app goes through the videos you already have, finds the ones with sea, rain, crickets, a cafe or your own garden behind the talk, lifts the voices out, and gives you that place as an endless sound.
+- Nearest: myLoop, see above. What is new is that the sounds are found for you and cleaned of talk, so the first evening needs no recording and no editing.
+- Wanting: Bloomberg's title of 17 August 2023 says white noise podcasts cost Spotify 38 million dollars a year; stock sea-and-rain apps have thousands of ratings (Rain Sounds 11,286; Nature Soundscapes 8,214, US, 26 December 2026, verified in store records). Whether people want their OWN place rather than a better-recorded stranger's sea is unproven; myLoop's 0 ratings speak against.
+- Against: clips are short, windy and full of handling noise; stock sea sounds better. A photo app could add it in a week.
+
+### C. The barber chair (idea 5). Not found in the interactive form.
+You sit back, close your eyes, and a barber talks quietly and cuts your hair in sound. When he says "tilt your head to the left" he waits until you have done it, and the scissors stay where they are as you turn.
+- Nearest: fixed recordings (the 2007 "virtual haircut", many ASMR videos), two hobby Mac projects with 0 stars, Spatial Scenes (19 ratings, last changed 2020).
+- Wanting: touch-close sound has a lasting public since at least 2007, and Japanese stores sell ear-cleaning recordings. reported, no figure established.
+- Against: part of the public finds such sound unpleasant. Free videos are good enough, and being asked to move may spoil the drowsiness. It is a niche pleasure, not one for the vast majority. Only English and Japanese were searched.
+
+## Why the others were dropped
+
+- 3: exists as a preset with live microphone. 4: Bop does it. 7: RjDj, Hear, now Yo a o; the charm wore off, and nothing found shows a lasting wish. 8: exists in many forms.
+- 6: not found in one English search. Liked for its poetry, but people shut the world out on purpose, a phone in a pocket hears badly, and an app on the iPhone probably cannot open the earphones by itself. inference. Best of the dropped.
+- 9: steps without seeing them are hard to learn; not searched. 10: nobody asks for it. 11: a joke that is funny once. 12: phone star maps do it with a picture; earphones give no known compass heading.
+- 13: a joke that is funny once. 14: close to "choose which sounds reach your ears", already judged. 15: Merlin is near; it serves bird lovers only. 16: head-controlled games exist (from memory, not checked). 17 and 20: a timer does it. 18: Spatial Scenes shows weak interest, and most old videos hold no sound with directions. 19: becomes a setting inside A.
+
+## Could not open
+
+The shared page allowance refused about fourteen requests over the whole session: MacRumors on iOS 27, the Magenta RealTime 3 page and two articles on it, Looplight, Yo a o, Wikipedia on RjDj, the American Standard shower survey. Apple's store search answered three times and refused four times. GitHub repository data (stars of Bop) was refused. Web searches used: 25.
