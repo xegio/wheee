@@ -1,0 +1,573 @@
+# Ledger: research prototypes that worked and never became products
+
+Register: every paper that OpenAlex holds for CHI, UIST, UbiComp, IMWUT, DIS and MobileHCI, 2000 to 2022, plus the most cited 1,000 each of the journal Personal and Ubiquitous Computing and the CHI extended abstracts. Citations stand in for votes (OpenAlex counts, 26 December 2026).
+
+How rows were chosen: 20,909 papers fetched, 5,928 of them say in the abstract that they built something and tried it with people. Papers on input methods, developers' tools and single trades were filtered out by words in the title, which left 1,898. The researcher read the titles of the 990 most cited of these, about 100 of the rest that mention daily life most often, and about 330 titles that the filters had missed. Papers that only study people, with no thing in them, are not listed. Codes were given from title and, where needed, abstract. "L" and "A" are the researcher's general knowledge and were not checked row by row. The words in each row are the paper's own title; "=" gives the thing in plain words where the row was kept.
+
+A few most cited rows (up to about 1,000 citations) set aims for a kind of product and not one product; they are coded by that kind.
+
+- VizWiz: nearly real-time answers to visual questions (UIST 2010) | 1038 citations | L
+- Developing a context-aware electronic tourist guide: some issues and experiences (CHI 2000) | 1033 citations | L
+- Design requirements for technologies that encourage physical activity (CHI 2006) | 1005 citations | T
+- Theory-driven design strategies for technologies that support behavior change in everyday life (CHI 2009) | 753 citations | T
+- Combining embedded accelerometers with computer vision for recognizing food preparation activities (UBICOMP 2013) | 609 citations | N
+- EmotionSense: a mobile phones based adaptive platform for experimental social psychology research (UBICOMP 2010) | 581 citations | P
+- LoRa Backscatter: Enabling The Vision of Ubiquitous Connectivity (IMWUT 2017) | 570 citations | B
+- FarSense: Pushing the Range Limit of WiFi-based Respiration Sensing with CSI Ratio of Two (IMWUT 2019) | 560 citations | N
+- Persuasive technology in the real world: a study of long-term use of activity sensing (CHI 2014) | 515 citations | L
+- ElectriSense: single-point sensing using EMI for electrical event detection and classification in the home (UBICOMP 2010) | 511 citations | L
+- Teachable Machine: Approachable Web-Based Tool for Exploring Machine Learning Classification (CHIEA 2020) | 495 citations | L
+- "Hey Alexa, What's Up?": A Mixed-Methods Studies of In-Home Conversational Agent Usage (DIS 2018) | 471 citations | L
+- Avaaj Otalo: a field study of an interactive voice forum for small farmers in (CHI 2010) | 459 citations | P
+- PreHeat: controlling home heating using occupancy prediction (UBICOMP 2011) | 420 citations | L
+- MACH: my automated conversation coach (UBICOMP 2013) | 404 citations | L
+- Playability heuristics for mobile games (MOBILEHCI 2006) | 401 citations | G
+- Full-body motion-based game interaction for older adults (CHI 2012) | 388 citations | N
+- Continuous stress detection using a wrist device: in laboratory and real life (UBICOMP 2016) | 369 citations | L
+- MyBehavior: automatic personalized health feedback from user behaviors and preferences using smartphones (UBICOMP 2015) | 359 citations | T
+- ReVision: automated classification, analysis and redesign of chart images (UIST 2011) | 348 citations | B
+- ComTouch: design of a vibrotactile communication device (DIS 2002) | 347 citations | P
+- Looking glass: a field study on noticing interactivity of a shop window (CHI 2012) | 346 citations | L
+- Learning from a learning thermostat: lessons for intelligent systems for the home (UBICOMP 2013) | 345 citations | L
+- Interweaving mobile games with everyday life (CHI 2006) | 342 citations | G
+- CrossCheck: toward passive sensing and detection of mental health changes in people with schizophrenia (UBICOMP 2016) | 327 citations | T
+- Reflection Companion: A Conversational System for Engaging Users in Reflection on Physical Activity (IMWUT 2018) | 315 citations | L
+- Simulated augmented reality windshield display as a cognitive mapping aid for elder driver navigation (CHI 2009) | 308 citations | N
+- Screen2Words: Automatic Mobile UI Summarization with Multimodal Learning (UIST 2021) | 294 citations | A
+- Sparks: Inspiration for Science Writing using Language Models (DIS 2022) | 293 citations | A
+- Personalized HeartSteps: A Reinforcement Learning Algorithm for Optimizing Physical Activity (IMWUT 2020) | 290 citations | T
+- Designing for slowness, anticipation and re-visitation: a long term field study of the photobox = wooden box that prints a few of your old photos at unannounced moments (CHI 2014) | 278 citations | K
+- RecoFit: using a wearable sensor to find, recognize, and count repetitive exercises (CHI 2014) | 275 citations | L
+- An activity monitoring system for elderly care using generative and discriminative models (PUC 2010) | 271 citations | N
+- PromptMaker: Prompt-based Prototyping with Large Language Models (CHIEA 2022) | 268 citations | B
+- Accurate and privacy preserving cough sensing using a low-cost microphone (UBICOMP 2011) | 266 citations | N
+- As Light as your Footsteps: Altering Walking Sounds to Change Perceived Body Weight, Emotional (CHI 2015) | 266 citations | U
+- The student activity meter for awareness and self-reflection (CHIEA 2012) | 265 citations | L
+- FullBreathe: Full Human Respiration Detection Exploiting Complementarity of CSI Phase and Amplitude of WiFi (IMWUT 2018) | 265 citations | T
+- Sara, the Lecturer: Improving Learning in Online Education with a Scaffolding-Based Conversational Agent (CHI 2020) | 261 citations | A
+- When the Social Becomes Non-Human: Young People's Perception of Social Support in Chatbots (CHI 2021) | 258 citations | P
+- Like bees around the hive: a comparative study of a mobile augmented reality map (CHI 2009) | 256 citations | G
+- QuizBot: A Dialogue-based Adaptive Learning System for Factual Knowledge (CHI 2019) | 255 citations | A
+- How do we engage with activity trackers? a longitudinal study of Habito (UBICOMP 2015) | 250 citations | T
+- Toss 'n' turn: smartphone as sleep and sleep quality detector (CHI 2014) | 246 citations | L
+- Transformative Appetite: Shape-Changing Food Transforms from 2D to 3D by Water Interaction through Cooking (CHI 2017) | 246 citations | G
+- MyTime: Designing and Evaluating an Intervention for Smartphone Non-Use (CHI 2016) | 239 citations | L
+- Designing content-driven intelligent notification mechanisms for mobile applications (UBICOMP 2015) | 238 citations | L
+- HydroSense: infrastructure-mediated single-point sensing of whole-home water activity (UBICOMP 2009) | 238 citations | L
+- EarBit: Using Wearable Sensors to Detect Eating Episodes in Unconstrained Environments (IMWUT 2017) | 233 citations | L
+- Real-time captioning by groups of non-experts (UIST 2012) | 229 citations | L
+- Using personal examples to improve risk communication for security & privacy decisions (CHI 2014) | 229 citations | L
+- Imaginary interfaces: spatial interaction with empty hands and without visual feedback (UIST 2010) | 229 citations | U
+- Imaginary phone: learning imaginary interfaces by transferring spatial memory from a familiar device (UIST 2011) | 225 citations | U
+- FingerPad: private and subtle interaction using fingertips (UIST 2013) | 222 citations | U
+- Family story play: reading with young children (and elmo) over a distance (CHI 2010) | 221 citations | P
+- Pocket Skills: A Conversational Mobile Web App To Support Dialectical Behavioral Therapy (CHI 2018) | 218 citations | T
+- Data-driven interaction techniques for improving navigation of educational videos (UIST 2014) | 215 citations | L
+- CueFlik: interactive concept learning in image search (CHI 2008) | 215 citations | L
+- Fast, flexible filtering with phlat (CHI 2006) | 212 citations | B
+- Inner Garden: Connecting Inner States to a Mixed Reality Sandbox for Mindfulness (CHI 2017) | 204 citations | T
+- Don't forget your pill! designing effective medication reminder apps that support users' daily routines (CHI 2014) | 202 citations | L
+- If I Hear You Correctly: Building and Evaluating Interview Chatbots with Active Listening Skills (CHI 2020) | 202 citations | A
+- Biketastic: sensing and mapping for better biking (CHI 2010) | 199 citations | L
+- Koala: capture, share, automate, personalize business processes on the web (CHI 2007) | 198 citations | A
+- Learn Piano with BACh: An Adaptive Learning Interface that Adjusts Task Difficulty Based on (CHI 2016) | 197 citations | G
+- Sonic Cradle: designing for an immersive experience of meditation by connecting respiration to music (DIS 2012) | 191 citations | T
+- Good vibrations: can a digital nudge reduce digital overload? (MOBILEHCI 2018) | 188 citations | L
+- Chorus: a crowd-powered conversational assistant (UIST 2013) | 185 citations | L
+- Helper agent: designing an assistant for human-human interaction in a virtual meeting space (CHI 2000) | 185 citations | P
+- RadarCat: Radar Categorization for Input & Interaction (UIST 2016) | 185 citations | U
+- Social fabric fitness: the design and evaluation of wearable E-textile displays to support group (CHI 2014) | 184 citations | L
+- PUMICE: A Multi-Modal Agent that Learns Concepts and Conditionals from Natural Language and Demonstrations (UIST 2019) | 182 citations | A
+- Pause-and-play: automatically linking screencast video tutorials with applications (UIST 2011) | 178 citations | L
+- TummyTrials: A Feasibility Study of Using Self-Experimentation to Detect Individualized Food Triggers (CHI 2017) | 178 citations | T
+- OmniTrack: A Flexible Self-Tracking Approach Leveraging Semi-Automated Tracking (IMWUT 2017) | 177 citations | T
+- PrefMiner: mining user's preferences for intelligent mobile notification management (UBICOMP 2016) | 176 citations | L
+- SearchBar: a search-centric web history for task resumption and information re-finding (CHI 2008) | 175 citations | L
+- Enhancing independence and safety for blind and deaf-blind public transit riders (CHI 2011) | 173 citations | N
+- Tango cards: a card-based design tool for informing the design of tangible learning games (DIS 2014) | 172 citations | G
+- Regroup: interactive machine learning for on-demand group creation in social networks (CHI 2012) | 170 citations | A
+- Mobile phones and paper documents: evaluating a new approach for capturing microfinance data in (CHI 2006) | 170 citations | B
+- Iris: A Conversational Agent for Complex Tasks (CHI 2018) | 169 citations | A
+- MPTrain: a mobile, music and physiology-based personal trainer (MOBILEHCI 2006) | 167 citations | L
+- Summary thumbnails: readable overviews for small screen web browsers (CHI 2005) | 166 citations | L
+- Designing for Workplace Reflection: A Chat and Voice-Based Conversational Agent (DIS 2018) | 166 citations | A
+- Proprioceptive Interaction (CHI 2015) | 165 citations | U
+- Interactive 3D modeling of indoor environments with a consumer depth camera (UBICOMP 2011) | 164 citations | L
+- Towards a Multisensory Augmented Reality Map for Blind and Low Vision People: a Participatory (CHI 2018) | 161 citations | L
+- Browsing digital video (CHI 2000) | 161 citations | L
+- In the mood: engaging teenagers in psychotherapy using mobile phones (CHI 2011) | 161 citations | T
+- Access overlays: improving non-visual access to large touch screens for blind users (UIST 2011) | 160 citations | L
+- MapSense: Multi-Sensory Interactive Maps for Children Living with Visual Impairments (CHI 2016) | 160 citations | N
+- Physio@Home: Exploring Visual Guidance and Feedback Techniques for Physiotherapy Exercises (CHI 2015) | 158 citations | L
+- n-Gage: Predicting in-class Emotional, Behavioural and Cognitive Engagement in the Wild (IMWUT 2020) | 158 citations | B
+- TripleBeat: enhancing exercise performance with persuasion (MOBILEHCI 2008) | 157 citations | L
+- Smartwatches: the Good, the Bad and the Ugly? (CHIEA 2015) | 157 citations | L
+- The audio notebook: paper and pen interaction with structured speech (CHI 2001) | 156 citations | L
+- ShutEye: encouraging awareness of healthy sleep recommendations with a mobile, peripheral display (CHI 2012) | 155 citations | L
+- Chroma: a wearable augmented-reality solution for color blindness (UBICOMP 2014) | 154 citations | L
+- MakerWear: A Tangible Approach to Interactive Wearable Creation for Children (CHI 2017) | 151 citations | L
+- Exploring the acceptability of google glass as an everyday assistive device for people with (CHI 2014) | 150 citations | L
+- Anchored conversations: chatting in the context of a document (CHI 2000) | 150 citations | L
+- FamiLync: facilitating participatory parental mediation of adolescents' smartphone use (UBICOMP 2015) | 150 citations | P
+- MAQS: a personalized mobile sensing system for indoor air quality monitoring (UBICOMP 2011) | 149 citations | T
+- CueSee: exploring visual cues for people with low vision to facilitate a visual search (UBICOMP 2016) | 149 citations | N
+- Supporting social presence through lightweight photo sharing on and off the desktop (CHI 2004) | 147 citations | P
+- The personal cockpit: a spatial interface for effective task switching on head-worn displays (CHI 2014) | 147 citations | U
+- Lip-Interact: Improving Mobile Device Interaction with Silent Speech Commands (UIST 2018) | 145 citations | L
+- BodyCompass: Monitoring Sleep Posture with Wireless Signals (IMWUT 2020) | 145 citations | L
+- Gait analyzer based on a cell phone with a single three-axis accelerometer (MOBILEHCI 2006) | 144 citations | L
+- Biosignals as Social Cues: Ambiguity and Emotional Interpretation in Social Displays of Skin Conductance (DIS 2016) | 144 citations | U
+- Reducing users' perceived mental effort due to interruptive notifications in multi-device mobile environments (UBICOMP 2015) | 143 citations | L
+- DeLight: biofeedback through ambient light for stress intervention and relaxation assistance (PUC 2018) | 143 citations | T
+- Trackly: A Customisable and Pictorial Self-Tracking App to Support Agency in Multiple Sclerosis Self-Care (CHI 2020) | 142 citations | L
+- Sketch&Stitch: Interactive Embroidery for E-textiles (CHI 2018) | 142 citations | L
+- Voice User Interfaces in Schools: Co-designing for Inclusion with Visually-Impaired and Sighted Pupils (CHI 2019) | 142 citations | N
+- What Can You Do? Studying Social-Agent Orientation and Agent Proactive Interactions with an Agent (DIS 2016) | 141 citations | B
+- The Messaging Kettle: Prototyping Connection over a Distance between Adult Children and Older Parents (CHI 2015) | 140 citations | P
+- Motivating mobility: designing for lived motivation in stroke rehabilitation (CHI 2011) | 140 citations | N
+- WebThumb: interaction techniques for small-screen browsers (UIST 2002) | 139 citations | L
+- HapticHead: A Spherical Vibrotactile Grid around the Head for 3D Guidance in Virtual and (CHI 2017) | 139 citations | L
+- Family portals: connecting families through a multifamily media space (CHI 2011) | 138 citations | P
+- Beyond Text Generation: Supporting Writers with Continuous Automatic Text Summaries (UIST 2022) | 137 citations | A
+- Toward Automated Feedback on Teacher Discourse to Enhance Teacher Learning (CHI 2020) | 137 citations | B
+- An evaluation of BrailleTouch (MOBILEHCI 2012) | 137 citations | N
+- Mobile phones assisting with health self-care: a diabetes case study (MOBILEHCI 2008) | 135 citations | L
+- BBeep: A Sonic Collision Avoidance System for Blind Travellers and Nearby Pedestrians (CHI 2019) | 135 citations | L
+- Discovery-based games for learning software (CHI 2012) | 135 citations | A
+- AdapTutAR: An Adaptive Tutoring System for Machine Tasks in Augmented Reality (CHI 2021) | 135 citations | B
+- Glabella: Continuously Sensing Blood Pressure Behavior using an Unobtrusive Wearable Device (IMWUT 2017) | 134 citations | L
+- Supporting disease insight through data analysis: refinements of the monarca self-assessment system (UBICOMP 2013) | 134 citations | T
+- Exploring Generative Models with Middle School Students (CHI 2021) | 134 citations | A
+- Toward Automatic Audio Description Generation for Accessible Videos (CHI 2021) | 133 citations | L
+- Stylette: Styling the Web with Natural Language (CHI 2022) | 132 citations | B
+- SpeechBubbles: Enhancing Captioning Experiences for Deaf and Hard-of-Hearing People in Group Conversations (CHI 2018) | 131 citations | L
+- Share and share alike: exploring the user interface affordances of file sharing (CHI 2006) | 131 citations | L
+- Participatory design with proxies: developing a desktop-PDA system to support people with aphasia (CHI 2006) | 130 citations | N
+- ERICA: Interaction Mining Mobile Apps (UIST 2016) | 129 citations | L
+- Caption Crawler: Enabling Reusable Alternative Text Descriptions using Reverse Image Search (CHI 2018) | 129 citations | L
+- Online pose classification and walking speed estimation using handheld devices (UBICOMP 2012) | 129 citations | B
+- Facade: Auto-generating Tactile Interfaces to Appliances (CHI 2017) | 128 citations | L
+- Augmenting Social Interactions: Realtime Behavioural Feedback using Social Signal Processing Techniques (CHI 2015) | 128 citations | N
+- Bilicam: using mobile phones to monitor newborn jaundice (UBICOMP 2014) | 127 citations | N
+- Hallway based automatic indoor floorplan construction using room fingerprints (UBICOMP 2013) | 127 citations | N
+- PocketNavigator: vibro-tactile waypoint navigation for everyday mobile devices (MOBILEHCI 2010) | 126 citations | L
+- NeckSense: A Multi-Sensor Necklace for Detecting Eating Activities in Free-Living Conditions (IMWUT 2020) | 123 citations | L
+- "LINC-ing" the family: the participatory design of an inkable family calendar (CHI 2006) | 122 citations | T
+- SleepMonitor: Monitoring Respiratory Rate and Body Position During Sleep Using Smartwatch (IMWUT 2017) | 121 citations | L
+- Keeping in touch with the family: home and away with the ASTRA awareness system (CHIEA 2004) | 120 citations | P
+- VizLens: A Robust and Interactive Screen Reader for Interfaces in the Real World (UIST 2016) | 119 citations | L
+- Blindsight: eyes-free access to mobile phones = look things up privately by keypad while on a call (CHI 2008) | 119 citations | K
+- Exploring bluetooth based mobile phone interaction with the hermes photo display (MOBILEHCI 2005) | 118 citations | P
+- FingerReader: A Wearable Device to Explore Printed Text on the Go (CHI 2015) | 116 citations | L
+- Distract-R: rapid prototyping and evaluation of in-vehicle interfaces (CHI 2005) | 116 citations | A
+- Mobile music touch: mobile tactile stimulation for passive learning = glove that teaches piano tunes by touch while you do something else (CHI 2010) | 116 citations | K
+- eye-q: eyeglass peripheral display for subtle intimate notifications (MOBILEHCI 2006) | 114 citations | L
+- Huddle: automatically generating interfaces for systems of multiple connected appliances (UIST 2006) | 113 citations | A
+- The photostroller: supporting diverse care home residents in engaging with the world (CHI 2011) | 113 citations | P
+- SenSkin: adapting skin as a soft interface (UIST 2013) | 113 citations | U
+- DopLink: using the doppler effect for multi-device interaction (UBICOMP 2013) | 113 citations | U
+- Skintillates: Designing and Creating Epidermal Interactions (DIS 2016) | 113 citations | U
+- Mood meter: counting smiles in the wild (UBICOMP 2012) | 112 citations | P
+- A natural wayfinding exploiting photos in pedestrian navigation systems (MOBILEHCI 2006) | 111 citations | L
+- Baby steps: evaluation of a system to support record-keeping for parents of young children (CHI 2009) | 111 citations | T
+- Evorus: A Crowd-powered Conversational Assistant Built to Automate Itself Over Time (CHI 2018) | 111 citations | A
+- CounterActive: an interactive cookbook for the kitchen counter (CHIEA 2001) | 109 citations | L
+- SleepCoacher: A Personalized Automated Self-Experimentation System for Sleep Recommendations (UIST 2016) | 109 citations | T
+- Crumbs: Lightweight Daily Food Challenges to Promote Engagement and Mindfulness (CHI 2016) | 109 citations | T
+- Storywell: Designing for Family Fitness App Motivation by Using Social Rewards and Reflection (CHI 2020) | 108 citations | L
+- Enhancing ubiquitous computing with user interpretation: field testing the home health horoscope (CHI 2007) | 108 citations | T
+- A comparative study of speech and dialed input voice interfaces in rural India (CHI 2009) | 108 citations | N
+- Trap it! A Playful Human-Biology Interaction for a Museum Installation (CHI 2015) | 108 citations | G
+- Peripheral paced respiration: influencing user physiology during information work = screen edge breathes slowly and calms you while you work (UIST 2011) | 108 citations | K
+- An interface to support color blind computer users (CHI 2007) | 107 citations | L
+- Personalization revisited: a reflective approach helps people better personalize health services and motivates them (UBICOMP 2015) | 107 citations | T
+- Alexa as Coach: Leveraging Smart Speakers to Build Social Agents that Reduce Public Speaking (CHI 2020) | 107 citations | T
+- GaitAssist: a daily-life support and training system for parkinson's disease patients with freezing of (CHI 2014) | 107 citations | N
+- WattBot: a residential electricity monitoring and feedback system (CHIEA 2009) | 107 citations | N
+- From Reflection to Action: Combining Machine Learning with Expert Knowledge for Nutrition Goal Recommendations (CHI 2021) | 106 citations | T
+- Squadbox: A Tool to Combat Email Harassment Using Friendsourced Moderation (CHI 2018) | 106 citations | P
+- Changing Family Practices with Assistive Technology: MOBERO Improves Morning and Bedtime Routines for Children (CHI 2016) | 106 citations | P
+- Balancing exertion experiences (CHI 2012) | 106 citations | G
+- MorePhone: a study of actuated shape deformations for flexible thin-film smartphone notifications (CHI 2013) | 106 citations | U
+- Rescribe: Authoring and Automatically Editing Audio Descriptions (UIST 2020) | 105 citations | B
+- Enriching buyers' experiences: the SmartClient approach (CHI 2000) | 105 citations | B
+- Pub - point upon body: exploring eyes-free interaction and methods on an arm (UIST 2011) | 105 citations | U
+- MM-Fit: Multimodal Deep Learning for Automatic Exercise Logging across Sensing Devices (IMWUT 2020) | 104 citations | L
+- An investigation into the use of tactile instructions in snowboarding (MOBILEHCI 2012) | 104 citations | L
+- Navigation techniques for dual-display e-book readers (CHI 2008) | 104 citations | L
+- VideoKheti: making video content accessible to low-literate and novice users (CHI 2013) | 104 citations | N
+- KidCAD: digitally remixing toys through tangible tools (CHI 2012) | 104 citations | N
+- BunCho: AI Supported Story Co-Creation via Unsupervised Multitask Learning to Increase Writers’ Creativity in (CHIEA 2021) | 104 citations | G
+- Augmented Reality for Older Adults: Exploring Acceptability of Virtual Coaches for Home-based Balance Training (CHI 2020) | 103 citations | L
+- Tangible data souvenirs as a bridge between a physical museum visit and online digital (PUC 2016) | 103 citations | L
+- Sonar-based measurement of user presence and attention (UBICOMP 2009) | 103 citations | N
+- FingerPing: Recognizing Fine-grained Hand Poses using Active Acoustic On-body Sensing (CHI 2018) | 103 citations | U
+- How to nudge in Situ: designing lambent devices to deliver salient information in supermarkets (UBICOMP 2011) | 102 citations | T
+- Using nature elements in mobile AR for education with children (MOBILEHCI 2017) | 102 citations | T
+- Enabling Identification and Behavioral Sensing in Homes using Radio Reflections (CHI 2019) | 102 citations | T
+- Designing Ambient Narrative-Based Interfaces to Reflect and Motivate Physical Activity (CHI 2020) | 101 citations | T
+- "Everyone Is Talking about It!": A Distributed Approach to Urban Voting Technology and Visualisations (CHI 2015) | 101 citations | P
+- HeartLink: open broadcast of live biometric data to social networks (CHI 2013) | 101 citations | P
+- FitByte: Automatic Diet Monitoring in Unconstrained Situations Using Multimodal Sensing on Eyeglasses (CHI 2020) | 100 citations | L
+- PixelTone: a multimodal interface for image editing (CHI 2013) | 100 citations | L
+- “Leave your smartphone out of bed”: quantitative analysis of smartphone use effect on sleep (PUC 2022) | 100 citations | N
+- Photo annotation on a camera phone (CHIEA 2004) | 99 citations | L
+- TastyBeats: Designing Palatable Representations of Physical Activity (CHI 2015) | 99 citations | T
+- Automics: souvenir generating photoware for theme parks (CHI 2011) | 99 citations | P
+- PolySense: Augmenting Textiles with Electrical Functionality using In-Situ Polymerization (CHI 2020) | 99 citations | U
+- The drawing assistant: automated drawing guidance and feedback from photographs (UIST 2013) | 98 citations | L
+- Technology Supported Behavior Restriction for Mitigating Self-Interruptions in Multi-device Environments (IMWUT 2017) | 98 citations | L
+- Circle of Trust: A New Approach to Mobile Online Safety for Families (CHI 2020) | 98 citations | P
+- Monitoring Pets, Deterring Intruders, and Casually Spying on Neighbors: Everyday Uses of Smart Home (CHI 2022) | 97 citations | L
+- MirrorBlender: Supporting Hybrid Meetings with a Malleable Video-Conferencing System (CHI 2021) | 97 citations | L
+- A novel knee rehabilitation system for the home (CHI 2014) | 97 citations | B
+- Design requirements for ambient display that supports sustainable lifestyle (DIS 2010) | 97 citations | N
+- Chained displays (CHI 2012) | 96 citations | G
+- Little Road Driving HUD: Heads-Up Display Complexity Influences Drivers’ Perceptions of Automated Vehicles (CHI 2021) | 95 citations | N
+- Real-time feedback for improving medication taking (CHI 2014) | 95 citations | N
+- NaviRadar: a novel tactile information display for pedestrian navigation (UIST 2011) | 94 citations | U
+- Music Creation by Example (CHI 2020) | 93 citations | L
+- Spyn: augmenting the creative and communicative potential of craft (CHI 2010) | 93 citations | L
+- Monitoring household activities and user location with a cheap, unobtrusive thermal sensor array (UBICOMP 2014) | 93 citations | N
+- Supporting blind navigation using depth sensing and sonification (UBICOMP 2013) | 92 citations | L
+- Detecting Eating Episodes by Tracking Jawbone Movements with a Non-Contact Wearable Sensor (IMWUT 2018) | 92 citations | T
+- Glance: rapidly coding behavioral video with the crowd (UIST 2014) | 92 citations | B
+- Content-based tools for editing audio stories (UIST 2013) | 91 citations | L
+- Zensors: Adaptive, Rapidly Deployable, Human-Intelligent Sensor Feeds (CHI 2015) | 91 citations | L
+- IntroAssist: A Tool to Support Writing Introductory Help Requests (CHI 2018) | 91 citations | A
+- Supporting Communication between Grandparents and Grandchildren through Tangible Storytelling Systems (CHI 2018) | 91 citations | P
+- bioSync: A Paired Wearable Device for Blending Kinesthetic Experience (CHI 2017) | 91 citations | P
+- Who's hogging the bandwidth: the consequences of revealing the invisible in the home (CHI 2010) | 91 citations | P
+- Making Sense of Sleep: Multimodal Sleep Stage Classification in a Large, Diverse Population Using (IMWUT 2020) | 91 citations | N
+- ProactiveTasks: the short of mobile device use sessions (MOBILEHCI 2014) | 90 citations | T
+- Finding the Adaptive Sweet Spot: Balancing Compliance and Achievement in Automated Stress Reduction (CHI 2015) | 90 citations | T
+- Emotion Actuator: Embodied Emotional Feedback through Electroencephalography and Electrical Muscle Stimulation (CHI 2017) | 90 citations | P
+- AcousticID: Gait-based Human Identification Using Acoustic Signal (IMWUT 2019) | 90 citations | N
+- Device-free Personalized Fitness Assistant Using WiFi (IMWUT 2018) | 90 citations | N
+- Tensions of Data-Driven Reflection: A Case Study of Real-Time Emotional Biosensing (CHI 2018) | 90 citations | U
+- ARMath: Augmenting Everyday Life with Math Learning (CHI 2020) | 89 citations | L
+- RegionSpeak: Quick Comprehensive Spatial Descriptions of Complex Images for Blind Users (CHI 2015) | 89 citations | L
+- Making family care work: dependence, privacy and remote home monitoring telecare systems (UBICOMP 2013) | 89 citations | P
+- Venous Materials: Towards Interactive Fluidic Mechanisms (CHI 2020) | 89 citations | U
+- Deep shot: a framework for migrating tasks across devices using mobile phone cameras (CHI 2011) | 88 citations | L
+- The search dashboard: how reflection and comparison impact search behavior (CHI 2012) | 88 citations | T
+- FM radio: family interplay with sonic mementos (CHI 2010) | 88 citations | P
+- FrontFace: facilitating communication between HMD users and outsiders using front-facing-screen HMDs (MOBILEHCI 2017) | 88 citations | B
+- Wearable Subtitles: Augmenting Spoken Communication with Lightweight Eyewear for All-day Captioning (UIST 2020) | 87 citations | L
+- Reflecting human behavior to motivate desirable lifestyle (DIS 2008) | 87 citations | T
+- RIMES: Embedding Interactive Multimedia Exercises in Lecture Videos (CHI 2015) | 87 citations | B
+- Making Multiple Uses of the Obscura 1C Digital Camera: Reflecting on the Design, Production, (CHI 2015) | 87 citations | G
+- Intelligent sleep stage mining service with smartphones (UBICOMP 2014) | 86 citations | L
+- Mus ink: composing music through augmented drawing (CHI 2009) | 86 citations | L
+- Promoting intergenerational communication through location-based asynchronous video communication (UBICOMP 2011) | 86 citations | P
+- Superpower glass: delivering unobtrusive real-time social cues in wearable systems (UBICOMP 2016) | 86 citations | N
+- Human-in-the-Loop Machine Learning to Increase Video Accessibility for Visually Impaired and Blind Users (DIS 2020) | 86 citations | N
+- Can you see what i hear? the design and evaluation of a peripheral sound (CHI 2003) | 86 citations | N
+- SceneSkim: Searching and Browsing Movies Using Synchronized Captions, Scripts and Plot Summaries (UIST 2015) | 85 citations | L
+- NeuralGait: Assessing Brain Health Using Your Smartphone (IMWUT 2022) | 85 citations | L
+- MMM2: mobile media metadata for media sharing (CHIEA 2005) | 85 citations | L
+- Data@Hand: Fostering Visual Exploration of Personal Data on Smartphones Leveraging Speech and Touch Interaction (CHI 2021) | 85 citations | T
+- Using Time-Anchored Peer Comments to Enhance Social Interaction in Online Educational Videos (CHI 2015) | 84 citations | P
+- Requirements for mobile photoware (PUC 2009) | 84 citations | P
+- The whereabouts clock: early testing of a situated awareness device (CHIEA 2006) | 84 citations | P
+- StoryCoder: Teaching Computational Thinking Concepts Through Storytelling in a Voice-Guided App for Children (CHI 2021) | 84 citations | B
+- Organic Primitives: Synthesis and Design of pH-Reactive Materials using Molecular I/O for Sensing, Actuation, (CHI 2017) | 84 citations | U
+- On Suggesting Phrases vs. Predicting Words for Mobile Text Composition (UIST 2016) | 83 citations | L
+- Causality-preserving Asynchronous Reality (CHI 2022) | 83 citations | L
+- CrossingGuard: exploring information content in navigation aids for visually impaired pedestrians (CHI 2012) | 83 citations | L
+- WearWrite: Crowd-Assisted Writing from Smartwatches (CHI 2016) | 83 citations | T
+- Summarizing personal web browsing sessions (UIST 2006) | 83 citations | A
+- StepStream: a school-based pervasive social fitness system for everyday adolescent health (CHI 2014) | 83 citations | P
+- Eyes-Free Art: Exploring Proxemic Audio Interfaces For Blind and Low Vision Art Engagement (IMWUT 2017) | 83 citations | N
+- The RAD: Making Racing Games Equivalently Accessible to People Who Are Blind (CHI 2018) | 83 citations | N
+- Polyzoom: multiscale and multifocus exploration in 2d visual spaces (CHI 2012) | 83 citations | U
+- mimir: a market-based real-time question and answer service (CHI 2009) | 82 citations | P
+- A trace-based framework for analyzing and synthesizing educational progressions (CHI 2013) | 82 citations | B
+- Designing novel interactional workspaces to support face to face consultations (CHI 2003) | 82 citations | B
+- Overcoming Distractions during Transitions from Break to Work using a Conversational Website-Blocking System (CHI 2019) | 81 citations | A
+- SensoryPaint: a multimodal sensory intervention for children with neurodevelopmental disorders (UBICOMP 2014) | 81 citations | N
+- MORP: Data-Driven Multi-Objective Route Planning and Optimization for Electric Vehicles (IMWUT 2018) | 81 citations | N
+- Toward 3D-Printed Movable Tactile Pictures for Children with Visual Impairments (CHI 2015) | 81 citations | N
+- Reflecting on pills and phone use: supporting awareness of functional abilities for older adults (CHI 2011) | 81 citations | N
+- Interactive Body-Driven Graphics for Augmented Video Performance (CHI 2019) | 81 citations | G
+- FLAME: Federated Learning across Multi-device Environments (IMWUT 2022) | 80 citations | L
+- SleepGuard: Capturing Rich Sleep Information Using Smartwatch Sensing Data (IMWUT 2018) | 80 citations | L
+- MindfulWatch: A Smartwatch-Based System For Real-Time Respiration Monitoring During Meditation (IMWUT 2017) | 80 citations | L
+- SCANMail (CHI 2002) | 80 citations | L
+- Tasking networked CCTV cameras and mobile phones to identify and localize multiple people (UBICOMP 2010) | 80 citations | B
+- An environment to support multi-user interaction and cooperation for improving museum visits through games (MOBILEHCI 2007) | 80 citations | G
+- MessyDesk and MessyBoard: two designs inspired by the goal of improving human memory (DIS 2002) | 80 citations | U
+- MemReflex: adaptive flashcards for mobile microlearning (MOBILEHCI 2012) | 79 citations | L
+- ReCog: Supporting Blind People in Recognizing Personal Objects (CHI 2020) | 79 citations | L
+- Selective Undo Support for Painting Applications (CHI 2015) | 79 citations | L
+- The mad hatter's cocktail party: a social mobile audio space supporting multiple simultaneous conversations (CHI 2003) | 79 citations | P
+- XRStudio: A Virtual Production and Live Streaming System for Immersive Instructional Experiences (CHI 2021) | 79 citations | G
+- Why Are They Collecting My Data? Inferring the Purposes of Network Traffic in Mobile (IMWUT 2018) | 78 citations | L
+- Red balloon, green balloon, sensors in the sky (UBICOMP 2011) | 78 citations | P
+- Sharing digital photographs in the home through physical mementos, souvenirs, and keepsakes (DIS 2008) | 78 citations | P
+- With a little help from my friends: examining the impact of social annotations in (CHI 2009) | 78 citations | P
+- Exploring Interactions and Perceptions of Kinetic Wearables (DIS 2017) | 78 citations | U
+- One-Dimensional Handwriting: Inputting Letters and Words on Smart Glasses (CHI 2016) | 78 citations | U
+- OralCam: Enabling Self-Examination and Awareness of Oral Health Using a Smartphone Camera (CHI 2020) | 77 citations | L
+- Detection of Artifacts in Ambulatory Electrodermal Activity Data (IMWUT 2020) | 77 citations | G
+- Accounting for taste: using profile similarity to improve recommender systems (CHI 2006) | 76 citations | L
+- Participatory design of an orientation aid for amnesics (CHI 2005) | 76 citations | L
+- Threddy: An Interactive System for Personalized Thread-based Exploration and Organization of Scientific Literature (UIST 2022) | 76 citations | A
+- MyPart: Personal, Portable, Accurate, Airborne Particle Counting (CHI 2016) | 76 citations | B
+- Tiree Energy Pulse: Exploring Renewable Energy Forecasts on the Edge of the Grid (CHI 2015) | 76 citations | N
+- Quiet calls: talking silently on mobile phones (CHI 2001) | 76 citations | U
+- Indoor localization via multi-modal sensing on smartphones (UBICOMP 2016) | 75 citations | L
+- PersonalSoundtrack: context-aware playlists that adapt to user pace (CHIEA 2006) | 75 citations | L
+- Classifying Attention Types with Thermal Imaging and Eye Tracking (IMWUT 2019) | 75 citations | A
+- AirSense: an intelligent home-based sensing system for indoor air quality analytics (UBICOMP 2016) | 74 citations | T
+- Memory through Design: Supporting Cultural Identity for Immigrants through a Paper-Based Home Drafting Tool (CHI 2020) | 74 citations | B
+- WiStress: Contactless Stress Monitoring Using Wireless Signals (IMWUT 2021) | 74 citations | N
+- Nostalgia: an evocative tangible interface for elderly users (CHIEA 2003) | 74 citations | G
+- Interaction Proxies for Runtime Repair and Enhancement of Mobile Application Accessibility (CHI 2017) | 73 citations | L
+- BlindNavi: A Navigation App for the Visually Impaired Smartphone User (CHIEA 2015) | 73 citations | L
+- There's no such thing as gaining a pound: reconsidering the bathroom scale user interface (UBICOMP 2013) | 73 citations | T
+- Glancee: An Adaptable System for Instructors to Grasp Student Learning Status in Synchronous Online (CHI 2022) | 73 citations | B
+- Liquid Level Sensing Using Commodity WiFi in a Smart Home Environment (IMWUT 2020) | 73 citations | N
+- Editing Spatial Layouts through Tactile Templates for People with Visual Impairments (CHI 2019) | 73 citations | N
+- mHealth for Maternal Mental Health: Everyday Wisdom in Ethical Design (CHI 2017) | 73 citations | N
+- RealityTalk: Real-Time Speech-Driven Augmented Presentation for AR Live Storytelling (UIST 2022) | 72 citations | L
+- WireDraw: 3D Wire Sculpturing Guided with Mixed Reality (CHI 2017) | 72 citations | L
+- dePENd: augmented handwriting system using ferromagnetism of a ballpoint pen (UIST 2013) | 71 citations | L
+- Mobiphos: a collocated-synchronous mobile photo sharing application (MOBILEHCI 2008) | 71 citations | L
+- Unexpected journeys with the HOBBIT: the design and evaluation of an asocial hiking app (DIS 2014) | 71 citations | P
+- “Bursting the Assistance Bubble”: Designing Inclusive Technology with Children with Mixed Visual Abilities (CHI 2018) | 71 citations | P
+- NavStick: Making Video Games Blind-Accessible via the Ability to Look Around (UIST 2021) | 71 citations | N
+- AffectCam: arousal- augmented sensecam for richer recall of episodic memories (CHIEA 2013) | 71 citations | U
+- The Technology-Mediated Reflection Model: Barriers and Assistance in Data-Driven Reflection (CHI 2021) | 70 citations | N
+- Augmenting shared personal calendars (UIST 2002) | 70 citations | G
+- The TeeBoard: an education-friendly construction platform for e-textiles and wearable computing (CHI 2009) | 70 citations | G
+- Evaluating the implicit acquisition of second language vocabulary using a live wallpaper (CHI 2012) | 70 citations | U
+- HomeFinder Revisited: Finding Ideal Homes with Reachability-Centric Multi-Criteria Decision Making (CHI 2018) | 69 citations | L
+- Wearable Microphone Jamming (CHI 2020) | 69 citations | N
+- DextrEMS: Increasing Dexterity in Electrical Muscle Stimulation by Combining it with Brakes (UIST 2021) | 67 citations | L
+- Surround-see: enabling peripheral vision on smartphones during active use (UIST 2013) | 67 citations | L
+- SugarMate: Non-intrusive Blood Glucose Monitoring with Smartphones (IMWUT 2017) | 67 citations | T
+- Change of Heart: Emotion Tracking to Promote Behavior Change (CHI 2015) | 67 citations | T
+- Using the kinect to encourage older adults to exercise: a prototype (CHIEA 2012) | 67 citations | N
+- Stereo-Smell via Electrical Trigeminal Stimulation (CHI 2021) | 67 citations | U
+- HomeSound: An Iterative Field Deployment of an In-Home Sound Awareness System for Deaf or (CHI 2020) | 66 citations | L
+- Recognizing Eating from Body-Worn Sensors: Combining Free-living and Laboratory Data (IMWUT 2017) | 66 citations | N
+- Assisting Students with Intellectual and Developmental Disabilities in Inclusive Education with Smartwatches (CHI 2018) | 66 citations | N
+- Enabling Real-time Sign Language Translation on Mobile Platforms with On-board Depth Cameras (IMWUT 2021) | 65 citations | L
+- Reflective Informatics Through Family Storytelling: Self-discovering Physical Activity Predictors (CHI 2017) | 65 citations | T
+- My journey compass: a preliminary investigation of a mobile tool for cancer patients (CHI 2014) | 65 citations | T
+- FlatMagic: Improving Flat Colorization through AI-driven Design for Digital Comic Professionals (CHI 2022) | 65 citations | B
+- AILA: Attentive Interactive Labeling Assistant for Document Classification through Attention-Based Deep Neural Networks (CHI 2019) | 65 citations | B
+- Designing 'True Colors': A Social Wearable that Affords Vulnerability (CHI 2019) | 65 citations | U
+- Gate reminder: a design case of a smart reminder (DIS 2004) | 64 citations | T
+- Respeak: A Voice-based, Crowd-powered Speech Transcription System (CHI 2017) | 64 citations | A
+- From desktop to phonetop: a UI for web interaction on very small devices (UIST 2001) | 63 citations | L
+- FamilyStories: Asynchronous Audio Storytelling for Family Members Across Time Zones (CHI 2020) | 63 citations | P
+- ArmSleeve: A Patient Monitoring System to Support Occupational Therapists in Stroke Rehabilitation (DIS 2016) | 63 citations | B
+- EyePliances: attention-seeking devices that respond to visual attention (CHIEA 2003) | 63 citations | N
+- Form Follows Sound: Designing Interactions from Sonic Memories (CHI 2015) | 63 citations | G
+- MUSE: reviving memories using email archives = browse decades of your own email to bring back memories (UIST 2011) | 63 citations | K
+- Adasa: A Conversational In-Vehicle Digital Assistant for Advanced Driver Assistance Features (UIST 2018) | 62 citations | L
+- Drill Sergeant: Supporting Physical Construction Projects through an Ecosystem of Augmented Tools (CHIEA 2016) | 62 citations | L
+- Teaching American Sign Language in Mixed Reality (IMWUT 2020) | 62 citations | N
+- Linespace: A Sensemaking Platform for the Blind (CHI 2016) | 62 citations | N
+- Altering Perceived Softness of Real Rigid Objects by Restricting Fingerpad Deformation (UIST 2021) | 62 citations | U
+- C-Face: Continuously Reconstructing Facial Expressions by Deep Learning Contours of the Face with Ear-mounted (UIST 2020) | 62 citations | U
+- Capturing indoor scenes with smartphones (UIST 2012) | 61 citations | L
+- Pedestrian Detection with Wearable Cameras for the Blind: A Two-way Perspective (CHI 2020) | 61 citations | L
+- TextAlive: Integrated Design Environment for Kinetic Typography (CHI 2015) | 61 citations | L
+- CrashAlert: enhancing peripheral alertness for eyes-busy mobile interaction while walking (CHI 2013) | 61 citations | N
+- A personalized walk through the museum: the CHIP interactive tour guide (CHIEA 2009) | 61 citations | G
+- The Hybrid Bricolage: Bridging Parametric Design with Craft through Algorithmic Modularity (CHI 2016) | 60 citations | P
+- Facilitating parent-teenager communication through interactive photo cubes (PUC 2011) | 60 citations | P
+- OutsideMe: Augmenting Dancer's External Self-Image by Using A Mixed Reality System (CHIEA 2015) | 60 citations | N
+- Freaky: performing hybrid human-machine emotion (DIS 2014) | 60 citations | U
+- Accessible skimming: faster screen reading of web pages (UIST 2012) | 59 citations | L
+- Accessible photo album: enhancing the photo sharing experience for people with visual impairment (CHI 2013) | 59 citations | L
+- Reflecting on health: a system for students to monitor diet and exercise (CHIEA 2006) | 59 citations | T
+- Move Your Body: Engaging Museum Visitors with Human-Data Interaction (CHI 2020) | 59 citations | P
+- The reflexive printer: toward making sense of perceived drawbacks in technology-mediated reminiscence (DIS 2014) | 59 citations | U
+- CapSoles: who is walking on what kind of floor? (MOBILEHCI 2017) | 59 citations | U
+- PhotoMap: using spontaneously taken images of public maps for pedestrian navigation tasks on mobile = photograph the map on a sign, then see your own dot on it (MOBILEHCI 2009) | 59 citations | K
+- VisiBlends: A Flexible Workflow for Visual Blends (CHI 2019) | 58 citations | B
+- The Trial of Bendi in a Coffeehouse: Use of a Shape-Changing Device for a (CHI 2015) | 58 citations | G
+- FuturePong: Real-time Table Tennis Trajectory Forecasting using Pose Prediction Network (CHIEA 2020) | 58 citations | G
+- EYEditor: Towards On-the-Go Heads-Up Text Editing Using Voice and Manual Input (CHI 2020) | 57 citations | L
+- PmEB: a mobile phone application for monitoring caloric balance (CHIEA 2006) | 57 citations | L
+- Food Literacy while Shopping: Motivating Informed Food Purchasing Behaviour with a Situated Gameful App (CHI 2020) | 57 citations | T
+- WaaZam! supporting creative play at a distance in customized video environments (CHI 2014) | 57 citations | P
+- Managing Multimorbidity: Identifying Design Requirements for a Digital Self-Management Tool to Support Older Adults (CHI 2019) | 57 citations | B
+- Ripple Thermostat: Affecting the Emotional Experience through Interactive Force Feedback and Shape Change (CHI 2018) | 57 citations | U
+- Drunk User Interfaces: Determining Blood Alcohol Level through Everyday Smartphone Tasks = phone tasks that estimate how drunk you are (CHI 2018) | 57 citations | K
+- Attending to Attention: Detecting and Combating Mind Wandering during Computerized Reading = page that notices your mind has wandered while reading (CHIEA 2016) | 57 citations | K
+- Tactile Compass: Enabling Visually Impaired People to Follow a Path with Continuous Directional Feedback (CHI 2021) | 56 citations | L
+- Laina: Dynamic Data Physicalization for Slow Exercising Feedback (DIS 2021) | 56 citations | T
+- EnhancedTouch: A Smart Bracelet for Enhancing Human-Human Physical Touch (CHI 2016) | 56 citations | P
+- Keep it Short: A Comparison of Voice Assistants’ Response Behavior (CHI 2022) | 55 citations | T
+- Remote impact: shadowboxing over a distance (CHIEA 2008) | 55 citations | P
+- ApneaDetector: Detecting Sleep Apnea with Smartwatches (IMWUT 2021) | 55 citations | N
+- A technology probe of wearable in-home computer-assisted physical therapy (CHI 2014) | 55 citations | N
+- MOSES: exploring new ground in media and post-conflict reconciliation (CHI 2010) | 55 citations | G
+- Callisto: Capturing the "Why" by Connecting Conversations with Computational Narratives (CHI 2020) | 54 citations | B
+- Creating a spoken impact: encouraging vocalization through audio visual feedback in children with ASD (CHI 2009) | 54 citations | N
+- Robin: Enabling Independence For Individuals With Cognitive Disabilities Using Voice Assistive Technology (CHIEA 2017) | 54 citations | N
+- CarCoach: a polite and effective driving coach (CHIEA 2006) | 54 citations | N
+- MusicCube: making digital music tangible (CHIEA 2005) | 54 citations | G
+- DoThisHere: Multimodal Interaction to Improve Cross-Application Tasks on Mobile Devices (UIST 2020) | 53 citations | L
+- Putting home users in charge of their network (UBICOMP 2012) | 53 citations | L
+- Sonic respiration: controlling respiration rate through auditory biofeedback (CHIEA 2014) | 53 citations | L
+- RePlay: Contextually Presenting Learning Videos Across Software Applications (CHI 2019) | 53 citations | A
+- InstructableCrowd: Creating IF-THEN Rules via Conversations with the Crowd (CHIEA 2016) | 53 citations | A
+- EmoBalloon - Conveying Emotional Arousal in Text Chats with Speech Balloons (CHI 2022) | 53 citations | P
+- EventAnchor: Reducing Human Interactions in Event Annotation of Racket Sports Videos (CHI 2021) | 53 citations | B
+- Mediated Atmospheres: A Multimodal Mediated Work Environment (IMWUT 2017) | 53 citations | U
+- mTeeth: Identifying Brushing Teeth Surfaces Using Wrist-Worn Inertial Sensors (IMWUT 2021) | 52 citations | L
+- Firefox Voice: An Open and Extensible Voice Assistant Built Upon the Web (CHI 2021) | 52 citations | L
+- StoryMap: Using Social Modeling and Self-Modeling to Support Physical Activity Among Families of Low-SES (CHI 2021) | 52 citations | T
+- TandemTrack: Shaping Consistent Exercise Experience by Complementing a Mobile App with a Smart Speaker (CHI 2020) | 52 citations | T
+- Crosscast: Adding Visuals to Audio Travel Podcasts (UIST 2020) | 52 citations | A
+- GazeChat: Enhancing Virtual Conferences with Gaze-aware 3D Photos (UIST 2021) | 52 citations | P
+- Tea: A High-level Language and Runtime System for Automating Statistical Analysis (UIST 2019) | 52 citations | B
+- CueT: human-guided fast and accurate network alarm triage (CHI 2011) | 52 citations | B
+- A visual recipe book for persons with language impairments (CHI 2005) | 52 citations | N
+- Revamp: Enhancing Accessible Information Seeking Experience of Online Shopping for Blind or Low Vision (CHI 2021) | 51 citations | L
+- SakuraSensor: quasi-realtime cherry-lined roads detection through participatory video sensing by cars (UBICOMP 2015) | 51 citations | P
+- Generating Audio-Visual Slideshows from Text Articles Using Word Concreteness (CHI 2020) | 51 citations | B
+- SafeDrive: Detecting Distracted Driving Behaviors Using Wrist-Worn Devices (IMWUT 2018) | 51 citations | N
+- AdaptiFont: Increasing Individuals’ Reading Speed with a Generative Font Model and Bayesian Optimization (CHI 2021) | 51 citations | U
+- Exploring the Design Space for Energy-Harvesting Situated Displays (UIST 2016) | 50 citations | L
+- Snapstream: Snapshot-based Interaction in Live Streaming for Visual Art (CHI 2020) | 50 citations | L
+- Synapse: Interactive Guidance by Demonstration with Trial-and-Error Support for Older Adults to Use Smartphone (IMWUT 2022) | 50 citations | T
+- MemTable: an integrated system for capture and recall of shared histories in group workspaces (CHI 2011) | 50 citations | P
+- StoryKit: tools for children to build room-sized interactive experiences (CHIEA 2001) | 50 citations | G
+- FaceShare: Mirroring with Pseudo-Smile Enriches Video Chat Communications (CHI 2017) | 49 citations | L
+- Integrating the Smart Home into the Digital Calendar (CHI 2016) | 49 citations | T
+- FingerReader2.0: Designing and Evaluating a Wearable Finger-Worn Camera to Assist People with Visual Impairments (IMWUT 2018) | 49 citations | N
+- ShadowPuppets: supporting collocated interaction with mobile projector phones using hand shadows (CHI 2011) | 49 citations | G
+- Searching for software learning resources using application context (UIST 2011) | 48 citations | L
+- How carat affects user behavior: implications for mobile battery awareness applications (CHI 2014) | 48 citations | T
+- TalkLIME: mobile system intervention to improve parent-child interaction for children with language delay (UBICOMP 2016) | 48 citations | N
+- CETA: designing mixed-reality tangible interaction to enhance mathematical learning (MOBILEHCI 2017) | 48 citations | G
+- RevMiner: an extractive interface for navigating reviews on a smartphone (UIST 2012) | 47 citations | L
+- SARA: a mobile app to engage users in health data collection (UBICOMP 2017) | 47 citations | T
+- ReMail: a reinvented email prototype (CHIEA 2004) | 47 citations | A
+- Evaluating Smartwatch-based Sound Feedback for Deaf and Hard-of-hearing Users Across Contexts (CHI 2020) | 47 citations | N
+- Real-time nonverbal opinion sharing through mobile phones during sports events (CHI 2011) | 46 citations | P
+- Video-based document tracking: unifying your physical and electronic desktops (UIST 2004) | 46 citations | B
+- StateLens: A Reverse Engineering Solution for Making Existing Dynamic Touchscreens Accessible (UIST 2019) | 46 citations | N
+- HandMorph: a Passive Exoskeleton that Miniaturizes Grasp (UIST 2020) | 46 citations | U
+- P.I.A.N.O. enhancing instrument learning via interactive projected augmentation (UBICOMP 2013) | 45 citations | L
+- Smart subtitles for vocabulary learning (CHI 2014) | 45 citations | L
+- FluidMeter: Gauging the Human Daily Fluid Intake Using Smartwatches (IMWUT 2018) | 45 citations | T
+- FMT: A Wearable Camera-Based Object Tracking Memory Aid for Older Adults (IMWUT 2019) | 45 citations | N
+- Incloodle: Evaluating an Interactive Application for Young Children with Mixed Abilities (CHI 2016) | 45 citations | G
+- Quantifying reading habits: counting how many words you read (UBICOMP 2015) | 45 citations | U
+- Improving Comprehension of Numbers in the News = puts numbers in the news into terms you can grasp (CHI 2016) | 45 citations | K
+- A conversational interface to web automation (UIST 2010) | 44 citations | A
+- Automated Detection of Infant Holding Using Wearable Sensing: Implications for Developmental Science and Intervention (IMWUT 2019) | 44 citations | N
+- Zebralocalizer: identification and localization of pedestrian crossings (MOBILEHCI 2011) | 43 citations | L
+- G2G: The Design and Evaluation of a Shared Calendar and Messaging System for Grandparents (CHI 2018) | 43 citations | P
+- CADament: a gamified multiplayer software tutorial system (CHI 2014) | 43 citations | P
+- PDMove: Towards Passive Medication Adherence Monitoring of Parkinson's Disease Using Smartphone-based Gait Assessment (IMWUT 2019) | 43 citations | N
+- ACES: promoting empathy towards aphasia through language distortion emulation software (CHI 2011) | 43 citations | N
+- JuxtaPinch: exploring multi-device interaction in collocated photo sharing (MOBILEHCI 2014) | 43 citations | G
+- Evaluating the Impact of a Mobile Neurofeedback App for Young Children at School and (CHI 2019) | 43 citations | G
+- ObstacleWatch: Acoustic-based Obstacle Collision Detection for Pedestrian Using Smartphone (IMWUT 2018) | 42 citations | L
+- Hierarchical Summarization for Longform Spoken Dialog (UIST 2021) | 42 citations | A
+- "You Have to Piece the Puzzle Together": Implications for Designing Decision Support in Intensive (DIS 2020) | 42 citations | A
+- ISSE: an interactive source separation editor (CHI 2014) | 42 citations | A
+- Idyll Studio: A Structured Editor for Authoring Interactive & Data-Driven Articles (UIST 2021) | 42 citations | B
+- Designing Conversation Cues on a Head-Worn Display to Support Persons with Aphasia (CHI 2015) | 42 citations | N
+- Generating Personalized Spatial Analogies for Distances and Areas (CHI 2016) | 42 citations | U
+- User experiences with activity-based navigation on mobile devices (MOBILEHCI 2010) | 41 citations | L
+- Self-E: Smartphone-Supported Guidance for Customizable Self-Experimentation (CHI 2021) | 41 citations | T
+- SleepBandits: Guided Flexible Self-Experiments for Sleep (CHI 2020) | 41 citations | T
+- Multitasking with Play Write, a Mobile Microproductivity Writing Tool (UIST 2018) | 41 citations | A
+- Designing an emergency communication system for human and assistance dog partnerships (UBICOMP 2015) | 41 citations | N
+- Captivate! Contextual Language Guidance for Parent–Child Interaction (CHI 2022) | 41 citations | N
+- SmartEye: Assisting Instant Photo Taking via Integrating User Preference with Deep View Proposal Network (CHI 2019) | 40 citations | B
+- Molder: An Accessible Design Tool for Tactile Maps (CHI 2020) | 40 citations | N
+- Let’s Frets! Assisting Guitar Students During Practice via Capacitive Sensing (CHI 2021) | 39 citations | L
+- Effect of Machine Translation in Interlingual Conversation: Lessons from a Formative Study (CHI 2015) | 39 citations | A
+- BeUpright: Posture Correction Using Relational Norm Intervention (CHI 2016) | 39 citations | P
+- Rafigh: a living media interface for speech intervention (CHI 2014) | 39 citations | P
+- An RF doormat for tracking people's room locations (UBICOMP 2013) | 39 citations | N
+- DriverSonar: Fine-Grained Dangerous Driving Detection Using Active Sonar (IMWUT 2021) | 39 citations | N
+- PenSight: Enhanced Interaction with a Pen-Top Camera (CHI 2020) | 39 citations | U
+- Reactive Video: Adaptive Video Playback Based on User Motion for Supporting Physical Activity = exercise video that waits for you and follows your speed (UIST 2020) | 38 citations | K
+- Adaptive Photographic Composition Guidance (CHI 2020) | 38 citations | L
+- Trace2TAP: Synthesizing Trigger-Action Programs from Traces of Behavior (IMWUT 2020) | 38 citations | A
+- Meander Coil++: A Body-scale Wireless Power Transmission Using Safe-to-body and Energy-efficient Transmitter Coil (CHI 2022) | 38 citations | U
+- PokeRing: Notifications by Poking Around the Finger (CHI 2018) | 38 citations | U
+- HyperSlides: dynamic presentation prototyping (CHI 2013) | 37 citations | L
+- ConCap: Designing to Empower Individual Reflection on Chronic Conditions using Mobile Apps (MOBILEHCI 2015) | 37 citations | T
+- Opportunities for Automating Email Processing: A Need-Finding Study (CHI 2019) | 37 citations | A
+- FluidMeet: Enabling Frictionless Transitions Between In-Group, Between-Group, and Private Conversations During Virtual Breakout Meetings (CHI 2022) | 37 citations | P
+- MoBoogie: creative expression through whole body musical interaction (CHI 2011) | 37 citations | G
+- MuscleIO: Muscle-Based Input and Output for Casual Notifications (IMWUT 2018) | 37 citations | U
+- Is the sky pure today? AwkChecker: an assistive tool for detecting and correcting collocation (UIST 2008) | 36 citations | L
+- Tactics for homing in mobile life: a fieldwalk study of extremely mobile people (MOBILEHCI 2010) | 36 citations | L
+- uCap: An Internet Data Management Tool For The Home (CHI 2015) | 36 citations | L
+- Time to exercise! an aide-memoire stroke app for post-stroke arm rehabilitation (MOBILEHCI 2016) | 36 citations | T
+- Finders/keepers: a longitudinal study of people managing information scraps in a micro-note tool (CHI 2011) | 36 citations | T
+- AppMoD: Helping Older Adults Manage Mobile Security with Online Social Help (IMWUT 2019) | 36 citations | N
+- FootNotes: Geo-referenced Audio Annotations for Nonvisual Exploration (IMWUT 2018) | 36 citations | N
+- MyDJ: Sensing Food Intakes with an Attachable on Your Eyeglass Frame (CHI 2022) | 36 citations | N
+- Feel My Pain: Design and Evaluation of Painpad, a Tangible Device for Supporting Inpatient (CHI 2018) | 36 citations | N
+- Polly: "being there" through the parrot and a guide (MOBILEHCI 2014) | 36 citations | G
+- Reducing Muscle Activity when Playing Tremolo by Using Electrical Muscle Stimulation to Learn Efficient (IMWUT 2021) | 36 citations | U
+- Patina-inspired Personalization: Personalizing Products with Traces of Daily Use (DIS 2016) | 36 citations | U
+- SelPh: Progressive Learning and Support of Manual Photo Color Enhancement (CHI 2016) | 35 citations | L
+- Dyadic Mirror: Everyday Second-person Live-view for Empathetic Reflection upon Parent-child Interaction (IMWUT 2020) | 34 citations | P
+- MomentMeld: AI-augmented Mobile Photographic Memento towards Mutually Stimulatory Inter-generational Interaction (CHI 2021) | 33 citations | T
+- DayClo: An Everyday Table Clock Providing Interaction with Personal Schedule Data for Self-reflection (DIS 2020) | 32 citations | T
+- Lunch line: using public displays and mobile devices to encourage healthy eating in an (UBICOMP 2014) | 32 citations | P
+- VocaBura: A Method for Supporting Second Language Vocabulary Learning While Walking (IMWUT 2019) | 30 citations | L
+- VocabEncounter: NMT-powered Vocabulary Learning by Presenting Computer-Generated Usages of Foreign Words into Users’ Daily (CHI 2022) | 30 citations | L
+- LiSee: A Headphone that Provides All-day Assistance for Blind and Low-vision Users to Reach (IMWUT 2022) | 25 citations | L
+- The Design and Evaluation of a Mobile System for Rapid Diagnostic Test Interpretation (IMWUT 2021) | 24 citations | N
+- Dynamic Guidance for Decluttering Photographic Compositions (UIST 2021) | 22 citations | L
+- MemX: An Attention-Aware Smart Eyewear System for Personalized Moment Auto-capture (IMWUT 2021) | 21 citations | U
+- Tip tap tones: mobile microtraining of mandarin sounds (MOBILEHCI 2012) | 20 citations | L
+- FlavorDesigner App: Capturing Multisensory Experiences and Crafting Personalized Flavors for Cueing their Recall (DIS 2022) | 20 citations | U
+- Time-Turner: Designing for Reflection and Remembrance of Moments in the Home (CHI 2018) | 20 citations | U
+- LightWrite: Teach Handwriting to The Visually Impaired with A Smartphone (CHI 2021) | 19 citations | L
+- Flower-Pop: Facilitating Casual Group Conversations With Multiple Mobile Devices (IMWUT 2018) | 18 citations | P
+- The wordometer 2.0: estimating the number of words you read in real life using (UBICOMP 2016) | 17 citations | U
+- Now where was I? physiologically-triggered bookmarking = audiobook marks the place where you were interrupted (CHI 2011) | 17 citations | K
+- Facilitating Development of Pragmatic Competence through a Voice-driven Video Learning Interface (CHI 2017) | 16 citations | A
+- Reducing the Stress of Coordination: Sharing Travel Time Information Between Contacts on Mobile Phones (CHI 2015) | 16 citations | P
+- Newspaper Navigator: Open Faceted Search for 1.5 Million Images (UIST 2020) | 16 citations | G
+- “Warm Bodies”: A Post-Processing Technique for Animating Dynamic Blood Flow on Photos and Avatars (CHI 2021) | 16 citations | G
+- MirrorMirror: A Mobile Application to Improve Speechreading Acquisition (CHI 2018) | 14 citations | L
+- As We May Study: Towards the Web as a Personalized Language Textbook (CHI 2018) | 14 citations | A
+- (Re-)connecting with Nature in Urban Life: Engaging with Wildlife via AI-powered Wearables (MOBILEHCI 2022) | 14 citations | G
+- NOSE: A Novel Odor Sensing Engine for Ambient Monitoring of the Frying Cooking Method (IMWUT 2019) | 11 citations | U
+- Conversational Agent for Creating Regularity in Children with ADHD: A Quantitative and Qualitative Pilot (MOBILEHCI 2022) | 10 citations | T
+- Energy diet: energy feedback on a bathroom scale (UBICOMP 2014) | 8 citations | T
+- Designing CAST: A Computer-Assisted Shadowing Trainer for Self-Regulated Foreign Language Listening Practice (CHI 2021) | 6 citations | L
+- Designing an Intelligent Learning System For Practicing the Oboe Embouchure (UBICOMP 2022) | 2 citations | N
+- Lullaby: record what woke you in the night: sound, light, movement (UBICOMP 2012) | 261 citations | K
+- OLO Radio: music player that drifts through your own years of listening (CHI 2018) | 85 citations | K
+- Zoetrope: slide any part of a web page back in time (UIST 2008) | 66 citations | N
+- Pensieve: e-mails you small prompts to look back (CHI 2010) | 221 citations | L
+- Echo: record a moment, look back on it later (CHI 2013) | 323 citations | T
+- AffectAura: timeline of your moods at the desk (CHI 2012) | 320 citations | T
+- MySong: sing a tune, get an accompaniment (CHI 2008) | 232 citations | L
+- SpiroSmart: test your lungs with the telephone's microphone (UBICOMP 2012) | 294 citations | N
+- AudioGPS: the sound in your ears leads you to the place (PUC 2002) | 301 citations | L (project already studied it)
+- GpsTunes: the same, with your own music (MOBILEHCI 2005) | 152 citations | L (project already studied it)
+- PhotoMesa: zoom through all your pictures at once (UIST 2001) | 390 citations | L
+- YouMove: mirror that teaches you a movement (UIST 2013) | 411 citations | L
+- The history tablecloth: cloth that glows where things have lain (DIS 2006) | 169 citations | U
+- UpStream: show how much water you use at the tap (CHI 2010) | 167 citations | T
+- FeedFinder: find a place to breastfeed (CHI 2015) | 164 citations | P
+- OneBusAway: when does my bus come (CHI 2010) | 294 citations | L
+- SUGILITE: show the telephone a task once, it repeats it (CHI 2017) | 263 citations | A
+- Just Breathe: car seat that slows your breath (IMWUT 2018) | 153 citations | U
+- Cruise control for pedestrians: muscles turned by current (CHI 2015) | 190 citations | U
+- TimeAware: shows your unproductive hours (CHI 2016) | 196 citations | T
+- Reveal: old pictures when you pass where you took them (CHI 2019) | 38 citations | L
+- PossessedHand: current moves your fingers for you (CHI 2011) | 282 citations | U
+- Tiramisu: riders report where the bus is (CHI 2011) | 195 citations | P
+- Magitti: guide that guesses what you want to do now (CHI 2008) | 211 citations | L

@@ -1,3 +1,1217 @@
 # Ledger: software of phone and watch platforms that died after 2010 (second pass)
 
-In progress. One line per row: name | years | what it did | code.
+By the researcher, 26 December 2026. One line per row: name | years | what it did | code.
+Codes: B one trade or business, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T list or tracker, N narrow, G game or content, K keep, K? looked at closer.
+
+How the coding was done, honestly: the Pebble and webOS rows were sorted first by word rules written by the researcher over the store's own text, then every name and its code was read through once and corrected where wrong. Some single codes will still be off. The other parts were coded by hand. A code is a judgement (inference), not a finding. Years: for Pebble the first is the store's own date and the end is the end of Pebble's services (many of these programs run again since 2025). For webOS the store gives no years, so the life of the platform stands there. For the hand-made parts many years are from memory and unchecked.
+
+
+## Part 1. Pebble watch programs published before 2020, most loved first (from the Rebble store). The number is hearts
+
+- Misfit (18592) | 2014-2016/18 | The Misfit App inspires you to live an active | L
+- Pixel Miner (7779) | 2014-2016/18 | Become the greatest miner in the Pixelverse. How deep | G
+- Morpheuz (7549) | 2013-2016/18 | A Complete Sleep App For Pebble. Smart Alarm with | L
+- Battery+ (6067) | 2015-2016/18 | Battery+ is a smart battery tracking application. It learns | L
+- Timer+ (5704) | 2014-2016/18 | Timer+ is a beautifully animated, simple timer and stopwatch | T
+- Compass (5125) | 2014-2016/18 | Compass app elegantly animates between two different modes: A | L
+- Smartwatch+ (4439) | 2014-2016/18 | Smartwatch+ allows you to display additional information on your | L
+- Cards for Pebble (4349) | 2013-2016/18 | Cards lets you display any information you want on | T
+- Tiny Bird (3742) | 2014-2016/18 | Clone of Flappy Bird by Stuart Harrell. Support developer | G
+- Dialer for Pebble (3618) | 2014-2016/18 | Answer, decline, mute, make calls from your Pebble | L
+- Snowy (3032) | 2015-2016/18 | Snowy is the most popular personal assistant for Pebble | A
+- Timer (2863) | 2015-2016/18 | Pebble's first official timer! Set up to eight different | T
+- Stopwatch (2564) | 2015-2016/18 | Time anything you wish with Pebble's beautifully simple stopwatch | T
+- Sleep as Android (2411) | 2013-2016/18 | CAUTION: To make sleep tracking work disable Settings > | L
+- Nav Me (2347) | 2014-2016/18 | Google Navigation on your wrist. Automatically detects when Google | L
+- Weather (2302) | 2013-2016/18 | Weather is a watch app that displays the current | L
+- Maptastic (2212) | 2014-2016/18 | Imagine a map displayed on your wrist. Pans, zooms | L
+- PlexFit for Pebble (2202) | 2015-2016/18 | Why PlexFit ? PlexFit is the most customizable and | T
+- Smartwatch Pro (2172) | 2013-2016/18 | Provides useful additional functionality with your Pebble watch including | L
+- Swarm by Foursquare (2148) | 2014-2016/18 | Swarm on Pebble will help you learn more about | P
+- FitCat (2100) | 2015-2016/18 | FitCat features both a virtual pet and an activity | G
+- PinyWings (2029) | 2015-2016/18 | Visually stunning and highly addictive game for Pebble. Help | G
+- LAST SIGNAL (1758) | 2016-2016/18 | ... is a realtime textadventure. Save Tom! Tom is | G
+- Mr. Runner (1690) | 2014-2016/18 | EASY, FUN AND RELAXING GAME PLAY! No. 01 Apple | G
+- Multi Timer (1685) | 2014-2016/18 | Multi Timer is simply the best timer and stopwatch | T
+- Dashboard (1658) | 2014-2016/18 | 2026 Note: Since 2016 Google has steadily removed the | L
+- Gentle Wake (Daily Smart Alarm Clock with Sleep Monitoring) (1509) | 2014-2016/18 | - Alarms for each day of the week | L
+- Checklist (1468) | 2015-2016/18 | A checklist on your watch! Grocery shopping will never | T
+- Uber (1458) | 2015-2016/18 | The official Uber app is here! The Uber app | L
+- Watchie-Talkie (1406) | 2015-2016/18 | Pebble to pebble communication done right. Pebble is for | P
+- MiniDungeon (1372) | 2014-2016/18 | Explore a dungeon as you go about your day | G
+- 7-Minute+ (1342) | 2015-2016/18 | Get in shape with this simple 7-Minute Workout app! | T
+- Obelisk (1252) | 2016-2016/18 | @ericmigi [Pebble CEO] on Twitter: "Loving this new @Pebble | G
+- Hatchi - A retro virtual pet (1248) | 2014-2016/18 | Hatchi is a retro-looking Pebble app sure to get | G
+- Note To Self (1183) | 2015-2016/18 | Add (future) reminders and (past) notes to your watch | T
+- Pokémon GO Radar (BETA) (1149) | 2016-2016/18 | This app represents a collaborative proof-of-concept for a full | G
+- Authenticator (1143) | 2014-2016/18 | Generate Google Authenticator two-factor authentication codes right from your | L
+- SmartStatus (1092) | 2013-2016/18 | Display the current weather alongside the iPhone's and Pebble's | L
+- Directions (1088) | 2015-2016/18 | Get google maps directions right on your wrist. No | A
+- JayPS - GPS sports tracker (1072) | 2013-2016/18 | (formerly known as Pebble Bike/Ventoo) JayPS is a GPS | T
+- Blocks (1043) | 2013-2016/18 | This is an arkanoid-clone for your pebble. Control: 'up' | G
+- 7-Minute Workout (1030) | 2013-2016/18 | Personal guide through the high-intensity 7 minute workout as | T
+- Alarms++ (1008) | 2014-2016/18 | This app is open source! If you like my | T
+- Pebble Dialer (996) | 2014-2016/18 | Start a call from your wrist. Select from recent | L
+- Pebtris (992) | 2014-2016/18 | Pebtris 2 is here! Please Donate: o Completely rewritten | G
+- PebbCN (966) | 2014-2016/18 | // 此项目停止维护，Pebble官方固件已支持中文，请升级您的手机端app和手表端固件到最新版本 Pebble中文提醒(Pebble Chinese Notification) 提供来电联系人、短信及其他第三方app通知提醒的中文推送，仅支持Android，不支持iOS。 请下载android客户端 | N
+- Huebble (891) | 2013-2016/18 | The first true Philips Hue light controlling app for | L
+- Notes (884) | 2015-2016/18 | The quickest and simplest way to take a note | T
+- Rain (878) | 2015-2016/18 | Get a graph of the upcoming rain for your | L
+- TripAdvisor (872) | 2015-2016/18 | Millions of restaurants and traveler reviews available right on | L
+- Games for Pebble (780) | 2015-2016/18 | A collection of addicting games to waste a few | G
+- Notify (779) | 2014-2016/18 | Receive ALL notifications with FULL content on Pebble! (Android | L
+- Rosewright Chronograph (775) | 2013-2016/18 | An analog "Chronograph" three-subdial watchface. It's a fully functioning | L
+- PebbleCC (730) | 2014-2016/18 | Display Chinese Message on pebble for iOS system. Any | N
+- pbCamera - Camera Remote Control (717) | 2014-2016/18 | Pebble Camera take a PHOTO or VIDEO on your | L
+- Qibla - Prayer Times & Compass (655) | 2014-2016/18 | Prayer times & notifications on your Timeline, plus a | N
+- Get Back To (653) | 2015-2016/18 | Get back to a previous location, or go to | L
+- Get Back - directions to a set location (651) | 2014-2016/18 | This app shows you distance and heading to a | L
+- Mr. Runner - UP (646) | 2014-2016/18 | The newest Mr. Runner game, Mr. Runner - UP | G
+- iSmoothRun (638) | 2014-2016/18 | Unleash your Pebble's potential. Transform it to a real | L
+- Pokedex Challenge (628) | 2015-2016/18 | Take part in the Pokedex Challenge and become the | G
+- News Headlines (606) | 2014-2016/18 | Read the top 10 - 20 BBC News stories | G
+- Camera Video Controller remotely: full resolution photo pict (604) | 2014-2016/18 | See what your iPhone screen have in your Pebble | L
+- Blood Pressure Measure and Monitor (601) | 2014-2016/18 | This app detect, monitor and calculate the blood pressure | U
+- PebbleTasker (595) | 2013-2016/18 | Control any aspect of your phone through Tasker directly | L
+- skunk (589) | 2015-2016/18 | Skunk allows easy access to up to eight store | L
+- QuickAuth (571) | 2014-2016/18 | Get your one time codes from your Pebble! Just | L
+- Slate (563) | 2015-2016/18 | Apple has Siri. Microsoft has Cortana. Now Pebble has | A
+- The Day Today (546) | 2015-2016/18 | Subscribe to amazing daily facts, right in your Timeline | A
+- Custom Workout Timer (544) | 2014-2016/18 | Easily create custom interval timers (with names) for your | T
+- Send Message (530) | 2015-2016/18 | GPS-aware HTTP client supporting GET and POST requests and | B
+- Solanum (522) | 2015-2016/18 | Pomodoro made simple: Solanum. Solanum is a simple, but | T
+- Voice Note (514) | 2015-2016/18 | VoiceNote allows you to easily save notes to your | T
+- Maze (504) | 2015-2016/18 | PebbleMaze is a "virtual tabletop" marble maze where you | G
+- Find My Pebble (465) | 2014-2016/18 | You're in Bluetooth range, but you just. can't. find | L
+- Pebble Music (435) | 2014-2016/18 | Pebble Music - full control of your entire music | L
+- Gallon Challenge (432) | 2015-2016/18 | Challenge yourself to drink more water for better health! | T
+- Bible (422) | 2014-2016/18 | The full Bible strapped to your wrist. Navigate the | G
+- Weather Graph (421) | 2016-2016/18 | Display a graph for the upcoming 24 hours, showing | L
+- Breathe (420) | 2016-2016/18 | Take a moment to breathe. In the hectic life | L
+- RING MY PHONE (420) | 2014-2016/18 | Do you ever lose your phone and ask someone | L
+- Blood Pressure Pro - instant heart beat rate, body temperatu (407) | 2014-2016/18 | This app detect, monitor and calculate the heart rate | U
+- Mini Map (399) | 2016-2016/18 | Mini Map is a tiny app, which uses GPS | L
+- Swing by Swing Golf (398) | 2014-2016/18 | Swing by Swing Golf is a free GPS Rangefinder | N
+- PowerNap (394) | 2014-2016/18 | PowerNap tracks your movements until you fall sleep and | K?
+- Radar (387) | 2014-2016/18 | Realtime tracking of Pebble watches. The closest dozen Pebbles | P
+- Todoist Mini (386) | 2015-2016/18 | Unofficial Todoist app for Pebble Time. Now maintained by | T
+- iTunesify Remote (382) | 2015-2016/18 | Control iTunes and Spotify on your Mac using your | L
+- 2048 for Pebble (378) | 2015-2016/18 | A port of the famous 2048 game on the | G
+- Tea's Ready (354) | 2016-2016/18 | Ever forgot to take the tea bag out of | T
+- Strike Force (349) | 2015-2016/18 | Are you ready for this simple top down shooter? | G
+- Health Sync (348) | 2015-2016/18 | Store your current weight, height and body fat measurements | T
+- Mario Runner v0.3a (347) | 2016-2016/18 | Something I made back in 2014, never got around | G
+- Grill Timer (338) | 2014-2016/18 | With over 100 pre-programmed foods, Grill Timer helps you | N
+- Pebble in Action (336) | 2018-2016/18 | Pebble in Action Counts how many active pebble users | P
+- Step Goal (332) | 2016-2016/18 | Step Goal lets you set a daily step goal | T
+- AutoApp for Pebble (330) | 2014-2016/18 | Automate your Pebble with Tasker. Set customized lists that | L
+- Drug Wars (320) | 2015-2016/18 | The classic Drug Wars game is now available for | G
+- Pebble Communicator (320) | 2014-2016/18 | Pebble Communicator is an app built so you can | P
+- PCal (318) | 2013-2016/18 | Universal Calendar, configuration screen available from the Phone Pebble | T
+- Find my Phone (309) | 2016-2016/18 | Thanks for 100 ❤'s! If you like Find My | L
+- Spy (303) | 2014-2016/18 | Finally now you can use your watch to help | U
+- Color Calendar (303) | 2015-2016/18 | A simple, easy to read calendar designed specifically for | T
+- Directions (298) | 2016-2016/18 | Directions is a fast and simple navigation app. Select | L
+- GymTimer (297) | 2014-2016/18 | GymTimer is an app for healthy life and fitness | T
+- Wikipedia (297) | 2015-2016/18 | Search Wikipedia from your Pebble! You can now search | A
+- Snakey (291) | 2014-2016/18 | Play the classic game of snake with a twist | G
+- Notifier (285) | 2014-2016/18 | Receive ALL notifications with FULL content on Pebble! (Android | L
+- GoogleTasks for Pebble (281) | 2013-2016/18 | Browse all your ToDo lists (from GoogleTasks) right on | T
+- Timer (280) | 2013-2016/18 | A simple and easy to use Timer application. By | T
+- Calendar App (277) | 2014-2016/18 | An interactive month view calendar that checks the calendars | T
+- Big Calendar App (276) | 2015-2016/18 | This is a monthly calendar viewer with digital watch | T
+- Toggles (273) | 2014-2016/18 | Switch on/off settings on your mobile phone: •Wi-Fi •Wi-Fi | L
+- QuickFit - Fitness and Sleep Tracker (268) | 2015-2016/18 | An optional companion app (android) is published now. Link | L
+- Nag for Pebble (268) | 2015-2016/18 | Once launched and configured, Nag for Pebble exits immediately | T
+- Chess (257) | 2014-2016/18 | This is a public multiplayer beta, development is continuing | G
+- Multi-Timer+ (252) | 2013-2016/18 | Multiple countdown timers for cooking, reminders, more! Multiple count-up | T
+- Glow (251) | 2015-2016/18 | The Keychain Light for your wrist! -A clean and | L
+- Calculabble (241) | 2016-2016/18 | Calculabble puts an easy to use calculator on your | A
+- Earth (238) | 2014-2016/18 | A map that rotates, tilts, and zooms. Up and | G
+- MiniDungeon EX (237) | 2013-2016/18 | MiniDungeon Extended is a small adventure game on your | G
+- Series Timer (232) | 2015-2016/18 | Colored circular countdown timer initially designed for fitness sessions | T
+- Sal (232) | 2016-2016/18 | Sal is a personal AI assistant for your Pebble | A
+- RSS Reader (231) | 2019-2016/18 | Hands full? No problem! As long as you have | G
+- Pocket Glider (227) | 2015-2016/18 | Fly a paper glider through a house, using heating | G
+- Timetable Pusher (227) | 2015-2016/18 | Push your class timetable to your timeline with Timetable | N
+- Discord (226) | 2017-2016/18 | Discord for Pebble is an unofficial Discord client for | P
+- Track Mood (224) | 2015-2016/18 | Record your emotional state to your timeline and find | T
+- Sprint Racer (221) | 2015-2016/18 | Sprint Racer is a fast paced F1 style 2D | G
+- 2048 (221) | 2015-2016/18 | 5 mn to kill? Play this game directly from | G
+- Calendar (220) | 2013-2016/18 | International Calendar. Monthly view including the week number. Localization | T
+- Sky Attack (214) | 2015-2016/18 | BETA RELEASE for feedback This is my fan remake | G
+- This Then That (211) | 2016-2016/18 | Initiate IFTTT triggers from your Pebble using the microphone | L
+- Greeney's Run (202) | 2015-2016/18 | Greeney's Run is a procedurally generated endless running game | G
+- Quick Currency Converter (199) | 2014-2016/18 | Lets you quickly convert between any two currencies, easily | A
+- WATCHNOTE (199) | 2014-2016/18 | WatchNote is an easy to use notes app for | T
+- Pal Map (186) | 2017-2016/18 | Mapping on your wrist, with panning, zooming, and realtime | L
+- Speedometer (185) | 2015-2016/18 | Display the speed information on pebble by using your | L
+- GPS Bookmark (185) | 2015-2016/18 | Go to a place. Make a bookmark. Return without | L
+- AFL Live (172) | 2014-2016/18 | Stay up to date with every AFL match across | N
+- HTTP Push (170) | 2015-2016/18 | A customizable HTTP request WatchApp perfect for Home Automation | B
+- Falldown (170) | 2013-2016/18 | Falldown is a game about steering a falling ball | G
+- PushLine (168) | 2015-2016/18 | PushLine allows you to push notes directly to your | T
+- Pokedex (166) | 2015-2016/18 | A Pokédex-App including all 801 Pokémon from all generations | G
+- Bookmark (166) | 2016-2016/18 | Bookmark allows you to track your page number in | T
+- Escape the Room (159) | 2016-2016/18 | You are locked in a room, and must find | G
+- HomeP - For MyQ Garage Doors & Light Switches (158) | 2015-2016/18 | Unofficial watch app for monitoring and operating Chamberlain/Liftmaster branded | N
+- Checklists for Trello (157) | 2014-2016/18 | Mark your Trello todos on your wrist! Disclaimer: We | T
+- Bodhi Surf (156) | 2015-2016/18 | Bodhi Surf feeds your timeline with swell and tide | N
+- MacID for Pebble (154) | 2015-2016/18 | MacID for Pebble is here. Unlock, lock and control | L
+- Kiezel Health (150) | 2016-2016/18 | This is a paid app. You can purchase this | L
+- Voice Calc (148) | 2017-2016/18 | Fastest way to perform calculations on Pebble: with your | A
+- NetAtmo for Pebble (147) | 2014-2016/18 | This watchapp displays data from your NetAtmo® stations. Open | N
+- Sudoku (142) | 2014-2016/18 | Sudoku is logic puzzle game also called Number Place | G
+- Unified Remote (138) | 2014-2016/18 | Turns your Android device into a remote control for | L
+- Greedy Greedy Piggies (137) | 2016-2016/18 | 4 player dot munching, button mashing fun! Up to | G
+- MyTimeline (136) | 2015-2016/18 | Push your own Timeline pins to your Pebble. Use | T
+- Ripples 3D (134) | 2016-2016/18 | An interactive 3D math function demo. BUTTONS UP | G
+- Squid Jump (129) | 2015-2016/18 | A faithful recreation of the minigame "Squid Jump" from | G
+- Noise (125) | 2014-2016/18 | Simple sample of pebble application which using graphical api | G
+- Hue On-Off (125) | 2015-2016/18 | Simple remote control for your Hue appliance. Long press | L
+- PebblePool (125) | 2014-2016/18 | Turn your Pebble into a tiny pool table and | G
+- Match'em (124) | 2014-2016/18 | Match'em is a simple one touch game that will | G
+- Stopwatch+ (120) | 2016-2016/18 | An updated Stopwatch that tracks your running stats. Measure | T
+- Utilities Bundle 4 [Pebble Rocker] (112) | 2014-2016/18 | Include Android Settings, Camera Control, Phone Pager, and Photos | L
+- Jarvis (111) | 2015-2016/18 | A Voice Assistant for Pebble Time I can help | A
+- Avex - Innovative Personal Assistant for Pebble (108) | 2016-2016/18 | AvexAI - Developer Preview Release 1.0 Say hello to | A
+- WatchCraft (107) | 2015-2016/18 | Get Minecraft crafting recipes on your watch! The menus | G
+- RPi-Monitor (106) | 2014-2016/18 | App to monitor the status Raspberri Pi. Changelog of | B
+- Tiny Reversi (105) | 2014-2016/18 | The perfectly Pebble-sized strategy game has arrived. Reversi, marketed | G
+- Galaxy Gunner (104) | 2015-2016/18 | Galaxy Gunner is a space shooter game. Tilt left | G
+- mario speed run (104) | 2016-2016/18 | Mario speed run (Proof of concept) give it a | G
+- Where Am I? (103) | 2014-2016/18 | This app shows you your current latitude, longitude and | L
+- p Reader (102) | 2015-2016/18 | pReader - watchapp for reading plain text (.txt) files | L
+- Calendar (100) | 2016-2016/18 | This is calendar application. It is enable to show | T
+- Alarmist for Android (99) | 2015-2016/18 | The stock Android alarm clock app now integrates with | T
+- Chronograph (99) | 2015-2016/18 | Chronograph looks like an watchface. But it can change | T
+- Tic Tac Toe (99) | 2014-2016/18 | A local two player tic tac toe game for | G
+- Block Breaker (98) | 2015-2016/18 | It all started when Steve Wozniak created Breakout, a | G
+- Departure Monitor (98) | 2014-2016/18 | The app shows the departure time of buses, trams | N
+- Электрички (97) | 2014-2016/18 | Russian train schedule. Приложение, которое отображает расписание электричек на | N
+- Lacuna (97) | 2015-2016/18 | High speed arcade tunnel flying action, ported from the | G
+- Notes 365 (96) | 2016-2016/18 | Displays OneNote notebooks from Office365 or OneNote Online on | T
+- Kodi Launch (95) | 2016-2016/18 | The most complete controller and library browser for Kodi! | N
+- FLAGS! (93) | 2015-2016/18 | Flags of the world: test your knowledge with FLAGS! | G
+- Little Quest (92) | 2017-2016/18 | Welcome to Little Quest. A little adventure on your | G
+- VLC Remote (92) | 2013-2016/18 | This app has been merged with Skipstone and is | L
+- SimpleMap (92) | 2017-2016/18 | This is simple map application. Show current location, speed(km/h) | L
+- SciPomodoro (91) | 2015-2016/18 | Yet another Pomodoro like timer. This time it can | T
+- Habitica Tasks (87) | 2015-2016/18 | This watchapp lets you access your habitica (aka habitRPG) | T
+- Quack (85) | 2014-2016/18 | Quack is the modern version of passing a note | P
+- Sushi Cat Battle (83) | 2017-2016/18 | Cats love sushi !! Battle with Pebble to satisfy | G
+- Leash (81) | 2016-2016/18 | Never forget your phone again! This app will give | L
+- Yelpful (81) | 2016-2016/18 | Hungry? Thirsty? Need a haircut? Use this app to | L
+- Wikipedia Nearby (81) | 2015-2016/18 | Find interesting places around you by looking for Wikipedia | A
+- Calendar Steel (79) | 2017-2016/18 | Simple Black & White Calendar Up and down buttons | T
+- OW Camera Remote (79) | 2016-2016/18 | OW Camera Remote lets you preview your phone's camera | L
+- QR - Share my VCARD, Business Card and contact information c (79) | 2014-2016/18 | Share my personal info in a scanner. Turn my | L
+- Pebble Kombat (78) | 2016-2016/18 | Darkness is coming ... All the power of magic | G
+- Voice 🎤 Relay (78) | 2016-2016/18 | Voice-to-Text-to-Speech converter for Pebble with Android: Speak into your | A
+- A Note (75) | 2016-2016/18 | It's just A Note on your wrist: The simplest | T
+- RPG Dice Roller (74) | 2015-2016/18 | Are you an avid pen-and-paper tabletop game player? Forget | N
+- Stay Focused! (72) | 2016-2016/18 | For those who need constant reminders. It may help | T
+- RemindMe (72) | 2015-2016/18 | Create reminders on your Pebble watch the easiest possible | T
+- Simple Notes (70) | 2015-2016/18 | Use voice input to dictate notes. Up to 10 | T
+- Roku Launcher (70) | 2015-2016/18 | Channel launcher and eyes-free remote control for Roku and | N
+- WikiPebble (70) | 2016-2016/18 | Wikipedia browser for Pebble Features: - Voice or Tertiary | A
+- Generate Token (69) | 2019-2016/18 | Simply generate a rebble timeline token for use with | U
+- Reality Check (68) | 2014-2016/18 | Watch will vibrate after a set number of minutes | U
+- Apnea Breathing Master (68) | 2014-2016/18 | Apnea Breathing Master is an app used to train | N
+- Recordatorios (68) | 2016-2016/18 | Now supporting English (see further down). Añade recordatorios al | T
+- Music (66) | 2017-2016/18 | Play music out of your phone with no companion | G
+- Timeline Tag! (66) | 2015-2016/18 | Timeline Tag is a multiplayer game, played entirely within | G
+- 2048 (66) | 2016-2016/18 | 2048, The addictive computer game made specifically for your | G
+- Tesla Time (65) | 2015-2016/18 | Monitor and control your Tesla Model S from your | B
+- Exposure Calculator (64) | 2016-2016/18 | For film camera lovers without a light meter handy | B
+- Fireplace (64) | 2015-2016/18 | This app was written for using in long winter | G
+- Prayer Times (62) | 2015-2016/18 | This watchapp pushes praying times to your watch timeline | N
+- Abfahrt! (62) | 2015-2016/18 | "Abfahrt!" findet schnell die Haltestellen in deiner Nähe und | N
+- Modern Caffeine (62) | 2014-2016/18 | 1.1.1: fix loading settings from watch Tracks caffeine intake | T
+- Baby Watch (62) | 2014-2016/18 | Baby Watch helps you take care of your baby | N
+- Pe bb le Hue (61) | 2015-2016/18 | Controlling your Philips Hue Bridge in best way | L
+- Timestamp (60) | 2015-2016/18 | Save a Timestamp of the current time to the | T
+- Locus addon+ (60) | 2016-2016/18 | You can leave your phone in backpack or armband | N
+- Minesweeper (60) | 2015-2016/18 | 10 Mines, 64 Locations Update: NEW AND IMPROVED CONTROLS | G
+- Remote for Automate (58) | 2018-2016/18 | Ever wanted to have more control of your phone | N
+- DigiTimeApp (58) | 2015-2016/18 | ・UpKey：PreviousMonth ・SelectKey：CurrentMonth ・DownKey：NextMonth ・SelectKeyLong：和暦、西暦変換 ・Date ・Time ・MonthlyCalendar ・Battery | L
+- Grosh for Pebble (58) | 2016-2016/18 | Try grocery shopping with your Pebble, it's perfect for | T
+- Webcams (57) | 2016-2016/18 | Displays the webcams closest to your location. The images | G
+- The Stacker (57) | 2013-2016/18 | The classic stacker game now on your wrist, ideal | G
+- Yamaha AV Remote (55) | 2016-2016/18 | A simple control watchapp for the basic functions of | N
+- Gallery (55) | 2015-2016/18 | Gallery is the easy way to display your photos | L
+- My MTA Bus (55) | 2014-2016/18 | Real-time bus arrivals for the entire New York City | N
+- Chopper (54) | 2014-2016/18 | See how long you can navigate the Chopper through | G
+- Work Out (54) | 2015-2016/18 | A work out timer. Work out for 90 seconds | T
+- Locomo (54) | 2016-2016/18 | Start Locomo when going to work or returning home | P
+- Block World (53) | 2016-2016/18 | Simple 'block-builder' game for Pebble SDK 3.0. Uses modified | G
+- MiniAdventure (53) | 2015-2016/18 | MiniAdventure is an engine for making games for the | G
+- Phone Pager [Pebble Rocker] (52) | 2014-2016/18 | - Page your phone/tablet from your Pebble watch with | G
+- Grouped Timers (52) | 2017-2016/18 | Now supports - French, Spanish, German, Italian, and Portuguese | T
+- Notepad (52) | 2014-2016/18 | A simple notepad with persistent storage. Use the up | T
+- Octowatch2 (51) | 2016-2016/18 | Use your Pebble watch to monitor and control 3D | B
+- Tally Counter (51) | 2016-2016/18 | A tally counter with 2 modes: Free Count and | T
+- Шепот (50) | 2017-2016/18 | The application only in Russian language! Делайте заметки и | N
+- A Micro Western (50) | 2014-2016/18 | Enter "A Micro Western"! A fun, simple reaction game | G
+- Torch v1.0 (50) | 2017-2016/18 | Simply a white screen with always on backlight | L
+- Game & Watch: Ball (50) | 2016-2016/18 | Clone of Game and Watch Ball game. Move right | G
+- Poketch Coin Flipper (48) | 2015-2016/18 | Based on the app of the same name from | G
+- Patris (47) | 2015-2016/18 | Patris is a game inspired by the famous classic | G
+- Light (47) | 2016-2016/18 | This is simple application, it can use a back | L
+- WMATA With You (46) | 2014-2016/18 | Washington, D.C. Metrobus & Metrorail schedules on your wrist! | N
+- Breathe (46) | 2016-2016/18 | An app to lead you through some simple breathing | L
+- Knock Knock (45) | 2014-2016/18 | Knock-knock jokes! (version 2.0...double the jokes!) Make a knocking | G
+- Commander for Pebble (45) | 2015-2016/18 | Commander for Pebble is a watchapp that turns your | B
+- Cydia (44) | 2017-2016/18 | Hi cydia is an app for your pebble that | N
+- LMS Controller (44) | 2015-2016/18 | Control your Logitech Media Server (aka LMS or Squeezebox) | N
+- Train Times (GB) (44) | 2017-2016/18 | Train Times on your pebble! This app displays train | N
+- UnitVersal (42) | 2015-2016/18 | UnitVersal converts between common SI (metric) and US units | A
+- Hue Off v1.1 (42) | 2017-2016/18 | Control your Philips Hue light bulbs. Initial Setup | L
+- PebbMorse (41) | 2014-2016/18 | Ever wanted to learn Morse Code? This app will | N
+- Yr.no (40) | 2016-2016/18 | First Weather application which wake up with you. Simple | L
+- Simple Pomodoro (40) | 2016-2016/18 | This pomodoro app in pebble can: Customize time (work | T
+- PebbleFlix (40) | 2015-2016/18 | PebbleFlix allows you to control Netflix on your Mac | L
+- Game & Watch: Fire (39) | 2016-2016/18 | Clone of Game and Watch: Fire game. Press Down | G
+- Visual Metronome (38) | 2016-2016/18 | This fantastic metronome allows for simple haptic feedback while | N
+- IParkedWhere (38) | 2015-2016/18 | A simple but useful utility for tracking where you | L
+- Scripple (38) | 2017-2016/18 | A pebble app the scribes spontaneous thoughts, ideas and | T
+- Linux remote (36) | 2015-2016/18 | This open source remote allows you to run shell | B
+- PebblePoint (36) | 2014-2016/18 | Control Microsoft PowerPoint on Mac OS X from your | B
+- wrist-spin (35) | 2016-2016/18 | wrist-spin March 2017: This app is still being maintained | G
+- Attitude Indicator (35) | 2015-2016/18 | This app uses the Pebble's accelerometer to simulate an | N
+- Tredd App (35) | 2014-2016/18 | Tredd App is a watchface that displays the time | L
+- Big Timer (35) | 2014-2016/18 | This timer features BIG numbers, settable start times, vibration | T
+- CircleLynx (34) | 2015-2016/18 | Create your own instant social network on your Pebble | P
+- SpyMemo (33) | 2014-2016/18 | This watchapp is the online text viewer. You can | L
+- Catholic Daily (33) | 2016-2016/18 | An App designed to help you grow your Catholic | N
+- Periodic Table (32) | 2015-2016/18 | A colorful periodic table of the elements. You can | A
+- Forbidden Love (32) | 2016-2016/18 | Watch as two men discover the true meaning of | G
+- MPD Client (31) | 2016-2016/18 | Be able to control your MPD servers right from | B
+- TimeSchedule (31) | 2014-2016/18 | Display today's your time schedule on Pebble. You can | T
+- Koishi - 小石 (31) | 2015-2016/18 | Koishi - 小石 is a Pebble Watchapp for the | N
+- Crypto Currency Indicator (30) | 2017-2016/18 | A simple currency monitor for Bitcoin,Ethereum and Bitcoin Cash | N
+- Counter (30) | 2015-2016/18 | A simple app to count anything you need to! | T
+- xNews (30) | 2016-2016/18 | xNews - RSS Reader Please Donate: o Add up | G
+- Trakt.Watch (30) | 2017-2016/18 | Trakt.Watch lets you track your watched shows with your | T
+- Flood (30) | 2015-2016/18 | Fill the board in as few moves as possible | G
+- Phone Finder (29) | 2016-2016/18 | A Bluetooth-Only phone finder Features: - Upper button: Ring | L
+- 天眼通 (29) | 2016-2016/18 | [ This app only for Traditional Chinese user. If | G
+- Currency Exchange (29) | 2016-2016/18 | World Currency Exchange Converter. Up to 33 currencies | A
+- Always On (28) | 2016-2016/18 | Always On keeps the backlight on all the time | L
+- Camera Video for Pebble SmartWatch (28) | 2016-2016/18 | Quick & Easy Remote Control the camera of your | L
+- HR Stopwatch (28) | 2016-2016/18 | Here it is - a stopwatch that you can | T
+- Resistor calculator (28) | 2016-2016/18 | This is an app to help you find the | B
+- Checklist with Web (27) | 2016-2016/18 | Do you have checklist on Wunderlist or CarbonFin outliner | T
+- Talk2Web (27) | 2015-2016/18 | Sends dictation results to your server. Very simple App | B
+- Toilet Finder (27) | 2015-2016/18 | ToiletFinder shows you the direction, distance and street address | A
+- Imperium Dixit (27) | 2015-2016/18 | A collection of more than 100 Thought's for the | G
+- Yacht Dice (27) | 2017-2016/18 | Yacht dice game for one or two players. Includes | G
+- Basketball Shot Tracker (26) | 2015-2016/18 | Keep track of how many shots you put up | N
+- Petrello (26) | 2016-2016/18 | Petrello is a simple Trello client, allowing you to | T
+- Banner (25) | 2016-2016/18 | BANNER will show very large scrolling characters/texts on your | G
+- Gemz Quest (25) | 2015-2016/18 | Find the way to the gem by moving the | G
+- French Basics (24) | 2016-2016/18 | Just A Few Basic English To French Translation With | N
+- since we met (24) | 2015-2016/18 | since we met with g | G
+- Random (24) | 2014-2016/18 | Ever needed a bit of randomness to make a | A
+- ORF News by R2Apps (23) | 2015-2016/18 | Mit Hilfe dieser App sehen Sie immer die 10 | G
+- CoffeeTime (23) | 2016-2016/18 | Ever have that moment when you are trying to | A
+- Ideas (22) | 2014-2016/18 | Practice your creativity by making connections between words | A
+- ChipRef (22) | 2016-2016/18 | Common integrated circuits reference app, showing internal schematics, pinouts | B
+- Healthy Eyes (22) | 2016-2016/18 | Healthy Eyes - The Smart Pomodoro Timer for Pebble | T
+- Lifelink (21) | 2015-2016/18 | Lifelink is a simple life counter for Magic: the | G
+- Psychic Notepad 4 (21) | 2014-2016/18 | This application is destined to magician artists and allows | N
+- Nuki Bridge - Opener (20) | 2016-2016/18 | With this app you can manage your Nuki Smartlock | N
+- Transports à Paris (20) | 2015-2016/18 | Accédez rapidement à vos horaires de Métro, RER, bus | N
+- Fart (20) | 2015-2016/18 | This app lets your phone fart. Hilarious | G
+- Tasks 365 (20) | 2017-2016/18 | Display tasks from MS Outlook and complete them right | T
+- Rest Time (19) | 2017-2016/18 | A Pebble app that reminds you to rest. Two | T
+- EveningNews (19) | 2015-2016/18 | Top 5 google rss headlines posted at 6:30pm ET | G
+- Camera Toolbox (19) | 2016-2016/18 | This app is a camera toolbox which allows you | A
+- Table Tennis (18) | 2016-2016/18 | Track your table tennis scoring during play. Features | G
+- 52/17 (18) | 2017-2016/18 | 52/17 is a simple productivity timer based on the | T
+- Ritual Builder (17) | 2015-2016/18 | a tool to build ritual | T
+- Time Tracker (17) | 2016-2016/18 | There is no good time tracking apps for Pebble | T
+- Pi-Hole (17) | 2016-2016/18 | Monitor your Pi-Hole stats! Get Pi-Hole here | B
+- Device WebAPI App (16) | 2014-2016/18 | This app is need to communicate between Pebble and | U
+- OS Grid (16) | 2014-2016/18 | App to show you your OS Grid reference, doesn't | N
+- I'm Sick of Food (16) | 2016-2016/18 | Stop spending hours trying to figure out what to | A
+- RSS!Japan (15) | 2017-2016/18 | Japanese RSS reader. Japanese language pack required | N
+- Nice Timer (15) | 2016-2016/18 | Nice Timer is a simple to use fitness timer | T
+- Wake on Lan (15) | 2016-2016/18 | Wake on LAN (internet only for now), this uses | B
+- Rest Time (14) | 2015-2016/18 | A Pebble app that reminds you to rest | T
+- PlayClock (American Football) (12) | 2016-2016/18 | Playclock for American Football officials working as on-field timekeeper | L
+- Scorekeeper (12) | 2016-2016/18 | Keep score for a two-team (or two-competitor) match. Also | N
+- CoinMarket (11) | 2017-2016/18 | Check easily the value and evolution of the top | N
+- OC Transpo Tracker (11) | 2017-2016/18 | Helps track OC Transpo buses in Ottawa, ON | N
+- GameClock (American Football) (10) | 2017-2016/18 | Gameclock for American Football officials working as on-field timekeeper | G
+- Health (9) | 2017-2016/18 | This is an app that uses Pebble Health to | T
+- ARM Rally Watch (9) | 2015-2016/18 | This is made for Rally co-driver. Features: - Current | N
+- Pickle Pal (8) | 2016-2016/18 | Pickle Pal is the score keeper especially designed for | N
+- UmpireClock (American Football) (7) | 2016-2016/18 | Clock for American Football Umpires working as on-field timekeeper | G
+- OWASP-SKF Pebble (6) | 2015-2016/18 | OWASP-SKF Pebble are the Knowledge Base items from the | L
+- kabu!Japan (4) | 2017-2016/18 | Famous Japanese stocks and currency. [N225]Nikkei 225(998407) [8306]Mistubishi UFJ | N
+- Nearby (4) | 2016-2016/18 | Find places within a radius. Please follow Google's instructions | A
+- aare (4) | 2016-2016/18 | Simply displays the current water temperature of Switzerland’s most | T
+- Ultimate Scorekeeper (2) | 2016-2016/18 | This convenient scorekeeper tracks your way to victory by | N
+
+## Part 2. webOS programs that are not games, most reviews first (from the webOS museum). The number is the reviews the museum holds
+
+- Wallpaper Switcharoo HD Lite (199) | 2009-2012 | Your desktop or laptop computer has the ability to | G
+- Spaz HD for Twitter and StatusNet (198) | 2009-2012 | Spaz HD, the open source app for Twitter, Identi.ca | P
+- AccuWeather for HP TouchPad (198) | 2009-2012 | AccuWeather makes it possible for you to access the | L
+- Video Flood HD: TV, Movies, Podcasts, YT (197) | 2009-2012 | Wi-Fi connection required. Please watch the 3rd party review | G
+- SongWave Drum Machine (197) | 2009-2012 | SongWave is the premiere music app for webOS, allowing | N
+- Just Draw (197) | 2009-2012 | The application is under continuous developme | L
+- BibleZ HD (196) | 2009-2012 | BibleZ HD is an easy to use offline bible | G
+- Comics HD (196) | 2009-2012 | Comics is like an RSS reader for webcomics. You | G
+- DigiCamera Lite: Still Life (196) | 2009-2012 | 0.2)! Are you missing an application for your TouchPad? | L
+- Glimpse (196) | 2009-2012 | NOTE: DEVELOPER SUPPORT FOR THIS APP IS NO LONGER | L
+- Box for TouchPad (195) | 2009-2012 | With Box, you can access and share up to | L
+- Free Music Ringtones (195) | 2009-2012 | Millionen Klingeltöne von allen Künstlern und in allen Genres | G
+- Tonal Pool (195) | 2009-2012 | Tonal Pool is a reflective musical exploration. Dip your | G
+- Facebook Tablet (195) | 2009-2012 | Facebook Tablet for HP webOS makes it easy to | P
+- Break Videos (194) | 2009-2012 | Break.com is the premier online entertainment destination for guys | G
+- OpenTable (194) | 2009-2012 | (Submitted for US only) For years OpenTable.com has enabled | L
+- World Today (194) | 2009-2012 | App formerly named USA Today but has been renamed | G
+- SecuStore 2 - password manager and more (194) | 2009-2012 | SecuStore 2 is the successor of the popular password | L
+- PowerNap (194) | 2009-2012 | PowerNap is a very powerful, yet intuitive Nap Timer | T
+- Real Estate by Smarter Agent (193) | 2009-2012 | ) Use your cell phone to stay on top | B
+- FeedReader (193) | 2009-2012 | FeedReader is a powerful and free RSS Feed Aggregator | L
+- Glad Thats Not Me Lite (192) | 2009-2012 | Glad Thats Not Me Lite for webOS includes 15 | G
+- Checkbook (192) | 2009-2012 | TouchPad Update coming soon Checkbook, a financial management application | T
+- Pandora Tablet (192) | 2009-2012 | This is a HP Touchpad optimized Pandora Radio app | G
+- NewsRoom (192) | 2009-2012 | NewsRoom lets you keep up with all the latest | G
+- FreeCam for TouchPad (192) | 2009-2012 | FreeCam is yet another camera application for webOS 3.0.2 | L
+- Advanced Browser for webOS (192) | 2009-2012 | Are you not quite satisfied with the standard browser | L
+- Sorting Thoughts (192) | 2009-2012 | Sorting Thoughts is the simple way to collect your | T
+- Carbon for Twitter (192) | 2009-2012 | Bug Fixes: Timeline, Mentions, Search, Trends and many other | P
+- FlashCards (191) | 2009-2012 | Turn your mobile device into the perfect study companion | L
+- KalemSoft Media Player (191) | 2009-2012 | KalemSoft Media Player is a full-featured media player that | L
+- Arnold Says Mobile (191) | 2009-2012 | "Available in: English". Arnold Says is a simple application | G
+- HerCalendar Light (191) | 2009-2012 | This tool helps you track your period. It uses | T
+- TuneIn Radio (191) | 2009-2012 | Listen live to your favorite radio stations, DJs and | G
+- Zite Personalized Magazine (191) | 2009-2012 | Zite is a free personalized magazine for your TouchPad | L
+- Camera for TouchPad (191) | 2009-2012 | Take pictures with your HP TouchPad! Leverage your TouchPad's | L
+- Wifi Media Sync - SALE!!! (191) | 2009-2012 | SALE!!! New Mac OS X client is now available! | L
+- Notes (191) | 2009-2012 | Precentral's Best Productivity App 2010 Life moves fast. Don't | T
+- HP MovieStore (190) | 2009-2012 | The all-new HP MovieStore powered by RoxioNow™. It’s Hollywood’s | G
+- Timepiece (190) | 2009-2012 | 0.4.1 fixes bug with Pre/Pre2 where the Raindance sound | L
+- Seismograph (190) | 2009-2012 | Seismograph uses the device´s built-in accelerometer to record movement | N
+- Dumb Waiter Free (190) | 2009-2012 | A tip is no longer just a number. Dumb | A
+- MyQ For Netflix (189) | 2009-2012 | Does not support streaming and currently only works with | L
+- Sabre (189) | 2009-2012 | One Sabre to rule them all! The best lightsaber | G
+- Express Stocks (189) | 2009-2012 | Thanks to the new Palm Pre technology, you can | L
+- JogStats (189) | 2009-2012 | Support available in: English. JogStats is a full-featured GPS-based | T
+- Music Player (Remix) (189) | 2009-2012 | Winner of the webOS Nation Best Music App of | L
+- wikiHow (189) | 2009-2012 | (Submitted for US only) The best of wikiHow is | A
+- CBS Sports (189) | 2009-2012 | Get complete CBS Sports coverage of your favorite teams | G
+- Red Button (188) | 2009-2012 | This is a story about cute funny RED button | G
+- Remote Desktop Client (188) | 2009-2012 | This is a windows remote desktop client with sound | B
+- PhotoDialer (188) | 2009-2012 | The most downloaded dialer for webOS just got better | L
+- Evernote (188) | 2009-2012 | Evernote turns your WebOS device into an extension of | L
+- Mileage Monitor (188) | 2009-2012 | Curious how good your gas mileage is? Set up | T
+- Bad Kitty (188) | 2009-2012 | Bad Kitty, a twitter client for WebOS! Enjoy twitter | P
+- FlashCards Lite (187) | 2009-2012 | Turn your phone into the perfect study companion with | L
+- drPodder (187) | 2009-2012 | drPodder Redux allows you to keep track of audio | L
+- Moo (187) | 2009-2012 | View pictures of animals and hear their sounds by | G
+- The New York Times (187) | 2009-2012 | Follow the news and in-depth analysis from The New | G
+- Splashtop Remote Desktop HD (187) | 2009-2012 | Splashtop Remote Desktop HD is on SALE for Limited | B
+- LaunchPoint Speed Dial (187) | 2009-2012 | Call, Email or Text with a single tap. Use | L
+- AudioScape: Drums, Piano, & Soundboards (186) | 2009-2012 | 2.4. Tap the on-screen pads to play five drum | N
+- webOSnation News (unofficial) (186) | 2009-2012 | Here’s a Precentral App to browse your favourite website | G
+- Express News (186) | 2009-2012 | Express News: Real Information. Real Time. Express News is | G
+- SplashID - Secure Password Manager (186) | 2009-2012 | Never forget a username or password again – ever | L
+- CineShowTime for webOS (185) | 2009-2012 | CHANGELOG : V1.3.7 Fix of the "more cinemas" feature | L
+- WHERE (185) | 2009-2012 | (Submitted for US only) WHERE® is a location based | L
+- HP Care Pack (185) | 2009-2012 | If an HP Care Pack has a | U
+- Easy Stopwatch (185) | 2009-2012 | Most popular and copied stopwatch app on WebOS, oh | T
+- Timer Classic (185) | 2009-2012 | Timer Classic is a simple timer for your webOS | T
+- Tweed (185) | 2009-2012 | 32: Bug Fixes: Show links issues and more.... for | P
+- ComicShelf HD (184) | 2009-2012 | Interface presented in English. The premiere cbr/cbz reader for | G
+- Glad Thats Not Me (184) | 2009-2012 | Check fml every day to see what crazy stuff | G
+- Infopedia - Mobile Wikipedia Lookup (184) | 2009-2012 | Dead simple user interface takes you straight to the | A
+- FlightView (184) | 2009-2012 | (Submitted for US only) Real-time flight information you can | L
+- AuctionMate for eBay (183) | 2009-2012 | Your eBay account at a glance! With AuctionMate for | L
+- Digitally Imported (183) | 2009-2012 | Di.FM is a simple application that allows you to | L
+- Wallpaper Switcharoo (183) | 2009-2012 | (Update: Added support to download images when the phone | G
+- Saber Ultimate (182) | 2009-2012 | 9: You can now play your own custom music! | G
+- Local Concerts (182) | 2009-2012 | (Submitted for US only) A must-have for anybody who | L
+- pReader (181) | 2009-2012 | pReader is an eBook Reader for WebOS that is | L
+- Art Of Glow FREE (181) | 2009-2012 | 'Art of Glow' will make you feel more relax | G
+- Vuvuzela (181) | 2009-2012 | CHECK THE MENU! The Vuvuzela is the one and | G
+- Funny Test (181) | 2009-2012 | This FUNNY TEST has plenty of tricky questions and | G
+- Preware Homebrew Documentation (181) | 2009-2012 | The official source for information about Preware, WebOS Internals | N
+- Fuel (181) | 2009-2012 | - 0.9.22 fixes issues with exporting to and/or importing | T
+- ZIP Code Tools (181) | 2009-2012 | ZIP Code Tools is a webOS based interface to | A
+- Convert (181) | 2009-2012 | Convert is an intuitive and simple to use unit | A
+- Paintr Lite (181) | 2009-2012 | Paintr Lite is a creative application that enables users | L
+- Animated MMS Trial (181) | 2009-2012 | Fully functional one week trial! Does not seem to | G
+- LOL Sounds (180) | 2009-2012 | It's simple. Just a lot of funny sounds, ready | G
+- Send My Location for webOS (180) | 2009-2012 | Making use of the Palm® webOS™Location Services, Send My | L
+- Amazon Kindle Beta (179) | 2009-2012 | With Kindle for webOS on the HP TouchPad, you | L
+- SmartRunner (179) | 2009-2012 | SmartRunner is a new sportstracking and geotracking application for | L
+- Ancient Pond (178) | 2009-2012 | Need a moment of tranquility? Come and spend a | G
+- Stitcher Podcast Radio (178) | 2009-2012 | Stability & Performance Improvements Stitcher Podcast Radio is the | G
+- WhitePages (178) | 2009-2012 | Over 200 million U.S. people & businesses at your | A
+- LDS Gospel Library (178) | 2009-2012 | Download to study the scriptures, general conference talks, and | G
+- Bahnfahren (178) | 2009-2012 | (Released for Germany) Bahnfahren ist Ihr Begleiter für Reisen | N
+- Daily Devo (177) | 2009-2012 | Each day is a beautiful gift! Daily Devo is | G
+- Zinio (176) | 2009-2012 | Zinio is the world's premier high-fidelity mobile reading experience | G
+- Web2SMS (176) | 2009-2012 | ACHTUNG: Diese Applikation wird nicht von Telefónica o2 Germany | L
+- Thought Bubble (175) | 2009-2012 | Let everyone know what you're thinking with Thought Bubble | G
+- Absolute Fitness (175) | 2009-2012 | Absolute Fitness allows you to log and manage your | T
+- Google Calendar Search (175) | 2009-2012 | Do you want to search in your calendar? Are | A
+- On-screen Notepad (175) | 2009-2012 | A simple on-screen notepad/keyboard. Email, SMS, map, save your | T
+- Shake (174) | 2009-2012 | Shake your phone to display a dazzling show of | G
+- bWeather (174) | 2009-2012 | bWeather is a very simple application that displays live | L
+- FREE Hip Hop Ringtones (173) | 2009-2012 | Download FREE Hip Hip Ringtones and get a fresh | G
+- GoodFood - Restaurants Near You (173) | 2009-2012 | (Submitted for US only) GoodFood is the best way | A
+- iHeartRadio (173) | 2009-2012 | Real Radio Stations Wherever You Are. iHeartRadio features over | G
+- Beat Box (173) | 2009-2012 | Beat Box is a drum machine which includes a | N
+- Saber Ultimate (Pixi) (171) | 2009-2012 | 8.6: fixed some severe transparency issues Finally, here it | G
+- FML (171) | 2009-2012 | "Fmylife.com contains a daily dose of short anecdotes, based | G
+- Mormon Channel (171) | 2009-2012 | Tune into the Mormon Channel, the official radio station | G
+- Dropboxify (171) | 2009-2012 | Now with Pre 3 support! Dropbox is the easiest | L
+- TweetMe - A Fun New Twitter App (171) | 2009-2012 | If you want a new, fun and powerful way | P
+- GameCenter (170) | 2009-2012 | GameFly GameCenter is the ultimate video games application for | G
+- Expensify - Expense Reports (170) | 2009-2012 | Expense reports made easy! Use this app to enter | B
+- Smart Office (170) | 2009-2012 | View, create, edit and share Microsoft® office documents on | L
+- Weibo (170) | 2009-2012 | Sina Weibo, an informal mini-blog product, is a new | P
+- Spaz for Twitter (170) | 2009-2012 | FREE FOREVER! Always open source & no ads! Want | P
+- Pink Pad (Period Calendar) (169) | 2009-2012 | Pink Pad is a female calendar that enables you | T
+- Moon Info (169) | 2009-2012 | Moon Info was written to provide exact calculations of | A
+- ZumoDrive (169) | 2009-2012 | SUPERSIZE your phone so you can bring all ALL | L
+- foursquare (169) | 2009-2012 | Update: Fixed a bug that prevented Venues with Specials | P
+- Cute Screen Cleaner (168) | 2009-2012 | Want to have your screen clean? We have ten | G
+- PocketMirror for Microsoft Outlook (167) | 2009-2012 | This application is no longer for sale. We are | N
+- Rainy Mood (167) | 2009-2012 | 1.1.0 Updates Not fullscreen anymore. The app wasn't working | G
+- GoodMuslim (167) | 2009-2012 | A good companion for every Muslim. This app will | N
+- Whendle (167) | 2009-2012 | Whendle is a world time application. Whendle creates and | A
+- WakeTube (167) | 2009-2012 | With WakeTube you can wake up with a random | A
+- LCARS-Clock (166) | 2009-2012 | A clock and alarm clock in Star Trek style | L
+- WeatherBug Elite (166) | 2009-2012 | WeatherBug Elite for Palm WebOS is the source for | L
+- Comics (165) | 2009-2012 | Comics is like an RSS reader for webcomics. You | G
+- webOS News (165) | 2009-2012 | webOS News gathers content from the leading webOS news | G
+- AP Mobile (165) | 2009-2012 | AP Mobile. News you choose. Set up your Front | G
+- Pack 'n' Track (164) | 2009-2012 | ONE APP FOR BOTH YOUR PHONE & TOUCHPAD! Rated | T
+- Yelp (164) | 2009-2012 | Looking for a burrito joint open now? An Irish | L
+- AccuRadio (164) | 2009-2012 | AccuRadio is the new Internet radio app for the | G
+- neato! (164) | 2009-2012 | Now works across platforms and on the web at | L
+- Voogle (164) | 2009-2012 | Voogle is a Google Voice client for webOS. With | L
+- QR deCODEr (164) | 2009-2012 | QR deCODEr is a simple QR Code (barcode) scanner | L
+- Ultimate Wallpaper! (163) | 2009-2012 | BUGFIX RELEASE! Should work correctly now! If not please | G
+- RimShot (162) | 2009-2012 | Some told a joke that you didn't think was | G
+- YouView Visual Voicemail Client (162) | 2009-2012 | YouView makes your voicemail experience simpler! YouView organizes voicemails | L
+- SynerGV 1 - Google Voice(tm) for Phones (162) | 2009-2012 | ATTENTION USERS: Google is discontinuing use of the Voice(tm) | L
+- Translator (162) | 2009-2012 | Translate super fast between 45 languages with the tap | A
+- preticles (161) | 2009-2012 | Preticles simulates a bunch of little balls living inside | G
+- gPlus - Google+ for webOS PREVIEW (161) | 2009-2012 | This is a public preview for our upcoming Google+ | P
+- aniWeather (161) | 2009-2012 | Animated weather for webOS | L
+- Dough Boy (160) | 2009-2012 | For 45 years the Dough Boy has delighted men | G
+- Clock Sync (160) | 2009-2012 | Clock Sync is the toolbox for all your clock | N
+- Citysearch (160) | 2009-2012 | (Submitted for US only) Now put the power of | A
+- World Cup 2010 - Live scores (160) | 2009-2012 | Follow the World Cup 2010 with style and all | G
+- Natural Drums + Electronic Drums (159) | 2009-2012 | ELECTRONIC DRUMS - Swipe on the gesture area to | N
+- TouchConnect (159) | 2009-2012 | TouchConnect is a ONE touch "dialer" application. Call, text | L
+- What's for Dinner? Lite - Cookbook (158) | 2009-2012 | Ever wish you had your recipe book with you | T
+- LinkedIn (158) | 2009-2012 | Stay connected to your professional network on the go | P
+- AuctionMate Pro for eBay (157) | 2009-2012 | Your eBay account at a glance! With AuctionMate Pro | L
+- Fandango (157) | 2009-2012 | (Submitted for US only) Your favorite movie destination is | L
+- Party Sign (157) | 2009-2012 | Display large scrolling text and emoticons on the screen | L
+- Compass HD (157) | 2009-2012 | Compass HD is a free App to visualize the | L
+- Wapedia: Encyclopedia (157) | 2009-2012 | Wapedia is the fastest way to access the 3 | A
+- Spot Diff (156) | 2009-2012 | webOS 2.0 compatible! Spot Diff is a prank. Just | G
+- Shopping Manager (156) | 2009-2012 | webOS Hot Apps Winner Demo available in the App | T
+- TweetPad for Twitter (156) | 2009-2012 | Twitter designed to fit your Touchpad! TweetPad features super | P
+- Fantastic Wallpaper (155) | 2009-2012 | Updates of version 1.5.2: Fixed search issue. Now searching | G
+- Mirror Mirror! (155) | 2009-2012 | Mirror for users! Sometimes you just want to see | L
+- Beeb News (155) | 2009-2012 | Global news at your fingertips! Beeb news fetches news | G
+- Bible (155) | 2009-2012 | Get the 1 rated and ranked Bible App for | G
+- Nyan Cat (154) | 2009-2012 | Nyan wherever you are, with Nyan Cat on your | G
+- Engadget (154) | 2009-2012 | Engadget is the definitive source and final word for | G
+- NHL Scores (154) | 2009-2012 | Updated logos for 2011-12 season! Tired of loading the | G
+- Flixster (153) | 2009-2012 | Movies by Flixster, the 1 movie app for the | L
+- ClearCheckbook Money Management (153) | 2009-2012 | ClearCheckbook is an application that lets you manage your | T
+- NBA Scores (153) | 2009-2012 | This lightweight app displays scores, standings, and schedules from | G
+- DIRECTV (152) | 2009-2012 | Not at home? No problem. With DIRECTV you can | L
+- Apollo (Pandora Radio Client) (152) | 2009-2012 | Apollo is a third-party client for Pandora Radio. This | G
+- GPS Fix (152) | 2009-2012 | GPS Fix is a free utility designed to wake | L
+- Voxofon International Calls and SMS (152) | 2009-2012 | Stay in touch with friends and family abroad with | L
+- Feeds (151) | 2009-2012 | Feeds is a the ultimate Google Reader client for | L
+- SPIEGEL ONLINE (151) | 2009-2012 | Die Palm Pre Applikation SPIEGEL ONLINE erlaubt das schnelle | G
+- TXT Group (151) | 2009-2012 | TXT Group is the simplest way to organize your | L
+- Twee (151) | 2009-2012 | Twee is the premier Twitter client for the Palm | P
+- Simple Bible (150) | 2009-2012 | Full screen on the TouchPad. Feature List: -Bibles in | G
+- Low Battery (150) | 2009-2012 | [Currently English Only - Please Read Below for Directions] | G
+- Multitouch Guitar - E-Guitar - Ukulele (149) | 2009-2012 | V1.7: Improved graphics. Better handling in "Stay" playmode. It | N
+- toodleTasks HD (149) | 2009-2012 | toodleTasks HD is a task management application for HP | T
+- Sports Live! (149) | 2009-2012 | Sports Live! bringt einen live-ticker, eine Ergebnisübersicht und Erinnerungen | G
+- ESPN ScoreCenter (149) | 2009-2012 | Never miss a goal, pitch, basket, try, touchdown, or | G
+- Audio Blaster (148) | 2009-2012 | Audio Blast gives power to prank, annoy, and crowd | G
+- Epicurious Recipes & Shopping List (148) | 2009-2012 | Recipes from the award-winning food site Epicurious.com are now | L
+- AudiophileHD (148) | 2009-2012 | [Note: now with more robust playlist creation] AudiophileHD is | L
+- Done! (148) | 2009-2012 | If you have things you need to get Done! | T
+- Gowalla (148) | 2009-2012 | Gowalla is the easiest way to share places you | P
+- Simple Weather Radar (148) | 2009-2012 | Updated with new weather app Just tap on the | L
+- The Holy Quran (147) | 2009-2012 | Read the Holy Quran on your Webos device. This | G
+- SPB TV (147) | 2009-2012 | SPB TV ist ein mobiler IPTV (Fernsehen über Internet) | G
+- Tip 'em! - Calculator & Check Splitter (147) | 2009-2012 | Tip 'em! is a tip calculator and check splitter | A
+- BFG Maps (147) | 2009-2012 | WINNER PRECENTRAL.NET Best of 2010 Award + Pegman Go | L
+- Sports Calendar (147) | 2009-2012 | Sports Calendar 2.1.5 adds WebOS 2.x support for adding | T
+- weatherIcon (147) | 2009-2012 | Updated to fix webOS 2 issues UPDATE INFO BELOW | L
+- Featured Apps (146) | 2009-2012 | Discover great apps with the help of this app | G
+- WootOn! (145) | 2009-2012 | With WootOn! you can check any of the Woot | L
+- The Best Dictionary (144) | 2009-2012 | This is the virtual dictionary you've been waiting for | A
+- TrackMyWork-Free (144) | 2009-2012 | FREE VERSION OF THE HOT APPS WINNER! TrackMyWork is | T
+- Blobbers (144) | 2009-2012 | By now you should all be familiar with the | G
+- webOSroundup To Go (144) | 2009-2012 | Presented in English. webOSroundup.com is the premier source for | G
+- ABCs 4 Kids (143) | 2009-2012 | Version 1.3.0: What's New? --1. Audio is added for | L
+- Find Food (143) | 2009-2012 | Find Food is a simple and free way for | A
+- mundu IM (143) | 2009-2012 | An instant messenger for Web OS devices. It combines | P
+- Elizabethan Insult Generator (142) | 2009-2012 | Tired of using the same old insults to put | G
+- BrainPOP® Featured Movie (141) | 2009-2012 | The BrainPOP® Featured Movie app is your go-to resource | G
+- Grooveshark (141) | 2009-2012 | This app requires a $9/month Grooveshark Anywhere subscription for | L
+- Geocaching for webOS (141) | 2009-2012 | This is webOS client for Geocaching. Browse nearby caches | N
+- Express Horoscopes (140) | 2009-2012 | Know what is in store for you today, and | G
+- Extreme Launcher (140) | 2009-2012 | This app allows you to collectively launch some of | N
+- Trapster (140) | 2009-2012 | Trapster(R) is a FREE app that alerts you as | L
+- BibleZ (138) | 2009-2012 | BibleZ is an very easy to use and full-featured | G
+- Khan Academy for HP webOS (138) | 2009-2012 | The Khan Academy is an organization on a mission | L
+- Free Fart Ringtones (138) | 2009-2012 | Download 3 Free Fart Ringtones and get the freshest | G
+- Piano (138) | 2009-2012 | Play piano on your phone! This app brings a | N
+- Where's My Car? (138) | 2009-2012 | -- NEW FEATURES FOR 1.4: now automatically saves your | L
+- InterfaceLIFT HD (138) | 2009-2012 | The wonderful and artistic photographs from www.interfacelift.com are now | G
+- Classic (138) | 2009-2012 | Classic is Palm OS emulator for Pre/Pixi. It complements | G
+- ShopList (138) | 2009-2012 | BUGFIX RELEASE, this release fixes the update Bug from | L
+- Dictionary! (138) | 2009-2012 | A straight forward, easy to use, and simple dictionary | A
+- SWR3-Elchradio (137) | 2009-2012 | This is the app for fans of Germanys most | N
+- IM+ (137) | 2009-2012 | IM+ is an award-winning multiclient messenger for AIM®/iChat, MSN®/Windows | P
+- Locate-A-Rama (137) | 2009-2012 | Locate-A Starbucks! Locate-A Restaurant! Locate-A Club! Locate-A Gas Station! | A
+- Star-Spangled Banner (136) | 2009-2012 | With this app you can show your support for | G
+- Week Number (136) | 2009-2012 | Calendar week number is used in many settings instead | A
+- Currency Converter (136) | 2009-2012 | Convert over 50 of the most used currencies from | A
+- All Hail the Hypnotoad (135) | 2009-2012 | ALL GLORY TO THE HYPNOTOAD! Mesmerize your friends! Stun | G
+- LOLCats (135) | 2009-2012 | Enjoy all the funny cats on icanhascheezburger.com, a lot | G
+- RPN Scientific Calculator (135) | 2009-2012 | v.0.10.21 fixed bug regarding mix-up between portrait and landscape | A
+- Backgrounds (134) | 2009-2012 | Search 10,000+ background wallpapers. The most popular image app | L
+- 4:20 Wallpaper (134) | 2009-2012 | According to Moonalice legend, wallpaper is too important to | G
+- Bible Reader (133) | 2009-2012 | Bible Reader is a perfect companion to your Palm | G
+- Thermal Pad (133) | 2009-2012 | Create your own wallpapers! Thermal Pad simulates a heat-sensitive | G
+- PhoneDrop (133) | 2009-2012 | PhoneDrop is a fun app that "cracks" your screen | G
+- phnx - a free Twitter app (133) | 2009-2012 | phnx is a brand new Twitter experience for your | P
+- Alert Siren (132) | 2009-2012 | Updated with new sirens and alarm features! Is the | G
+- Adam Carolla Network (132) | 2009-2012 | The Adam Carolla Network for webOS lets you listen | G
+- Red It - A Reddit Browser (132) | 2009-2012 | Red It is a Reddit browser for TouchPad. Red | P
+- Graphite for Twitter (132) | 2009-2012 | Graphite is a Twitter experience designed for webOS tablet--HP | P
+- iSpoofCard - Spoofing & Voice Changer (131) | 2009-2012 | iSpoofCard is the ultimate prank app of all time | P
+- AccuWeather (131) | 2009-2012 | AccuWeather allows you to weatherproof your day by keeping | L
+- Dog Whistle (130) | 2009-2012 | Ever want to get animals to listen to you? | G
+- Pong Clock (130) | 2009-2012 | Pong Clock is inspired by the classic Atari video | G
+- A+ Student Organizer (129) | 2009-2012 | A+ Student Organizer, the most popular webOS student organizer | N
+- BHome - UPnP Media Player (129) | 2009-2012 | With this UPnP/DLNA-Client you can connect to your local | L
+- Rockus Sound Machine (129) | 2009-2012 | English-Only. New Interface + Fan sound + improved existing | G
+- Mediafly Mobile Video+Audio (129) | 2009-2012 | Mediafly Mobile for the Palm webOS allows you to | G
+- The Missing Sync (129) | 2009-2012 | Connect your Palm Pre to your PC or Mac | L
+- Windows Vista Parody (128) | 2009-2012 | Windows Vista has finally come to WebOS...... not!, This | G
+- Gemini File Manager (128) | 2009-2012 | Gemini File Manager is the first twin-pane file manager | L
+- eBooks by Kobo (126) | 2009-2012 | Kobo is the complete bookstore and ebook reading experience | L
+- Emoticons Free (126) | 2009-2012 | HP Palm Hot Apps winner! The WebOS messaging application | G
+- Answers (126) | 2009-2012 | Type a question. Get an answer from a real | A
+- BILDmobil (126) | 2009-2012 | BILDmobil - Aktuelle News aus Deutschland und der Welt | G
+- Fliq Notes (126) | 2009-2012 | Sync notes with your Windows PC or Mac! Fliq | T
+- Slacker Radio (125) | 2009-2012 | Listen to over 120 stations programmed by music experts | G
+- Free Vuvuzela Ringtones (124) | 2009-2012 | Free Vuvuzela Ringtones Celebrate your love for soccer and | G
+- Quick-Keys Keyboard (124) | 2009-2012 | QWERTY & AZERTY & QWERTZ Layouts ◊New: Load your | G
+- Shopping List (124) | 2009-2012 | Shopping List is a powerful shopping utility that allows | T
+- FIFA Fixtures (124) | 2009-2012 | App for listing the current standings, fixtures & results | G
+- Dailymotion (123) | 2009-2012 | Put millions of videos right in your pocket, with | L
+- Currencies (123) | 2009-2012 | Currencies automatically downloads conversion rates for 154 currencies and | A
+- News Feed (123) | 2009-2012 | News Feed is a powerful RSS News Reader. It | G
+- InterfaceLIFT for WebOS (123) | 2009-2012 | The wonderful and artistic photographs from www.interfacelift.com are now | G
+- PhotoFunia (123) | 2009-2012 | Put your face on a billboard, a stamp, or | L
+- ActiveCard 2 (123) | 2009-2012 | 3+3 customizable screens with many widgets including: - calendars | L
+- Google Search (123) | 2009-2012 | Google search for webOS. With this application one can | A
+- Public Radio (122) | 2009-2012 | Public Radio contains webcasts from over 250 public / | G
+- Digloo (Digg App) (122) | 2009-2012 | Break away from your everyday news and see the | P
+- Leo Dictionary (122) | 2009-2012 | Use your favorite dict.leo.org dictionary on your Palm Pre | A
+- Global Shoutbox (120) | 2009-2012 | With Global Shoutbox you can shout a message all | P
+- Razor (120) | 2009-2012 | Each morning the same? Always in a hurry? No | G
+- TuneIn by RadioTime (120) | 2009-2012 | RadioTime for WebOS is now TuneIn by RadioTime! Different | G
+- Taser Gun (119) | 2009-2012 | Update: switch fixed! Stun your friends with this funny | G
+- Los Angeles Times (119) | 2009-2012 | The LA Times news reader is a swiftly loading | G
+- Reboxed (118) | 2009-2012 | Don't be the one holding up the redbox line | L
+- Newsweek Mobile, North America (118) | 2009-2012 | (Submitted for US, Canada only) Passionate about the news? | G
+- Quick Contacts (118) | 2009-2012 | WINNER 2009 PREDEVCAMP AWARD - PRODUCTIVITY CATEGORY Quick Contacts | L
+- Track My Weight (117) | 2009-2012 | Overview: Have a desire to know what your weight | T
+- News Republic for TouchPad (117) | 2009-2012 | News Republic is now live on WebOS tablet! A | G
+- My Home Keyboard (117) | 2009-2012 | New Features Added Integrated mode for portrait - press | L
+- TrackMyWork-Full (116) | 2009-2012 | PALM HOT-APPS CONTEST WINNER!!! Available in: English, German. TrackMyWork | T
+- Flickr Mundo HD (116) | 2009-2012 | Flickr Mundo HD is a fully featured app that | G
+- Scratch Word Processor (116) | 2009-2012 | A word processor for writing on WebOS, with enhanced | L
+- HP CODESCAN (116) | 2009-2012 | HP CODESCAN turns your camera phone into an all-in-one | L
+- F1 Calendar 2011 (webOS 1.x) (116) | 2009-2012 | This app shows you a list of the F1 | G
+- Clicker (115) | 2009-2012 | Clicker is simple application for counting things, what you | T
+- MapTool (115) | 2009-2012 | Over 100000 unique downloads and around 75000 daily users! | N
+- Tea Reader (115) | 2009-2012 | Google Reader for the HP TouchPad. -Has folder support | L
+- jVault (115) | 2009-2012 | jVault is an electronic wallet application that stores sensitive | L
+- Bing Search (115) | 2009-2012 | Bing Search enables you to search the web or | A
+- Local News (114) | 2009-2012 | Fwix is real time local news from local blogs | G
+- Photo Effects (114) | 2009-2012 | App and support available in: English. TouchPad owners: check | G
+- Would You Rather (113) | 2009-2012 | It got a lot more interesting now! Would you | G
+- QR offline Decoder (113) | 2009-2012 | Decode QR code and other barcode images on the | L
+- Voice Recorder (113) | 2009-2012 | Voice Recorder New in version 1.0.2: - email recordings | L
+- 5001 Amazing Facts - Free (113) | 2009-2012 | CAUTION - EXTREMELY ADDICTIVE! Did you know that 0.7% | A
+- WeatherBug (113) | 2009-2012 | View your weather and get the latest local current | L
+- Crack Your Display (112) | 2009-2012 | This is a fun app to shock your friends | G
+- MapTool Pro (112) | 2009-2012 | This update brings: better kml import Full screen moving | L
+- Feeder (112) | 2009-2012 | Feeder is a Google Reader client. It allows you | L
+- Quickoffice (112) | 2009-2012 | Productivity powerhouse. Work with Microsoft Office Word, Excel, and | L
+- HP mobile hotspot (112) | 2009-2012 | Verwandelt Ihr Palm webOS™-Handy im Handumdrehen in einen WLAN-Hotspot | L
+- 7digital MP3 Music (111) | 2009-2012 | 7digital MP3 Music app delights users by allowing them | L
+- HTK303 (111) | 2009-2012 | Like electronic music? HTK303 is a bass line synthesizer | N
+- Package Tracker Lite (111) | 2009-2012 | The 1 package tracking app from Germany now available | L
+- Wallpaper Switcharoo HD (111) | 2009-2012 | Christmas Sale %50 off! Your desktop or laptop computer | G
+- Douban (111) | 2009-2012 | Douban.com | L
+- News! (110) | 2009-2012 | Enjoy our top-rated & easy-to-use News app that more | G
+- Darth Vader Breath (109) | 2009-2012 | This is a Star Wars fan must have! Vader | G
+- Chuck (109) | 2009-2012 | "Available in: English". Chuck Norris is a simple application | G
+- Internet Radio (109) | 2009-2012 | "This is by far the best app out there | G
+- Media Remote with View and Control (VNC) (109) | 2009-2012 | Now you can view and tap an image of | L
+- Sports Calendar - Free Version (109) | 2009-2012 | Sports Calendar 2.1.5 adds WebOS 2.x support for adding | T
+- Tune Your Guitar (108) | 2009-2012 | The Hot Apps winner is still going strong! Try | N
+- Weatherman 2.0 (108) | 2009-2012 | Weatherman is the only Palm app that allows you | L
+- ReWeather (108) | 2009-2012 | ---- NEW IN V1.2.1: Bug fix which adds support | L
+- iStayFit (107) | 2009-2012 | iStayFit is a complete solution for tracking your exercises | T
+- Wallpaper Box (107) | 2009-2012 | Best images all in one box. It's only a | G
+- InContact (107) | 2009-2012 | InContact enables you to quickly call, email, IM, or | L
+- Fantasy Chat (107) | 2009-2012 | Your Fantasy lover is everything you wanted in a | P
+- What's On TV? (106) | 2009-2012 | Fast an easy TV listings for the US market | L
+- ScanCode (106) | 2009-2012 | ScanCode is an application which decodes various types of | L
+- WOSQI Homebrew Guide (106) | 2009-2012 | WebOS Quick Install (WOSQI) is a powerful cross-platform homebrew | B
+- National Debt (105) | 2009-2012 | Curious about the U.S. National Debt? Now you can | G
+- Love Test! (105) | 2009-2012 | Wondering what the chances would be with that special | G
+- SMS MMS Email Emoticons Pro (104) | 2009-2012 | :::What's New::: Added more Birthday email backgrounds:::Don’t send plain | G
+- Air Horn (104) | 2009-2012 | It's an Air Horn! | G
+- Stickyman (104) | 2009-2012 | Stickyman allows you to overlay up to 20 sticky | T
+- Listed (104) | 2009-2012 | Listed is a beautiful and simplistic free to-do list | T
+- StopTimer - Stopwatch and Timer (104) | 2009-2012 | StopTimer is a full featured stopwatch and timer application | T
+- Chat Free (104) | 2009-2012 | Image Upload Problems Fixed! Now with photo galleries and | P
+- Programme TV (103) | 2009-2012 | Beta - TV listings in France, GB, Germany, Switzerland | N
+- The Bible! Free (102) | 2009-2012 | UPDATED FOR WEBOS V1.4.1! FREE! The Bible - King | G
+- Blackboard Mobile™ Learn (102) | 2009-2012 | Blackboard Learn™, now mobilized on your mobile device! NOTE | N
+- Camera Fun! Lite (102) | 2009-2012 | Turn a boring photo into a fun and wacky | G
+- PPTP VPN Plugin (102) | 2009-2012 | Extends webOS VPN support to include Point-to-Point Tunneling Protocol | B
+- Get Answers (102) | 2009-2012 | Get Answers is a simple application that gives you | A
+- Agile Messenger (102) | 2009-2012 | Agile Messenger is the premium Palm Instant Messaging client | P
+- SkyORB (101) | 2009-2012 | SkyORB is more than a simple star map, it's | N
+- Nyan Cat HD (101) | 2009-2012 | NYAN NYAN NYAN! NOW YOU CAN HAVE NYAN CAT | G
+- Last.fm for HP Touchpad (101) | 2009-2012 | Last.fm on HP's Touchpad is a new music discovery | L
+- More Apps (101) | 2009-2012 | .. Ever wish you had access to all the | L
+- Quick Contacts Lite (101) | 2009-2012 | Quick Contacts Lite is the Free Version of the | L
+- Classifieds2Go (101) | 2009-2012 | //Please rate us on how well the app delivers | P
+- Palm Videos (101) | 2009-2012 | Want to learn more about how to use your | G
+- Flickr AIR (100) | 2009-2012 | This app make you taking photos and share them | G
+- pMirror (99) | 2009-2012 | pMirror is a simple application that simulates a mirror | L
+- TMaps - NY (99) | 2009-2012 | ALL MAPS NOW UPDATED TO INCLUDE THE NEW SERVICE | N
+- ClearCard (98) | 2009-2012 | Do you wish you could minimize all your active | G
+- US Baseball Live! (98) | 2009-2012 | US Baseball Live! bringt einen live-ticker, eine Ergebnisübersicht und | G
+- Ultimate Dog Whistle (97) | 2009-2012 | !!!NEW: MORE FREQUENCIES NOW!!! Do you want your dog | G
+- TapNote Lite (96) | 2009-2012 | Try TapNote for free with TapNote Lite! Features Dropbox | L
+- TED (96) | 2009-2012 | TED 1.0 for HP webOS combines Technology, Entertainment and | G
+- BHoliday (95) | 2009-2012 | This app will calculate the holidays of a given | A
+- Photo Effects Plus (95) | 2009-2012 | App and support available in: English. UPDATE: New effects | G
+- Easy Countdown Timer (95) | 2009-2012 | Most Popular Countdown app on WebOS - Winner of | T
+- Weather Dashboard (95) | 2009-2012 | Weather Dashboard is a webOS dashboard application that displays | L
+- AccuWeather Premium (95) | 2009-2012 | Stay up to date on weather conditions wherever you | L
+- Rebecca Black Friday Soundbaord (94) | 2009-2012 | Sound board for "the world's worst song" (or the | G
+- Kids Paint Free (94) | 2009-2012 | The painting program for kids! Paint with random brush | L
+- Minimap (94) | 2009-2012 | A simple map application which uses tile graphics from | L
+- E Notes (94) | 2009-2012 | This app requires internet connection for accessing notes. E | T
+- VNC Client PDK (94) | 2009-2012 | VNC Client PDK lets you remotely control your computer! | B
+- Earth Now (94) | 2009-2012 | View the current cloud cover for the whole planet! | L
+- GeoStrings (Location-based reminders) (93) | 2009-2012 | Nominated by the PreCentral.net community in the following "Best | T
+- GoAruna Files (93) | 2009-2012 | GoAruna is a free Palm webOS file manager with | L
+- Baby Care Trial (93) | 2009-2012 | Fully functional one week trial. Easily track, review, and | N
+- ASCII Star Wars v2 (92) | 2009-2012 | ASCII Star Wars...'nuff said. Tap the screen to pause | G
+- Verizon FiOS DVR Manager (92) | 2009-2012 | Verizon FiOS DVRs have always given viewers the ability | L
+- Remote for iTunes - Free (92) | 2009-2012 | Control iTunes from your Pre or Pixi Plus. This | L
+- Ampache Mobile (92) | 2009-2012 | For years we've been limited by how much storage | L
+- HP App Catalog (92) | 2009-2012 | App Catalog For HP Touchpad | L
+- Super Contacts (92) | 2009-2012 | With Super Contacts, which was listed at the top | L
+- phnx - a beautiful Twitter app (92) | 2009-2012 | phnx is a brand new Twitter experience for your | P
+- Ambient Sound Bubbles (91) | 2009-2012 | Touch the screen to create soothing colored bubbles underscored | G
+- Super Contacts Plus (91) | 2009-2012 | DOES NOT CURRENTLY WORK WITH WEBOS 2.0. AN UPDATE | L
+- Power Flashlight! (91) | 2009-2012 | (See below for updates -- Please suggest your most-wished | L
+- Book Reader Free (90) | 2009-2012 | Free version of Book Reader App. This version only | G
+- TealFishTank Aquarium Simulator (90) | 2009-2012 | Enjoy the relaxing benefits of a freshwater fish tank | G
+- mCraig Pro - Craigslist Search Assistant (90) | 2009-2012 | mCraig is a powerful tool for browsing your local | L
+- Radio Hibiki (90) | 2009-2012 | ::: The "Celebrate HP webOS" Sale! ::: "Everybody's fan | G
+- Where Is My Pre (90) | 2009-2012 | Have you ever lost your phone? Ever had one | L
+- Pane Free (90) | 2009-2012 | Pane Free is a windowpane view of your current | G
+- Outline Tracker Free (90) | 2009-2012 | The many details so often forgotten can all be | T
+- Pulse (90) | 2009-2012 | Simple is better. That's the mantra for Pulse, an | L
+- Poster for Wordpress (90) | 2009-2012 | Poster - the application you need if you want | B
+- airG Chat (90) | 2009-2012 | Join airG, the largest Mobile Community in the world | P
+- Simple Big Book (89) | 2009-2012 | Alcoholics Anonymous for webOS prepared by John K & | N
+- Rev3 (89) | 2009-2012 | Bring stunning high definition video direct to your Touchpad | L
+- BestPrice (89) | 2009-2012 | Recent Features are currently in English only & will | A
+- MediPDA (89) | 2009-2012 | MediPDA is a modular medical calculator comprising commonly used | B
+- GPS Me ASAP (aka Go To Tool Lite) (88) | 2009-2012 | (GPS Me ASAP is the free version of Go | L
+- Mood of Beskydy Mountains (88) | 2009-2012 | 140+ photographies of beautiful nature mainly taken in the | G
+- KeepScore Free (88) | 2009-2012 | //This release fixes a bug where longer games caused | G
+- NetPhlix (87) | 2009-2012 | NetPhlix is a FREE secure management tool for Netflix | L
+- Jobr (87) | 2009-2012 | Because of the recent (and on-going) economic collapse, millions | L
+- Weather Window (87) | 2009-2012 | Weather Window for Palm's WebOS is your simplest solution | G
+- NomNomNom for Google Reader (86) | 2009-2012 | NomNomNom, the premier Google Reader™ client is now available! | G
+- Dreamcatcher (86) | 2009-2012 | Dreamcatcher for webOS is a dream journal or dream | T
+- The Ultimate Companion (86) | 2009-2012 | Now with The Ultimate Companion you can have all | A
+- Thermal Pad (85) | 2009-2012 | Create your own wallpapers! Thermal Pad simulates a heat-sensitive | G
+- Prankster - prank your friends (FREE) (85) | 2009-2012 | Here you go! Will YOU like it? Download for | G
+- ColorHarmony (85) | 2009-2012 | ColorHarmony is great for any type of designer to | A
+- Eternal Fire (84) | 2009-2012 | Do you enjoy the sound of a nice crackling | G
+- Crack The Whip (84) | 2009-2012 | Turns your phone into the ultimate motivational tool. Displaying | G
+- TapNote (all devices) (84) | 2009-2012 | TapNote is a simple text editor and notes app | T
+- Schlaaand! (84) | 2009-2012 | Hol dir die WM-Stimmung auf dein Handy! Starte die | G
+- Sports Live! HD (84) | 2009-2012 | Enjoy the award-winning Sports Live! app on the big | G
+- Titan Stopwatch (84) | 2009-2012 | Added the option to enable 'Screen Always on' since | T
+- Movie DB (83) | 2009-2012 | This app has been updated by the community and | L
+- Viewster - Movies on Demand (83) | 2009-2012 | Watch full length movies, TV shows and clips on | G
+- iBeer Free (83) | 2009-2012 | Fulfill you need for beer with this app | G
+- Top Stocks (83) | 2009-2012 | Top Stocks delivers real-time stock market information with prices | G
+- SecuStore (83) | 2009-2012 | SecuStore enables you to safely store sensitve data like | L
+- Halo Stats (83) | 2009-2012 | Look up information on any Halo Reach player using | G
+- Google Latitude Assistant (82) | 2009-2012 | Keep your Google Latitude location updated using this application | P
+- Infowars (82) | 2009-2012 | Because there is a war on for your mind! | G
+- Forums (Tapatalk Powered) (82) | 2009-2012 | "Browsing online forums using the Forums app by comparison | P
+- VLC Remote Free (81) | 2009-2012 | VLC Remote does not work with VLC 2.00 Unfortunately | L
+- Star Trek Communicator (81) | 2009-2012 | Use your webOS phone to chat with the crew | G
+- Death By Caffeine (81) | 2009-2012 | Now featuring Twitter, Email, and SMS integration! "Death By | T
+- CL USB Sync (80) | 2009-2012 | Two-way synchronization of PC contacts, calendar, tasks and memos | L
+- SmartRunner Pro (80) | 2009-2012 | SMARTRUNNER INCL VOICE! SmartRunner - the most popular free | L
+- ZenSearch - Craigslist Mobile Browser (80) | 2009-2012 | Searching Craigslist has never been this simple - with | A
+- gpsDashboard Free (80) | 2009-2012 | You can now view the data while any other | L
+- Skype (80) | 2009-2012 | Once downloaded, Skype will be available from the Phone | L
+- Smart Office P (80) | 2009-2012 | View, create, edit and share Microsoft® office documents on | L
+- iFart Free (79) | 2009-2012 | iFart is an application that play fart sounds, it's | G
+- Poke A Beaver (79) | 2009-2012 | Poke a Beaver brings a cartoonish beaver to life | G
+- What's for Dinner? Premium - Cookbook (79) | 2009-2012 | If you like "What's for Dinner?" Lite, you're going | T
+- AudiophileHDPro (79) | 2009-2012 | Audiophile has come a long way. With this new | L
+- Schpeckbert (78) | 2009-2012 | Meet Schpeckbert! The obese little wobble-fella that likes to | G
+- Guardian Zeitgeist (78) | 2009-2012 | The Guardian newspaper, and guardian.co.uk, are ecognised for their | G
+- Quick Post (78) | 2009-2012 | From the creator of Music Player (Remix) & GeoStrings | P
+- Gun Shooter (77) | 2009-2012 | Gun Shooter lets you fire your favorite weapon! Pick | G
+- Fidelity Market Monitor (77) | 2009-2012 | Keep the market at your fingertips with the Fidelity | G
+- ReadOnTouch PRO (77) | 2009-2012 | --- Finally available in German & French --- No | L
+- Your First Android App (76) | 2009-2012 | Learn how to create your very own android apps! | B
+- Turtleling (76) | 2009-2012 | Turtleling is the app that features the magical turtle | G
+- Awesome Sayings for Free (76) | 2009-2012 | Awesome Sayings Wallpaper features a wide range of fun | G
+- iTunes Search Premium (76) | 2009-2012 | Search through all or a specific iTunes Store. You | A
+- Scratcha (76) | 2009-2012 | Scratcha is a virtual turntable! Use your fingers and | N
+- Marine Compass (76) | 2009-2012 | A simple marine compass : move your phone in | N
+- Clipboard for webOS (76) | 2009-2012 | If you do a lot of copying & pasting | L
+- Call your boy/girlfriend (76) | 2009-2012 | Just select if you have a boyfriend or a | L
+- iStoryBooks Free (75) | 2009-2012 | This is the FREE version of iStoryBooks with 2 | G
+- BHomePro - UPnP Media Player (75) | 2009-2012 | With this UPnP/DLNA-Client you can connect to your local | L
+- Commander (75) | 2009-2012 | Commander - file manager with ability to copy/rename/move/create/delete single | L
+- webOnEx Touchpad (74) | 2009-2012 | Need to keep refreshing and seeing a website while | L
+- Weather Dashboard for Touchpad (74) | 2009-2012 | Weather Dashboard is a webOS dashboard application that displays | L
+- Asian Centerfolds (73) | 2009-2012 | Asian Centerfolds are here for your Palm phone Japan | G
+- Lyrix (73) | 2009-2012 | Lyrix is a deep dive into the world of | N
+- Casa (73) | 2009-2012 | Experience Picasa™ Web Albums natively on your webOS device | L
+- Astronomy Picture of the Day (73) | 2009-2012 | Discover the cosmos! Each day a different image or | G
+- World Time Lite (73) | 2009-2012 | World Time Lite & World Time Pro are the | A
+- TED HD (73) | 2009-2012 | This is an in progress beta. TED 2.0 for | G
+- Picture Tweet (73) | 2009-2012 | Upload pictures to your twitter account via Twitpic. Uses | P
+- Translator HD (73) | 2009-2012 | Translate super fast between 45 languages with the tap | A
+- Golden Playlist Trial Version (72) | 2009-2012 | Feel like music and videos on your webOS device? | L
+- Image Worker (Evaluation) (72) | 2009-2012 | Evaluation version for ImageWorker Pro Image enhancer tool: Zoom | L
+- Communities (72) | 2009-2012 | Online communities to the next level. Communities is the | P
+- tell my secret & Secret Out ! (71) | 2009-2012 | 6: 1, new comment system, choose ur icon 2 | P
+- Echo for Palm Desktop 6.2.2 (71) | 2009-2012 | This application is no longer for sale. We are | L
+- MousePad (71) | 2009-2012 | Added double tap and drag, sensitivity controls, and reduced | L
+- Complete Browser (71) | 2009-2012 | Complete Browser This is the most complete web browser | L
+- Fireplace HD (71) | 2009-2012 | Fireplace Free is a fireplace/torch/campfire in your pocket. Simply | G
+- Canuck TV (70) | 2009-2012 | When it comes to free online TV show streaming | G
+- ClearCard Trial (70) | 2009-2012 | One week fully functional trial Do you wish you | G
+- Wooter! (69) | 2009-2012 | Wooter combines the portals for woot, sellout, shirt, kids | L
+- Cool Tip Calculator (69) | 2009-2012 | App file size is now smaller The Cool Tip | A
+- HABLA! (69) | 2009-2012 | Habla! is webOs's on the go dictionary for Spanish | A
+- GolfPinFinder Golf GPS Demo (69) | 2009-2012 | Turn your phone into the ultimate Golf GPS distance | N
+- TripAdvisor (69) | 2009-2012 | Looking for great hotels or restaurants on the go? | L
+- The Weather Channel (69) | 2009-2012 | Get FREE, personalized weather information with the newest application | G
+- effektz (68) | 2009-2012 | Demo effects are computer-based real-time visual effects found in | G
+- 8tracks (68) | 2009-2012 | This app allows users to connect to the 8tracks | L
+- TIME Magazine (68) | 2009-2012 | Experience TIME magazine on the HP TouchPad. This app | G
+- Dropboxify HD (68) | 2009-2012 | Dropbox is the easiest way to sync and share | L
+- Data Manager (68) | 2009-2012 | Demo available in the App Catalog! Supports TouchPad and | N
+- GraphCalc (68) | 2009-2012 | GraphCalc is a graphing calculator app that allows you | A
+- incredible! (68) | 2009-2012 | 1 incredible! is Synergy for your social life. Consider | P
+- ESFx - Sound Effects (67) | 2009-2012 | PIXI SUPPORT ADDED; ESFx - Sound Effects, a collection | G
+- illusion Free (67) | 2009-2012 | Updates of 1.1.0: Add more categories; Display spinner when | G
+- Jonathan Cainer Horoscopes (67) | 2009-2012 | Daily, Weekly and Monthly Horoscopes from top astrologer, Jonathan | G
+- Tap Tempo (67) | 2009-2012 | This is a simple app that allows you to | N
+- Paper Mache (67) | 2009-2012 | Save web pages to read later. Pages are synced | L
+- Cardsender (67) | 2009-2012 | -- webOS 2.0 compatible - important background update "Cardsender" | L
+- Touch Surf (67) | 2009-2012 | Listed as Must Have App under SOCIAL category in | N
+- Most Wanted (67) | 2009-2012 | Due to changes in some of the data feeds | L
+- Weather Dashboard Lite (67) | 2009-2012 | Weather Dashboard Lite is a webOS dashboard application that | L
+- Groupon Mobile (66) | 2009-2012 | Quickly and easily access Groupon™ deals for your area | L
+- The Men Commandments (66) | 2009-2012 | "The Men Commandments" is one of the first apps | G
+- Multitouch Piano HD (66) | 2009-2012 | Multitouch Piano HD is the first choice when it | N
+- FTChinese (66) | 2009-2012 | 2 fixed bug: 读取过往内容时如果正好这一天没有内容(如节假日),会显示空白 Chinese only! Read FTChinese.com on | N
+- instagram viewer lite (66) | 2009-2012 | This is an instagram viewer. ALERT!!DO NOT DOWNLOAD ME | L
+- Flickr Addict Lite (66) | 2009-2012 | Flickr Addict Lite brings an almost unlimited number of | G
+- Adobe Reader (66) | 2009-2012 | Work with PDF files away from your desk with | L
+- deadOS? (66) | 2009-2012 | webOS is dead. Or, is it? Can HP pull | G
+- Noise Countdown (66) | 2009-2012 | Small timer application. It will remember your last time | T
+- P2Snippets (66) | 2009-2012 | Trying to highlight more than a few words of | N
+- Classic Emulator (66) | 2009-2012 | Classic is Palm OS emulator for Pre/Pixi. It complements | L
+- MoreStocks (65) | 2009-2012 | Real-time quotes, a stock ticker, advanced fullscreen charts and | G
+- Song ID (65) | 2009-2012 | Song ID will tell you the artist and the | A
+- MP3 Tunes for WebOS (65) | 2009-2012 | MUST HAVE OR CREATE ACCOUNT... THIS APP IS A | L
+- Turn the Dial Radio Directory (65) | 2009-2012 | !!!!!DOES NOT STREAM INTERNET RADIO!!!!! Turn the Dial is | G
+- Wallpaper (65) | 2009-2012 | Beautiful wallpapers for your Palm! For FREE! | G
+- App Catalog Update (65) | 2009-2012 | Installs certificate needed to maintain proper system function after | L
+- Jotter (65) | 2009-2012 | Conquer forgetfulness! Jot down quick notes that are seamlessly | T
+- Eponyms for WebOS (65) | 2009-2012 | Over 1,700 common and obscure medical eponyms (e.g., Rovsing's | B
+- GolfPinFinder Golf GPS (65) | 2009-2012 | Turn your phone into the ultimate Golf GPS distance | N
+- Weather Window Lite (65) | 2009-2012 | Check out this lite version before going full! Weather | L
+- Meuh Box (64) | 2009-2012 | 4.5: New feature >Brush options, ... Meuh Box is | G
+- Ideal Weight (64) | 2009-2012 | S inches/lb and m/Kg for the rest of the | T
+- APPY Geek (64) | 2009-2012 | APPY GEEK is a specially designed app for technology | G
+- Forbes.com (64) | 2009-2012 | (Submitted for US only) The latest business news, financial | G
+- Multi Message Lite (64) | 2009-2012 | webOS 2.x compatible! GROUP SMS/EMAIL MESSAGING and 20 QUICK | L
+- Squeeze Control (64) | 2009-2012 | 1 Remote control app for the SqueezeBox system on | N
+- Taxi Magic (64) | 2009-2012 | Need a taxi? Just tap a button. Taxi Magic | L
+- iStoryBooks (63) | 2009-2012 | A COLLECTION OF 19 CHILDREN'S PICTURE BOOKS WITH PROFESSIONAL | G
+- What's Shaking (63) | 2009-2012 | Find out where the latest earthquakes are occurring across | L
+- Internalz File Manager (63) | 2009-2012 | Wouldn't you like to be able to move around | L
+- US Yellowpages Search (63) | 2009-2012 | Yellowbook.com Mobile business search helps you find local businesses | A
+- iUS States Atlas (63) | 2009-2012 | 4.0- Key facts updated-.... iUS States Atlas is the | A
+- Test Your Reflexes (62) | 2009-2012 | This app tests how fast your reflexes are by | G
+- rad.io (62) | 2009-2012 | Listen to more than 4,000 radio stations, Podcasts and | G
+- Universe Web Browser (62) | 2009-2012 | The Universe Web Browser is your premier open source | L
+- Typewriter Beta (62) | 2009-2012 | A unique approach to text processing for the HP | L
+- Red/Green Color Blind Test (62) | 2009-2012 | Each image has a number, can you see it | N
+- Network Tools (62) | 2009-2012 | FREE set of network tools including My IP Address | B
+- MobPaper (62) | 2009-2012 | MobPaper gives free unlimited access to wallpapers perfectly sized | G
+- Dict.cc Translator (62) | 2009-2012 | Dict.cc is a famous English-German dictionary. Our App Dict.cc | A
+- NFL Scoreboard (62) | 2009-2012 | The perfect, free way to stay up to date | G
+- Cutting Board (61) | 2009-2012 | This application is a joke between friends. They said | G
+- QVC for HP TouchPad (61) | 2009-2012 | Shop on the go with the QVC for HP | L
+- Playlist-Lite (61) | 2009-2012 | Playlist is all about... creating playlists! Allows you to | L
+- TouchFeeds (61) | 2009-2012 | TouchFeeds is only recommended for devices running webOS 2.2.4 | L
+- LDS Tools (61) | 2009-2012 | LDS Tools is an official application of The Church | N
+- Wallpaper Switcharoo Demo (61) | 2009-2012 | This is the Demo version of the nifty "Wallpaper | G
+- Let Me Google That For You (61) | 2009-2012 | An amazing new app from a 15 year old | L
+- AlienRed (61) | 2009-2012 | Reddit browser and reader. Use reddit, just like you | P
+- NYAN CAT! (60) | 2009-2012 | NYAN NYAN NYAN! Now you can have Nyan Cat | G
+- Cable News (60) | 2009-2012 | An unofficial CNN app. This app lets you quickly | G
+- Camera Fun! (60) | 2009-2012 | Now with 99 items! Turn a boring photo into | G
+- Pronto Dial (60) | 2009-2012 | Pronto Dial allows you quickly dial, text, or email | L
+- Movie Diary (60) | 2009-2012 | Movie Diary lets you keep track of movies that | T
+- Scratchpad (60) | 2009-2012 | Use Scratchpad to jot down important notes for later | T
+- Only Free Apps (60) | 2009-2012 | Only Free Apps is a listing of the recent | L
+- USAF (United States Air Force) (60) | 2009-2012 | This app is great for anyone looking to learn | N
+- Neighborhood Guide (60) | 2009-2012 | Explore your neighborhood by finding Wikipedia locations around you | A
+- Clear Weather (60) | 2009-2012 | Simple and clear display of weather information from the | L
+- GiantBomb (59) | 2009-2012 | GiantBomb is a Palm webOS app for Whiskey Media's | G
+- 3D Dice (59) | 2009-2012 | 3D Dice is a simple dice. If you lost | G
+- Kama Sutra (59) | 2009-2012 | The Kama Sutra is the oldest and most notable | G
+- Net Speed (59) | 2009-2012 | Net Speed is a free and simple App to | L
+- Free URL to PDF (59) | 2009-2012 | Ever wish you could save a website on your | L
+- FillUps (59) | 2009-2012 | All, we are aware of the blank screen issue | T
+- WordPress (59) | 2009-2012 | WordPress for webOS enables you to manage your blog | B
+- PEOPLE Magazine (58) | 2009-2012 | Get your PEOPLE fix on your tablet with this | G
+- UPnP AV Player Free (58) | 2009-2012 | UPnP AV Player automatically discovers any UPnP Media Servers | L
+- WTF Net Slang Dictionary Free (58) | 2009-2012 | OMG... LOL... With the COOLEST graphics and topics such | A
+- SpeedTrack (58) | 2009-2012 | SpeedTrack is a free analog style Speedometer for your | L
+- 悦读 (58) | 2009-2012 | 9.5: 1. 更正了以下几个网站不能显示内容的问题: - 威锋网 - 锋客网 - 一五一十 | N
+- Tegi's Commander (58) | 2009-2012 | Tegi's Commander - A simple consumer-oriented two-pane file manager | T
+- Units (58) | 2009-2012 | Units is a simple unit conversion application | A
+- Audubon Birds (58) | 2009-2012 | The most comprehensive digital field guide to North American | L
+- Chat (58) | 2009-2012 | Now with photo galleries and picture messaging! Over 100,000 | P
+- Do I Need (58) | 2009-2012 | (Submitted for US only). Do I Need is built | A
+- Manga Reader (57) | 2009-2012 | Lese deine Lieblings-Mangas auf deinem Palm Pre oder Pixi | G
+- Dictionary Plus (57) | 2009-2012 | A free Dictionary app for the TouchPad that delivers | A
+- LOL: Cheezburger, FailBlog, and More! (57) | 2009-2012 | The latest update adds support for FMyLife, My Life | G
+- Eliza - talking bot (57) | 2009-2012 | Eliza is your talking bot always ready for a | A
+- palmSpot Video Contest (57) | 2009-2012 | Vote now to choose the winners! webOSroundup created the | G
+- Orchids and tropical flowers wallpaper (57) | 2009-2012 | V1.4.4 : Now with Users sent pictures. You want | N
+- Sunrise Sunset! Free (57) | 2009-2012 | Displays Dawn, Sunrise, Solar Noon, Sunset, Dusk times for | A
+- Fart Bomb! (56) | 2009-2012 | Re-enabled stealth mode WARNING! Ten nasty farts! This app | G
+- Stopwatch (56) | 2009-2012 | Simple and effective Stopwatch with millisecond precision and live | T
+- TMaps - DC (56) | 2009-2012 | BONUS 3 New Maps Added - DC Bus | N
+- My DataBank (55) | 2009-2012 | My DataBank is the most popular, customizable database application | T
+- Retune (55) | 2009-2012 | Retune is an iTunes remote, it allows you to | L
+- Flivr – Explore Flickr (55) | 2009-2012 | Flivr is an endless river of all of the | G
+- WebOS Musicbox (55) | 2009-2012 | This app use the music data base on music.google.cn.So | L
+- DoubanFM (55) | 2009-2012 | DoubanFM for TouchPad 基于豆瓣电台开放API接口打造的一款TouchPad音乐播放软件，打开就可以听歌。 | L
+- Fliq Tasks (55) | 2009-2012 | Sync to dos with your Windows PC or Mac! | T
+- Chat Free Demo (55) | 2009-2012 | This is only a placeholder for earlier demo users | P
+- Manga Reader HD (54) | 2009-2012 | Introduction price!!!! Next version: 3.99! Manga Reader HD provides | G
+- Homer Simpson Quotes (54) | 2009-2012 | Homer Simpson Quotes is a collection of famous quotes | G
+- Tiger Woods' Mistresses (54) | 2009-2012 | Tiger Woods cheated on his wife!!! He shagged all | G
+- Air Horn Ultimate (54) | 2009-2012 | A fun little air horn app for your entertainment | G
+- Where To Eat? - GPS Restaurants Finder (54) | 2009-2012 | No matter where you are in the world, WhereToEat | A
+- Koto Player (54) | 2009-2012 | Koto Player, the music player built for webOS 2.0+ | L
+- The Bieber (54) | 2009-2012 | Girls scream for him, girls and guys love his | G
+- Pix (54) | 2009-2012 | Perfect for doing | T
+- iFixit (54) | 2009-2012 | iFixit — the free repair manual! Thousands of step-by-step | L
+- Star Wars Weather (54) | 2009-2012 | Now with Exhibition Mode! It was the most requested | G
+- TV Guide (53) | 2009-2012 | Kreactive offers a TV Guide of European TV channels | G
+- Bad Booty (53) | 2009-2012 | Version 1.1: Now available for Veer/Pixi, TouchPad, and Pre3! | G
+- Kiss My App (53) | 2009-2012 | Kiss My App is total entertainment! Lips animate as | G
+- Amazon Deals (53) | 2009-2012 | Amazon Deals offers the best deals currently running on | L
+- Notes HD (53) | 2009-2012 | - Take Notes - Attach Pictures to Your Notes | T
+- Torrent Remote (53) | 2009-2012 | Control uTorrent, Transmission, or Vuze from your phone. Play | L
+- Timesheet (53) | 2009-2012 | 0.2.10 Enable full screen and navigation for touchpad, added | B
+- Seafood Watch (53) | 2009-2012 | The Monterey Bay Aquarium Seafood Watch program helps consumers | N
+- Just Translator (53) | 2009-2012 | Support Just Type in webOS 2.x 1. It's using | A
+- ABC Trace Trial (52) | 2009-2012 | Now works with the TouchPad! ABC Trace Free is | L
+- Light (52) | 2009-2012 | Finally, a simple light worthy to be on your | L
+- Multitouch Piano (52) | 2009-2012 | DOUBLE KEYBOARD! You can now switch between playing one | N
+- gChords Free (52) | 2009-2012 | gChords Free is the beginning guitarist's chord encyclopedia, with | N
+- webOSroundup XL (52) | 2009-2012 | webOSroundup XL is the extra large version of the | G
+- 3001 Wisdom Quotes Free (52) | 2009-2012 | CAUTION... EXTREMELY INSPIRING AND ADDICTIVE! This PREMIUM application offers | G
+- Blackboard / Math! (51) | 2009-2012 | Practice your simple math operations (addition, subtraction, multiplication & | N
+- VLC Remote (51) | 2009-2012 | VLC Remote does not work with VLC 2.00 Unfortunately | L
+
+## Part 3. Windows Phone and Lumia: first-party software and named best lists (Windows Central, Microsoft's own lists of 2013 and 2014, the Windows Phone category of Wikipedia, the closing notices)
+
+- Kid's Corner | 2012-2016 | hand your phone over with only chosen apps | K? (closer look: Microsoft measured it and closed it for low use, so U)
+- Apps Corner | 2014-2017 | the same for any guest | K? (closer look: closed next, a headline says almost nobody used it, so U)
+- PhotoBeamer | 2012-2015 | scan a code, your photos appear on any screen | K (closer look: see notes, L)
+- Lumia Beamer | 2014-2015 | your whole phone screen on any browser | L
+- Lumia Storyteller | 2013-2015 | groups photos into stories on a map | L
+- Lumia Refocus | 2013-2015 | choose the sharp point after shooting | L
+- Lumia Cinemagraph | 2012-2016 | photo in which one part moves | L
+- Lumia Creative Studio | 2012-2016 | photo editor | L
+- Lumia Living Images | 2014-2016 | short moment before each photo | L
+- Lumia Panorama | 2011-2015 | wide photos | L
+- Lumia Video Uploader | 2013-2015 | sends video to YouTube | L
+- Nokia Smart Cam and Smart Shoot | 2012-2014 | removes passers-by, picks best faces | L
+- Nokia Camera, Pro Cam | 2013-2016 | hand control of the camera | L
+- Lumia Selfie, Glam Me | 2013-2016 | flattering self portraits | L
+- Lumia Gestures Beta | 2014-2015 | turn over to silence, lift to answer | L
+- Lumia Highlights | 2014-2015 | shows new functions of the phone | U
+- Lumia Motion Data | 2013-2016 | steps and places without asking | L
+- Nokia Treasure Tag | 2014-2015 | finds keys | L
+- Lumia Glance Background | 2013-2017 | picture on the sleeping screen | L
+- Nokia Play To | 2011-2015 | media to the television | L
+- App Highlights, App Social | 2012-2014 | friends recommend apps | P
+- Nokia Chat Beta | 2013-2015 | messages | P
+- Join Conference | 2013-2016 | dials you into meetings | B
+- Counters | 2012-2015 | minutes and data used | L
+- HERE City Lens | 2012-2015 | names of places over the camera view | L
+- HERE Drive+ | 2011-2016 | driving maps without a connection | L
+- HERE Maps | 2011-2016 | maps without a connection | L
+- HERE Transit | 2012-2016 | buses and trains | L
+- MixRadio | 2011-2016 | free music mixes, no account | L
+- Nokia Trailers | 2012-2015 | film trailers | G
+- JobLens | 2013-2015 | jobs seen through the camera | N
+- Local Scout | 2011-2014 | places to eat and see near you | A
+- Bing Vision | 2011-2015 | camera reads codes, text and covers | L
+- Bing Audio | 2010-2015 | names the song | L
+- Bing Get Me There | 2014-2016 | transit steps | L
+- Cortana on the phone | 2014-2020 | assistant with a notebook you can edit | A
+- Reminders by person | 2014-2020 | remind me when I next talk to her | L
+- People hub, Me tile, What's new | 2010-2015 | everything from one person in one place | P
+- Rooms | 2012-2015 | shared group space | P
+- Data Sense | 2012-2017 | mobile data used by each app | L
+- Battery Saver | 2012-2017 | power by app | L
+- Wi-Fi Sense | 2014-2016 | shares network passwords with friends | P
+- Driving Mode | 2013-2017 | silence and automatic answer in the car | L
+- Storage Sense | 2014-2019 | moves files to the card | L
+- Live Tiles | 2010-2020 | home screen that tells you things | L
+- Word Flow keyboard | 2014-2017 | types by sliding, very accurate | L
+- Internet Sharing | 2011-2019 | hotspot | L
+- Wallet hub | 2012-2017 | cards and passes | L
+- Office hub | 2010-2016 | documents | L
+- Xbox Music, Zune, Smart DJ | 2010-2017 | music and instant mixes | L
+- Photosynth | 2008-2017 | place built from many photos | L
+- Blink | 2013-2015 | burst that starts before the button | L
+- Microsoft Health | 2014-2019 | companion of the Band | T
+- Movie Creator Beta | 2014-2017 | easy films | L
+- Office Lens | 2014-2026 | scans paper | L
+- Lumia magnifier with RNIB | 2014-2017 | phone as reading glass | L
+- Files | 2014-now | file manager | L
+- Snap Attack | 2014-2017 | word game | G
+- Xim | 2014-2017 | friends' phones show the same photos in step | P
+- Foundbite | 2012-2017 | photo with the sound of the place | P
+- TipRanks | 2013-now | judges stock tips | L
+- SongArc | 2013-2018 | music game | G
+- Songza | 2011-2016 | music by moment of day | L
+- 6tag | 2013-2018 | Instagram client | P
+- 6snap | 2013-2014 | Snapchat client | P
+- Tubecast | 2013-2020 | YouTube to the television | L
+- MoliPlayer Pro | 2012-2015 | plays any video | L
+- Fhotoroom | 2010-2015 | photo editor | L
+- Fotor | 2012-now | photo editor | L
+- OneShot | 2013-2018 | camera with controls | L
+- ProShot | 2012-now | camera with controls | L
+- 4Bend HDR | 2013-2016 | joins four exposures | L
+- SophieLens HD | 2013-2016 | camera filters | L
+- Timelapse Pro | 2012-2016 | time lapse | L
+- Flashlite | 2011-2016 | torch | A
+- Shoppers Calculator | 2012-2016 | adds up discounts | A
+- Toshl Finance | 2012-now | spending | T
+- Baconit | 2011-2016 | Reddit client | P
+- Calculator 2 | 2012-2019 | calculator, one million downloads | A
+- Legimi | 2012-now | book reader | L
+- Skitch | 2012-2016 | arrows on photos | L
+- Windows Phone App Studio | 2013-2017 | make an app without code | L
+- Adaptxt | 2010-2014 | keyboard | L
+- Afrinolly | 2011-? | African films | G
+- AlterGeo | 2008-? | places and friends | P
+- AroundMe | 2008-now | what is near | A
+- Assistant by Speaktoit | 2011-2016 | voice assistant | A
+- CitySourced | 2009-2023 | report street faults | L
+- Cardmobili | 2009-? | store cards | L
+- ChatON | 2011-2015 | messages | P
+- Draw Something | 2012-now | game | G
+- Endomondo | 2007-2020 | sport tracks | T
+- Flitsmeister | 2011-now | speed cameras | L
+- Hike Messenger | 2012-2021 | messages | P
+- Hotspot Shield | 2008-now | private connection | L
+- Kinomap | 2009-now | cycling films | N
+- LinguaLeo | 2010-now | English lessons | L
+- Lumia Mail and Chat | 2008-2015 | mail | L
+- MixBit | 2013-2018 | short films | P
+- Mobli | 2010-2016 | photo network | P
+- Numbuster, Whoscall, Truecaller | 2010-now | who is calling | L
+- RockMyRun | 2011-now | music for running | L
+- Scoreloop | 2008-2013 | game scores | P
+- Skype Qik | 2014-2016 | video messages | P
+- Socialcam | 2011-2015 | video network | P
+- Soundtracker | 2009-2015 | music near you | P
+- Sleipnir | 2002-now | browser | L
+- Swarm | 2014-now | check in | P
+- TVCatchup | 2007-? | live television | G
+- UC Browser | 2004-now | browser | L
+- Upptalk | 2010-2016 | calls | P
+- Urbanspoon | 2006-2015 | shake for a restaurant | A
+- Wunderlist | 2011-2020 | lists | T
+- Yo | 2014-2016 | one word message | P
+
+## Part 4. Nokia Beta Labs (Symbian and MeeGo), from the labels and yearly lists on Nokia's blog
+
+- Nokia Bots | 2010-2012 | phone learns your alarm, silence and shortcuts | L
+- Nokia Situations | 2010-2013 | phone settings by place and time | L
+- Nokia Point & Find | 2008-2012 | point the camera, get facts | L
+- Nokia Feel | 2010 | say your mood, get things to do | U
+- Gig Finder | 2010-2013 | concerts from your music and place | L
+- Soundtrckr | 2009-2013 | radio with place | P
+- Wellness Diary | 2007-2011 | health diary | T
+- Sports Tracker | 2004-now | sport tracks | L
+- WidSets | 2006-2009 | small home screen programs | L
+- Swype for Symbian | 2010-2012 | slide to type | L
+- Java Runtime | 2010-2012 | runs older programs | B
+- Ovi Calendar | 2010-2012 | calendar | T
+- Nokia Notifications | 2010-2011 | all missed things in one list | L
+- Nokia Sleeping Screen | 2011-2013 | picture and clock on the resting phone | L
+- Nokia Big Screen | 2011-2013 | phone on the television with a pad | L
+- Nokia Reader | 2011-2013 | feeds | L
+- Shoot and Tag | 2010-2011 | words on photos | L
+- Nokia Drop | 2011-2013 | send a page from computer to phone | L
+- Live View | 2011-2012 | places over the camera view | L
+- Nokia City Scene | 2011-2013 | walk in a city in 3D | L
+- 3D World Gaze | 2011-2012 | see through the earth to the other side | G
+- Nokia Nearby | 2012-2014 | places for simple phones | A
+- Nokia Weather Widget | 2012 | weather | A
+- eBuddy | 2003-2017 | several messengers in one | P
+- Mobile Web Server | 2006-2010 | your phone is a website | U
+- Nokia Sensor | 2005-2009 | meet people by Bluetooth | P
+- Nokia Lifeblog | 2004-2007 | diary made from your phone's own traces | L
+- Nokia Browser, Xpress | 2005-2015 | browser | L
+- Ovi Suite, Nokia Suite | 2009-2014 | phone and computer | L
+- N9 swipe, events view | 2011-2012 | whole phone by edge strokes | L
+
+## Part 5. webOS itself (loved functions named by users)
+
+- Just Type | 2010-2011 | type first, choose where it goes after | L
+- Synergy | 2009-2011 | joins contacts and calendars from everywhere | L
+- Cards and stacks | 2009-2011 | open things lie in piles | L
+- Exhibition | 2011 | clock and photos on the dock | L
+- Touch to Share | 2011 | tap phone to tablet to move a page | L
+- Preware patches | 2009-2012 | owners change how the phone behaves | N
+
+## Part 6. BlackBerry 10: first-party functions and a list of the 19 best apps
+
+- BlackBerry Hub | 2013-after 2022 | all messages of all kinds in one list | K (closer look: see notes, L)
+- Active Frames | 2013-2018 | running things shown small on the first screen | L
+- Peek | 2013-2018 | hold and look at the messages, then let go | L
+- BB10 keyboard | 2013-2018 | words float above the keys, flick up | L
+- Time Shift | 2013-2018 | best face from moments before | L
+- Story Maker | 2013-2018 | photos into films | L
+- BlackBerry Blend | 2014-2018 | phone on the computer | L
+- BlackBerry Travel | 2008-2015? | trip made from your mail | L
+- BlackBerry Remember | 2013-2018 | notes and tasks | T
+- BlackBerry Assistant | 2014-2018 | voice | A
+- BBM | 2005-2019 | messages | P
+- Balance | 2013-2018 | work and home kept apart | B
+- PicShop | 2012-2015 | photo editor | L
+- TuneIn | 2010-now | radio | L
+- ESPN ScoreCenter | 2009-2014 | scores | G
+- IM+ Pro | 2002-? | several messengers | P
+- AccuWeather | now | weather | L
+- Songza for BB10 | 2013-2016 | music | L
+- gNewsReader | 2012-2015 | feeds | L
+- Read later app (not named by the source) | 2013 | articles for later | L
+- Income and expense app (not named) | 2013 | spending | T
+- Recipes app (not named) | 2013 | recipes | A
+- Film times app (not named) | 2013 | cinema | A
+
+## Part 7. Google Glass: names of Glassware given by 9to5Google, TechRadar, FoneArena, iXBT (the gallery had 64)
+
+- Google Now | 2013-2015 | cards before you ask | A
+- Gmail, Hangouts, YouTube, Music, Google+ | 2013-2015 | parts of phone programs | L
+- Compass | 2013-2015 | the direction you look in | L
+- Stopwatch, Timer | 2013-2015 | time | A
+- Mini Games | 2014-2015 | games by head movement | G
+- Field Trip | 2012-2019 | tells you about places as you pass | K? (settled earlier in this project, L)
+- Word Lens | 2010-2015 | signs translated in the view | L
+- KitchMe, Allthecooks | 2013-2015 | recipe steps before your eyes | A
+- Star Chart | 2014-2015 | names the stars you look at | L
+- Shazam | 2014-2015 | names the song | L
+- musiXmatch | 2014-2015 | words of the song | L
+- Zombies, Run! | 2014-2015 | running story | G
+- Runtastic, Strava | 2013-2015 | sport | T
+- LynxFit | 2013-2014 | trainer in view | L
+- 94Fifty Basketball | 2014 | shots measured | N
+- Duolingo | 2014-2015 | language | L
+- The Guardian, CNN, NYT, Elle | 2013-2015 | news | G
+- Goal.com | 2014 | football | G
+- Livestream | 2014 | broadcast your view | P
+- Facebook, Twitter, Tumblr, Path, Foursquare | 2013-2015 | sharing | P
+- Pandora | 2014 | radio | L
+- MyRadar | 2014 | rain map | L
+- iGaranti | 2014 | bank | N
+- Tesco Grocery | 2015 | shopping | L
+- Augmedix | 2012-now | doctor's notes | B
+- Evernote | 2013-2015 | notes | T
+- Livestream lessons and SignForGlass | 2014 | signs | N
+
+## Part 8. Android Wear, Tizen watches and the first Apple Watch apps, Firefox OS
+
+- Google Fit count of repetitions | 2015-2020 | watch counts your lifts | K? (closer look: N, and living copies)
+- Google Maps for Apple Watch | 2015-2017, back 2020 | maps | L
+- Amazon for Apple Watch | 2015-2017 | shopping | U
+- eBay for Apple Watch | 2015-2017 | bids | U
+- Instagram for Apple Watch | 2015-2018 | photos | U
+- TripAdvisor for Apple Watch | 2015-2017 | places | U
+- Glances | 2015-2016 | small views | L
+- Time Travel | 2015-2018 | turn the crown to see later today | U
+- Digital Touch | 2015-now | send taps and heartbeats | P
+- Runtastic, Endomondo, MapMyRun on Wear | 2014-2020 | sport | L
+- Golfshot on Wear | 2015-now | golf | N
+- Together watch face | 2015-2016 | two friends share a face | P
+- S Voice | 2013-2020 | voice | A
+- Samsung Milk Music | 2014-2016 | radio | L
+- Galaxy Store for Tizen watches | 2013-2025 | faces and small apps, all closed September 2025 | L
+- Everything.me on Firefox OS | 2011-2015 | home screen that changes with the need | L
+- Firefox OS Marketplace | 2013-2018 | web apps | L
+
+Rows: 1182. A 94, B 33, G 318, K 2, K? 5, L 396, N 102, P 78, T 139, U 15. After the closer look none of the K and K? rows was kept.
+
+Not reached: about 2,250 webOS programs with few reviews, 1,082 webOS games (all G by the store's own shelf), the 255 Pebble programs in the sample from 2020 to 2026 (the platform is alive again; the first 130 were read, none was a dead product), Pebble programs below the 600 most loved, watch faces, and most of the 350,000 apps of the Windows Phone store, for which no copy was found.

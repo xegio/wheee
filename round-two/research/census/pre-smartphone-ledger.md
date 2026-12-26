@@ -1,0 +1,365 @@
+# Services from before smartphones: ledger
+
+By the researcher, 26 December 2026. One line per row: name | years | what it did | code.
+
+Codes: B business; P needs other people; L lives on; A assistant or phone does it when asked; U unwanted even then; T list, planner, tracker, reminder; N narrow; G game, catalogue or pure content; K keep; K? unsure.
+
+There is no single register for this field, so the rows were put together from several. Each part says where its rows came from. "?" in the years means the source did not say. **"m" after a code means the row was added from the researcher's general knowledge and not from an opened list**, so its years and wording are unchecked. Rows in the source categories that are standards, protocols, companies' switchgear, people or court cases were not services and were left out; they are not counted.
+
+## Part 1. Teletext (DBpedia copy of the Wikipedia category, and Wikipedia's Ceefax, Teletext Ltd and Aertel pages)
+
+- Ceefax | 1974-2012 | BBC news, sport, weather as numbered television pages | K
+- Teletext Ltd (ITV, Channel 4) | 1993-2009 | same on commercial television, with adverts | K
+- ORACLE | 1974-1992 | first commercial teletext in Britain | L
+- 4-Tel / FourText | 1982-2000s | Channel 4 programme back-up pages | G
+- RTE Aertel | 1987-2023 | Irish teletext | K
+- TG4 Teacs | ?-? | Irish-language teletext | G
+- Pages from Ceefax | 1980-2012 | pages that turned by themselves with music | K?
+- ITV Nightscreen | 1998-2021 | overnight self-turning promotion pages | G
+- Jobfinder (ITV) | 1980s-1990s | overnight job vacancy pages | L
+- Digitiser | 1993-2003 | loved daily games magazine in teletext | G
+- GameCentral | 2003- | its successor, lives as a website | L
+- Planet Sound | 1997-2009 | tersely written music reviews | G
+- Park Avenue | 1990s | teletext soap opera, a page a day | G
+- Bamboozle! | 1990s-2009 | quiz played with the coloured keys | G
+- Turner the Worm | 1990s | daily cartoon | G m
+- Teletext Holidays | 1990s- | last-minute holiday deals by page | L
+- Teletext lottery results page 555 | 1994-2012 | lottery numbers | L
+- Ceefax horse racing 660 | ?-2012 | racing cards | L
+- Ceefax football 302 | ?-2012 | live scores, the page left open | L
+- Ceefax subtitles 888 | 1979- | subtitles | L
+- Ceefax flight arrivals | ?-2012 | arrivals at British airports | L
+- Ceefax recipes | 1980s | a recipe to copy down | L
+- Ceefax advent calendar | ?-2012 | a door a day | G
+- Newsround 570 | ?-2012 | children's news | L
+- Radio Times Extra / Teletext Extra | 2006-? | on-screen listings from Teletext Ltd | L
+- Teletext on 4 | 2003-2009 | Channel 4's pages by Teletext Ltd | L
+- FiveText | 1997-2011 | Channel 5's pages | L
+- Sky Text | ?-2013 | Sky's pages | L
+- BBC Red Button text | 1999- | successor to Ceefax, saved in 2020 after protest | L
+- Teefax | 2016- | hobby teletext for the Raspberry Pi | N
+- NMS Ceefax | 2020s- | one man's recreation from BBC feeds | N
+- NOS Teletekst | 1980- | Dutch teletext, 690,000 app users a day | L
+- SVT Text | 1979- | Swedish teletext | L
+- ARD Text / ZDFtext | 1980- | German teletext | L
+- ORF Teletext | 1980- | Austrian teletext | L
+- SWISS TXT / Teletext | 1980s- | Swiss teletext | L
+- Televideo (RAI) | 1984- | Italian teletext | L
+- Mediavideo | 1997-2022 | Italian commercial teletext | L
+- VRT Teletekst | 1980-2016 | Flemish teletext, 576,000 a day in 2010 | K
+- VTM teletext | ?-2014 | Flemish commercial teletext | L
+- RTL Text (Netherlands) | ?-2017 | commercial teletext | L
+- SBS/Veronica/Net5 text | ?-2018 | commercial teletext | L
+- Teletext CT | 1988- | Czech teletext | L
+- Sbectel | ?-? | Welsh teletext | L
+- TVNZ Teletext | 1984-2013 | New Zealand teletext | K?
+- Austext | 1977-2009 | Australian teletext | K?
+- MediaCorp Teletext | 1983-2013 | Singapore teletext | K?
+- Infonet (teletext) | ?-? | Gulf region pages | L
+- Electra | 1982-1993 | American teletext on a cable station | U
+- ExtraVision (CBS) | 1983-1986 | American network teletext | U
+- NBC Teletext | 1983-1985 | American network teletext | U
+- Antiope | 1976-1990s | French teletext | U
+- Telidon | 1978-1985 | Canadian picture teletext | U
+- JTES / Japanese text broadcasting | 1985-2000s | Japanese teletext | L
+- NexTView | 1997-2013 | programme guide inside teletext | L
+- Programme Delivery Control | 1990s-2012 | recorder starts when the show really starts | L
+- VideoPlus / ShowView | 1990s-2000s | type a number, recorder records it | L m
+- Same-language subtitling | 1996- | karaoke subtitles teach reading | L
+- Mediagate/Sports Plus Network | ?-? | sports pages | L
+
+## Part 2. Videotex and early online services for the home (DBpedia categories; Wikipedia pages for Prestel and Minitel)
+
+- Minitel | 1982-2012 | free terminal, thousands of pay-by-minute services | L
+- Prestel | 1979-1994 | British viewdata by telephone and television | U
+- Micronet 800 | 1983-1991 | home computer club on Prestel, 10,000 members | P
+- Homelink (Nottingham Building Society) | 1982-? | home banking on Prestel | L
+- HOBS (Bank of Scotland) | 1985-? | home banking | L
+- Prestel Teleshopping | 1980s | catalogue orders by screen | L
+- Prestel CitiService | 1980s | share prices | L
+- Bildschirmtext | 1983-2001 | German videotex | L
+- Beltel | 1980s-1999 | South African videotex, home banking | L
+- Captain | 1984-2002 | Japanese videotex | U
+- Viewtron | 1983-1986 | American newspaper on a home terminal | U
+- AT&T Sceptre | 1983-1986 | the terminal for it | U
+- Microtex 666 | 1980s | Finnish/Greek-type club on Viatel, Australia | N
+- Alex | 1988-1994 | Bell Canada's videotex | U
+- Singapore Teleview | 1990-? | pictures and services by phone line | U
+- Boston CitiNet | 1980s | free city information by modem | L
+- Bistel | 1980s | Belgian government news | B
+- MUPID | 1980s | Austrian terminal | N
+- Genesis Storytime | 1980s | picture stories by modem | G
+- National Videotex Network | 1990s | American videotex | U
+- StarText | 1982-1997 | newspaper by modem, Fort Worth | L
+- X*Press X*Change | 1980s-1990s | news wires down the cable to a home computer | L
+- PlayCable | 1980-1983 | games down the television cable | G
+- GameLine | 1983-1984 | games by phone line | G
+- Community Memory | 1973-1990s | public notice board on terminals | P
+- The Source | 1979-1989 | online service | L
+- CompuServe | 1969-2009 | online service and forums | P
+- GEnie | 1985-1999 | online service and forums | P
+- Delphi | 1983- | online service and forums | P
+- Prodigy | 1984-2001 | family online service | L
+- Quantum Link | 1985-1995 | online service for one home computer | P
+- PlayNET | 1984-1987 | online games and chat | P
+- AppleLink | 1985-1997 | Apple's network | B
+- Compunet | 1984-1993 | British online service | P
+- CIX | 1987- | British conferencing | P
+- The WELL | 1985- | conferencing | P
+- BIX | 1985-1995 | magazine's conferencing | P
+- FidoNet | 1984- | mail between bulletin boards | P
+- MCI Mail | 1983-2003 | e-mail, also printed and posted | L
+- Telecom Gold | 1982-1996 | e-mail | B
+- Dow Jones News/Retrieval | 1974- | business news | B
+- Dialog | 1966- | research databases | B
+- Academic American Encyclopedia online | 1980s | encyclopaedia by modem | L
+- 3611 / l'annuaire electronique | 1983-2012 | find anyone's number by name and town | K?
+- 3617 ANNU / 36 15 ANNU | ?-2012 | who has this number | L
+- 3615 SNCF | 1980s-2012 | train times and seats | L
+- 3614 / 3615 bank services | 1980s-2012 | see the account | L
+- 3614 catalogue orders (La Redoute and others) | 1980s-2012 | mail order | L m
+- 3615 ULLA, ALINE, SEXTEL, 3615 GPH | 1985-2012 | erotic chat | P
+- 3615 CRAC J | 1980s | games and chat | P
+- 3615 SM (Serveur medical) | 1980s | doctors answer, and chat | A
+- 3614 RAVEL | 1987-2000s | choose a university place | L
+- 3615 exam results | 1980s-2012 | baccalaureate results | L
+- 3615 PERENOEL | ?-2012 | a letter to Father Christmas | L
+- 3615 ETAJV | 1990s | game solutions by the minute | A
+- 3615 M6 / Quizz Coeur | 1990s | television quizzes with prizes | G
+- 3615 PARIS (tennis courts) | 1980s-2012 | book a city tennis court | L
+- 3615 share prices | 1980s-2012 | stock exchange | L
+- 3615 YAHOO / ALTAVISTA | 2000-? | the web read on a text screen | L
+- 3618 MIAMI | 1980s-2014 | Minitel to Minitel typing, used by deaf people | P
+- 3615 weather | 1980s-2012 | forecast | L m
+- 3615 horoscope | 1980s-2012 | horoscope | A m
+- 3615 small adverts | 1980s-2012 | buy and sell | P m
+- 3615 recipes | 1980s-2012 | recipes | A m
+- 3615 homework help | 1980s-2012 | teacher answers | A m
+
+## Part 3. Recorded and live telephone services (Light Straw's page on Post Office services; Hansard 1968; Vice; MEL; Mental Floss; textfiles.com; DBpedia; Japanese Wikipedia)
+
+- Speaking Clock (TIM) | 1936- | the time | L
+- Post Office weather service | 1956-? | regional forecast by phone | L
+- Test Match (UMP) | 1956-? | cricket score | L
+- Road weather service | 1957-? | state of the roads within 50 miles | L
+- Recipe service | 1961-? | today's recipe read out | A
+- Teletourist | ?-? | what is on in London today | A
+- Dial-a-Disc | 1966-1980s | one pop record a night | L
+- Starline | 1980s | horoscope | A
+- Telecom TV schedule, Leeds and Manchester | 1980s | tonight's television | L
+- Telecom stock report | 1980s | share prices | L
+- Telecom sports report / racing bulletin | 1980s | results | L
+- Telecom travel line | 1980s | trains and roads | L
+- Moviefone (777-FILM) | 1989-2014 | film times by keypad | L
+- 1-800-FANDANGO | 2000- | film times and tickets | L
+- Time and temperature lines | 1930s- | bank-sponsored time and temperature | L
+- POPCORN (Northern California) | ?-2007 | the time | L
+- Naval Observatory and NIST lines | ?- | exact time | L
+- Surf line, Oahu | ?- | wave report | L
+- Free Sports Call | ?-? | scores and odds | L
+- 1-800-COLLECT | 1993- | reversed-charge call | K?
+- 1-800-CALL-ATT | 1990s- | reversed-charge call | K?
+- 0800 Reverse | about 2000-2024 | call home with no money or credit | K
+- MUMDAD (0800 686323) | ?-? | same, for children | K?
+- 1800 Reverse | ?-? | same, in Australia | K? m
+- Dial-a-Shuttle | 1980s | listen to the space mission live | L
+- Indy 500 pit crew line | early 1990s | hear drivers and pits, explained | L
+- Fresh Prince line | 1989 | two-minute daily message, 100,000 calls a week | G
+- Dial Jose (Canseco) | 1989 | a baseball star talks | G
+- The Corey hotline | 1980s | teenage idols' news | G
+- Hulk Hogan, He-Man, Al Lewis, Warrant lines | 1980s-1990s | messages from the famous | G
+- Psychic Friends Network | 1991-1998 | paid fortune teller, over $140 million a year | A
+- Kitty, First Lady of Basketball | 1991 | betting tips | U
+- Larry the Lobster, Robin, A-Team, Nightline votes | 1980-1988 | vote by paid call | P
+- Ask President Carter | 1977 | question for the president | P
+- 976 joke lines / Dial-a-Joke | 1970s-1990s | a joke | A
+- Dial-a-Prayer | 1950s- | a prayer | L m
+- Dial-a-Story | 1970s- | a children's story, from libraries | L m
+- Dial-a-Poem | 1969- | a poem | L m
+- Santa line | 1980s- | Father Christmas speaks | L m
+- Phone sex lines | 1980s- | talk by the minute | P
+- NiteFlirt | 1999- | same as a marketplace | P
+- 411 / directory enquiries | 1900s- | an operator finds a number | L
+- 118 118 (UK) | 2002- | number and any question by voice or text | A
+- 1-800-FREE-411 | 2005-? | free number search with adverts | A
+- 800-The-Info (AT&T) | 2007-? | same | A
+- GOOG-411 | 2007-2010 | speak a business, be connected | A
+- Tellme (800-555-TELL) | 1999-2010s | weather, news, taxis by speaking | A
+- Dial Directions | 2007-? | say two streets, get directions by text | A m
+- Jott | 2006-2011 | speak, get text by e-mail | A
+- reQall | 2007-? | speak a reminder | T m
+- LucyPhone | 2009-? | waits on hold and rings you back | L
+- BringO / NoPhoneTrees | 2007-? | gets through the menu for you | L m
+- Airfone | 1984-2008 | telephone in the aeroplane seat | L
+- Telecommunications relay | 1970s- | operator speaks for deaf callers | L
+- STS relay | 1997- | operator repeats for unclear speech | N
+- Tel-Med | 1970s-1990s | taped health talks by number | A m
+- Butterball line | 1981- | turkey advice | L m
+- Homework hotlines | 1980s- | teacher answers | A m
+- Telephone wake-up call | 1930s- | operator rings at the time | L
+- Bell company Newslines | 1980s | company news | B
+- Dial-a-Girl, Sydney | 1988 | adult line | P
+- Telephone newspaper (Telefon Hirmondo) | 1893-1944 | news and music all day by wire | L
+- Araldo Telefonico | 1910-1922, later | same, in Rome | L
+- United States Telephone Herald | 1909-1913 | same, in America | U
+- Theatrophone | 1890-1932 | opera down the telephone | L
+- Electrophone | 1895-1926 | theatre and church by telephone | L
+- Musolaphone | 1912-1914 | music by wire | L
+- Tel-musici | 1909-1914 | records played down the line on request | L
+- Tellevent | 1906-1908 | theatre by telephone in Detroit | U
+- Grapevine radio | 1930s | one radio shared by wires | P
+- Kol Mevaser | 1990s- | Yiddish news by phone | L
+- Copenhagen Telephone Kiosks | 1896- | kiosks that sold time, news and calls | L
+- Internet Party Line | ?-? | group telephone chat | P
+- Chat lines | 1980s- | strangers talk | P
+- 1-5-7-1 / Call Minder | 1990s- | network answering machine | L
+- Ring back when free | 1980s- | rings when the busy line is free | K?
+- Last-call return (1471, *69) | 1990s- | who rang | L
+- Speak To Tweet | 2011-? | speak a post when the internet is cut | N
+- StarStar Mobile | 2012-? | star code instead of a number | B
+- Visual voicemail | 2007- | choose which message to hear | L
+- Dial Q2 news and advice lines | 1989-2014 | paid information lines | A
+- Dial Q2 two-shot lines | 1989-1992 | talk to strangers | P
+- Dengon Dial | 1986-2016 | public voice mailboxes | P
+- 177 weather (Japan) | 1955-2025 | forecast by phone | L m
+- 117 time (Japan) | 1955- | the time | L m
+- Children's telephone question room (TBS) | 1964-2015 | experts answer children's questions | A
+- Wind phone (Kaze no Denwa) | 2010- | an unconnected phone for talking to the dead | N
+- Genuine telegram (Deutsche Post) | ?-2022 | words delivered on paper the same day | L
+- Telekom 11833 | ?-2024 | German number search | L
+- Time announcement (Germany) | ?- | the time | L
+
+## Part 4. Questions by text and early mobile services in the West (DBpedia categories: knowledge markets, text questions, mobile content, calling features)
+
+- ChaCha | 2006-2016 | text any question, a person answers | A
+- AQA 63336 / 63336 | 2004-? | same, Britain, one pound | A
+- Texperts (82ASK) | 2003-2008 | same, bought by kgb | A
+- kgb 542542 | 2009-? | same, America | A
+- AskMeNow | 2005-? | same | A
+- Ask Ontario | ?-? | librarians answer by chat | A
+- Google SMS | 2004-2013 | weather, scores by text | A m
+- 4INFO | 2004-? | scores and news by text | L m
+- Google Answers | 2002-2006 | paid researcher answers | A
+- Uclue | 2007-? | its researchers carry on | A
+- Aardvark | 2008-2011 | asks friends of friends | P
+- Askville | 2006-2013 | questions among strangers | P
+- MSN QnA | 2006-2009 | questions among strangers | P
+- Mahalo | 2007-2014 | hand-made search answers | A
+- Hunch | 2009-2014 | decides for you from questions | A
+- Quamut | 2007-? | how-to cards | L
+- Google Helpouts | 2013-2015 | paid live help by video | P
+- 3form | 1990s-? | problems solved by strangers | P
+- Bitzi | 2001-2013 | what is this file | N
+- Shazam 2580 | 2002- | name this song by phone | L m
+- Modo | 2000 | pocket city guide by pager network | L
+- PocketGenie | 1990s | web extracts on two-way pagers | L
+- Timex Datalink | 1994-? | watch loaded from the screen | L
+- Pagers | 1950s- | be reachable without a phone | L
+- SkyTel, PageWriter, RIM Interactive Pager | 1990s-2000s | two-way pager mail | L
+- News, scores and weather by pager | 1990s | headlines by pager | L m
+- AT&T mMode | 2002-2004 | American copy of i-mode | L
+- Djuice | 2000s | youth tariff with content | B
+- Club Nokia | 1997-2007 | ringtones, logos, tips | G
+- Vodafone live! | 2002-2010s | portal | L m
+- WAP portals (Wapworld, Genie, mviva) | 1999-2005 | small web pages | L
+- Monilink | 2006-? | bank balance on old phones | L
+- QRpedia | 2011- | museum label in your language | L
+- HP ePrint | 2010-2020s | print by e-mail | L
+- Cell information display | 1990s-2000s | name of the area on the idle screen | K?
+- SMS alerts from councils (toilet finder SatLav, Cabwise) | 2000s | nearest toilet or cab by text | L m
+- Orange Wednesdays | 2004-2015 | two cinema tickets for one | B m
+- BT Text to landline | 2000s- | text read aloud by phone | L m
+- SpinVox | 2003-2010s | voicemail as text | L m
+- Fake incoming call | 2000s- | excuse to leave | L
+- YouMail | 2007- | better voicemail | L
+- mysms | 2010- | texts on the computer | L
+- Wadja | 2006-? | free texts and social network | P
+- Celltick | 2000- | headlines on the idle screen | B
+- Shorts in Motion | 2000s | films for phones | G
+- ITV Mobile | 2000s | television content | G
+- Text roulette | 2010s | text a stranger | P
+- Texts From Last Night | 2009- | funny texts | G
+- Textecution | 2009-? | no texting above ten miles an hour | L
+- NumberSync | 2015- | one number on several devices | L
+- Artemis, Ricochet, Palm.net, Mobitex | 1994-2010s | early wireless internet | L
+
+## Part 5. Japan: i-mode, EZweb and the telephones (DBpedia Japanese categories i-mode, mobile phone, NTT services; ITmedia; Docomo; Netorabo)
+
+- i-mode mail | 1999-2026 | mail on the phone | L
+- i-mode menu sites | 1999-2026 | small paid sites on the phone bill | L
+- i-appli | 2001-2026 | small programs | L
+- i-channel | 2005-2026 | headlines running on the idle screen | K?
+- i-concier | 2008-2023 | butler that speaks first | A
+- i-area | 2001-2010s | shops and weather where you are | L
+- i-shot | 2002-2010s | photo by mail | L
+- i-motion | 2001-2010s | video clips | L
+- i-mode FeliCa / Osaifu-Keitai | 2004- | phone as wallet | L
+- Toruca | 2005-2010s | touch a poster, keep the coupon | L m
+- i-Bodymo | 2010s | steps and health | T
+- i-mode.net / Docomo web mail | 2009-2010s | phone mail on a computer | L
+- Voice-input mail (onsei nyuryoku mail) | 2008-2010s | speak a mail, servers write it | L
+- Doco-demo Issho / i-mode mo issho | 2000s | a pet that talks | G
+- Tokusuru Menu | 2000s | sweepstakes | G
+- Deco-mail | 2004-2010s | moving pictures in mail | P
+- i-mode emoji | 1999- | picture characters | L
+- Everystar | 2010- | stories by readers | P
+- Docomo Community | 2000s | groups | P
+- Chaku-melo | 1996-2010s | ringing tunes | G
+- Chaku-uta / Recochoku | 2002-2016 | ringing songs | G
+- Chaku-moji | 2006-2020s | short text shown while it rings: why I call | K? m
+- Melody Call | 2003- | song for the caller | G m
+- Chara-den | 2004-? | cartoon face in video calls | L m
+- 2in1 | 2007-? | two numbers in one phone | L
+- Imadoko Search | 2006- | where is my child | L
+- Phone search service (o-sagashi) | 2007- | find the lost phone | L
+- O-tayori Photo | 2010-? | photos to grandmother's frame | L
+- IC move service | ?-? | moves the wallet to the new phone | L
+- LISMO | 2006-2010s | music and song names | L
+- EZ Naviwalk | 2003- | walking directions | L m
+- One-seg television | 2006- | television on the phone | L
+- NHK One-seg 2 | 2009-? | own programmes for it | G
+- NAVITIME on old phones | 2001- | trains and walking | L
+- Yapoos! | 2001-2007 | diary by mail with picture | L
+- Prof sites | 2000s | self-introduction page | P
+- Real-time diary | 2000s | short posts | P
+- Mobile novels | 2000s | stories by instalment | G
+- Haiku no Kanzume | 2000s | haiku by phone | G
+- Mazete yo Nama Voice | 2000s | radio show by phone | G
+- Mini-Mag | 2000s | mail magazines for phones | L
+- Boku no Pantsu | 2000s | hang out the washing, a small game | G
+- Tetris and other flat-rate games | 2000s | games | G
+- Mobile Suica | 2006- | train pass | L
+- Moshi-moshi Pit | 2000s | booth to telephone in peace | L
+- Fake incoming call (Japan) | 2000s | to leave, or on a dark street | L
+- Raku-Raku Phone slow voice | about 2006- | slows the caller's speech live | K
+- Raku-Raku clear voice | about 2006- | sharpens the caller in noise | L
+- Mieru Denwa | 2016-2024 | the caller's words as text | L
+- Infrared exchange | 2000s | swap addresses by pointing | L
+- Public mode (drive mode) | 2000s- | tells callers you are driving | L
+- Disaster message board and 171 | 1998- | I am safe | L
+- Koe no Takuhaibin | 2011-? | a voice message delivered | L m
+- Hanashite Honyaku | 2012-? | calls translated | L m
+- Hello Page | 1890-2023 | paper book of people's numbers | K?
+- Town Page | 1890-2026 | yellow pages | L
+
+## Part 6. India, Africa, other phone-only services (DBpedia; GSMA and DFID papers; general knowledge). The Indian text and voice services are triaged row by row in the ledger india-sea-ledger.md, part 5, and are not repeated or counted here
+
+- Nokia Life (Life Tools) | 2009-2013 | farming, health, English by text | L
+- BBC Janala | 2009-2017 | three-minute English lessons by phone call | L
+- Reuters Market Light | 2007-2010s | crop prices by text | N
+- Mxit | 2005-2016 | chat on cheap phones | P m
+- 2go | 2007- | chat on cheap phones | P m
+- SMS GupShup | 2007- | groups by text, now for businesses | P m
+- Bultoo Radio | 2010s | radio by phone in India | L
+- Question Box | 2007-? | press a button, a person answers | A m
+- Freedom Fone | 2000s | build your own phone line | B m
+- CGNet Swara | 2010- | village news by voice | P m
+- Avaaj Otalo | 2008-? | farmers ask by phone | P m
+- Viamo 3-2-1 | 2010- | free facts by phone menu | L m
+- iCow | 2011-? | cow calendar by text | N m
+- mPedigree | 2007- | is this medicine real, by text | L m
+- Kan Khajura Tesan | 2013-? | ring off, be rung with music | G m
+- Google Assistant phone line (India) | 2019-? | ask by ordinary call | A m
+- China's mobile newspaper (shouji bao) | 2004-2010s | paper by picture message twice a day | L m
+- 12580 (China Mobile) | 2000s-? | operator books and finds anything | A m
+- Mobile stories for reading in South Africa (Yoza, m4Lit) | 2009-? | novels on Mxit | G

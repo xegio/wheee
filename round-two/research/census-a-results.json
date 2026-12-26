@@ -1,0 +1,1414 @@
+{
+ "run": "wf_9507c21d-d98",
+ "script": "round-two/workflows/census.js",
+ "saved_at_utc": "2026-12-26 08:20",
+ "state": "complete",
+ "results": {
+  "census google": {
+   "notes_file": "/home/user/wheee/round-two/research/census/google.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/google-ledger.md",
+   "register_obtained": "Killed by Google data file from GitHub: complete, all 312 entries. Wikipedia's discontinued Google products section, read whole as raw text: 52 further rows. Google Labs 2002-2011: 27 further rows, PARTIAL (Wikipedia no longer carries a list, a November 2011 revision had none either, and the Internet Archive did not answer; names come from one 2011 report on the closing, two retrospectives and recall). Area 120: 16 further rows, PARTIAL (Wikipedia says over 200 ideas and names 15). Gmail Labs and small Google experiments: 12 rows, from recall, added by the researcher. Triage codes rest on one reading of the register's sentence plus general knowledge, not on a search per row.",
+   "rows_triaged": 419,
+   "rows_kept": 11,
+   "code_counts": "L 157, B 105, P 70, N 31, A 19, U 16, G 7, K 6, K? 5, T 3",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "Living Stories (Google with The New York Times and The Washington Post, December 2009 to February 2010): one page per running news story that marks only what is new since you last looked",
+     "why_close": "Google said 75% of those who sent feedback preferred it. It depended on publishers building the pages by hand; a model on the phone can now do that work without them. Closest thing to a candidate in this register.",
+     "why_not": "The need is only weakly shown: 27% are interested in news summaries (Digital News Report 2025). NewsGator (October 2026, on the device, 1 US rating) already does most of it, and Signal News and Asaori have 0. Large news apps have the readers, and an assistant probably answers 'what is new since June' when asked (not tested)."
+    },
+    {
+     "name": "Android Auto for phone screens (2019 to 2022) and Google's driving mode (gone by April 2025)",
+     "why_close": "Killed twice by the owner's strategy, not by lack of drivers. Google called the second removal 'intentional... part of the Gemini transition'. The average US vehicle is reported to be 12.8 years old.",
+     "why_not": "AutoZen sells itself as the replacement: over 1 million Google Play installs, 4.3 stars, updated 24 December 2026, reads messages aloud and takes spoken replies. Google is also putting a talking helper into Maps on phones. No iPhone equivalent was checked."
+    },
+    {
+     "name": "Google Audio Indexing (Labs, 2008), turned towards searching your own videos by what was said in them",
+     "why_close": "Its known weakness was poor speech recognition, which now runs free and privately on the phone.",
+     "why_not": "No sign found that people ask for it. Recap (1 rating), VideoQuery (1) and VideoScript (0) already do it on iPhone, and Google Drive has had searchable transcripts for captioned videos since February 2025. The original searched public videos, not your own."
+    },
+    {
+     "name": "Mail Goggles (Gmail Labs, 2008 to 2012): sums to solve before late-night mail is sent",
+     "why_close": "A model on the phone could now judge the message itself instead of the hour.",
+     "why_not": "Retired as never popular. About ten recent apps try the same and have 0 to 22 ratings."
+    },
+    {
+     "name": "Picasa (2002 to 2016)",
+     "why_close": "Loved, and people still used it years after its death for speed over folders on their own disk.",
+     "why_not": "Many living copies, five of them free by a rival's own list. Nothing has changed that touches the cause of death."
+    },
+    {
+     "name": "Stack (Area 120, 2021 to September 2024): named, sorted and read scanned papers",
+     "why_close": "Google moved scanning to Drive but, when it announced the closing, Drive lacked the naming, sorting and reading of details.",
+     "why_not": "Receipt and document scanners have large use (SimplyWise 39,281 US ratings, SwiftScan 18,936), and it is a filing habit to keep up."
+    },
+    {
+     "name": "Google Photos Print (2020): ten photos chosen for you and mailed monthly",
+     "why_close": "Automatic, private to one person, nothing to keep up.",
+     "why_not": "It appears not to be dead: the trial ended in June 2020 and it returned that October as the premium print series, which Google's undated help page still describes as current. The register row looks out of date."
+    },
+    {
+     "name": "Google Desktop (to 2011): search across files, mail, chats and pages visited",
+     "why_close": "A 2010 post on its likely end drew 73 comments, many from people who relied on it.",
+     "why_not": "It died because operating systems gained search and data moved online; both are more true today. An earlier strand already dropped the wider wish (Rewind, Recall)."
+    }
+   ],
+   "never_done_leads": [
+    "Hear your own message read back the way a tired or worried reader would hear it, before you send it (from YouTube's 2008 Audio Preview). One search, no exact match; the unused tone checkers are a warning sign."
+   ],
+   "could_not_open": [
+    "Wikipedia's query interface: 'too many requests' on the first try, not retried; the ordinary raw-text page address worked later and was used",
+    "Internet Archive: availability service timed out and the page copy closed the connection, so the original Google Labs front pages and their full list of experiments were not seen (largest gap)",
+    "Apple App Store search service: answered three of ten wordings, then stopped answering; lookup by app number kept working",
+    "Reader comments at 9to5Google and Android Authority did not load",
+    "Full 2025 and 2026 Digital News Report summaries: only extracts were read, and the reasons people avoid news are in charts that did not come through"
+   ],
+   "searches_used": 22,
+   "languages_used": "English only"
+  },
+  "census yc-acquired": {
+   "notes_file": "/home/user/wheee/round-two/research/census/yc-acquired.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/yc-acquired-ledger.md",
+   "register_obtained": "Y Combinator directory via the open data copy (yc-oss.github.io, 6,425 companies): all 331 inactive consumer companies, plus all 166 acquired consumer companies. Our Incredible Journey: all 195 posts the site pages through (2013 to May 2025), 193 of them products. Wikipedia acquisition lists for Alphabet, Apple, Meta, Twitter, Microsoft, Amazon and Yahoo: every table row, 1,264 in all, including stakes and divestitures. Dropbox has no list page, so 17 rows came from its article and Our Incredible Journey, two of them (Audiogalaxy, Umano) from memory. Limits: the Wikipedia lists give two or three words per company, and the Meta and Amazon lists give none, so many of those rows were coded from general knowledge. About 810 inactive non-consumer Y Combinator companies were outside the filter and not read.",
+   "rows_triaged": 1971,
+   "rows_kept": 77,
+   "code_counts": "B 991, P 263, L 448, A 24, U 21, T 13, N 76, G 58, K 16, K? 61 (products listed on two registers are counted twice)",
+   "searches_used": 23,
+   "languages_used": "English",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "A radio station of real voices, made for one listener (Swell, 60dB, Scout FM, Spotify's Daily Drive)",
+     "what_it_is": "You press play and it talks: news, the best nine minutes of a long interview, a piece on something you love, one after another, cut from real podcasts and broadcasts. You skip what bores you and it learns; there is nothing to choose, subscribe to or keep up.",
+     "ordinary_day": "Keys, car, play. Four minutes from a real newsroom, then part of a two-hour interview the listener would never have started, then something about gardening because last week they let that run.",
+     "need_evidence": "Swell's returning users listened more than 40 minutes a day and 110 minutes a week, and first sessions ran over 30 minutes (company figures, TechCrunch, July 2013); it never disclosed its downloads. Spoken word is 25% of Americans' daily audio time, with podcasts at 40% of that and AM/FM radio still at 39% (Edison Research, Q4 2025). In the car AM/FM radio still has 55% of listening time, and 46% among those aged 13 to 34 (Q1 2026). When Spotify's Daily Drive vanished in March 2026, daily users filled a 31-post thread asking for it back.",
+     "history": "Swell (US launch June 2013, free, no ads) was bought by Apple in July 2014 for a reported 30 million dollars and closed. 60dB (2016) needed more than 80 media partners; its team went to Google and it closed on 10 November 2017. Scout FM turned podcasts into topic stations with car support; Apple bought and closed it in 2020. Google's Your News Update was removed in November 2021. NPR One was folded into the NPR app from December 2023. Spotify's Daily Drive vanished in March 2026 with no official statement. Huxe, which used machine-written speech instead of real voices, closed in May 2026. The three independent ones were bought for their people, and none had an income to stand on (the second part is inference).",
+     "exists_today": "NPR's app (80,996 US ratings) keeps a personal stream, but of public radio material only. Next Podcast (March 2026) is the nearest copy: a continuous personal stream of whole episodes, with 1 rating. PoddFM shuffles your own podcasts and has no ratings. Spotify's voice host does no news or podcasts. Assistants and Spotify will voice a machine-written podcast when asked, which is the nearest substitute but is not real people talking.",
+     "different_now": "Cutting and labelling can now be done on the listener's own device at no cost. Apple opened a long-recording speech recogniser to all apps in 2025; a July 2026 test on a laptop found 2.12% of words wrong and one hour of audio done in about 1.5 to 5 minutes (phone speed not verified). Podcast feeds are public and play from the publisher's own server. So the servers, editors and publisher contracts that forced a sale are no longer needed, and one person could run it. The last mass-market version also died in March 2026.",
+     "argument_against": "Six tries in thirteen years, including Google's and Spotify's, and not one was kept as it was. Nieman Lab argued in 2021 that audio cannot be skimmed, so short pieces mean more decisions. Next Podcast already does nearly this and has one rating. Many people want one familiar host, not pieces from strangers. Publishers may object to excerpts, and a large player could add this in a month.",
+     "score_people_would_use": 7,
+     "score_need_is_real": 7,
+     "score_new_or_different_now": 6,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://techcrunch.com/2013/07/18/swell-series-a",
+      "https://medium.com/@60dB/good-night-and-good-news-844f00d55417",
+      "https://9to5mac.com/2020/09/24/apple-acquires-scout-fm-app-that-transforms-the-podcast-experience-with-smart-stations/",
+      "https://community.spotify.com/t5/Music-Discussion/Is-Daily-Drive-gone/td-p/7377710",
+      "https://ssrs.com/insights/radio-continues-to-dominate-in-car-listening/",
+      "https://www.niemanlab.org/2021/11/the-dream-of-customized-audio-news-isnt-working-out-at-least-not-yet/"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "What is on near you tonight, picked and not dumped (Sosh, Spindle)",
+     "what_it_is": "Open it and see five good things to do near you tonight, gathered from every venue, library, club and local paper and chosen for you. No venue has to sign up and no friends are needed.",
+     "ordinary_day": "Friday at four: a brass band in the park at six, a pottery evening with two places left, a late opening at the museum, each with price, distance and the venue's own page.",
+     "need_evidence": "Sosh was used by one in six adults aged 20 to 40 in San Francisco (company claim, TechCrunch, March 2014). No good survey of the need was found.",
+     "history": "Sosh (2011 to November 2015) scraped hundreds of sites and had people review every event. It raised over 16 million dollars, ran out of money, reportedly lost a sale to Airbnb, and was sold in what TechCrunch called a fire sale; 18 of 40 staff went to Postmates and it closed. Spindle was bought by Twitter in June 2013 and closed. The founder of goby counts about 200 dead companies in this field and blames no daily habit, little free time, hard data, city-by-city scaling and no way to earn. Bigfoot peaked at about 30,000 monthly users in 2024 after heavy marketing.",
+     "exists_today": "Eventbrite (1,863,864 US ratings) and Fever (77,437) are very large but mainly show what is sold through them (inference). New apps that read venue pages or posters have almost no users: Shindig 0 ratings, TodoWeekend 0, VibeHawk 2, Poster-AI 1. Assistants will answer the question when asked; how well was not tested.",
+     "different_now": "A language model can read any venue page, newsletter or photographed poster and pull out date, price and kind. That is the work Sosh paid people to do for each city, so the data cost behind the fire sale falls to near nothing.",
+     "argument_against": "About 200 companies have died here and the change removes only one or two of the five reasons. It is still not a daily habit. Several new apps already use the same trick and nobody has come, which points to a weak want or a reach problem. Coverage is thin outside cities, and an assistant with web search is a passable substitute. The researcher would not lead with it.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 6,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 6,
+     "sources": [
+      "https://techcrunch.com/2014/03/13/sosh-an-activity-curator-flips-the-monetization-switch-with-an-event-ticketing-marketplace",
+      "https://techcrunch.com/2015/11/05/postmates-acquihires-activity-concierge-sosh-in-a-fire-sale",
+      "https://medium.com/@viking2917/so-you-re-thinking-about-a-things-to-do-app-f31d2a608580",
+      "https://techcrunch.com/2024/07/17/local-experience-discovery-startup-bigfoot-adds-genai-to-fast-track-weekend-planning"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Toontastic (children act out and voice their own cartoons)",
+     "why_close": "Over 14 million stories made by 2015, about 5.4 million Android installs, and teachers still asking for a replacement in 2023 and 2024. The best-loved product here that lost its owner, not its users.",
+     "why_not": "Only for homes with young children; Puppet Pals still works; the revival petition has 18 signatures; nothing new touches the cause, which was neglect by Google."
+    },
+    {
+     "name": "Rewind (private search of everything seen on your computer)",
+     "why_close": "Switched off on 19 December 2025 after Meta bought its maker, leaving its users stranded.",
+     "why_not": "Mac only, no user numbers found, open copies exist, and Windows has its own version."
+    },
+    {
+     "name": "Sold (photograph a thing; they price, ship and sell it)",
+     "why_close": "Closed at once when Dropbox bought it in 2013, and the need is common.",
+     "why_not": "Done now: Hero has 2,073 ratings, a dozen apps do it, and Facebook Marketplace added its own tools in March 2026."
+    },
+    {
+     "name": "Partpic (photograph a screw or part, learn what it is)",
+     "why_close": "Bought by Amazon in 2016 and turned into Part Finder.",
+     "why_not": "Needed a few times a year, and whether Part Finder still exists could not be settled."
+    },
+    {
+     "name": "Senosis (lung strength and anaemia measured by a bare phone)",
+     "why_close": "Bought by Google in 2017; no sign of a release was found in one search.",
+     "why_not": "Needs medical approval and is not an ordinary-day need for most people."
+    },
+    {
+     "name": "Shoefitr, Presize, Body Labs (your true size in this shop)",
+     "why_close": "Wrong size is a common annoyance, and all three were bought and withdrawn.",
+     "why_not": "True Fit and the large stores do much of it, and True Fit launched a shopper-facing service in February 2026."
+    },
+    {
+     "name": "Fixed (photograph a parking ticket and it contests it)",
+     "why_close": "Simple benefit for one person alone.",
+     "why_not": "Winit (2,664 ratings) and TicketHero (2,401) live on."
+    },
+    {
+     "name": "Songza and Hipmunk",
+     "why_close": "Both loved, both closed by their buyers.",
+     "why_not": "Music services now make a playlist for the moment, and Google Flights does the search."
+    }
+   ],
+   "never_done_leads": [
+    "Not searched: talk radio that fits the trip, with real recordings chosen and cut so the last one ends as you arrive.",
+    "Not searched: a size reader on the shopper's side, where you photograph a garment that fits you and any shop's size chart is read against it.",
+    "Not searched: a child's own drawings cut out by the phone and made into puppets they act and voice in one take, with nothing leaving the phone."
+   ],
+   "could_not_open": [
+    "Wikipedia's data interface answered 429 (too many requests) to the first batch; the plain page source worked at a slow pace.",
+    "Apple's discussion forum: two Toontastic threads (253901636 and 255061453) redirect to the support home page; a third was readable at the education address.",
+    "Apple's store search refused about half of the quick lookups, so some searches for living copies are missing (puppet shows, thread measuring, shoe size). Android ratings were not looked up apart from Toontastic."
+   ]
+  },
+  "census microsoft": {
+   "notes_file": "/home/user/wheee/round-two/research/census/microsoft.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/microsoft-ledger.md",
+   "register_obtained": "Complete 'Killed by Microsoft' list as data (208 rows, all triaged). From Wikipedia: the list of Microsoft software with its Discontinued section; categories Discontinued Windows components (59 entries), Microsoft software, Office, websites and Research; pages on Garage, Microsoft Home, Windows Live, MSN, Plus!, Live Labs, mobile services and Lumia photo apps; features removed from Windows Vista, 7, 8, 10 and 11. In all 471 ledger rows, many joining two or more small products. Weak spots: Garage projects after 2016 are mostly missing, no list of features removed from Office was found, about 40 programmer research projects and about 250 settings-level Windows bullets were not listed one by one (both figures are estimates), and Wikipedia's own category of discontinued Microsoft software did not open.",
+   "rows_triaged": 471,
+   "rows_kept": 12,
+   "code_counts": "B 111, P 32, L 204, A 23, U 25, T 9, N 20, G 35, K 4, K? 8",
+   "searches_used": 23,
+   "languages_used": "English only (the register is in English)",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Listen With Me (from Microsoft's Multimedia Beethoven and Composer Collection)",
+     "what_it_is": "You play a song or a piece you love, and a quiet line on the screen tells you what is happening in it right now: the bass drops out here, this is the opening tune again in a sadder key. You hear things in it that you had missed for years.",
+     "need_evidence": "Robert Winter's four disc guides (Beethoven, Mozart, Stravinsky, Dvorak) had sold 'almost a half-million copies' by October 1995, when few homes had a disc drive (verified, University of Chicago Magazine). Rick Beato's videos explaining famous songs had about 2 million subscribers by February 2021; he says they are 'for people that don't know anything about music' (verified, Atlanta Magazine). 44% of the audience used the Philadelphia Orchestra's live notes app at its premiere (verified, AMT Lab). Nearly everybody listens to music, but no source shows that most people want it explained while it plays.",
+     "history": "1989: Voyager's CD Companion to Beethoven's Ninth, text following the music (verified). 1992: Microsoft's Windows version at $79.95; COMPUTE! called it 'a true merging of glorious sound, enlightening text, and visuals' (verified). More composers followed in the Microsoft Home line, which ended about 1998; Voyager closed in 1997. 2013: Touch Press made an iPad app of the same symphony (948 US ratings), then left the paid-app model and sold its apps in 2016 (verified). LiveNote covered only about a third of a season's pieces in 2017 (verified). Spotify's Behind the Lyrics (Genius facts while a song plays) 'was removed to make way for Lyrics' (staff, verified). Causes: Voyager's Bob Stein in 1996 blamed the desktop as a place for it, a small market for non-games, poor distribution and the pull of the Internet (verified). Each piece also had to be written by hand by an expert, so only about half a dozen existed and you could not have your own favourite (inference). No Microsoft statement about why it stopped was found.",
+     "exists_today": "Apple Music Classical has had phrase-by-phrase listening guides since March 2025, for over 100 classical works at launch, English only (verified). The app has about 29,000 US ratings; use of the guides is not published. Opus: Classical Music Guide (March 2026) writes such notes by machine, for classical music only, and has 1 US rating (verified). Wolfgang, for concerts, has 1 US rating. Spotify's About the Song and SongDNA give stories and links, not what is happening in the sound. Nothing much used was found that does it for any song you like, but that rests on one web search and a few store searches.",
+     "different_now": "Apple's Music Understanding framework in the 2026 systems (iOS 27) works on the device and returns, with times, a recording's sections and phrases, key changes, beats, pace, loudness and which instruments play when (verified). That is the raw material of a listening guide for any recording with no expert per piece, which removes the hand-writing cause; a language model can turn it into plain sentences (inference). Not solved: Apple's pages mention files and audio streams, not protected songs from Apple Music or Spotify; general models still average about 26% on a February 2026 music test (verified). Nothing was tried.",
+     "argument_against": "In a University of Arkansas study, non-musicians enjoyed Beethoven extracts MORE when they had read nothing beforehand (verified from the university's report; it tests reading before, not during; a later student study partly disagrees). Most people play music while doing something else, with the phone in a pocket. A loved expert on video is a show; a line of text is not. Opus has been out nine months with 1 US rating. Apple owns the player, the music, the guides and the framework and can widen its guides at any time. Mistakes about real songs anger people, as Lorde's complaint about Spotify in July 2026 showed.",
+     "ordinary_day": "On the way home you play a song you have heard two hundred times. At 1:12 the line says a second guitar has just come in on the left and stays to the end. You play it again to hear it. (Made-up example.)",
+     "score_people_would_use": 3,
+     "score_can_be_built": 5,
+     "score_need_is_real": 4,
+     "score_new_or_different_now": 6,
+     "sources": [
+      "https://magazine.uchicago.edu/9510/October95Winter.html",
+      "https://www.atarimagazines.com/compute/issue147/S5_Multimedia_Beethoven.php",
+      "https://www.eai.org/resourceguide/preservation/computer/pdf-docs/voyager_casestudy.pdf",
+      "https://www.cultofmac.com/news/apple-music-classical-listening-guides",
+      "https://developer.apple.com/documentation/musicunderstanding.md",
+      "https://news.uark.edu/articles/13880/for-listening-pleasure-skip-the-program-notes"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Xbox Fitness (2013 to 2017): the camera sees you do the workout and scores you",
+     "why_close": "Loved by its users, one of whom had spent over $140 that year; died because it relied on constantly buying new content; any phone can now watch a body.",
+     "why_not": "One search showed about fifteen such apps. The ones looked up are ignored: Strive (2020) has 10 US ratings, TrainTogether (2026) has 0."
+    },
+    {
+     "name": "Microsoft Hohm (2009 to 2012): why is my power bill so high?",
+     "why_close": "Died of slow adoption with only three utilities named as partners; smart meters are now common and over half of Americans say energy costs strain them.",
+     "why_not": "At least one utility already sends customers a split by appliance, and Consumer Reports reads bills free."
+    },
+    {
+     "name": "Streets & Trips (1988 to 2014): long drives planned with driving hours and night stops",
+     "why_close": "A user wrote in 2022 that 'there is no other program or app like it'.",
+     "why_not": "RV Trip Wizard and Furkot do it, and mostly heavy road travellers need it."
+    },
+    {
+     "name": "Photo Story (2002 to 2006): your photos with your own voice over them",
+     "why_close": "Simple, and complete for one person alone.",
+     "why_not": "Narrate (October 2026, 2 US ratings) and Talking Photos (2014, 20 ratings) do it and are ignored; the large video editors do most of it."
+    },
+    {
+     "name": "Kid's Corner on Windows Phone: hand over your phone with only what you allow",
+     "why_close": "A common daily moment, and it died with its platform.",
+     "why_not": "Guest Mode has 15 US ratings, Reef has 0, and Apple reportedly added controls in iOS 27."
+    },
+    {
+     "name": "InstaNote (Garage, 2014): keeps the last 30 seconds you heard",
+     "why_close": "Works the same day with no record to keep up.",
+     "why_not": "The project has already judged the same need ('What did they just say?')."
+    },
+    {
+     "name": "Microsoft Publisher (1991 to October 2026)",
+     "why_close": "A fresh death that left people with files Microsoft 365 no longer opens.",
+     "why_not": "A one-time rescue job, and other programs open many of the files (inference)."
+    }
+   ],
+   "never_done_leads": [
+    "Tells you how two recordings of the same song differ, moment by moment (thought of here, not searched)."
+   ],
+   "could_not_open": [
+    "Wikipedia's public interface: refused many calls with 'too many requests', so the categories Discontinued Microsoft software, MSN and Windows Live and the page on Photo Story were not read.",
+    "Microsoft Garage pages (microsoft.com/en-us/garage): error 403, not tried again. Microsoft Research tools page: timed out.",
+    "Internet Archive: connection reset, so no archived copy of the Garage list.",
+    "microsoftgraveyard.com: opened, but its product list is loaded by a script and was not in the page.",
+    "The Guardian's article on making the Beethoven app (inkl copy): stops at a sign-up wall.",
+    "Full text of the 2010 program notes study was not read, only the university's report.",
+    "Apple's store search returned nothing for some phrases (likely rate limits)."
+   ]
+  },
+  "census apple-amazon": {
+   "notes_file": "/home/user/wheee/round-two/research/census/apple-amazon.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/apple-amazon-ledger.md",
+   "register_obtained": "Apple: the full \"Killed by Apple\" dataset (products.json, 142 entries with years and descriptions), The Apple Wiki's discontinued software page (about 60 names, no years, calls itself incomplete), the \"removed\" sections of Wikipedia's iOS 5-27 and macOS 10.5-26 articles (about 40 features), and Wikipedia's list of 142 Apple purchases (does not say which products closed). Amazon: Analytics India Magazine's \"Killed by Amazon\" parts 1 and 2 (about 58 closures up to May 2023), Wikipedia's \"Former\" group (34 names, current to November 2026), Wikipedia's list of about 120 purchases, and Amazon's own page of deprecated Alexa developer features (about 30, dated). I found no Amazon counterpart to the Apple dataset and no list of Alexa features withdrawn from ordinary users. About thirty Amazon rows were added from general knowledge and their years are not verified. Coverage: Apple products good, small Apple features partial, Amazon after 2023 weaker.",
+   "rows_triaged": 424,
+   "rows_kept": 3,
+   "searches_used": 35,
+   "code_counts": "424 rows naming about 515 products. First code: L 185, B 101, N 33, U 29, P 22, K? 18, G 17, A 8, T 8, K 3. After a second look: L 195, B 101, N 35, U 29, P 22, G 17, A 11, T 8, K 2, and 4 K? left without a letter (rights, postage, or covered elsewhere in the project). Most second looks were the researcher's own judgement, not a search. The clearest business firms and still-running services in the two purchase lists were not entered.",
+   "languages_used": "English; one French page (MacGeneration)",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "The drive station (Swell, Scout FM, Spotify Daily Drive)",
+     "what_it_is": "One button plays a radio station made for you: real news and talk by real people, cut to the parts you care about, with your own songs in between. You choose nothing and say \"next\" when you are bored.",
+     "ordinary_day": "You start the car and press play: two minutes of headlines, one of your songs, nine minutes from an interview on something you like, two songs, the local weather. Going home it is all new.",
+     "need_evidence": "When Spotify removed Daily Drive in March 2026, people wrote on its forum that it was \"literally the only reason I've kept Spotify\" and that they had listened \"daily for years\"; several said they would cancel (verified, but one thread of about two dozen posts; no usage figure found). 55% of in-car audio time in the US still goes to AM/FM radio and 16% to streaming (Edison, Q1 2026, verified). Almost 31,000 core radio listeners put ease in the car first, and hosts and shows (60%) beat music (53%) (Techsurvey 2026, verified). 45% of Americans 12+ had a podcast in the last week, a record (verified). Swell had 436 ratings averaging 4.5 of 5 (verified).",
+     "history": "Swell (Concept.io), June 2013 to July 2014: endless talk radio that learned from skips; Apple bought it for a reported $30 million and closed it at once; it was not earning money. Scout FM, to 2020: podcasts as themed stations; Apple bought it and \"shut down the app after the purchase\" (Bloomberg). Outside this register: NPR One, 2014-2023, folded into the NPR app; Spotify Your Daily Drive, June 2019 to March 2026, news mixed with your own music, removed with no stated reason; New York Times Audio, 2023-2025, folded into the news app; Huxe, 2024 to May 2026, machine-voiced, raised $4.6 million, closed a day after Spotify released the same feature.",
+     "exists_today": "The NPR app (about 81,000 US ratings) keeps an endless stream, but NPR only and without your songs. Spotify Personal Podcasts and similar tools read a machine-voiced script. Next Podcast (March 2026) streams from 1,000 podcasts and has 1 rating; Brink has 40, DayStart 13. iOS 27 can build a \"play the news, then my playlist\" shortcut from plain words, which likely gives two blocks rather than a mixed station that learns (inference).",
+     "different_now": "Swell and Scout FM died because the buyer closed them, and Swell needed servers and some human curation. Since iOS 26 any app can turn long speech into text on the device (a 34-minute file took 45 seconds on a Mac; no iPhone figure found), so a program using public podcast feeds needs little or no server and no company to keep it alive (inference). Apple's MusicKit lets other apps play the full music catalogue for subscribers. Daily Drive's listeners were orphaned nine months ago.",
+     "argument_against": "Live copies are free and ignored: Next Podcast does most of what Swell did and has one rating after nine months. Daily Drive's fans loved a button inside an app they already paid for, and many mainly wanted the NPR bulletin, which the NPR app gives free. Finding the good minutes was never why Swell died, so the main technical change only partly touches the cause of death. The music half works with Apple Music while Spotify is restricting outside apps, which shuts out the very people who lost it.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 7,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 7,
+     "sources": [
+      "https://forums.appleinsider.com/discussion/181616",
+      "https://au.finance.yahoo.com/news/apple-buys-startup-creates-radio-224830331.html",
+      "https://community.spotify.com/t5/Music-Discussion/Is-Daily-Drive-gone/td-p/7377710",
+      "https://www.distractify.com/p/what-happened-to-daily-drive-spotify",
+      "https://techcrunch.com/2026/05/22/audio-generation-app-huxe-founded-by-former-notebooklm-developers-shuts-down/",
+      "https://www.edisonresearch.com/radio-continues-to-dominate-in-car-listening/"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Halo Movement Health (Amazon, 2021-2023)",
+     "why_close": "Ten minutes in front of the phone gave a mobility, stability and posture score plus exercises. It did not need the wristband, matched motion capture at \"moderate to strong\" levels in a 150-person study by Amazon's own people, and died only because all of Halo was closed.",
+     "why_not": "Since iOS 27 (September 2026) Apple's Health app offers camera tests of flexibility, strength and balance. It needs a recent iPhone and reportedly an Apple Watch, so others are left out, but three small apps already serve them and have 0 to 16 ratings."
+    },
+    {
+     "name": "Mayday button (Amazon, 2013-2018)",
+     "why_close": "A live helper saw your screen, drew on it or did the task. Three quarters of Fire HDX owners used it, with a 9.75 second average wait. About three quarters of Americans over 65 say they need someone to set up a new device.",
+     "why_not": "Gemini Live sees the screen and talks you through it free, Copilot shows where to click on Windows, and Gemini can operate some Android apps. Only pointing at the right button on a phone's own screen was not found."
+    },
+    {
+     "name": "Cue, formerly Greplin (2010-2013)",
+     "why_close": "Searched all your mail, files and calendar at once; bought and closed by Apple.",
+     "why_not": "Siri AI in iOS 27 and other assistants now search personal mail, messages, photos and calendar when asked."
+    },
+    {
+     "name": "Music Memos (Apple, 2016-2021)",
+     "why_close": "Added drums and bass to a tune idea; users were openly sad when it closed.",
+     "why_not": "Only people who write songs need it."
+    },
+    {
+     "name": "Partpic and Amazon Part Finder",
+     "why_close": "Named a loose screw or bolt by camera.",
+     "why_not": "An occasional need. The one dedicated screw identifier my store search returned had 23 ratings. Whether Part Finder still exists was not established."
+    },
+    {
+     "name": "HyperCard and iWeb (Apple)",
+     "why_close": "Loved tools for making your own small program or site.",
+     "why_not": "Assistants and site builders with many users do it on request."
+    },
+    {
+     "name": "Kindle MatchBook (Amazon, 2013-2019)",
+     "why_close": "A cheap e-book of a paper book you already own.",
+     "why_not": "It depended on publishers' rights, and nothing there has changed (own judgement, not researched)."
+    },
+    {
+     "name": "Prime Try Before You Buy (Amazon, 2017-2025)",
+     "why_close": "Clothes tried at home before paying.",
+     "why_not": "The cost is postage and returns, not software (own judgement, not researched)."
+    }
+   ],
+   "never_done_leads": [
+    "An arrow on the phone's own screen that points at the next thing to press, in any app, when you say what you want (not searched exhaustively).",
+    "A radio station that knows how long this drive is and finishes its last item as you park (not searched)."
+   ],
+   "could_not_open": [
+    "Wikipedia's query interface: refused twice with 'too many requests'; ordinary article pages were read instead.",
+    "Bloomberg's list of 37 closed Amazon projects: paywall; only a Slashdot discussion of it was read.",
+    "CDC data brief on back pain: refused (403). It was wrongly logged in reading-log.md in a batch before the refusal was seen; that line (https://www.cdc.gov/nchs/products/databriefs/db415.htm) should be removed. Nothing rests on it.",
+    "The Mac Observer: refused a plain request, but one page came through the ordinary web reader.",
+    "Gizmodo, Geeky Gadgets, Fast Company, Phone Arena, Liliputing, AlternativeTo, DOAJ (the full mobility paper): refused.",
+    "STAT: only the opening of the article on the mobility study is free.",
+    "Business Insider India: no answer.",
+    "Apple's store search refused several queries after a few in a row, so the count of small living copies is incomplete."
+   ]
+  },
+  "census postmortems": {
+   "notes_file": "/home/user/wheee/round-two/research/census/postmortems.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/postmortems-ledger.md",
+   "register_obtained": "Five registers were merged and de-duplicated into 1,963 rows. (1) CB Insights' \"483 startup failure post-mortems\": whole page, 461 titled entries parsed. (2) IdeaProof Startup Failure Database: open CSV, all 1,092 rows. (3) Loot Drop: 992 of the 1,000 product pages in its site map, 982 parsed; the site itself claims 1,209. (4) Failory's cemetery: all 135 one-line entries; the long pages were fetched but not read one by one. (5) \"Our Incredible Journey\", the farewell letters of bought start-ups: all 209 posts, 198 products listed by hand; this was the richest source. Startup Graveyard gave only 12 names. Autopsy.io was not obtained. Failory's founder interviews and newsletter issues were not worked through. Loot Drop and IdeaProof contain errors, so they were used only for names and sectors, never as evidence.",
+   "rows_triaged": 1963,
+   "rows_kept": 3,
+   "code_counts": "B 928, P 349, L 537, A 55, U 8, T 29, N 19, G 35, K 3 (21 rows had K or K? before a closer look). Only 417 of the 1,963 rows were coded by eye, marked with a star in the ledger. The other 1,546 got a code from a rough keyword rule on the register's own sector and description, so a single unstarred code can be wrong.",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Radio made for one person, cut from real programmes and as long as the trip (Swell, 60dB)",
+     "what_it_is": "Press one button and hear a run of short true stories in the real voices of the people who made them, cut out of the thousands of free programmes published every day. It fits the time you have, skips what bores you, never repeats, and the last story ends as you arrive.",
+     "ordinary_day": "24 minutes to work: the local news, six minutes on a football club, nine on why eels are vanishing, and the best seven minutes of a two-hour interview. Nothing chosen, typed or kept. The same while cooking or walking.",
+     "need_evidence": "Swell said returning users listened more than 40 minutes a day and more than 110 minutes a week, and first-time users more than 30 minutes (TechCrunch, July 2013; company figures, three weeks after launch, no user count given). NPR One sessions averaged about 30 minutes, with peaks at commuting hours (Nieman Lab, 2015). A quarter of US listening time is spoken word. In cars 55 per cent of listening is still AM/FM radio, which asks for no choosing (Edison Research, 2026). There is no number for 60dB's users.",
+     "history": "Swell (June 2013 to July 2014): a personal talk radio for the commute, with no advertisements and no income. Apple bought it, reportedly for 30 million dollars, and closed it at once. 60dB (October 2016 to 10 November 2017), by a former NPR reporter and two former Netflix people, needed deals with WNYC, WBUR, PRI and ESPN to get single stories; Google bought the team and closed it. Google's own Your News Update, with about 130 publishers, ran from 2019 to November 2021 and was dropped as 'streamlining'. Podz (2021) made a feed of 60-second clips. Huxe, in artificial voices, closed in May 2026, a day after Spotify released a similar thing. Two were bought and shut while in use. The cost of cutting stories by hand or contract, with no income, is the researcher's inference as root cause.",
+     "exists_today": "The NPR app does it well for American public radio only (80,996 US ratings). Particle clips podcast moments onto news stories you read (1,274). Snipd adds chapters inside shows (1,158). CueSesh (6 ratings) and Tunelapse (December 2026) fill a trip with whole episodes. Spotify and Google offer briefings in artificial voices. Three web searches and several US App Store searches found nothing that cuts single stories out of all open programmes into one stream of a chosen length. The Google store was not searched.",
+     "different_now": "The phone can now do the cutting itself, free. Castamatic 13 (April 2026) transcribes any downloaded episode and finds its topic changes entirely on the iPhone, with no server. The people who cut and the contracts for pieces can both go: the phone fetches the public file like any podcast player and plays part of it. With nothing to host, it can live without a buyer. That playing part of a public file needs no contract is likely, but was not checked.",
+     "argument_against": "Five serious attempts and none lasted; Google had the publishers, the phones and two years, and dropped it. A large player could add it in a month. Podcast talk is not radio: a slice from the middle of a chat has no beginning, and finding topic changes is not finding stories. Swell's figures are its own. Test first: cut 40 stories by machine, and stop if more than one in three starts in the middle of nothing.",
+     "score_people_would_use": 6,
+     "score_need_is_real": 7,
+     "score_new_or_different_now": 6,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://techcrunch.com/2013/07/18/swell-series-a",
+      "https://current.org/?p=893579",
+      "https://www.niemanlab.org/2021/11/the-dream-of-customized-audio-news-isnt-working-out-at-least-not-yet/",
+      "https://www.niemanlab.org/2015/05/deciphering-what-the-next-generation-of-public-radio-listeners-wants-through-npr-one/",
+      "https://castamatic.com/blog/2026/04/20/castamatic-13/",
+      "https://www.edisonresearch.com/radio-continues-to-dominate-in-car-listening/"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "Choose which real-world sounds reach your ears (Doppler Labs Here One)",
+     "what_it_is": "Earphones that silence the world except for what you pick: the tram and the typing go, the voices at your table, the birds and the doorbell stay. You slide each kind of sound up or down, like a mixer for the room.",
+     "ordinary_day": "On the train: engine off, announcements on. At a loud dinner: the room down, your table up. In bed: snoring off, baby on.",
+     "need_evidence": "The first version played no music at all and still raised 635,000 dollars on Kickstarter. A Wired writer called the control 'magic' and a 'superpower' (reported, via Wikipedia). About one UK adult in five finds everyday sounds hard to bear (reported from headlines; the Oxford page refused). But Here One sold only 25,000 pairs, and no survey was found that asks whether people want to choose sound by sound.",
+     "history": "Doppler Labs, San Francisco, 2013 to 1 November 2017. Here One came out in February 2017 and sold 25,000 pairs, with 15,000 more in a warehouse, after more than 50 million dollars. It died of a battery that lasted a couple of hours, delays, a faulty charging case, Apple's rival earphones and a failed attempt to raise 35 million more. Its head: 'We started a hardware business! ... We shouldn't have done that.' Its filters were six presets and an equaliser, so it probably could not tell a baby from a siren (inference).",
+     "exists_today": "AirPods took over the other half: hearing help, turning the world down and, in iOS 27, a slider between open and shut plus a notice when your name is said. No choice of single sounds was found in them. Hearvana (6 million dollars, November 2025) aims its sound technology at device makers; no public product was found. App Store searches brought up hearing amplifiers, whose descriptions were not all read.",
+     "different_now": "In 2023 a University of Washington team sorted 20 kinds of sound in under a hundredth of a second on a phone connected to headphones. In 2026 the same group's Aurchestra gave up to five kinds of sound their own volume at once, on chips small enough for earbuds, at 56 milliwatts. That answers the weak filters and part of the battery problem. The cost of making earphones is answered only if someone else makes them.",
+     "argument_against": "The cause of death was hardware, and hardware is still in the way. An app cannot reach inside other firms' earphones, and ordinary Bluetooth probably adds too much delay (inference, not measured). That leaves wired headsets with microphones, or waiting for the large makers, who can simply add it. It also sold badly when it was real, praised and in the shops.",
+     "score_people_would_use": 6,
+     "score_need_is_real": 6,
+     "score_new_or_different_now": 7,
+     "score_can_be_built": 3,
+     "sources": [
+      "https://techcrunch.com/?p=1562127",
+      "https://hearinghealthmatters.org/?p=11347",
+      "https://arxiv.org/abs/2603.00395",
+      "https://washington.edu/news/2023/11/09/ai-noise-canceling-headphones",
+      "https://www.macworld.com/article/3220517/airpods-here-are-the-new-features-in-ios-27.html",
+      "https://www.geekwire.com/2025/seattle-startup-hearvana-raises-6m-for-ai-powered-sound-enhancement/"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "StumbleUpon (2002 to 2018)",
+     "why_close": "40 million users and 60 billion clicks; one button, good alone; the crowd it needed to rate pages could now be replaced by a model on the phone.",
+     "why_not": "It lost to phones and endless feeds, and that has not changed. Copies are ignored: Kagi's Small Web app has 12 US ratings since March 2026, others 1 to 3."
+    },
+    {
+     "name": "Circa (to June 2015)",
+     "why_close": "It remembered what you had read and showed only what was new. Best app of 2013 for Apple and Google. It died of paying writers, a cost now near nothing.",
+     "why_not": "Its founder called the audience 'modest', and it never released user numbers. Artifact failed after the change."
+    },
+    {
+     "name": "Fixed (2014 to about 2016)",
+     "why_close": "Photograph a parking ticket and it was contested for you; cities blocked it.",
+     "why_not": "An assistant writes the appeal when asked (not tested), and tickets are an occasional need."
+    },
+    {
+     "name": "Shelfie / BitLit (to January 2017)",
+     "why_close": "A photo of your bookshelf gave cheap e-books of what you own, with over 1,000 publishers.",
+     "why_not": "The founder said e-book sales do not pay unless you own the platform. Still true."
+    },
+    {
+     "name": "NextDrop (India)",
+     "why_close": "A text message half an hour before the tap runs, for the 150 million people there with intermittent piped water.",
+     "why_not": "A trial with 3,000 households found very little impact, because the valve workers did not report accurately."
+    },
+    {
+     "name": "PatientBank, CareSync, Better",
+     "why_close": "Your medical records from every hospital, in your own hands.",
+     "why_not": "US only, and this project's earlier notes record that a large assistant company now connects medical records."
+    },
+    {
+     "name": "Outbox (to 2014)",
+     "why_close": "It collected, opened and scanned your paper post for you.",
+     "why_not": "It needs vans and the post office's consent. Nothing is different."
+    },
+    {
+     "name": "Rithmio (to 2017)",
+     "why_close": "A watch that recognised any gym exercise and counted it.",
+     "why_not": "It is a log of workouts, for people who train."
+    }
+   ],
+   "never_done_leads": [
+    "Not searched: earphones that, when you take them off, tell you in one line what you missed: 'two announcements, the doorbell, someone said your name twice'.",
+    "Not searched: search inside the paper books you own. One photo of the shelf, then ask a question and get the book and the page."
+   ],
+   "could_not_open": [
+    "autopsy.io: the live site returned 114 bytes; the Web Archive copy was blocked by this machine's egress policy (403). Not retried.",
+    "Medium (Circa's and 60dB's own farewell essays): 403. Quotations come through Nieman Lab and CB Insights.",
+    "NPR's page on the end of NPR One, Fast Company, Wareable, Gizmodo, Product Hunt and Oxford University: 403.",
+    "TechCrunch on the sale of Fixed: blocked at the first try, not retried.",
+    "Xconomy on Swell: no connection. AOL on StumbleUpon nostalgia: 404.",
+    "Startup Graveyard: only 12 names are in the page itself; the rest load by a button.",
+    "Apple's review feed for the NPR app returned nothing, so no user complaints about the end of NPR One could be quoted.",
+    "Apple's App Store search refused several terms when asked quickly.",
+    "Not tried for lack of time: the Google store, the browser add-on stores, Failory's founder interviews and about 200 newsletter issues, and Loot Drop products outside its site map."
+   ],
+   "languages_used": "English only, although Loot Drop holds many Chinese, Indian and Polish rows",
+   "searches_used": 26
+  },
+  "census wiki-early": {
+   "notes_file": "/home/user/wheee/round-two/research/census/wiki-early.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/wiki-early-ledger.md",
+   "register_obtained": "2,972 titles in all. Wikidata query service: 555 items (software, websites, online services, mobile and web apps with an end date 1995-2012); all twenty queries finished. Wikipedia closure categories, read through DBpedia (a public copy): 2,516 titles, covering 'Internet properties disestablished in' 1995-2012, Defunct websites, Discontinued software, defunct social networks, messaging clients, browsers, Google, Microsoft and Adobe software, dot-com bubble and US software companies. 1,135 titles sit only in company or dot-com categories: they were read by eye from one-line descriptions after a filter, and only 35 were added to the ledger. 167 titles closed after 2012 and were set aside. The other 1,670 were all coded. Gaps: 881 of those 1,670 carry no closing date; 119 have no usable description and were not judged; four DBpedia categories (search engines, Yahoo, AOL, digital libraries) came back empty.",
+   "rows_triaged": 1705,
+   "rows_kept": 24,
+   "code_counts": "L 460, G 444, P 337, B 146, N 122, ? (no description, not judged) 119, K? 24, U 21, A 19, T 13. Of the 1,670 register rows, 741 were coded by hand, 782 by a word rule on the register's description, and 147 were set to G as a group; 35 company rows were added by hand. The rule makes some mistakes. No row earned a firm K.",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "NutshellMail (2007-2016) and Summify (2009-2012): one short letter with what the people you follow did or shared",
+     "why_close": "One person alone got the value, on the same day, with no record to keep. Both were killed by the companies that bought them: Constant Contact wanted to 'move on to other projects', and Twitter seems to have bought Summify for its team. CMSWire wrote that most Summify users were 'not happy'. A program can now read your own signed-in pages without the network's permission (inference).",
+     "why_not": "Facebook has shipped a friends-only tab (US and Canada first, March 2025). Noscroll sells the news half at 9.99 dollars a month. Free versions are ignored: the Breve extension has 10 users. Programs cannot read inside the phone apps, where most people look (inference), and the networks can block them. The real cause of death, an owner with no reason to keep it, is unchanged. No user count was found for either product."
+    },
+    {
+     "name": "NetMind Mind-it (1996 to the 2000s): tells you when a web page changes",
+     "why_close": "Over 6 million users in under four years, according to Wikipedia.",
+     "why_not": "Living page watchers and assistants' scheduled checks do this now (inference; their use was not measured). No source was found for when or why it closed."
+    },
+    {
+     "name": "Blue Frog (closed 2006): sent an opt-out demand back for every spam",
+     "why_close": "The company claimed over 500,000 subscribers and said six of the ten largest spammers complied. It closed after an attack by a spammer, not for lack of users.",
+     "why_not": "Its force came from half a million people acting together, so it is worth little to one person, and mail filters have since eased the pain (inference)."
+    },
+    {
+     "name": "Lego Design byME (2005-2012): design a model and get the bricks in a box",
+     "why_close": "Lego said it was 'too complex for children', and a description can now be turned into a buildable model.",
+     "why_not": "Several apps already offer this. Readers said the price was the labour of picking bricks, and that cost remains. Only brick fans need it."
+    },
+    {
+     "name": "MoodLogic (1998-2008): played your own music files by mood",
+     "why_close": "It died of running costs, which have since fallen, and drew on ratings from over 50,000 listeners.",
+     "why_not": "Streaming services play by mood, and most people no longer keep music files (inference)."
+    },
+    {
+     "name": "Ready2shop.com (1999-2001): personal fashion advice from Trinny Woodall and Susannah Constantine",
+     "why_close": "A common need, and it died when it 'ran short of funding'.",
+     "why_not": "An assistant gives this advice from a photograph when asked (inference). No user count was found."
+    },
+    {
+     "name": "Microsoft Comic Chat (1996): your conversation drawn as a comic strip",
+     "why_close": "Fun at once, and good drawing is now cheap.",
+     "why_not": "Search results show several chat-to-comic products, one of them inside a leading assistant (titles seen, pages not opened)."
+    },
+    {
+     "name": "Urbanspoon's shake-to-pick-a-restaurant (ended 2015)",
+     "why_close": "A well-known toy that was dropped when Zomato absorbed the app.",
+     "why_not": "It is small, a map or an assistant replaces it, and it closed outside this register's years. Headlines only, pages not opened."
+    }
+   ],
+   "never_done_leads": [
+    "Not searched: something that answers every unwanted letter, text and call with the legal opt-out by itself, checks that the sender obeyed, and keeps the proof if not.",
+    "Not searched: a once-a-day letter carrying only the real life news (moves, births, deaths, jobs) of people you know, gathered from every network you use."
+   ],
+   "could_not_open": [
+    "en.wikipedia.org public interface: answered most requests with 'too many requests' and a wait of about 50 seconds. Waits were obeyed; stopped at the 2006 category and used the DBpedia copy for the rest.",
+    "DBpedia: no longer serves long summaries, so rows were judged on one-line descriptions; four categories came back empty.",
+    "Page reader: the hourly budget shared by all researchers ran out late in the work. Not read for that reason: Meta's data portability overview, the 2025 FTC v. Meta ruling and a page of excerpts from it, the IPPR study of what feeds contain, and the eWeek and Wikipedia pages on NutshellMail.",
+    "The Register's article on Blue Security redirected to a paid gateway and was left."
+   ],
+   "searches_used": 21,
+   "languages_used": "English, with one search in Japanese (Hatena Rimo). The register rows include items described in Japanese, German, French, Polish, Dutch, Swedish, Italian and others."
+  },
+  "census meta-yahoo-others": {
+   "notes_file": "/home/user/wheee/round-two/research/census/meta-yahoo-others.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/meta-yahoo-others-ledger.md",
+   "register_obtained": "Close to complete: Wikipedia's defunct Yahoo services and Yahoo purchases, AOL purchases, 70 Twitter purchases plus dependent services, 111 Meta purchases plus the Facebook feature list, Adobe's discontinued list, Killed by Mozilla plus the Mozilla product list, and the Nokia services box. Samsung came from SammyGuru's 'Samsung graveyard' (24 December 2026), good from 2014 on. Thin and partly from the researcher's memory: Snap, Sony, AOL's own services, Meta's NPE and older apps, Mozilla Test Pilot trials, Nokia Beta Labs trials. Many years in the ledger are from memory and marked as such at the top. Every row obtained was triaged.",
+   "rows_triaged": 761,
+   "rows_kept": 15,
+   "code_counts": "L 245, B 222, P 150, G 58, N 25, U 21, A 16, K? 13, T 9, K 2 (some rows join several small products of one kind)",
+   "searches_used": 31,
+   "languages_used": "English only (the registers are English)",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "The photographs in your own old mail (Xoopit, then Lost Photos)",
+     "what_it_is": "You connect your old e-mail accounts once, and a program on your own computer or phone goes through twenty years of messages and picks out the real photographs. It leaves out the ones you already have, shows the rest by person and year, and puts the ones you choose into your photo library.",
+     "ordinary_day": "On a Sunday afternoon you type in an old account. A while later you are looking at pictures you have nowhere else: your father at 60, the flat you left in 2009, baby pictures your sister mailed round. You keep the ones you like, and there is nothing to keep up afterwards.",
+     "need_evidence": "In the US alone 3 billion pictures were shared by e-mail in 2006, and e-mail was 'the most prevalent method of sharing' (InfoTrends press release, verified). Yahoo said its version, My Photos, was the third most popular application in Yahoo Mail, which then had more than 280 million users (AFP, verified). TechCrunch called the Gmail version 'very popular' (verified; no user number found). One reviewer of Lost Photos scanned over 100,000 messages and got over 3,000 pictures back, one of them 'thought lost forever' (verified). A Gmail user's 2008 request for one page of all pictures has 3,988 views (verified). Missing: no survey asks whether people want this, and no sales figure for Lost Photos was found.",
+     "history": "Xoopit, a Firefox add-on for Gmail, showed every picture in the mailbox. Yahoo bought it in July 2009 (about 20 million dollars, reported) and turned the Gmail version off on 13 November 2009 'to focus our efforts on making My Photos for Yahoo! Mail an amazing product' (verified): killed by its new owner, not by lack of users. Lost Photos by Space Inch (July 2012, Mac 2.99 dollars, Windows free) was praised by PetaPixel, NBC News, Cool Hunting and MakeUseOf. Macphun took it over in May 2014. Its old announcement page is now missing, it did not appear in two Mac store searches, and the last listed web-archive copy is from June 2017. No closing notice was found, so its cause of death is NOT documented. Likely reasons (inference): each buyer needs it once for 3 dollars, the maker moved to photo editing, and it needed the plain mail password, a way in that Google has since closed.",
+     "exists_today": "Gmail can search for messages with jpg files and, since May 2021, save a picture from an opened message to Google Photos, but the researcher found no page of all pictures. Google's help page says Gemini Apps cannot 'access comments or images in Docs or Gmail' (verified 26 December 2026). Another large assistant can open a mail attachment when asked since 12 November 2026, on paid plans; a sweep of a whole mailbox was not tested. Dioveo, a bulk attachment downloader aimed at invoices, shows 85 in its installs field and 4 reviews. Five App Store searches, some cut short by the store's limit, showed no program whose job this is.",
+     "different_now": "(1) Lost Photos could only skip small files, so logos and adverts came along. Since June 2026 Apple gives app makers an on-device model that accepts pictures (verified), so the device itself can judge 'a real photograph, not in my library yet' without sending the mailbox anywhere (inference). (2) Google said in 2018 that programs which only store data on the user's own device do not need its full security assessment, and its present page ties the yearly check to third-party servers (verified); a program without a server also cannot be bought and switched off as Xoopit was (inference). (3) Mailboxes are being emptied: Yahoo cut free storage from 1 TB to 20 GB in 2025, and Google may delete personal accounts unused for two years (verified). Honest limit: this answers the owner, the password and the quality, but not the lack of a business.",
+     "argument_against": "It is used once. It was on sale for 3 dollars with good reviews and faded without protest, which looks like a pleasant extra and not a need. People under about 30 never mailed pictures; their losses sit in WhatsApp and old phones. Google could add one page to Gmail, and an assistant that opens attachments is one step from doing it when asked. It asks people to hand their whole mailbox to an unknown program, and a large mailbox takes hours.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 6,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://techcrunch.com/2009/10/02/yahoo-kills-xoopit-for-gmail",
+      "https://phys.org/news/2009-07-yahoo-swoops-xoopit-email-photo.html",
+      "https://digital-photography-school.com/retrieve-lost-photos-black-hole-email-account/",
+      "https://www.photographyblog.com/news/8_billion_photos_shared_in_2006",
+      "https://support.google.com/gemini/answer/15229592?hl=en",
+      "https://developers.googleblog.com/en/elevating-user-trust-in-our-api-ecosystem/"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Yahoo News Digest (2014 to 30 June 2017)",
+     "why_close": "The most loved dead product in the register: about eight stories twice a day, then it told you that you were done. Closed after the takeover by Verizon, which sent users to an endless feed.",
+     "why_not": "Kagi News (September 2025) is one finished edition a day, free, with 181 US App Store ratings and over 100,000 Google Play downloads. An assistant can also write one on request (inference)."
+    },
+    {
+     "name": "Upcoming (2003 to 30 April 2013)",
+     "why_close": "What is on near you; closed by Yahoo, brought back in 2017 with money from about 1,800 supporters.",
+     "why_not": "It is alive and quiet, and it rested on people entering events. Eventbrite, Fever and AllEvents serve the need at scale, and new 2026 apps with 0 ratings try the rest."
+    },
+    {
+     "name": "Evernote Hello (2011 to 7 February 2015)",
+     "why_close": "Nearly everyone forgets names and faces.",
+     "why_not": "It is a record to keep up, and at least seven living apps for it have 0 to 95 ratings."
+    },
+    {
+     "name": "Moves (2013 to 2018)",
+     "why_close": "A diary of your day that wrote itself, closed by Facebook.",
+     "why_not": "Phone timelines and journal suggestions do most of it; already judged earlier in this project."
+    },
+    {
+     "name": "Nokia Lifeblog (2004 to 2008)",
+     "why_close": "All your messages and photos as one dated line.",
+     "why_not": "Judged earlier in this project; covered by photo libraries and journals."
+    },
+    {
+     "name": "Fakespot (2016 to 1 July 2025)",
+     "why_close": "Loved, one person got the value, closed by Mozilla as unsustainable.",
+     "why_not": "Judged earlier in this project: the cause of death has not changed."
+    },
+    {
+     "name": "Limitless and Rewind (2022 to 2025)",
+     "why_close": "Search everything you have heard and seen; bought by Meta in December 2025.",
+     "why_not": "Rewind was judged earlier in this project, and no change was found that touches its cause of death."
+    },
+    {
+     "name": "Yahoo Pipes (2007 to 2015)",
+     "why_close": "Ordinary people mixed and filtered the web to taste.",
+     "why_not": "Assistants now build such things when asked (inference)."
+    }
+   ],
+   "never_done_leads": [
+    "When you look away from a film or fall asleep, it goes back by itself to the last scene you really saw (Samsung's Smart Pause of 2013 only stopped the film). Not searched.",
+    "The photo library that shows its own holes: which months and which people are missing, and where those pictures probably are. Not searched."
+   ],
+   "could_not_open": [
+    "Wikipedia's category interface: 'too many requests' (429) for several AOL, Mozilla, Samsung and Adobe categories; list pages were used instead",
+    "killedbymeta.com: no connection",
+    "web.archive.org: blocked from this machine, so the old Lost Photos site could not be read",
+    "App Store search interface: worked, then answered 403 for some queries, so the store check has holes",
+    "Medium, PhoneArena, Softpedia, Search Engine Land, CreativePro, Telecoms.com, Mylio, TechSpot: refused automated reading (403)",
+    "VentureBeat: bot check (429)",
+    "Nieman Lab's article on Kagi News: refused (403)",
+    "Mozilla Discourse and Skylum's old Lost Photos post: page no longer exists (404 or redirected)",
+    "GitHub interface: the Lost-Photos-Found repository was not readable, so its use is unknown"
+   ]
+  },
+  "census product-hunt": {
+   "notes_file": "/home/user/wheee/round-two/research/census/product-hunt.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/product-hunt-ledger.md",
+   "register_obtained": "Close to the whole register, as data. 2014-2021: 76,822 launches with votes, tags and descriptions (TidyTuesday copy of the Components dataset). 2015-2019: 21,747 of the most-voted launches with taglines and a website Up/Down check of about May 2024, 8,054 of them Down (Hugging Face, lumalik/Product-Hunt-Data). 2022: all 10,495 featured launches from Hunted.space's twelve monthly pages. Limits: most 2014 rows have no description and were judged by name; the Up/Down check has errors (it marks Pexels as down) and covers 2015-2019 only; the Golden Kitty lists would not open. The filter that removed trade-tagged launches (37,469 left) will have lost some consumer products. Coded rows are the 125 most-voted consumer launches of each year 2014-2022 (1,125), plus 1,181 further 2015-2019 launches with 230+ votes and a dead site. Another 2,025 launches (2014 and 2020-2022) were listed; most were skimmed for a K, part of the 2022 list was never seen, and none are coded or counted.",
+   "rows_triaged": 2306,
+   "rows_kept": 39,
+   "code_counts": "L 1029, B 362, N 299, G 208, P 192, T 77, A 67, U 33, K 16, K? 23 (total 2306)",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "Find the accounts you forgot you had (Deseat.me 2016, Mine 2020)",
+     "why_close": "The strongest dead pair in the register. Mine's own page claims 5,000,000+ consumers; the maker turned to companies and sold the consumer app to McAfee (announced 24 November 2025). Deseat.me's site no longer answers; its reason for closing was not found. Reading the mailbox on the person's own machine would be a real difference.",
+     "why_not": "Lives on: PrivacyHawk does the same job, claims 2 million users protected, and has 8,631 US ratings. McAfee also sells an account clean-up tool (reported; its page refused). It is a job for once a year."
+    },
+    {
+     "name": "What the world reads that your country does not (Unfiltered.News, Google Jigsaw, 2016)",
+     "why_close": "Dead (last copy November 2020, listed as put to rest). Works for one person alone, same day, no record to keep. Translating and grouping stories across languages is now nearly free (inference).",
+     "why_not": "No user figure and no reason for the closing were found, and nothing shows ordinary people want it. Worth reopening only if that evidence turns up."
+    },
+    {
+     "name": "CTRL+F for the real world (SearchCam, Find It, 2018)",
+     "why_close": "1,027 votes, press in two languages, gone from the US App Store, technically easy now.",
+     "why_not": "Unwanted. Copies have been in the store for years with 0, 2, 0, 0, 1 and 24 US ratings."
+    },
+    {
+     "name": "A teacher who watches you move (Onyx, Zenia, 2019)",
+     "why_close": "Zenia corrected yoga poses by voice, worked out on the phone, and won a Golden Kitty. Both apps are gone.",
+     "why_not": "Lives on: Zenia was bought by Zing, whose product chief (Zenia's co-founder) says it carries on the same vision and serves over a million users (30,784 US ratings)."
+    },
+    {
+     "name": "Tell me when anything happens (Hooks, 2014)",
+     "why_close": "110,000 users five months after version 2 and 450,000 notifications a day (TechCrunch, July 2015).",
+     "why_not": "An assistant now does it when asked: Google's AI search and chat assistants run standing watches (reported, from titles). How Hooks closed was not found."
+    },
+    {
+     "name": "Hear the muted TV (Tunity, 2014)",
+     "why_close": "Loved, needs nobody else, and by its own words covers only live TV, not streaming.",
+     "why_not": "Not dead: 9,712 US ratings and an update on 21 April 2026. The open broadcast-audio standard was not announced for the iPhone in June 2026, so nothing found lifts its limit."
+    },
+    {
+     "name": "Beat social anxiety in small steps (Steps, 2017)",
+     "why_close": "1,857 votes, one person alone gets the value, the site is down.",
+     "why_not": "At least fifteen apps now do this and almost none is used: Hatchr has 27 US ratings, UNSHY 12, eight others 0."
+    },
+    {
+     "name": "Fix all my passwords (Dashlane Password Changer, 2014)",
+     "why_close": "A real need that was tried years before the platforms did it.",
+     "why_not": "Lives on: the iPhone's Passwords app does it from iOS 27, and Chrome has it too (Chrome reported)."
+    }
+   ],
+   "never_done_leads": [
+    "Point the phone at any silent screen with captions, in any country, and hear the captions spoken in your own language. (First thought, rivals not checked.)",
+    "Say a note once at the fuse box or boiler and get it back when anyone in the house points a phone at that same thing. (Rivals not checked; Camma tried part of this in 2018.)"
+   ],
+   "could_not_open": [
+    "producthunt.com (leaderboards, product pages, Golden Kitty newsletters): refused with a browser check; two pages were read as stored copies through the fetch tool",
+    "Product Hunt developer interface: address answers 404 without a key; not tried with one",
+    "hunted.space/product-hunt-graveyard: opened, but it has checked only 3,256 of 138,806 launches and confirmed none as down",
+    "mcafee.com online account clean-up page: access denied",
+    "medium.com (three posts about Steps): blocked",
+    "uk.trustpilot.com reviews of Mine: refused",
+    "alternativeto.net: refused",
+    "support.babbel.com: refused",
+    "venturebeat.com article on Cure.fit buying Onyx: refused",
+    "components.one dataset page: redirects to another site; the TidyTuesday copy was used",
+    "The shared page-fetch budget ran out several times; affected pages were tried directly instead"
+   ],
+   "searches_used": 26,
+   "languages_used": "English searches; one French and one Russian page read"
+  },
+  "census best-apps-late": {
+   "notes_file": "/home/user/wheee/round-two/research/census/best-apps-late.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/best-apps-late-ledger.md",
+   "register_obtained": "Assembled from about 25 list pages, not one dataset. Complete for winners: Apple Design Awards 2015-2022; Apple's Best of 2015 (25 iPhone apps) and 2016 (top tens for iPhone and iPad); Apple's named winners 2017-2022; Google Play Awards winners 2016-2019; Google Play Best of 2018, 2021 and 2022 (US category lists); TIME's 25 best of 2017. Partial: Google Play Best of 2016 and 2017 (top five only), 2019 (India's category list), 2020 (winners only); TIME's 50 best of 2016 (from a Russian copy, about 5 names may be lost); Fast Company 2019 only (from a blog copy); Webby app winners 2015-2020 (Wikipedia and one press list, a small part). Gaps were filled with yearly lists from The Next Web, Paste and Shortlist. Missing: Fast Company 2017, 2018, 2020, 2021 and 2022; most Webby winners; US category lists of Google Play 2017, 2019 and 2020; an estimated 300 to 400 names. Every app named on the opened pages was triaged, with no selection by size. Alive or dead was looked up in Apple's store for 72 names; the rest is general knowledge.",
+   "rows_triaged": 675,
+   "rows_kept": 3,
+   "code_counts": "B 41, P 47, L 230, A 24, U 11, T 44, N 40, G 232 (152 of them games coded without a second look), K 4 (one, Scout FM, already dug in the Apple ledger), K? 2 (Sift and Detour, both ended as near misses). 675 rows. 29 rows were marked K or K? at first; only 5 were looked at with pages or store records open (Road Tales, Jumbo, ChopChop, Sift with its rival Earny, Detour). The other second looks used general knowledge only.",
+   "searches_used": 35,
+   "languages_used": "English, Dutch, Russian (one list)",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Fairy tales made from the road outside the window",
+     "what_it_is": "You start the car and a story begins in which the real things outside take part: the tunnel is a dragon's throat, and everyone must duck at the bridge coming now. It works on any road, in your language, for your children's ages, with the screen dark.",
+     "need_evidence": "Volkswagen's Dutch app reported more than 30,000 tales told and first place in the store's book category within three days (verified on dutchdigital.design, count undated). A TomTom study of about 5,000 mothers in nine countries: children are bored after about 27 minutes, and 74% of mothers make up games by hand (reported by IBTimes; TomTom sells navigation). 42% of British parents say children would be unhappy on a long drive without technology (verified, Peugeot's own survey).",
+     "history": "Volkswagen in the Netherlands and the agency Achtung launched Snelweg Sprookjes (Road Tales) on 17 January 2019, free, for children of 4 to 11. It won six Silver Lions at Cannes and a Webby for use of location. It was abandoned rather than formally closed: last update 8 January 2024, still four stories, Dutch motorways only, 79 ratings at 4.1 in the Dutch store (verified). Every motorway had to be scanned for bridges, windmills and trees, and known children's authors wrote the stories (verified). So each new country or story cost a team's work, and a car importer had no reason to pay again after the campaign (inference). No statement by the makers about stopping was found.",
+     "exists_today": "Many small apps read out facts about places: RoadTales (0 ratings, November 2026), Drive Stories (4), Roadlore (0), Wexplo (1), Miles Along (1). Autio has recorded facts for adults and 4,260 ratings. StoryPath (February 2026) invents stories along your route in grown-up styles such as horror and noir, and has 0 ratings. None found makes a children's tale from what is passing the window at that second.",
+     "different_now": "The writing and scanning costs that kept it to four stories in one country have collapsed. A model on the phone writes text free of charge and offline (verified: open to all apps since iOS 26). Free world maps list bridges, tunnels and windmills (inference, not checked). A research system called SCENIC did something similar for children of 6 to 11, with moderate engagement, 3.51 against a neutral 3.0 (verified). It used large models over the network, so quality from an on-phone model is unproven.",
+     "ordinary_day": "The school run is eleven minutes. The father says 'a pirate story'. The roundabout becomes a whirlpool, the church tower a mast, and the tale ends as the car stops.",
+     "argument_against": "The original was free, famous and prize-winning, yet gathered 79 ratings in seven years. StoryPath shows the idea can be built cheaply and nobody comes. An audiobook, a talking toy box or a tablet already quiets the back seat. It fits families with young children, not the vast majority.",
+     "score_need_is_real": 6,
+     "score_people_would_use": 5,
+     "score_new_or_different_now": 7,
+     "score_can_be_built": 7,
+     "sources": [
+      "https://www.dutchdigital.design/cases/snelweg-sprookjes",
+      "https://www.thedrum.com/creative-works/project/achtung-volkswagen-snelweg-sprookjes-road-tales",
+      "https://www.autozine.nl/volkswagen/nieuws/vw-lanceert-snelwegsprookjes",
+      "https://apps.apple.com/nl/app/snelweg-sprookjes/id1448926462",
+      "https://arxiv.org/html/2508.17058v1",
+      "https://www.ibtimes.co.uk/uk-children-bored-car-journeys-24-minutes-377199"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "The cook's conductor: every dish ready at once",
+     "what_it_is": "Photograph or paste two or three recipes and say when you want to eat. It weaves them into one running order, speaks each step at the right moment, and moves the rest when you fall behind.",
+     "need_evidence": "The strongest need of the three. 56% of 712 American holiday cooks call having every dish ready at the same time the biggest headache (verified, Ipsos, October 2011). 50% call timing the most stressful part of Christmas dinner, the next answer 14% (verified, Bob Evans Farms survey, 2017, from a seller of ready-made sides). Both ask about feasts; no weekday survey was found. ChopChop's own user numbers were not found.",
+     "history": "ChopChop, a free iPhone app of December 2015: choose the courses, guests and time, and it told you when to start each dish and how. The Next Web put it among its 50 best iOS apps of 2015 (verified). It no longer appears when the American store is searched by name. No closing notice, user count or maker's statement was found, so why it died is NOT known. By a strict reading of the brief this could strike it out.",
+     "exists_today": "MealTime (2016, 1 rating), ChefSync (January 2026, 1), Cooking-Timer (2020, 0), MultiCook Timer+ (March 2026, 0), all verified in the American store. The cook must type in each dish and its time. An assistant writes a running order when asked, but testers found live voice help awkward in the kitchen; those tests are from 2024 or soon after.",
+     "different_now": "Reading a photographed or pasted recipe into timed steps can now be done by a model on the phone at no cost per use, which removes the typing that probably keeps the living copies empty (inference). Since iOS 26 an ordinary app can set real alarms and countdowns with pause and resume (verified). Because the cause of ChopChop's death is unknown, no one can prove this touches it.",
+     "ordinary_day": "Rice, roast vegetables and fish for half past six. 'Oven on now.' 'Rice in.' The fish is late, and it says to turn the rice off and leave the lid on.",
+     "argument_against": "Four apps already do the core and nobody uses them. Practised cooks do it by feel, and on a weekday most people make one dish. An assistant with timers may do all of it within a year. The history is too thin to say what is being repaired.",
+     "score_need_is_real": 7,
+     "score_people_would_use": 5,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://thenextweb.com/news/chopchop-for-ios-is-the-ultimate-kitchen-assistant",
+      "https://www.ipsos.com/en-us/node/129636",
+      "https://ycharts.com/news/story/PRN-CL68902-20171213",
+      "https://apps.apple.com/us/app/mealtime/id1016295040",
+      "https://developer.apple.com/documentation/alarmkit",
+      "https://www.androidauthority.com/cooking-with-gemini-live-3497800/"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "Set my privacy, everywhere",
+     "what_it_is": "You say once how private you want to be. The app opens each of your accounts, finds the buried settings, shows what it would change and changes them; it can also save your old posts to your phone and take them off the web.",
+     "need_evidence": "Jumbo reached 25,000 paying subscribers (verified, the maker's words). 68% of American users of social media have changed their privacy settings there, and a majority doubt anything they do will make much difference (verified, Pew 2023). The first figure cuts both ways: most have already done it by hand.",
+     "history": "Jumbo, by Pierre Valade, 2019, iPhone and Android, raised 3.5, then 8, then 17 million dollars. It loaded each site's pages and pressed the buttons by script. Valade called 25,000 paying subscribers 'quite small for a consumer subscription business'. Only about 40% stayed each year, new ones had to be bought with advertising, and it made no profit. The price was dropped; in July 2023 the insurer Coalition took the team and the app was to be shut down the next year (all verified, TechCrunch). It is gone from the American store.",
+     "exists_today": "Block Party, a browser add-on with a paid plan, does the core for several big sites: 457 daily users and 19 ratings on Firefox (verified); its Chrome count could not be read with certainty. Chrome's own built-in agent can act on sites where you are signed in, on computers only (verified).",
+     "different_now": "Software can now read an unfamiliar settings page and use it, so hand-written scripts for each site, and the staff to mend them, are no longer the only way (inference). That removes the cost. It does not remove the other cause: people leave once the job is done.",
+     "ordinary_day": "You hear that a site now trains on your photos. You ask what is switched on, and in two minutes it is off there and in four other places.",
+     "argument_against": "It is used twice a year, not daily. A well-loved copy exists with few known users. A general agent will soon do it when asked. Sites resist such tools, and a mistake could lock someone out of an account.",
+     "score_need_is_real": 6,
+     "score_people_would_use": 4,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 5,
+     "sources": [
+      "https://techcrunch.com/?p=2477755",
+      "https://techcrunch.com/2023/07/12/cyber-insurance-startup-coalition-acquires-privacy-assistant-jumbo",
+      "https://techcrunch.com/2020/06/24/privacy-assistant-jumbo-raises-8-million-and-releases-major-update",
+      "https://support.google.com/chrome/answer/16821166?hl=en",
+      "https://www.pewresearch.org/internet/2023/10/18/how-americans-view-data-privacy/",
+      "https://techcrunch.com/2024/03/11/after-losing-access-to-twitters-api-block-party-pivots-to-privacy"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Sift and Earny (claimed money back when a price fell after you bought)",
+     "why_close": "Earny said users got about 5% back (verified). Citi alone paid 575,000 such refunds, 18.7 million dollars, in 2017 (verified).",
+     "why_not": "Card companies cut the benefit because claims exploded. Those who paid withdrew and nothing has brought them back."
+    },
+    {
+     "name": "Detour (2014-2018, walks told in your ear by location)",
+     "why_close": "AFAR called it its favourite walking tour app; generated tours are now nearly free to make.",
+     "why_not": "It never gained a sizeable following (ranked in the 400s to 700s in travel, verified), and at least five generated versions exist all but unused. Google's Field Trip, in the Google ledger, is the same idea."
+    },
+    {
+     "name": "Tonic (2019, a few good long reads a day, chosen on the phone)",
+     "why_close": "Private, finite and calm.",
+     "why_not": "No sign of wide use, and Artifact later died the same way. General knowledge, no page opened beyond the prize list."
+    },
+    {
+     "name": "Pacemaker (2015, mixed your songs like a DJ)",
+     "why_close": "Praised by Apple twice in 2015; one person alone gets the value.",
+     "why_not": "Apple Music and Spotify now blend songs themselves (general knowledge, not opened)."
+    },
+    {
+     "name": "Woebot (2017-2025, talks you through low mood)",
+     "why_close": "Google's Standout Well-Being App of 2019; real need.",
+     "why_not": "General assistants are used this way by millions (general knowledge, not opened)."
+    },
+    {
+     "name": "Reuters TV (2015, a news programme cut to the minutes you have)",
+     "why_close": "A finished, finite thing fitted to your time.",
+     "why_not": "The finite news digest is already dug in another ledger."
+    },
+    {
+     "name": "Firefox Send (2019-2020, large locked files)",
+     "why_close": "Useful to one person, closed over abuse rather than lack of use.",
+     "why_not": "Several services and copies of its code do it today."
+    }
+   ],
+   "never_done_leads": [
+    "A story for grown-ups that follows the walk you take every day and never repeats, so the same streets carry the plot on (StoryPath comes near by car; not searched further)."
+   ],
+   "could_not_open": [
+    "Fast Company: every page answered 403. The 2019 list was read through a copy on a blog; 2017, 2018, 2020, 2021 and 2022 were not obtained.",
+    "Android Authority's award lists of 2016 to 2019, AlternativeTo, Product Hunt, Medium (Detour's farewell post) and AdForum: refused with a check for robots.",
+    "The Webby gallery: pages load, but the lists need an account.",
+    "Contagious and the Cannes Lions archive on Road Tales: summary only, behind payment.",
+    "The Internet Archive: no answer.",
+    "Apple's press page for Best of 2017: 404; MacStories used in its place.",
+    "Apple's store search: refused 69 of 141 lookups because of too many requests; the lookup was stopped there.",
+    "Chrome Web Store user count for Block Party: could not be read with certainty.",
+    "Apple's review feed for Road Tales: returned no reviews."
+   ]
+  },
+  "census best-apps-early": {
+   "notes_file": "/home/user/wheee/round-two/research/census/best-apps-early.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/best-apps-early-ledger.md",
+   "register_obtained": "Complete list pages: TIME 50 best websites for 2007, 2008, 2009, 2010 and 2011; TIME 50 best iPhone apps 2011; Apple best of 2012, 2013 and 2014 (full Mac, iPhone and iPad lists as reprinted by MacStories); Crunchies winners and nominees 2008 to 2013; Macworld App Gems 2009; PCWorld 112 best free downloads 2010; Google Play best of 2013; TechCrunch best apps 2012 and 2013; AddictiveTips 100 best of 2013 (bar the last few entries). Nearly complete: Best App Ever 2010 winners, PCWorld super apps 2012, Android Developer Challenge 2008 (46 published names). Winners only: Apple 2010 and 2011, Crunchies 2007. Poor: Google Play 2012 (about 5 names) and 2014 (about 12 names). Not got: Webby product winners, PC Magazine top 100 lists, TIME 2012 and 2013 websites, TIME app lists 2012 to 2014, other Macworld years. Two Lifehacker lists were opened but not added as rows, because nearly all their entries are living desktop programs. Triage is from the lists plus general knowledge; closing years marked \"?\" are unchecked.",
+   "rows_triaged": 911,
+   "rows_kept": 2,
+   "searches_used": 33,
+   "languages_used": "English; one Lifehacker list read in Japanese and one PC Magazine extract in Spanish",
+   "code_counts": "L 419, G 207, P 118, N 48, T 41, B 31, A 24, U 20, K 2, near miss 1 (total 911, after digging). First marked K or K?: 9 rows.",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Everything you own, read from the photos you already have",
+     "what_it_is": "Your phone goes through the photos you have already taken at home and shows you a list of the things in the background, each with its picture, the last date it was seen and a rough price. You never walk round the house recording things; you only correct what it got wrong.",
+     "need_evidence": "After the Los Angeles fires of January 2025, 57% of those surveyed said their insurer required them to list and describe every single damaged or destroyed item, and 30% had to say when or where each was obtained (verified, United Policyholders six month survey). Against: in the same survey 69% of total loss survivors got 65% or more of their contents limit with no itemised list. Allstate said in 2014 that 90% of home owners were concerned about protecting their homes, yet had not valued their possessions in years, 'let alone documented' them (verified). A Farmers survey found almost half of US residents have no home inventory (reported, headline only). Bevel, which does this from old photos after a loss, claims 3M+ items and $500M+ catalogued (its own claim).",
+     "history": "Home Inventory for Mac was in Apple's best apps of 2013; its maker now sells Under My Roof, with 556 US ratings in five years. Delicious Library 3, on the same 2013 list, took $250,000 in its first month in 2004 and won Apple Design Awards. Amazon forced its iPhone version out in 2009 and shut its product feed in November 2024; the maker wrote 'I wasn't contacted about this. I've pulled it from the Mac App Store.' Allstate's free Digital Locker had 'nearly 75,000 downloads to-date' by November 2014 and no longer turned up in store searches (no closing notice found). Amica ended the inventory in its Home Check app. The US insurance commissioners' free 2021 app has 14 ratings at 2.1 stars. Why they failed (inference, supported by Allstate's survey): each made people record every object by hand, room by room, before anything had happened.",
+     "exists_today": "About a dozen photo-recognition inventory apps appeared in 2025 and 2026, and those opened ask for a new walk round the house: SnapFind 521 ratings (mostly bins and boxes), MovingBox 4, Hometric 2, My Personal Valuables 5, several with 0. The older Home Contents has 1,474 ratings since 2011. Bevel (free, 2025) works from uploaded old photos, but it is aimed at people after a disaster. Google Photos began building a wardrobe from the last four years of photos in 2026: clothes only, for paying subscribers and selected users, in the US, India and Brazil. No app was found that reads the whole photo library for household things; not every app was opened.",
+     "different_now": "The step that killed every earlier one, recording by hand, can be skipped. Bevel shows that objects can be read from the background of ordinary snapshots. Since iOS 27 an app can hand pictures to the model on the phone itself, at no cost per use and with the photos staying on the device (verified, Apple's WWDC26 guide).",
+     "ordinary_day": "Before a move, after a burglary or a lost suitcase, when checking whether the insurance is enough, or to answer 'what model is our boiler' and 'did we not have a second drill'. Mostly one good evening of discovery, then rare use.",
+     "argument_against": "People photograph faces, food and holidays, not cupboards, so most drawers and small costly things will be missing. The value is rare and comes late. Google already does the clothes and could add the rest in a season. Free inventory tools have been refused for fifteen years, and that refusal may be about the subject, not only the labour. In the end it is a list.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 7,
+     "score_new_or_different_now": 7,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://uphelp.org/wp-content/uploads/2025/11/REPORT_-2025-LA-Wildfires-6-Month-Survey-Results.pdf",
+      "https://prnewswire.com/news-releases/free-allstate-app-helps-homeowners-inventory-their-belongings-282630831.html",
+      "https://bevelmade.com",
+      "https://support.google.com/photos/answer/17125315?hl=en",
+      "https://developer.apple.com/wwdc26/guides/apple-intelligence/",
+      "https://mjtsai.com/blog/2024/11/25/the-end-of-delicious-library"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "The room to ask for",
+     "what_it_is": "Before you arrive at a hotel it tells you which room, floor or side to ask for and which to refuse, with the reason, such as 'the 04 rooms are beside the ice machine'. It then writes the message to the front desk for you.",
+     "need_evidence": "Noise was the top complaint of 47,634 hotel guests in 2007 and the top complaint again in 2011 (verified, reports on J.D. Power). A 2024 paper attributes 42.7% of dissatisfaction with the indoor environment, in 515,738 reviews of European five star hotels, to sound (reported). The same idea for aeroplane seats is well used: AeroLOPA has five million page views a month (verified, Executive Traveller). No user numbers were found for TripKick or Room 77.",
+     "history": "TripKick (May 2008, TIME 50 best websites 2008) rated rooms in 250 hotels in 12 US cities after its makers spent a year studying them by hand. Room 77 bought it in 2010 and covered 425,000 to 500,000 rooms in 2,500 hotels, with simulated window views and staff sent out to check. Within the year it had added price comparison and booking. In 2014 Google took it as 'an exit strategy of sorts' (reported, Skift). In 2016 it was wound up and investors got 53 cents on the dollar; its founders wrote that the work 'while intellectually rewarding was not as financially rewarding as we hoped', and Skift blamed the marketing power of Google, Expedia and Booking. SeatGuru, the model for the idea, stopped updating in early 2020 and closed on 31 October 2025.",
+     "exists_today": "Roomza (2026) scores individual rooms and has a voice concierge that contacts the hotel: 13 US ratings, the first from a former employee. Agoda's bot picks between room types, not rooms. General assistants give general advice; whether they can name rooms at a given hotel was not tested. For aeroplane seats the gap is already filled by AeroLOPA and others.",
+     "different_now": "Facts about each room had to be gathered by hand, which capped coverage, and the only income was booking commission against giants. A language model could now read a hotel's reviews and photo captions for pennies, and a tool that costs almost nothing to run need not sell bookings (both inference, not tested). Marriott now assigns 1.2 million rooms by software (verified), so an early clear request may count for more, or for less.",
+     "ordinary_day": "You forward a booking and get one sentence to send to the hotel. It is used only when a hotel is booked, which for most people is a few nights a year.",
+     "argument_against": "Use is rare. Review sites generally forbid copying their reviews, which are the raw material. The desk can ignore the request. Roomza already offers the idea in full and few have come. An assistant that can read the web is one step away.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 6,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 5,
+     "sources": [
+      "https://content.time.com/time/specials/2007/article/0,28804,1809858_1809957_1811562,00.html",
+      "https://techcrunch.com/2008/05/13/picky-traveler-tripkick-rates-individual-hotel-rooms",
+      "https://siliconangle.com/2011/02/24/room-77-makes-the-round-of-hotels/",
+      "https://skift.com/2016/11/18/exclusive-room-77-investors-lost-half-of-their-investment-employees-got-nothing/",
+      "https://apps.apple.com/app/roomza/id6761674202",
+      "https://travelmole.com/news/the-number-one-hotel-complaint-is-noise"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Lazarus: brings back text lost from a web form",
+     "why_close": "Praised in 2010; nearly everyone has lost text this way. Its heir Typio was removed from the Chrome store in 2025 when the old add-on format ended.",
+     "why_not": "Living copies have only 135, 373 and about 3,000 users, so people do not go looking for it. On phones an add-on cannot reach into other apps."
+    },
+    {
+     "name": "Backupify for people: a copy of your Gmail, Facebook and Flickr",
+     "why_close": "170,000 users in 2012; dropped because over 90% of income came from companies, not because it failed to work.",
+     "why_not": "Nobody looks for it before the loss, and the new portability rules that would help apply mainly in Europe."
+    },
+    {
+     "name": "PaperKarma: photograph junk mail to stop it",
+     "why_close": "Apple best of 2012; solves an annoyance the same day.",
+     "why_not": "Alive with 1.1K US ratings at 4.4 stars, and only for addressed post in the US."
+    },
+    {
+     "name": "AVG PrivacyFix: finds and fixes your privacy settings",
+     "why_close": "Worked for one person alone; ended in 2022 by one account.",
+     "why_not": "An assistant that can work the browser can do it when asked (inference)."
+    },
+    {
+     "name": "Yapta: watches your fare after you buy",
+     "why_close": "350,000 users by June 2008; about half of tracked flights fell in price.",
+     "why_not": "Other files in this project found assistants that already spot price drops and get money back."
+    },
+    {
+     "name": "Poems by Heart: a game that makes you know a poem",
+     "why_close": "A phone can now listen and prompt as you recite.",
+     "why_not": "Narrow: a 2020 app of the same kind has 15 US ratings."
+    },
+    {
+     "name": "Unstuck: questions that move you past a problem",
+     "why_close": "Apple hidden gem of 2012, useful to one person alone.",
+     "why_not": "A chat with any assistant does it."
+    },
+    {
+     "name": "Paid-for apps that no longer open",
+     "why_close": "Many praised games and small apps in this register can no longer be bought or run.",
+     "why_not": "Mostly games, and people hold no usable copy of what they bought (inference, not searched)."
+    }
+   ],
+   "never_done_leads": [
+    "Every thing you ever owned, with first and last date seen, drawn from your own photos and receipts (not searched beyond the inventory apps above).",
+    "A two minute sound recording in a hotel room or a flat for rent that says what the noise is and what it is likely to be at three in the morning (not searched)."
+   ],
+   "could_not_open": [
+    "web.archive.org: connection closed by the network, so no archived store or award pages",
+    "techland.time.com (TIME lists for 2012 and 2013): no connection",
+    "time.com 50 best iPhone apps 2014: 404",
+    "trendhunter.com, phonearena.com, wilderssecurity.com, cfo.com, backupify.com blog, alternativeto.net, elliott.org, phocuswire.com, netted.net, fodors.com, thefilibusterblog.com, dailypassport.com: 403",
+    "uphelp.org articles, content.naic.org newsroom, insurancenewsnet.com: 403 (the United Policyholders survey PDF did open)",
+    "legacy.xconomy.com: no connection; thednlreport.fairfield.edu: 503; one aol.com article: 404",
+    "PC Magazine top 100 lists: the library archive copy came back empty; other pages only summarise the lists",
+    "Wikipedia search interface: too many requests, not tried again",
+    "iTunes search interface: about one query in three returned nothing, so absence from the store is not proven for those names",
+    "addons.mozilla.org: showed a browser check instead of the page"
+   ]
+  },
+  "census kickstarter": {
+   "notes_file": "/home/user/wheee/round-two/research/census/kickstarter.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/kickstarter-ledger.md",
+   "register_obtained": "Web Robots public crawls, downloaded as data. Kickstarter: ten monthly crawls from October 2014 to December 2024, merged by project number into 453,986 projects launched before 2024, including failed and cancelled ones. This is nearly complete, not complete: 2,900 rows from the October 2015 file could not be parsed and the December 2023 file was small. Indiegogo: four crawls from June 2019 to December 2023, 45,264 projects. This is only a part, because files before March 2019 are closed and some older campaigns such as Jibo are missing.",
+   "rows_triaged": 1441,
+   "rows_kept": 2,
+   "code_counts": "L 446, X 281 (code added for physical objects whose value is not software), N 167, G 157, P 153, B 108, U 53, K? 38, T 35, K 2 (the same product, Bonjour, on both sites), A 1. The K? rows were looked at closer and how each ended is in part F of the ledger, but most of them were settled by reasoning rather than by opening a page.",
+   "searches_used": 19,
+   "languages_used": "English for all searches. A few register rows in French, German, Spanish and Japanese were read as they stood.",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "The alarm that moves with your morning",
+     "what_it_is": "You tell it when you must be somewhere, or what would change your morning. While you sleep it looks at the roads, the weather and your calendar, and rings earlier when it must and later when it can.",
+     "ordinary_day": "You go to bed with the alarm at 6:45. Overnight the first meeting is cancelled, so you are left to sleep until 7:40. On an icy Thursday it rings at 6:20 and says why.",
+     "need_evidence": "Bonjour, a bedside clock that promised this among other things, had 5,576 Kickstarter backers, and its Indiegogo page showed about $954,000, which may include the Kickstarter money (verified in the register). The same idea was built again and again from 2009 to 2026 and the press wrote about it several times. This is thin: no survey and no count of people asking for it was found, and it is not known how many Bonjour backers wanted the moving alarm rather than the talking clock.",
+     "history": "The Smart Alarm (iPhone, December 2009, $1.99) rang earlier for snow; TechCrunch called it 'too clever to not mention' (verified). Winter Wake-Up, by the agency Boondoggle, about 2011 to 2012, was free and rang earlier after snow or frost (verified, NBC News). It now appears to be gone from the American store (inference from an empty Apple lookup). Bonjour, by the French firm Holi, 2016, promised to wake you 'earlier if there is going to be heavy traffic' (verified, New Atlas). It told backers it could neither fill orders nor refund. It then closed: 'Due to a lack of financial resources, the company has to cease its activity', with the servers switched off (verified, The Ambient). Why it failed: Bonjour died of making hardware and paying for servers (inference). The phone apps could be silenced by Focus and could fail after a restart or update (verified, MacRumors). That this is what kept them small is an inference.",
+     "exists_today": "American App Store ratings on 26 December 2026 (verified by Apple lookup): Mosey (traffic) 1, Wake If (snow, frost, rain) 1, EarlyOtter (first calendar event) 1, Wedo Alarm (weather) 1, Alora Wake (weather, commute, sleep) 13. The older Calarm (first calendar event) has 13 ratings at 2.8 stars. OnTimer, which is close but different, has 33. Nothing was found in iOS 27 that moves the alarm. Android store numbers were not counted, and whether an assistant can watch the night and move an alarm was not checked.",
+     "different_now": "Since iOS 26 (autumn 2025) any app may set a real alarm that rings through silent mode and Focus (verified, MacRumors and Apple's AlarmKit questions page). That removes the reason not to trust the phone apps, and no clock or company server is needed, which is what killed Bonjour (inference). One limit remains: the iPhone does not promise to run an app at night. Wake If handles this by always setting the earlier alarm and moving it later only when it can, so you are never late but are sometimes woken early for nothing.",
+     "argument_against": "Android has let any app set exact alarms for years, and no moving alarm is known to have become large there (both unchecked). If trust in the alarm were the only obstacle, one should have. Five close iPhone copies in 13 months, four of them with one rating each, look like something makers love and sleepers do not look for. Most mornings are fixed by habit, school or shifts, so it may help only about ten mornings a year (a guess). An alarm that changes itself may also bring worry, and Apple or Google could add it in one summer.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 5,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://newatlas.com/holi-bonjour-smart-artificial-intelligence-alarm-clock/46137",
+      "https://www.the-ambient.com/?p=14245",
+      "https://www.the-ambient.com/news/bonjour-smart-alarm-clock-release-date-price-specs-1070",
+      "https://techcrunch.com/2009/12/02/smart-alarm-wakes-you-up-early-when-the-weather-turns-bad/",
+      "https://www.macrumors.com/2025/06/11/ios-26-third-party-alarm-apps/",
+      "https://apps.apple.com/app/id6841710402"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "SkyGuru, a pilot's voice for the anxious flyer",
+     "why_close": "It explains each noise and bump during a real flight, to one person alone, with benefit the same day. It is free and was updated on 22 December 2026, yet has only 15 American and 89 Russian ratings.",
+     "why_not": "It is alive, and no change was found that would explain why it should now spread."
+    },
+    {
+     "name": "Here Active Listening (Doppler Labs)",
+     "why_close": "2,855 backers and $635,189 for choosing which sounds reach your ears.",
+     "why_not": "Another researcher already judged it in postmortems.md. It is not repeated here."
+    },
+    {
+     "name": "Kapture and Heard, which save the last minute of sound",
+     "why_close": "Kapture had 1,228 backers, and a buyer who suffered its faults was still a fan. Heard, the phone version from 2013, is still sold, with 25 ratings at 3.2.",
+     "why_not": "Already judged in near-misses/what-did-they-just-say.md. The figures found here can be added there."
+    },
+    {
+     "name": "PIVOTtheWorld, which shows the street as it was",
+     "why_close": "228 backers, and Museum of London's Streetmuseum won wide press for the same idea in 2010.",
+     "why_not": "It needs an old photo archive placed on a map for every city. It was not dug further."
+    },
+    {
+     "name": "EyeQue, measure your own glasses at home",
+     "why_close": "Several campaigns; 1,817 backers for VisionCheck 2.",
+     "why_not": "It is alive, with 1,322 Trustpilot reviews at 4.3, and it needs its own gadget."
+    },
+    {
+     "name": "Posture trainers (UPRIGHT GO, Backbone, LUMOback)",
+     "why_close": "A word search found 124 posture and back pain projects with 105,174 backers, though many are stands and chairs. UPRIGHT GO alone had 13,350.",
+     "why_not": "UPRIGHT is alive with 3,942 ratings, and the product is a nag."
+    }
+   ],
+   "never_done_leads": [
+    "An alarm that tells you before you sleep how sure it is that it can let you sleep later (no search was made to prove nobody built it).",
+    "Glasses that blank street advertising only for the wearer. 2,030 people backed IRL Glasses, which darken screens. It needs glasses that few people own (no search was made)."
+   ],
+   "could_not_open": [
+    "Kickstarter discover pages: refused with 403, not tried again.",
+    "Indiegogo site: refused with 403, so Bonjour's campaign page was not read.",
+    "Internet Archive: no connection.",
+    "Web Robots' Indiegogo files before March 2019: access denied.",
+    "Apple's store search service: refused with 403. Its lookup by number worked and was used instead.",
+    "The page-reading allowance shared with other researchers ran out several times, so GearBrain's Bonjour article and the install count for SkyGuru were not read.",
+    "Kicktraq answered but was not used, because the crawls were better. Only five products were followed closely on the web (Bonjour, SkyGuru, EyeQue, Kapture, Here Active Listening), plus UPRIGHT in part, not the eight asked for."
+   ]
+  },
+  "census old-phones-2": {
+   "notes_file": "/home/user/wheee/round-two/research/census/old-phones-2.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/old-phones-2-ledger.md",
+   "register_obtained": "Pebble: the 600 most loved watch programs from the Rebble store's public interface, with hearts and dates. The 345 dated before 2020 were triaged; the other 255 are newer because the platform is alive again, and only the first 130 of those were read. webOS: 2,877 non-game programs in 18 categories from the webOS App Museum's interface; the 620 with the most reviews were triaged (its review count stops just under 200, so it ranks popular ones badly). Windows Phone and Lumia: 114 rows from Wikipedia's category, Microsoft's and Windows Central's best lists and the 2015 closing notice, because no copy of the store of 350,000+ apps was found. Nokia Beta Labs: 30 rows, partial. Google Glass: 27 rows covering most, not all, of the 64 in the gallery. BlackBerry 10: 23 rows from two press lists. Tizen, Firefox OS, Android Wear and early Apple Watch: 17 rows, thin. Pebble and webOS rows were sorted by word rules, then read once and corrected, so single codes may be off. Many years in the hand-made parts are from memory.",
+   "rows_triaged": 1182,
+   "rows_kept": 0,
+   "code_counts": "B 33, P 78, L 396, A 94, U 15, T 139, N 102, G 318, K 2, K? 5. After the closer look none of the 7 K and K? rows was kept.",
+   "searches_used": 24,
+   "languages_used": "Mostly English; one Russian page (iXBT on Glass apps), one Russian (Habr on webOS) and one Spanish (Xataka Android)",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "PhotoBeamer (Scalado, then Nokia and Microsoft, 2012 to 2015): point the phone at a code on any screen and your photos appear there",
+     "why_close": "Nokia called it one of the most highly rated apps in the Windows Phone Store (the maker's own claim), TechPP praised it, and it needed nothing installed on the screen and no account. It died because Microsoft tidied up its photo apps and switched off the service on 30 October 2015, not because people left. Phone browsers can now connect directly to another browser, so no server store is needed.",
+     "why_not": "AirPlay and Google's casting do the main job, and on some hotel televisions guests already scan a code. For screens without either, apps exist and are ignored: Air Projector (2010) 8 ratings, Photv (2019) 6, Air Beamer (2014) 0."
+    },
+    {
+     "name": "BlackBerry Hub: every message of every kind in one list",
+     "why_close": "The most missed function in this register. Owners still wrote 'Miss BlackBerry Hub a lot' in 2022, and it died with its platform.",
+     "why_not": "The change that could revive it is already a product. Automattic bought Beeper for 125 million dollars and Texts.com for 50 million. Beeper has 1,303 US iPhone ratings at 4.7 and 1M+ Google Play installs, and it depends on the goodwill of the message companies."
+    },
+    {
+     "name": "Kid's Corner and Apps Corner (Windows Phone): hand over your phone with only what you chose",
+     "why_close": "TechRadar calls the lack of a guest mode a thorny issue that has bugged iPhone users for years. An earlier strand of this project left it as a near miss.",
+     "why_not": "Microsoft measured it: 'The usage of Kids Corner was too low to justify continued development.' It was free on every phone and still unused. Guest Mode (2025) has 15 ratings and Reef (August 2026) has 0."
+    },
+    {
+     "name": "PowerNap for Pebble: wakes you a set time after you really fall asleep",
+     "why_close": "394 hearts, benefit the same day, and it died with its platform.",
+     "why_not": "The gadgets strand already judged the same need under the Jawbone band, and nothing new was found."
+    },
+    {
+     "name": "Google Fit's automatic count of repetitions on the watch",
+     "why_close": "Removed in 2020 without a reason given, and complaints piled up.",
+     "why_not": "Only for people who lift weights, a kind of tracker, and copies live: Gymatic has 1,914 ratings, while new camera ones have 0 to 1."
+    },
+    {
+     "name": "Word Flow keyboard (Windows Phone, then iPhone 2016 to 2017)",
+     "why_close": "Readers called it the best of the sliding keyboards, and Microsoft ended it in favour of SwiftKey.",
+     "why_not": "SwiftKey, Gboard and Apple's own keyboard hold the ground, and this project has looked at typing before. No full search was made here."
+    },
+    {
+     "name": "Nokia Bots and Nokia Situations (2010): the phone learns when to go silent",
+     "why_close": "A maker said people liked the idea but found it tricky to set up, and a phone could now be told in plain words.",
+     "why_not": "Phones now have such modes built in (inference, not checked in detail)."
+    }
+   ],
+   "never_done_leads": [
+    "Let an ordinary owner change how an app on the phone behaves by saying so, as webOS owners did with Preware patches. Phones lock this out today. Not searched."
+   ],
+   "could_not_open": [
+    "Owners' forums and news sites refused with 403: Windows Central forums, CrackBerry forums, Neowin, OSnews, Slashdot, Gizmodo, AnandTech, PhoneArena, Softpedia, OnMSFT, MSPowerUser, Liliputing, AlternativeTo, Product Hunt and one Android Authority page. The longest threads of owners who miss Windows Phone and BlackBerry 10 were therefore not read.",
+    "Wikipedia: refused with 429 after the first pages and asked automated readers to stop, so I stopped. The Lumia imaging apps page was not read.",
+    "GitHub: the webOS museum's database release was refused with 403. The museum's own public interface gave the data instead.",
+    "Apple's store search: some queries refused with 403.",
+    "No catalogue was found for the Windows Phone store, BlackBerry World, the Tizen watch store, the Firefox OS Marketplace or the Glassware gallery.",
+    "When BlackBerry Hub+ itself ended was not established. In January 2022 BlackBerry said it would go on."
+   ]
+  },
+  "census asia-crowdfunding": {
+   "notes_file": "/home/user/wheee/round-two/research/census/asia-crowdfunding.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/asia-crowdfunding-ledger.md",
+   "register_obtained": "17,920 projects as data. Makuake: 14,415 of 54,315, covering every project from 2013 to early 2021 with title, year, backers and money, from the site's open listing address. Campfire: the top 1,003 technology and top 900 games-and-services projects by money raised. Greenfunding: 383 gadget and technology projects. Modian: 165 of 170 successful technology projects. FlyingV: 1,054 technology and design projects, showing money but not backers. Not obtained: Wadiz, Zeczec, JD, Taobao, Readyfor and usable Tumblbug lists. Japan is well covered up to early 2021, Taiwan partly, mainland China only through Modian, and Korea not at all.",
+   "rows_triaged": 1628,
+   "rows_kept": 0,
+   "code_counts": "K 0, K? 11, L 433, G 174, N 96, U 86, A 78, P 58, T 39, B 30. A further 623 rows are marked X: the keyword filter let them in but they are not software, so 1,005 rows were really judged. Codes came from rules on the campaign titles, with hand corrections for the rows that mattered. Most titles were read in list form but not all, so single codes can be wrong.",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "Training yourself to fall asleep (THIM ring, Makuake 2018, 241 backers; Sleep On Cue iPhone app)",
+     "why_close": "The need is real: the trial authors put chronic insomnia at 6 to 11 per cent of people, with 1 per cent or fewer of patients getting the recommended treatment. One person gets all the value in one night. Laboratory trials in 2012 (79 people) and 2025 (34 people) found that people fell asleep faster. The app is gone from the Apple stores checked, and the ring's page still names iOS 11 and 12. Recent AirPods can pause sound when the wearer falls asleep (iOS 26), so no ring would be needed.",
+     "why_not": "The home trial of the ring, published November 2026 (106 randomised, 66 per cent finished), found no significant difference from simply monitoring sleep on its main measure. A 2026 analysis of the laboratory data found extra sleep for two nights and no notable change from night 3 to night 14. The new ability removes the cost of the ring but does not touch that finding. No statement from either maker on why it failed was found."
+    },
+    {
+     "name": "TISPY and TISPY2 (Makuake 2016 and 2019, 1,430 and 392 backers)",
+     "why_close": "It learned how you drink and told you when to pause, which helps the same night. It was among the best-backed software-led gadgets for its time.",
+     "why_not": "It still needs a breath sensor, and nothing was found that lets a phone or watch replace it. Its fate was not confirmed."
+    },
+    {
+     "name": "Eco-Drive Riiiver (Greenfunding, 2,748 backers)",
+     "why_close": "Owners could program the button and hands of a solar watch. Citizen ends app support on 31 December 2027, which orphans 62 models.",
+     "why_not": "Only owners of those watches lose anything, the app has just 16 ratings in Japan, and programmable buttons already exist on phones and watches."
+    },
+    {
+     "name": "LUUNA (Makuake 2018, 400 backers)",
+     "why_close": "A mask that made sleep music from the wearer's brainwaves.",
+     "why_not": "It needs its own hardware, and living sleep-sound apps cover most of the job. The last point is the researcher's inference."
+    },
+    {
+     "name": "BLINCAM (Makuake 2016, 1,323 backers)",
+     "why_close": "A tiny camera on your glasses that fired when you winked, popular when launched.",
+     "why_not": "Large makers now sell camera glasses. This is inference; its fate was not confirmed."
+    },
+    {
+     "name": "KDJ-ONE (Makuake 2017, 292 backers)",
+     "why_close": "A pocket machine for making a song in five minutes.",
+     "why_not": "Song generators now do this from a sentence. This is inference."
+    },
+    {
+     "name": "HACARUS kitchen scales (Makuake 2016, 46 backers)",
+     "why_close": "It worked out the nutrition of food while you cooked.",
+     "why_not": "Assistants and food apps do this from a photo (inference), and few people backed it."
+    },
+    {
+     "name": "MakeS (Campfire 2018, 2,932 backers)",
+     "why_close": "A character who wakes you each morning and grows with you, much loved by its users.",
+     "why_not": "It is alive: 9,514 ratings in Japan at 4.7 stars, updated November 2026."
+    }
+   ],
+   "never_done_leads": [
+    "Earphones that quietly ask 'were you asleep just now?' and show poor sleepers when they were wrong. It is one part of the dead Sleep On Cue app, whose maker said its steadiest praise was that it 'reduces fear of not sleeping'. Not properly searched for."
+   ],
+   "could_not_open": [
+    "Wadiz (Korea): access denied, not pursued.",
+    "Zeczec (Taiwan): refused, not pursued. A command that included a look for archived copies of Wadiz and Zeczec was stopped by the session's safety check, so no archived copies were tried.",
+    "JD crowdfunding (China): old address not found, main address did not answer.",
+    "Taobao crowdfunding (China): only an empty page shell came back.",
+    "Readyfor (Japan): the project list gave an empty answer.",
+    "Tumblbug (Korea): its rules for automated readers forbid the sorted lists, and its site map holds addresses only, so it was not used.",
+    "Makuake after early 2021: about 40,000 projects not reached, because the site asks for ten seconds between requests.",
+    "Apple developer forum thread on AirPods sleep detection: asked for a human check, not pursued.",
+    "Page-reading tool: its shared hourly budget ran out twice, so the full texts of the 2025 Canadian trial and the 2022 home study, and an interview with the maker of Sleep On Cue, were not read.",
+    "Mistake to record: about a dozen Makuake 'communication' pages were opened although the site's rules for automated readers ask that they not be. They gave nothing, and no finding rests on them."
+   ],
+   "languages_used": "Japanese, Chinese (simplified and traditional), Korean (one search only), English",
+   "searches_used": 20
+  },
+  "census pre-smartphone": {
+   "notes_file": "/home/user/wheee/round-two/research/census/pre-smartphone.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/pre-smartphone-ledger.md",
+   "register_obtained": "No single register exists. I put rows together from DBpedia copies of Wikipedia categories (teletext, videotex, early online services, telephone services, telephone newspapers, pagers, directory services, questions by text, mobile content, calling features; Japanese i-mode, mobile phone and NTT categories). I added Wikipedia pages for Minitel, Prestel, Ceefax, Teletext Ltd, Aertel, Dial Q2 and 0800 Reverse, British Post Office service lists, magazine lists of American 1-900 lines, and French and Japanese memory pieces. It is not complete: I found no list of the thousands of Minitel codes, of the tens of thousands of i-mode menu sites, or of the 1-900 lines, so for those only services somebody remembered in print are covered. 51 of the 340 rows come from general knowledge and are marked \"m\". Indian text and voice services were left to the ledger india-sea-ledger.md, part 5.",
+   "rows_triaged": 340,
+   "rows_kept": 6,
+   "code_counts": "B 11, P 43, L 169, A 36, U 15, T 2, N 10, G 34, K 6, K? 14",
+   "searches_used": 31,
+   "languages_used": "English, Japanese, French, German, Dutch",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Your own teletext",
+     "what_it_is": "A few dozen fixed, numbered pages about your own life and town, each exactly one screen and always in the same place: 101 the news in eight lines, 401 the weather in your street, 751 your train, 302 your team. You press three digits, read for five seconds and leave, with no scroll, links, adverts, notifications or account.",
+     "need_evidence": "Britain: at closure in 2009 Teletext Ltd's owner said 'we still have 11 to 12 million viewers a week' (reported, quoted by tutor2u). Ireland: 749,000 daily users in 2010 and 753,000 in 2011, far more than online or by phone (verified, Irish Times). Netherlands, where it never stopped: the NOS app is opened by 690,000 people a day, 2.4 million times a day, and page 101 was opened 1.9 billion times in 2024 (verified, NOS). Protest made the Dutch railways keep train page 751 (verified, Radar). Users praise it as short, clear and without fuss; one man reads only the sunrise page.",
+     "history": "BBC Ceefax ran from 1974 to 23 October 2012 and ended when analogue television, its carrier, was switched off (verified). Teletext Ltd ran from 1993 to December 2009: 'Usage may be half its peak but we still have 11 to 12 million viewers a week... But we can't get the economics right' (reported). VRT in Flanders ran from 1980 to 2016, after falling from about 576,000 daily visitors in 2010 to 124,000 in 2014 (verified, NOS). RTE Aertel ran from 1987 to 12 October 2023 and was cut to save money (verified). BBC Red Button text was due to close in January 2020 to save money and was kept after protest (verified). There were two causes: the carrier was switched off, and editors cost more than the pages earned.",
+     "exists_today": "NOS Teletekst has 1,031 ratings (mean 3.1) in the Dutch Apple store and is in Dutch only. In the British and Dutch stores, Telescore (football scores in the teletext look) has 165 ratings and SportFax 18. Teletext Europe, EuroText, Text-TV, TXT Teletext, Page100, Teletext RSS and Pagina100 have 0 to 3 each. They show other countries' pages or web feeds, and none of the descriptions offers pages about your own street, train and town. Gemini's Daily Brief is free in the US but is a morning task list from mail and calendar. ChatGPT Pulse was retired in June 2026 in favour of scheduled tasks. Google's store was not checked.",
+     "different_now": "The commercial service died of the cost of people writing pages. A language model can now cut feeds to eight short lines for a single reader at almost no cost (inference, no price measured). That also makes pages about one person's street, bus stop and town possible, which no broadcaster could have staffed. Any phone, watch, kitchen tablet or television browser can carry the pages, though that was already true in 2012.",
+     "ordinary_day": "Kettle on: 101, 401, 751, about fifteen seconds, and the phone goes down again. In the evening page 302 stays open on the shelf during the match.",
+     "argument_against": "The Dutch trust page 101 because strict human editors choose it, and software-written pages lack that and can be wrong. At least seven small apps with the look exist and almost nobody uses them. Use fell everywhere, also in the Netherlands (81% of people over 15 used it regularly in 2010). An earlier strand of this project set aside teletext news on the phone because short news is crowded and assistants do it; only the pages about your own place and day are new. Live scores and many timetables probably need paid licences. It is useful but not very exciting.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 7,
+     "score_new_or_different_now": 5,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://nos.nl/l/2561892",
+      "https://tutor2u.net/business/blog/product-life-cycle-end-of-the-line-for-teletext",
+      "https://www.irishtimes.com/business/media-and-marketing/end-of-an-era-as-bbc-pulls-the-plug-on-world-s-first-interactive-service-1.504320",
+      "https://nos.nl/artikel/2108287-vlaanderen-neemt-na-36-jaar-afscheid-van-teletekst",
+      "https://en.wikipedia.org/wiki/Ceefax",
+      "https://9to5google.com/2026/09/08/gemini-daily-brief-free/"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Call home from any phone (0800 Reverse, MUMDAD, 1-800-COLLECT)",
+     "why_close": "It let a person with no money or credit reach home from any telephone. The need may be larger now that the phone holds the only address book: in an old survey for a backup firm, 69% could recall fewer than five of their numbers.",
+     "why_not": "Lost101 (May 2026) does exactly this and has 1 rating, Phoneado has 15 since 2022, and Lukly tried it by text in 2014. It is insurance with no use on an ordinary day, and a card in the wallet does it free."
+    },
+    {
+     "name": "The slow voice (Fujitsu Raku-Raku phones)",
+     "why_close": "It slowed the caller's speech live, on a line that has sold about 30 million phones since 2001. A 1996 test with 21 people of about 77 found slowed sentences were repeated significantly better.",
+     "why_not": "An app still cannot reach the sound of an ordinary call (reported). Apple's watch began testing Live Rewind in November 2026, which shows the last 15 seconds as text. How many people used the slow voice is unknown."
+    },
+    {
+     "name": "Finding anyone's number by name and town (Minitel 3611, 411, Hello Page)",
+     "why_close": "It was the most used Minitel service and has no real heir for mobile numbers.",
+     "why_not": "It is worthless unless everybody is listed, and people now want the opposite."
+    },
+    {
+     "name": "Name of the area on the idle screen (cell information display)",
+     "why_close": "The phone always showed where you were, without a map.",
+     "why_not": "I found no evidence that people miss it, and a map does it."
+    },
+    {
+     "name": "Pages from Ceefax",
+     "why_close": "News and weather that turned by themselves with music, on a television nobody was using.",
+     "why_not": "The affection is mostly nostalgia, and hobby copies exist with few users. I folded it into the candidate."
+    },
+    {
+     "name": "BBC Janala, three-minute English lessons by phone call",
+     "why_close": "It had about 6.4 million users in Bangladesh by August 2012 and each learner got the value alone.",
+     "why_not": "Language apps and talking assistants now do it."
+    },
+    {
+     "name": "Chaku-moji, a line of text shown while the phone rings",
+     "why_close": "It told people why you were calling before they answered.",
+     "why_not": "It needs support on the other person's phone. I did not research it further."
+    }
+   ],
+   "never_done_leads": [
+    "A silent, self-turning page for the television nobody is watching: your street's weather, the next bus, tonight's sky, this day fifty years ago.",
+    "A telephone number of your own that any borrowed phone can ring and that does what your phone would: read your boarding time, block your cards, ring your sister (Lost101 does only the last)."
+   ],
+   "could_not_open": [
+    "Wikipedia's interface: refused after a few requests (shared limit); DBpedia and slowly opened pages were used instead",
+    "French DBpedia: connection timed out, so no French category list",
+    "web.archive.org: empty answer, so no copy of an i-mode menu, WAP portal or 1-900 directory",
+    "al.zerostem.io (recovered Ceefax pages): empty answer",
+    "discmaster.textfiles.com (a 1-900 list): empty answer",
+    "OECD paper on Minitel use: blocked by a browser check",
+    "Hugging Face copies of old number lists: asked for a login",
+    "wikiwand, Product Hunt ('Stranded') and Apple's developer forum: blocked by browser checks",
+    "Marketscreener (Reverse Corp reports): opened without the text, so there is no call count for 0800 Reverse",
+    "MeTV's 1-900 list: page gone; the 'Do You Remember' forum: down",
+    "The page-reading service was at its shared limit, so pages were fetched directly",
+    "Apple's store search refused about a third of the queries; Google's store was not checked"
+   ]
+  },
+  "census old-phones-1": {
+   "notes_file": "/home/user/wheee/round-two/research/census/old-phones-1.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/old-phones-1-ledger.md",
+   "register_obtained": "2,664 rows from four sources. (1) PalmDB's 'popular' list: 1,623 entries with category, views and a short description, from all 168 pages (the site says 1,676, so about 53 were missed in parsing). (2) The Internet Archive's Palm Applications collection: all 389 items, most with only a file name. (3) The full application-review index of All About Symbian: 477 programs, after leaving out 17 device reviews. (4) 175 names from award, best-seller, contest and 'essential apps' lists: Handango 2007, RIM's top five paid apps 2009-2012, Best Software Awards 2006 (Pocket PC part), Nokia Beta Labs, PalmGear and PalmSource awards, and The Register, CrackBerry and Computerworld lists.\n\nWeak coverage: Pocket PC freeware (one archive of 1,614 titles serves only its front page), BlackBerry and Java phones (no surviving catalogue found). The smartphone sections of the magazine awards were not worked through. The 2007 award names were read but mostly not entered.\n\nCoding limits: PalmDB games, archives, tools, system software and registration tools were coded by the register's own category. Most Internet Archive rows were coded from the name alone. The other rows were coded one by one from the name and a short description.",
+   "rows_triaged": 2664,
+   "rows_kept": 39,
+   "code_counts": "B 85, P 63, L 687, A 393, U 21, T 120, N 376, G 880, K 14, K? 25",
+   "searches_used": 26,
+   "languages_used": "English, a little German",
+   "candidates": [],
+   "near_misses": [
+    {
+     "name": "A coloured light that says who wants you (BerryBuzz/BeBuzz and Color ID, BlackBerry, about 2009-2013)",
+     "why_close": "Two of RIM's five best-selling paid apps from 2009 to 2012 did this. It died because BlackBerry died and makers then stopped fitting the light, from about 2019. People still ask for it (Gulf News, August 2026; a Samsung forum thread).",
+     "why_not": "It is alive with many users. 'Notification light for Samsung' has over 1 million downloads and offers colours per contact, though reviews say it is unreliable. Google built the same into the Pixel 11 Pro (HiLight, August 2026), with a colour per favourite contact for calls and messages. It is also a small convenience, not exciting."
+    },
+    {
+     "name": "AvantGo (1997 to 30 June 2009)",
+     "why_close": "It copied your chosen websites overnight to read offline. It had about 10 million users (reported), sold for $38 million in 2002, and was mourned when it shut.",
+     "why_not": "The free service never paid its way. Constant connections removed the main reason for it, and read-later apps and news digests do the rest."
+    },
+    {
+     "name": "Microsoft Recite (February to December 2009)",
+     "why_close": "You spoke a thing once and found it later by speaking a few words. Reviewers liked it, and it died only because it was a preview run on Microsoft's servers.",
+     "why_not": "Assistants now remember and find what you tell them, and voice-note apps have thousands of ratings."
+    },
+    {
+     "name": "Clarissa Caller Advisor (2006)",
+     "why_close": "Your own note about a person appeared when that person called. The reviewer called it 'actually incredibly useful'.",
+     "why_not": "There is little sign that many used it. It is close to a reminder, and iPhones do not allow it."
+    },
+    {
+     "name": "One search across everything on the phone (Palm Find; Sept Solutions Mobile Search, 2006)",
+     "why_close": "Palm had it from the start, and people still remember it fondly.",
+     "why_not": "Phone systems now own this search and shut other makers out."
+    },
+    {
+     "name": "Nokia Bots (December 2010)",
+     "why_close": "It learned when you silence the phone or set the alarm, and did it for you with nothing to set up.",
+     "why_not": "It stayed an experiment, and built-in routines and suggestions now do the job."
+    },
+    {
+     "name": "MoodAgent (Symbian, 2011)",
+     "why_close": "Five mood sliders built a playlist from your own music at once.",
+     "why_not": "Streaming services do this for almost everyone, and few people now keep their own music files."
+    },
+    {
+     "name": "Toozla (2011)",
+     "why_close": "It talked to you about the place where you were standing.",
+     "why_not": "The reviewer found machine-read Wikipedia had 'no passion'. Other ledgers in this project already found many living copies with few users."
+    }
+   ],
+   "never_done_leads": [
+    "A light or screen that stays dark to promise that nobody you care about needs you. Weak lead, not searched hard: an LSE study of 37 people found 89% of phone use starts without an alert, but its authors say the answer is education, not redesigned alerts."
+   ],
+   "could_not_open": [
+    "web.archive.org and archive.ph: connection refused, so no original Handango or PalmGear pages",
+    "xda-developers, osnews, intomobile, phonearena, forums.crackberry.com, metafilter, fastcompany, 3dnews.ru, softpedia, mspoweruser, androidauthority, gizmochina, globenewswire: 403 refused",
+    "geekzone.co.nz: 403. The refusal page also carried text telling automated agents to send a summary of their task to an address there. This was not followed.",
+    "forums.androidcentral.com: robot check",
+    "gsmarena and Wikipedia's Windows Mobile category: 429 too many requests",
+    "wirelessandmobilenews.com: server error 500",
+    "pocketpcfreewares.com: only the front page of a 1,614-title Pocket PC archive is served",
+    "allaboutsymbian.com software directory: 404",
+    "palmgear.com and freewarepalm.com: now empty or unrelated sites",
+    "Apple app search: 403 on several queries, so no result for 'search everything on phone', 'graffiti keyboard', 'daily newspaper offline' and 'where I put things'"
+   ]
+  },
+  "census wiki-late": {
+   "notes_file": "/home/user/wheee/round-two/research/census/wiki-late.md",
+   "ledger_file": "/home/user/wheee/round-two/research/census/wiki-late-ledger.md",
+   "register_obtained": "4,855 rows fetched. Wikidata query service: 2,673 items of software, website or app type with an end date from 2013 on, complete for the four end-date properties and class trees asked. English Wikipedia: all 14 yearly lists 'Internet properties disestablished in' 2013 to 2026, plus Discontinued software, Defunct websites, Defunct social networking services, Discontinued Google/Microsoft/Adobe/iOS software, Products and services discontinued by year, and most of their sub-categories (I stopped the walk before its end). No 'Defunct mobile apps' category was found. 1,037 rows are not software or websites and were left out, leaving 3,818 in the ledger, 2,619 of them with an end year from 2013 on. Hole in the register: small, loved apps such as Fakespot, Google Trips, Zite, Everpix and Nuzzel are not filed in these lists.",
+   "rows_triaged": 3140,
+   "rows_kept": 20,
+   "code_counts": "B 587, P 423, L 409, A 23, U 22, T 25, N 35, G 1563, K 20 (8 dug, 12 already judged elsewhere in the project), K? 33 (looked at, not dug), not judged 678 (no usable description, so read by name only). K, K?, A, U, T and N were set by hand. B, P, L and G came mostly from a keyword rule on the register's description, after I read the lists quickly by eye, so single ones may be wrong.",
+   "searches_used": 23,
+   "languages_used": "English for all searches. Rows in Japanese, Russian, German, French, Portuguese, Korean, Chinese and others were read by name and description only.",
+   "candidates": [
+    {
+     "group": "tried but failed",
+     "name": "Name a subject and hear real people on it (BBC Radio Explorer, and its cousins Swell, 60dB and Audioburst)",
+     "what_it_is": "You say 'octopuses' or 'my new home town' and a radio station on that starts: the few good minutes from many programmes where real people talk about it, one after another. You never pick a programme, and nothing is read by a machine voice.",
+     "ordinary_day": "Washing up, you say 'Lisbon' because you go there in May. You hear a traveller, a chef, then four minutes of a historian on the earthquake. You skip one and the rest run on. When you stop, there is no list to tidy.",
+     "need_evidence": "80% of Americans over 12 have listened to or watched a podcast (Edison, via Tubefilter, March 2026). BBC Sounds had 718 million plays in January to March 2026. Finding programmes is still done by hand: 64% of podcast listeners get recommendations from people they know, and 40% found their favourite on YouTube. On Radio Explorer almost 30% of listens went to one station's short clips. Thin places: its BBC trial page counted only 937 people who tried it and 143 ratings, and no survey was found asking whether people want to listen by subject.",
+     "history": "BBC Radio Explorer was built by engineer Jason Williams in his 10% time and ran from 29 May 2014 to 15 December 2016. You typed a word and it played matching programmes and clips without a stop. It launched without marketing, and the work was rolled into BBC Sounds. It could search only titles and descriptions, so it did best where someone had already cut and labelled a clip (inference from Williams's own account). Cousins: Swell (2013 to 2014) was bought and shut by Apple, and 60dB (2016 to 2017) was bought and shut by Google. Audioburst offered playlists of clips by keyword in November 2018, and TechCrunch found them 'hit or miss'; what became of it was not established.",
+     "exists_today": "Spotify's Prompted Playlist has covered podcasts since 7 April 2026. It is for paying members, in English, in seven countries, and gives a list of episodes and chapters on a prompt. That is the nearest thing and it is large, but by its description it is mostly whole episodes, not a run of the right minutes (not tried). Radar (August 2026) has 130,000 podcasts transcribed and searchable by meaning, but sells to other software and hedge funds. Hark Audio (hand-picked moments) has 84 US ratings since 2020.",
+     "different_now": "What is said can now be read, not only the label. Apple's speech tool in iOS 26 and macOS transcribed a 34-minute file in 45 seconds on a Mac, with no server and no cost per use. That removes the need for someone to cut and label clips first. Podcast feeds are also open files, not one broadcaster's store. Not solved: a phone cannot transcribe every programme, so it must search descriptions first and read only the best few dozen, or pay for an index.",
+     "argument_against": "Spotify shipped most of this eight months ago. Radio Explorer was free, came from a trusted broadcaster, and its trial page counted 937 people. Swell, 60dB and Google all left the field. A slice from the middle of a chat often makes no sense. Many people follow hosts, not subjects.",
+     "score_people_would_use": 6,
+     "score_need_is_real": 6,
+     "score_new_or_different_now": 6,
+     "score_can_be_built": 6,
+     "sources": [
+      "https://jason-williams.co.uk/radio-explorer-what-weve-learned",
+      "https://en.wikipedia.org/wiki/BBC_Radio_Explorer",
+      "https://bbctodays.pages.dev/taster/pilots/radio-explorer",
+      "https://newsroom.spotify.com/2026-04-07/prompted-playlist-for-podcasts-launch/",
+      "https://techcrunch.com/2018/11/12/audioburst-turns-the-best-part-of-podcasts-into-personalized-news-briefs",
+      "https://www.macrumors.com/2025/06/18/apple-transcription-api-faster-than-whisper/"
+     ]
+    },
+    {
+     "group": "tried but failed",
+     "name": "Type a conversation, watch it acted (Xtranormal)",
+     "what_it_is": "You type who says what, and two small characters of yours act it out at once with voices, looks and pauses, for as long as you like. You send the little film to someone or keep it.",
+     "ordinary_day": "Your daughter will not get into the bath, so you type six lines between a bear and a submarine captain and show her. Or this morning's call with the insurance company is played word for word by two deadpan rabbits.",
+     "need_evidence": "By the end of 2010 Xtranormal's users had started 9.4 million films, with 5,000 new ones a day. By the company's word they were watched hundreds of millions of times, and one had nearly 11 million views (Fortune, Tubefilter). At its closing a user wrote 'to have it be that easy! That is so much fun'; others called the voices unbearable (MetaFilter). It is a wish to play and to tell, not a daily need.",
+     "history": "Xtranormal of Montreal was on the web from 2008 with the slogan 'If you can type, you can make movies.' It later charged for tools that had been free. In January 2013 its chief said it was at break-even but the future was in mobile, and turned to a smaller app. On 28 June 2013 it stopped taking users and on 31 July it closed, after months of unrepaired faults and silence. Users' accounts and films could not be recovered. Nawmal bought the characters and survives as a small computer program. The likely deeper cause is that it computed every film on its own machines and paid for its voices (inference).",
+     "exists_today": "Plotagon Story, the direct heir since 2014, has 3,908 US ratings with a mean of 3.6 and was last updated in December 2023. Google Vids has 7 million monthly users; free accounts get 10 clips a month, each avatar clip up to 60 seconds, and making one takes minutes. The Gemini app makes clips of 3 to 10 seconds. Anijam has 1,461 US ratings in 2026. OpenAI's Sora app fell from 3.3 million downloads in November 2025 to 1.1 million in February 2026 and was closed in March.",
+     "different_now": "The phone can now do what Xtranormal's servers did: move ready-made characters live and speak with natural voices made on the device, while a small language model adds looks and pauses. A film would cost the maker nothing, play at once and have no length limit, unlike the new video generators that cost money for every second. This is inference; it was not built or measured.",
+     "argument_against": "It is a toy and a fashion of 2010. Its heir has had twelve years and has 3,908 US ratings. Most people who loved the films only watched them. The bad voices may have been the joke. Google already gives 7 million people something near it. It is hard to call it useful to the vast majority.",
+     "score_people_would_use": 5,
+     "score_need_is_real": 4,
+     "score_new_or_different_now": 6,
+     "score_can_be_built": 8,
+     "sources": [
+      "https://fortune.com/2010/12/23/so-you-want-to-be-a-viral-video/",
+      "https://en.wikipedia.org/wiki/Nawmal",
+      "https://metafilter.com/130483/Xtranormal-gets-Xed-out",
+      "https://tubefilter.com/2010/10/29/is-xtranormal-the-first-web-series-app/",
+      "https://apps.apple.com/us/app/plotagon-story/id883190178",
+      "https://9to5google.com/2026/06/17/google-vids-ai-avatars-free/"
+     ]
+    }
+   ],
+   "near_misses": [
+    {
+     "name": "Never fill in a form again (Personal's Fill It, about 2011 to 2016)",
+     "why_close": "It indexed more than 500,000 forms. The World Economic Forum spoke of 10 billion hours that form-filling tools could save. Models can now read any form.",
+     "why_not": "Chrome has filled passports and licences since November 2025, and from 28 October 2026 it pulls answers from Gmail. Three new apps for paper and PDF forms have 0, 0 and 4 US ratings."
+    },
+    {
+     "name": "Springpad (closed June 2014)",
+     "why_close": "5 million users. It knew what each saved thing was, such as a recipe or a film.",
+     "why_not": "It is still a list to keep up. It had no income, and many heirs exist."
+    },
+    {
+     "name": "Prismatic and News360, a paper that learns you",
+     "why_close": "Well liked and useful alone.",
+     "why_not": "Prismatic itself said it 'failed to grow'. Nothing about growth is different now, and the large companies' news apps do it."
+    },
+    {
+     "name": "NutshellMail, all your networks in one letter (2008 to 2016)",
+     "why_close": "The wish for one short digest is alive.",
+     "why_not": "It relied on the networks letting it in, and they have since closed those doors (inference)."
+    },
+    {
+     "name": "IncrediMail, mail with music and dancing figures (1999 to 2020)",
+     "why_close": "'Millions' of users at its end by a rival's account. One wrote that losing it was like losing a best friend.",
+     "why_not": "73% of 64 reviews give one star. Cards, stickers and message effects do it today."
+    },
+    {
+     "name": "iGoogle, Konfabulator and Yahoo Pipes, small panels made to order",
+     "why_close": "Loved, useful alone, and killed by their owners.",
+     "why_not": "An assistant now makes one when it is described, so the job is done, not failed."
+    },
+    {
+     "name": "EveryBlock, news of your own street (2008 to 2018)",
+     "why_close": "Useful alone, and killed for want of a business model.",
+     "why_not": "Already judged in this project and left out: the need is not shown and records differ from town to town."
+    }
+   ],
+   "never_done_leads": [
+    "When a service you use announces its end, something notices, fetches out everything of yours before the date and shows it as it looked (not searched).",
+    "Type a talk you dread having and see it acted twice: as you mean it, and as the other person may hear it (not searched)."
+   ],
+   "could_not_open": [
+    "Wikipedia's interface: rate limit (429) at first. I waited as each answer asked and it then worked; one search of 14 was refused.",
+    "Washington Times, NPR transcript, Fast Company, MakerStack, Mumsnet and Android Authority: 403.",
+    "VentureBeat on NutshellMail and Disruptor Awards on Xtranormal: 429.",
+    "Businesswire on Fillit.com and Xconomy on Springpad: no answer.",
+    "Google Play page of Plotagon: 404. Two App Store searches returned nothing.",
+    "The Forbes piece of January 2013 on Xtranormal was not found; it is quoted through Wikipedia."
+   ]
+  }
+ }
+}

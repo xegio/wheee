@@ -1,0 +1,1148 @@
+# Ledger: what people wish existed or miss
+
+One line per row: the wish or the thing, cut from the person's own words | thread, place in the thread as Hacker News ranks it by votes, number of replies under it | code.
+
+Codes: B business, developers or one trade. P needs other people. L a product with many users does it. A an assistant or the phone does it when asked. U one voice only. T list, planner, tracker. N narrow. G game, catalogue, content. K keep. One code is added because so many rows need it: **X = no software could be it** (a physical thing, a medicine, a policy) or the comment is talk and not a wish.
+
+Codes were given by reading each row's opening words (about 200 characters), not the whole comment. Hacker News does not publish votes on comments; the place in the thread stands in for them.
+
+## Ask HN: What do you wish someone would build? (2016), https://news.ycombinator.com/item?id=12567645
+Rows: 1046. Counts: X 339, L 233, B 168, P 78, N 77, G 61, A 38, K 20, T 18, U 14.
+
+
+- A single IM platform through which everyone can talk to everyone regardless of | place 1, 38 replies | L
+- A slim, networked, pocked sized computer with a physical keyboard, running android or | place 2, 25 replies | X
+- I hypothesize that the list of ideas that will be posted here will | place 3, 2 replies | X
+- 1) More high quality news analysis content. Think NASA Earth Observatory, The Information, | place 4, 14 replies | G
+- Sports (and events) Netflix/live streaming. That would kill cable for sure. A curated | place 5, 5 replies | L
+- An operating system with an interface that's a substantial improvement over POSIX. I'd | place 6, 10 replies | B
+- A stack for building web applications in the browser. HTML and CSS are | place 7, 21 replies | B
+- A non-cloud off-site backup appliance. This is what I want (I know there | place 8, 11 replies | L
+- Instead of building, strengthen the independent pipe which is responsible for flowing the | place 9, 9 replies | L
+- A great-looking, affordable, modular home kit. We did it 100 years ago with | place 10, 3 replies | X
+- A gmail clone with privacy monetized via charging me $50 or so a | place 11, 2 replies | L
+- A way to use Mechanical Turk from outside the US. I've needed it | place 12, 19 replies | B
+- I wish someone would build an interactive teaching AI, (perhaps in a mathematical | place 13, 5 replies | A
+- Maybe not so technical but as a curious person i feel i collect | place 14, 1 replies | T
+- I would like a vi for spreadsheets. It should run in the terminal, | place 15, 6 replies | B
+- A people-focussed email client. Pretty much all email clients are message/thread based. I'd | place 16, 4 replies | L
+- Simple, user-serviceable appliances. Not a fridge with an UHD screen, not a washer | place 17, 4 replies | X
+- A smart bank account: I want to set up rules like "take 19 | place 18, 9 replies | L
+- I want Jarvis, literally the AI in the Iron Man movie. I want | place 19, 1 replies | A
+- - A legitimate successor to the original FJ40 Toyota Landcruiser, possibly electric - | place 20, 11 replies | X
+- An ebook reader/protocol that would let me write or read comments left by | place 21, 6 replies | P
+- A social media, messaging, and news aggregator that screen-scrapes or otherwise accesses FB, | place 22, 7 replies | L
+- a news aggregator that works. one where each person using it fills it | place 23, 5 replies | L
+- An app that trains you to recognize logical fallacies and cognitive biases with | place 24, 2 replies | A
+- Implement wikipedia as a Web 3.0 aka decentralized service using technologies like IPFS. | place 25, 1 replies | N
+- An operating system built around IPFS. This would make the browser/native dichotomy irrelevant | place 26, 3 replies | B
+- I want more apps for : Accounting like Gnucash but multi-user Issue tracker | place 27, 0 replies | B
+- A better and more modern VBA. Empowering non programmer office workers to automate | place 28, 1 replies | A
+- Something web or smartphone based that can automate the process of examining various | place 29, 5 replies | L
+- A good open source alternative to Google Apps. Secure by default, amazing UI, | place 30, 0 replies | L
+- Fantasy Tourism [1]. A VR app or game that lets me explore (or | place 31, 1 replies | G
+- A butler robot. Which will cook, wash clothes, iron, clean the house, fetch | place 32, 2 replies | X
+- An operating system which is a mix of OSX UI, Linux flexibility, FreeBSD | place 33, 4 replies | B
+- API for sports data. If you want to build a great product based | place 34, 9 replies | B
+- I have a backup cam on my car, I want a little wiper | place 35, 9 replies | X
+- Editor's code completion based on deep learning. | place 36, 4 replies | L
+- A fully open source business workflow engine, pre-built with a great UI for | place 37, 6 replies | B
+- Something that kills proprietary feed algorithms on popular social websites, and lets you | place 38, 5 replies | L
+- I wish we could have a web assembly backend for tcc. Emscripten is | place 39, 3 replies | B
+- Better reviews of everything. Solve (or ameliorate) the trust and incentivisation problem. It's | place 40, 3 replies | L
+- Using Google's reverse image search for naming a folder containing pictures downloaded from | place 41, 2 replies | A
+- A thin, laptop friendly, RJ45 replacement. Wifi sucks... | place 42, 9 replies | X
+- Just noting that many answers here are of the type "an aggregator for | place 43, 2 replies | X
+- I wish someone would build "Thunderbird" as a chrome application... Right now, there's | place 44, 6 replies | L
+- 1. A worthy Google search competitor. Preferably open, open-source, federated, respecting privacy. 2. | place 45, 6 replies | L
+- An automated ironing appliance. Drop unsorted clothes in, they come out ironed on | place 46, 9 replies | X
+- A big, high resolution eBook reader with fast refresh rate. And it should | place 47, 2 replies | X
+- Something that classifies all my open tabs (or articles saved for later) by | place 48, 1 replies | L
+- A PowerPoint replacement: * multiplatform editor * portable output in HTML/CSS/JS * zooming | place 49, 1 replies | L
+- I'm in desperate need of scalable Apache Spark cluster available through API that | place 50, 1 replies | B
+- A system for allowing all the devices on me to mount each other's | place 51, 1 replies | L
+- Disclaimer: I sort of tried to do this but keep running into problems- | place 52, 1 replies | N
+- A simple plug and play referral program to let your saas customers get | place 53, 3 replies | B
+- OKC for child care. Families are different . Right now there is no | place 54, 1 replies | P
+- A vending machine that produces hot, customized meals from fresh ingredients on demand. | place 55, 0 replies | X
+- I'd like for someone to bring "social graph" in to center of computing. | place 56, 0 replies | U
+- A service that provides a URL for a song. Right now if I | place 57, 5 replies | L
+- I have the dream of revival of the xbase spirit. This lead me | place 58, 0 replies | B
+- A way to find other people who think along similar lines to me/have | place 59, 0 replies | P
+- A thing that removes thought loops from the brain | place 60, 3 replies | U
+- Cross browser, cross platform, bookmark manager. Bookmarks feels like the live in the | place 61, 4 replies | L
+- A lockbox for real estate agents that has a built-in video camera and | place 62, 3 replies | B
+- A platform to connect information / stories / images / video / audio | place 63, 2 replies | P
+- I wish someone would build an open-hardware unlocked-boot loader phone that could run | place 64, 0 replies | X
+- New devices in the sub palm top class. Something like the psion 5mx, | place 65, 0 replies | X
+- Good FOSS 3+ axis CAM software, preferably OS-agnostic. There's a quiet FOSS revolution | place 66, 1 replies | B
+- Under 8" phablet with x86 processor and Thunderbolt for external graphics. | place 67, 0 replies | X
+- A gmail application that would parse through your email (old and new) and | place 68, 3 replies | L
+- A LinkedIn that's not super awkward to use wrt personal relationships. | place 69, 3 replies | P
+- Adblock filter list that filtered entire websites for annoying features (full screen modals | place 70, 0 replies | L
+- An operating system which would run all modern games and be good enough | place 71, 2 replies | L
+- I would love and use a fastlane-like tool for google apps. Tired or | place 72, 0 replies | B
+- Better humans | place 73, 2 replies | X
+- A decent solution for adding to / viewing Org-mode files on iOS. MobileOrg | place 74, 1 replies | L
+- A usb-c wall charger with inbuilt hdmi and usb-a. Single device with prongs | place 75, 3 replies | X
+- Good personal note taking software that allows me to easily connect related notes | place 76, 0 replies | L
+- A large p2p network for arbitrary content that's encrypted and anonymous by default. | place 77, 5 replies | P
+- MoneyGuidePro for individuals, instead of just financial advisors. | place 78, 2 replies | L
+- Who is this app. You take a picture of a person and app | place 79, 1 replies | K
+- A news source with objective reporting. Links to statistics showing relative risk of | place 80, 0 replies | L
+- 1/ Better laptop stands, that don't make the problem worse. 2/ Computer that | place 81, 1 replies | X
+- A computer monitor that has 0 backlight bleed, 0 uniformity problems, support wide | place 82, 0 replies | X
+- so this may be real: If every urban commuter biker had this w/ | place 83, 1 replies | N
+- Dirt cheap, stylish, recyclable clothing. I really like this idea. | place 84, 0 replies | X
+- A way for me to get what is in my head on paper | place 85, 2 replies | L
+- Game: Something between overthrown.io and ingress. Even greater would be if battles had | place 86, 0 replies | G
+- Fully automated German tax reports for stocks, ETFs, dividends. Right now, ETFs and | place 87, 1 replies | N
+- I would like a practical heads up display, powered by a local, open | place 88, 0 replies | X
+- A service for finding accountability partners that's more than a barely active subreddit. | place 89, 0 replies | P
+- A good native gui based profiler. Essentially an affordable version of intel Vtune. | place 90, 0 replies | B
+- An iphone 7 with an audio jack | place 91, 0 replies | X
+- This is more of a re-engineering of modern society. I want a drone | place 92, 2 replies | X
+- Waterproof hearing aids. Hey, a man can dream. | place 93, 0 replies | X
+- A webtorrent-backed youtube, soundcloud, and social network. | place 94, 0 replies | P
+- A good vive vr game | place 95, 1 replies | G
+- An aerial personal transportation vehicle. | place 96, 1 replies | X
+- openSolaris based desktop OS with OS X style GUI | place 97, 0 replies | N
+- A paid Linux. To get stunning UX design, upstream bugfixing and excellent marketing. | place 98, 42 replies | L
+- A decent portable computer. Obscenely large, replaceable battery. small screen (1080p or 720p | place 99, 9 replies | X
+- A programming language with the easyness of dealing with state and effects of | place 100, 3 replies | B
+- Genuine Portable Nuclear Battery | place 101, 0 replies | X
+- A robot to clean my bathroom, clean the floors, tidy up, do my | place 102, 0 replies | X
+
+## Ask HN: What are you surprised isn’t being worked on more? (2020), https://news.ycombinator.com/item?id=25559571
+
+- In-person social organizations. Social isolation is probably the biggest cause of unhappiness in | place 1, 187 replies | P
+- Premium-feeling laptops that aren't Apple machines. Yes yes, I get the economical barriers. | place 2, 121 replies | X
+- Standardized interchangeable packaging for consumer goods. Ever been to a book store in | place 3, 15 replies | X
+- Single subscription payment for news along the lines of the Spotify model. I'd | place 4, 46 replies | L
+- LaTeX. We have Microsoft Office. Then we have its lacking competitors. There's also | place 5, 26 replies | B
+- Social etiquette for online spaces. Especially during a pandemic year, I'm surprised that | place 6, 21 replies | X
+- Human Longevity. 150,000 people die every day, and 2/3 of them die of | place 7, 36 replies | X
+- Elderly care... in fact this pandemic showed precisely the opposite: our elders were | place 8, 38 replies | X
+- Personal server. If there were an open source project that made running server | place 9, 17 replies | N
+- Geothermal Energy. Extremely simplified, all you need to do is drill a hole | place 10, 28 replies | X
+- The phone system. It seems like it's an unholy mess. I moved from | place 11, 15 replies | L
+- It IS being worked on, but things move quite slow - and there | place 12, 47 replies | X
+- Human tissue regeneration. Imagine being able to regrow limbs and organs! For a | place 13, 8 replies | X
+- Sustainable agriculture. Ag is the material basis of human society. We have to | place 14, 8 replies | X
+- Car-free or significantly car-limited communities. Cars that are safer for pedestrians (not just | place 15, 11 replies | X
+- Regenerating top soil. We have degraded 1/3 of the top soil in the | place 16, 11 replies | X
+- Battery-operated household items. I have a cordless dewalt drill that I can use | place 17, 18 replies | X
+- A better whiteboard/notes/mindmap app. (for windows) I can't be the only person who | place 18, 14 replies | L
+- Designs for residential houses and appliances that ensure waste heat goes outdoors in | place 19, 24 replies | X
+- Thorium based nuclear power, instead of trying to minimize consumption of dirty (coal/oil/gas) | place 20, 0 replies | X
+- You know "Explorable Explanations" ( )? I'm surprised more work isn't going into | place 21, 1 replies | G
+- Maybe not so much surprised but more disappointed that sustainable public infrastructure isn't | place 22, 6 replies | X
+- Web Filtering, Web Automation and especially the UX behind it. I don't understand | place 23, 3 replies | N
+- Better UI's for navigating browsing history. The current approach is 10-20 open tabs, | place 24, 9 replies | L
+- Pagination is always obviously somewhere at the bottom of a site's priorities but... | place 25, 2 replies | B
+- Building a shared runtime for Electron so that each Electron app no longer | place 26, 15 replies | B
+- Markdown for academic papers. We have this (which is the best template I | place 27, 7 replies | B
+- Packaged 'apps' to run in the cloud. Rather than everyone selling a SaaS | place 28, 2 replies | B
+- Smartphone Keyboard I cannot type a single sentence without making a typo and | place 29, 7 replies | L
+- Information discovery and what search looks like post Google. Seems like we got | place 30, 1 replies | A
+- Innovation in the mental health care space. Right now most of the top | place 31, 3 replies | L
+- Subvocal recognition (wikipedia.org/wiki/Subvocal_recognition) - it seems like it's a mostly solved problem in | place 32, 4 replies | X
+- Structured interviews. There's a massive literature supporting the idea that structured interviews outperform | place 33, 2 replies | B
+- GUI's, such as a GUI Markup Standard. Mobile UI conventions stole the show, | place 34, 3 replies | B
+- A way for a company I interact with infrequently to identify me over | place 35, 5 replies | B
+- Alternative ways than tracking, ads and information gathering/selling as a revenue source for | place 36, 1 replies | X
+- Self driving on highways. I know many companies are focusing on tier V, | place 37, 3 replies | X
+- Effectiveness and chemical makeup of home remedies/ancient medicine. I know there is no | place 38, 2 replies | X
+- Sex toys that are more than just a piece of latex with a | place 39, 0 replies | X
+- Why don't cars (or even pickup trucks) have modular storage? Why isn't there | place 40, 3 replies | X
+- Animal Sensation of Earthquakes. Though a not well studied phenomenon (thankfully), it is | place 41, 5 replies | X
+- 1. Regeneration of teeth. Maybe with stem cell biotech? I don’t know what | place 42, 0 replies | X
+- Electric cars, but without the bullshit: no giant screens, no autopilot, just a | place 43, 3 replies | X
+- Debuggers which can visualise known types of data (e.g. vectors, matrices, bitmaps etc) | place 44, 5 replies | B
+- Actual, practical human longevity improvement. It seems ridiculous how small of a healthcare | place 45, 11 replies | X
+- Innovations in publishing. Books are still being written, customers are still making purchases, | place 46, 3 replies | B
+- Better cycling infrastructures, and some ways to prevent bicycle theft and vandalism. Cycling | place 47, 1 replies | X
+- An sustainable economic system that promotes sustainable consumption and recycling. That products are | place 48, 0 replies | X
+- Ok I'm guessing this is super naive, but holy cow someone sell me | place 49, 4 replies | X
+- Computing tools for non—programmers. In the early days of computing, we quickly came | place 50, 12 replies | B
+- Healthy and delicious mass market food. At least in the US currently it's | place 51, 3 replies | X
+- We’ve got a very limited understanding of biology. Ask any kind of researcher | place 52, 12 replies | B
+- Business automation. There seems to be so much that can be easily automated | place 53, 9 replies | B
+- That all parents must attend parenting classes. We have drivings licenses to drive | place 54, 11 replies | X
+- I think for developers (and users) everything is broken, just check That's programming | place 55, 8 replies | B
+- Educating the general population. | place 56, 4 replies | X
+- Fusion energy and regenerative agriculture. Maybe I’m naive, but I see those 2 | place 57, 4 replies | X
+- Overpopulation. It's the main source of humanity's current woes and will only get | place 58, 26 replies | X
+- Building new cities - actual cities, not suburbs - in the western world. | place 59, 0 replies | X
+- AI-assisted "queue" management. We all accumulate a multitude of different lists to work | place 60, 0 replies | T
+- Sustainable timber. Given it's popularity as a building material (at least in Australia) | place 61, 2 replies | X
+- Flexible regex engines. Pattern matching is a much more general problem than string | place 62, 3 replies | B
+- Voice interfaces. We have Siri and Alexa, yes, but they're very limited -- | place 63, 7 replies | A
+- An immediate push to simplify complex concepts / ideas given that we know | place 64, 1 replies | A
+- Robotic motor learning. It's being worked on, but not nearly to the same | place 65, 1 replies | X
+- Client-side scraping to extract the signal from the noise on commonly used sites. | place 66, 0 replies | N
+- Cloud tools for musicians. It's a pain setting up a new environment. So | place 67, 4 replies | B
+- The micropayment problem. Sometimes I click a link and it's to the Cleveland | place 68, 0 replies | P
+- Elementary Schooling - At a young age teaching skills such as Critical Thinking, | place 69, 0 replies | X
+- Real news and true unbiased, truth seeking, fact checking journalism. | place 70, 7 replies | G
+- It's disappointing that so many things listed here either are not real problems | place 71, 0 replies | X
+- Programming languages with built-in inversion of control by way of an effects system, | place 72, 4 replies | B
+- Content categorisation service. For example news. There are thousands of topics. They are | place 73, 0 replies | L
+- Eliminating "poor" as an adjective for humans. If we must commercialise it, more | place 74, 7 replies | X
+- Better software for growth engineering teams (experimentation, analysis, etc). Existing products in this | place 75, 4 replies | B
+- Unbiased, independent, unsponsored "CONS Reports". Before buying something I want to know all | place 76, 0 replies | A
+- User authentication using client-side (aka mutual) TLS certificates. This was promoted with netscape | place 77, 5 replies | B
+- I teach at the high school level. I fervently believe that the lack | place 78, 0 replies | B
+- Baby crib connected to a senior. You have countless of lonly seniors and | place 79, 0 replies | X
+- Better authentication practices. I've been writing auth for the web since 2005 and | place 80, 2 replies | B
+- Sexbots. It may sound amusing, but there really are many sexually frustrated individuals | place 81, 2 replies | X
+- Love is a phenomenon which bears comparison with electricity. E.g. A home cooked | place 82, 0 replies | X
+- An alternative to the web. Designed for the user, not for developers, or | place 83, 4 replies | P
+- Life support. AFAIK we can't keep someone alive in a sealed container for | place 84, 0 replies | X
+- I’m surprised there’s not more construction tech. I mean housing is multi trillion | place 85, 0 replies | B
+- Transpilation platforms. There's a lot of new programming languages being written, but few | place 86, 1 replies | B
+- Hearing aid technology. In the last decade, the biggest innovation has been to | place 87, 1 replies | X
+- Frameworks and languages to build small to mid-sized web applications that aren't no-code | place 88, 0 replies | B
+- Hard problems: - Poverty - Inequality - Racial Discrimination - Affordable Health and | place 89, 2 replies | X
+- Nanotech and mass adoption of graphene based products. I understand the cost hurdle | place 90, 0 replies | X
+- Mathematics Just think of all the good it's brought and how underfunded it | place 91, 3 replies | X
+- • Speech synthesis for games • Social connection apps (dating/friends/hangouts) that aren’t optimized | place 92, 0 replies | P
+- Privacy and forgiveness. Cancel culture needs to be cancelled. | place 93, 0 replies | X
+- Large-scale seawater desalination. | place 94, 1 replies | X
+- Tunnels. Even with Boring Company I think they are being underinvested in. Can | place 95, 1 replies | X
+- Static code optimization, particularly for the web. There’s a really great thing happening | place 96, 0 replies | B
+- You know how we have an overabundance of ways to design, describe, develop, | place 97, 2 replies | B
+- Open source printers | place 98, 14 replies | X
+- Placebo effect: how can knowing you’ve taken a treatment improve your condition, without | place 99, 2 replies | X
+- With the rise of video based meetings, I'm surprised more products around video | place 100, 1 replies | P
+- 1) Full day elementary education. 2) Universal charging adaptors for electronic devices. 3) | place 101, 0 replies | X
+- First-class logic/constraint programming like in Flix ( ). This would make complex logic | place 102, 0 replies | B
+- The coding part of the software development process. We're still writing code in | place 103, 3 replies | B
+- Robotics. In my opinion the cyber-physical is clearly the next frontier. I think | place 104, 0 replies | X
+- Age reversal / life extension. Most people seem contempt with the fact they'll | place 105, 0 replies | X
+- Governance systems. A lot of resources are allocated by institutions, and institutions have | place 106, 0 replies | X
+- How will I manage to live when I will grow old? I often | place 107, 0 replies | X
+- Desktop UI beyond wimp. | place 108, 4 replies | B
+- Search | place 109, 5 replies | L
+- Apple‘s Reminders app. Unfortunately, the app is not mature at all. The text | place 110, 0 replies | T
+- Real estate tools that actually help buyers and sellers! The vast majority of | place 111, 1 replies | L
+- Protocells. Self-replicating cells that can be programmed to perform specific tasks. The first | place 112, 2 replies | X
+- Python for serious game development. Python for browser scripting so we can have | place 113, 2 replies | B
+- UAP. There is clearly a phenomenon occurring that is completely unexplainable and well | place 114, 0 replies | X
+- Replacing JavaScript | place 115, 4 replies | B
+- Human genetic engineering. Its like the cure to everything, and everybody is too | place 116, 0 replies | X
+- Education. At best we're playing at the edges by making knowledge more accessible. | place 117, 0 replies | X
+- Google Wave. Basically integrated information transmitting and collaboration in an easy to digest | place 118, 1 replies | P
+- Adoption of applications that are mostly text-based (e.g. chat) that don't require increasingly | place 119, 0 replies | N
+- The typical ones - cancer and longevity. Why billionaires aren’t dumping 99% of | place 120, 0 replies | X
+- Endometriosis and adenomyosis. Endometriosis is a condition that affects 10-15% of adult women, | place 121, 1 replies | X
+- Dynamic Relational: Unlike the NoSql movement, it embraces SQL and many RDBMS conventions | place 122, 2 replies | B
+- Ending the subsidies to the animal agriculture lobby, the industry that is the | place 123, 1 replies | X
+- A truly free and open internet mesh network. We are so dependent on | place 124, 2 replies | P
+- Using ML to detect when I've used words the wrong way. And I | place 125, 2 replies | L
+- Camera based AI for traffic control. With today's cheap computing hardware and sensors | place 126, 0 replies | X
+- Information overload. There is now lots of information available online but there are | place 127, 0 replies | B
+- Well, it's tongue-in-cheek, but more than once I've thought abut the ability to | place 128, 2 replies | U
+- Phone with better batteries (so that don’t focus on trying to be as | place 129, 0 replies | X
+- Internet as a public good. | place 130, 0 replies | X
+- vRoomba for at home vid conferencing. With multiple independant cam, mic, light sensors | place 131, 0 replies | N
+- Global warming businesses: carbon capture, emission reduction, etc. | place 132, 6 replies | X
+- Residential Flywheel Energy Storage by Velkess: Maybe sad more than surprised | place 133, 1 replies | X
+- dolphin communication research | place 134, 0 replies | X
+- Uncensorable publishing. | place 135, 10 replies | P
+- I would like more research on trash sorting and recycling. It looks like | place 136, 0 replies | X
+- Cross platform accessibility APIs for integrating with OS and programs with high level | place 137, 0 replies | B
+- Voice assistant technology. It seems like Alexa and Siri keep getting more features | place 138, 2 replies | A
+- UX design. Just looking at modern web tools like AWS, I don’t understand | place 139, 0 replies | B
+- Lightweight standards organizations to track, discuss, publicize, and coalesce support for new formats | place 140, 0 replies | B
+- Better spellcheck. My Google keyboard still doesn't recognize COVID as a word, and | place 141, 1 replies | L
+- Micro-grids | place 142, 0 replies | X
+- Data Insurance. Almost every company out there is collecting tons of data, but | place 143, 2 replies | B
+- Wikis as discussion forums. Not wikis for encyclopedias, not for collecting notes on | place 144, 0 replies | P
+- social justice issues. I'm waiting for a computational model of government so we | place 145, 0 replies | X
+- Maybe it's already out there, or isn't worth it. Local news. Twitter is | place 146, 0 replies | L
+- There is a staggering amount of work that needs to take place within | place 147, 0 replies | X
+- Phones with actual keyboards. | place 148, 0 replies | X
+- Plaintext project management systems. For individuals, we have todo.txt and orgmode. But what | place 149, 0 replies | B
+- Remote isolated browsing. It's supposed to be next big thing. I created an | place 150, 0 replies | B
+- A Decentralized Government. | place 151, 4 replies | X
+- expert systems; ML is great, but at the end of the day you | place 152, 0 replies | B
+- Open source firmware. | place 153, 0 replies | B
+- Battery tech. Smartphones almost all components has come a long way from processor, | place 154, 0 replies | X
+- Therapy in VR. (Social anxiety, situational, etc) | place 155, 0 replies | N
+- A friggin' printer that friggin' works. | place 156, 2 replies | X
+- Agriculture. With global warming changing traditional farming, the knowledge and expertise of local | place 157, 0 replies | X
+- Stronger Permanent Magnets, Flow Batteries, Fuel cells. Phones that don't copy all of | place 158, 1 replies | X
+- Farming automation, particularly in vertical farming. Space exploration, particularly in LEO manufacturing. | place 159, 0 replies | X
+- Bringing research findings from university studies forward into products/services. | place 160, 1 replies | X
+- Technology to efficiently visualize any part of the body at atomic level in | place 161, 1 replies | X
+- Government (health service) driven meal delivery system, everyone should receive what they need, | place 162, 1 replies | X
+- Sorry to not contribute but this turned into a goldmine of business ideas. | place 163, 0 replies | X
+- Browsers. | place 164, 1 replies | L
+- Open Source SystemVerilog | place 165, 0 replies | B
+- Reversible computing | place 166, 2 replies | B
+- Space colonization. Where's that moon colony we were promised? | place 167, 3 replies | X
+- Noise pollution | place 168, 0 replies | X
+- Blogs and RSS. | place 169, 0 replies | L
+- A desktop OS that doesn't suck. | place 170, 4 replies | X
+- Technology to store greenhouse gases | place 171, 1 replies | X
+- FreeBSD. | place 172, 0 replies | B
+- Renewable energy. | place 173, 2 replies | X
+- Post-capitalism, post-market economies. I think at this point it's clear that market economies | place 174, 0 replies | X
+- Fusion Energy. | place 175, 3 replies | X
+- 1) the 'I' in 'AI': Cognitive architectures, knowledge representations and data structures, memory | place 176, 0 replies | B
+- Text to speech. It's the next billion industry. I wish people would stop | place 177, 2 replies | L
+- Python in the browser. | place 178, 3 replies | B
+- Sending information back in time. Think about how quickly science could progress by | place 179, 0 replies | X
+- No mentioning of global warming, the most pressing of all issues? It might | place 180, 2 replies | X
+
+## Ask HN: What website, from your early days on the net, do you miss? (2020), https://news.ycombinator.com/item?id=22981491
+
+- The old slashdot.org The old digg.com Web Rings were amazing, and I think | place 1, 45 replies | P
+- Old school runescape. I played it as a kid and have never otherwise | place 2, 19 replies | G
+- Fravia's ( ) old site on geocities in the second half of the | place 3, 3 replies | N
+- It's not a website but I loved Napster. When you were downloading a | place 4, 12 replies | L
+- what.cd It was truly the Library of Alexandria of music. Cataloging standards were | place 5, 5 replies | P
+- 1996 or so: altavista.digital.com! I loved (and got pretty good at due to | place 6, 18 replies | L
+- Another not-a-website submission, but Usenet with actual discussions. Web forums still annoy me | place 7, 2 replies | P
+- GameSpy and the planet network, especially thier hosting / match making systems. Maybe | place 8, 3 replies | P
+- I was quite fond of Kuro5hin.org, a discussion community that just kind of | place 9, 2 replies | P
+- I miss Google from when it first started getting popular and overtaking Alta | place 10, 3 replies | L
+- Some of the great old Flash stuff, homestarrunner.com was like an endless fount | place 11, 0 replies | G
+- Not a specific website, but the concept of web rings that tied Geocities | place 12, 0 replies | P
+- Many have already mentioned Slashdot. Ultima Online isn't a website but, for me, | place 13, 8 replies | G
+- Anyone remember Joystiq? For a long time, I kept up with video game | place 14, 2 replies | G
+- usenet, especially rec.music.phish It's still there but not the same. Also I want | place 15, 0 replies | P
+- I miss the feeling of 'exploring' I got everytime I found a new | place 16, 7 replies | N
+- It's not really one website per se, but finding someone's old website that | place 17, 1 replies | L
+- Weather Underground.... classic Up until 2015 Weather Underground was the top weather website, | place 18, 2 replies | L
+- So many sites that technically still exist but have changed slashdot shoutcast pricewatch | place 19, 5 replies | N
+- Deoxy.org - The Deoxyribonucleic Hyperdimension It was a personal wiki of sorts about | place 20, 1 replies | G
+- Not a website, but I miss a weekly email newsletter called NTK (Need | place 21, 3 replies | G
+- which, amazingly is still up and running. | place 22, 7 replies | P
+- Yahoo in the mid to late 90s. I've wondered if there might not | place 23, 2 replies | L
+- I miss JibJab. They're sort of still around, but they seem to have | place 24, 1 replies | G
+- I miss the fact that you could build a fun site that could | place 25, 0 replies | X
+- Blogs. Lots of them. And RSS readers. It was a special point in | place 26, 0 replies | L
+- I was going to say I missed (because at some point I had | place 27, 3 replies | G
+- Slashdot. The technical discussions, the flamewars, dumping on Jon Katz, William Gibson vs. | place 28, 7 replies | P
+- It seems clear we all miss websites. There aren’t any websites anymore, just | place 29, 0 replies | X
+- zombo.com. it kind of sort of still exists, but I haven't had flash | place 30, 7 replies | G
+- The old astalavista.box.sk. Surprising it is still running. | place 31, 0 replies | N
+- Fark, Plastic, Metafilter Metafilter still exists, but the culture changed to the point | place 32, 2 replies | P
+- Not a site per say but a big piece of infrastructure. Before there | place 33, 0 replies | N
+- First wave: Geocities & its “webrings” Web 2.0: del.icio.us, digg, stumbleupon | place 34, 0 replies | K
+- Geocities! And the olle Slashdot. Stuff that matters, news for nerds, or some | place 35, 0 replies | P
+- The old Google. You could see a cached version of links. A search | place 36, 1 replies | L
+- I miss the Internet 1.0 culture which inspired a lot of classic sites. | place 37, 0 replies | X
+- Space Jam Oh wait, it's still there. And still the same as 1996. | place 38, 1 replies | G
+- Back in the late '90 I was into game development I used to | place 39, 2 replies | B
+- I miss kuro5hin, which had a very interesting way of submitting content for | place 40, 0 replies | P
+- I miss the original Audiogalaxy and Soulseek. I was broke lower income kid | place 41, 2 replies | L
+- Any search engine that can return exact matches ranked my match relevance. | place 42, 0 replies | L
+- The Keepers of Lists. Each day a topic was presented and visitors could | place 43, 0 replies | P
+- Surprised no one mentioned StumbleUpon! I discovered many new, interesting things even though | place 44, 2 replies | K
+- Kuro5hin.org. It was the best of internet culture and discussion before apps and | place 45, 1 replies | P
+- I miss a site called ebay.com that was full of people selling second-hand | place 46, 3 replies | L
+-  | place 47, 2 replies | G
+- I miss the meticulously tagged and categorized databases of mod content for old | place 48, 0 replies | N
+- Geocities, and all of my friends at school having their own website they’d | place 49, 0 replies | P
+- - 2008 - 2010 /g/ when Bitcoin was pennies on the dollar - | place 50, 0 replies | N
+- The web comic Leisure Town (1996~2003), particularly the comic "Q.A. Confidential", was one | place 51, 0 replies | G
+- lowbrow.org, started by one of the editors of suck.com, collected anonymous stories about | place 52, 0 replies | P
+- Maybe around 2006-2010, was an inspiring aggregate of web related articles that I | place 53, 0 replies | B
+- hardocp.com - Kyle Bennet, amongst others, did a good job with computer hardware | place 54, 1 replies | G
+- Yet another not a website one: MUDs and talkers. MUDs are still around, | place 55, 0 replies | P
+- Not a website, and for me mostly in the era before websites became | place 56, 1 replies | P
+- And obviously maddox.xmission.com | place 57, 3 replies | G
+- Oink's Pink Palace. Yes it was a torrent tracker so arguably illegal, but | place 58, 1 replies | P
+- Consumerist.com before some as *le hacked the commenting system. After that, they closed | place 59, 0 replies | G
+- I don't miss a particular website. I miss the absence of intensive and | place 60, 0 replies | X
+- suck.com, kvetch.org, four11.com, Cool Site of the Day. Used to lurk on slashdot | place 61, 2 replies | G
+- audiogalaxy - one was able to find rare remixes that were not available | place 62, 0 replies | L
+- As many others have stated, geocities/angelfire/tripod and those raw, personal and ugly websites. | place 63, 0 replies | P
+- Freshmeat is another site that I recall with fondness, seeing new programs/projects on | place 64, 0 replies | B
+- World New York, long gone, but hand curated interesting stories :till about 2000. | place 65, 0 replies | G
+- There was a site called something like mydeardiary.com which allowed anonymous users to | place 66, 0 replies | P
+- Old school quake 1/2/3 news portals! Those were fun. Classic example today would | place 67, 4 replies | G
+- The original del.icio.us | place 68, 0 replies | L
+- Pixelsight.com It was a site that created web graphics and logos (great looking | place 69, 0 replies | L
+- fuckedcompany.com - I would check this site daily as a young 'un who | place 70, 0 replies | G
+
+## Ask HN: What would you love to pay for if it was available? (2009), https://news.ycombinator.com/item?id=551532
+
+- Bachelor Chow (See: Futurama). It doesn't have to be particularly tasty, but a | place 1, 18 replies | X
+- A dead simple, cheap 8.5x11 e-ink device with no wifi or touchscreen or | place 2, 5 replies | X
+- A computer display with at least 200DPI, and about 19...21 inches diagonal. I'd | place 3, 2 replies | X
+- I want a desktop computer with a docked netbook. The files, programs, and | place 4, 6 replies | L
+- - A laptop battery that lasted for as long as I can stay | place 5, 1 replies | X
+- Decent Mexican food in Europe:-) (BTW, "if it were available") Edit: if I | place 6, 17 replies | X
+- Something like a Netflix for books and articles. I'd pay just to rent | place 7, 9 replies | L
+- Apartment with a pool in Tampere, Finland. Also I would be more likely | place 8, 3 replies | L
+- A device that could accurately measure caffeine intake, levels present in the body, | place 9, 4 replies | N
+- A proven cure for tinnitus. I'd clean out my bank account and cash | place 10, 1 replies | X
+- I'd certainly pay for an iTuneslike service for impulse buying old magazines in | place 11, 0 replies | L
+- Single serving cat food tins. i.e. Half the size of regular tins. You | place 12, 7 replies | X
+- A robotic pleasure unit like in the movie BladeRunner... | place 13, 9 replies | X
+- A fuel efficient car / minivan with room for a family of 6 | place 14, 5 replies | X
+- A combination proxy/script/something that'd pop up an interstitial task tracker/to-do list overview when | place 15, 2 replies | L
+- More Firefly | place 16, 3 replies | G
+- 0) Stylish sunglasses that act like the spexware in Bruce Sterling's stories, or | place 17, 0 replies | X
+- Teleportation device. Sign me up today! | place 18, 0 replies | X
+- An intelligent agent that would hunt up best comment threads from lots of | place 19, 1 replies | L
+- I desperately wish i could find top level tropical and non-tropical fruit of | place 20, 1 replies | X
+- A device that sits on your car dash and takes high-def pictures of | place 21, 0 replies | L
+- "The only rule should be that you would actually take out your credit | place 22, 0 replies | X
+- I would pay for a good enough telepresence application for keeping in touch | place 23, 2 replies | L
+- Chatterous.com Rather than rehash why I would.. I explained it not long back | place 24, 1 replies | P
+- The ability to start up an Extra-Large EC2 instance running OSX and connect | place 25, 1 replies | B
+- A service that matches you up with intellectual AND decent looking folks. | place 26, 4 replies | P
+- A small business server appliance for non-IT based small businesses. I'm thinking: Network | place 27, 2 replies | B
+- Early users, build something where a person can come to your site, pay | place 28, 5 replies | B
+- Something that allows me to search across all my old browser history (Content | place 29, 3 replies | L
+- I'd pay $10 a month for a service that finds podcasts and videos | place 30, 0 replies | A
+- I will pay for someone to market my skills on commission. | place 31, 0 replies | B
+- "18. The WebOS. It probably won't be a literal translation of a client | place 32, 0 replies | X
+- A hoverboard as seen on Back to the Future. | place 33, 1 replies | X
+- Very durable writable DVDs that could keep the data even after multiple scratches, | place 34, 0 replies | X
+- This is motivated by the fact that I'm in Australia and our broadband | place 35, 1 replies | L
+- I want cable TV service and this is how I want it: - | place 36, 0 replies | L
+- A computer I could hang on the wall in the bathroom or kitchen | place 37, 1 replies | L
+- Regenerative disc therapy for my lower back injury. | place 38, 0 replies | X
+- A secure, online back-up solution for all my computers that is dead-simple to | place 39, 0 replies | L
+- A pan-European plan for the iPhone so that I could actually use the | place 40, 0 replies | X
+- Luck. | place 41, 0 replies | X
+- Teleportation --will pay double for the service. | place 42, 2 replies | X
+- I'd buy a CDMA iPhone. Forget ATT's slow and spotty GSM 3G. Bring | place 43, 1 replies | X
+- Ghost in the Shell Section 9-spec full robot body. Medical immortality. Nanotechnological bone | place 44, 0 replies | X
+- A REAL sequel to Star Control 2 (a.k.a. Ur-Quan Masters) | place 45, 0 replies | G
+- Business: - a way way better analytics system that integrates with our own | place 46, 0 replies | B
+- the pre-1992 version of usenet | place 47, 3 replies | P
+- A battery so good that I don't have to worry about battery life | place 48, 0 replies | X
+- A decent computing environment. (Technically available now: but I would like one that | place 49, 0 replies | X
+- A silent XBMC box in a small form factor. Think "Apple TV", but | place 50, 0 replies | L
+- I would have told you an iPhone that is on a good network, | place 51, 0 replies | L
+- streaming NFL games. | place 52, 3 replies | L
+- FreeBSD AMI's | place 53, 0 replies | B
+- Camtasia Studio for Linux. | place 54, 0 replies | B
+- A proper webbased project management tool. | place 55, 0 replies | B
+- a way to record streaming audio on a mac and auto splitting with | place 56, 0 replies | L
+- A bluetooth track-wheel mouse. | place 57, 0 replies | X
+- starcraft 2. I hope its not ridiculously expensive when it comes out(im sort | place 58, 0 replies | G
+- An online memorial for a dead relative. | place 59, 6 replies | L
+
+## Products I Wish Existed (2020), https://news.ycombinator.com/item?id=21969774
+
+- +100 "I would love to see the following analysis: A map of repetitious | place 1, 72 replies | B
+- #2. I've had an idea I've mulled around for a couple of years | place 2, 40 replies | P
+- >What would be a network which allowed for more thoughtful discourse? Or at | place 3, 6 replies | P
+- > NoCode/LowCode (letting anyone build an app with a spreadsheet as a database | place 4, 20 replies | B
+- #4 is a no-go in my book. Things like Ring, Nextdoor, and Facebook | place 5, 33 replies | X
+- Products I'm glad do NOT exist: 4. ADT 2.0: Digital neighborhood watch. Ring | place 6, 24 replies | X
+- About new social networks, I am building one that I am calling "a | place 7, 4 replies | P
+- I can't say as I like his take on the longevity industry. It | place 8, 4 replies | X
+- I fail to see how TikTok is a "good reminder for the generational | place 9, 4 replies | X
+- Purple Air hits on a bit of the neighborhood pollution sensor idea: I've | place 10, 7 replies | L
+- > What would be a network which allowed for more thoughtful discourse We | place 11, 9 replies | P
+- #1. Trinet for full-time remote/distributed workers. I've spent countless hours researching Global PEOs | place 12, 2 replies | B
+- While only a footnote, I like the nod to nuclear energy. I remember | place 13, 23 replies | X
+- I'd love a service that puts me in touch (for a fee) with | place 14, 2 replies | B
+- "A view of what Accenture, CapGemini, and Deloitte keep building over and over | place 15, 0 replies | B
+- > 1. Trinet for full-time remote/distributed workers. [Boundless]( ) is a startup that | place 16, 6 replies | B
+- The author seems to have put more thought into what can exists, as | place 17, 3 replies | X
+- Products I wish existed: a cure for neurological disorders like ALS, MS, Parkinson's, | place 18, 0 replies | X
+- Hard Disagree on "subscription only" "network driven" security cameras. I have no interest | place 19, 0 replies | X
+- > 7. Software-only defense contractor. Yea, I keep thinking of doing this but | place 20, 4 replies | B
+- None of these are particularly interesting to me. Seems like an observation-based list, | place 21, 0 replies | X
+- #2. With Discord, I would love to have it move in the other | place 22, 2 replies | P
+- "Unlike Palantir, which seems to have a services-centric model, this new company would | place 23, 2 replies | X
+- There are biotech startups working on all of those already There are a | place 24, 2 replies | X
+- For #2, the fediverse is lively and growing every day. One of the | place 25, 0 replies | P
+- Products I wish existed: 1) Dynamic relational databases. They wouldn't be too different | place 26, 0 replies | B
+- >2. New social network This already exists, in the form of private group | place 27, 0 replies | P
+- Not a pharmacological intervention, but I'm currently in the process of building out | place 28, 0 replies | X
+- “ function that dramatically improves lots of people's quality of life. Examples would | place 29, 1 replies | X
+- > More RPA and NoCode. Noooooooo! sadface Interestingly, this kind of mess probably | place 30, 0 replies | X
+- Correct me if I'm wrong, but No 5 already exists?! I'm from Europe. | place 31, 9 replies | L
+- There's an unmet need in social networks for "identity verified and protected", wherein | place 32, 0 replies | P
+- #4 is disturbing. Humans in large swaths (most?) of the world live without | place 33, 1 replies | X
+- Elad Gil is a really smart investor (his list of Unicorn investments is | place 34, 1 replies | X
+- I want a single service I can plug a bunch of creators and/or | place 35, 2 replies | L
+- I would like to see security get into guarding the entrances of convenience | place 36, 0 replies | X
+- Infer from the most secret corporate software projects problem commonalities and build a | place 37, 0 replies | X
+- Here is the archive.org link since it seems that the website has been | place 38, 0 replies | X
+- > 1. Trinet for full-time remote/distributed workers Dao software such as Aragon and | place 39, 0 replies | X
+- It would be interesting to know which bits would be out-of-scope if we | place 40, 0 replies | N
+- Eldertech ideas would be a welcome addition to this list. Gil might say | place 41, 0 replies | N
+- Pollution tracking would be greatly appreciated. Maybe we could catch methane leaks faster, | place 42, 0 replies | N
+- For social networks, Manyverse is an interesting new player. It's p2p with no | place 43, 0 replies | P
+- I actually have the High Growth Handbook written by the author of this | place 44, 0 replies | X
+- What does the author mean when he says 'black sun-like VR network'? Googled | place 45, 2 replies | X
+- #4: vivint smart home already has #4, including an app called streetwatch which | place 46, 1 replies | X
+- Check for the latest biotech | place 47, 0 replies | X
+- I feel like more and more of our life is what "product" we | place 48, 0 replies | X
+- I wish there was a genuinely excellent, highly configurable, and privacy-supporting browser. | place 49, 0 replies | L
+- > 5. Neighborhood (and corporate?) pollution sensor networks. purpleair seems to do much | place 50, 0 replies | L
+- Are there other rundown like this? I appreciate the concept more than the | place 51, 3 replies | X
+- For #4 I have had good experiences thus far with Simpli Safe. | place 52, 0 replies | X
+- I just love the Green Atomics rebranding idea | place 53, 0 replies | X
+- Look at useparagon.com for #9 | place 54, 0 replies | X
+- > 4. ADT 2.0: Digital neighborhood watch. That this is not only a | place 55, 72 replies | X
+- > The rise of machine learning and machine vision as analytical tools opens | place 56, 0 replies | B
+- >Nuclear is a strong potential solution for climate change but is politically unpopular. | place 57, 0 replies | X
+- I'm building two social networks and you are gonna L-O-V-E them. > Taaalk | place 58, 0 replies | P
+
+## Ask HN: What software do you miss that no longer runs on modern hardware? (2022), https://news.ycombinator.com/item?id=33337603
+
+- Hypercard. It started from a-drag-and-drop equivalent of today's PowerPoint and scaled all the | place 1, 7 replies | B
+- Yeah the old windows defrag visualization was cool. Probably inspired some people to | place 2, 4 replies | N
+- I started collecting some legacy hardware in 2018 because I missed the touch | place 3, 5 replies | G
+- Macromedia / Adobe Fireworks, which stopped working on Macs with Catalina. By the | place 4, 2 replies | B
+- Back in the '80s there was a NORAD supercomputer called the WOPR that | place 5, 2 replies | G
+- Google Picasa. Its ability to find local images was magical. | place 6, 4 replies | L
+- Reason, Sony Vegas (with some mic emulation plugin, can't remember it) made me | place 7, 0 replies | N
+- Festival 1.96 text to speech. Festival 2.x available in modern distros does not | place 8, 2 replies | N
+- Native/performant applications | place 9, 0 replies | X
+- Borland Sidekick, you could pop up a text editor anywhere in the days | place 10, 2 replies | L
+- Old games around the 2000's like Battlezone 1998 (give it up for OG | place 11, 1 replies | G
+- Softice hacking environment backed by a hardware button: On the C64 there was | place 12, 1 replies | N
+- I'm not sure if can or not, but Visual FoxPro is not that | place 13, 0 replies | B
+- Pretty much everything. As far as I can tell, there is a significant | place 14, 2 replies | X
+- Being able to directly access sectors of a floppy disk on Windows. You | place 15, 1 replies | N
+- Clipper. It pretend to be xBase language but actually close to C. | place 16, 0 replies | B
+- I’m going contrarian and will say I really don’t miss the CRT and | place 17, 0 replies | X
+- Gnome Do. It had fuzzy file and application search, but where it really | place 18, 0 replies | L
+- Theres a series of really good games called Commandos. I think the latest | place 19, 1 replies | G
+- PrintShop. I had it for the Apple II and had tons of fun | place 20, 0 replies | L
+- MSN Messenger. Compact and I still like the emoji.... ah, smileys that it | place 21, 1 replies | P
+- The game Gruntz. Amazing puzzle game from the 90s, long forgotten. It was | place 22, 0 replies | G
+- - Opera 12. I know, propietary. But Otter is not as fast as | place 23, 0 replies | L
+- I miss the original sim games. Simtower being my favorite. | place 24, 0 replies | G
+- Glyder 2. It was a magnificent mobile game that stopped working quite a | place 25, 0 replies | X
+- I stuck to Mojave for essentially the same reason. Then I found out | place 26, 0 replies | X
+- I don’t miss it, but I remember the strangest thing. It was a | place 27, 0 replies | G
+- Adobe Flex Builder and AIR runtime. Building desktop apps and hybrid desktop/web apps | place 28, 0 replies | B
+- I forget their names but Firefox use to have 2 similar extensions. Both | place 29, 0 replies | N
+- Sid Meyers Railroad Tycoon and Colonization | place 30, 5 replies | G
+- Microsoft Project. When will they have a natively compiled version for OSX? | place 31, 0 replies | B
+- That Disney roller coaster designing game from the early 90s. Also, pretty much | place 32, 1 replies | G
+- Trillian and Pidgin! If you could talk to people, Trillian and/or Pidgin supported | place 33, 2 replies | L
+- FTP itself mostly deprecated because not secure. I spend most of my work | place 34, 3 replies | B
+- Double space and drive space with 'transparent ' compression was cool. I wish | place 35, 5 replies | L
+- It seems I can't run F22 ADF. It was an interesring game given | place 36, 1 replies | G
+- Stainless. It was a great browser that had each window as a separate | place 37, 0 replies | L
+- Quarantine , DOS. Required EMS, so you always had to EDIT AUTOEXEC.BAT and | place 38, 3 replies | G
+- JiTouch. The only gesture library that let me draw characters on screen to | place 39, 0 replies | U
+- Aldus Freehand. Still the best! | place 40, 0 replies | B
+- Norton Commander. Still the best and most efficient way to access all your | place 41, 0 replies | L
+- Xara | place 42, 1 replies | B
+- Absolutely nothing. It can always be emulated, if you need it. | place 43, 3 replies | X
+- Johnny Castaway. | place 44, 0 replies | G
+- Apple’s Aperture app. | place 45, 0 replies | L
+- Braid the MacOS game. | place 46, 0 replies | G
+- Chuckie Egg ;) | place 47, 0 replies | G
+- Google Reader. | place 48, 2 replies | L
+- Lotus Magellan | place 49, 0 replies | L
+- Eudora. | place 50, 0 replies | L
+- Xtree Pro | place 51, 0 replies | L
+
+## Ask HN: What small library or tool do you want that doesn’t exist? (2022), https://news.ycombinator.com/item?id=31217300
+
+- I wish I had a tool which measures the trend of every line | place 1, 11 replies | B
+- I wish VLC, plex, video players in general had the ability to automatically | place 2, 12 replies | L
+- I would love a small conversion tool to read in medical imaging dicom | place 3, 3 replies | B
+- The top of the list is an open-source library toolbox for higher-order spectral | place 4, 0 replies | B
+- A library of person-to-person communication snippets for those of us on the spectrum | place 5, 2 replies | N
+- AWS has their own crontab syntax, slightly different from regular Cron. But there | place 6, 1 replies | B
+- Almost every data exploration tool requires a date range to work, and yet | place 7, 4 replies | B
+- The issue I face is that the TV volume suddenly increases when they | place 8, 2 replies | K
+- A Linux (maybe FOSS?) version of Cloanto's Accenti software [1] I know dead | place 9, 0 replies | N
+- NAME swizel - takes csv input, selects columns and arbitrarily selects output order | place 10, 4 replies | B
+- I sometimes find myself wanting a Unix timestamp, or to convert one into | place 11, 5 replies | B
+- A cross-platform command-line tool + C library with permissive license that makes compressed | place 12, 2 replies | B
+- The main thing that keeps me using Windows and not Linux is a | place 13, 1 replies | N
+- I was looking for a tool to post video tweet threads. I couldn't | place 14, 1 replies | N
+- A tool that checks your broken python/pip install and fixes it properly. | place 15, 9 replies | B
+- Software that enables me to cue and play out video and image output | place 16, 1 replies | N
+- I would love a "better Doxygen", or more accurately a nice multi-repo, multi-language | place 17, 0 replies | B
+- A tool to quickly collaborate on an email response, like googöe drive but | place 18, 0 replies | B
+- It wish a tool existed that could keep boilerplate up to date. ie | place 19, 0 replies | B
+- Structural regular expressions awk as described here: But maybe it is not that | place 20, 0 replies | B
+- Something to convert from one date to other, but with timezone names used | place 21, 2 replies | A
+- I wish there was a click-bait headline filter. Too many news headlines are | place 22, 3 replies | L
+- A ‘cherry picker’ that allows me to select specific commands from my recent | place 23, 0 replies | B
+- Disk usage history. Like the du command, except it shows the size of | place 24, 0 replies | B
+- A better man page reader (man tool) allowing to: - show a table | place 25, 1 replies | B
+- - In Visual Studio (not VSCode) I want to be able to go | place 26, 0 replies | B
+- A very simple tool for transferring files between two computers. Linux Windows should | place 27, 7 replies | L
+- An ANSI/UTF-8 Reference Counted strings library for C. In Free Pascal, the AnsiString | place 28, 0 replies | B
+- Some form of a meme search (and recommendation) API. Currently everyone around (I | place 29, 0 replies | L
+- Stateless, functional XML and XQuery handling functions in C++. I just want to | place 30, 0 replies | B
+
+## Ask HN: What kind of ideas are not VC-backable but should exist in the future? (2020), https://news.ycombinator.com/item?id=23697840
+
+- A new container system that gets rid of all waste - Design and | place 1, 28 replies | X
+- A free program for doing US taxes that has the polish and SEO | place 2, 15 replies | L
+- How about a product that doesn't grow by accretion with the goal of | place 3, 2 replies | X
+- There's plenty of smaller problems that are not VC backable. VCs need you | place 4, 13 replies | N
+- Be nice to upgrade democracy to git. Not, like in theory, but for | place 5, 6 replies | X
+- Heirloom consumer electronics and computers. Moore's law is failing, and the only reason | place 6, 4 replies | X
+- VCs are not the only game in town, so don't let their needs | place 7, 0 replies | X
+- Open source property tax assessment, admin, and collection software. This space is foundational | place 8, 3 replies | B
+- how's this for a wild idea: humanity changes the objectives it prioritises to | place 9, 6 replies | X
+- I'm building supply chain & logistics tech at Distribute Aid. We help grassroots | place 10, 2 replies | N
+- Alternative battery systems for hearing aids. Most of the size of the more | place 11, 4 replies | X
+- Just a note that "bootstrapper VCs" are coming up that fund ideas whose | place 12, 0 replies | B
+- Some sort of meme engine for scientific content. We're fighting a huge war | place 13, 0 replies | P
+- Microsoft Access for the web. Plot twist: The underlying framework, database connection system, | place 14, 8 replies | B
+- A Git-powered Knowledge Network. Goal: Empowers humans to explore and iterate knowledge faster | place 15, 7 replies | P
+- Open source operating system for healthcare (for people to store medical records and | place 16, 3 replies | N
+- This is basically what government is for. For funding things that are good | place 17, 6 replies | X
+- Custom solutions for disabled adults and children. Conditions like cerebral palsy, ALS, quadriplegia, | place 18, 1 replies | N
+- BeWelcome.org - like CouchSurfing, but without membership fees. Stay in people's houses for | place 19, 0 replies | P
+- How about systems that don't involve stat backed currency OR cryptocurrency? Like using | place 20, 1 replies | X
+- Paying farmers to sequester carbon and rebuild soil health in 5 year intervals. | place 21, 3 replies | X
+- This is only a partially formed idea: Some kind of derivatives market that | place 22, 2 replies | X
+- VC are middlemen. Their job is to funnel money from their upstream investors | place 23, 1 replies | X
+- Instead of trying to understand the VC lens, consider the customer lens and | place 24, 1 replies | X
+- Venture Capital has a sweet spot where they focus on Capital-intense (obvious) products, | place 25, 0 replies | X
+- OK, here's something big and way out there: A global power station that | place 26, 0 replies | X
+- Most businesses don't make sense for VC because they can't grow at the | place 27, 0 replies | X
+- Seashell-mimetic ceramic-polymer composites: On a less quixotic note, electric buses, particularly dual-mode trolleybuses | place 28, 0 replies | X
+- Cities of the future. Here's my 1-minute pitch [0]: Cities are inefficient, expensive | place 29, 25 replies | X
+- I already purchase several personal care products from Thankyou [1]. I would love | place 30, 0 replies | X
+- SaaS businesses that are priced by usage. Pricing by subscription ($x/month) or by | place 31, 0 replies | X
+- Most open-source, as well as most scientific work that gets published. [edit: But | place 32, 0 replies | B
+- For a loose definition of “idea”, find the minimal viable dose of fasting. | place 33, 1 replies | X
+- Second Life with VR, with AI-driven NPC, plus deep-faked faces and bodies of | place 34, 3 replies | G
+- Your site is rad. Here's my idea: P2P grid compute + storage that | place 35, 2 replies | B
+- Anti police brutality but also anticrime body cam always on recording in overwrite | place 36, 0 replies | X
+- A company that picks up, breaks down, and recycles Amazon boxes once a | place 37, 2 replies | X
+- Paying farmers to sequester carbon | place 38, 0 replies | X
+- Here's my brilliant/crazy idea: drive-thru mass. Wait, wait, don't leave yet. Hear me | place 39, 15 replies | X
+- Tell me which laws apply to me, here and now, by which regulators. | place 40, 0 replies | A
+- Ending involuntary homelessness with facial recognition. | place 41, 0 replies | X
+- cities built around transit and biking. | place 42, 1 replies | X
+- Commercialized consumer ready redux-os | place 43, 0 replies | N
+- Protected wild areas where no synthetic chemicals, lasers, nanoware, etc. are allowed. | place 44, 2 replies | X
+- a distributed way to map and collect the data structure on the web | place 45, 0 replies | P
+- The vast, vast majority of businesses are not suitable for VC funding but | place 46, 0 replies | X
+
+## Ask HN: What problem do you wish someone would solve? (2022), https://news.ycombinator.com/item?id=30232853
+
+- Lack of reliable service from plumbers, HVAC, appliance repair people. There are many | place 1, 25 replies | L
+- Childcare, housing, climate change, the usual. I'm sort of joking, sort of not. | place 2, 17 replies | X
+- Problem of unjust societies. My kid will be a multimillionaire in his twenties | place 3, 13 replies | X
+- Poor availability of introductory learning materials for grad-level study. Undergrad level stuff is | place 4, 1 replies | A
+- One thing that bothers me and still hasn't been solved is the ergonomics | place 5, 9 replies | X
+- Improved human animal communications at scale. Given the state of machine learning with | place 6, 0 replies | N
+- Fix the economy, make it more fair. Make it so that the ones | place 7, 1 replies | X
+- Getting scans and tests from hospital. In the UK you can wait weeks | place 8, 1 replies | X
+- Some easy ones right off the bat: online extremism, public transit, housing, access | place 9, 6 replies | X
+- Fair tax. I live in a country where persons must pay high tax. | place 10, 0 replies | X
+- Figuring out how America can go fast[0] again. Solving would be great but | place 11, 7 replies | X
+- I don't like working from home, but my day mostly consists of being | place 12, 0 replies | X
+- Fix democracy without enabling something even worse, enable free speech without accidentally enabling | place 13, 1 replies | X
+- Commuting. It was crazy to see how quickly we "solved" this problem during | place 14, 0 replies | X
+- Otosclerosis. It causes conductive hearing loss, affects 10% of the population. Its essentially | place 15, 8 replies | X
+- High quality, low latency, whole house, distributed wireless audio without a disposable speaker | place 16, 4 replies | L
+- Peloton for cooking. A self cleaning food processor/oven/cooktop equipment with meal kit delivery | place 17, 1 replies | X
+- Have a open source smalltalk environment running efficiently on mobile phones, so it | place 18, 1 replies | B
+- City to city high speed railway transit, so more railways. Last I checked, | place 19, 3 replies | X
+- Cleaning and organizing the house. Decluttering, identifying the right place for all our | place 20, 2 replies | X
+- How to measure productivity without leading to the generation of a ton of | place 21, 0 replies | B
+- Waiting in hotline queues for some support agent to speak to. Sometimes just | place 22, 1 replies | L
+- Baldness and hair loss! Honestly , I'm surprised that there hasn't been any | place 23, 0 replies | X
+- Laundry. Fold my laundry with a reasonably sized device and you can take | place 24, 5 replies | X
+- Music (or bandcamp) discovery based on local music libraries | place 25, 2 replies | L
+- Making a truly squirrel proof bird feeder, that also lets slightly larger birds, | place 26, 3 replies | X
+- How could everybody who wants self owned real estate actually get real estate. | place 27, 0 replies | X
+- A string library for C. UTF-8 obviously. Modern (fast and secure) Hash Tables | place 28, 0 replies | B
+- Reasonably priced, usable, open source, open hardware mobile phones and PCs. | place 29, 1 replies | X
+- Not having to fill out the same information every time I visit a | place 30, 0 replies | L
+- > What problem do you wish someone would solve? Finding me problems to | place 31, 0 replies | X
+- Affordable housing | place 32, 2 replies | X
+- I would love a way to make a dumb treadmill into a smart | place 33, 0 replies | N
+- P2P E2E chat. Much like signal (support for IOS, Android, and desktop), just | place 34, 2 replies | L
+- How many licks does it take to get to the center of a | place 35, 0 replies | X
+- UBI: If people stopped worrying about money, they will have time to create | place 36, 0 replies | X
+- lack of code documentation | place 37, 7 replies | B
+- I know this might be asking too much, but: fix political corruption | place 38, 3 replies | X
+- My inability to search through my youtube watch history. | place 39, 0 replies | L
+- sorry for this guys... A note taking system that works like my thought | place 40, 1 replies | L
+- How to chart/track issues/news/topics/mood/reliability around the world. (Think globally) How can we do | place 41, 0 replies | P
+- joint regeneration | place 42, 0 replies | X
+- Needing sleep | place 43, 0 replies | X
+
+## Ask HN: Which discontinued app or tool would you still like to use today? (2022), https://news.ycombinator.com/item?id=31522488
+
+- Adobe Flash. I don't care how many issues it has. It was the | place 1, 4 replies | B
+- Picassa, the offline photo management tool with pretty good face recognition Google Reader | place 2, 3 replies | L
+- Visual Basic 6.0 In the 20+ years since it came out, I still | place 3, 4 replies | B
+- Microsoft Money. Whilst other products do similar things in terms of tracking accounts, | place 4, 1 replies | T
+- Wunderlist It was such a well made, beautiful app. Microsoft bought it and | place 5, 3 replies | T
+- SpinRite I really miss the super-obvious read-read-read-read-read, map bad sectors and move data | place 6, 1 replies | N
+- Corel Rave - amazing tool for animations and simple, interactive stuff exported as | place 7, 1 replies | L
+- Apple's Cover Flow and Front Row. I miss them both so much that | place 8, 2 replies | L
+- I used to use AppViz 1 and 2 by Ideaswarm until I switched | place 9, 0 replies | B
+- The bricks called Nokia phones minus the software (except for the default ringtone) | place 10, 0 replies | X
+- ECCO Pro PIM/Outliner. I kept so much info on that app. Got a | place 11, 0 replies | T
+- I still use to let me use my PS3 controller with my computer. | place 12, 1 replies | N
+- Opera 12, with its insanely fast Presto engine and tab grouping that Chromium-based | place 13, 1 replies | L
+- Both are still technically available but on life-support: Heroku- see ample discussions from | place 14, 3 replies | B
+- Ava Find - It was a Windows-only file indexing and search software. You | place 15, 1 replies | L
+- SawStudio. A DAW written in x86 assembly with 64 bit integer computations throughout | place 16, 1 replies | N
+- Pokebook. The simplest, quickest, cleanest, and most efficient social networking site you've never | place 17, 0 replies | P
+- WinAMP It's plugin system really made it the swiss army knife of one's | place 18, 2 replies | L
+- nvALT: Ubuntu's Unity Slackware (not technically dead at all, but it was so | place 19, 0 replies | L
+- Gotta’ be one of the various Palm OS devices I used to carry. | place 20, 1 replies | X
+- BlackBerryOS, although really I think I miss the phones themselves. My last BB | place 21, 1 replies | X
+- I don't have much use for such a thing anymore, and I don't | place 22, 0 replies | N
+- High Noon. An iPhone game which uses the gyroscope to shoot cowboys. | place 23, 0 replies | G
+- Seriously, thank you for all your great, insightful comments! I appreciate it! | place 24, 0 replies | X
+- Google Reader | place 25, 0 replies | L
+- Aldus/Macromind Freehand, vector illustration app that was Illustrator's nemesis. | place 26, 0 replies | B
+- Why do you care? Do you want to buy/remake it and seek VC | place 27, 1 replies | X
+- “Close tabs opened by this tab” in Chrome's tab context menu. | place 28, 0 replies | L
+- Flash | place 29, 0 replies | B
+- Picassa Image Viewer, Zune Music Player | place 30, 0 replies | L
+- Kodachrome 25 | place 31, 0 replies | X
+- Pebble I so badly want one. | place 32, 0 replies | X
+- mailbox/astro ios/mac apps sourcetree hackpad dropbox pre-enterprise pre-electron one-drive pre-Files-on-Demand | place 33, 1 replies | L
+- StumbleUpon | place 34, 0 replies | K
+- Google Wave | place 35, 4 replies | P
+- Comic chat | place 36, 0 replies | P
+
+## Ask HN: What defunct websites would you love to see revived? (2022), https://news.ycombinator.com/item?id=29860315
+
+-  | place 1, 0 replies | N
+- Back in mid-to-late 90s I was addicted to an online trivia game called | place 2, 5 replies | G
+- Definitely segfault.org. It was the satirical version of slashdot and was always a | place 3, 1 replies | G
+- I feel like the the two major ones that keep coming up are: | place 4, 0 replies | L
+- Probably a long shot that anyone has heard of this one, but BlueMars: | place 5, 0 replies | G
+- Sulake (of Habbo fame) built something called the Electrolobby Game Jam and I | place 6, 0 replies | G
+- Google Reader although I'm sure we have better alternatives now. I wish I | place 7, 0 replies | L
+- Twoyoutubevideosandamotherfuckingcrossfader .com I think the embedded video bit is broken | place 8, 0 replies | N
+- Not related to technology but there were two websites where I used to | place 9, 1 replies | G
+- OmgPop was a great games website that combined multiplayer flash games with a | place 10, 3 replies | P
+- ffffound.com - Was a great site for graphic designers. | place 11, 0 replies | G
+- xdude.com - flash site. Even though it was small by today's standards, it | place 12, 0 replies | G
+- 8chan | place 13, 0 replies | P
+- Does anyone remember zug.com from the 90s? | place 14, 0 replies | N
+- Tv-links.co.uk (was in alexa top 10) at some point. | place 15, 1 replies | G
+- What was the literature site? | place 16, 4 replies | X
+- deoxy.org - Thé Ðëòxÿríßøñµçlëìç HÿÞêrdïmèñsîøñ If you know, you know. It was one | place 17, 0 replies | N
+- Google | place 18, 0 replies | L
+- rootkit.com I wonder what was in the forums. | place 19, 0 replies | N
+- underground gamer | place 20, 0 replies | G
+- geocities.com | place 21, 4 replies | P
+- suck.com | place 22, 0 replies | G
+- trollcats | place 23, 0 replies | G
+- stage6 | place 24, 2 replies | G
+
+## Ask HN: What websites that were sold/abandoned/don't work anymore do you miss? (2024), https://news.ycombinator.com/item?id=41741368
+
+- I hope this community continues for a long time. A similar one I | place 1, 0 replies | N
+- Old Facebook, when the Wall was just recent posts from real friends, not | place 2, 0 replies | P
+- Dont howl over the joys that were; fire up a forum and make | place 3, 1 replies | X
+- - a forum for small internet business owners. we still have the archive | place 4, 0 replies | B
+- Business of Software forum, as far as I can tell there's nothing similar | place 5, 0 replies | B
+- Luboš Motl's blog The Reference Frame .. it was a unique resource of | place 6, 0 replies | N
+- Geocities. | place 7, 0 replies | P
+- Orkut, a real social network that connected us to friends and family, before | place 8, 0 replies | P
+- Revue, i started a newsletter and was 17 weeks in, then Elon took | place 9, 0 replies | B
+- Ffffound.com Salon.com WebMonkey (the one from the 90s) CBCRadio3 Rdio Anandtech Twitter | place 10, 0 replies | G
+- Delicious. News in one place via feeds. Is there an alternative now? | place 11, 0 replies | L
+- Easily, Fucked Company tops the list for me. Never has there ever been | place 12, 1 replies | G
+- I am obliged to mention Dark Sky - purchased by Apple and deatomized. | place 13, 0 replies | L
+- 2go. It was amazing. Miss it a lot | place 14, 0 replies | P
+- Bookdepository explicit word that may displease amazon fanboys amazon! | place 15, 1 replies | L
+- fuckedcompany.com Layoffs are back. Time to fire it up. | place 16, 0 replies | G
+- Google reader | place 17, 0 replies | L
+- Groklaw. | place 18, 0 replies | N
+- digg and stumbleupon | place 19, 0 replies | K
+- Not so much an answer to your question, as the sites are still | place 20, 0 replies | X
+
+## Products I Wish Existed (2013), https://news.ycombinator.com/item?id=5301792
+
+- "The Reusable Checklist" Like Microsoft InfoPath? Or pretty much any business software with | place 1, 2 replies | L
+- There is no way to comment on these. As pointed out, many of | place 2, 6 replies | X
+- The countdown looks super awesome. I think we'll build this over the weekend. | place 3, 0 replies | X
+- I want a Microsoft Excel clone where each formula is replaced with a | place 4, 0 replies | B
+- Username charity sounds exciting to me. We are in early years of user | place 5, 0 replies | X
+- I really do love all of these, but I hate knowing that few | place 6, 0 replies | X
+- Two hardware products I wish existed but never will: - an eInk display | place 7, 2 replies | X
+- I want to be able to enter a target dollar amount into a | place 8, 4 replies | T
+- related: | place 9, 0 replies | X
+- The jpg format supports all kinds of textual metadata, so "write on the | place 10, 2 replies | L
+- Google Notes! That would be heaven for me. I've been trying to do | place 11, 4 replies | L
+- Things I wish sites would stop doing: changing articles on horizontal scroll events. | place 12, 0 replies | X
+- At least part of the answer for "Unsubscribe to junk snail mail" exists | place 13, 10 replies | L
+- Great article, I should keep a similar list for the ideas I have | place 14, 0 replies | X
+- Medium just became an interesting site. It's @ev's new project? Wow. Decent design, | place 15, 0 replies | X
+- Huh, I've been playing around with a shared reusable checklist thing. "Trello for | place 16, 0 replies | X
+- I like all the email related ideas. I hope someone is implementing them. | place 17, 0 replies | X
+- No form for readers to submit their own? | place 18, 0 replies | X
+
+## What services or apps did you see abroad and wonder: why don't we have them? (2025), https://news.ycombinator.com/item?id=44948748
+
+- Old school but all the machines for paying in cash in Japan are | place 1, 7 replies | X
+- If I can go the other way - one thing the USA has | place 2, 6 replies | X
+- I was in Paris some years ago, and it surprised me that a | place 3, 3 replies | X
+- The Swiss public transport ticketing system. Their app uses location services to automatically | place 4, 27 replies | L
+- BLIK from Poland - It's a code you generate in your bank app | place 5, 0 replies | L
+- Swiss/Danish/Finnish Mobile Payment alternatives like TWINT and MobilePay. Also: physical lockers with PIN/Code | place 6, 4 replies | L
+- London and Stockholm: swipe your credit card for public transport. Great for visitors | place 7, 5 replies | L
+- In the USA, the postal service picks up outgoing mail from your mailbox. | place 8, 7 replies | X
+- In China, nearly everything works via the same app (WeChat) and via QR | place 9, 1 replies | L
+- Car sharing in Germany such as Bolt and Miles. The pickup and drop-off | place 10, 0 replies | L
+- BankID (or Freja ID) in Sweden which makes login to almost everything a | place 11, 2 replies | L
+- CityMapper for more cities. Found it super helpful for getting around London. Would | place 12, 0 replies | L
+- definitely loved renting e-scooters when I was in Germany, really convenient with how | place 13, 1 replies | X
+- m-pesa in Kenya, where mobile payments are as simple as typing in a | place 14, 0 replies | L
+- Instant free bank transfers by IBAN. In comparison with how tightly-guarded personal email | place 15, 13 replies | L
+- Caja - universal healthcare in Costa Rica and even relatively cheap private insurance. | place 16, 0 replies | X
+- App: Fountains in Italy. | place 17, 1 replies | L
+- Shinkansen and japanese toilets | place 18, 0 replies | X
+
+## Ask HN: What would you pay $10,000 for right now? (2018), https://news.ycombinator.com/item?id=16478465
+
+- I'd pay $10k to figure out what exactly is wrong with my body. | place 1, 3 replies | A
+- I would pay $10,000 for an API that gives me the Linkedin company | place 2, 9 replies | B
+- This is super niche, but a service that takes a video upload (or | place 3, 2 replies | N
+- I'm aware of luxury services that provide similar services, but I would pay | place 4, 1 replies | P
+- I do a lot of freelancing but I have difficulty dealing with clients | place 5, 3 replies | B
+- I would pay $10k for a share in an honest, low fee property | place 6, 11 replies | X
+- I'd pay $10,000 per eye to fix my crappy eyesight, its so bad | place 7, 2 replies | X
+- A few things I suppose: - A mentor: I guess what Mark Hanna | place 8, 0 replies | X
+- Extremely competent, perfectionist healthcare. Ideally the money would directly fund studies and the | place 9, 0 replies | X
+- Leads I can resell for $11,000. Sounds like a copout answer, but I | place 10, 6 replies | B
+- Lifetime unrestricted high speed data plan with global coverage | place 11, 2 replies | X
+- Link analysis visualization | place 12, 4 replies | B
+- A universal flu & cold vaccine for me and my family. | place 13, 0 replies | X
+- 1 BTC. | place 14, 0 replies | X
+- $10,001 | place 15, 0 replies | X
+- Farm land. | place 16, 0 replies | X
+
+## Ask HN: What simple web apps do you wish existed? Seeking ideas for sample apps (2023), https://news.ycombinator.com/item?id=35029337
+
+- An interface to preferentially compare and choose between 2 objects, using a Tinder | place 1, 9 replies | N
+- System Info I want to open up a webpage and see, for my | place 2, 7 replies | L
+- Here's a thing I always wanted: Show big Twitter discussion with loads of | place 3, 2 replies | L
+- I am working on something similar to a dataframe explorer called data cleaning | place 4, 0 replies | B
+- Youtube channel or playlist to RSS feed, that I can then add to | place 5, 8 replies | L
+- I have two that I've been thinking about that I've been too lazy | place 6, 1 replies | L
+- I've always wanted to build an "I told you so" webapp. Something that | place 7, 4 replies | U
+- Voice activated calculator that allowed me to rapid fire simple math from across | place 8, 1 replies | A
+- tells you about pypi fownload stats | place 9, 1 replies | B
+- Markdown articles to JSON and/or JSON upload to websites. That's a soft JSON | place 10, 7 replies | B
+- Great Idea. I have a usecase where I have more than 15 API's | place 11, 0 replies | B
+- the pypi analytics one is cool. what about doing something similar for github | place 12, 0 replies | B
+- Something with LLMs that uses sanitized data so it’s useful and not jailbroken | place 13, 2 replies | L
+- The book summary! But curious around costs for that | place 14, 0 replies | L
+- Cool idea, I have some medical ai applications | place 15, 1 replies | X
+
+## Ask HN: What problem do you wish someone would solve? (2022), https://news.ycombinator.com/item?id=29796099
+
+- I'm profoundly deaf and wear a hearing aid. Some of the modern hearing | place 1, 13 replies | N
+- Well there is 'link rot' which is largely solved by Archive.org's Wayback Machine. | place 2, 1 replies | L
+- "Is there a task or activity that regularly causes you grief during your | place 3, 4 replies | X
+- I would like to be able to easily take "audioshots" like I take | place 4, 4 replies | K
+- I would love to have a searchable personal web archiving solution that works | place 5, 0 replies | L
+- I'd love a single trusted website to manage my physical address and all | place 6, 1 replies | L
+- Keyboards should send the unicode of what is printed on the key (taking | place 7, 0 replies | B
+- This is a straightforward problem: I would like to be able to surround | place 8, 0 replies | U
+- I hate shopping clothes so I want a website to sell me clothes | place 9, 1 replies | L
+- I have autistic traits so facial expressions and feelings are very hard for | place 10, 3 replies | N
+- I want automations that help individuals reduce the time used on home maintenance | place 11, 1 replies | X
+- Getting dressed. Sometimes I spend tens of minutes trying out various combinations of | place 12, 0 replies | L
+- Update all bookmark favicons in chrome-based browser without going to each site. That's | place 13, 0 replies | U
+
+## Ask HN: If you had the time, what software would you build? (2015), https://news.ycombinator.com/item?id=10145285
+
+- A 'realistic' simulation of an ecosystem. Three years ago researchers managed to simulate | place 1, 0 replies | N
+- Where do I even start... - graphical interface for neovim that looks exactly | place 2, 8 replies | B
+- A system that would tie software comments to 'blocks' of code. This way | place 3, 1 replies | B
+- Distributed artificial general intelligence app, probably something like using deep learning with a | place 4, 0 replies | B
+- If I had the time and money I would build a running cat-like | place 5, 3 replies | X
+- I've been thinking about this for a while | place 6, 0 replies | X
+- A digital controller for my smoker that would control the temperature and smoke | place 7, 0 replies | N
+- If I had the time (and let's be honest know how) I would | place 8, 0 replies | B
+- A stylistic detector for writing. Basically software that can answer the question of | place 9, 2 replies | N
+- A good open mail client with imap offline capabilities (right now mutt-kz (mutt | place 10, 0 replies | L
+- A really nice and powerful command line shell in Java with all the | place 11, 5 replies | B
+- A natural-language search engine that turns sentences into facts, and can then answer | place 12, 0 replies | A
+- A reference client for the Bitcoin Protocol written in a functional language or | place 13, 0 replies | B
+
+## Ask HN: What open source projects do you wish existed? (2015), https://news.ycombinator.com/item?id=9828461
+
+- I would love an open-source Heroku. Yeah there's OpenStack, Dokku, etc - but | place 1, 0 replies | B
+- I would love to see an open-source operating system that supports Windows applications. | place 2, 0 replies | L
+- State of the art Ocr, also voice recognition. Hardware wise an bipedal robot | place 3, 1 replies | L
+- I'm trying to make business apps and legal practice management apps. Most of | place 4, 2 replies | B
+- Open source versions of GMail, Google Calendar and Google Apps. | place 5, 1 replies | L
+- An encrypted email server thats as easy to setup as apt-get install. Managing | place 6, 0 replies | B
+- A REPL for node with bpython's features; something that lets people collaboratively share | place 7, 0 replies | B
+- Fully open decent GPU. The Novena laptop is open hardware except for this | place 8, 0 replies | X
+- Fully open FPGAs including the synthesis tools. | place 9, 0 replies | B
+- a centralized gps traffic (a public tom-tom) an alternative to open design alliance | place 10, 0 replies | L
+- What would be the point of open sourcing your hard work? I'm sorry | place 11, 4 replies | X
+
+## Ask HN: What do you wish existed? (October 2025) (2025), https://news.ycombinator.com/item?id=45500937
+
+- A city map for cyclists that is updated and reviewed by other cyclists. | place 1, 0 replies | L
+- A distribution of the Genode OS that was usable as a daily driver. | place 2, 0 replies | B
+- Home use robot weed killer / puller. Does not need to be fast, | place 3, 0 replies | X
+- Up to date information on Android/iOS alternative phones with a path to purchase. | place 4, 1 replies | N
+- A TurboTax-quality tax filing service for American expats with American investments who live | place 5, 3 replies | N
+- A robot that folds laundry. | place 6, 1 replies | X
+- I want a browser extension that is effectively a spam filter for ai | place 7, 1 replies | L
+- A great dinosaur museum in my home town. A good print magazine on | place 8, 0 replies | X
+- True wireless earbuds with case also having bluetooth speaker, mic and clip to | place 9, 0 replies | X
+- Tastedive for technology-adjacent blog posts. | place 10, 0 replies | N
+- a better dating app. a better job matching service. | place 11, 2 replies | P
+
+## Ask HN: What web services should exist that haven't been developed yet? (2013), https://news.ycombinator.com/item?id=6161478
+
+- A reddit/HN clone that customizes the content you see based off your voting | place 1, 1 replies | L
+- Product Configurator (eCommerce Web Stores) Basically, the visual deal where you select a | place 2, 0 replies | B
+- A data ETL tool. Now that lots of companies are moving to MPP | place 3, 2 replies | B
+- Poo Analysis as a Service Upload image of your poo, computer program will | place 4, 3 replies | L
+- Anything that recognizes and encourages the good behavior of people. | place 5, 1 replies | X
+- Android and iPhone dev environments exposed as a web endpoint. This would help | place 6, 0 replies | B
+- SaaS model all-in-one marketing toolset service for bootstrapping apps. The current ones are | place 7, 1 replies | B
+- The first thing that springs to mind for me is natural language search | place 8, 1 replies | L
+- Speech recognition: send an audio file, receive text. | place 9, 3 replies | L
+- A solid natural language processing API. | place 10, 0 replies | L
+- hemmingwaymaker.com. Makes long sentences short. An online de-obfuscator and English to English translator. | place 11, 0 replies | A
+
+## Ask HN: What tool/product do you wish existed? (2023), https://news.ycombinator.com/item?id=37203948
+
+- Memex, as proposed by Vannevar Bush, updated slightly for the modern era. A | place 1, 2 replies | L
+- A device which can detect every single electromagnetic tranmission on every frequency. So | place 2, 3 replies | N
+- I've often wished for a tool that seamlessly organizes my digital life across | place 3, 2 replies | L
+- Laser based mosquito killer machine. I remember seeing something about it once but | place 4, 1 replies | X
+- - an universal messenger tool which integrates with all the messengers (whatsapp, telegram, | place 5, 1 replies | L
+- A tool that takes my gap-ridden resume, calculates the best trajectory moving forward, | place 6, 2 replies | A
+- If I could, I'd nuke the help system in Lazarus/Free Pascal and create | place 7, 0 replies | B
+- A GCC patch mailing list similar to the one we have, but one | place 8, 0 replies | B
+- A gadget you fill with water and put in a microwave oven and | place 9, 1 replies | X
+- tele-transportation | place 10, 0 replies | X
+
+## Ask HN: A product you would like to see built? (2010), https://news.ycombinator.com/item?id=1343294
+
+- I want to know what is going on in the world, but don't | place 1, 0 replies | L
+- My wife would like an iPad/iPhone app for tracking baby milestones. When is | place 2, 3 replies | T
+- Build a Sin Bin for articles with bad or mis-titled headlines. I've posted | place 3, 0 replies | U
+- High bandwidth proxy service. I can't watch Hulu in Australia and free proxies | place 4, 8 replies | L
+- OS forum software (simple, think vanilla forums, not phpbb) that I can easily | place 5, 0 replies | B
+-  | place 6, 0 replies | X
+- $5000 a year for a virtual personal assistant that only helps you deal | place 7, 0 replies | L
+- im drawing a blank (its late), but don't worry about us. What would | place 8, 6 replies | X
+- If not relate to the internet then it's a time machine... | place 9, 0 replies | X
+- Do you have a resume / credentials? I'd like to make sure my | place 10, 0 replies | X
+
+## Ask HN: What do you wish someone would build? (2016), https://news.ycombinator.com/item?id=11592228
+
+- See if you can solve this problem with software. The article and comments | place 1, 1 replies | B
+- A robust, fast (think BLAS / LAPACK) matrix library a la Numpy or | place 2, 0 replies | B
+- A video chat app for desktop and mobile that is simple, minimal, just | place 3, 5 replies | L
+- An ID/Medical/Etc card scanning/viewing mobile app. Something that will nicely scan my wallet | place 4, 1 replies | L
+- A decent 'To Do' list: | place 5, 5 replies | T
+- Beets [0] for arbitrary files with available tags/metadata defined through config on a | place 6, 5 replies | N
+- Motivation to spend more free time doing two things - going to the | place 7, 1 replies | X
+- I would want a better cli or curses debugger for javascript. One that | place 8, 1 replies | B
+
+## Ask HN: What are some small, internet products/services that you wish existed? (2020), https://news.ycombinator.com/item?id=25140049
+
+- As a part of online banking, being able to spawn temporary pseudo accounts, | place 1, 3 replies | L
+- I wish there was a way to find tools, products, SaaS services. There | place 2, 1 replies | L
+- Not answering the question, but does list sufficiently well ran and living projects | place 3, 0 replies | X
+- As a Linux user I wish there were a new improved replacement for | place 4, 0 replies | B
+- I want to pay a reasonable fee to stop seeing ads everywhere on | place 5, 4 replies | L
+- A digital game store like Steam, but where you could resell your games. | place 6, 0 replies | P
+- Please don't use HN for market research. | place 7, 4 replies | X
+
+## Reddit, r/NoStupidQuestions, "What is a product or thing you can't believe hasn't been invented yet", as reproduced by Bored Panda on AOL (the article gives no votes; its order is kept)
+
+- Resealable strip on crisp bags | 1 | X
+- A whole day without seeing one advertisement | 2 | X
+- Button on the television that makes the remote beep | 3 | L
+- Mammogram without squashing | 4 | X
+- Television that knows adverts and mutes them | 5 | K
+- Sun protection that lasts a month | 6 | X
+- Biodegradable plastic, cheap desalination | 7 | X
+- Paste that reverses tooth decay | 8 | X
+- Glasses that show the names of people you have met, nothing else | 9 | K
+- Night-vision windscreen | 10 | X
+- The opposite of a microwave | 11 | X
+- Road surface that needs no repair | 12 | X
+- Edible tape for burritos | 13 | X
+- Bottle that needs a puzzle solved first | 14 | X
+- Food replicator | 15 | X
+- Bananas that ripen one by one | 16 | X
+- Mirror that shows the back of your head | 17 | K
+- Code on for-sale signs that opens the listing | 18 | L
+- Cat litter cleaner that works | 19 | X
+- Sticky foam gun | 20 | X
+- Machine that folds and hangs clothes | 21 | X
+- A printer that is reliable | 22 | X
+- A car that is easy to fix | 23 | X
+- Outdoor robot for yard debris; dissolving darts; ready-made wardrobe | 24 | X
+- Emergency numbers that change with the country | 25 | A
+- Sink with preset temperatures | 26 | X
+- Automatic teeth cleaner | 27 | X
+- Cure for baldness | 28 | X
+- Books printed on old plastic | 29 | X
+- Scan food, warn before it spoils, suggest recipes | 30 | T
+- Pacemaker that charges without surgery | 31 | X
+- Vaccine for cat allergy | 32 | X
+- Waste disposal inside a dishwasher | 33 | X
+- Public toilet doors opened by foot | 34 | X
+- Snot sucker for adults | 35 | X
+
+## Straight Dope, "Apps you really, really want, but don't exist!" (2013, 32,602 views, 67 posts), https://boards.straightdope.com/t/671480 (number = post)
+
+- Say what this seashell is | 1, 26 replies | A
+- Slap someone over the phone | 2 | G
+- Word processor for RTF | 3 | L
+- Turn any song into salsa | 6 | L
+- Change the tense of a whole text | 7 | A
+- Nutrition from my own ingredients | 8 | A
+- Read what is left on gift cards | 9 | U
+- Recipes from what is in the house | 10, 4 replies | A
+- Shopping list that syncs | 11 | T
+- Mute the people near me | 12 | L
+- Save pages for offline reading, with next pages | 13 | L
+- Icon that the ringer is off | 17 | A
+- Say what bird that is by its song | 18 | L
+- Put my errands in sensible order, frozen food last | 20 | A
+- Temperature where I am | 22 | X
+- Monopoly online; simple music player | 23 | L
+- Night-vision camera | 25 | X
+- A "find" function for my house | 28 | K
+- Tip advice by what waiters earn here | 29 | A
+- "Control F" for the CD cabinet | 31 | K
+- Hide baby pictures and other topics from my feed | 33 | K
+- Dimensions of a thing from a picture | 35 | L
+- Tell me which task to do now | 36 | T
+- Spreadsheet editor on the device | 38 | L
+- Name the stars through the camera | 40 | L
+- Running route that avoids leaf blowers | 42 | P
+- "Never show me this again", on any site | 43 | K
+- Find my cat in the house | 45 | L
+- Weather app without adverts | 46 | L
+- Drinks from what is in the cabinet | 47 | A
+- Is the toilet at work free | 49 | P
+- Phone calls to text | 51 | L
+- Attendance for big classes | 56 | B
+- Line of sight to a transmitter | 57 | N
+- Block calls from a number | 59 | A
+
+## Straight Dope, "Apps You'd Like To See" (2019, 1,503 views, 28 posts), https://boards.straightdope.com/t/839394
+
+- Picture of food to ingredients and nutrition | 2 | L
+- Show when a "news" story rests on two random tweets | 3 | U
+- Schedule the weather | 6 | X
+- Read me the roadside historical signs I drive past | 7 | L
+- What is growing in the field I am driving past | 8 | K
+- What is that thing on the lorry | 8 | A
+- Counterfeit money, soil and substance analysis | 9 | X
+- Wake me one stop before mine | 10 | L
+- Point at an actor on the television | 10 | L
+- Emergency flare | 12 | X
+- Stop me spending when drunk | 14 | U
+- Play a random episode of this series | 15 | L
+- What are they building there | 17 | K
+- What illness is going round here | 17 | L
+- Where have I seen this actor, from what I have watched | 18 | K
+- Learn my tedious file renaming and finish it | 19 | A
+- How high or far away is that | 20 | L
+- Diary prompt at random times | 24 | T
+- Change tenses in fiction | 25 | A
+- Guide me back to the car | 26 | L
+- Name everyone I meet (part face-blind) | 28 | K
+
+## MetaFilter, "What desktop app, phone app, or website do you wish existed?", https://ask.metafilter.com/382602 (favourites where shown)
+
+- Adding machine with a paper tape, saved and named | 3 | L
+- Where can I get each book on my wish list | 2 | T
+- Watch buzzes when the air monitor passes a level | - | N
+- Any figure as a red or green glow, no numbers | 1 | N
+- Tricorder | - | X
+- Traffic shown as minutes, not colours | - | L
+- Scan bookshelves and say where a book is | 3 | K
+- House maintenance reminders | 1 | T
+- G-force on fairground rides | - | N
+- One copy of each attachment | - | N
+- "Conspiracy wall" with yarn | 3 | L
+- Photograph an unwanted thing and it is given away | 3 | P
+- Text messages with typography | - | P
+- Scan CD spines, list missing albums | - | N
+- Nearest public toilet | 1 | L
+- All transit routes from this spot | - | L
+- Repair dead bookmarks from the archive | 1 | N
+- Send texted links to e-mail | - | N
+- Tap a route that stays as drawn | - | L
+
+## Smaller lists: DEV (likes), Product Hunt discussion, BGR's list of missed Android apps
+
+- Emoji by keyword | DEV | A
+- Calories and cost in one tracker | DEV | T
+- Canned replies | DEV | L
+- Private Mac in the cloud | DEV 4 | B
+- Desktop system for developers | DEV 5 | B
+- Ready-made Linux for developers | DEV 3 | B
+- Bookmarks synced across browsers | DEV 4 | L
+- Read-later with folders | DEV 1 | L
+- Zoom from a tree to its atoms | Product Hunt, 2 voices | G
+- Google Reader | BGR | L
+- Inbox by Google | BGR | L
+- Boost for Reddit | BGR | P
+- Google Play Music | BGR | L
+- Nova Launcher | BGR | L
+
+## Single comments from anywhere on Hacker News: 40 phrases such as "I wish there was an app", "I would pay for an app", "there used to be an app", "I still miss", "wish someone would make". 960 comments matched and about 730 were read as short extracts; these are the ones that state an ordinary person's wish. No votes are published.
+
+- App to take calories from pictures of meals | 2025 | L
+- Sound that turns with my head | 2023 | L
+- Schedule that bends when I am in pain | 2021 | T
+- Bill splitting | 2021 | L
+- Find my glasses | 2021 | K
+- Profile page like early social networks | 2020 | P
+- Phone calls transcribed live | 2021 | L
+- Phone listens and answers what I wonder aloud | 2010 | A
+- Partners for intellectual work | 2024 | P
+- App that fights through phone menus and hold | 2024 | L
+- Sound of whatever is on the television in this bar | 2023 | L
+- Emergency call without friction | 2017 | A
+- Block or replace a word everywhere I read | 2016 | N
+- Take me from chatty app to another when I open it | 2021 | L
+- Circle four-leafed clovers through the camera | 2016 | N
+- Phone silent when the watch knows I sleep | 2009 | L
+- Everything transcribed with time stamps | 2025 | L
+- Correct sound for each of my ears | 2013 | L
+- Contacts tagged in photos | 2015 | L
+- Warn me before I send something I regret | 2024 | L
+- Where in this shop is it | 2014 | L
+- All my walks on one map | 2023 | T
+- Pile of paper to searchable file, hands free | 2021 | L
+- Contacts in order of when I met them | 2023 | L
+- What is ahead on my road | 2020 | L
+- Take me to the nearest reachable point in this circle | 2021 | U
+- Play an album with the pause where the side turned | 2023 | N
+- Compare recordings of one classical piece | 2025 | N
+- Buy an album from inside the stream | 2024 | L
+- Shuffle for films | 2023 | L
+- Filter lens flare | 2012 | U
+- Point at the television like the Wii did | 2026 | L
+- Texts in batches two or three times a day | 2017 | A
+- Read a printed web address | 2024 | A
+- Report a bad battery | 2022 | A
+- Voice messages to text | 2022 | L
+- IKEA's room app | 2024 | L
+- Office Lens | 2026 | L
+- Show only today's card for a toaster probe | 2009 | X
+- Pay per article (Blendle) | 2025 | P
+- Avoid small roads not meant for through traffic | 2022 | U
+- Painless gadget that makes a smart television dumb | 2026 | N

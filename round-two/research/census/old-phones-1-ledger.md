@@ -1,0 +1,2692 @@
+# Ledger: old phones, part 1 (Palm OS, Pocket PC, Symbian, BlackBerry, Java phones)
+
+name | years | what it did, in about eight words | code
+
+Codes: B business or trade, P needs other people, L lives on with many users, A the assistant or the phone does it, U unwanted, T list, planner, tracker or reminder, N narrow, G game, catalogue or content, K keep, K? unsure.
+
+Rows: 2664. B 85, P 63, L 687, A 393, U 21, T 120, N 376, G 880, K 14, K? 25.
+By source: PalmDB 1623; Internet Archive 389; All About Symbian 477; award and best-seller lists 175.
+
+How it was coded: from what the register itself says plus the researcher's general knowledge, with no search per row. "What it did" is the opening words of the register's own description, so some rows are clipped or start with a greeting. The code K means "looked at again", not "passed"; what became of each K row is in old-phones-1.md. A name that turned up in a later list was not entered twice (4 skipped).
+
+## 1. PalmDB, every entry on the 168 pages of its "popular" list
+
+Order: most viewed first. The register gives no years, so the years column shows the PalmDB view count instead (Palm OS software, about 1996 to 2010). Games, archives, tools, system software and registration tools were coded by the category the register files them under. The others were coded one by one.
+
+- Aceeca USB Drivers for Windows | years not given; 64603 views | Generic Palm USB device drivers for Windows 7/8/10 by (Tools - Drivers) | N
+- CloudPilot | years not given; 45728 views | CloudPilot is a heavily modified derivative of the Palm (Tools - Emulators) | N
+- Palm Simulator | years not given; 45227 views | The Palm OS Simulator is a Windows desktop application (Tools - Emulators) | N
+- Palm OS Emulator | years not given; 41232 views | The Palm OS Emulator (POSE) is a Windows desktop (Tools - Emulators) | N
+- Acid FreeCell | years not given; 32726 views | Acid Freecell is an advanced Solitaire clone with both (Games - Board) | G
+- HackMe | years not given; 27996 views | A must-have for registering shareware! HackMe is a small (System - Hacks) | A
+- Documents To Go | years not given; 22179 views | Documents to Go is a portable office suite for (Productivity - Office) | L
+- Bike or Die! | years not given; 22040 views | Bike or Die! is a trial bike racing game (Games - Action) | G
+- Mu Emulator | years not given; 21894 views | Mu is a new Palm OS emulator with a (Tools - Emulators) | N
+- X-Master (Hackmaster successor) | years not given; 19955 views | X-Master 1.4 X-Master manages PalmOS system extensions (aka Hacks) (System - Hacks) | A
+- Palm OS 4.1 Upgrade | years not given; 19357 views | Upgrade your Palm III, IIIc, IIIx, IIIxe, V, Vx (System - Addons/Upgrades) | A
+- ZLauncher | years not given; 19273 views | ZLauncher is a highly flexible launcher replacement for Palm (System - Launchers/Skins) | A
+- Astraware Bejeweled | years not given; 18932 views | The puzzle game that started it all! Swap gems (Games - Puzzle) | G
+- Codez4Palm | years not given; 18579 views | Codez4Palm by the C4PDA forum is an extensive database (Misc - Registration) | N
+- CorePlayer | years not given; 18468 views | CorePlayer is an enhanced version of TCPMP , originally (Media - Video) | L
+- MultiUserHack | years not given; 17525 views | Assign a unique HotSync ID for each app on (System - Hacks) | A
+- Opera Mini | years not given; 17427 views | A highly compatible web browser for Palm OS built (Connectivity - Web) | L
+- TCPMP | years not given; 17202 views | The ultimate freeware media player for Palm OS! TCPMP (Media - Video) | L
+- Pocket Tunes Deluxe | years not given; 17101 views | Pocket Tunes Deluxe is an advanced audio player for (Media - Music) | L
+- FileZ | years not given; 16495 views | Filez is a free, advanced file browser for Palm (System - File Management) | A
+- Astraware Bejeweled 2 | years not given; 16411 views | The classic gem-swapping action returns! Bejeweled 2 builds on (Games - Puzzle) | G
+- Lemonade Tycoon | years not given; 16092 views | Excerpt from original release from Hexacto: "Lemonade Tycoon is (Games - Simulation) | G
+- NetFront Browser | years not given; 15600 views | NetFront is a mobile browser originally developed by ACCESS (Connectivity - Web) | L
+- ZDoomZ | years not given; 15172 views | A source port of Doom for Palm OS originally (Games - Shooter) | G
+- Palm TX WPA2 Enterprise Security Upgrade | years not given; 15094 views | By default, most WiFi-equipped Palm devices can only connect (System - Addons/Upgrades) | A
+- Palm Linux | years not given; 14864 views | Palm Linux is an experimental distribution of Linux for (Tools - OS/ROMs) | N
+- Resco Explorer | years not given; 14538 views | Resco Explorer is an advanced file browser featuring a (System - File Management) | A
+- LittleJohn Palm OS (LJP) Emulator | years not given; 14449 views | LJP is a multi-system emulator for Palm OS 5 (Games - Other) | G
+- Google Maps | years not given; 13796 views | Get directions anywhere in the world on the go (Connectivity - Web) | K?
+- Palm OS Developer Suite (PODS) | years not given; 13762 views | The Palm OS Developer Suite (or PODS) is a (Tools - Developer) | B
+- UDMH | years not given; 13658 views | UDMH (for Unlimited Dynamic Memory Heap) allows allocating more (System - Utilities) | A
+- Palm OS 3.x Software Updates | years not given; 13508 views | Upgrade your Palm III/V/VII from Palm OS 3.0 up (System - Addons/Upgrades) | A
+- Agendus Pro | years not given; 12740 views | Agendus Pro is an advanced calendar and time management (Productivity - Organization) | T
+- NSBasic IDE | years not given; 12706 views | Windows integrated development environment (IDE) for creating Palm OS (Tools - Developer) | B
+- Astraware Insaniquarium | years not given; 12692 views | Nurture and maintain a tank full of fish while (Games - Simulation) | G
+- SimCity Classic | years not given; 12508 views | Manage an entire city in the palm of your (Games - Simulation) | G
+- Hackmaster | years not given; 12492 views | HackMaster is a tool for managing extensions to Palm (System - Hacks) | A
+- eReader (PalmReader) | years not given; 12376 views | The premiere eBook reader for Palm OS, originally by (Media - Books/Reference) | L
+- Astraware Tradewinds 2 | years not given; 11979 views | Find your fortune on a high-seas adventure! In Tradewinds (Games - Strategy) | G
+- Astraware Key Generator | years not given; 11860 views | Generates serial codes for most Astraware games. Codes are (Misc - Registration) | N
+- 3XCom | years not given; 11836 views | 3XCom (short for 3X Commander) is a free file (System - File Management) | A
+- J-Pilot | years not given; 11738 views | J-Pilot is a Palm Desktop alternative for *nix operating (Tools - Desktop) | N
+- RealOne Player | years not given; 11680 views | An official port of RealOne Player (RealPlayer) for Palm (Media - Music) | L
+- Garnet VM (Palm ARM Emulator) | years not given; 11556 views | Garnet VM is a Palm OS Emulator built on (Tools - Emulators) | N
+- PalmOne WiFi Card Driver | years not given; 11164 views | Device drivers for the PalmOne WiFi SDIO adapter card (System - Addons/Upgrades) | A
+- Softick Audio Gateway | years not given; 11161 views | Use Bluetooth audio devices with your Palm! Softick Audio (System - Utilities) | A
+- Palm Universal Keyboard Drivers | years not given; 11125 views | This post contains universal keyboard drivers of all kinds (System - Addons/Upgrades) | A
+- Astraware Zuma | years not given; 11101 views | Race against the clock in this classic marble-shooting, time-survival (Games - Arcade) | G
+- MobiPocket Reader | years not given; 11098 views | MobiPocket Reader is a multi-platform ebook and dictionary viewer (Media - Books/Reference) | L
+- SkinUI | years not given; 11032 views | SkinUI is a free system modification for skinning the (System - Launchers/Skins) | A
+- Handmark Tetris Classic | years not given; 11000 views | Handmark Tetris Classic (official Tetris port for PalmOS). Serial (Games - Puzzle) | G
+- Setup Software CD Collection | years not given; 10993 views | A complete collection of disc images from CD-ROMs usually (Archives - Disc Images) | G
+- Warfare Incorporated | years not given; 10937 views | Warfare Incorporated is a real-time strategy game in which (Games - Strategy) | G
+- Progect | years not given; 10917 views | Progect is a project manager application for Palm type (Productivity - Organization) | T
+- Astraware Official Codes | years not given; 10914 views | Following the removal of Palm OS apps from its (Archives - Websites) | G
+- Monopoly | years not given; 10841 views | Play a classic game of Monopoly on your Palm (Games - Board) | G
+- Palm DOSBox | years not given; 10682 views | Palm DOSBox is a source port of the popular (Misc - Other) | N
+- Raging Thunder | years not given; 10634 views | Raging Thunder is a fully 3D arcade racing game (Games - Racing) | G
+- Foto Timer | years not given; 10545 views | Foto Timer was originally written because I no longer (Productivity - Date & Time) | L
+- uARM Multi-Device Emulator | years not given; 10540 views | uARM is a multi-device Palm (and Pocket PC!) emulator (Tools - Emulators) | N
+- CJKOS | years not given; 10460 views | CJKOS adds support for Chinese, Japanese and Korean text (System - Utilities) | A
+- SubHunt | years not given; 10207 views | Sink the submarines by dropping depth charges on them (Games - Other) | G
+- ChangeName | years not given; 9948 views | No HotSync? No problem! ChangeName allows setting a custom (System - Hacks) | A
+- WarpSpeed | years not given; 9859 views | Overclock your Palm OS 5 device at the touch (System - Utilities) | A
+- Graffiti Classic for OS 5 | years not given; 9847 views | In the mid-2000s, Palm famously redesigned their Graffiti handwriting (System - Input) | A
+- NoviiRemote | years not given; 9743 views | NoviiRemote turns your Palm into a TV remote! Program (Connectivity - Other) | L
+- Space Trader | years not given; 9664 views | Space Trader is a complex game, in which the (Games - Simulation) | G
+- DA Launcher | years not given; 9659 views | DA Launcher launches Desk Accessories (DA), a special type (System - Launchers/Skins) | A
+- Space War | years not given; 9602 views | Power up the phasers and photon torpedoes and Fire! (Games - Strategy) | G
+- StyleTap Launcher | years not given; 9484 views | StyleTap is a high-level Palm OS simulator/compatibility layer/emulator for (Tools - Emulators) | N
+- Palm Pilot Professional Software Update | years not given; 9263 views | Upgrade your Palm Pilot Professional from Palm OS 2.0 (System - Addons/Upgrades) | A
+- Adobe Acrobat Reader | years not given; 9195 views | Adobe Reader for Palm OS. Includes both the Palm (Productivity - Office) | L
+- Serious Sam | years not given; 9171 views | Early in the 21st century, mankind made an unbelievable (Games - Shooter) | G
+- Xiino | years not given; 9136 views | Xiino is an online and offline web browser compliant (Connectivity - Web) | L
+- BigClock | years not given; 9074 views | A full screen clock with alarm, world clock, stopwatch (Productivity - Date & Time) | L
+- iSilo | years not given; 9017 views | iSilo™ is a highly versatile document / ebook reader (Media - Books/Reference) | L
+- Resco Viewer | years not given; 8988 views | Resco Viewer is an image viewer with file browser (Media - Photo) | L
+- Screen Prefs | years not given; 8946 views | Screen Prefs sets the default screen color/gray scale depth (System - Utilities) | A
+- Tungsten T3 DIA Compatibility Update | years not given; 8725 views | The Tungsten T3 famously featured a sliding screen to (System - Addons/Upgrades) | A
+- LauncherX | years not given; 8704 views | LauncherX is one of the many launcher options available (System - Launchers/Skins) | A
+- Softick PPP | years not given; 8690 views | Softick PPP allows you to access the Internet or (Connectivity - Other) | L
+- LifeDrive Update 2.0 | years not given; 8662 views | The Palm LifeDrive version 2.0 software update provides a (System - Addons/Upgrades) | A
+- MineHunt | years not given; 8613 views | MineHunt is a classic Minesweeper clone for Palm OS (Games - Puzzle) | G
+- MathLib | years not given; 8537 views | MathLib is a library of math functions widely used (System - Addons/Upgrades) | A
+- Bhaji's Loops | years not given; 8445 views | Full-featured music production app. Palm OS 5 device with (Media - Music) | L
+- Plucker | years not given; 8439 views | Ever wish you could view web pages on your (Media - Other) | K
+- Franklin Planner Software Suite | years not given; 8434 views | Drawing on elements from the highly successful Franklin Planner (Archives - Disc Images) | G
+- Atari Retro Games Collection | years not given; 8329 views | The Atari Retro Games Collection is a compilation of (Games - Arcade) | G
+- Prc Explorer | years not given; 8290 views | Viewer for various types of resources found inside a (Tools - Developer) | B
+- tejpWriter | years not given; 8260 views | tejpWriter (pronounced “typewriter”) is an open source text editor (Productivity - Office) | L
+- Vexed! | years not given; 8219 views | Vexed is a puzzle game in which your goal (Games - Puzzle) | G
+- TealOS | years not given; 8178 views | More than just a visual skin, TealOS (or, Teal (System - Launchers/Skins) | A
+- Palm.com Website Archive | years not given; 8159 views | An archive of all files formerly hosted by Palm.com (Archives - Websites) | G
+- GTA - Grand Theft Auto for Palm OS | years not given; 8134 views | GTA for Palm OS (Games - Action) | G
+- Elite for PalmOS | years not given; 8122 views | A PalmOS port of Elite by Till Harbaum. Based (Games - Simulation) | G
+- Chatopus | years not given; 8036 views | Chatopus is a Jabber/XMPP client for instant messaging on (Connectivity - Messaging) | P
+- Firestorm GBA Emulator | years not given; 8034 views | Firestorm gbaZ is a Nintendo GameBoy Advance emulator for (Games - Other) | G
+- HardBall | years not given; 7987 views | The ultimate breakout clone for Palm! Break the blocks (Games - Arcade) | G
+- ScreenShot | years not given; 7978 views | ScreenShot is a simple background application that binds a (System - Utilities) | A
+- Receiveit | years not given; 7927 views | Every file type transferred via IR or Bluetooth to (Connectivity - Other) | A
+- Namco Dig Dug | years not given; 7890 views | The officially licensed Palm OS version of Dig Dug (Games - Arcade) | G
+- PocketC Compiler | years not given; 7876 views | The PocketC compiler, documentation, and samples. PocketC is all (Tools - Developer) | B
+- Scrabble | years not given; 7838 views | This officially licensed game of Scrabble plays just like (Games - Board) | G
+- Kyle's Quest 2 | years not given; 7831 views | Kyle's Quest 2 (c) 2002 Crimson Fire Entertainment www.crimsonfire.com (Games - Role-Playing) | G
+- Village Sim | years not given; 7797 views | Village Sim is a village simulator where you care (Games - Simulation) | G
+- Iambic Software Key Generator | years not given; 7792 views | Generates serial keys for Iambic software, such as Agendus (Misc - Registration) | N
+- Acid Solitare | years not given; 7759 views | Acid Solitaire is an advanced Solitaire clone with both (Games - Board) | G
+- Astraware Mazera | years not given; 7715 views | Sokoban meets the Legend of Zelda in this top-down (Games - Puzzle) | G
+- PowerSDHC | years not given; 7667 views | For more info on PowerSDHC, please see Dmitry's PowerSDHC (System - Utilities) | A
+- Daylight Savings System Update | years not given; 7635 views | In 2007, the dates for Daylight Savings in participating (System - Addons/Upgrades) | A
+- Aero Player | years not given; 7605 views | AeroPlayer turns your Palm Powered handheld into a portable (Media - Music) | L
+- Battleship | years not given; 7604 views | from Pocketgear : "The classic naval combat game now (Games - Board) | G
+- VersaMail | years not given; 7597 views | VersaMail is a POP/IMAP Email client developed by Palm (Connectivity - Messaging) | L
+- Pennovate Notes | years not given; 7461 views | Ever went looking for a pen and paper to (Productivity - Graphics) | L
+- Astraware GTS Racing Challenge | years not given; 7437 views | GTS Racing Challenge is a high-res arcade racing game (Games - Racing) | G
+- Froggy | years not given; 7423 views | Froggy is a popular clone of the classic arcade (Games - Arcade) | G
+- Phoinix Gb Emulator | years not given; 7394 views | Formerly known as PalmBoy, Phoinix is a Nintendo Gameboy (Games - Other) | G
+- Duke 3D | years not given; 7386 views | A source port of Duke 3D for Palm OS (Games - Shooter) | G
+- Namco Key Generator | years not given; 7365 views | Generates registration codes for Namco-licensed arcade ports based on (Misc - Registration) | N
+- ShadowPlan | years not given; 7313 views | Shadow Plan is a checklist, task manager, and hierarchical (Productivity - Organization) | T
+- Timidity | years not given; 7290 views | Timidity is a MIDI-to-wave library for Palm OS used (Misc - Other) | N
+- Astraware Tradewinds | years not given; 7233 views | Find your fortune on a high-seas adventure! In Tradewinds (Games - Strategy) | G
+- Webpro | years not given; 7233 views | a series of web browsers developed by Novara for (Connectivity - Web) | L
+- CardBackup (2.1 Full Version) | years not given; 7211 views | Keep your most valuable information safe! More than likely (System - Utilities) | A
+- Bike or Design! | years not given; 7206 views | Bike or Design! is the official level editor for (Games - Action) | G
+- C4PDA CorePlayer Key Generator | years not given; 7169 views | Generates serial keys for CorePlayer based on the current (Misc - Registration) | N
+- Kinoma | years not given; 7162 views | Kinoma is a media player for Palm OS handhelds (Media - Video) | L
+- Cybersaurus | years not given; 7160 views | Cybersaurus is a fully 3D mech combat game in (Games - Shooter) | G
+- Palm OS SDK | years not given; 7146 views | Official software development kits (SDK) for various versions of (Tools - Developer) | B
+- Astraware Bookworm | years not given; 7096 views | Match letters to form words in this addicting twist (Games - Puzzle) | G
+- Stikzap | years not given; 7093 views | StikZap is a tool for Clie devices to Transform (System - Utilities) | A
+- Eudora Eis | years not given; 7092 views | With Eudora email for the Palm Computing® platform, you (Connectivity - Web) | L
+- miniMusic | years not given; 7091 views | miniMusic is a suite of music production apps for (Media - Music) | L
+- Afterburner Overclock | years not given; 7077 views | Afterburner is a system hack that allows overclocking older (System - Hacks) | A
+- Snails (Worms Clone) | years not given; 7014 views | Snails is a Worms: Armageddon clone for Palm OS (Games - Shooter) | G
+- Palm Bible+ | years not given; 6987 views | Palm Bible+ was developed in 2003 out of an (Media - Books/Reference) | L
+- Palm Treo Ringtones | years not given; 6935 views | All unlocked Palm Treo ringtones, taken from a Treo (System - Other) | A
+- Adarian Money | years not given; 6863 views | From the manual: In the heart of Adarian Money (Productivity - Organization) | L
+- Astraware Rocket Mania | years not given; 6860 views | Rocket Mania is a classic puzzle game which places (Games - Puzzle) | G
+- Sega Classics | years not given; 6859 views | Sega Classics is a collection of six beloved console (Games - Arcade) | G
+- Diddlebug | years not given; 6854 views | DiddleBug is a free drawing and notes app with (Productivity - Graphics) | L
+- Agendus Mail (SSL Edition) | years not given; 6830 views | Agendus Mail is a POP/IMAP email and SMS client (Connectivity - Messaging) | L
+- Franklin Covey Plan Plus | years not given; 6816 views | Life spiraling out of control? Can't prioritize tasks and (Tools - Desktop) | N
+- uClinux | years not given; 6810 views | This boots a minimal linux instance on supported Palm (Misc - Other) | N
+- Arvale: Journey of Ilusion | years not given; 6808 views | Arvale: Journey of Illusion is an epic Role Playing (Games - Role-Playing) | G
+- AlphaSmart Dana 1.5 Update | years not given; 6784 views | The AlphaSmart Dana is a laptop alternative device running (System - Addons/Upgrades) | A
+- Natara Bonsai | years not given; 6781 views | Natara Bonsai outliner is an organizational tool with many (Productivity - Organization) | L
+- Resco Apps Key Generator | years not given; 6775 views | Generate serial codes for Resco apps, such as Resco (Misc - Registration) | N
+- The Quest | years not given; 6755 views | The Quest is a graphically stunning, engaging and sinister (Games - Role-Playing) | G
+- Palm os Readers | years not given; 6753 views | It just all the ebook readers from the palm (Media - Books/Reference) | L
+- Fish Tycoon | years not given; 6746 views | Fish Tycoon is a fish breeding sim where you (Games - Simulation) | G
+- JackFlash | years not given; 6745 views | JackFlash is the fastest way to expand the memory (Tools - OS/ROMs) | N
+- NoviiRemote Key Generator | years not given; 6738 views | Generates keyfiles for NoviiRemote Deluxe . As NoviiRemote uses (Misc - Registration) | N
+- Astraware Broken Sword: Shadow of the Templars | years not given; 6729 views | Originally created for PC and PlayStation®, and now available (Games - Adventure) | G
+- WinLauncher | years not given; 6706 views | WinLauncher is a launcher replacement for Palm OS which (System - Launchers/Skins) | A
+- EditROM | years not given; 6682 views | With EditROM you can modify ROM images downloaded from (Tools - OS/ROMs) | N
+- Janam USB Drivers for Windows | years not given; 6645 views | Palm Scanner USB device drivers for Windows 7/8/10 by (Tools - Drivers) | N
+- Palm Portable Keyboard Driver | years not given; 6637 views | no description in the register (Archives - Disc Images) | G
+- EDGE - Extreme Dungeon Game Experience | years not given; 6632 views | EDGE – RPG for the Palm OS, released in (Games - Role-Playing) | G
+- Dejobaan BeBop | years not given; 6570 views | Dejobaann BeBop makes you the homemaker for a household (Games - Simulation) | G
+- PowerRun | years not given; 6566 views | PowerRUN enables applications to be moved from internal memory (System - File Management) | A
+- Handmark Board Games Pak: Monopoly Scrabble Battleships Yahtzee (MMC Image + CD Image) | years not given; 6551 views | A compendium of four classic board games for Palm (Archives - Disc Images) | G
+- Air Hockey 3D by Ellamsoft | years not given; 6549 views | Air Hockey! Play against the computer, another player on (Games - Sports) | G
+- Card Reader | years not given; 6549 views | 1.0.9 Turn your Palm OS 5+ device into an (System - Utilities) | A
+- NVBackup | years not given; 6537 views | NVBackup is a backup utility for NVFS-based Palm PDAs (System - Utilities) | A
+- Palm Wireless (IR) Keyboard Driver (Palm OS & PPC) | years not given; 6521 views | Driver for the Palm Wireless (IR) Folding Keyboard Compatible (System - Addons/Upgrades) | A
+- MegaLauncher | years not given; 6512 views | MegaLauncher is a multipurpose application manager that can work (System - Launchers/Skins) | A
+- SilverScreen Launcher | years not given; 6500 views | SilverScreen Launcher is yet another launcher for Palm handhelds (System - Launchers/Skins) | A
+- Elite: Legacy | years not given; 6474 views | Port of Elite: The New Kind to Palm OS (Games - Simulation) | G
+- Sudoku by Astraware | years not given; 6453 views | Sudoku is a logical puzzle game, originally created in (Games - Puzzle) | G
+- Dragonfire | years not given; 6453 views | Dragonfire is a top-down fantasy role-playing game by RedShift (Games - Role-Playing) | G
+- Sony Clie Desktop | years not given; 6442 views | no description in the register (Tools - Desktop) | N
+- Resco Backup Pro | years not given; 6427 views | Resco Backup Pro is an onboard system backup utility (System - Utilities) | A
+- Palm Revolt | years not given; 6424 views | Palm Revolt is a skinning engine that allows you (System - Launchers/Skins) | A
+- McFile | years not given; 6419 views | McFile is an application for manipulating files in PalmOS (System - File Management) | A
+- 3D Pong | years not given; 6418 views | It's Pong in 3D! (Games - Arcade) | G
+- Astraware Candy Train | years not given; 6405 views | The train has already departed, and it’s your job (Games - Puzzle) | G
+- Agenda | years not given; 6392 views | Agenda is a light-weight, yet functional replacement for Palm (Productivity - Organization) | T
+- Aldon's Crossing | years not given; 6383 views | Aldon's Crossing is a topdown RPG from Constant Games (Games - Role-Playing) | G
+- Galax | years not given; 6372 views | Galax is a popular clone of the classic arcade (Games - Arcade) | G
+- Le Tour De France (2002-2011) | years not given; 6355 views | Le Tour De France is an annual men's multiple-stage (Productivity - Other) | N
+- Tungsten C Software Update | years not given; 6350 views | The Palm Tungsten C was an early OS 5 (System - Addons/Upgrades) | A
+- Bubblet | years not given; 6338 views | Read no further if you have deadlines to meet (Games - Puzzle) | G
+- Pleco Chinese Dictionary | years not given; 6325 views | Pleco is an extensive Chinese dictionary and learning tool (Media - Books/Reference) | L
+- Dragonbane 1 | years not given; 6295 views | Dragon Bane 1 is a Greyscale Dungeon Crawler RPG (Games - Role-Playing) | G
+- Sunvox | years not given; 6294 views | SunVox is a small, fast and powerful modular synthesizer (Media - Music) | L
+- HandPainter Pro | years not given; 6281 views | HandPainter Pro is a powerful yet easy to use (Productivity - Graphics) | L
+- Palm Pilot 1000/5000 Software Update | years not given; 6225 views | Upgrade your Palm Pilot 1000 or 5000 from Palm (System - Addons/Upgrades) | A
+- Astraware Big Money | years not given; 6205 views | Race against the clock by tapping groups of matching (Games - Puzzle) | G
+- Ackeron Dark Sun | years not given; 6204 views | Ackeron Dark Sun is a top down greyscale rpg (Games - Role-Playing) | G
+- Easy Calc | years not given; 6194 views | Easy Calc is a complex calculator with the ability (Productivity - Calculators) | L
+- Handmark Bible Reader | years not given; 6189 views | Handmark Bible Reader is comprised of both a desktop (Media - Books/Reference) | L
+- WeekUp AlarmClock | years not given; 6183 views | Have a weekly schedule? Set alarms once - always (Productivity - Date & Time) | K?
+- Jamdat Bowling 3D | years not given; 6141 views | JAMDAT Bowling for Palm OS - Take mobile bowling (Games - Sports) | G
+- NekoCat | years not given; 6137 views | NekoCat is a simple virtual pet simulator for Palm (Games - Simulation) | G
+- Puzzle | years not given; 6085 views | Puzzle is a logic game involving sliding pieces to (Games - Puzzle) | G
+- Crimson Fields | years not given; 6067 views | Palm OS port of the outstanding round-based strategy game (Games - Strategy) | G
+- ZQuake | years not given; 6025 views | A source port of Quake for Palm OS originally (Games - Shooter) | G
+- LifeDrive Rescue Boot Image | years not given; 6004 views | The Palm LifeDrive famously used a micro hard drive (System - Other) | A
+- Jot | years not given; 5996 views | Hate Graffiti? Want a system that can actually read (System - Input) | A
+- Dice Roller | years not given; 5970 views | Six sides not enough? Roll a whole collection of (Misc - Toys) | L
+- ChromaGames by Astraware | years not given; 5969 views | Chess, Checkers and Backgammon - Published by Whitehorse Games (Games - Board) | G
+- PToolBoxLib | years not given; 5947 views | Written by Joseph H. Stadolnik III, PToolBoxLibis a native (Tools - Developer) | B
+- Sony Clie Scsi Drivers | years not given; 5937 views | Clie SCSI drivers needed for Windows 8/above to recognize (Tools - Drivers) | N
+- Warfare Incorporated Key Generator | years not given; 5897 views | Generates serial codes and license keys for Warfare Incorporated (Misc - Registration) | N
+- Plua | years not given; 5896 views | Plua v2 is port of Lua 5.0.3. Plua v1 (Tools - Developer) | B
+- Dear Daria | years not given; 5881 views | Are you looking for an advice? Just ask MTV's (Misc - Toys) | G
+- Lode Runner: The Legend Returns | years not given; 5862 views | Lode Runner is a 2D puzzle-platform game, published by (Games - Arcade) | G
+- Handmark Tetris Classic Game Pak for Palm & Pocket PC | years not given; 5855 views | Note: There were two versions of this collection, with (Archives - Disc Images) | G
+- Siberian Strike | years not given; 5848 views | World War 2 : the "Luftwaffe" (Air Force) has (Games - Shooter) | G
+- Wordsmith | years not given; 5842 views | WordSmith is a great word processor for older Palm (Productivity - Office) | L
+- yBasic | years not given; 5838 views | Also called HotPaw Basic. From the website: HotPaw Basic (System - Utilities) | A
+- Star Command | years not given; 5825 views | Classic Star Trek game for palm OS. Choose your (Games - Strategy) | G
+- 4 corners solitaire | years not given; 5824 views | How To Play The object of the game is (Games - Board) | G
+- AppForge Booster (AppForge Crossfire Client) | years not given; 5820 views | AppForge Booster (later called AppForge CrossfireClient) is required for (System - Addons/Upgrades) | A
+- DioPlayer | years not given; 5807 views | DioPlayer for Palm OS is a FREE player for (Media - Music) | L
+- Acedior | years not given; 5799 views | Acedior for Palm OS (Games - Adventure) | G
+- MyInstall | years not given; 5797 views | From the readme.txt: MyInstall MyInstall all the .prc and (System - Utilities) | A
+- OpenChess | years not given; 5776 views | OpenChess is a Chess game, Opening Trainer and Chess (Games - Board) | G
+- Palmdle | years not given; 5758 views | A clone of the Internet-famous 5-letter word guessing game (Games - Puzzle) | G
+- Astraware Cake Mania | years not given; 5745 views | Based on the best-selling PC game by leading casual (Games - Strategy) | G
+- Bucky in His First Adventure | years not given; 5742 views | Bucky in His First Adventure is a side-scrolling platformer (Games - Adventure) | G
+- HanDBase | years not given; 5735 views | Award winning relational database, that includes: - Custom forms (Productivity - Office) | L
+- Sega Swirl | years not given; 5714 views | GAME OVERVIEW SEGA Swirl is an addictive puzzle game (Games - Puzzle) | G
+- Benchmark | years not given; 5705 views | Benchmark is exactly what it says on the tin (System - Utilities) | A
+- Ancient Red | years not given; 5698 views | Ancient Red is a random world Diablo-like RPG that (Games - Role-Playing) | G
+- Shiphunt | years not given; 5683 views | ShipHunt Fleet Operations Center Captain: Your Command Status has (Games - Arcade) | G
+- Planetarium | years not given; 5670 views | A portable planetarium for your Palm device! Planetarium is (Productivity - Scientific) | L
+- ZORK I: The Great Underground Empire | years not given; 5669 views | Z-Machine interpreter (Frobnitz for Palm OS) is needed to (Games - Adventure) | G
+- DateBk6 | years not given; 5665 views | DateBk6 for Palm OS® is the most advanced calendar (Productivity - Organization) | T
+- Natara Daynotez | years not given; 5654 views | Your Palm device has done a wonderful job replacing (Productivity - Organization) | T
+- Chess Genius | years not given; 5649 views | ChessGenius by Richard Lang is a world championship winning (Games - Board) | G
+- Dark Haven: The Arena | years not given; 5640 views | A role-playing game in which you are a gladiator (Games - Adventure) | G
+- gMovie Player for Palm & gMovie Maker 2 for PC | years not given; 5632 views | gMovie Maker 2 software to convert videos and gMovie (Media - Video) | L
+- Simon Tatham's Puzzles | years not given; 5623 views | This is the Palm port of Simon Tatham's portable (Games - Puzzle) | G
+- 3D Star Fighter Pilot | years not given; 5610 views | Show your friends what your Palm can do! Very (Games - Arcade) | G
+- BeamPRO | years not given; 5603 views | BeamPRO is an advanced file transfer utility supporting both (System - Utilities) | A
+- 9 Ball Pinball | years not given; 5551 views | no description in the register (Games - Arcade) | G
+- ZLauncher Key Generator | years not given; 5542 views | Generates serial codes for the ZLauncher app launcher replacement (Misc - Registration) | N
+- SpaceTime | years not given; 5531 views | SpaceTime is the most powerful calculator ever made for (Productivity - Calculators) | L
+- MADDEN NFL 2005 from EA SPORTS | years not given; 5528 views | no description in the register (Games - Sports) | G
+- Placer Racer | years not given; 5521 views | Placer Racer is a Puzzle Bobble clone originally released (Games - Arcade) | G
+- Handheld Basic ++ (HB++) | years not given; 5494 views | This is freaking fast basic version for palm. Requires (Tools - Developer) | B
+- Billiards | years not given; 5494 views | Megasoft2000 Billiards 4 is a simple, yet surprisingly complete (Games - Sports) | G
+- Palm Print | years not given; 5462 views | Print from your PalmOS handheld! PalmPrint prints via infrared (Productivity - Other) | L
+- 300 Bowl | years not given; 5447 views | A bowling alley in the palm of your hand! (Games - Sports) | G
+- KODAK PALMPIX Camera | years not given; 5447 views | The new PalmPix is the latest example of how (Media - Photo) | N
+- Crash Pro | years not given; 5426 views | Don't you hate it when you get a "Fatal (System - Utilities) | A
+- MiddleCaps | years not given; 5418 views | MiddleCaps is a system hack that allows defining a (System - Hacks) | A
+- Alphasmart Dana Desktop | years not given; 5405 views | no description in the register (Tools - Desktop) | N
+- Lemmings | years not given; 5402 views | Unofficial port of Lemmings for PalmOS by Aaron Ardiri (Games - Strategy) | G
+- upIRC | years not given; 5387 views | Miss the days of IRC? Trying to figure out (Connectivity - Messaging) | P
+- FastCPU | years not given; 5376 views | FastCPU program is designed to control your device speed (System - Utilities) | A
+- PowerDigi | years not given; 5375 views | Is your touchscreen losing its touch? PowerDigi can help! (System - Utilities) | A
+- HandyShopper | years not given; 5365 views | HandyShopper is a tool for managing your shopping lists (Productivity - Organization) | T
+- SysInfo | years not given; 5354 views | A simple system hardware information and usage statistics viewer (System - Utilities) | A
+- TikTok | years not given; 5352 views | TikTok is designed to be a simple, no nonsense (Productivity - Date & Time) | L
+- Astraware Bzzz! | years not given; 5352 views | Bzzz! is a simple arcade game in the spirit (Games - Arcade) | G
+- Airline Manager Simulator | years not given; 5308 views | Flight delayed again? Think you can do better? Before (Games - Simulation) | G
+- FreeGrid | years not given; 5306 views | FreeGrid is a table editor for Palm. Create and (Productivity - Office) | L
+- DigiPet | years not given; 5285 views | Do you wanna have your own pet in your (Games - Simulation) | G
+- Astraware Bang! Bang! | years not given; 5278 views | Tap the targets to rack up points and race (Games - Arcade) | G
+- BS Calc | years not given; 5270 views | BS Calc is a Business Scientific Calculator in the (Productivity - Calculators) | L
+- Softick Audio Key Generator | years not given; 5270 views | Generates registration codes for Softick Audio Gateway . Softick (Misc - Registration) | N
+- Daedalus 3D - The Labyrinth | years not given; 5257 views | Daedalus 3D is a first person shooter for Palm (Games - Shooter) | G
+- Handmark Solitaire | years not given; 5248 views | Solitaire for your Palm. With multiple rules that can (Games - Board) | G
+- Palm Bluetooth SDIO Driver | years not given; 5225 views | Disc image for the driver for the Palm Bluetooth (Archives - Disc Images) | G
+- Palm Converter | years not given; 5222 views | Palm Converter is a unit conversion utility supporting values (Productivity - Calculators) | L
+- Weasel Reader | years not given; 5213 views | Weasel is a document reader for the Palm Pilot (Media - Books/Reference) | L
+- Tetris Classic by Pocket Express | years not given; 5208 views | The perfect puzzle game, Tetris™, has been faithfully reproduced (Games - Puzzle) | G
+- Master Thief 3D | years not given; 5204 views | Three missions are available in the Master Thief Series (Games - Shooter) | G
+- Rom Dumper | years not given; 5203 views | Created to support his emulator development, dmitrygr's ROM dumping (Tools - Developer) | B
+- Astraware Strange Adventures in Infinite Space | years not given; 5186 views | Got 30 minutes? Why not embark on an intergalactic (Games - Adventure) | G
+- Par 72 Golf II | years not given; 5164 views | Par 72 Golf II is a realistic, yet simple (Games - Sports) | G
+- Dragonbane 2 | years not given; 5159 views | Dragonbane 2 is a 3D Dungeon Crawler from Mythological (Games - Role-Playing) | G
+- Memory Stick Pro driver for some Palm OS 4 Cliés | years not given; 5144 views | These msPro (Memory Stick Pro) drivers were written by (System - Addons/Upgrades) | A
+- OmniRemote (IR) | years not given; 5143 views | OmniRemote is an IR learning remote control. It uses (Productivity - Other) | L
+- List Pro | years not given; 5142 views | The Easiest Way to Get — and Stay — (Productivity - Organization) | T
+- Pocket Tunes Key Generator | years not given; 5136 views | Generates serial codes for Pocket Tunes Deluxe (Misc - Registration) | N
+- Battery Prefs | years not given; 5135 views | Battery Prefs sets the default battery type of your (System - Utilities) | A
+- Ackwire (Acquire Board Game) | years not given; 5124 views | Ackwire is a clone of the Acquire board game (Games - Board) | G
+- PalmPDF | years not given; 5116 views | The first real PDF Viewer for all Palm OS (Productivity - Office) | L
+- Race Fever | years not given; 5116 views | With its 3D technology and analogic controls interface using (Games - Racing) | G
+- WindowsPE | years not given; 5107 views | You can now have the popular Operating System installed (Games - Other) | G
+- Pocket Aargon | years not given; 5105 views | Pocket Aargon is a handheld version of Aargon Deluxe (Games - Puzzle) | G
+- ZioGolf | years not given; 5088 views | ZioGolf Notes: Not for use on high-resolution devices (Games - Sports) | G
+- Gamebox Solitaire 1 | years not given; 5086 views | An amazing high quality card game pack including 10 (Games - Board) | G
+- Soft Reset | years not given; 5083 views | Device not working properly? No pin to push the (System - Utilities) | A
+- L.E.M. Lunar Lander Simulator | years not given; 5070 views | L.E.M. Lunar Lander Simulator By Mohammed Bennouf From the (Games - Simulation) | G
+- Legacy SD Card Support Files | years not given; 5065 views | Palm OS did not officially offer SD card support (System - Addons/Upgrades) | A
+- SecureTether BT | years not given; 5057 views | SecureTether BT created by PanJava helps sharing it's internet (Connectivity - Other) | L
+- Sinistar | years not given; 5047 views | Palm OS port of the popular 1983 arcade game (Games - Arcade) | G
+- Napalm Racing | years not given; 5043 views | Napalm Racing is a free 3D arcade racer for (Games - Racing) | G
+- Saguaro Launcher | years not given; 5041 views | "Enter the revolution of Saguaro®, the most modern desktop-centric (System - Launchers/Skins) | A
+- Alphasmart Dana PDB-RTF Management Suite | years not given; 5037 views | This suite is designed to automate and streamline the (System - Utilities) | A
+- SlovoEd | years not given; 5021 views | SlovoEd is a multi-language Palm dictionary engine. It runs (Media - Books/Reference) | L
+- Random Number Generator | years not given; 5021 views | "Pick a number between 1 and 10." If you’ve (Misc - Toys) | L
+- Austin Powers Pinball | years not given; 5017 views | Released in 2002 by Global Star Software Inc. alongside (Games - Arcade) | G
+- WarpSpeed Key Generator | years not given; 5017 views | Generates serial codes for WarpSpeed . WarpSpeed uses a (Misc - Registration) | N
+- KoiKoi | years not given; 5013 views | KoiKoi is a Japanese hanafuda card-matching game. The goal (Games - Board) | G
+- Appshelf Launcher | years not given; 5007 views | no description in the register (System - Launchers/Skins) | A
+- Tungsten T Software Update | years not given; 5004 views | The last official software update for Tungsten T, released (System - Addons/Upgrades) | A
+- Butterfly | years not given; 5002 views | Change color of any user interface element (buttons, text (System - Launchers/Skins) | A
+- Dungeon Adventures | years not given; 4988 views | Dungeon Adventures is a short adventure/puzzle game for Palm (Games - Adventure) | G
+- Toggle | years not given; 4982 views | With devices spanning from the early 1990s to late (System - Utilities) | A
+- Shadow Thief | years not given; 4979 views | Shadow Thief is an Adventure / RPC created by (Games - Adventure) | G
+- Puzzles-In-Motion (The Incredible Machine) | years not given; 4972 views | Puzzles-In-Motion is a highly interactive, physics-based-puzzles application for the (Games - Puzzle) | G
+- Palm V Handbook | years not given; 4961 views | A detailed 274-page guide on how to use, sync (Archives - Documents) | G
+- Palm Commander | years not given; 4961 views | Palm Commander is a "Norton Commander"-inspired two-pane file manager (System - File Management) | A
+- Easycalc | years not given; 4945 views | A powerful scientific calculator with function solver, graphing, and (Productivity - Calculators) | L
+- Battery Graph | years not given; 4941 views | Battery Graph will track and display your on-off switches (System - Utilities) | A
+- Open 2sky | years not given; 4940 views | Open 2sky is a full-featured planetarium application for Palm (Productivity - Scientific) | L
+- Bunko Viewer (XMDF Viewer) | years not given; 4928 views | Bunko Viewer is an e-book reader for XMDF (.zbf) (Media - Books/Reference) | N
+- Pocket Quicken for Palm OS | years not given; 4927 views | Pocket Quicken 1.01 for Palm OS (CD) Requires Palm (Productivity - Office) | T
+- MSMount | years not given; 4909 views | MSMount allows you to access Palm applications and databases (System - Utilities) | A
+- Galactic Realms | years not given; 4890 views | Galactic Realms is an innovative real-time strategy game set (Games - Strategy) | G
+- Apple IIe Emulator | years not given; 4874 views | Doesn't work properly on OS5 and OS4. The closest (Misc - Other) | N
+- JT WOF | years not given; 4868 views | JT WOF is a freeware interpretation of the classic (Games - Puzzle) | G
+- Ultima 1-3 | years not given; 4862 views | Origin's Ultima 1-3 were converted and updated with new (Games - Role-Playing) | G
+- SmartList To Go (Formerly ThinkDB) | years not given; 4861 views | With a memory requirement of well over 500 KB (Productivity - Office) | L
+- Blitzkrieg | years not given; 4846 views | Blitzkrieg: War in Europe 1939-1945 is the first WWII (Games - Strategy) | G
+- 6th Gear - Ultimate Challenge | years not given; 4830 views | 6th Gear - Ultimate Challenge for Palm OS (Games - Racing) | G
+- Creatonia | years not given; 4827 views | this is a RPG that is quite large, Registration (Games - Role-Playing) | G
+- Gaydar Deluxe | years not given; 4804 views | Detect someone's sexual orientation with the tap of a (Misc - Toys) | U
+- Agent Z | years not given; 4793 views | Agent Z, by Ellams Software (Copyright © 2001 Paul (Games - Action) | G
+- Palm SplitROMs | years not given; 4789 views | no description in the register (Archives - ROMs) | G
+- Jack BBQ | years not given; 4772 views | JACK OR 100 WAYS TO BARBECUE is a 2D (Games - Action) | G
+- MSDict | years not given; 4769 views | Dictionary engine for Palm PDAs able to run dictionary (Media - Books/Reference) | L
+- LauncherX Key Generator | years not given; 4758 views | Key generator for LauncherX versions 1.2.x. For Windows PC's (Misc - Registration) | N
+- Starship | years not given; 4751 views | Fly the Starship Enterprise from the comfort of your (Games - Simulation) | G
+- SiEd | years not given; 4748 views | SiEd is a free simple text editor that provides (Productivity - Office) | L
+- IBM WebSphere Micro Environment Java Virtual Machine (JVM) for Palm OS | years not given; 4726 views | This is a Java 2 Micro Edition ( J2ME (System - Addons/Upgrades) | A
+- Dilbert Productivity Pack | years not given; 4720 views | no description in the register (Archives - Disc Images) | G
+- Astraware Biplane Ace | years not given; 4718 views | Fly in 1v1 dogfights against AI or other humans (Games - Arcade) | G
+- InfraChat | years not given; 4715 views | InfraChat is the first, multi-mode IR chat program for (Connectivity - Messaging) | P
+- myKbd | years not given; 4691 views | MyKbd is a full-featured input area skin manager and (System - Input) | A
+- Blackjack | years not given; 4689 views | Taken from readme.txt The main objective of the game (Games - Board) | G
+- TomeRaider3 | years not given; 4670 views | TomeRaider 3 is an eBook and encyclopedia reader for (Media - Books/Reference) | L
+- MD Titler | years not given; 4650 views | MD Titler, by Ellams Software MD Titler provides the (Productivity - Organization) | N
+- Treo 700p Software Update | years not given; 4645 views | The Palm Treo 700p was released on a variety (System - Addons/Upgrades) | A
+- ButtonsEx | years not given; 4642 views | Can’t remap that home button? Wish you had more (System - Utilities) | A
+- Astraware Chuzzle | years not given; 4631 views | Fun match 3 puzzle game like bejeweled but with (Games - Puzzle) | G
+- LightNZip | years not given; 4628 views | LighNzip is a compression and decompression application whose capabilities (System - Utilities) | A
+- AsciiChart | years not given; 4625 views | AsciiChart is a simple character set and font display (Productivity - Other) | N
+- Pool Deluxe | years not given; 4625 views | The ultimate Pool experience on Palm! Pool Deluxe by (Games - Sports) | G
+- Gamebox Classics | years not given; 4614 views | Gamebox Classics is a collection of six highly addictive (Games - Other) | G
+- Robotfindskitten | years not given; 4612 views | In this game, you are a robot (#). Your (Games - Other) | G
+- Beeper | years not given; 4604 views | Make sound effects with your Palm! You can customize (Misc - Toys) | G
+- Crazy Office | years not given; 4602 views | Comical action game like a game watch. It is (Games - Other) | G
+- O'Reilly PalmPilot: The Ultimate Guide CD | years not given; 4576 views | Companion CD provided with the O'Reilly "PalmPilot: The Ultimate (Archives - Disc Images) | G
+- Palm OS Cobalt Documention | years not given; 4573 views | This archive contains the Palm OS Cobalt API Documentation (Archives - Documents) | G
+- RsrcEdit | years not given; 4571 views | Quartus RsrcEdit is a Palm resource editor that runs (Tools - Developer) | B
+- MONSTA | years not given; 4568 views | MONSTA is a turn based game which requires logic (Games - Strategy) | G
+- PalmPak Games Card (MMC Image) | years not given; 4561 views | The PalmPak Games Card ('GamePak') was a 2MB read (Games - Other) | G
+- Tricorder | years not given; 4547 views | Turn your Palm device into a Tricorder and head (Misc - Toys) | G
+- Cells | years not given; 4542 views | Cells is a clone of Conway's Game of Life (Games - Simulation) | G
+- Alarms by PalmarySoft | years not given; 4541 views | Powerful Alarm Program for Palm OS. Set yourself regular (Productivity - Organization) | T
+- Namco Galaxian | years not given; 4541 views | The officially licensed Palm OS version of the 1979 (Games - Arcade) | G
+- JackSprat | years not given; 4528 views | Backup and Customize Flash ROM Compatibility (Tools - OS/ROMs) | N
+- Astraware Cake Mania Back To The Bakery | years not given; 4527 views | Cake Mania Back to the Bakery includes all the (Games - Strategy) | G
+- Thumb Scan | years not given; 4526 views | Tired of having your Palm tampered with while you're (Misc - Toys) | G
+- Hell Clock | years not given; 4525 views | Straight from the fiery bowels of the dark pit (Productivity - Date & Time) | L
+- OnHand | years not given; 4522 views | On Hand is a powerful tool for performing inventories (Productivity - Other) | T
+- Yahtzee | years not given; 4520 views | YAHTZEE® family dice game for the Palm OS platform (Games - Board) | G
+- Eliza, Pilot Psychologist | years not given; 4517 views | Well, it ain't "Dear Abby," but it might be (Games - Simulation) | G
+- Dada Golf | years not given; 4514 views | no description in the register (Games - Sports) | G
+- Atari Retro (MMC Image) | years not given; 4511 views | This is a raw disk image of the Atari (Archives - Disc Images) | G
+- Tapwave Zodiac Desktop | years not given; 4501 views | Desktop for the Tapwave Zodiac, includes all extra conduits (Tools - Desktop) | N
+- JMaze | years not given; 4487 views | A 3D maze game for Palm OS. Find your (Games - Puzzle) | G
+- Ababall | years not given; 4482 views | Ababall™ - Blast your way through 32 levels of (Games - Arcade) | G
+- FontHack123 | years not given; 4477 views | https://web.archive.org/web/20170319065534/http://www.sergem.net/fonthack123/index.html FontHack 123 is a FREE font substitution hack (System - Hacks) | A
+- Palm Desktop for Janam Handhelds | years not given; 4477 views | A version of Palm Desktop for Janam handhelds, the (Tools - Desktop) | N
+- Yoda | years not given; 4473 views | Yoda, the familiar character from Star Wars, helps you (Misc - Toys) | G
+- Shape Calculator | years not given; 4471 views | Calculate the size of shapes wherever you go! Shape (Productivity - Calculators) | L
+- Michau's Battery Meter | years not given; 4466 views | Michau's Battery Meter is probably the only PalmOS utility (System - Utilities) | A
+- Janam Rom Builder | years not given; 4466 views | no description in the register (Archives - ROMs) | G
+- Wordle | years not given; 4453 views | Its the classic Wordle you all love brought to (Games - Puzzle) | G
+- 4.0 Student | years not given; 4451 views | 4.0 Student is a program designed to track assignments (Productivity - Organization) | T
+- PDA Check | years not given; 4450 views | A basic system information viewer for Palm OS. Displays (System - Utilities) | A
+- MobiSystems Paint | years not given; 4445 views | MobiSystems Paint is a proven picture editor, organizer and (Productivity - Graphics) | L
+- Audible Player | years not given; 4436 views | Audible Player for PalmOS allows you to listen to (Media - Books/Reference) | L
+- AW Sequoia | years not given; 4435 views | AW Sequoia is an expansion card browser, launcher and (System - File Management) | A
+- M515 Palm Software Disks | years not given; 4422 views | Archives of the disks that came with the Palm (Archives - Disc Images) | G
+- Palm Ultra-Thin Keyboard Driver | years not given; 4418 views | Drivers for Palm Ultra-Thin keyboard. This is a folding (System - Addons/Upgrades) | A
+- NSBasic 7.0 | years not given; 4416 views | Windows integrated development environment (IDE) for creating Palm OS (Tools - Developer) | B
+- Adore | years not given; 4413 views | It is an RPG to collect treasures. Collect treasures (Games - Role-Playing) | G
+- Secret of the Orb Gold Edition | years not given; 4403 views | Secret of the Orb: Gold Edition is the newest (Games - Role-Playing) | G
+- Acdsee | years not given; 4400 views | no description in the register (Media - Photo) | L
+- Chatopus Key Generator | years not given; 4400 views | Generates serial codes for Chatopus according to your own (Misc - Registration) | N
+- MiniOffice (MiniCalc-MiniWord) | years not given; 4399 views | MiniWrite is a text editor for Palm OS® files (Productivity - Office) | L
+- Addicted To Zodiac Games Collection | years not given; 4398 views | no description in the register (Games - Other) | G
+- Namco Mappy | years not given; 4396 views | The officially licensed Palm OS version of the arcade (Games - Arcade) | G
+- PalmFighter | years not given; 4392 views | The first and the only 3D flight simulator for (Games - Simulation) | G
+- Palm OS 4.0 Copy Update | years not given; 4384 views | Copy Update is an update for Palm OS 4.0 (System - Addons/Upgrades) | A
+- Eat Watch (The Hacker's Diet) | years not given; 4379 views | The central component of the computer tools which accompany (Productivity - Organization) | T
+- Symbic Talker | years not given; 4373 views | Let your Palm device do the talking for you! (System - Other) | A
+- 3D Slider by Ellamsoft | years not given; 4367 views | 3D Slider is a Fast-paced addictive shape slider game (Games - Puzzle) | G
+- QuickOffice Premier | years not given; 4366 views | The award winning Quickoffice® Premier makes it possible to (Productivity - Office) | L
+- FireViewer | years not given; 4365 views | Put huge zoomable images and videos on any Palm (Media - Photo) | L
+- Palm Sokoban | years not given; 4359 views | A Sokoban clone for PalmOS. Rearrange the boxes to (Games - Puzzle) | G
+- 5Jive | years not given; 4351 views | A conversion of a goofy little puzzle game for (Games - Puzzle) | G
+- Handera TRGpro Software Update | years not given; 4333 views | Upgrade your Handera TRGpro from Palm OS 3.0 up (System - Addons/Upgrades) | A
+- snapCalc | years not given; 4327 views | snapCalc is an extension that allows you to pop (Productivity - Calculators) | L
+- Pocket Inventory | years not given; 4324 views | Pocket Inventory uses a Symbol SPT-1500 Palm III handheld (Productivity - Other) | B
+- Worldmate Pro 2004 | years not given; 4307 views | Traveling? Worldmate puts your travel plans at your fingertips (Productivity - Date & Time) | L
+- Void | years not given; 4303 views | Void is a remake of the classic Elite sci-fi (Games - Simulation) | G
+- Empire | years not given; 4300 views | A simulation game about running an empire. Try to (Games - Simulation) | G
+- pBobble | years not given; 4299 views | PBobble (AKA Puzzle Bobble) is an action puzzle game (Games - Puzzle) | G
+- Handstory | years not given; 4291 views | Handstory is "the Swiss Army Knife of media viewers" (Media - Books/Reference) | L
+- Realm Walker | years not given; 4279 views | Realm Walker is a top down random world RPG (Games - Role-Playing) | G
+- GentleMan | years not given; 4273 views | GentleMan (The Gentle File Manager) is a full featured (System - File Management) | A
+- YAHM | years not given; 4269 views | YAHM is a utility for managing system hacks, similarly (System - Hacks) | A
+- THRZ Finder | years not given; 4258 views | THRZ Finder is a simple application for finding your (Productivity - Calculators) | N
+- Mathpad | years not given; 4241 views | MathPad is a tool for solving and storing mathematical (Productivity - Scientific) | N
+- Teal Script | years not given; 4237 views | Frustrated by a tiny keyboard? Hate Graffiti-2? Text entry (System - Input) | A
+- Pocket Dimension 1 | years not given; 4235 views | Pocket Dimension 1 is a 3d grayscale Dungeon Crawler (Games - Role-Playing) | G
+- PocketCiv | years not given; 4231 views | Pocket Civ is a civ-like game for Palm OS (Games - Strategy) | G
+- PortaMonkey | years not given; 4231 views | Everybody loves monkeys. They're such cute, funny little animals (Games - Simulation) | G
+- InkStorm | years not given; 4230 views | InkStorm is a Bluetooth chat and whiteboard application originally (Connectivity - Messaging) | P
+- FindHack | years not given; 4228 views | FindHack is a replacement for the Palm OS® Find (System - Hacks) | A
+- Bird | years not given; 4208 views | Bird is an on board resource editor. It has (Tools - Developer) | B
+- Muppy | years not given; 4207 views | A recreation for PalmOS of the famous game for (Games - Arcade) | G
+- Gamebox Gems | years not given; 4206 views | GameBox Gems GameBox Gems is a collection of eight (Games - Other) | G
+- Memo Plus | years not given; 4198 views | Memo PLUS is a supercharged replacement for the built-in (Productivity - Organization) | L
+- DateMate | years not given; 4193 views | Lots of dates to keep track of? Can't remember (Productivity - Date & Time) | T
+- Franklin Covey Student Suite | years not given; 4185 views | Stressed about assignments, due dates, deadlines, and even financial (Productivity - Organization) | T
+- PalmPak Game Essentials (MMC Image) | years not given; 4183 views | This is a raw disk image of the Game (Archives - Disc Images) | G
+- WiFile | years not given; 4177 views | Wifile lets you browse files shared on your local (Connectivity - Other) | L
+- Gobble | years not given; 4176 views | Gobble for the Palm is strikingly similar to the (Games - Arcade) | G
+- List - A Simple Database | years not given; 4175 views | List is a simple database program for PalmOS devices (Productivity - Organization) | L
+- Castaway | years not given; 4173 views | CaSTaway is an Atari ST emulator for Palm OS (Games - Other) | G
+- Palm Centro Ringtones | years not given; 4162 views | Palm Centro Ring Tones in a zip file. These (System - Other) | A
+- Noiz | years not given; 4156 views | A bullet hell game where your only objective is (Games - Arcade) | G
+- FreeJongg | years not given; 4154 views | FreeJongg is a freeware clone of the classic Mahjongg (Games - Board) | G
+- T3 to T5 update | years not given; 4146 views | This pack contains files from the Palm Tungsten T5 (System - Hacks) | A
+- EditC | years not given; 4141 views | EditC is the perfect code editor for PocketC ! (Tools - Developer) | B
+- Botzam MIDIPlay Deluxe | years not given; 4136 views | Botzam MIDIPlayer Deluxe is a MIDI file player that (Media - Music) | L
+- ChemTable | years not given; 4136 views | ChemTable is a periodic table reference for Palm OS (Productivity - Other) | N
+- Spacewar | years not given; 4132 views | This is a duplicate entry of Space War (Games - Strategy) | G
+- Solskia | years not given; 4131 views | Solskia is an isometric role-playing game developed by Crimson (Games - Role-Playing) | G
+- Lets Make RPG | years not given; 4128 views | Lets Make RPG is a RPG Maker clone for (Games - Role-Playing) | G
+- MicroQuad | years not given; 4125 views | Your mission is to race a quad bike around (Games - Racing) | G
+- ZHexen 2 | years not given; 4124 views | A source port of Hexen 2 for Palm OS (Games - Shooter) | G
+- EasyLaunch | years not given; 4117 views | EasyLaunch is a simple HackMaster extension hack used to (System - Hacks) | A
+- Head2Head Street Racing 3D | years not given; 4117 views | Head2Head Street Racing - Experience the racing action on (Games - Racing) | G
+- Palm OS Device ROMs | years not given; 4107 views | A collection of complete Palm OS device ROMs for (Archives - ROMs) | G
+- PalmTTD (OpenTTD for PalmOS) | years not given; 4106 views | PalmTTD is a port of OpenTTD designed to run (Games - Strategy) | G
+- PointerHack | years not given; 4103 views | PointerHack allows you to use a keyboard to move (System - Hacks) | A
+- Nubb's Revenge | years not given; 4100 views | The evil wizard Emitria has taken over the land (Games - Role-Playing) | G
+- Treo 755p Software Update | years not given; 4099 views | The Palm Treo 755p was released on a variety (System - Addons/Upgrades) | A
+- 1000 Essential Programs for the Palm OS | years not given; 4091 views | This software package combines 1,000 freeware and shareware programs (Archives - Disc Images) | G
+- C4PA Pennovate Notes Key Generator | years not given; 4089 views | Generates serial keys for Pennovate Notes based on the (Misc - Registration) | N
+- Oracle | years not given; 4078 views | Struggling to make a decision? Seek the timeless wisdom (Misc - Toys) | G
+- Popcap Puzzle Pack (MMC Image) | years not given; 4073 views | This is a raw disk image of the Popcap (Archives - Disc Images) | G
+- LCD Invert | years not given; 4069 views | A test app to invert the LCD on grayscale (System - Utilities) | A
+- PLBM Games | years not given; 4060 views | In 2006 PLBM Released their Palm Game library as (Games - Arcade) | G
+- iLarn | years not given; 4048 views | iLarn is a game for the PalmPilot (or other (Games - Role-Playing) | G
+- Fantasy Realms 2 | years not given; 4041 views | This is Fantasy Realms 2, specifically the black & (Games - Board) | G
+- Palm Lander | years not given; 4031 views | Palm Lander, a Lunar Lander type game for early (Games - Arcade) | G
+- Homer Says | years not given; 4031 views | The wit and wisdom of Homer Simpson in the (Misc - Toys) | G
+- Gamebook - FYF05 - Cup of the Vampire | years not given; 4030 views | Another gamebook. The main Find Your Fate series had (Games - Adventure) | G
+- HB3D 3D-Viewer for Palm | years not given; 4029 views | A small tool that lets you create 3D files (Tools - Developer) | B
+- MediaQ MQ1132 Controller Documentation | years not given; 4027 views | The MediaQ MQ1132 is a multimedia controller used in (Tools - Developer) | B
+- Micro Innovations Datapad Keyboard Driver | years not given; 4024 views | Keyboard driver for the Micro Innovations Datapad, as originally (System - Input) | A
+- Sony Clie Silk Plugin Pack | years not given; 4020 views | These are a small collection of Silk Plugins: alternate (System - Addons/Upgrades) | A
+- kMoria | years not given; 4018 views | kMoria is a port of Unix Moria 5.5.2 for (Games - Role-Playing) | G
+- iRogue | years not given; 4009 views | iRogue is a game for the PalmPilot (or other (Games - Role-Playing) | G
+- Gamebox Asia | years not given; 4009 views | GameBox Asia is a high quality, authentic collection of (Games - Board) | G
+- Palm Wifi Sdio Driver | years not given; 4004 views | no description in the register (Archives - Disc Images) | G
+- Owner Info | years not given; 3992 views | Owner Info is a robust replacement for the limited (Productivity - Organization) | N
+- Garmin MapSource City Select 5 | years not given; 3991 views | no description in the register (Archives - Disc Images) | G
+- PalmFiction | years not given; 3987 views | PalmFiction is a free document reader for Palm OS (Media - Books/Reference) | L
+- Noah | years not given; 3987 views | Noah is an advanced dictionary containing 122 thousand words (Media - Books/Reference) | L
+- ABC Viewer | years not given; 3985 views | ABC Viewer reads tunes in ABC format from the (Media - Music) | L
+- Agent Z 2 | years not given; 3978 views | You play the part of an ace secret who (Games - Action) | G
+- Handspring Visor Prism & Platinum 3.5.2H1.5 Update | years not given; 3978 views | The HS Updater 3.5.2 v.1.5 for Visor Prism and (System - Addons/Upgrades) | A
+- The Ultimate Palm CD (Compilation, 2000) | years not given; 3974 views | Compilation CD from unknown source, estimated Dec 2000. With (Archives - Disc Images) | G
+- Mobimate | years not given; 3969 views | no description in the register (Tools - Desktop) | N
+- Microbe Music Studio | years not given; 3964 views | Microbe is an all-in-one electronic music studio for PalmOS© (Media - Music) | L
+- Astraware My Little Tank | years not given; 3964 views | no description in the register (Games - Action) | G
+- Solitaire & Casino | years not given; 3958 views | The below is taken directly from Google Translate You (Games - Simulation) | G
+- Todo Plus | years not given; 3955 views | Todo Plus is a replacement/enhancement for the built-in Todo (Productivity - Organization) | T
+- FlashPro 2.1 | years not given; 3951 views | FlashPro allows you to save programs to the FlashROM (System - Addons/Upgrades) | A
+- AutoCF | years not given; 3949 views | AutoCF allows programs and databases stored on a Compact (System - Utilities) | A
+- TC Assist | years not given; 3944 views | TC Assist is a tool designed to assist in (Productivity - Organization) | N
+- PDAA Keygen Package | years not given; 3935 views | 85 keygens for OS2.x and 3.x released by PDAA (Misc - Registration) | N
+- PortaKitty | years not given; 3924 views | Cute. Cuddly. Homicidal. Introducing PortaKitty, the most vicious and (Games - Simulation) | G
+- SFCave | years not given; 3920 views | Fly through a cave and try not to hit (Games - Arcade) | G
+- Yahoo! Groups - Sony Clie Users | years not given; 3909 views | Yahoo! Groups was an online discussion board system which (Archives - Websites) | G
+- Angelus the Necromancer | years not given; 3899 views | Angelus the Necromancer is a top down RPG by (Games - Role-Playing) | G
+- Aardvark Antics | years not given; 3896 views | Can you help Arthur the Aardvark eat all the (Games - Action) | G
+- ZHeretic | years not given; 3886 views | A source port of Heretic for Palm OS by (Games - Shooter) | G
+- ThoughtMill | years not given; 3885 views | ThoughtMill is a highly versatile program that allows you (Productivity - Organization) | L
+- PalmOS SDK example app source code | years not given; 3882 views | Source Code for the following apps Address, Beamer, Datebook (Tools - Developer) | B
+- ROM Crafter Eval | years not given; 3880 views | Backup and Flash ROM on PC and on Device (Tools - OS/ROMs) | N
+- Traffic | years not given; 3872 views | "Traffic" is a classic sliding puzzle game where the (Games - Puzzle) | G
+- Wikipedia Offline Archive | years not given; 3871 views | An offline archive of Wikipedia, the free encyclopedia, for (Archives - Websites) | G
+- Space Pirate | years not given; 3871 views | Can you save Earth from being invaded by an (Games - Adventure) | G
+- Namco Pac-Man | years not given; 3869 views | Namco's arcade classic, PAC-MAN, returns and he's now portable! (Games - Arcade) | G
+- Tapwave Zodiac Shoulder Button Replacements | years not given; 3864 views | 3D printable shoulder button replacements for the Tapwave Zodiac (Tools - 3D Printables) | N
+- SMBMate | years not given; 3861 views | SmbMate is an SMB client for Palm OS-compatible devices (Connectivity - Other) | L
+- CryptoPad | years not given; 3858 views | Protecting your data for free. CryptoPad is an application (Productivity - Other) | L
+- McChords | years not given; 3855 views | McChords will display the notes of sixty chords and (Media - Music) | L
+- ZORK III: The Dungeon Master | years not given; 3853 views | Z-Machine interpreter (Frobnitz for Palm OS) is needed to (Games - Adventure) | G
+- DockWare | years not given; 3849 views | DockWare is a desk calendar, clock and picture viewer (Productivity - Date & Time) | T
+- Mergic VPN | years not given; 3846 views | Use your Palm OS device's Internet connection to HotSync (Connectivity - Other) | L
+- Os3 Audio Player | years not given; 3846 views | no description in the register (Media - Music) | L
+- Fantasy Realms 1 | years not given; 3845 views | Fantasy Realms is a fantasy, card-based RPG adapted from (Games - Board) | G
+- Pocket Tunes Skin Compiler 4.0 | years not given; 3839 views | Kits for compiling custom Pocket Tunes skins. Must use (Tools - Other) | N
+- CSpotRun | years not given; 3839 views | CSpotRun is a free reader for documents in the (Media - Books/Reference) | L
+- Space Docking Simulator | years not given; 3829 views | Space Docking Simulator By Mohammed Bennouf Space Docking Simulator (Games - Simulation) | G
+- Astraware Titanic | years not given; 3821 views | no description in the register (Games - Puzzle) | G
+- Karateka | years not given; 3820 views | High atop a craggy cliff, guarded by an army (Games - Action) | G
+- Palm Magazine Volume 25 Disc Dump | years not given; 3819 views | Palm Magazine Volume 25 came with 2 discs, these (Archives - Documents) | G
+- Logitech TypeAway & KeyCase Keyboard Drivers for Palm OS | years not given; 3819 views | Drivers for the Logitech TypeAway Ultra-Slim Folding Keyboard and (System - Addons/Upgrades) | A
+- AirClock 2.50 | years not given; 3817 views | From Web Archive: AirClock is unlike any alarm clock (Productivity - Date & Time) | K?
+- Dungeon Lore | years not given; 3817 views | Dungeon Lore is a 3d greyscale Dungeon Crawler released (Games - Role-Playing) | G
+- TakTik | years not given; 3816 views | Thanks to dmitrygr for supplying the files. This is (Games - Strategy) | G
+- Frodo for PalmOS | years not given; 3810 views | Frodo for PalmOS is a port of the free (Misc - Other) | N
+- Domino! | years not given; 3805 views | Domino! is an implementation of the classic number-matching tiles (Games - Board) | G
+- Moose | years not given; 3805 views | Moose is a reimplementation of Mac OS's classic Talking (Misc - Toys) | G
+- DragonEdit | years not given; 3802 views | DragonEdit is two applications in one. It's a powerful (Productivity - Office) | L
+- Stella Palm | years not given; 3800 views | StellaPalm is an astronomical app for realistic display of (Productivity - Scientific) | L
+- Duke Nukem Mobile Zodiac | years not given; 3796 views | no description in the register (Games - Shooter) | G
+- Mankind's Conquest | years not given; 3795 views | Mankind’s Conquest is a strategy game with randomly-generated missions (Games - Strategy) | G
+- Magic World | years not given; 3794 views | Millions and millions of kilometers away from our world (Games - Adventure) | G
+- PalmPak Games Card (MMC Image) | years not given; 3792 views | This is a raw disk image of the PalmPak (Archives - Disc Images) | G
+- Symantec Antivirus 2002 | years not given; 3782 views | You've heard it. Antivirus for PalmOS. The epitome of (System - Utilities) | A
+- Arcade Park | years not given; 3777 views | no description in the register (Games - Arcade) | G
+- Mills Bardman (Japanese) | years not given; 3761 views | A Japanese graphical adventure game. Use the menu to (Games - Adventure) | G
+- RPN Popup Calculator | years not given; 3757 views | RPN PopUp Calculator is a HackMaster extension that pops (Productivity - Calculators) | N
+- CCrypt | years not given; 3756 views | CCrypt is a simple encryption program for a Palm (Productivity - Other) | L
+- Belkin SnapNType M-series Keyboard Driver | years not given; 3751 views | Belkin SnapNType keyboard (F8P3500) driver for m500, m505, and (System - Addons/Upgrades) | A
+- Puzzle Bobble Disc | years not given; 3741 views | no description in the register (Archives - Disc Images) | G
+- Resco IDGuard | years not given; 3733 views | Resco IDGuard is a secure suite for storing your (Productivity - Organization) | L
+- Sudoku by Andrew Gregory | years not given; 3729 views | Play Sudoku on the go! Full game description on (Games - Puzzle) | G
+- Power48 | years not given; 3724 views | Let's you emulate the HP48 series of scientific calculators (Productivity - Calculators) | N
+- Filao Fried Chicken Reloaded | years not given; 3721 views | Move along the wire while avoiding obstacles and collecting (Games - Arcade) | G
+- OpenPGP | years not given; 3719 views | This is a port of OpenPGP 2.6.3i to the (Tools - Other) | N
+- Alphasmart Dana User Guide | years not given; 3717 views | A collection of manuals for the Alphasmart Dana, including (Archives - Documents) | G
+- DopeWars | years not given; 3712 views | The classic game DopeWars (aka DrugWars) available for Palm (Games - Strategy) | G
+- PDA Essentials CD Vol 32 | years not given; 3710 views | Free Software CD to accompany Vol. 32 of the (Archives - Disc Images) | G
+- DivX Player (BETA) | years not given; 3709 views | This was DivX's early attempt to bring video playback (Media - Video) | L
+- PalmRes | years not given; 3709 views | A simple resistor value calculator, Just input the colors (Productivity - Scientific) | N
+- Yahdice | years not given; 3709 views | Yahdice is a clone of the dice game, Yahtzee™ (Games - Board) | G
+- 505LightOn | years not given; 3697 views | 505LightOn is a simple utility that keeps the last (System - Addons/Upgrades) | A
+- Table Tennis 3D | years not given; 3692 views | TableTennis 3D is an addictive Table Tennis simulation. It (Games - Sports) | G
+- WordComplete | years not given; 3692 views | Speed up input on your Palm with WordComplete from (System - Input) | A
+- Cellar Door | years not given; 3691 views | CellarDoor is an Interactive Fiction interpreter for PalmOS devices (Games - Other) | G
+- Britannica Concise Encyclopedia (MMC Image) | years not given; 3690 views | This is a raw disk image of the Britannica (Archives - Disc Images) | G
+- Tapwave Zodiac Documentation | years not given; 3690 views | PDFs of the Tapwave Zodiac's User Guide and Quick (Archives - Documents) | G
+- Mobile Snake | years not given; 3687 views | no description in the register (Games - Arcade) | G
+- Handspring Visor Cover Replacements | years not given; 3685 views | 3D printable door/cover replacements for the Handspring Visor battery (Tools - 3D Printables) | N
+- HIARCS Chess Software (Demo) | years not given; 3682 views | HIARCS Chess by Mark Uniacke is a multiple World (Games - Board) | G
+- CyCalc | years not given; 3678 views | CyCalc is a shape, volume, and force calculator. Uses (Productivity - Calculators) | N
+- 3D Printable Handspring Visor Edge Springboard Slot Cover | years not given; 3674 views | 3D printable replacement Springboard slot cover for the Handspring (Tools - 3D Printables) | N
+- Heli Rescue | years not given; 3673 views | Fly your helicopter over enemy terrain to rescue your (Games - Action) | G
+- Gamebox Solitaire II | years not given; 3671 views | GameBox Solitaire II is a sequel to GameBox Solitaire (Games - Board) | G
+- ThoughtManager | years not given; 3670 views | A powerful note taking and organization program for Palm (Productivity - Organization) | L
+- QED | years not given; 3670 views | Full-featured text and source-code editor that can handle large (Productivity - Office) | L
+- Tungsten T - Palm Audio Update | years not given; 3659 views | The PalmAudioUpdate.prc is a software patch for the Palm (System - Addons/Upgrades) | A
+- Astro Info | years not given; 3644 views | From website: Astro Info is an open-source astronomical ephemeris/almanac (Productivity - Scientific) | L
+- ESP Tester | years not given; 3640 views | Are you psychic? Test your ability to peer into (Misc - Toys) | G
+- Sony Clie Gear Drivers | years not given; 3639 views | no description in the register (System - Addons/Upgrades) | A
+- XWords 4 (Crossword) | years not given; 3637 views | Crosswords (or xwords, to use its Sourceforge project name) (Games - Puzzle) | G
+- Palm Programming: The Developer's Guide (Companion CD) | years not given; 3635 views | Palm Programming: The Developer's Guide (Companion CD) Welcome to (Archives - Disc Images) | G
+- Pyramid Solitaire | years not given; 3634 views | Pyramid Solitaire is a simple and widely compatible clone (Games - Board) | G
+- Borkov | years not given; 3634 views | Use the hardware buttons, or stylus, to make an (Games - Puzzle) | G
+- PalmaryClock | years not given; 3631 views | Palmary Clock is a customizable alarm clock, with integrated (Productivity - Date & Time) | L
+- Columbo - Colecovision for Palm OS | years not given; 3626 views | from original website: "Columbo is a freeware open source (Games - Other) | G
+- Booty | years not given; 3624 views | From the manual: Attention! Attention! Our civilization is in (Games - Action) | G
+- Puyo Puyo Fever | years not given; 3623 views | This is intended for Clie devices, but seems to (Games - Puzzle) | G
+- Pilot Desktop for Windows | years not given; 3619 views | Set of floppy disk images for the original Pilot (Archives - Disc Images) | G
+- MotoGear | years not given; 3619 views | Like Bike Or Die, but with nicer visuals and (Games - Action) | G
+- Tapwave Zodiac Usb Drivers | years not given; 3618 views | no description in the register (Tools - Drivers) | N
+- 2048 | years not given; 3609 views | 2048 game port for PalmOS 3.5 (Games - Puzzle) | G
+- EUAudio | years not given; 3606 views | EUAudio is a system addon for Palm OS 5 (System - Utilities) | A
+- Garmin Ique Maps | years not given; 3604 views | no description in the register (Tools - Desktop) | N
+- Monkey Business | years not given; 3602 views | Become Chief monkey and help protect the other monkeys (Games - Action) | G
+- PullPom! | years not given; 3597 views | Billiards-like game where you have to hit a ball (Games - Puzzle) | G
+- Decuma Penwriting V3 (Latin Edition) | years not given; 3595 views | An alternate writing system for Palm OS devices. Comes (System - Input) | A
+- Lucky Star | years not given; 3592 views | 4 D and Toto are favorite betting games available (Misc - Other) | N
+- Afro Ken Graffiti Disc | years not given; 3591 views | no description in the register (Archives - Disc Images) | G
+- Easysync for Lotus Organizer 6.1 | years not given; 3590 views | No registration required. 1. Install Palm Desktop and get (Connectivity - Other) | N
+- Tungsten E SDIO Update | years not given; 3589 views | SDIO Update for Palm Tungsten E. First download is (Uncategorized) | N
+- Oxford Desk Dictionary & Thesaurus | years not given; 3589 views | Handmark Oxford American Dictionary and Thesaurus. This latest edition (Media - Books/Reference) | L
+- Palm m100 NotePad Hardkey Patch | years not given; 3588 views | With the m100 series, Palm introduced the Note Pad (System - Utilities) | A
+- Deity 3D (Demo) | years not given; 3582 views | Demo version of Deity 3D (Games - Shooter) | G
+- Piloc Hebrew Graffiti | years not given; 3580 views | no description in the register (System - Input) | A
+- Tank Pilot | years not given; 3576 views | Tank Pilot is a 3D, vector-based action game that (Games - Shooter) | G
+- Spyhunter Zodiac | years not given; 3574 views | no description in the register (Games - Racing) | G
+- Digi-Guppie | years not given; 3571 views | Now you can have your very own guppie right (Misc - Toys) | G
+- ScoreKeeper | years not given; 3567 views | The first and best baseball/softball live scoring app for (Games - Sports) | G
+- Tungsten T3 Security Panel Update 5.0P | years not given; 3563 views | This updates the latest security features to the T3 (System - Addons/Upgrades) | A
+- Undocumented Palm Features Ebook | years not given; 3563 views | Undocumented Palm Info 2.0 is one of the most (Media - Books/Reference) | L
+- Recycle | years not given; 3562 views | Deskfree Recycle optimizes your PalmPilot memory for increased storage (System - Utilities) | A
+- PocketC Desktop Edition | years not given; 3555 views | PocketC for PalmOS is an easy-to-use development tool for (Tools - Developer) | B
+- GuineaPig - Multi-System Emulator | years not given; 3542 views | From README: "GuineaPig is an emulator system for numerous (Games - Other) | G
+- Top of the League | years not given; 3542 views | Top of the League by Loftcat Software is an (Games - Sports) | G
+- PalmOrb | years not given; 3541 views | PalmOrb mimics the Matrix Orbital LK204-25 over the device's (Connectivity - Other) | N
+- DEPReader | years not given; 3531 views | Overview Dictionary and Encyclopedia Personal Reader (DEPReader) is dictionary (Media - Books/Reference) | L
+- NIST PDA Forensics Guide | years not given; 3530 views | A paper from the U.S. National Institute of Standards (Archives - Documents) | G
+- Resco Locker | years not given; 3529 views | Old apps crashing on new Palms? Resco Locker may (System - Utilities) | A
+- PXA Clocker | years not given; 3528 views | An overclocking utility for Intel XScale devices, complete with (System - Utilities) | A
+- Pocket Jam | years not given; 3527 views | A music making application for the Tapwave Zodiac (Media - Music) | L
+- Speedy | years not given; 3525 views | Speedy is a benchmark application to test the performance (System - Utilities) | A
+- PicoTrak | years not given; 3524 views | PicoTrak is a Palm time tracking program for designers (Productivity - Date & Time) | T
+- PortaPam | years not given; 3519 views | Pamela Anderson, the sultry star of film and television (Games - Simulation) | G
+- Cell Crack | years not given; 3517 views | A science fiction visual novel from E-Team. The translation (Games - Adventure) | G
+- Dicota Input-PDA keyboard driver | years not given; 3514 views | no description in the register (System - Input) | A
+- Snake 123 | years not given; 3511 views | It's Snake for the Palm! (Games - Arcade) | G
+- FnC Converter | years not given; 3510 views | FnC Converter is a simple application to convert degrees (Productivity - Calculators) | L
+- Palm Mahjong Disc | years not given; 3507 views | no description in the register (Archives - Disc Images) | G
+- PortaFish | years not given; 3503 views | From the sickos that brought you PortaMonkey... now you (Games - Simulation) | G
+- McRazor | years not given; 3499 views | McRazor, the buzz of the Palm OS community, turns (Misc - Toys) | G
+- Handspring Developer Technical Notes | years not given; 3497 views | From 2000 to 2002, Handspring published a series of (Archives - Documents) | G
+- Pwcpp | years not given; 3496 views | no description in the register (Tools - Developer) | B
+- Robot Attack! | years not given; 3495 views | Robot Attack! is a game that is based on (Games - Arcade) | G
+- Palm Os Developer Info | years not given; 3485 views | no description in the register (Tools - Developer) | B
+- TealBackup | years not given; 3484 views | TealBackup is a backup program that can backup programs (System - Utilities) | A
+- PalmPak Dictionary and Thesaurus | years not given; 3484 views | Never be at a loss for words with the (Media - Books/Reference) | L
+- Astraware Mahjongg | years not given; 3481 views | Mahjongg is based on the traditional Chinese game, with (Games - Board) | G
+- PalmOne Developer's Guide | years not given; 3477 views | A developer's guide originally distributed periodically by PalmOne. Contains (Archives - Documents) | G
+- Backup Buddy VFS | years not given; 3475 views | no description in the register (System - Utilities) | A
+- Serial Library Loader | years not given; 3471 views | On versions of Palm OS prior to 5, the (System - Addons/Upgrades) | A
+- PalmRamDisk | years not given; 3463 views | Ramdisk for no external storage devices This is not (System - File Management) | A
+- Interstellar Flames Zodiac | years not given; 3458 views | Space based ship shoot-em-up game, in full 3D graphics (Games - Shooter) | G
+- Gem Grabber | years not given; 3451 views | Grab gems by tapping the screen when the claw (Games - Arcade) | G
+- Giraffe | years not given; 3450 views | Train Graffiti with Giraffe, the game that used to (Games - Other) | G
+- Pilowar.ru Everything for Palm OS Collection | years not given; 3449 views | The DVD collection "Everything for Palm OS Collection", compiled (Archives - Disc Images) | G
+- BubbleWrap | years not given; 3437 views | More memory than you know what to do with? (Misc - Toys) | G
+- Knight | years not given; 3430 views | A simple puzzle game. Continue with the move of (Games - Puzzle) | G
+- OrbForms Designer | years not given; 3429 views | OrbForms Designer is the most advanced development tool from (Tools - Developer) | B
+- Dragon Forth | years not given; 3425 views | Compatibility (Tools - Developer) | B
+- Barcode+ | years not given; 3417 views | Barcode+ is a commercial application by Proxis software for (Productivity - Other) | B
+- Pda Mill Zodiac Games Collection | years not given; 3417 views | no description in the register (Games - Puzzle) | G
+- Palm Desktop | years not given; 3417 views | Install apps and sync calendars, contacts, email, memos, and (Tools - Desktop) | N
+- Sony Cliegear Controller PEGA-GC10 | years not given; 3412 views | The ISO images contain version 1.1 of the drivers (Archives - Disc Images) | G
+- Monopalm | years not given; 3409 views | A recreation of Monopoly for Palm. Does not support (Games - Board) | G
+- FlipHack | years not given; 3408 views | A simple hack that allows rotating the screen on (System - Hacks) | A
+- Clie NX60,NX70V MS Pro Update | years not given; 3397 views | Update for Clie NX series devices to add compatibility (System - Addons/Upgrades) | A
+- Pocket Dimension 2 | years not given; 3392 views | Pocket Dimension 2 is a more advanced sequel to (Games - Role-Playing) | G
+- Note Studio | years not given; 3390 views | Note Studio provides a simple, powerful way to manage (Productivity - Organization) | L
+- Toyspring.com Website Archive | years not given; 3390 views | no description in the register (Archives - Websites) | G
+- Rotation | years not given; 3389 views | Rotation is a small utility that allows for rotating (System - Utilities) | A
+- Metrowerks Codewarrior | years not given; 3387 views | The best IDE for Palm development. Thoroughly documented, with (Tools - Developer) | B
+- YAUC | years not given; 3386 views | Yet Another Unit Converter - can convert 39 different (Productivity - Scientific) | L
+- Modern Clie Audio 2 (MCA2) | years not given; 3385 views | Modern Clie Audio MCA enables Palm OS 5.2-like functionality (System - Addons/Upgrades) | A
+- BlackOut | years not given; 3384 views | A Lights Out clone; clear the board of blocks (Games - Puzzle) | G
+- FullRecall | years not given; 3383 views | FullRecall is a software that can help you memorize (Misc - Other) | L
+- Namco Super Pac-Man | years not given; 3379 views | The Ghost Gang is at it again! Never fear (Games - Arcade) | G
+- Pocket Chess Deluxe | years not given; 3378 views | PocketChess contains robust skill-building features including chess problems, a (Games - Board) | G
+- Liberty Gameboy Emulator | years not given; 3377 views | Liberty emulator supports games designed for the original GameBoy (Games - Other) | G
+- PortaBush | years not given; 3375 views | The most powerful man in the world is now (Games - Simulation) | G
+- Collegiate Dictionary & Franklin Thesaurus (MMC Image) | years not given; 3374 views | This is a raw disk image of the Collegiate (Archives - Disc Images) | G
+- BugTrap | years not given; 3373 views | BugTrap is a puzzle game in which you create (Games - Puzzle) | G
+- TetAttack | years not given; 3372 views | Introduction I wrote TetAttack after discovering Tetris Attack on (Games - Puzzle) | G
+- Tapwave Zodiac Unreleased Games | years not given; 3371 views | no description in the register (Games - Other) | G
+- Janam Sdk | years not given; 3368 views | no description in the register (Tools - Developer) | B
+- HandEra 330 ROM Updates | years not given; 3366 views | HandEra Rom updates extracted from Waybackmachine. Latest 3.5 rom (Archives - ROMs) | G
+- PyCalc | years not given; 3364 views | PyCalc is a simple Pythagorean Theorem calculator for Palm (Productivity - Calculators) | N
+- Hydra for Palm OS | years not given; 3363 views | This is a legacy version of the thc-hydra (also (Connectivity - Other) | B
+- D-Keyboard (hack) | years not given; 3362 views | D-Keyboard is a light-weight, yet useful and functional replacement (System - Hacks) | A
+- Autopond | years not given; 3361 views | Autopond is a freeware trading card game that utilizes (Games - Other) | G
+- Animated Dudes Zodiac | years not given; 3361 views | no description in the register (Games - Action) | G
+- Gamebooks - EQ31 Tower of Diamonds | years not given; 3360 views | This is another of TSR's Endless Quest Gamebooks. Besides (Games - Adventure) | G
+- UniCmd (Universal Commander) | years not given; 3358 views | Uni Commander - a universal commander, file manager and (System - File Management) | A
+- Triangle Magic | years not given; 3356 views | Use the stylus to position triangles on a grid (Games - Puzzle) | G
+- LChars Special Characters | years not given; 3355 views | Because some characters like ¼, ½, etc... can't be (System - Input) | A
+- Gamebooks - EQ1 Dungeon of Dread 1.0 | years not given; 3351 views | Edit - Updated to version 1.1 with a bunch (Games - Adventure) | G
+- Keyring | years not given; 3348 views | Keyring for PalmOS lets you securely store secret information (Productivity - Other) | L
+- Installation CD for eyemodule | years not given; 3344 views | Installation CD for eyemodule includes coduit software for HotSync (Archives - Disc Images) | G
+- Handspring Visor Deluxe 3.1H2 apps | years not given; 3342 views | These apps were dumped from a Handspring Visor Deluxe (Productivity - Other) | U
+- McPhling | years not given; 3342 views | McPhling allows you to quickly switch from your current (System - Utilities) | A
+- MacMillan Plus Pack | years not given; 3341 views | Killer Software for your Connected Organizer! Includes: Financial calculator (Archives - Disc Images) | G
+- daMemoPad | years not given; 3335 views | A simple DA for creating, editing and reading your (Productivity - Organization) | T
+- MegaClock | years not given; 3334 views | MegaClock is a versatile clock tool by Megasoft2000 that (Productivity - Date & Time) | L
+- ChemiCALC | years not given; 3333 views | no description in the register (Productivity - Scientific) | N
+- Astraware Candy Cruncher | years not given; 3331 views | By Astraware Candy Cruncher - How Much Candy Can (Games - Puzzle) | G
+- Garmin iQue 3600 Setup disk | years not given; 3328 views | no description in the register (Archives - Disc Images) | G
+- Tungsten T3 Software Update | years not given; 3327 views | The Palm Tungsten T3 was a famously innovative device (System - Addons/Upgrades) | A
+- Idea Pad | years not given; 3326 views | Application to draw diagrams, flow charts and mind maps (Productivity - Scientific) | N
+- ittyMIDI | years not given; 3322 views | Convert your handheld into a full-featured MIDI player! Using (Media - Music) | L
+- Ruins of Ashkelon | years not given; 3306 views | A text-based, table talk-style role-playing game where you explore (Games - Role-Playing) | G
+- Reversi Master | years not given; 3306 views | A pilot application of the famous reversi/othello board game (Games - Board) | G
+- Mage's Maze SL | years not given; 3303 views | Mage's Maze is an adventure role-playing game with randomly (Games - Role-Playing) | G
+- MusicInHand | years not given; 3303 views | Music in hand is an application for palm os (Misc - Toys) | G
+- Xenoprobe | years not given; 3299 views | Are you human or an alien? Detect whether if (Misc - Toys) | G
+- Rush Hour | years not given; 3297 views | Based of the classic board game Rush Hour® by (Games - Puzzle) | G
+- AstroPocket | years not given; 3296 views | Astrology program featuring: - Natal charts, transits, progressions and (Productivity - Other) | L
+- BackupMan | years not given; 3291 views | It is not clear if this program works on (System - Utilities) | A
+- Palm Hanafuda | years not given; 3289 views | no description in the register (Games - Board) | G
+- BtSerial & BtServer (bluetooth) | years not given; 3288 views | BtSerial This application allows you to connect to any (Connectivity - Other) | B
+- GoType! Keyboard driver | years not given; 3281 views | The is the Desktop CD that came with the (Archives - Disc Images) | G
+- Orbz For Zodiac | years not given; 3274 views | no description in the register (Games - Action) | G
+- Energy Dimmer | years not given; 3272 views | The brightness of the screen is a tricky setting (System - Utilities) | A
+- ZORK II: The Wizard of Frobozz | years not given; 3272 views | Z-Machine interpreter (Frobnitz for Palm OS) is needed to (Games - Adventure) | G
+- Dana Digitizer-Free | years not given; 3270 views | This collection of utilities allows an AlphaSmart Dana to (System - Addons/Upgrades) | A
+- Address Plus | years not given; 3266 views | Address Plus is an enhanced version of the Address (Productivity - Organization) | L
+- 4T AV (4T CD & 4T DVD) | years not given; 3263 views | 4T AV is a set of two well-designed database (Productivity - Organization) | T
+- Pocket Shogi | years not given; 3263 views | Shogi software to play against the computer. You can (Games - Board) | G
+- Palm Bubbles | years not given; 3263 views | Bubbles is a Puzzle Bobble clone for Palm OS (Games - Puzzle) | G
+- Sony Clie Nx Cf Utils | years not given; 3250 views | no description in the register (Tools - Desktop) | N
+- Clifrotz | years not given; 3249 views | no description in the register (Games - Other) | G
+- Ball Rush Aqua | years not given; 3246 views | no description in the register (Games - Arcade) | G
+- Kyle's Quest 1 | years not given; 3242 views | Kyle's Quest (c) 1998 Kyle Poole (kyle@kpoole.com, http://www.kpoole.com) !!!! (Games - Role-Playing) | G
+- DaDa Baseball | years not given; 3238 views | Review from https://www.game-over.com/reviews/hand/DaDa_Baseball.html: DaDa Baseball introduces a fun, carefree (Games - Sports) | G
+- Palm Serial Number Generator (PSNG) | years not given; 3234 views | Uses plugins to generate keys. Plugins are in separate (Misc - Registration) | N
+- Freecoins | years not given; 3230 views | From sourceforge - FreeCoins for Palm OS� is a (Productivity - Office) | T
+- Bubble Shooter | years not given; 3229 views | Shoot at color bubbles, and blow them up to (Games - Arcade) | G
+- Railroad | years not given; 3228 views | Railroad is a form of solitaire also known as (Games - Board) | G
+- TomTom Navigator for PalmOS - Great Britain (April 2004) | years not given; 3224 views | TomTom Navigator for PalmOS - Great Britain (April 2004) (Archives - Disc Images) | G
+- Java™ HQ - Java technology for Palm OS devices | years not given; 3222 views | Introduction MIDP for Palm OS, 1.0 brings the Java (System - Utilities) | A
+- Hotpants TOTP authenticator | years not given; 3222 views | This is an installable PRC of the Hotpants J2ME (System - Utilities) | A
+- Que PalmPilot Companion | years not given; 3216 views | The Que PalmPilot Companion was a physical book acting (Archives - Disc Images) | G
+- Phlegm Hack App Switcher | years not given; 3213 views | Simple app switcher, requires an extension manager such as (System - Hacks) | A
+- Spaceward Ho! | years not given; 3207 views | From Delta Tao's website: Spaceward Ho! is a strategic (Games - Strategy) | G
+- KeyGEx | years not given; 3205 views | KeyGuard Extended (KeyGEx) for Treo/Centro v.1.7 KeyGEx is a (System - Other) | A
+- Tangram | years not given; 3202 views | Enjoy countless hours with with popular Chinese puzzle game (Games - Puzzle) | G
+- Ohana | years not given; 3202 views | When you start the game, you will see a (Games - Puzzle) | G
+- Chess Tiger | years not given; 3201 views | Chess Tiger by Christophe Théron is one of the (Games - Board) | G
+- yCPUBench | years not given; 3197 views | yCPUBench provides a set of CPU benchmarks to test (System - Utilities) | A
+- Gamebooks - EQ28 Mystery of the Ancients | years not given; 3196 views | Another of TSR's Endless Quest gamebooks. This one is (Games - Adventure) | G
+- Sony Camera Ms Driver | years not given; 3196 views | no description in the register (Archives - Disc Images) | G
+- JPGview | years not given; 3194 views | JPGview enables you to view JPG Image files stored (System - File Management) | A
+- ASAPP - The Fighting Peripherals | years not given; 3192 views | - The year is 2015. - The world of (Games - Simulation) | G
+- SEGA Classics (MMC Image) | years not given; 3191 views | This is a raw disk image of the SEGA (Archives - Disc Images) | G
+- 6in1 Tone | years not given; 3190 views | Appears to be a tone addon for PalmOS (System - Addons/Upgrades) | A
+- DaDa Formula Racing | years not given; 3188 views | Race on all 17 courses! Experience powerful racing with (Games - Racing) | G
+- Another World For Zodiac | years not given; 3186 views | no description in the register (Games - Adventure) | G
+- GeekSounds | years not given; 3185 views | Bored of the default alarm sounds in Palm OS? (System - Addons/Upgrades) | A
+- Treo 650 SlotDriver | years not given; 3184 views | no description in the register (Uncategorized) | N
+- Treo 270 Retail Demo | years not given; 3184 views | When the Palm Treo 270 released in mid-2002, the (Archives - Disc Images) | G
+- Timesheet | years not given; 3177 views | In 1999 Stuart Nicholson, a New Zealand IT consultant (Productivity - Other) | T
+- Face Painter | years not given; 3177 views | Face Painter is a simple drawing app with a (Misc - Toys) | G
+- DrawIt | years not given; 3171 views | DrawIt is a multi-page drawing program for PalmOS 3.5 (Productivity - Graphics) | L
+- Elila Backgammon Key Generator | years not given; 3171 views | no description in the register (Misc - Registration) | N
+- BlueRemote | years not given; 3169 views | BlueRemote is a Palm OS application that implements the (Connectivity - Other) | L
+- Treo Radio Control | years not given; 3165 views | no description in the register (System - Utilities) | A
+- Palm Vx Claudia Edition Bonus | years not given; 3165 views | no description in the register (Archives - Disc Images) | G
+- AIM for Palm OS | years not given; 3161 views | America Online is offering AOL Instant Messenger (AIM) users (Connectivity - Messaging) | P
+- PalmWarez Patcher Lite | years not given; 3155 views | no description in the register (Misc - Registration) | N
+- Wintersdark | years not given; 3153 views | Winterdark is a topdown RPG created by Spillersoft in (Games - Role-Playing) | G
+- CamCom | years not given; 3151 views | Cam Com is a tool for serial comunication between (Media - Photo) | N
+- Ticker | years not given; 3144 views | Ticker gets you the latest news headlines directly on (Connectivity - Other) | K?
+- Hebrew For Palm Os | years not given; 3144 views | no description in the register (System - Input) | A
+- WSconv.exe for WordSmith and AlphaWord | years not given; 3139 views | WSconv.exe is a command-line tool for DOS and Windows (System - Utilities) | A
+- Palm File Manager Update | years not given; 3134 views | File Manager Update is a patch for the Palm (System - Addons/Upgrades) | A
+- Itil Bible | years not given; 3133 views | This is a reader application that shows the modern (Media - Books/Reference) | N
+- PsyTexx | years not given; 3132 views | PsyTexx is a multiplatform music tracker supporting Amiga MOD (Media - Music) | L
+- Sony Clie Keyboard Driver KB100 | years not given; 3131 views | no description in the register (Archives - Disc Images) | G
+- Kingdom | years not given; 3129 views | A nice clone of Civilization. From the developer's site (Games - Strategy) | G
+- Astraware Crazy Daisy | years not given; 3126 views | Spin the flowers to match the colored petals and (Games - Puzzle) | G
+- UbiGo | years not given; 3123 views | Map viewer compatible with the HandyGPS Springboard module. This (Misc - Other) | N
+- PortaPimp | years not given; 3122 views | Look out! PortaHo's fast-talking, cigar-smoking boss is ready to (Games - Simulation) | G
+- Enigma in the Wine Cellar | years not given; 3120 views | While visiting your grandparent’s country mansion nestled close to (Games - Adventure) | G
+- CardExport II | years not given; 3119 views | Turn your PALM with SD card into a USB (System - File Management) | A
+- FreeWrite (formerly WriteHere) | years not given; 3119 views | FreeWrite, the Hi-CE word processor, features a 109.000 word (Productivity - Office) | L
+- Fellowes PDA Type 'n Go driver CD (Palm V) | years not given; 3110 views | Palm V driver CD for Fellowes PDA Type 'n (System - Input) | A
+- axxPac FTP | years not given; 3110 views | Program for interacting with files via FTP on an (Connectivity - Web) | L
+- Elila Checkers Key Generator | years not given; 3108 views | no description in the register (Misc - Registration) | N
+- Namco Ms. Pac-Man | years not given; 3104 views | Ms. PAC-MAN by Namco is the one of the (Games - Arcade) | G
+- Anki Flashcards | years not given; 3103 views | Features Flexibility Create flashcards for any topic in almost (Productivity - Organization) | L
+- McEcho | years not given; 3100 views | McEcho is a sequence repetition game. Simply repeat the (Games - Other) | G
+- Sony Clié Flash Pack | years not given; 3099 views | CLIE FLASH PACK These files are only intended for (Games - Other) | G
+- Pocket Doan | years not given; 3098 views | Introduction What is a doan? In Zen practice it (Productivity - Other) | N
+- Nethack | years not given; 3097 views | This roguelike is for those die-hard players who truly (Games - Role-Playing) | G
+- Newpen | years not given; 3096 views | Newpen allow us to use screen as graffiti area (System - Input) | A
+- Magellan GPS Companion Visor | years not given; 3095 views | Here is all the latest information and updates for (Tools - Other) | N
+- Advanced Programmable Calculator (APCalc) | years not given; 3086 views | Introducing an Advanced Programmable Calculator (APCalc) using Algebraic Entry (Productivity - Calculators) | L
+- Palm Z22 Network Enabler | years not given; 3085 views | By default, the Palm Z22 PDA does not have (Connectivity - Other) | N
+- Hagiwara Wifi Ms Driver | years not given; 3084 views | no description in the register (Archives - Disc Images) | G
+- NoWaiTZ2 | years not given; 3083 views | NoWaiTZ2 removes wait states when accessing the RAM and (System - Utilities) | A
+- Tapwave Zodiac Software Update | years not given; 3080 views | no description in the register (System - Addons/Upgrades) | A
+- Namco Galaga | years not given; 3079 views | One of the longest running hits in arcade history (Games - Arcade) | G
+- Rapid Racer | years not given; 3078 views | Become Number One racing driver driving around 10 challenging (Games - Racing) | G
+- Yahoo Groups | years not given; 3071 views | no description in the register (Archives - Websites) | G
+- Black Border | years not given; 3065 views | Replaces the white border around certain OS 5.x devices (System - Utilities) | A
+- LazerBall Challenge | years not given; 3060 views | Paddleball with an edge! Your objective is to remove (Games - Arcade) | G
+- AttnGrab - Attention Grabber | years not given; 3059 views | Allows to manage how alarms work systemwide. Works on (System - Utilities) | A
+- Elila Auto Slate Key Generator | years not given; 3056 views | no description in the register (Misc - Registration) | N
+- Pretec Whanto Gps Sdio Driver | years not given; 3054 views | no description in the register (Archives - Disc Images) | G
+- Owner Shortcut | years not given; 3054 views | Owner Shortcut is a Palm application that brings up (System - Utilities) | A
+- C-Guys SDIO FM Radio | years not given; 3049 views | C-Guys produced SDIO FM Radios for Palm OS. Two (Media - Music) | N
+- TuSSH | years not given; 3048 views | TuSSH is an SSH client for Palm OS devices (Connectivity - Web) | L
+- Palm Mobile Connectivity Software | years not given; 3046 views | Palm m500-series Mobile Connectivity Software for Windows/Mac. Includes Web (Archives - Disc Images) | G
+- Fossil Watch Sync Utility | years not given; 3036 views | A lightweight Palm OS application written by Mark Harrison (Connectivity - Other) | N
+- Astraware Alchemy | years not given; 3032 views | Turn all the squares on the board to gold (Games - Puzzle) | G
+- Mobile Logistics | years not given; 3031 views | Mobile Logistics is a Russian barcode scanning application for (Productivity - Other) | B
+- AnimateMe! | years not given; 3028 views | AnimateMe! is a free application that lets you create (Productivity - Graphics) | L
+- Megasoft Mini Golf | years not given; 3028 views | no description in the register (Games - Sports) | G
+- Tv101 | years not given; 3024 views | This is the TV remote application program dedicated for (Connectivity - Other) | N
+- BPM | years not given; 3024 views | A utilitarian little program to find the beats-per-minute of (Media - Music) | L
+- MyUAE | years not given; 3018 views | An Amiga emulator ported by MetaViewSoft. To install, place (Games - Other) | G
+- Palmsoft9000 - Compendium CD (ISO, Nov 2000) | years not given; 3017 views | Palm OS software compilation from unknown origins, received on (Archives - Disc Images) | G
+- Donkie Kung Jr | years not given; 3017 views | no description in the register (Games - Arcade) | G
+- Open by Fraser | years not given; 3013 views | From the Read Me: Open records the opening hours (Productivity - Organization) | K?
+- Palm Education Solutions CD's | years not given; 3013 views | Software Demo CD's provided by Palm for educational providers (Archives - Disc Images) | G
+- TomeRaider2 | years not given; 3012 views | TomeRaider - The world's most advanced ebook reader / (Media - Books/Reference) | L
+- System Update for Clie PEG-NR70 and NR70V | years not given; 3004 views | This utility installs the latest system software and resolves (System - Utilities) | A
+- Palmpark Personal Bundle | years not given; 3002 views | no description in the register (Archives - Disc Images) | G
+- Rj45 | years not given; 3001 views | Meant for network techs, this utility displays the ANSI/TIA-568A/B (Misc - Other) | N
+- Aggression | years not given; 2999 views | The goal of Aggression is to conquer the World (Games - Role-Playing) | G
+- Penguin Backup | years not given; 2999 views | no description in the register (Tools - Desktop) | N
+- Palm Os4 Upgrade Disc Iii Vx | years not given; 2999 views | no description in the register (Archives - Disc Images) | G
+- Meditation Timer | years not given; 2994 views | Meditation Timer is the first official Foto Timer spin-off (Productivity - Other) | L
+- AnotherBottle | years not given; 2984 views | Here it is! Have you ever dreamt to be (Games - Arcade) | G
+- PocketInside CrossLogic (Nonogram, Picross) | years not given; 2980 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- Count Six | years not given; 2976 views | With Count Six from Ilium Software you can track (Productivity - Other) | T
+- Columbia Foldable Keyboard Drivers | years not given; 2976 views | Driver files for the Columbia foldable PDA keyboard, model (System - Addons/Upgrades) | A
+- Zanac | years not given; 2975 views | Zanac is an arcade shoot 'em up originally developed (Games - Arcade) | G
+- Super Duck 3D | years not given; 2975 views | A catastrophe has happened to Duck Land! All the (Games - Adventure) | G
+- Ir Monitor | years not given; 2970 views | A small utility to detect IR (infrared) communication measure (Connectivity - Other) | L
+- Kronos | years not given; 2967 views | A Magnetic Scrolls, ZCode (Infocom) and Scott Adams Interpreter (Games - Adventure) | G
+- TealMaster | years not given; 2959 views | Replace Hackmaster with TealMaster, the supercharged 100%-compatible system extensions (System - Hacks) | A
+- FanMate | years not given; 2957 views | You've spent $$$ on your new shiny Palm... Start (Misc - Toys) | G
+- TinyLogo | years not given; 2953 views | TinyLogo is a programming language and program execution environment (Tools - Developer) | B
+- Zodmame | years not given; 2952 views | no description in the register (Games - Other) | G
+- Handedness | years not given; 2952 views | This application fixes the bug on the T5, TX (System - Addons/Upgrades) | A
+- McColors | years not given; 2952 views | McColors is used to display all colors available on (Misc - Other) | N
+- TinyELF | years not given; 2949 views | From README: "TinyELF is an emulator of 1802-based microcomputers (Tools - Emulators) | N
+- Zetetic Strip | years not given; 2949 views | Strip v1.0 (Secure Tool for Recalling Important Passwords) How (Productivity - Other) | L
+- T-Crisis (TetriCrisis 100%) | years not given; 2948 views | A conversion of GameBoy Tetris to Palm OS, including (Games - Arcade) | G
+- PKWrite Rapid Text Entry (IME) | years not given; 2945 views | PKWrite is a replacement input method (IME) for Palm (System - Input) | A
+- Knight Move | years not given; 2941 views | Developed by 4CSoft and published by ZIO Interactive, this (Games - Board) | G
+- QuickBits | years not given; 2941 views | Quickbits benchmarks your Palm and claims to apply UI (System - Utilities) | A
+- Stone Age & Stone Age Plus | years not given; 2938 views | Behind the window - stone age. Dinosaurs, bears and (Games - Adventure) | G
+- PiLoc Russian | years not given; 2938 views | no description in the register (System - Other) | A
+- NoviiAnimator | years not given; 2935 views | NoviiAnimator is a program for making animations. Using it (Productivity - Graphics) | L
+- Casino MiniPolis | years not given; 2928 views | A Monopoly-like game from ICOM Consulting, sequel to another (Games - Board) | G
+- Solebon Solitaire | years not given; 2924 views | Solebon is the paid-for version of SolFree by smallware (Games - Board) | G
+- GrayPaint | years not given; 2924 views | GrayPaint 2.0 is simple graphic editor. It works in (Productivity - Graphics) | L
+- Xploids | years not given; 2921 views | no description in the register (Games - Shooter) | G
+- KBrowser | years not given; 2920 views | KBrowser for Palm is the most popular WAP microbrowser (Connectivity - Web) | L
+- CardKeeper | years not given; 2907 views | CardKeeper is a small application for PalmOS devices that (Connectivity - Other) | N
+- Space Driller | years not given; 2904 views | The near future: The colonisation of space is underway (Games - Simulation) | G
+- Sony Wifi Ms Driver | years not given; 2902 views | no description in the register (Archives - Disc Images) | G
+- Little Big League Baseball | years not given; 2898 views | no description in the register (Games - Sports) | G
+- Pippy | years not given; 2895 views | python 1.5.2 in the palm of your hand Compatibility (Tools - Developer) | B
+- Tungsten T5 Update v1.1 | years not given; 2894 views | This tool will update your Tungsten T5 from ROM (System - Addons/Upgrades) | A
+- Tower of the Sorceror | years not given; 2894 views | Tower of the Sorceror is a topdown RPG/ Puzzle (Games - Role-Playing) | G
+- Sleep | years not given; 2891 views | Convert one of your hardware buttons into a fully (Uncategorized) | A
+- T3 Vfs Red Led | years not given; 2890 views | T3 has a red led, that is not used (System - Hacks) | A
+- Socketscan Driver | years not given; 2887 views | no description in the register (Archives - Disc Images) | G
+- CRS-Launcher for Sony Clié | years not given; 2883 views | Japanese Application Launcher for Sony Clié - Freeware (System - Launchers/Skins) | A
+- Astraware Astroids | years not given; 2878 views | A rather fun version of Asteroids... Astroids! I found (Games - Arcade) | G
+- Astraware T-Blaster | years not given; 2878 views | The Earth is in danger once again... Vicious aliens (Games - Other) | G
+- RifleSLUGs-W: Wild Web Wars! | years not given; 2874 views | RifleSLUGs-W: Wild Web Wars! The picturesque landscapes turned into (Games - Strategy) | G
+- ReadThemAll | years not given; 2871 views | ReadThemAll (RTA) is a document reader designed primarily for (Media - Books/Reference) | L
+- Sea War MP | years not given; 2867 views | This is Sea War with multiplayer support! It's tons (Games - Strategy) | G
+- Herocraft Robo | years not given; 2867 views | no description in the register (Games - Puzzle) | G
+- Fortune | years not given; 2864 views | Fortune is a FREE program which delivers a fresh (Games - Other) | G
+- Palmpix Disc | years not given; 2863 views | no description in the register (Archives - Disc Images) | G
+- Falch.net Developer Studio | years not given; 2859 views | DeveloperStudio for Palm OS is an integrated development environment (Tools - Developer) | B
+- Gloop Zero For Zodiac | years not given; 2858 views | no description in the register (Games - Action) | G
+- Palm Gamedev Sdk | years not given; 2856 views | no description in the register (Archives - Disc Images) | G
+- Maryo Bros | years not given; 2854 views | ---------------------------------------------------------------------------- Maryo Bros: Championship Edition ---------------------------------------------------------------------------- INSTALLATION: ============= Maryo (Games - Arcade) | G
+- RUNTIME | years not given; 2849 views | Runtime is a powerful tool for your Palm organiser (System - Utilities) | A
+- Frogs Vs Cars | years not given; 2848 views | A frogger clone! (Games - Arcade) | G
+- Learn Alpha | years not given; 2847 views | This program lets you learn foreign alphabets. It includes (Media - Books/Reference) | N
+- Star Spangled Banner | years not given; 2846 views | The lyrics and music of the US national anthem (Misc - Toys) | G
+- Rotation | years not given; 2845 views | Rotation is a colorful, one-of-a-kind puzzle game that's hard (Games - Puzzle) | G
+- LifeKeys | years not given; 2844 views | LifeKeys is an application to allow simultaneous button presses (System - Hacks) | A
+- PocketC Runtime | years not given; 2843 views | The runtime version is for those who have no (System - Other) | A
+- Visor Voice Rec Springboard | years not given; 2843 views | no description in the register (Archives - Disc Images) | G
+- TextPlus | years not given; 2830 views | TextPlus is a Palm OS enhancement that can significantly (System - Input) | A
+- Jolly Roger Screenshots | years not given; 2829 views | Jolly Roger help you to make screen shots from (System - Utilities) | A
+- Tipster | years not given; 2828 views | Tipster 2.0.1004 from Ilium Software is a full-featured, free (Misc - Other) | L
+- PrintBoy | years not given; 2825 views | PrintBoy allows you to print your business-critical information precisely (Productivity - Other) | L
+- Sony Cc5 Cradle | years not given; 2822 views | no description in the register (Archives - Disc Images) | G
+- PrintMe | years not given; 2820 views | Printing software for Adress, Adobe Reader, Date Book, Memo (Productivity - Other) | L
+- Bt Majang | years not given; 2819 views | no description in the register (Games - Board) | G
+- The Adventures of Charles | years not given; 2818 views | "The Adventure of Charles the Dog" is an action (Games - Other) | G
+- Sony Clié NZ90 Memory Stick PRO Update (EU Models) | years not given; 2817 views | Update file for PEG-NZ90/E (European Model) which allows using (System - Addons/Upgrades) | A
+- NeoCal | years not given; 2811 views | NeoCal is a multi-function calculator by Hudren Andromeda Connection (Productivity - Calculators) | L
+- HexCon | years not given; 2803 views | Your task is to get within firing range of (Games - Puzzle) | G
+- Snowboard Bob | years not given; 2799 views | Help Snowboard Bob navigate his way down 20 challenging (Games - Sports) | G
+- Balance Log | years not given; 2798 views | This application allows you to monitor your calories balance (Productivity - Other) | L
+- Zeus Quest | years not given; 2791 views | An adventure game from Greek developer Crazysoft. From the (Games - Adventure) | G
+- Volleyball 21 | years not given; 2790 views | Like in the real volleyball, the object of the (Games - Sports) | G
+- Eyemodule2 Conduit Installer | years not given; 2789 views | Desktop software (for windows) for the eyemodule2 springboard module (Tools - Desktop) | N
+- Palm Quran | years not given; 2787 views | The complete Holy Quran in Arabic on the Palm (Media - Books/Reference) | L
+- Animated Screensavers | years not given; 2786 views | This is a package of animated screensavers from Handyent.com (Misc - Other) | N
+- Wumpus | years not given; 2785 views | no description in the register (Games - Puzzle) | G
+- T3 DIA Skin Gant | years not given; 2782 views | Dynamic Input Area (DIA) skin, made to be used (System - Hacks) | A
+- Vinos2 | years not given; 2782 views | no description in the register (Media - Books/Reference) | L
+- Checkers | years not given; 2780 views | Checkers board game - freeware Author : David A.S (Games - Board) | G
+- Cybersaurus Key Generator | years not given; 2779 views | Generates registration codes for Cybersaurus based on your personal (Misc - Registration) | N
+- Sketchy | years not given; 2776 views | Sketchy is an animation/drawing tool featuring geometric objects, many (Productivity - Graphics) | L
+- Sony Clie Cc5 Cradle Update | years not given; 2775 views | no description in the register (System - Addons/Upgrades) | A
+- FlushIt! | years not given; 2771 views | Allows to flush db cache on devices with DiskOnChip (System - Utilities) | A
+- Palm Conduit Development Kit (CDK) 4.0.3 Installer | years not given; 2767 views | Installer for the Palm CDK used to create hotsync (Tools - Developer) | B
+- Speaking Language Translator (MMC Image) | years not given; 2761 views | This is a raw disk image of the Speaking (Archives - Disc Images) | G
+- Word Tutor | years not given; 2755 views | no description in the register (Media - Books/Reference) | L
+- UFO: Legacy | years not given; 2749 views | This is a Russian CRPG that heavily borrows from (Games - Role-Playing) | G
+- HappyDays | years not given; 2746 views | Introduction HappyDays is an anniversary reminder program for Palm (Productivity - Organization) | T
+- Lost in the Pyramid | years not given; 2743 views | A graphical adventure game from Greek developer Crazysoft. From (Games - Adventure) | G
+- CRI Napoleon | years not given; 2743 views | A version of the card game Napoleon, created by (Games - Board) | G
+- Ancient Maze | years not given; 2742 views | Ancient Maze is a labyrinth exploration game for the (Games - Adventure) | G
+- ICQ for Palm OS | years not given; 2740 views | ICQ was a cross-platform instant messaging (IM) and VoIP (Connectivity - Messaging) | P
+- Astraware Astro Defense | years not given; 2740 views | Only you can save your colony! If only they'd (Games - Shooter) | G
+- WorldWideWidgetWorks GamePad Driver | years not given; 2725 views | Drivers and SDK for the Palm GamePad produced by (System - Input) | A
+- HandEra 330 CD Image | years not given; 2722 views | Full dump of the HandEra 330 CD-ROM. Zip file (Archives - Disc Images) | G
+- Oxford American Desk Dictionary | years not given; 2715 views | A Palm OS version of Oxford American Desk Dictionary (Media - Books/Reference) | L
+- Tapwave Zodiac Sdk | years not given; 2715 views | no description in the register (Tools - Developer) | B
+- PocketC Architect (device) | years not given; 2714 views | PocketC Architect is the evolution of PocketC. PocketC Architect (Tools - Developer) | B
+- Stressed! | years not given; 2712 views | Created in the spirit of the PC game, Stress (Games - Other) | G
+- UFO Wars | years not given; 2709 views | --- Tap & Shoot UFO’s! As UFO’s fly in (Games - Shooter) | G
+- Dice Roller Pro | years not given; 2708 views | Dice roller and random number generator app for Palm (Misc - Toys) | L
+- Due Yesterday | years not given; 2706 views | Due Yesterday allows any student from middle school to (Productivity - Organization) | T
+- Sync Buddy | years not given; 2704 views | Sync Buddy is a backup, install and photo management (Tools - Desktop) | N
+- Astraware Police Range | years not given; 2704 views | Police Range is a fast game of reactions, dexterity (Games - Shooter) | G
+- Stugan (The cottage) | years not given; 2697 views | Z-Machine interpreter (Frobnitz for Palm OS) is needed to (Games - Adventure) | G
+- Veo Photo Traveler SDIO camera drivers | years not given; 2695 views | The Veo Photo Traveler was an SDIO-attached camera for (Media - Photo) | N
+- Astraware Seven Seas | years not given; 2694 views | Navigate your galleon through hazardous waters, avoiding pirates, reefs (Games - Adventure) | G
+- Geki Buggy | years not given; 2691 views | Navigate your dune buggy through a series of obstacles (Games - Racing) | G
+- Super Palm Pilot | years not given; 2689 views | SUper Palm Pilot Book + CD-ROM containing Apps and (Archives - Disc Images) | G
+- Zyrian Zodiac | years not given; 2685 views | no description in the register (Games - Shooter) | G
+- Tail Light | years not given; 2684 views | This app controls the backlight and/or the Tail Light (Misc - Toys) | G
+- Dreamway | years not given; 2679 views | Dreamway is a top-view arcade racing game with cartoony (Games - Racing) | G
+- Dokusha (Japanese Ebook-Reader) | years not given; 2675 views | Dokusha (Japanese for reader) is an integrated Japanese text (Media - Books/Reference) | L
+- HeadCold | years not given; 2670 views | HeadCold is a small PalmOS utility that will allow (Media - Other) | L
+- Slide-Em | years not given; 2669 views | The basic aim in all Slide-Em modes except the (Games - Puzzle) | G
+- WebVisia Snake | years not given; 2666 views | Snake is a typical snake game by WebVisia, where (Games - Arcade) | G
+- Sony Bluetooth Ms Driver | years not given; 2665 views | no description in the register (Archives - Disc Images) | G
+- Sony Clie N770ce Update | years not given; 2660 views | no description in the register (Archives - Disc Images) | G
+- RailRoad | years not given; 2659 views | From the original release: Build a RailRoad-empire. You start (Games - Simulation) | G
+- RifleSLUGS | years not given; 2656 views | RifleSLUGs: The picturesque landscapes turned into a battlefield when (Games - Strategy) | G
+- Resco Neeews RSS News Reader | years not given; 2652 views | Resco Neeews! connects you to your favorite news sources (Connectivity - Other) | L
+- DaDa Deluxe Mahjong Japan | years not given; 2651 views | Riichi mahjong game. The score screen is garbled on (Games - Board) | G
+- Astraware Eye of Horus | years not given; 2646 views | Can you match ancient Egyptian hieroglyphs in a limited (Games - Puzzle) | G
+- CityTime | years not given; 2643 views | Features: The zoom features operate in double density on (Productivity - Date & Time) | L
+- Spectec Cam Driver | years not given; 2640 views | no description in the register (System - Addons/Upgrades) | A
+- Paragon Hebrew Graffiti | years not given; 2618 views | no description in the register (System - Input) | A
+- Palm Workpad Bonus | years not given; 2618 views | no description in the register (Archives - Disc Images) | G
+- Hagiwara Sys-Com Driver (Memory Stick) | years not given; 2612 views | Installation files copied over from original disk. Intended for (Tools - Drivers) | N
+- TuneSmith | years not given; 2610 views | Make fun little tunes on your Palm OS device (Misc - Toys) | G
+- Joggle | years not given; 2609 views | Already lost in time, but pretty interesting puzzle thing (Games - Puzzle) | G
+- Remember! | years not given; 2609 views | no description in the register (Productivity - Organization) | T
+- TomTom CityMaps Europe 2002 | years not given; 2605 views | TomTom CityMaps Disc Images (Archives - Disc Images) | G
+- EV1Dash | years not given; 2604 views | EV1Dash is a program for Palm OS devices that (Connectivity - Other) | N
+- Sony Clie N770c Update | years not given; 2601 views | no description in the register (System - Addons/Upgrades) | A
+- pssh: SSH 2 for Palm OS 5 | years not given; 2599 views | pssh SSH 2 client for Palm OS 5 pssh (Connectivity - Other) | B
+- Medieval Heroes II | years not given; 2594 views | Medieval Heroes II is a historical strategy game. The (Games - Strategy) | G
+- WLink by Megasoft2000 | years not given; 2593 views | WLink is a powerful file and communication manager. WLink (Connectivity - Other) | L
+- Yellow Computing Software Collection for PalmPilot | years not given; 2591 views | no description in the register (Archives - Disc Images) | G
+- Kye | years not given; 2582 views | no description in the register (Games - Puzzle) | G
+- UniCMD-FABundle | years not given; 2579 views | This is a pack for Uni Commander with all (System - File Management) | A
+- PalmJournal | years not given; 2575 views | Journal entry application - defaults to todays date and (Productivity - Organization) | T
+- Acer s50 s60 Series CD-ROM | years not given; 2575 views | An iso image of the original CD-ROM for Acer (Archives - Disc Images) | G
+- PocketC Architect (desktop) | years not given; 2569 views | PocketC Architect is the evolution of PocketC. PocketC Architect (Tools - Developer) | B
+- Sony Clie TH55 3D Printable Hinge Plugs STL | years not given; 2566 views | 3D Printable plugs for the holes left behind when (Tools - 3D Printables) | N
+- Targus Thumbpad Driver | years not given; 2563 views | no description in the register (Archives - Disc Images) | G
+- Clie PEG-S300 Service Manual | years not given; 2560 views | Sony service manual for working on the Clie S300 (Archives - Documents) | G
+- Acid Image | years not given; 2559 views | With AcidImage, you can view JPEG, GIF, or BMP (Media - Photo) | L
+- Bezier | years not given; 2556 views | Text is Japanese, you can use CJKOS to view (Misc - Other) | N
+- Plucker v2.0 (unofficial) | years not given; 2548 views | Although Plucker's latest official release was 1.8 a CVS (Productivity - Office) | L
+- Patience Revisited | years not given; 2548 views | Patience Revisited is a solitaire game for PalmOS devices (Games - Board) | G
+- PalmaryClock for Treo | years not given; 2543 views | Palmary Clock is a customizable alarm clock, with integrated (Productivity - Date & Time) | L
+- Sony Cliegear Audio Adapter | years not given; 2541 views | no description in the register (Archives - Disc Images) | G
+- Elila Formulas Key Generator | years not given; 2539 views | no description in the register (Misc - Registration) | N
+- RocketCHU! | years not given; 2532 views | The game is a vertical scrolling shooter. Move up (Games - Shooter) | G
+- Mandlebrot Generator | years not given; 2527 views | no description in the register (Misc - Other) | N
+- Iron Strategy | years not given; 2514 views | Iron Strategy is a turn based game where you (Games - Strategy) | G
+- Idea Pad (Mindmapping) | years not given; 2499 views | Introduction Idea Pad lets you easily draw a diagram (Productivity - Graphics) | L
+- PalmPak eBook Series: Sci-Fi (MMC Image) | years not given; 2499 views | This is a raw disk image of the PalmPak (Archives - Disc Images) | G
+- LCD Analyzer | years not given; 2496 views | LCD Analyzer is a freeware for Palm. It allows (System - Utilities) | A
+- Tamar 100 Hebrew Calendar | years not given; 2493 views | no description in the register (Productivity - Date & Time) | L
+- Griddler (Nonogram, Picross) | years not given; 2492 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- Stuntplane Zodiac | years not given; 2489 views | no description in the register (Games - Action) | G
+- Palm Benchmark | years not given; 2486 views | Benchmark for PalmOS devices that is used by the (System - Utilities) | A
+- Elila Poker Key Generator | years not given; 2485 views | no description in the register (Misc - Registration) | N
+- Sony Cliegear Video Recorder | years not given; 2481 views | no description in the register (Archives - Disc Images) | G
+- JackFlash JackSprat Keygen | years not given; 2478 views | Generates serial keys for the lastest version of JackFlash (Misc - Registration) | N
+- Handmark Spyhunter (Midway Spy Hunter for Palm) | years not given; 2476 views | Your assignment is to eliminate all terrorists and enemy (Games - Arcade) | G
+- Bubble FlyTrix | years not given; 2475 views | An excellent, Tetris-style arcade game for Palm OS. The (Games - Arcade) | G
+- Kodak PalmPix 1.1 | years not given; 2471 views | Rip of the desktop software for the Palm III (Archives - Disc Images) | G
+- AllMoney | years not given; 2469 views | A simple and easy to use ledger app. Compatibility (Productivity - Other) | N
+- Papa&Palm Series Mahjong | years not given; 2467 views | Riichi mahjong game for greyscale/16-color/256-color devices. It appears to (Games - Board) | G
+- Defender II - Midway Arcade Classics for Palm OS | years not given; 2463 views | Aliens are attacking the planet and harvesting your astronauts! (Games - Arcade) | G
+- PC Admin | years not given; 2462 views | Application to register data for IT admins (Productivity - Office) | B
+- Tapwave Zodiac Hdk | years not given; 2449 views | no description in the register (Tools - Developer) | B
+- Brainforest | years not given; 2449 views | Brainforest is an outline style note taking program. Compatibility (Productivity - Organization) | L
+- Dead Pixels Test | years not given; 2437 views | This program will fill the screen of your palm (System - Utilities) | A
+- Richman | years not given; 2434 views | The classic Taiwanese board game, seemingly licensed by Softstar (Games - Board) | G
+- Astraware Galaxy Ranger | years not given; 2432 views | Play the role of Dirk Nebula, the heroic Galaxy (Games - Shooter) | G
+- WikiPad | years not given; 2430 views | WikiPad is a hyperlinked notepad that runs on your (Productivity - Organization) | L
+- Arcade Reality | years not given; 2429 views | use the camera on your palm device to fight (Games - Shooter) | G
+- TDK blue5 Bluetooth Driver | years not given; 2429 views | This is the disk that came with the TDK (Archives - Disc Images) | G
+- Welded Warriors | years not given; 2411 views | From Crimson Fire's website: Welded Warriors is a game (Games - Role-Playing) | G
+- Celtus GPS | years not given; 2408 views | What Is Cetus GPS? Cetus GPS for Palm OS (System - Other) | A
+- Astraware Link Letters | years not given; 2408 views | Letter Linking Craziness! Form chains of words by altering (Games - Puzzle) | G
+- Jaxo's Rexx | years not given; 2406 views | Interpreter for the Rexx programming language, which is kinda (Tools - Developer) | B
+- Palm VNC | years not given; 2393 views | VNC is a family of servers and clients that (Connectivity - Other) | L
+- Battery Panel | years not given; 2392 views | Introduction Battery Panel is a system preference panel which (System - Utilities) | A
+- MoePaint | years not given; 2392 views | MoePaint is an awesome Palm paint program from a (Productivity - Graphics) | L
+- Stuntcar Extreme Zodiac | years not given; 2392 views | no description in the register (Games - Racing) | G
+- Sony Clié NZ90 Camera Update | years not given; 2383 views | If you’re lucky enough to have a working camera (System - Addons/Upgrades) | A
+- Serial Caller | years not given; 2375 views | Description PalmOS New Serial Manager contains a lot of (Connectivity - Other) | B
+- PiCoMap | years not given; 2370 views | PiCoMap is a concept-mapping program that enables you to (Productivity - Office) | L
+- Sandisk SDWSDB-000 Wi-Fi driver | years not given; 2367 views | WiFi driver for Zire71, Tungsten E(1), T2 and T3 (System - Addons/Upgrades) | A
+- Calei | years not given; 2364 views | Kaleidoscope toy written by "ChipEra" in PocketC. Make doodles (Productivity - Graphics) | L
+- Planet | years not given; 2361 views | Planet is a cross between an atlas and a (Productivity - Scientific) | L
+- Devil House Resurrection | years not given; 2359 views | Devil House - Resurrection is an addictive platform arcade (Games - Adventure) | G
+- IneBooks (Interactive eBooks) | years not given; 2352 views | An inebook gives you the chance to change the (Media - Books/Reference) | L
+- Cooties | years not given; 2347 views | An educational application that models how transmissible diseases spread (Games - Other) | G
+- 3D Color Cube | years not given; 2345 views | Improve your 3D geometry logic with color cube solving (Games - Puzzle) | G
+- Mobile Write | years not given; 2344 views | MobileWrite is a handwriting recognition product which recognizes standard (System - Addons/Upgrades) | A
+- Mummy Maze | years not given; 2339 views | Guide an explorer through the mazes inside a Pyramid (Games - Arcade) | G
+- Alarm Master | years not given; 2335 views | A simple utility for creating and editing custom alarms (System - Utilities) | A
+- T3 DIA Skin ZenBlu | years not given; 2333 views | Dynamic Input Area (DIA) skin with 4 color themes (System - Hacks) | A
+- ECS EPD30 Penbex OS ROM Dump | years not given; 2332 views | The Penbex OS ROM dump from an English language (Archives - ROMs) | G
+- Clie TG50 MS Pro Update | years not given; 2329 views | *Update for Clie TG50 devices to add compatibility for (System - Addons/Upgrades) | A
+- Palm IIIx In-Store Demo | years not given; 2327 views | A ROM of the software from a Palm IIIx (Archives - ROMs) | G
+- Eric Snider's Solitaire | years not given; 2327 views | Eric Snider's Solitaire for Palm OS brings you 10 (Games - Puzzle) | G
+- 8MB DRAM Fix | years not given; 2325 views | In 2001, Palm made a software patch available to (System - Addons/Upgrades) | A
+- Astraware Pixelus | years not given; 2323 views | Set on the mythical island of Pixelus, players must (Games - Puzzle) | G
+- CopyIt | years not given; 2322 views | JSJ Software CopyIt for PalmOS. Allows toggling copy/delete protection (System - File Management) | A
+- BestBuy | years not given; 2320 views | BestBuy is a price comparison tool written by Gavin (Productivity - Calculators) | K?
+- Frobnitz | years not given; 2315 views | About Frobnitz is a Z-Machine interpreter that runs on (Games - Adventure) | G
+- Zeppelin | years not given; 2300 views | Zeppelin is a game by Alexey Trofimov where you (Games - Arcade) | G
+- LinuxDA | years not given; 2297 views | Jank "linux" demo for Palm IIIx(e), Vx and compatibles (Tools - OS/ROMs) | N
+- My Piggy Bank (Ma Tirelire) | years not given; 2297 views | I wrote Ma Tirelire (My Piggy Bank) because I (Productivity - Other) | L
+- Picture Logic (Nonogram, Picross) | years not given; 2296 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- Five Chess | years not given; 2284 views | Five Chess is a classical Chinese Chess game. You (Games - Board) | G
+- Sugarmemo (English) | years not given; 2280 views | Application to learn words from a database. The original (Productivity - Office) | L
+- Parens | years not given; 2279 views | An extended RPN calculator, much like the stock PalmOS (Productivity - Calculators) | L
+- Asteria | years not given; 2271 views | Align three matching tiles of the Zodiac and they (Games - Puzzle) | G
+- Fret Board | years not given; 2266 views | FretBoard is a PalmOS reference tool for stringed instruments (Media - Music) | L
+- BatPrefs | years not given; 2266 views | Adds a battery information tab to the preferences app (System - Addons/Upgrades) | A
+- Palm Dropbook | years not given; 2262 views | Running Palm DropBook To create a .pdb file readable (Tools - Other) | N
+- Astraware Text Twist | years not given; 2257 views | Text Twist! is a great word game created by (Games - Puzzle) | G
+- Clie PEG-SL10 System Update | years not given; 2256 views | Syetem update to fix "Fatal Error appears when system (System - Addons/Upgrades) | A
+- PowerDA Desk Accessory | years not given; 2249 views | A really simple Desk Accessory which switches your device (System - Addons/Upgrades) | A
+- SDS NetTime | years not given; 2239 views | SDS NetTime is a time synchronization program for the (Productivity - Date & Time) | N
+- NearSpace | years not given; 2236 views | NearSpace can deliver your event information to the Web (Tools - Other) | N
+- Timecopy | years not given; 2233 views | Timecopy,A time synchronization software that allows your Palm to (Productivity - Date & Time) | N
+- PalmPak Travel Card: US Cities (MMC Image) | years not given; 2226 views | This is a raw disk image of the PalmPak (Archives - Disc Images) | G
+- PalmOS Campus CD-ROM | years not given; 2226 views | Palm Campus CD-ROM available with Palm Zire 31 including (Archives - Disc Images) | G
+- Origami On The Go | years not given; 2223 views | Installation If you have a low resolution (160x160) device (Productivity - Other) | L
+- Socket SDIO Barcode Scanner Driver | years not given; 2216 views | The disc image of the CD that was shipped (Archives - Disc Images) | G
+- Handspring Visor Software Update | years not given; 2215 views | Handspring Updater installs a Palm OS software update for (System - Addons/Upgrades) | A
+- AVEN-NEX Palm OS (with Pass Key) | years not given; 2210 views | AVEN-NEX Palm OS One of the best STGs made (Games - Shooter) | G
+- PEGA-KB20 Clie Mini Keyboard Driver | years not given; 2206 views | Driver for PEGA-KB20 mini thumb keyboard for Clie devices (Tools - Drivers) | N
+- Kyle's Quest 2 Adventure Pack #1 | years not given; 2203 views | A pack of five Gamebooks for the Kyle Quest (Games - Adventure) | G
+- Planisphere | years not given; 2201 views | Planisphere is an interactive sky chart program modeled on (Productivity - Scientific) | L
+- Simple Paint | years not given; 2201 views | *A Simpal paint app! May Have Errs (Productivity - Other) | L
+- ZGrab | years not given; 2199 views | Useful and small screenshot tool which activates when the (System - Utilities) | A
+- Crazy 8's (Uno) | years not given; 2198 views | How To Play Crazy 8's is a game for (Games - Board) | G
+- TomTom RoutePlanner Europe (Magellan) | years not given; 2197 views | TomTom RoutePlanner Europe for the m500-series Magellan GPS (Archives - Disc Images) | G
+- UnitConvert | years not given; 2187 views | UnitConvert is a simple unit conversion tool developed by (Productivity - Scientific) | L
+- Astraware StarPop | years not given; 2186 views | The perfect game for the big kid in all (Games - Arcade) | G
+- Zippit | years not given; 2182 views | Zippit is an addictive puzzle game that requires quick (Games - Puzzle) | G
+- Think Fast | years not given; 2180 views | Think Fast is a collection of games designed to (Games - Puzzle) | G
+- T3 DIA Skin Poulidor2 | years not given; 2177 views | Nice Dynamic Input Area (DIA) skin. Works only on (System - Hacks) | A
+- QuizWiz | years not given; 2174 views | QuizWiz, the easy-to-use quizzing program that lets you tutor (Productivity - Organization) | T
+- 2D Memo for Sony Clié | years not given; 2171 views | 2D Memo is software that expands the CLIE's standard (Productivity - Graphics) | L
+- Atomica | years not given; 2167 views | Make Molecules in Dr. Atomicus' Laboratory! Build up atomic (Games - Puzzle) | G
+- Palm OS: Barcode collecting | years not given; 2157 views | This is a Russian application that allows to scan (Productivity - Other) | B
+- The Vault | years not given; 2154 views | Challenge your mind and your patience with The Vault! (Games - Puzzle) | G
+- How Long | years not given; 2150 views | This application keeps track of the remaining days until (Productivity - Date & Time) | T
+- Sahalin | years not given; 2150 views | Sahalin is a step by step economical strategic game (Games - Strategy) | G
+- Bluetooth Chat | years not given; 2140 views | Simple chat and shared canvas over bluetooth (Connectivity - Messaging) | P
+- Math Champ! | years not given; 2134 views | Ciggy the MathChamp! is ready to help you practice (Games - Puzzle) | G
+- TomTom CityMaps Europe (Magellan) | years not given; 2131 views | TomTom CityMaps Europe for the m500-series Magellan GPS (Archives - Disc Images) | G
+- [PG-Repo] Emulation | years not given; 2126 views | This is a repo for Palm-get. Welcome to the (Games - Other) | G
+- 1.Horoscope Chart | years not given; 2117 views | This is a full astrological chart generator with interpretations (Games - Other) | G
+- eagle-touch portable keyboard driver | years not given; 2112 views | Works properly on the M500 ，without testing other machines (Tools - Drivers) | N
+- Mars Needs Cows! | years not given; 2108 views | [INCOMING TRANSMISSION....] WE NEED MORE ANIMALS! And not just (Games - Puzzle) | G
+- Sukiyaki Wars | years not given; 2101 views | Sukiyaki Wars is a game in which you catch (Games - Arcade) | G
+- Toy Races | years not given; 2100 views | Toy Races is a ring race game. You are (Games - Racing) | G
+- Adam Cadre's Interactive Fiction games | years not given; 2098 views | "This is all of Adam Cadre's IF games in (Uncategorized) | N
+- FileMaker Mobile 2.1 | years not given; 2097 views | For Palm OS and Pocket PC About FileMaker Mobile (Productivity - Other) | B
+- elaleph.com EBook Reader - TealDoc Powered | years not given; 2092 views | This is an ebook reader based on TealDoc made (Media - Books/Reference) | L
+- Bricks Ahoy! | years not given; 2091 views | Bricks Ahoy! is an absorbing puzzle game from beelogic (Games - Puzzle) | G
+- Hexamine | years not given; 2090 views | Play your all-time favourite puzzle game in a new (Games - Puzzle) | G
+- Metronome | years not given; 2090 views | Compatibility (Productivity - Other) | L
+- Nono (picross, nonogram) | years not given; 2083 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- Planet Fighter | years not given; 2083 views | Caffeine not cutting it? The action-packed mech-combat game will (Games - Action) | G
+- MacMillan Bonus Pack | years not given; 2078 views | Compatibility (Archives - Disc Images) | G
+- OG Note Pad!! | years not given; 2074 views | Note: other files mite no delete. The OG Note (Productivity - Graphics) | L
+- Handmark Bible (MMC Image) | years not given; 2073 views | This is a raw disk image of the Handmark (Archives - Disc Images) | G
+- Saturn Strike Palm OS (patched) | years not given; 2069 views | Saturn Strike Palm OS Nice Ludigames Shoot em Up (Games - Shooter) | G
+- PalMusic ringtones | years not given; 2067 views | PalMusic contains a set of alarm tones for PDAs (System - Other) | A
+- CASL Runtime | years not given; 2065 views | The CASL download package was designed to install and (Tools - Developer) | B
+- PocketInside Vertigo | years not given; 2062 views | You must make a path from one pole along (Games - Puzzle) | G
+- Bubble Thriller | years not given; 2060 views | Why "thriller"? Try for yourself, and you'll never forget (Games - Puzzle) | G
+- ProjectP - MXB Project Planner | years not given; 2057 views | Project Planner app that can be used to view (Productivity - Organization) | B
+- Razor! Game Engine for Palm devices | years not given; 2056 views | Razor! for Palm devices is a development framework for (Tools - Developer) | B
+- LyME | years not given; 2055 views | LyME is a port of LME ("Lightweight Math Engine") (Productivity - Scientific) | N
+- Zire 71 SD Patch | years not given; 2052 views | This is an update for the Zire 71 (and (System - Addons/Upgrades) | A
+- JetFighter | years not given; 2050 views | Fly a helicopter! Compatibility (Games - Action) | G
+- System Update 3.5.2 for Japanese Clie PEG-S300 and S500C | years not given; 2050 views | *Sony Japan has archived downloads on the Wayback machine! (System - Addons/Upgrades) | A
+- ZDigitize | years not given; 2048 views | Dear user, This is the updated version of Z-Digitizer (System - Utilities) | A
+- 2Day | years not given; 2048 views | Port/recreation of the Windows Mobile Today Screen to Palm (Productivity - Organization) | T
+- Aero Fighter | years not given; 2048 views | A top-down arcade space fighter for PalmOS! Aero Fighter (Games - Arcade) | G
+- AutoDigi | years not given; 2045 views | Saves digitizer calibration and automatically applies it. Compatibility (System - Input) | A
+- AutoLog | years not given; 2042 views | A program that tracks various things about your car (Productivity - Other) | T
+- Ludo | years not given; 2035 views | How To Play Ludo, a dice game originated in (Games - Board) | G
+- Musician Tools (M-Tools) | years not given; 2031 views | Musician Tools is a utility by Calvin Gaisford with (Misc - Other) | L
+- MemoRu! for Sony Clié | years not given; 2025 views | Memoru is a japanese draw application for PalmOS, designed (Productivity - Graphics) | L
+- Robotron 2084 Palm OS (patched) | years not given; 2018 views | Robotron 2084 Palm OS Tested on my Sony Clie (Games - Arcade) | G
+- Diagrams (mindmapping) | years not given; 2018 views | Mind Mapping for PalmOS (Productivity - Organization) | L
+- Sony Clie S300 S500C Japanese CD-ROM | years not given; 2015 views | This is the CD-ROM for the Sony Clie S300 (Archives - Disc Images) | G
+- BlackJack Challenge | years not given; 2009 views | How To Play The object is to get the (Games - Board) | G
+- Pilot Goodies Volume One: The BreEZe Interface | years not given; 2009 views | A large collection of freeware, shareware, and demos for (Archives - Disc Images) | G
+- Atom Smash | years not given; 2009 views | CHICAGO, IL, October 14, 2002 - Red Mercury, LLC (Games - Arcade) | G
+- Métro | years not given; 2004 views | Métro is your free guide on smartphone (palmOS, iPhone (Productivity - Organization) | L
+- Call Rec | years not given; 2003 views | CallRec is an application designed for Treo 650/680/700p/755p and (Productivity - Organization) | L
+- Mocha VNC | years not given; 1999 views | Mocha VNC is an application for the Palm Computing (Connectivity - Other) | L
+- BEIKS LexSpell | years not given; 1989 views | LexSpell is a spelling checker application for Palm OS (Productivity - Other) | L
+- Kyle's Quest Dungeons | years not given; 1986 views | Introducing Kyle's Quest Dungeons... A look at a typical (Games - Role-Playing) | G
+- Veo PhotoTraveler 130S driver | years not given; 1981 views | Driver and Conduit for the Veo PhotoTraveler 130S (and (Tools - Drivers) | N
+- Easy I Ching | years not given; 1980 views | Freeware application for Palm OS 3.0 or higher I (Misc - Other) | L
+- Dilute (Chemistry) | years not given; 1975 views | Dilute was developed in order to help students in (Productivity - Scientific) | N
+- Minigolf | years not given; 1972 views | MiniGolf is the arcade golf game. The objective of (Games - Action) | G
+- Magellan NAVCompanion for m500-series | years not given; 1971 views | Magellan NAVCompanion for Palm m500-series PDAs. The ISO contains (Archives - Disc Images) | G
+- Oblique Strategies | years not given; 1969 views | "Oblique Strategies (subtitled Over One Hundred Worthwhile Dilemmas) is (Productivity - Other) | L
+- Sleep (with pen stroke) | years not given; 1968 views | Sleep OS5 provides ability to turn off your Palm (System - Addons/Upgrades) | A
+- Arranger | years not given; 1959 views | An outline style note taking program. Compatibility (Productivity - Organization) | L
+- Angles | years not given; 1953 views | Angles is a simple learning tool. Angles takes you (Games - Puzzle) | G
+- Rayman | years not given; 1950 views | Rayman is a franchise of platformer video games, created (Games - Action) | G
+- Finance Four Oh One | years not given; 1946 views | Finance app, requires AppForge Booster (Productivity - Office) | T
+- Photosuite | years not given; 1943 views | no description in the register (Tools - Desktop) | N
+- PocketInside Cross Logic DX (Nonogram, Picross) | years not given; 1942 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- WorldWyse | years not given; 1941 views | WorldWyse is a Reference Guide to every country in (Productivity - Other) | A
+- RayGin | years not given; 1939 views | RayGin's REAL-TIME 3D ray casting engine stretches the performance (Games - Shooter) | G
+- IR Chat for Palm Psion WIndows CE | years not given; 1938 views | What does the application do? IrChat is an application (Connectivity - Messaging) | P
+- Solar Lunar Eclipses | years not given; 1938 views | Total-annular solar eclipses processed by the program are comprised (Productivity - Scientific) | N
+- BTcached | years not given; 1935 views | BTcache is an app by Martin Hubacek which allows (System - Utilities) | A
+- [PG-Repo] Reference | years not given; 1933 views | This is a repo for Palm-get. The Reference Repository (Media - Books/Reference) | N
+- pCAM | years not given; 1930 views | Field of View Calculator Many film formats for Cinematography (Productivity - Scientific) | N
+- Super Utility | years not given; 1929 views | "Patched". Selecting the option to run the demo seems (System - Utilities) | A
+- F1 Sprint | years not given; 1927 views | F1 Sprint 1.1 Arcade Racing for Palm OS Written (Games - Arcade) | G
+- Belt Calc | years not given; 1925 views | A nice interface for common belt and pulley calculations (Productivity - Scientific) | B
+- TapSmart KeyLink (Control Palm from PC) | years not given; 1917 views | TapSmart KeyLink connects your PC keyboard to your Palm (Tools - Desktop) | N
+- Think Outside keyboard driver | years not given; 1916 views | Driver for the Think Outside Stowaway IR wireless keyboard (Tools - Drivers) | N
+- Binary Clock | years not given; 1910 views | It is trivial to use, the left most column (Productivity - Date & Time) | N
+- Rummy | years not given; 1909 views | How To Play Object: To rid yourself of all (Games - Board) | G
+- BatLight | years not given; 1904 views | The PowerLED is the forgotten feature on a m5xx (System - Utilities) | A
+- Palm OS 5 SDK R3 | years not given; 1902 views | This is the installer for the PalmSource Palm OS (Tools - Developer) | B
+- Palm Baseball | years not given; 1899 views | no description in the register (Games - Sports) | G
+- Astraware Equilibria | years not given; 1896 views | Equilibria is the name of the game in this (Games - Puzzle) | G
+- Sudoku One (SuLite One) | years not given; 1895 views | SuLite One is a simple but addictive SuDoku game (Games - Puzzle) | G
+- Accordion Solitaire | years not given; 1894 views | How To Play The goal of Accordion is simple (Games - Board) | G
+- Universe 3 | years not given; 1892 views | A Tabbed web browser that was looking very promising (Connectivity - Web) | L
+- Kickoo's Breakout | years not given; 1892 views | Great late-era Breakout/Arkanoid clone for Palm OS 5 devices (Games - Arcade) | G
+- LFtp: FTP client | years not given; 1892 views | LFtp is a client ftp program for Palm Computing (Connectivity - Other) | L
+- Coto GPS | years not given; 1889 views | CotoGPS uses GPS receivers to display a dashboard showing (System - Other) | A
+- Application Usage | years not given; 1888 views | Application Usage Hack runs in the background and keeps (Productivity - Other) | A
+- Mass Transit | years not given; 1887 views | Mass Transit is a tool by Matthew D Moss (System - Utilities) | A
+- Go | years not given; 1885 views | Go is an abstract strategy board game for two (Games - Board) | G
+- Muxles (muscles map) | years not given; 1879 views | What is Muxles? Whether you are an elite athlete (Productivity - Scientific) | N
+- Swizzle | years not given; 1877 views | Swizzle is a unique game of shapes that you're (Games - Puzzle) | G
+- Blocksworld | years not given; 1873 views | This is a fun game. You are a cute (Games - Board) | G
+- Alien Terrain | years not given; 1870 views | Alien Terrain is a top-down space arcade shooter, available (Games - Arcade) | G
+- WebVisia Bars | years not given; 1863 views | Bars is a puzzle game by WebVisia where you (Games - Puzzle) | G
+- Moon Phase | years not given; 1862 views | This program is a simple phase of the moon (Productivity - Scientific) | L
+- TetriStation 2 | years not given; 1860 views | TetriStation 2 is a new release of a pack (Games - Puzzle) | G
+- Palm OS Cobalt POC | years not given; 1858 views | Palm OS Cobalt POC by PalmSource, BEIKS This is (System - Other) | A
+- Pocket Rogue | years not given; 1858 views | What's is all about? You've just finished several years (Games - Adventure) | G
+- Battery Time | years not given; 1857 views | Charge and Discharge time test Author : Jura Cibula (System - Other) | A
+- Backgammon | years not given; 1855 views | A well featured freeware version of the popular Backgammon (Games - Puzzle) | G
+- Bouldermania | years not given; 1855 views | Operating a small mouse you need to collect necessary (Games - Arcade) | G
+- Handspring Visor Edge ROMS | years not given; 1853 views | These are some uncommon Handspring Visor Edge ROMS. Download (Archives - ROMs) | G
+- Plazmoids | years not given; 1851 views | Game Concepts And Goals You are in control of (Games - Arcade) | G
+- VehicleLog | years not given; 1849 views | A car-related expenses tracker. Use any serial to register (Productivity - Organization) | T
+- pCINE | years not given; 1848 views | This program is designed for cinematographers and is a (Productivity - Scientific) | N
+- Pong Clock | years not given; 1848 views | PongClock is a simple program displaying the time as (Productivity - Date & Time) | L
+- Earth Defender | years not given; 1848 views | PDArt's arcade game that resembles Space Invaders. Uses application (Games - Arcade) | G
+- Beam Mobile | years not given; 1847 views | The beam to GSM phones solution by Alvin Mok (Connectivity - Other) | A
+- HandFAX | years not given; 1846 views | Fax sender application for early Palms. BW only, Uses (Productivity - Office) | B
+- Amusement Park 2 | years not given; 1841 views | A simple number game (Games - Puzzle) | G
+- PJongg | years not given; 1838 views | Very complete Mahjongg game with lots of options. Several (Games - Board) | G
+- BEIKS Conjugator | years not given; 1837 views | Designed to help in studying or dealing with foreign (Productivity - Other) | L
+- Atum | years not given; 1836 views | A puzzle game, possibly similar to Atomica Compatibility (Games - Puzzle) | G
+- EbonyIvory (music theory) | years not given; 1834 views | Features Easy to use Play tunes by clicking on (Media - Music) | L
+- Face Chat (Irda Bluetooth) | years not given; 1834 views | FaceChat is a funny application for Palm OS(R) to (Connectivity - Messaging) | P
+- HAFAS Timetable | years not given; 1833 views | With HAFAS-Palm there is now a powerfull viewer available (Productivity - Other) | L
+- Rally 1000 (mille bornes) | years not given; 1833 views | Rally 1000 is a road race card game for (Games - Board) | G
+- TetriStation | years not given; 1829 views | TetriStation is a pack of 18 different tetris-like games (Games - Puzzle) | G
+- powerOne Personal | years not given; 1829 views | PowerOne Scientific is a robust and fully featured Scientific (Productivity - Calculators) | L
+- PSanalyzer | years not given; 1824 views | The software necessary to operate the TTi PSA1301T & (Tools - Other) | N
+- ZHexen | years not given; 1822 views | A source port of Hexen for Palm OS originally (Games - Shooter) | G
+- Handango Fitness Suite | years not given; 1814 views | From the back of the box Weight training, running (Productivity - Other) | L
+- PalmOS 1.0 rom | years not given; 1808 views | The ONLY OS 1.0 rom on PalmDB (Tools - OS/ROMs) | N
+- Beamable Games To Go- Cosmi SwiftWare, 2002 | years not given; 1806 views | A CD released by Cosmi under 'SwiftWare' branding containing (Games - Board) | G
+- GTS World Racing | years not given; 1803 views | GTS World Racing offers 64 track layouts across 16 (Games - Arcade) | G
+- Domination | years not given; 1803 views | Domination is exciting logical board game! It works on (Games - Puzzle) | G
+- Biotable | years not given; 1801 views | This is a lookup program for various tables from (Productivity - Scientific) | N
+- Pocket Chess Deluxe companion (Desktop) | years not given; 1800 views | This Windows application is for Pocket Chess Deluxe and (Tools - Desktop) | N
+- MechaArena | years not given; 1799 views | Installation MechaArena comes with 2 prc files: MechaArena.prc (Games - Strategy) | G
+- Puzzle Bobble (English version) | years not given; 1796 views | The goal of Puzzle Bobble is to score the (Games - Arcade) | G
+- ChordPad | years not given; 1796 views | ChordPad is a musician's tool for discovering and storing (Media - Music) | L
+- Tokenwriter | years not given; 1794 views | Tool for changing ROM tokens on Treos - do (Tools - OS/ROMs) | N
+- Clock Solitaire | years not given; 1793 views | How To Play Initial Deal: All of the cards (Games - Board) | G
+- Fraction Math Time | years not given; 1790 views | Fraction Math Time is the perfect complement to Herbert's (Games - Puzzle) | G
+- The Prison | years not given; 1789 views | The Prison is a Breakout-style game featuring a wide (Games - Arcade) | G
+- DSO (Deep Sky Object) | years not given; 1787 views | DSO is a freeware astronomical program for Palm OS (Productivity - Scientific) | N
+- AutoMobil | years not given; 1787 views | A program for tracking mileage and fuel usage. Compatibility (Misc - Other) | T
+- ChordBuddy | years not given; 1786 views | ChordBuddy is a large guitar chord dictionary for the (Media - Music) | L
+- Field Plus for treo 600 650 | years not given; 1786 views | FieldPlus enables users to use their 5-way navigation button (System - Input) | A
+- PmTraceDatabase Fix | years not given; 1785 views | This PRC file fixes the 'PmTraceDatabase' synchronization issue with (Misc - Other) | N
+- Hikari IPS (Indoor Positioning System) | years not given; 1781 views | No idea to which extent this actually existed, but (Uncategorized) | N
+- CardioSportXS (for Polar Smartwatch) | years not given; 1780 views | Cardio Sport XS is the only ECG-type cardio software (Productivity - Other) | U
+- Grouper | years not given; 1780 views | Grouper is a cool puzzle-card game played by finding (Games - Board) | G
+- Bump Attack | years not given; 1778 views | Bump Attack Pinball is a pinball simulator similar to (Games - Arcade) | G
+- TapSmart HandShare | years not given; 1778 views | TapSmart HandShare provides remote access to your Palm handheld (Tools - Desktop) | N
+- SilkChange for Sony clié NR series | years not given; 1777 views | Preparation: Download SilkChange. UnZIP the file and install SilkChange.prc (System - Launchers/Skins) | A
+- Yet another Game Of Life | years not given; 1772 views | YAGOLI (Yet Another Game Of LIfe) Inspired from John (Games - Simulation) | G
+- PipeFrenzy | years not given; 1771 views | Connect pipes so that the water doesn't spill out (Games - Puzzle) | G
+- Hot Sokoban | years not given; 1771 views | Did you know that a loader is a very (Games - Puzzle) | G
+- RKPalmUSB | years not given; 1758 views | Generic Palm USB device drivers for Windows 11 by (Tools - Drivers) | N
+- PocketInside Trap Happy | years not given; 1757 views | Trap Happy is a strategic puzzle game. You must (Games - Strategy) | G
+- ZLib compression library | years not given; 1751 views | the zlib compression library, ported to palmOS as a (System - Other) | A
+- Naum Chess 1.8 Light for Palm | years not given; 1750 views | Naum for Palm is a port of the PC (Games - Board) | G
+- Palm PCR | years not given; 1746 views | This utility calculates recipes for setting up polymerase chain (Productivity - Scientific) | N
+- Palm Navigator (software only) | years not given; 1744 views | Physical requirement, Palm Pilot original, Palm III style devices (Productivity - Other) | L
+- Battle City | years not given; 1744 views | Compatibility (Games - Action) | G
+- Eye Contact (for eye module) | years not given; 1742 views | Eyecontact Eyecontact is an application that allows you to (Productivity - Other) | U
+- Video Jigsaw | years not given; 1741 views | a jigsaw puzzle! (Games - Puzzle) | G
+- Cityzen | years not given; 1738 views | CITYZEN is designed to help answer questions like (Productivity - Other) | A
+- Summing | years not given; 1737 views | Summing is a mathematical puzzle game. Your goal is (Games - Puzzle) | G
+- Medieval Heroes 1 | years not given; 1735 views | Medieval Heroes is a historical strategy game. The game (Games - Adventure) | G
+- fDic (Dictionary for Crosswords) | years not given; 1733 views | fDic is a free dictionary for crosswords, anagrams and (Games - Puzzle) | G
+- Tetrod | years not given; 1730 views | Tetrod is a jigsaw puzzle and a four-sided domino (Games - Puzzle) | G
+- Visorguide website archive | years not given; 1730 views | Visorguide website archive found on Team Palmtops magazine CD-Rom (Archives - Websites) | G
+- Focus Plus | years not given; 1727 views | Features: Versatile photographic depth of field calculator Supports all (Productivity - Scientific) | L
+- Hitori and Nurikabe | years not given; 1727 views | Hitori (Japanese: literally "leave me alone") is a type (Games - Puzzle) | G
+- Chopper (Flappy Bird) | years not given; 1727 views | A flappy bird clone, before flappy ever existed. Author (Games - Arcade) | G
+- dbNow Deluxe 2.0 | years not given; 1724 views | dbNow Deluxe 2.0 by Pocket Express, Inc. for Palm (Productivity - Office) | L
+- Carbon Calculator | years not given; 1724 views | This program was developed for the Heat Treat technician/engineer/metalurgist (Productivity - Scientific) | N
+- IPlator (IPv4 Calculator) | years not given; 1724 views | The ultimate IP addresses and network calculator and Internet (Productivity - Other) | L
+- Mulg II | years not given; 1724 views | Mulg is a very simple maze game. The object (Games - Puzzle) | G
+- Palm Simon | years not given; 1724 views | Looking for a Simon Says game for your Palm? (Games - Other) | G
+- Herbert's Math Time | years not given; 1722 views | Herbert's Math Time is a great tool for learning (Games - Puzzle) | G
+- Pilot Go & Pilot Go J | years not given; 1720 views | Pilot Go is a Go game for palmOS, based (Games - Board) | G
+- Vorum for Tapwave Zodiac | years not given; 1717 views | As posted to the PalmDB Discord server by Uroko-Sakanabito (Games - Shooter) | G
+- Octave text input | years not given; 1717 views | Octave template fits neatly over the Graffiti area on (System - Input) | A
+- [PG-Repo] Golden Games | years not given; 1709 views | This is a Palm-get repo. Finally, the ultimate games (Games - Other) | G
+- American Airlines Timetable Sync | years not given; 1709 views | A program for syncing American Airlines travel schedules to (Misc - Other) | L
+- Eric Snider's Video Poker | years not given; 1707 views | From the review at https://www.palminfocenter.com/news/6651/eric-sniders-video-poker-review/: Review: Eric Snider's Video (Games - Puzzle) | G
+- Minibar | years not given; 1701 views | Mixology in the palm of your hand. Minibar is (Productivity - Other) | L
+- WorldWar (Risk) | years not given; 1698 views | WorldWar for the Palm OS is a turn based (Games - Board) | G
+- PalmPak Travel Card: Asia-Pacific Cities (MMC Image) | years not given; 1697 views | This is a raw disk image of the PalmPak (Archives - Disc Images) | G
+- Acid Image Pro | years not given; 1695 views | AcidImage Pro brings advanced image viewing technology to Palm (Media - Photo) | L
+- DigiFix | years not given; 1694 views | DigiFix replaces the built-in touch calibration utility to fix (System - Utilities) | A
+- RPN calculator by Russ Webb | years not given; 1692 views | RPN is an advanced and highly customizable postfix calculator (Productivity - Calculators) | L
+- Street Rock (Nike) | years not given; 1690 views | A major streetwear brand is now adapting its favorite (Games - Action) | G
+- PocketInside Misty | years not given; 1689 views | Misty is a puzzle game where you must remove (Games - Puzzle) | G
+- Vernier DataPro | years not given; 1685 views | Here are the install files for Vernier DataPro 1.70 (Productivity - Scientific) | N
+- Hot Checkers (IR, Bluetooth) | years not given; 1683 views | Play four kinds of checkers against the computer or (Games - Board) | G
+- BlackJack Solitaire | years not given; 1681 views | How To Play The object is to get the (Games - Board) | G
+- A+ (Aplus) for WristPDA | years not given; 1678 views | Introducing A+, the first and most essential extension to (System - Hacks) | A
+- [PG-Repo] Electronics | years not given; 1676 views | This is a repo for Palm-get containing a set (Productivity - Scientific) | N
+- My roots (genealogy) | years not given; 1673 views | My Roots is a genealogy application for Palm OS (Productivity - Other) | L
+- Vlauncher | years not given; 1670 views | Some kind of cheap launcher I found that looks (System - Launchers/Skins) | A
+- BERET Words 2 Grow | years not given; 1665 views | CrossWord Time is the perfect complement to Beret Study (Games - Puzzle) | G
+- Pix (Nonogram Picross) | years not given; 1663 views | What is Nonogram ? Nonograms, also known as Hanjie (Games - Puzzle) | G
+- Nomess | years not given; 1662 views | Fast paced action This is not a boring board (Games - Puzzle) | G
+- MoviMap - Movilogic | years not given; 1654 views | Desc. oficial: Movimap gps es un motor de visualización (Misc - Other) | N
+- BufferCalc (Chemistry) | years not given; 1652 views | BufferCalc is an application designed to perform general buffer (Productivity - Scientific) | N
+- MsgAgent (NNTP, POP3, SMTP) | years not given; 1651 views | MsgAgent is an internet messaging client for PalmOS. Currently (Connectivity - Messaging) | L
+- Hex Mine | years not given; 1651 views | Hex Mine is a hexagonal version of the game (Games - Puzzle) | G
+- MiserMind (Mastermind) | years not given; 1649 views | This game enables you along with training your memory (Games - Puzzle) | G
+- Elixir | years not given; 1648 views | ABOUT ELIXIR SPELLS Elixir Spells is a helper utility (Games - Board) | G
+- Surwin P528SM Penbex OS ROM Dump | years not given; 1646 views | The Penbex OS ROM dump from a Palm Vx (Archives - ROMs) | G
+- ParkingLot | years not given; 1644 views | Get your car out by moving the other cars (Games - Puzzle) | G
+- irBT : Irda to Bluetooth | years not given; 1641 views | What is IrBT ? IrBT is usefull to redirect (Connectivity - Other) | N
+- Russian Palm 2003 | years not given; 1636 views | "Russian Palm" is a universal CD-disk with a set (System - Other) | A
+- Pepe Palm Chat | years not given; 1635 views | Yet another cool IRDA chat application ! (Connectivity - Other) | P
+- m68k Bootstrap Tools | years not given; 1634 views | Serial bootstrap tools for fixing a bricked DragonBall PDA (Tools - OS/ROMs) | N
+- OBD Gauge | years not given; 1632 views | Lets you read parameters from your car via an (Misc - Other) | N
+- Gutenpalm E-book reader | years not given; 1631 views | the Gutenpalm e-book reader. allows you to read zTXT (Productivity - Other) | L
+- Penbex OS SDK and Goodies | years not given; 1630 views | In this page you'll find a zip file containing (Archives - Other) | G
+- Astraware Zap! | years not given; 1630 views | Zap! is a top-down arcade shoot-em-up in space featuring (Games - Arcade) | G
+- Card House | years not given; 1625 views | Card House is a solitaire pack. Eight famous solitaires (Games - Board) | G
+- Véo Creative Studio | years not given; 1622 views | Desktop software (Windows) for SD Card Véo Traveler (Tools - Desktop) | N
+- Resident Evil: Degeneration | years not given; 1621 views | Very obscure Palm OS Port of the J2ME version (Games - Action) | G
+- MCPI (MonteCarlo Method) | years not given; 1617 views | This program estimates the value of PI by using (Productivity - Scientific) | N
+- Waba Virtual Machine | years not given; 1616 views | Waba Virtual Machine by Wabasoft (System - Utilities) | A
+- Euchre | years not given; 1614 views | How To Play The players are You, Left, Partner (Games - Board) | G
+- Cryptos | years not given; 1614 views | Cryptos: Cryptogram Puzzles — This read-me file updated August (Games - Puzzle) | G
+- DINEX | years not given; 1611 views | The purpose of DINEX is to collect information on (Productivity - Other) | T
+- SunAngle | years not given; 1609 views | A Sun calculator (Productivity - Scientific) | N
+- Math Ace | years not given; 1606 views | In MathAce you train simple math quizzes - addition (Games - Puzzle) | G
+- ReXAccess | years not given; 1606 views | From Dmitry Grinberg ReXAccess-Nohr app What does it do? (System - Hacks) | A
+- Handspring Springboard 8 Mo module update | years not given; 1603 views | 8MB Flash Updater V1.1 The 8MB Flash Updater is (System - Utilities) | A
+- MS Calc (Chemistry) | years not given; 1602 views | MS Calc was developed in order to help students (Productivity - Scientific) | N
+- [PG-Repo] Chess | years not given; 1601 views | This is a Palm-get repo. If you like Chess (Games - Board) | G
+- Treo Navi Text | years not given; 1600 views | This product was created for Handspring/palmOne Treo 600, Treo (System - Input) | A
+- Palm Tungsten T3 & Tungsten E self running demo | years not given; 1599 views | Self running demo for Palm Tungsten T3 and E (Tools - Other) | N
+- Magellan Map Companion | years not given; 1598 views | Magellan Map Companion and driver for magellan GPS sled (Archives - Disc Images) | G
+- Multiplayer Game Of Life | years not given; 1594 views | The Game of Life is a Palm version of (Games - Simulation) | G
+- Flight Plus | years not given; 1594 views | Flights+ consist of 7 diferent categories. Flights (airline flight (Productivity - Organization) | N
+- PocketSat+ | years not given; 1593 views | PocketSat+ is a full-featured satellite tracking application for PalmOS (Productivity - Scientific) | L
+- Poker Attack | years not given; 1593 views | How To Play Poker Attack is a challenging timed (Games - Board) | G
+- Launcher III | years not given; 1591 views | Tabbed launcher app with gadgets, hidden tabs, and many (System - Launchers/Skins) | A
+- Shape Up Geometry | years not given; 1585 views | Shape Up: Geometry provides three kinds of games help (Games - Puzzle) | G
+- Pyramid Solitaire (Seahorse) | years not given; 1585 views | How To Play Pyramid is a solitaire game where (Games - Board) | G
+- Montana Solitaire | years not given; 1584 views | How To Play Montana Solitaire (also known as Station (Games - Board) | G
+- Top Hitori | years not given; 1583 views | A fun, entertaining and highly addictive puzzle game that (Games - Puzzle) | G
+- 3-level Tic Tac Toe | years not given; 1580 views | 3 Level tic-tac-toe is a PalmPilot board game which (Games - Puzzle) | G
+- Next | years not given; 1580 views | You start with a field of colored blocks, stacked (Games - Puzzle) | G
+- X-Num (Challenger) | years not given; 1580 views | X-num: A Cross-Number Game This is a small game (Games - Puzzle) | G
+- Rand McNally Street Finder | years not given; 1579 views | RandMcNally Street Finder CDs as well as driver for (Archives - Disc Images) | G
+- UkeChords Ukulele | years not given; 1575 views | Ukulele chords reference (Media - Music) | L
+- Torte | years not given; 1572 views | This is a solitaire game that uses a 9x9 (Games - Board) | G
+- SongBook | years not given; 1569 views | Features : Simply click on a chord to see (Media - Music) | L
+- Trap Happy (Chu chu rocket) | years not given; 1565 views | Trap Happy is clone of ChuChu Rocket! which is (Games - Puzzle) | G
+- Stones (Sony clié HIRES) | years not given; 1565 views | Game rules Up to 4 players can play Stones (Games - Board) | G
+- PowerBtn | years not given; 1564 views | This is an application that lets you assign a (System - Utilities) | A
+- Thermal Engineering | years not given; 1561 views | Thermal Engineering- Calculates wattage requirements for heating solids, liquids (Productivity - Scientific) | N
+- Pilotski | years not given; 1557 views | This is a Klotski clone . The object of (Games - Puzzle) | G
+- Tetravex | years not given; 1551 views | Drag the tiles into the top left area so (Games - Puzzle) | G
+- Word Magician | years not given; 1546 views | Develop concentration, perform mental transforms, enhance your memory, and (Games - Puzzle) | G
+- Graffiti Font for Windows | years not given; 1545 views | Graffiti 1 font for Windows (TTF format) (Tools - Desktop) | N
+- dAbacus | years not given; 1545 views | An abacus. Download (Misc - Other) | N
+- Revertris | years not given; 1545 views | Revertris is a puzzle game similar to Bricks Ahoy (Games - Puzzle) | G
+- Hot reversi | years not given; 1538 views | One minute to learn, but a lifetime to master! (Games - Board) | G
+- Link Sync | years not given; 1536 views | Link Synchronizer is a tool to help you synchronize (Connectivity - Other) | L
+- SmartBoxDesign Farkle | years not given; 1535 views | SmartBoxDesign's version of the famous dice game where you (Games - Other) | G
+- Upstart Daifugo (Daihinmin) | years not given; 1534 views | You can play the famous card game Daifugo (Daihinmin) (Games - Board) | G
+- Joust - Midway Arcade Classics for Palm OS | years not given; 1533 views | Joust from Midway Arcade Classics for PalmOS. The game (Games - Arcade) | G
+- Multi Watch | years not given; 1533 views | MultiWatch is my first ever Palm app which I (Productivity - Other) | N
+- Top Kakuro | years not given; 1532 views | KaKuRo (also known as Kakro or Cross Sum) is (Games - Puzzle) | G
+- Memory Catch | years not given; 1531 views | Improve your visual memory with this training game. During (Games - Board) | G
+- Le guide des vins Hachette | years not given; 1528 views | An extraordinary guide for wine. Every year 900 specialists (Productivity - Other) | N
+- ONlines | years not given; 1527 views | Application Description: Challenging and fun board game Black&White; and (Games - Puzzle) | G
+- Boulder Palm | years not given; 1527 views | Boulder Dash for PalmOS freeware by Wojciech Martusewicz. (boulder.prc (Games - Puzzle) | G
+- Hot pipes | years not given; 1524 views | Build a pipe by connecting pipe pieces to each (Games - Puzzle) | G
+- Bulls and Cows | years not given; 1524 views | Bulls and Cows - the world-famous logic game! It (Games - Board) | G
+- Piloc Portuguese Brazilian w keygen | years not given; 1523 views | Translate Palm OS Interface to Portuguese Brazilian Supported Treo (System - Input) | A
+- Chess Puzzle (mate in) | years not given; 1518 views | The puzzle is solved when the player finds a (Games - Puzzle) | G
+- France Map | years not given; 1517 views | no description in the register (Productivity - Other) | N
+- FlySnake | years not given; 1515 views | With this next generation the All time most popular (Games - Arcade) | G
+- Hoshizora Yūgekitai (星空遊撃隊) | years not given; 1515 views | Hoshizora Yūgekitai (星空遊撃隊). Contains the black & white version (Games - Arcade) | G
+- EuroCoins | years not given; 1515 views | All Euro Coins in one application ! Written by (Productivity - Other) | N
+- Franklin Covey Handheld Library Vol 1 | years not given; 1513 views | This is a raw disk image of the FranklinCovey (Archives - Disc Images) | G
+- Palm Magazine Discs - ASCII | years not given; 1513 views | I will be ripping all discs I have from (Archives - Disc Images) | G
+- BEIKS Wordful and word list generator | years not given; 1512 views | Wordful is a word puzzle game in the spirit (Games - Puzzle) | G
+- Vins | years not given; 1507 views | VINS is a software about wine ('vins' is the (Productivity - Other) | N
+- Megalogic | years not given; 1505 views | The goal is to take all objects until the (Games - Puzzle) | G
+- Neko Douraku (猫道楽) | years not given; 1501 views | A game similar to Arkanoid. Clear the blocks within (Games - Arcade) | G
+- Palm File Format Specification | years not given; 1499 views | Specification for the Palm PRC and PDB file formats (Tools - Developer) | B
+- Connect4 | years not given; 1498 views | 4 in a Row Game. Easy to play ! (Games - Board) | G
+- Kakuro Helper | years not given; 1497 views | KaKuRo (also known as Kakro or Cross Sum) is (Games - Puzzle) | G
+- BERET Crossword Time | years not given; 1492 views | CrossWord Time is the perfect complement to Beret Study (Games - Puzzle) | G
+- Quarto! | years not given; 1492 views | An adaptation of the board game Quarto! for PalmOS (Games - Board) | G
+- Monte Carlo | years not given; 1490 views | How To Play Monte Carlo is a simple, yet (Games - Board) | G
+- IrSquirt | years not given; 1489 views | What IrSquirt Does: Palm IrSquirt is an application intended (Connectivity - Other) | N
+- Pokerzee | years not given; 1486 views | How To Play Pokerzee is a challenging game based (Games - Board) | G
+- MixedUp Math | years not given; 1482 views | MixedUp is a simple learning tool. In MixedUp you (Games - Puzzle) | G
+- Enigma's Game Editor | years not given; 1476 views | Enigma's Game Editor is an easy to use save (Tools - Other) | N
+- Taipan | years not given; 1471 views | Taipan is a game of trading in the Orient (Games - Strategy) | G
+- PalmNMR (Nuclear Magnetic Resonance) | years not given; 1470 views | Lists frequencies, gyromagnetic ratios, natl. abundances, receptivities, magnetic and (Productivity - Scientific) | N
+- Jingo | years not given; 1469 views | Build your short and long term memory, develop concentration (Games - Puzzle) | G
+- Ask Homer | years not given; 1468 views | Homerisms, Mmmm..., and Bart Says all in one place! (Misc - Toys) | G
+- IWedgeIt (ScanWedge) | years not given; 1466 views | IWedgit is an application and Preferences Panel add-in for (System - Input) | A
+- User Manual for Pre-Abacus WristPDA | years not given; 1465 views | Manual for the first generation of WristPDA. Before being (Archives - Documents) | G
+- Sony Clié SJ33 IRDA fix software update | years not given; 1464 views | Only for Sony Clié SJ33 japanese version This fixes (System - Other) | A
+- Xircom GlobalACCESS Module Modem 56 for Handspring VIsor | years not given; 1452 views | 56k Modem module for Handspring Visor (Connectivity - Other) | N
+- Qubic (Q-Bert Clone) | years not given; 1446 views | By Luis Pieri Do you remember playing Q-Bert? This (Games - Arcade) | G
+- PhysConst | years not given; 1446 views | This program provides a collection of physical constants. Every (Productivity - Scientific) | N
+- Tessellation | years not given; 1444 views | Start the program. Click New. Choose one of the (Productivity - Scientific) | N
+- MedCalc | years not given; 1439 views | Installation: MedCalc.prc and MathLib.prc must both be installed on (Productivity - Scientific) | L
+- digitalw for Abacus/WristPDA | years not given; 1438 views | Found on https://web.archive.org/web/20060501212927/https://www.sopht.ca/index.php?s=39 while browsing https://www.club.cc.cmu.edu/~mdille3/fossil_wristpda/ Simple watch face (Productivity - Date & Time) | N
+- Gene | years not given; 1431 views | Gene is a database viewer for molecular bilogists. I (Productivity - Scientific) | N
+- BattleJewels | years not given; 1430 views | BattleJewels Two parts gem-swapping puzzler. One part Streetfighter. One (Games - Puzzle) | G
+- Tankz | years not given; 1430 views | Drive a tiny little tank and shoot other tiny (Games - Action) | G
+- Knight's Tour (Chess) | years not given; 1429 views | Knight's Tour is an implementation of a classic puzzle (Games - Puzzle) | G
+- Merriam-Webster Crossword Puzzles and Word Challenges | years not given; 1427 views | This is a dd image of the Merriam-Webster Crossword (Archives - Disc Images) | G
+- httpd | years not given; 1424 views | Quoted excerpts from Jim Rees's website http://citi.umich.edu/u/rees/pilot/ "Co-authored with (Connectivity - Web) | L
+- Pocket Chess (palmOS 2.0) | years not given; 1418 views | ecause a good number of people have asked, to (Games - Board) | G
+- Hunting | years not given; 1418 views | Hunting is a logical game of Minesweeper style. Hunt (Games - Board) | G
+- Conjugate French | years not given; 1412 views | ConjugateFR permet de conjuguer la quasi-totalité des verbes français (Productivity - Other) | N
+- QuickType | years not given; 1410 views | You can put commonly used letters closer together so (System - Input) | A
+- 2TwitMe | years not given; 1407 views | Third-party Twitter client, by Henk Jonas (Connectivity - Web) | P
+- Pilot CE | years not given; 1407 views | Developers release, Build 666 This software is freely distributable (Misc - Other) | N
+- Hot lines | years not given; 1402 views | Hot Lines is a classic and extremely popular board (Games - Puzzle) | G
+- Nicenine | years not given; 1400 views | NineNice is a game in which you take pieces (Games - Puzzle) | G
+- Lost! | years not given; 1396 views | The objective is to guide Pockn (the round character) (Games - Puzzle) | G
+- Palm Programming Companion CD | years not given; 1392 views | The companion disc to the SAMS Palm Programming book (Archives - Disc Images) | G
+- Mendeleev (Chemistry) | years not given; 1385 views | Mendeleev is a molecular weight calculator for Palm devices (Productivity - Scientific) | N
+- Jedi | years not given; 1381 views | Jedi v1.0.1 Released as JediWare! You stand before a (Misc - Toys) | G
+- Four in a line | years not given; 1381 views | The object of the game is to be the (Games - Board) | G
+- Legacy | years not given; 1376 views | Legacy is a 3d HiRes Dungeoncrawler from Redshift, who (Games - Role-Playing) | G
+- Archibald's Adventures | years not given; 1375 views | Archibald and professor Klumpfuss got stuck in the professor's (Games - Arcade) | G
+- Palm i705 Update version 2.0 | years not given; 1372 views | The Palm i705 handheld software update will enhance the (System - Addons/Upgrades) | A
+- AT&T costumization card for Tungsten W | years not given; 1370 views | Comes bundled with AT&T Tungsten W units to install (Archives - Other) | G
+- Simplify | years not given; 1364 views | Simplify is a simple learning tool. In Simplify you (Games - Puzzle) | G
+- Blinken | years not given; 1362 views | This application recalls 1960s sci‑fi movies where computers had (Misc - Other) | N
+- Taxi Easter Egg | years not given; 1359 views | This weekend I managed to settle the Pilot's "Car (Misc - Other) | N
+- Dekses | years not given; 1357 views | This game is an adaptation of the game 15 (Games - Puzzle) | G
+- The Adventures of Sydney: Going Home | years not given; 1354 views | Sydney guides you through an adventure where you shape (Games - Adventure) | G
+- Violin Tutor | years not given; 1354 views | Violin finger placement helper by Régis Desrosiers. 2004 Compatibility (Media - Music) | L
+- A+ for Abacus Wrist PDA | years not given; 1349 views | Introduction Introducing A+, the first and most essential extension (System - Utilities) | A
+- Mobile Jigsaw | years not given; 1348 views | Features ability to load your own bmp, jpeg pictures (Games - Puzzle) | G
+- Astro | years not given; 1347 views | The software allows sailors to compute positions, reduce sextant (Productivity - Scientific) | N
+- LcmGcf | years not given; 1347 views | In LcmGcf you practice solving LCMs and GCFs of (Games - Puzzle) | G
+- Centipede Classic | years not given; 1335 views | A remake of the arcade classic by Mobile Generation (Games - Shooter) | G
+- Smart Educational Games | years not given; 1330 views | Smart Educational games is a pack of games that (Games - Puzzle) | G
+- Turmite | years not given; 1326 views | Complex graphics emerge from very simple rules. This small (Uncategorized) | N
+- Palm Factory | years not given; 1318 views | PalmFactory is a visual tool that allows even complete (Tools - Developer) | B
+- Mac OS X for Palm OS | years not given; 1310 views | A very simple Mac OS X "simulator" for Palm (Uncategorized) | N
+- Traffic Jam | years not given; 1301 views | Traffic Jam is a puzzle game that's guaranteed to (Games - Puzzle) | G
+- Knight Shift | years not given; 1300 views | Try to make the Knights switch place using only (Games - Board) | G
+- Super OZ SO-30 PalmPilot Volume 1 | years not given; 1296 views | no description in the register (Archives - Disc Images) | G
+- MobileDB | years not given; 1285 views | The MobileDB solution enables users to easily convert table (Productivity - Office) | B
+- Backgammon | years not given; 1285 views | The objective of the game of Backgammon is to (Games - Board) | G
+- Chess Client | years not given; 1282 views | This is a client which should allow you to (Games - Board) | G
+- PalmPak eBook Series: Mystery | years not given; 1278 views | This is a raw disk image of the PalmPak (Archives - Disc Images) | G
+- Banner | years not given; 1278 views | Make a scrolling banner the whole size of the (Connectivity - Other) | K?
+- Monkey Around | years not given; 1277 views | Monkey Around is a puzzle game where you try (Games - Puzzle) | G
+- Fives | years not given; 1277 views | Fives is a frustratingly simple puzzle game. The goal (Games - Puzzle) | G
+- Installation disc for Kyocera 7135 | years not given; 1276 views | no description in the register (Archives - Disc Images) | G
+- Cantons of Switzerland | years not given; 1270 views | Maps of cantons of Switzerland. Available in french or (Productivity - Other) | N
+- NetWalk ][ | years not given; 1269 views | In NetWalk, your task is to set order in (Games - Puzzle) | G
+- MAXIMUM CD - June 2001 | years not given; 1262 views | The 'PDA' (Palm) folder from the June 2001 MAXIMUM (Archives - Other) | G
+- Tom Tom CityMaps Paris | years not given; 1254 views | Tom Tom CityMaps Paris CD-ROM (Productivity - Other) | L
+- Access2MDB | years not given; 1252 views | This program is designed to allow the conversion of (Productivity - Office) | B
+- Snood for PalmOS | years not given; 1243 views | The classic Snood puzzle game for PalmOS (Games - Puzzle) | G
+- IziBasic | years not given; 1241 views | iziBasic stands for easy Basic for Palm. It targets (Tools - Developer) | B
+- Tools for PalmOS Evaluation and Freeware | years not given; 1239 views | A collection of misc tools for the PalmOS (Archives - Disc Images) | G
+- PalmSource 99 Session Notes and Handouts | years not given; 1237 views | This is the disc that was handed out with (Archives - Disc Images) | G
+- PalmSource 2004 Conference Guide | years not given; 1235 views | This is the Palm based guide app that was (Tools - Other) | N
+- Hearts | years not given; 1230 views | This is the classic game of Hearts for the (Games - Board) | G
+- Chinese Chess | years not given; 1227 views | Chinese Chess differs from its Western counterpart reflecting the (Games - Board) | G
+- J-moons | years not given; 1217 views | This program computes the locations of the Galilean satellites (Productivity - Scientific) | N
+- Converter | years not given; 1212 views | Converter by Matt N. Marsh Converter is a free (Productivity - Calculators) | L
+- Wheel of Fortune | years not given; 1212 views | PalmOS game of the famous American TV game show (Games - Puzzle) | G
+- Matches | years not given; 1211 views | Matches is a silly little game in which each (Games - Puzzle) | G
+- Super OZ SO-30 PalmPilot Volume 2 | years not given; 1208 views | no description in the register (Archives - Disc Images) | G
+- iSpin Launcher | years not given; 1207 views | iSpin Launcher by TapConnect is a legendary Palm OS (System - Launchers/Skins) | A
+- Phone Link Update | years not given; 1199 views | The official Palm Phone Link Update software expands tethering (System - Addons/Upgrades) | A
+- HungMan | years not given; 1194 views | HungMan by Jim Knopf, aka Jim Button. Play the (Games - Other) | G
+- Facebook Installer | years not given; 1193 views | Facebook Installer, requires Palm 5.4 (Connectivity - Web) | P
+- OligoCalc | years not given; 1191 views | This application is for molecular biologists who have to (Productivity - Scientific) | N
+- Interstellar Flames | years not given; 1189 views | A vast horde of alien battleships is approaching our (Games - Arcade) | G
+- Xplore M68 Manuals | years not given; 1186 views | Manuals for the Xplore M68 phone (Archives - Documents) | G
+- Secret! | years not given; 1182 views | *Secret! password Everything you store in Secret! is encrypted (Productivity - Organization) | L
+- Enigma | years not given; 1178 views | The objective of the game of Enigma is to (Games - Puzzle) | G
+- Ishido | years not given; 1174 views | Ishido - a challenging board game WHAT YOU SEE (Games - Puzzle) | G
+- Kalah | years not given; 1172 views | This strategic board game traces its roots back to (Games - Puzzle) | G
+- RingTris | years not given; 1171 views | Tetris in the Round RingTris is a Tetris game (Games - Puzzle) | G
+- PiezoPower! | years not given; 1169 views | A small music making app using the piezo beeper (Media - Other) | L
+- FiveSeeds Chess | years not given; 1168 views | It is a simple game which players are required (Games - Puzzle) | G
+- Tennis Addict | years not given; 1158 views | Tennis Addict™ is sure to please even the most (Games - Sports) | G
+- Acid Base titration | years not given; 1153 views | Acid/Base is an application designed to perform general pH (Productivity - Scientific) | N
+- Lunar | years not given; 1150 views | Lunar - Show the phases of the moon and (Productivity - Scientific) | N
+- PixIt | years not given; 1150 views | Pixit is two programs in one. Pixit is... PicCross (Games - Puzzle) | G
+- Anger Buster | years not given; 1149 views | Anger Buster - smash (virtual) things with a bat (Uncategorized) | N
+- Sol | years not given; 1143 views | Solitaire game for palmOS 1.0/2.0 (Games - Board) | G
+- Fours | years not given; 1141 views | Fours is a single-player game to effectively kill some (Games - Puzzle) | G
+- PalmSource Developer Conference 2004 | years not given; 1138 views | Handout CD from the PalmSource Developer Conference 2004. Includes (Archives - Disc Images) | G
+- Tablut | years not given; 1134 views | THE GAME The board has 9 x 9 fields (Games - Puzzle) | G
+- Queue | years not given; 1133 views | Queue The award-winning web game Queue is now available (Games - Puzzle) | G
+- Pilot Go | years not given; 1129 views | This version is still based on GNUGO, and works (Games - Board) | G
+- Theole | years not given; 1128 views | The object of the game of Theole is to (Games - Board) | G
+- Xplore M70 Manual | years not given; 1126 views | Manual for the potentially unreleased Xplore M70 phone (direct (Archives - Documents) | G
+- BlackJack World Championship | years not given; 1120 views | BlackJack World Championship (Games - Board) | G
+- Bubble Pop Puzzle (IR multiplayer) | years not given; 1118 views | Bubble Pop Puzzle is a action puzzle game in (Games - Arcade) | G
+- PacMan | years not given; 1117 views | PacMan by Horace Ho (Games - Arcade) | G
+- Line Rider | years not given; 1112 views | Grab the pencil tool and construct tracks filled with (Games - Puzzle) | G
+- Invaders | years not given; 1109 views | Invaders by Mobile Generation Software (Games - Arcade) | G
+- Fileprog | years not given; 1107 views | Fileprog is a file explorer for your palm! use (System - File Management) | A
+- PalmSource 2000 Conference Guide | years not given; 1106 views | This is the Palm based guide app that was (Tools - Other) | N
+- Balls! | years not given; 1106 views | HOW TO PLAY BALLS! The object of the game (Games - Puzzle) | G
+- Dotty game | years not given; 1097 views | Dotty is the well known "Dots Game", in French (Games - Board) | G
+- Modula demo | years not given; 1095 views | This program is a demonstration of MODULA, which appears (Misc - Toys) | G
+- Checkers (Purple Software) | years not given; 1093 views | The object of the game of Checkers is to (Games - Board) | G
+- TrueTerm for Palm | years not given; 1092 views | TrueTerm for Palm by AlphaSoft (Media - Books/Reference) | L
+- Xplore M98 Manuals | years not given; 1086 views | Manuals for the Xplore M98 Phone (Archives - Documents) | G
+- EtchSketch | years not given; 1083 views | EtchSketch by Michael Verive (Misc - Toys) | G
+- PuzzPuzz | years not given; 1081 views | A simple movement game in which you put the (Games - Puzzle) | G
+- Blocks | years not given; 1080 views | A Tetris clone by Electron Hut (Games - Puzzle) | G
+- BlueChat | years not given; 1077 views | A chat program that operates through Bluetooth. Potentially Palm (Connectivity - Messaging) | P
+- Illusion | years not given; 1070 views | "You know those images where you sometimes see a (Games - Puzzle) | G
+- Math Games | years not given; 1069 views | Learning is fun this way! Subtraction Submarine! helps elementary (Games - Puzzle) | G
+- Salvo | years not given; 1067 views | This is the game of Battleship, where you try (Games - Board) | G
+- The Effects of Nuclear Weapons | years not given; 1065 views | EONW calculates the acute effects of nuclear weapons on (Productivity - Scientific) | N
+- Pocket Express Entertainment Pack | years not given; 1064 views | Pocket Express Entertainment Pack Includes: --Tetris Classic(tm) --Lode Runner (Games - Other) | G
+- HeadCoach | years not given; 1057 views | Head Coach by Peter Carroll, a football game. Requires (Games - Sports) | G
+- Brixster | years not given; 1056 views | Brixster is an engaging puzzle game that will have (Games - Puzzle) | G
+- Pyramid Solitaire (palmOS 2.0) | years not given; 1055 views | Pyramid is a solitaire game where the primary goal (Games - Puzzle) | G
+- Tidetool | years not given; 1050 views | Tide Tool 2.3 is a tide‑ and current‑prediction program (Productivity - Scientific) | N
+- Wheels MD | years not given; 1047 views | Wheels MD is a simple and intuitive set of (Productivity - Calculators) | L
+- Margi Presenter-to-go | years not given; 1045 views | This is the complete CD image for the Margi (Uncategorized) | N
+- PktPiano | years not given; 1042 views | This is a simple app that turns your Palm (Misc - Toys) | L
+- Volley Ball | years not given; 1042 views | Play updated Volley Balley game and you will have (Games - Sports) | G
+- 4cast | years not given; 1039 views | 4cast is a weather browser for Palm OS devices (Productivity - Other) | L
+- Noiz2sa (Tapwave Zodiac) | years not given; 1036 views | High speed abstract shooting game. Full hardware acceleration is (Games - Arcade) | G
+- Pokemon Data Demo | years not given; 1036 views | Proof-of-concept Pokédex app (through Arceus) by Michael Verive (Media - Books/Reference) | L
+- CitiKey Paris, Berlin, London | years not given; 1035 views | CityKey is a comprehensive and free city guide for (Productivity - Other) | K?
+- PalmDOSBox | years not given; 1033 views | This is a slightly more capable build of DOSBox (Tools - Emulators) | N
+- YAtzee | years not given; 1033 views | YAtzee by Sands USA, Yahtzee clone (Games - Board) | G
+- Pocket mini golf | years not given; 1030 views | Play the one and only version of pocket mini (Games - Sports) | G
+- Phoon | years not given; 1030 views | Phoon graphically displays the phase of the moon (either (Productivity - Scientific) | N
+- Drunk! Calculator | years not given; 1029 views | Drunk! Calculator by HALPAROTUKTIONS (Productivity - Calculators) | L
+- Directory+ | years not given; 1028 views | Directory+ by Michael Verive Displays database information including type (System - Utilities) | A
+- Yacht | years not given; 1026 views | Yacht is a dice game for one or two (Games - Board) | G
+- Pilot Professional CDROM dump | years not given; 1021 views | dump of the palm pilot professional cdrom (Archives - Disc Images) | G
+- LabAid | years not given; 1019 views | This software lets you search amino acids by their (Productivity - Scientific) | N
+- Sun Compass | years not given; 1013 views | Installation: Install the SunComp.prc on your Palm. Maybe you (Productivity - Scientific) | N
+- BJ Mentor | years not given; 1012 views | BlackJack Mentor, created by Dan Pronovost (Games - Board) | G
+- Xeno Hockey | years not given; 1010 views | Xeno Hockey Features: heart-hammering feeling of an ice rink (Games - Sports) | G
+- Magic Piano | years not given; 1009 views | Magic Piano by Thuliumware (Media - Music) | L
+- Hot Tetris | years not given; 1009 views | Hot Tetris by TB Labs (Games - Puzzle) | G
+- Adobe Acrobat Sign | years not given; 1008 views | Adobe Acrobat Sign, or "AcroSign", for saving your signature (Productivity - Office) | L
+- GameTrio | years not given; 1007 views | GameTrio (EtchSketch, Moon Lander, and PalmBrite) by Michael Verive (Games - Other) | G
+- GeoMagnetic Info | years not given; 1004 views | GeoMagnetic Info is an application for the Palm OS (Productivity - Scientific) | N
+- Krystaloids | years not given; 1003 views | Krystaloids bills itself as a space shoot’em-up that builds (Games - Arcade) | G
+- Mapopolis | years not given; 1000 views | Mapopolis (Productivity - Other) | L
+- PalmQuotes | years not given; 999 views | PalmQuotes is a very simple, intuitive program to use (Media - Books/Reference) | L
+- Astromist | years not given; 994 views | Skycharts 5 types avalaibles. Stars down to magnitude 14 (Productivity - Scientific) | N
+- ViziBasic | years not given; 994 views | ViziBasic stands for Visual easy Basic for Palm. It (Tools - Developer) | B
+- Valence | years not given; 994 views | Valence is a super-addictive puzzle game for your Palm! (Games - Puzzle) | G
+- Thruster (Tapwave Zodiac) | years not given; 990 views | Thruster is a fast paced cave flyer where the (Games - Arcade) | G
+- iHeadAche | years not given; 988 views | What is iHeadAche? iHeadAche is an interpreter for the (Tools - Developer) | B
+- Free Digital Cam | years not given; 986 views | Free Digital Cam by PALMedikal (Misc - Toys) | G
+- PiFrac | years not given; 982 views | If you enjoy Tetris(tm) and wish to extend your (Games - Puzzle) | G
+- Solitaire Pack Free for Palm OS | years not given; 980 views | Solitaire Pack Free for Palm OS by Stand Alone (Games - Board) | G
+- Q Draw | years not given; 979 views | Q Draw by Mikita Yasuda (Productivity - Graphics) | L
+- Tides | years not given; 976 views | Tides is a PalmOS application designed to display tide (Productivity - Scientific) | N
+- Great Circle | years not given; 975 views | GreatCircle displays the following data: latitude and longitude of (Productivity - Scientific) | N
+- FlugLotse | years not given; 971 views | How to use: planes enter either from one of (Games - Simulation) | G
+- Luxor | years not given; 970 views | Luxor is a tile-matching game originally developed by MumboJumbo (Games - Puzzle) | G
+- Xplore G88 Manuals | years not given; 970 views | Long ad short versions of the Xplore G88 phone (Archives - Documents) | G
+- Pong | years not given; 967 views | Classic Game of Pong by Murray Dowling (Games - Arcade) | G
+- Toast Timer | years not given; 966 views | Toast Timer by Simon Berg (Productivity - Date & Time) | L
+- Radtool | years not given; 959 views | This package will calculate radioactive decay based on two (Productivity - Scientific) | N
+- Xplore M28 Manuals | years not given; 957 views | Manuals for the Xplore M28 Phone (Archives - Documents) | G
+- Music Composer | years not given; 957 views | Music Composer by Michael Verive (Media - Music) | L
+- Stategic Commander (IR multiplayer) | years not given; 957 views | Strategic Commander is a strategy game set in space (Games - Strategy) | G
+- Angles game | years not given; 952 views | Angles is a game where you deflect a moving (Games - Arcade) | G
+- GeoDB | years not given; 952 views | GeoDB is an application for the Palm OS based (Productivity - Scientific) | N
+- TeleFormula | years not given; 951 views | A simple telescope formula calculator for the amateur astronomer (Productivity - Scientific) | N
+- MegaMemo2 | years not given; 950 views | MegaMemo2 by Michael Verive MegaMemo2 allows categorized memos up (Productivity - Office) | L
+- Lock'em Up | years not given; 948 views | The game is being played on a labyrinth There (Games - Puzzle) | G
+- Knockdown Karate | years not given; 948 views | Knockdown Karate by nordCreations (Games - Arcade) | G
+- VISitOR Compass Locater | years not given; 947 views | VISitOR Compass & Locater is a complete scientific compass (Productivity - Scientific) | N
+- United Worldwide Timetable (PocketFly PalmOS) | years not given; 947 views | United Worldwide Timetable (PocketFly PalmOS) by GoldenWare Travel Technologies (Media - Books/Reference) | N
+- The Simpsons | years not given; 947 views | The Simpsons by Bob + Brandon McCandlish (Media - Books/Reference) | L
+- Sea War | years not given; 947 views | Sea War by TB Labs / A. Kuryatinikov and (Games - Board) | G
+- Parens Lite | years not given; 947 views | Parens Lite by Rick Huebner. Free version of Parens (Productivity - Calculators) | L
+- Belkin G700 Series Portable PDA Keyboard | years not given; 945 views | Belkin G700 Series Folding Keyboard Drivers Circa 2002 (Tools - Drivers) | N
+- Sunfly | years not given; 937 views | Finally there is an answer to the urgent question (Productivity - Scientific) | N
+- Xplore G18 Manuals | years not given; 936 views | Manuals for the Xplore G18 Phone (Archives - Documents) | G
+- Sprengmeister | years not given; 935 views | Your mission is to destroy the enemy zones using (Games - Puzzle) | G
+- MacOS PlamConnect serial kit software | years not given; 934 views | no description in the register (Archives - Disc Images) | G
+- PalmRoach | years not given; 934 views | PalmRoach! A roach crawls across your screen on demand (Misc - Toys) | G
+- Astraware Glinx | years not given; 930 views | Glinx is the handheld conversion from the game Super (Games - Puzzle) | G
+- Sink The Ship | years not given; 926 views | Sink The Ship by Collin Mulliner, a Battleship clone (Games - Board) | G
+- Tank! | years not given; 925 views | Tank! by Gary Lorensen (Games - Action) | G
+- Orrery | years not given; 916 views | Orrery displays the orbital positions of the nine planets (Productivity - Scientific) | N
+- The Range | years not given; 914 views | The Range by Frey, a 3D golf game (Games - Sports) | G
+- Pumatech Intellisync | years not given; 913 views | pumatech intellisync The Intellisync Mobile Suite software designed for (Productivity - Other) | B
+- Voodoo Doll | years not given; 910 views | Voodoo Doll by Matthew King / Sick Puppy Software (Misc - Toys) | G
+- High Wire Viewer | years not given; 905 views | The high wire article viewer from the Stanford University (Media - Other) | N
+- ZDic | years not given; 903 views | Zdic is the most popular dictionary manager for PalmOS (Media - Books/Reference) | N
+- wowAtlas | years not given; 897 views | This utility was made for World of Warcraft players (Games - Role-Playing) | G
+- Cleanup by NorthGlide | years not given; 894 views | Cleanup by NorthGlide is an application that allows users (System - Utilities) | A
+- PalmBrite | years not given; 887 views | PalmBrite by Michael Verive Simulates a Lite-Brite (Misc - Toys) | G
+- Who Wants to Be a Millionaire 2009 | years not given; 882 views | Who Wants to Be a Millionaire 2009 is an (Games - Puzzle) | G
+- Tomtom navigator Europe maps | years not given; 880 views | Maps for Tomtom Navigator Europe palmOS (Productivity - Other) | L
+- Hurricane Tracker | years not given; 876 views | Born out of a need to keep abreast of (Productivity - Scientific) | N
+- Pilomns | years not given; 876 views | Pilomns by Hide Itoh / Pixture. Columns clone (Games - Puzzle) | G
+- Project Punch | years not given; 871 views | Project Punch by Joe Oguri, a punch clock application (Productivity - Date & Time) | T
+- Palm Clay Game | years not given; 870 views | Palm Clay Game by Zucchini Electronics Inc. / Shigeyuki (Games - Shooter) | G
+- Astraware Hellfire | years not given; 869 views | Hellfire is a game published by astraware about shooting (Games - Shooter) | G
+- Jovian | years not given; 869 views | Introduction Observe Jupiter's four largest moons, also known as (Productivity - Scientific) | N
+- Palm 3.x Flash Updates | years not given; 864 views | Official flash update kits for Palm devices to update (System - Addons/Upgrades) | A
+- The Oxford English - Spanish - Spanish - English Dictionary | years not given; 860 views | In the oxford English - Spanish - Spanish (Media - Books/Reference) | L
+- Micro Datapad Keyboard Driver (Palm m100 m105) | years not given; 846 views | Micro Datapad Keyboard Driver For Palm m100 and m105 (System - Addons/Upgrades) | A
+- Lingo Dictionary | years not given; 844 views | Lingo is a freeware multilingual dictionary to translate single (Productivity - Other) | L
+- MovieGuide | years not given; 841 views | Movie Guide, a brief description of over 21,700 movies (Media - Books/Reference) | L
+- Crocowords | years not given; 835 views | CrocoWords is a word game for Palm, halfway between (Games - Puzzle) | G
+- DanaWeb | years not given; 827 views | Web Browser for AlphaSmart Dana. Part of the Dana (Connectivity - Web) | L
+- PepFrag | years not given; 826 views | This program assists in the interpretation of MS and (Productivity - Scientific) | N
+- Palmpulus | years not given; 822 views | Your first task in PalmPulus is to provide your (Games - Strategy) | G
+- MyScript | years not given; 810 views | MyScript simplifies the use of all applications of your (Productivity - Other) | A
+- Accufeel G300 Keyboard Driver (Palm V) | years not given; 807 views | Accufeel G300 Keyboard Driver For Palm V and IBM (System - Addons/Upgrades) | A
+- Rotomino | years not given; 805 views | Game A Your goal is to clear every balls (Games - Arcade) | G
+- Atomino | years not given; 803 views | The game is being played on an 8x8 square (Games - Puzzle) | G
+- Articulation | years not given; 801 views | Articulation is a SIP client for Palm OS 5 (Connectivity - Other) | P
+- Movie Raider | years not given; 801 views | This movie guide is taken from the Internet Movie (Media - Books/Reference) | L
+- Sky Force | years not given; 799 views | Welcome to Sky Force, a game that's kinda based (Games - Shooter) | G
+- Elements To Go | years not given; 798 views | ElementsToGo for Palm features a compact and comprehensive periodic (Productivity - Scientific) | N
+- Weecky Dance | years not given; 797 views | A dance dance revolution clone for palmOS. Your Goal (Games - Arcade) | G
+- PalmPickle | years not given; 774 views | Translated: What Is PalmPickle? PalmPickle (Palm Pickle) is a (System - Launchers/Skins) | A
+- Oh-chan no Oekaki Logic (nonogram, picross) | years not given; 725 views | Japanese nonogram game (Games - Puzzle) | G
+- Zdocj | years not given; 714 views | Editor for Palm DOC files. Simple and streamlined, but (Productivity - Office) | L
+- Sunviz | years not given; 714 views | SunViz. Don't get burned. SunViz is a sunburn calculator (Productivity - Scientific) | N
+- Clockup DA | years not given; 708 views | A Desk Accessory which allows overclocking. Compatibility (System - Hacks) | A
+- CFB pong | years not given; 704 views | Just another pong game for palm OS, this one (Games - Arcade) | G
+- zdocm | years not given; 692 views | zdocm is a lightweight document editor. It is open (Productivity - Office) | L
+- Pumpkin OS | years not given; 687 views | Pumpkin OS is a reimplementation of Palm OS ported (Tools - Emulators) | N
+- 50 Great Utilities for Palm OS Handhelds (Vol. 1) | years not given; 627 views | Demo CD with a bundle of freeware and shareware (Archives - Disc Images) | G
+- Got help ? PalmSource 2000 | years not given; 608 views | got help? is an system enhancement that will allow (Productivity - Other) | A
+- 3D Mines | years not given; 551 views | Minesweeper in a new dimension! Toyspring's adaptation of the (Games - Puzzle) | G
+- Atok for Palm OS | years not given; 548 views | ATOK (Autotranseikaku-Ofisu-Konbāto) is a high-accuracy Japanese input method (IME) (System - Input) | A
+- Sony Clie VZ90 MediaLauncher english | years not given; 544 views | The original files were posted many years ago by (System - Launchers/Skins) | A
+- NetChaser | years not given; 543 views | NetChaser is an app that turns your palmOS device (Connectivity - Other) | N
+- Little Palm Pet | years not given; 482 views | Little Palm Pet (Version 1.3) For Palm OS and (Games - Simulation) | G
+- Medvisit | years not given; 477 views | Now there's no reason you can't have all the (Productivity - Other) | B
+- Plucker Dark Mode-RTA mod 1.8 | years not given; 472 views | This is a mod of Plucker v1.8 with the (Media - Books/Reference) | L
+- Woman Calendar | years not given; 444 views | This is a personal ovulation calendar and family planning (Productivity - Other) | L
+- PlecoDict Unlocker | years not given; 378 views | An unlock key for Pleco Chinese Dictionary . To (Misc - Registration) | N
+- Astromist Satellite | years not given; 351 views | Astromist Satellite is a small desktop application that converts (Productivity - Scientific) | N
+- TimeFlow | years not given; 333 views | This application provides a different slant on monitoring processes (Productivity - Organization) | L
+- PiVFS | years not given; 330 views | PiVFS enables PalmOS VFS API on PiTech springboard modules (System - Utilities) | A
+- Palm VII ROM (Palm OS 3.2.0, 3C80500U) | years not given; 298 views | Raw ROM/flash dump of an original 3Com Palm VII (Tools - OS/ROMs) | N
+- Leonardo | years not given; 286 views | This is a vector-based drawing program for Palm OS® (Productivity - Graphics) | L
+- BabyDays | years not given; 276 views | This is an ovulation and family planning tool for (Productivity - Other) | L
+- CardTXT | years not given; 275 views | CardTXT is a simple and fast plain text and (Productivity - Office) | L
+- Easy Address | years not given; 263 views | This program allows you to organize your contacts. It (Productivity - Organization) | T
+- Niner Paint | years not given; 255 views | This program facilitates drawing, painting and animation for Palm (Productivity - Graphics) | L
+- Numerus | years not given; 254 views | Numerus is a basic standard 4 functions calculator (addition (Productivity - Other) | L
+- BtPrint Pro | years not given; 249 views | This program, compatible with Palm OS 5.x , supports (Connectivity - Other) | L
+- SnapNSave | years not given; 236 views | This is a utility for Palm developers, technical writers (Tools - Other) | N
+- CEBIT Exhibitors | years not given; 227 views | CeBIT was the world's largest trade fair for office (Productivity - Other) | B
+- Shortcuts to Success | years not given; 156 views | A collection of productivity apps, games, and reference materials (Archives - Disc Images) | G
+- Treo 680-Updater | years not given; 148 views | Updater packages for the Palm Treo 680 WARNING (System - Addons/Upgrades) | A
+
+## 2. Internet Archive, Palm Applications collection, all 389 items
+
+Most of these carry no description beyond a file name. Those were coded from the name alone, with N as the default for an unexplained utility. Some programs appear twice, because the archive holds two uploads.
+
+- BatteryControl Hack | about 1996-2001 | Battery Control v2.1u2. BatteryControl displays a tiny battery symbol | A
+- diary | about 1996-2001 | file name only, no description | T
+- TikTok | about 1996-2001 | file name only, no description | G
+- PocketSynth | about 1996-2001 | file name only, no description | L
+- MidiMonitor | about 1996-2001 | file name only, no description | N
+- PalmDOS | about 1996-2001 | file name only, no description | B
+- WindComp | about 1996-2001 | file name only, no description | N
+- FCalc | about 1996-2001 | file name only, no description | L
+- PocketAlbum | about 1996-2001 | file name only, no description | L
+- NoteTaker | about 1996-2001 | file name only, no description | L
+- Navigator | about 1996-2001 | file name only, no description | L
+- TETRIS | about 1996-2001 | file name only, no description | G
+- Datebook+ | about 1996-2001 | file name only, no description | T
+- vt100 | about 1996-2001 | file name only, no description | L
+- Eliza | about 1996-2001 | file name only, no description | G
+- EtchASketch | about 1996-2001 | file name only, no description | G
+- ps v18us | about 1996-2001 | ps v18us | N
+- BinCalc | about 1996-2001 | This calculator is modeled on a "classic" RPN calculator | L
+- PalmVNC | about 1996-2001 | file name only, no description | L
+- SimpleTerm | about 1996-2001 | file name only, no description | L
+- Big Tipper 2 | about 1996-2001 | Big Tipper Version 2.0. Calculate tips for travel, airport | L
+- doc | about 1996-2001 | file name only, no description | L
+- Palmscape | about 1996-2001 | file name only, no description | L
+- TC Assist | about 1996-2001 | file name only, no description | B
+- Browser | about 1996-2001 | Harry O's HTML Browser | L
+- HandM3 | about 1996-2001 | file name only, no description | L
+- Abacus | about 1996-2001 | Abacus is a RPN financial calculator based on the | L
+- PostCalc | about 1996-2001 | file name only, no description | N
+- ToDo PLUS | about 1996-2001 | file name only, no description | T
+- stockTracker | about 1996-2001 | file name only, no description | L
+- CheckIt | about 1996-2001 | file name only, no description | A
+- handysho | about 1996-2001 | file name only, no description | T
+- BootyCall | about 1996-2001 | BootyCall v. 1.0, AtStake, Inc. 2000 | G
+- Drinks! | about 1996-2001 | file name only, no description | G
+- TapTest | about 1996-2001 | file name only, no description | A
+- ErlangB | about 1996-2001 | file name only, no description | B
+- BioTables | about 1996-2001 | Here is a list of the standard one-letter amino | N
+- BMIc | about 1996-2001 | This small application calculates the human BMI, and suggests | L
+- jtwof | about 1996-2001 | file name only, no description | N
+- SiteSwap | about 1996-2001 | file name only, no description | N
+- SimpleCalc | about 1996-2001 | Simple Calculator, by Gary T. Desrosiers (March 28, 1997) | L
+- Money | about 1996-2001 | file name only, no description | L
+- brhythms | about 1996-2001 | According to the theory of biorhythms, there are three | L
+- Graffiti Help | about 1996-2001 | file name only, no description | A
+- TradingCard | about 1996-2001 | file name only, no description | G
+- smshop | about 1996-2001 | file name only, no description | G
+- Palm Globe | about 1996-2001 | file name only, no description | L
+- Codez4Palm | about 1996-2001 | Digital database of PalmOS registration codes mainly for abandonware | A
+- AppHack | about 1996-2001 | AppHack is an experimental program meant to allow you | A
+- Q_Draw | about 1996-2001 | q draw | L
+- Tiny Viewer | about 1996-2001 | file name only, no description | L
+- HackMe | about 1996-2001 | Used mainly for registering abandonware PalmOS apps that haven't | A
+- HandM | about 1996-2001 | file name only, no description | L
+- eetoolki | about 1996-2001 | file name only, no description | N
+- Note Quiz | about 1996-2001 | file name only, no description | L
+- FretBoard | about 1996-2001 | file name only, no description | L
+- applpicq | about 1996-2001 | file name only, no description | P
+- QuirkyQRP Ham Radio PalmOS software | about 1996-2001 | Ham Radio and Macintosh related PalmOS software created by | N
+- ProxiWeb | about 1996-2001 | file name only, no description | L
+- cbaspad | about 1996-2001 | file name only, no description | N
+- TG Telnet | about 1996-2001 | file name only, no description | L
+- tealpnt | about 1996-2001 | file name only, no description | L
+- PocketC | about 1996-2001 | file name only, no description | B
+- Scribble | about 1996-2001 | file name only, no description | L
+- PalmProj | about 1996-2001 | file name only, no description | N
+- dict | about 1996-2001 | file name only, no description | L
+- IR Ping | about 1996-2001 | ir ping | P
+- PbBeer | about 1996-2001 | file name only, no description | G
+- Quartus | about 1996-2001 | file name only, no description | B
+- BeamCrack | about 1996-2001 | file name only, no description | A
+- learn | about 1996-2001 | file name only, no description | B
+- Lets Make RPG | about 1996-2001 | RPG Maker clone for the PalmPilot. Instructions on how | G
+- Tarea PLUS | about 1996-2001 | file name only, no description | T
+- tsheet | about 1996-2001 | file name only, no description | L
+- DiveComputer | about 1996-2001 | file name only, no description | N
+- WorldTime | about 1996-2001 | file name only, no description | L
+- MassTransit | about 1996-2001 | file name only, no description | A
+- mam | about 1996-2001 | file name only, no description | N
+- Agenda | about 1996-2001 | Agenda. Agenda tracking software version 1.03 from Dovcom | T
+- Pendragon Forms | about 1996-2001 | file name only, no description | B
+- Dungeoneers | about 1996-2001 | file name only, no description | G
+- Rot13 Code | about 1996-2001 | file name only, no description | N
+- FlipView | about 1996-2001 | file name only, no description | L
+- SuperCat | about 1996-2001 | file name only, no description | L
+- PalmDraw | about 1996-2001 | file name only, no description | L
+- Arranger | about 1996-2001 | Arranger Version 1.0 by Olive Branch Software. Creates outlines | N
+- dinkypad | about 1996-2001 | file name only, no description | L
+- CalConvert | about 1996-2001 | CalConvert 1.0 by Alessandro Levi Montalcini | L
+- .Note | about 1996-2001 | file name only, no description | L
+- AsciiChart | about 1996-2001 | ASCIIChart by John Vlad Version 1.0 | N
+- Z-DOC | about 1996-2001 | file name only, no description | L
+- AddAssist | about 1996-2001 | Advanced Dungeons and Dragons Assistant by Kent L. Smotherman | G
+- DB Explorer | about 1996-2001 | db explo | N
+- TinyLife | about 1996-2001 | file name only, no description | G
+- wfinder | about 1996-2001 | file name only, no description | N
+- ohm | about 1996-2001 | file name only, no description | N
+- Image Viewer | about 1996-2001 | file name only, no description | L
+- xpad | about 1996-2001 | file name only, no description | L
+- HexCalc | about 1996-2001 | file name only, no description | L
+- SimpleTron | about 1996-2001 | file name only, no description | G
+- flip | about 1996-2001 | file name only, no description | N
+- PenDraw | about 1996-2001 | file name only, no description | L
+- Web Tracker | about 1996-2001 | webt1 1 | N
+- AutoMobil | about 1996-2001 | AutoMobil calculates usage and mileage statistics of your cars | T
+- lnchiii | about 1996-2001 | file name only, no description | A
+- SuperPad | about 1996-2001 | file name only, no description | L
+- PalmTelnet | about 1996-2001 | file name only, no description | L
+- PbCigar | about 1996-2001 | file name only, no description | G
+- HexCalc | about 1996-2001 | file name only, no description | L
+- Date Dif | about 1996-2001 | file name only, no description | T
+- Starter | about 1996-2001 | file name only, no description | N
+- Tides | about 1996-2001 | file name only, no description | L
+- Highway | about 1996-2001 | file name only, no description | G
+- Plonk | about 1996-2001 | file name only, no description | L
+- Outliner | about 1996-2001 | file name only, no description | L
+- Doodle | about 1996-2001 | file name only, no description | L
+- Babel | about 1996-2001 | Babel Encryption Utility Version 2.0 (International) by Stephen T | A
+- tinyview | about 1996-2001 | file name only, no description | L
+- Spec | about 1996-2001 | file name only, no description | N
+- Trip | about 1996-2001 | file name only, no description | T
+- QSPlugin | about 1996-2001 | file name only, no description | N
+- AutoDuel | about 1996-2001 | file name only, no description | G
+- PilotTalk | about 1996-2001 | file name only, no description | P
+- AlwaysOn | about 1996-2001 | This little program can disable the auto-off timer of | A
+- AppList | about 1996-2001 | AppList 2.1. by Rob Sappelli - 1998 - AppList | A
+- Alog | about 1996-2001 | Alog keeps a database of trips for a vehicle | T
+- AppMan | about 1996-2001 | AppMan v1.01 Original code by: D. Eric Kenslow, EgoWare | A
+- lispme10 | about 1996-2001 | file name only, no description | B
+- Shopping | about 1996-2001 | file name only, no description | T
+- PilotFORTH | about 1996-2001 | file name only, no description | B
+- Password Store | about 1996-2001 | pwds1 53 | L
+- Visca | about 1996-2001 | file name only, no description | N
+- SnailMailer | about 1996-2001 | file name only, no description | N
+- TimeLog | about 1996-2001 | file name only, no description | T
+- WristRest | about 1996-2001 | file name only, no description | N
+- EasyCoach | about 1996-2001 | file name only, no description | N
+- QMate | about 1996-2001 | file name only, no description | N
+- Cargo | about 1996-2001 | Titanic Cargo Manifest. Version 1.01. Source: 'Titanic - Triumph | G
+- PITICalc | about 1996-2001 | file name only, no description | N
+- Tide Tool | about 1996-2001 | file name only, no description | L
+- TOMSGPS | about 1996-2001 | file name only, no description | N
+- ScoreSheet | about 1996-2001 | file name only, no description | N
+- Spirals | about 1996-2001 | file name only, no description | G
+- Tipsy | about 1996-2001 | file name only, no description | L
+- Ram Hog | about 1996-2001 | file name only, no description | A
+- Turmite | about 1996-2001 | file name only, no description | G
+- Timecode | about 1996-2001 | file name only, no description | N
+- cap | about 1996-2001 | file name only, no description | N
+- CFL98 | about 1996-2001 | file name only, no description | N
+- recoder | about 1996-2001 | file name only, no description | N
+- applwpmd( | about 1996-2001 | file name only, no description | N
+- SuperDuper | about 1996-2001 | file name only, no description | N
+- YourShare | about 1996-2001 | file name only, no description | N
+- Hit Point | about 1996-2001 | file name only, no description | G
+- ScratchPad | about 1996-2001 | file name only, no description | L
+- dates | about 1996-2001 | file name only, no description | N
+- Sums | about 1996-2001 | file name only, no description | N
+- VLARP | about 1996-2001 | file name only, no description | G
+- Schedule | about 1996-2001 | file name only, no description | T
+- PalmIRC | about 1996-2001 | file name only, no description | P
+- Fill Up | about 1996-2001 | file name only, no description | T
+- Telefon-Rechner | about 1996-2001 | file name only, no description | L
+- RegAid | about 1996-2001 | file name only, no description | A
+- LogVi | about 1996-2001 | file name only, no description | N
+- AlarmBeep | about 1996-2001 | Alarm Beep. Clock Alarm for the Palm | L
+- List | about 1996-2001 | file name only, no description | T
+- flash | about 1996-2001 | file name only, no description | N
+- QMate | about 1996-2001 | file name only, no description | N
+- Sort | about 1996-2001 | file name only, no description | L
+- tipU | about 1996-2001 | file name only, no description | L
+- Scribble | about 1996-2001 | file name only, no description | L
+- VCRplus | about 1996-2001 | file name only, no description | U
+- PanaRead | about 1996-2001 | file name only, no description | N
+- WCup98 | about 1996-2001 | file name only, no description | G
+- Adder | about 1996-2001 | Adder is a simple little program that allows you | L
+- LockMe! | about 1996-2001 | file name only, no description | A
+- Magic Rulings | about 1996-2001 | file name only, no description | G
+- tsheet | about 1996-2001 | TinySheet User's Manual By StarFort Software Last Updated: Oct | L
+- PalmTerm | about 1996-2001 | file name only, no description | L
+- ALARM | about 1996-2001 | Palm Alarm, written by T.J. Berlin Version 1.5 | L
+- tronic | about 1996-2001 | file name only, no description | G
+- SKPAD | about 1996-2001 | file name only, no description | L
+- Snapshot | about 1996-2001 | file name only, no description | A
+- Timesheet | about 1996-2001 | file name only, no description | T
+- ATool | about 1996-2001 | ATool! is a collection of helpful tools for everyday | K?
+- qed | about 1996-2001 | file name only, no description | N
+- Insider | about 1996-2001 | file name only, no description | N
+- GetChar | about 1996-2001 | file name only, no description | A
+- ClipHack | about 1996-2001 | file name only, no description | A
+- tealdoc | about 1996-2001 | file name only, no description | L
+- SprNames | about 1996-2001 | sn1 0b8 | N
+- abroad! | about 1996-2001 | FAQ for Abroad! (971204) The followings are the furequently | L
+- NotaBene | about 1996-2001 | file name only, no description | L
+- GrafAid | about 1996-2001 | file name only, no description | A
+- Traveler | about 1996-2001 | file name only, no description | L
+- Finger | about 1996-2001 | file name only, no description | N
+- DirectSync | about 1996-2001 | file name only, no description | N
+- Crosswords | about 1996-2001 | file name only, no description | G
+- Ball | about 1996-2001 | Baseball Statistics program for the Palm | N
+- Assets Mgr | about 1996-2001 | Assets Manager Version 1.03 by Kenneth Tsang | B
+- Formula | about 1996-2001 | file name only, no description | N
+- pilOTP | about 1996-2001 | file name only, no description | L
+- pSNK | about 1996-2001 | file name only, no description | G
+- ypfile | about 1996-2001 | file name only, no description | N
+- ClearHack | about 1996-2001 | file name only, no description | A
+- Call Tracker | about 1996-2001 | ct1 4b2 | T
+- WtS 1.2 | about 1996-2001 | file name only, no description | N
+- Food | about 1996-2001 | file name only, no description | T
+- CurrEx | about 1996-2001 | file name only, no description | L
+- KidsPilot | about 1996-2001 | file name only, no description | L
+- Portfolio | about 1996-2001 | file name only, no description | L
+- Grouper | about 1996-2001 | file name only, no description | N
+- File-X-Fer | about 1996-2001 | file name only, no description | L
+- DI27 | about 1996-2001 | file name only, no description | N
+- PbWine | about 1996-2001 | file name only, no description | G
+- FactorPad | about 1996-2001 | file name only, no description | N
+- Finder | about 1996-2001 | file name only, no description | A
+- rPremium | about 1996-2001 | file name only, no description | L
+- MS | about 1996-2001 | ms v15 | N
+- DigiChek | about 1996-2001 | file name only, no description | N
+- FPSUTPR3 | about 1996-2001 | file name only, no description | N
+- PregCalc | about 1996-2001 | file name only, no description | L
+- yMFrag | about 1996-2001 | file name only, no description | N
+- Clipper | about 1996-2001 | clip1 1 | A
+- PITCH | about 1996-2001 | file name only, no description | L
+- Commute | about 1996-2001 | file name only, no description | K?
+- ClipView | about 1996-2001 | file name only, no description | A
+- DateList | about 1996-2001 | file name only, no description | T
+- OligoCalc | about 1996-2001 | file name only, no description | L
+- OffsetTool | about 1996-2001 | file name only, no description | N
+- Cross St. | about 1996-2001 | file name only, no description | A
+- Bg?. | about 1996-2001 | file name only, no description | L
+- MSWPlugin | about 1996-2001 | file name only, no description | N
+- PilotOTP.prc | about 1996-2001 | file name only, no description | L
+- DiveLog | about 1996-2001 | file name only, no description | N
+- KnightPad | about 1996-2001 | file name only, no description | G
+- MapBook | about 1996-2001 | file name only, no description | L
+- Go Rec | about 1996-2001 | file name only, no description | A
+- appldbfa( | about 1996-2001 | file name only, no description | N
+- taxi | about 1996-2001 | Taxi - Pilot Easter Egg Countdown Written by Dale | G
+- Pick-A-Pair | about 1996-2001 | file name only, no description | G
+- pilotcl | about 1996-2001 | file name only, no description | N
+- syncalcdemo | about 1996-2001 | Demo Notes for TodayDemo, ListMakerDemo, and SynCalcDemo Synergy Solutions | U
+- LookAtMe | about 1996-2001 | file name only, no description | A
+- garmin | about 1996-2001 | file name only, no description | L
+- Pilot_Convert | about 1996-2001 | file name only, no description | L
+- syncalcppdemo | about 1996-2001 | Demo Notes for TodayDemo, ListMakerDemo, and SynCalcDemo Synergy Solutions | U
+- cargo | about 1996-2001 | Application: TITANIC CARGO MANIFEST Platform: USR/3COM Palm Pilot Author | G
+- todoplus | about 1996-2001 | ToDo PLUS Hands High Software http://www.handshigh.com If your previous | T
+- map | about 1996-2001 | H A N D M A P  Author | L
+- tidetool | about 1996-2001 | This is the readme file for Tide Tool 1.1a | L
+- obstrat | about 1996-2001 | file name only, no description | G
+- learn | about 1996-2001 | file name only, no description | N
+- piloworm | about 1996-2001 | file name only, no description | G
+- cntcown | about 1996-2001 | Countdown & Timer V1.8  Description see at the | T
+- bincalc | about 1996-2001 | LICENSE AGREEMENT FOR BINCALC Please read the following Agreement | L
+- smshop | about 1996-2001 | HandyWare International  S M A R T | N
+- viewer | about 1996-2001 | Creating Custom Maps For The PalmPilot Image Viewer One | L
+- hackmstr | about 1996-2001 | SpellCheck  Author: Scott Powell (scottpowell@kagi.com) Version: 1.6b (Shareware) | A
+- arranger | about 1996-2001 | Changes to Arranger(TM) for 3Com PalmPilot by Olive Branch | N
+- metronom | about 1996-2001 | Thanks for evaluating Responsive Metronome! You can use your | L
+- timezone | about 1996-2001 | Timezone Readme. ; Assuming this Pilot is in the | L
+- j info | about 1996-2001 | J-Info 2.8 (1997/12/28) by Yoshimitsu Kanai J-Info is a | T
+- fretboard | about 1996-2001 | FretBoard v0.9  FretBoard is a reference tool for | A
+- foreign | about 1996-2001 | //Foreign // //version 2.4 //(c)1998 Edmund Seto //All | L
+- traveler | about 1996-2001 | Welcome to Traveler 1.9 Please read this whole file | L
+- eliza | about 1996-2001 | Please print this form and follow the instructions below | G
+- photoalb | about 1996-2001 | PHOTO ALBUM 3.0 with GRAYSCALE for the USR | L
+- ccalarm | about 1996-2001 | CurrCalc 3.20 - (C)Copyright, Bozidar Benc, 1997, 1998 | T
+- tides | about 1996-2001 | TIDES README Tide tables for your PalmPilot! Thanks for | L
+- pstw | about 1996-2001 | Pilot StopWatch v1.11  General Information  Pilot StopWatch | L
+- ascii10 | about 1996-2001 | AsciiChart by John Valdes Version 1.0 4/13/97 AsciiChart is | N
+- ccodes | about 1996-2001 | Country Codes 0.4 - (C)Copyright, Bozidar Benc, 1997 | N
+- wpm | about 1996-2001 | Please print this form and follow the instructions below | N
+- pilvcrus | about 1996-2001 | Introduction  VCRplus is a generator of codes generally | U
+- palmproj | about 1996-2001 | file name only, no description | N
+- bigclip | about 1996-2001 | bigclip www.geocities.com/SiliconValley/Bay/9526/bigclip.html December 29th 1997 (Verison 0.94) 0.94 Playing | A
+- y2k | about 1996-2001 | The Grand Design presents... Y2K The *original* countdown timer | G
+- tricord2 | about 1996-2001 | Thank you for choosing the TR580p Tricorder VII for | G
+- insider | about 1996-2001 | Insider V1.6 The author of this program take no | N
+- eightball | about 1996-2001 | file name only, no description | G
+- q draw | about 1996-2001 | q draw | N
+- piloteyes | about 1996-2001 | file name only, no description | G
+- neko | about 1996-2001 | file name only, no description | G
+- viewer g | about 1996-2001 | Creating Custom Maps For The PalmPilot Image Viewer One | L
+- rollem | about 1996-2001 | file name only, no description | G
+- worldtm | about 1996-2001 | World Time  Author: Scott Powell (scott@civag.unimelb.edu.au) Version: 0.1b | L
+- gibralta | about 1996-2001 | file name only, no description | G
+- decider | about 1996-2001 | The Decision Maker v0.92 - an executive toy | G
+- aportisdoc | about 1996-2001 | APORTIS ORDER FORM  Please fill out the | N
+- buzzword | about 1996-2001 | Application : Buzzword Generator v0.6 Author : Dave MacLeod | G
+- look | about 1996-2001 | This is LookAtMe version 1.4 See general information following | A
+- grafaid | about 1996-2001 | file name only, no description | A
+- scratchpad | about 1996-2001 | ScratchPad (C)1997 by D. Eric Kenslow What is ScratchPad? | L
+- zfortune | about 1996-2001 | ZFortune Version 0.0.12  Brett A. Collingwood, (bac@sequent.com) TABLE | G
+- world | about 1996-2001 | PalmWorld v1.1 The World in your Palm Contents | L
+- siteswap | about 1996-2001 | file name only, no description | N
+- pneko2 | about 1996-2001 | file name only, no description | G
+- dotnote | about 1996-2001 | file name only, no description | G
+- beep | about 1996-2001 | file name only, no description | A
+- battery | about 1996-2001 | file name only, no description | A
+- ti v19 | about 1996-2001 | Countdown & Timer V1.9 March 1998  Description | T
+- commute | about 1996-2001 | Commute is THE application for the Palm Pilot for | K?
+- fcalc | about 1996-2001 | FCalc Beta Copyright 1996 Russell Y. Webb  Use | L
+- schedule | about 1996-2001 | Schedule 1.7 The author of this program take no | T
+- remotecommanderpilot | about 1996-2001 | file name only, no description | N
+- ghelp16 | about 1996-2001 | Graffiti Help Version 1.6 Copyright (c) 1996,97 Bill Kirby | A
+- alcalc | about 1996-2001 | ALCALC - Al Weiner's Calculator Version 0.0.117, 16 Sept | L
+- scrib23 | about 1996-2001 | * * * Scribble 2.3 * * * | L
+- tmilltry | about 1996-2001 | Installing ThoughtMill(tm) Trial Version The ThoughtMill Trial Version will | L
+- flash | about 1996-2001 | Files In This Archive: flash.prc - the Pilot executable | N
+- pilotce | about 1996-2001 | file name only, no description | N
+- babeli | about 1996-2001 | Babel Encryption Utility Documentation  IMPORTANT NOTICE FOR USERS | L
+- alog | about 1996-2001 | README for Alog Vehicle Logbook for PalmPilot. V1.0.1 | T
+- athcalc | about 1996-2001 | file name only, no description | N
+- skpad101 | about 1996-2001 | ATTENTION  Source code to this and other applications | L
+- tccalc | about 1996-2001 | TC Calc for the Palm Pilot Personal & | N
+- pdos | about 1996-2001 | file name only, no description | B
+- macros | about 1996-2001 | Pilot Shortcuts - October 18, 1996 -Macros creates Shortcuts | A
+- random | about 1996-2001 | file name only, no description | N
+- pilvideo | about 1996-2001 | Introduction  ShowVU is a generator of codes generally | U
+- tccp | about 1996-2001 | file name only, no description | N
+- plonk | about 1996-2001 | file name only, no description | G
+- bugme24 | about 1996-2001 | Welcome to BugMe! Version 2.4  (For latest changes | T
+- m3 | about 1996-2001 | M3 // //version 1.0 //(c)1998 Edmund Seto //All | N
+- bigtip2u | about 1996-2001 | file name only, no description | L
+- dguppie | about 1996-2001 | Digi-Guppie v0.5 Readme This is the readme file that | G
+- pager | about 1996-2001 | file name only, no description | N
+- eggtimer | about 1996-2001 | EggTimer v1.1 copyright 1997 Mark Engelberg EggTimer is shareware | L
+- redo | about 1996-2001 | file name only, no description | N
+- q paint | about 1996-2001 | q paint | L
+- superpad | about 1996-2001 | file name only, no description | L
+- bmeter | about 1996-2001 | BMeter 1.1 Copyright Dovcom, 1996 All Rights Reserved BMeter | N
+- tunef11 | about 1996-2001 | ATTENTION  Source code to this and other applications | L
+- mcsl | about 1996-2001 | Manhattan Cross Street Locator v0.1 Instructions: 1 Pick Avenue | A
+- postcalc | about 1996-2001 | PostCalc 0.5 (beta) Copyright(c) 1996, Dovcom All Rights Reserved | L
+- hrtcalc | about 1996-2001 | Heart Calc is a simple application for the 3Com | L
+- fitness | about 1996-2001 | file name only, no description | L
+- visca | about 1996-2001 | VISCA Control for the Pilot/PalmPilot/WorkPad 02/04/98 Gary Lorensen | N
+- fillup | about 1996-2001 | Fill Up V1.2  New in version 1.2 | T
+- digipet | about 1996-2001 | file name only, no description | G
+- light | about 1996-2001 | file name only, no description | A
+- pa v10 | about 1996-2001 | Palm Angle V1.0:  With this program you can | N
+- pilotp10 | about 1996-2001 | file name only, no description | L
+- ypfile | about 1996-2001 | file name only, no description | N
+- pregcalc | about 1996-2001 | Read Me for PregCalc, by Michael Hutchens Thanks very | L
+- ebony10 | about 1996-2001 | ATTENTION  Source code to this and other applications | G
+- simpledb | about 1996-2001 | >>>>>>>>>>>>>>>>>>>>  This freeware application is brought to | N
+- tiktok | about 1996-2001 | file name only, no description | G
+- tamar091 | about 1996-2001 | T A M A R - the Hebrew | N
+- tip | about 1996-2001 | TipMaster for Pilot  Copyright 1997 Thruput Data Systems | L
+- ohm | about 1996-2001 | The Grand Design presents... Ohm A resistor color code | N
+- math | about 1996-2001 | file name only, no description | L
+- dtg | about 1996-2001 | Days To Go! v1.0 - a shareware date calculator | T
+- mmplay1 | about 1996-2001 | file name only, no description | B
+- nicd | about 1996-2001 | file name only, no description | N
+- uptime | about 1996-2001 | Uptime V0.9 (c) 1997 Gabe Dalbec Keep track of | A
+- dates | about 1996-2001 | file name only, no description | L
+- moon15 | about 1996-2001 | file name only, no description | L
+- morse | about 1996-2001 | file name only, no description | N
+- atool | about 1996-2001 | file name only, no description | N
+- penduen | about 1996-2001 | file name only, no description | L
+- areacode | about 1996-2001 | file name only, no description | A
+- clipview | about 1996-2001 | file name only, no description | A
+- invert | about 1996-2001 | file name only, no description | A
+- tj | about 1996-2001 | 5 Effect Graphics-ASM-Source V1.1: V1.1 : The Modul beam.mac | N
+- psnk | about 1996-2001 | file name only, no description | G
+- tradingcard | about 1996-2001 | file name only, no description | G
+- abacus | about 1996-2001 | Abacus 1.02 Copyright(c) 1997, Dovcom All Rights Reserved Thank | L
+- maus01 | about 1996-2001 | Maus v0.1  Maus is a little program that | G
+- pocketal | about 1996-2001 | file name only, no description | L
+- sysreset | about 1996-2001 | SysReset 1.0 Introduction  SysReset performs a soft reset | A
+- hexcalc | about 1996-2001 | file name only, no description | L
+- digichek | about 1996-2001 | file name only, no description | N
+- biotables | about 1996-2001 | Application: BIO TABLES Platform: USR/3COM Palm Pilot Author: Chris | N
+- aircalc | about 1996-2001 | file name only, no description | N
+- cacalc | about 1996-2001 | file name only, no description | N
+- pilcvt | about 1996-2001 | Pilot Convert 2.0a Copyright 1997 by John Preston By | L
+- sc v24 | about 1996-2001 | Sun Compass V2.4: What is new in Version 2.4 | N
+- amtrial | about 1996-2001 | file name only, no description | N
+- travclck | about 1996-2001 | Travel Alarm Clock  Version 1.3.0 Shareware: $5.00 This | L
+- sort | about 1996-2001 | file name only, no description | L
+- pilototp | about 1996-2001 | file name only, no description | L
+- kalk | about 1996-2001 | file name only, no description | L
+- doodle | about 1996-2001 | file name only, no description | L
+- flashcard | about 1996-2001 | file name only, no description | L
+- ic | about 1996-2001 | file name only, no description | N
+- palmdraw | about 1996-2001 | file name only, no description | L
+- eetoolkit | about 1996-2001 | The Grand Design presents... EEToolkit A reference toolkit for | N
+
+## 3. All About Symbian, all application reviews in its index
+
+Seventeen reviews in the index are about a whole telephone or firmware and are left out. Years are an estimate from the telephones named (about 2002 to 2013); the first words of a review do not always say what the program did, and those rows were coded from the title.
+
+- Google HD Browser | reviewed about 2002-2013 | review opens: I've talked in the past about bookmarking specific URLs | L
+- MeeRun Sports Tracker | reviewed about 2002-2013 | review opens: The market for sports trackers is increasingly competitive, with | L
+- ViewRanger GPS | reviewed about 2002-2013 | review opens: It's fair to say that ViewRanger has come a | L
+- Audio Recorder Pro | reviewed about 2002-2013 | review opens: It's all very well having 'Voice recorder' built into | L
+- QuasarMX | reviewed about 2002-2013 | review opens: Symbian's Music Player is now pretty good for most | N
+- Nokia Car Mode | reviewed about 2002-2013 | review opens: It's a fair cop, Nokia Car Mode has been | A
+- Screenlock FX | reviewed about 2002-2013 | review opens: If you're a phone geek, customising one's smartphone is | A
+- SkyFiles Pro | reviewed about 2002-2013 | review opens: We all know how useful it can be to | N
+- qooSystem | reviewed about 2002-2013 | review opens: Calling all power users, if you're interested having a | N
+- Smart Planetarium | reviewed about 2002-2013 | review opens: Astronomy is an app genre that thankfully never seems | L
+- Qype | reviewed about 2002-2013 | review title only | L
+- cuteTube | reviewed about 2002-2013 | review title only | L
+- SPB Shell 3D | reviewed about 2002-2013 | review title only | L
+- QooRSS | reviewed about 2002-2013 | review title only | L
+- SkyMap | reviewed about 2002-2013 | review title only | L
+- Symbian scientific calculators (Qcal, CalQtlator, Calc Pro) | reviewed about 2002-2013 | review title only | N
+- Tune It | reviewed about 2002-2013 | review title only | L
+- The Guardian | reviewed about 2002-2013 | review title only | L
+- Podmaster | reviewed about 2002-2013 | review title only | L
+- LockScreen | reviewed about 2002-2013 | review title only | A
+- Stellarium Mobile | reviewed about 2002-2013 | review title only | L
+- Toshl Finance | reviewed about 2002-2013 | review opens: Sooner or later we all need to keep an | T
+- Poddi Podcatcher | reviewed about 2002-2013 | review opens: When it comes to obtaining podcasts (podcatching), the options | L
+- Neatly | reviewed about 2002-2013 | review opens: Good news for Twitter fans – a new Symbian | T
+- Shortcuts - assigning keyboard combinations on E7, N97 and C6-00 | reviewed about 2002-2013 | review opens: Look away touchscreen-only users, Shortcuts is designed for Symbian | A
+- Sophie Cam | reviewed about 2002-2013 | review opens: Regardless of my own feelings on these social utilities | L
+- QooCalendar and QooClock Widgets | reviewed about 2002-2013 | review opens: As successive versions of Symbian touch interfaces have emerged | T
+- Stoppola | reviewed about 2002-2013 | review opens: Stoppola isn't the only time lapse tool on Symbian | L
+- qooBattery | reviewed about 2002-2013 | review opens: We all know Symbian has the best the power | N
+- FastTube | reviewed about 2002-2013 | review opens: Choice is never a bad thing and that's why | L
+- PhoNetInfo | reviewed about 2002-2013 | review opens: The batteries in Nokia's smartphone range continue to improve | N
+- Camera Lover Pack | reviewed about 2002-2013 | review opens: Informed sources claim that the developers of this little | L
+- Watermark Photo | reviewed about 2002-2013 | review opens: Yes, it's another in Harald Meyer's long line of | L
+- Davi | reviewed about 2002-2013 | review opens: Symbian veterans will recall that support for WebDAV was | L
+- Extra Buttons | reviewed about 2002-2013 | review opens: It has been a long time since I allowed | A
+- Tweetian | reviewed about 2002-2013 | review opens: Just when we thought we'd seen every Twitter client | P
+- Notekeeper | reviewed about 2002-2013 | review opens: Available either in 10 day trial form or for | L
+- Thumbnail Folders | reviewed about 2002-2013 | review opens: In my last review , I looked at an | A
+- PhotoFunia | reviewed about 2002-2013 | review opens: I'm not a lover of cute and cuddly image | L
+- Tasks Widget | reviewed about 2002-2013 | review opens: The unique Swipe UI of the MeeGo Harmattan-powered Nokia | T
+- Review roundup: QR code readers | reviewed about 2002-2013 | review opens: Predating NFC in mainstream use by a year or | A
+- Blaving | reviewed about 2002-2013 | review opens: Blaving is an "audio social network", and according to | P
+- AA Breakdown & Traffic | reviewed about 2002-2013 | review opens: The balance between an application simply being an on-device | L
+- Dropian | reviewed about 2002-2013 | review opens: After our Top Five File Management Apps list, commenters | L
+- Blob | reviewed about 2002-2013 | review opens: After our Top Five Blogging Tools , we had | G
+- Parus Pomodoro | reviewed about 2002-2013 | review opens: Trying to remain productive is the enemy of many | T
+- NSR Reader | reviewed about 2002-2013 | review opens: Finding the ideal PDF reader has been an ongoing | L
+- SCam | reviewed about 2002-2013 | review opens: "Why on earth does the Symbian world need yet | L
+- MeeBible | reviewed about 2002-2013 | review opens: Getting a useable copyright-free version of The Bible onto | L
+- SugarSync | reviewed about 2002-2013 | review opens: When it comes to mobile-accessible cloud-synced file backup, Dropbox | A
+- Ionic | reviewed about 2002-2013 | review opens: Smartphones and e-book readers are one of those technological | L
+- PhotoPatcher | reviewed about 2002-2013 | review opens: Somewhat bizarrely being yet another application with two names | L
+- Slice Ice! | reviewed about 2002-2013 | review opens: If you like your birds to be less angry | G
+- Noise Autofix | reviewed about 2002-2013 | review opens: You know me, Mr Smartphone Photography - and you'll | L
+- Picsel Smart Office | reviewed about 2002-2013 | review opens: Just because Quickoffice comes pre-installed on Symbian doesn’t automatically | L
+- Cheat Sheet | reviewed about 2002-2013 | review opens: Anyone who has studied maths will remember what it’s | N
+- Alt Reader | reviewed about 2002-2013 | review opens: Portable Document Format (PDF) may not be an open | L
+- LiveJournal | reviewed about 2002-2013 | review opens: Symbian Bloggers are in for a treat – after | P
+- FlickrUp | reviewed about 2002-2013 | review opens: Flickr is the photo sharing site of choice for | P
+- Symeo | reviewed about 2002-2013 | review opens: YouTube is the Web’s biggest video sharing service | P
+- Coloring Fun | reviewed about 2002-2013 | review opens: Way back in the last decade, around 2003 or | G
+- Star Chart | reviewed about 2002-2013 | review opens: If you’re an aspiring astronomer but never get a | A
+- CNN app for Symbian | reviewed about 2002-2013 | review opens: Getting the latest news is one of the most | G
+- Lloyds TSB Mobile Banking | reviewed about 2002-2013 | review opens: Mobile banking seems to be one of the last | U
+- CutePress | reviewed about 2002-2013 | review opens: WordPress is one of the most popular blogging platforms | P
+- Tweeties | reviewed about 2002-2013 | review opens: Symbian already has a wealth of options for accessing | P
+- Darts Scorer | reviewed about 2002-2013 | review opens: You may remember the developer's name from Mobile Darts | N
+- HDR Pro Camera | reviewed about 2002-2013 | review opens: You may remember that I reviewed the rather limited | L
+- Rush Hour | reviewed about 2002-2013 | review opens: It's not often I highlight a theme here on | L
+- Decibel Meter | reviewed about 2002-2013 | review opens: Either Christmas is season for small utilities or perhaps | A
+- smartEQ | reviewed about 2002-2013 | review opens: It's all very well having 'Equaliser' presets in Symbian's | L
+- 3D Photo Camera | reviewed about 2002-2013 | review opens: Maybe I'm just rubbish at making 3D photos. Or | L
+- Facebook on Symbian, a seven way roundup (facinate, fMobi, Nokia Social, Borg, Facial, Kasvopus, Gravity) | reviewed about 2002-2013 | review opens: Here's the very latest, December 2011 update to my | P
+- RamInfo | reviewed about 2002-2013 | review opens: Yes, yes, I know the OS is supposed to | A
+- Battery Info | reviewed about 2002-2013 | review opens: Battery Info isn't the first utility that aims to | A
+- National Geographic Photo Tips | reviewed about 2002-2013 | review opens: Billed with "Legendary National Geographic photographers guide and inspire | L
+- Hear and Write | reviewed about 2002-2013 | review opens: Voice to text is one of the latest big | L
+- Fuel Manager | reviewed about 2002-2013 | review opens: Yes, yes, talk about mundane - apps to log | T
+- Rail Tickets | reviewed about 2002-2013 | review opens: You know the feeling: you're on a bus or | N
+- TvPyx | reviewed about 2002-2013 | review opens: There’s never anything on the TV is there? That | K
+- Facebook Album Sync | reviewed about 2002-2013 | review opens: Data siloing is a persistent problem with some Internet | P
+- BuBue Book Reader | reviewed about 2002-2013 | review opens: Reading e-books on Symbian is still something that is | L
+- Gutenberg | reviewed about 2002-2013 | review opens: While Symbian users are STILL waiting for a Kindle | L
+- Drawbar Organ | reviewed about 2002-2013 | review opens: So you want a Hammond organ in your phone? | L
+- Facelock | reviewed about 2002-2013 | review opens: Part of Nokia World 2010 was the Nokia Innovators | A
+- Toozla | reviewed about 2002-2013 | review opens: While it won't replace local knowledge and a friendly | K
+- Voice Translate Pro | reviewed about 2002-2013 | review opens: Writing a comprehensive language translation application is a lot | L
+- Folder Gallery | reviewed about 2002-2013 | review opens: Viewing photos on a phone is something that we | L
+- SPB Wireless Monitor | reviewed about 2002-2013 | review opens: Mobile data is an expensive resource unless you have | A
+- MagicPhotos | reviewed about 2002-2013 | review opens: 'Magic' photo retouchers aren't unknown, even on Symbian, but | L
+- ShaderFX Photo | reviewed about 2002-2013 | review opens: Another month, another photographic application from the hardware whizz | L
+- YourTube Pro | reviewed about 2002-2013 | review opens: Now here's a category of application which shouldn't really | L
+- Radio (Intersect World) | reviewed about 2002-2013 | review opens: Sometimes it helps to go back to basics. There | L
+- Live Cams | reviewed about 2002-2013 | review opens: I'm a sucker for a good webcam portal. Partly | G
+- 4squick | reviewed about 2002-2013 | review opens: Time for another social media client in the shape | P
+- JoikuSpot Premium | reviewed about 2002-2013 | review opens: With pervasive Internet something that we've all become accustomed | L
+- gNewsReader | reviewed about 2002-2013 | review opens: Google Reader is a blogger’s best friend. However, there | L
+- Cam Measure | reviewed about 2002-2013 | review opens: As a maths scholar myself, I do love it | N
+- SymNote | reviewed about 2002-2013 | review opens: Given that smartphones have supplanted PDAs, they need to | L
+- SpiritLevel Qt | reviewed about 2002-2013 | review opens: Despite being programmed by "STeVE's Apps" this little utility | A
+- AllSport GPS | reviewed about 2002-2013 | review opens: It's a small software scene, but the "recording your | N
+- VLC Remote | reviewed about 2002-2013 | review opens: Video LAN Client, known as VLC, is the Swiss | L
+- Life Journal | reviewed about 2002-2013 | review opens: Life Journal, from Neusoft Mobile, promises to be your | N
+- Magnify | reviewed about 2002-2013 | review opens: You've got to love lateral thinking when it comes | A
+- Facebook Sync and Contact Photo Sync | reviewed about 2002-2013 | review opens: Contact images are taken for granted these days, but | P
+- Metronome(s) | reviewed about 2002-2013 | review opens: Five reviews in one, I look at the range | L
+- Nokia 3D World Gaze | reviewed about 2002-2013 | review opens: Still, technically, in 'beta', and strictly for the graphics-accelerated | L
+- Deezer | reviewed about 2002-2013 | review opens: Here comes (yet) another streaming music application. It does | L
+- Toad FTP | reviewed about 2002-2013 | review opens: File Transfer Protocol, or FTP for short, is an | L
+- Wall Street Journal | reviewed about 2002-2013 | review opens: The Wall Street Journal is a well known publication | L
+- GoToMenu | reviewed about 2002-2013 | review opens: The Nokia N9's SwipeUI is probably the biggest user | L
+- One Contact | reviewed about 2002-2013 | review opens: Home screens are all about customising the user interface | L
+- I want to be a Pirate | reviewed about 2002-2013 | review opens: Smartphone apps aren't just for grown-ups, as Genera Mobile | G
+- Quick Milk | reviewed about 2002-2013 | review opens: To Do applications have always been popular in portable | T
+- Mobiflock | reviewed about 2002-2013 | review opens: Parental control software has been around for years on | N
+- Astroller | reviewed about 2002-2013 | review opens: If you've ever looked skyward at night and wondered | L
+- SymPaper | reviewed about 2002-2013 | review opens: Read It Later is a service which allows you | A
+- Grand Piano | reviewed about 2002-2013 | review opens: With a large multi-touch-enabled touchscreen, there's absolutely no reason | L
+- DocScanner Qt | reviewed about 2002-2013 | review opens: When it comes to keeping a record of a | L
+- Wide Wallpaper | reviewed about 2002-2013 | review opens: Having reviewed Pano Wallpaper Pro yesterday, a commenter pointed | A
+- Simple IRC | reviewed about 2002-2013 | review opens: Is there still a place in the world for | L
+- Pano Wallpaper Pro | reviewed about 2002-2013 | review opens: You may remember that David reviewed Pano Wallpaper a | A
+- World Rally Championship | reviewed about 2002-2013 | review opens: In this video review we take a look at | G
+- Folder Icon | reviewed about 2002-2013 | review opens: Symbian has long supported the use of custom folders | A
+- ShutterPro Premium | reviewed about 2002-2013 | review opens: Fresh from add-on application Camera Pro , we have | L
+- McDonalds Finder | reviewed about 2002-2013 | review opens: There are huge applications, sprawling labyrinths of functions, coupled | U
+- Wynn Las Vegas | reviewed about 2002-2013 | review opens: If there's anything that the Las Vegas hotels are | U
+- Sleep Maker | reviewed about 2002-2013 | review opens: The idea of helping yourself to get to sleep | A
+- 2Do | reviewed about 2002-2013 | review opens: I'm always on the lookout for a good To-Do | T
+- The Post Office | reviewed about 2002-2013 | review opens: Well, what do you know? The Post Office, a | U
+- BabyFeed | reviewed about 2002-2013 | review opens: An archetypal third party application, BabyFeed runs on all | T
+- CameraBag | reviewed about 2002-2013 | review opens: Have you ever looked over at third party camera | L
+- Trainline Tickets | reviewed about 2002-2013 | review opens: Coming from the Trainline website - which acts as | N
+- Soundtracker Radio | reviewed about 2002-2013 | review opens: Okay, Soundtracker Radio is an interesting one. It's another | L
+- Glastonbury 2011 | reviewed about 2002-2013 | review opens: Back when T.Rex played the first Glastonbury Festival of | G
+- T-Fileman vs X-plore | reviewed about 2002-2013 | review opens: Here's a tricky sell. Creating a file manager utility | L
+- 101 Big Sound Buttons | reviewed about 2002-2013 | review opens: This is going to seem an awfully trivial application | G
+- Flowd | reviewed about 2002-2013 | review opens: We have social networks for location, social networks for | P
+- Global Subway | reviewed about 2002-2013 | review opens: I'm a bit of trainspotter. Not in the sense | L
+- Weather HD | reviewed about 2002-2013 | review opens: [New review June 2011] Weather HD has made a | L
+- Business Calendar | reviewed about 2002-2013 | review opens: When it comes to calendar applications, we Symbian users | T
+- Mopedi and Mopedi Places | reviewed about 2002-2013 | review opens: Wikipedia is a wonderful thing. It is the culmination | K?
+- Medica Medication Reminder | reviewed about 2002-2013 | review opens: We all have to take medication sometimes. Remembering when | T
+- Horus | reviewed about 2002-2013 | review opens: Given the inherent limitations of mobile devices, RSS (feeds) | L
+- Britain's Got Talent | reviewed about 2002-2013 | review opens: In the depths of winter, ITV subject the United | G
+- CameraFX | reviewed about 2002-2013 | review opens: There's no doubting that Harald Meyer is the king | L
+- Pocket View | reviewed about 2002-2013 | review opens: There's some wonderful photography on the Internet, uploaded from | B
+- DropML | reviewed about 2002-2013 | review opens: Just like the proverbial bus service, yet another unofficial | L
+- Molome | reviewed about 2002-2013 | review opens: Making the most of photos captured on your phone | P
+- Elderly Care | reviewed about 2002-2013 | review opens: Getting old is something that (hopefully) happens to all | N
+- Parking 2 | reviewed about 2002-2013 | review opens: Come on, we've all been there. It's a day | A
+- NewsFlow | reviewed about 2002-2013 | review opens: Google Reader is a blogger's best friend. For Symbian | L
+- Tunerific 2.0 | reviewed about 2002-2013 | review opens: One of the signs of the coming together of | L
+- cuteBox | reviewed about 2002-2013 | review opens: Cloud storage (web based file hosting) has become an | L
+- Coming Next (follow up) | reviewed about 2002-2013 | review opens: At the end of last year David reviewed Coming | T
+- Favourite Apps | reviewed about 2002-2013 | review opens: One of the most popular widgets for the homescreens | A
+- Eurovision: The People's Panel | reviewed about 2002-2013 | review opens: Eurovision is nearly here, and everyone is asking who | G
+- WhatsApp Messenger | reviewed about 2002-2013 | review opens: In the age of smartphone applications, it's easy to | P
+- Night of the Living Dead streaming video | reviewed about 2002-2013 | review opens: Time to grab your pop-corn and prepare to hide | G
+- Wikiquotes | reviewed about 2002-2013 | review opens: We've all heard of Wikipedia, but have you heard | G
+- Nokia Trailers | reviewed about 2002-2013 | review opens: Film trailers seem to be the standard way of | G
+- Physics Reference | reviewed about 2002-2013 | review opens: Physics is everywhere, whether you realise it or not | N
+- Sleep Machine - Thunderstorms | reviewed about 2002-2013 | review opens: Having trouble getting off to sleep is something that | A
+- Layar Reality Browser | reviewed about 2002-2013 | review opens: Started in Amsterdam in 2009, Layar is an award | L
+- CoverUp | reviewed about 2002-2013 | review opens: Buying music isn’t just an audio experience. For as | A
+- WeatherBug | reviewed about 2002-2013 | review opens: WeatherBug is a big name in weather - just | L
+- SymFTP | reviewed about 2002-2013 | review opens: Sometimes, we all have to deal with file transfers | L
+- Photo 3D | reviewed about 2002-2013 | review opens: How to create the illusion of 3D without 3D | L
+- Different Tack | reviewed about 2002-2013 | review opens: Different Tack is a Twitter client with a twist | L
+- Socially | reviewed about 2002-2013 | review opens: Need more Facebook, Twitter, LinkedIn and FourSquare from your | P
+- IM for Nokia | reviewed about 2002-2013 | review opens: Adding to its range of services, Nokia’s multi-platform Instant | P
+- Poynt | reviewed about 2002-2013 | review opens: From Ovi Maps to Google Maps to Here and | K?
+- ESPN F1 | reviewed about 2002-2013 | review opens: With the start of the Formula 1 season now | G
+- First Aid Box | reviewed about 2002-2013 | review opens: First Aid skills are something that everyone should have | L
+- Elements Touch | reviewed about 2002-2013 | review opens: For the scholarly amongst us, one genre of mobile | N
+- TrainTimes | reviewed about 2002-2013 | review opens: Applications which dynamically pull live data from the real | N
+- ColorizIt | reviewed about 2002-2013 | review opens: Colorising photos for dramatic effect is an idea that's | L
+- Pocket Lock | reviewed about 2002-2013 | review opens: Are you getting tired of pulling the slider on | A
+- CameraPro N8 | reviewed about 2002-2013 | review opens: The Nokia N8 is surely enough camera for anyone | L
+- Gmail Apps Browser | reviewed about 2002-2013 | review opens: The good thing about Google services is that you | L
+- FootFeed | reviewed about 2002-2013 | review opens: FootFeed is an application for Symbian^3 phones that answers | G
+- Pano Wallpaper | reviewed about 2002-2013 | review opens: Pano Wallpaper is a new Qt application which will | A
+- SPB Time | reviewed about 2002-2013 | review opens: You can already tell the time with your smartphone | A
+- The Perfect Egg | reviewed about 2002-2013 | review opens: Now, don't laugh. For the attention-distracted and culinary-challenged among | K?
+- PhoneTorch N8 | reviewed about 2002-2013 | review opens: As you may know, I'm a fan of Xenon | A
+- Tepilo | reviewed about 2002-2013 | review opens: How about buying or selling a house on your | U
+- quickNet | reviewed about 2002-2013 | review opens: quickNet is a simple application designed to help you | A
+- HDR Photo Camera | reviewed about 2002-2013 | review opens: Despite having been around as a photographic technique for | L
+- MoodAgent | reviewed about 2002-2013 | review opens: Creating playlists can be something of a chore if | K
+- EpocCam Pro | reviewed about 2002-2013 | review opens: Turning the camera in your Symbian smartphone into a | L
+- IDW Comics | reviewed about 2002-2013 | review opens: While we may not yet have mainstream eBook support | G
+- Shazam on Qt | reviewed about 2002-2013 | review opens: Shazam has been availabl﻿e on Symbian for quite for | L
+- Drum Machine | reviewed about 2002-2013 | review opens: I'm not in general a fan of using a | L
+- FastMotion Time Lapse | reviewed about 2002-2013 | review opens: Time lapse photo capture always used to be a | L
+- Grid | reviewed about 2002-2013 | review opens: Just as Symbian users start to get used to | A
+- TwimGo | reviewed about 2002-2013 | review opens: This might be a shock to many hardcore Symbian | P
+- QuickPanorama PRO Symbian3 | reviewed about 2002-2013 | review opens: For anyone wanting to create panorama photographs on their | L
+- ECB Cricket | reviewed about 2002-2013 | review opens: The latest in Nokia's collaboration with third party content | N
+- New Year Resolutions / 2011 Resolution Reminder | reviewed about 2002-2013 | review opens: January, the time of year when we all hope | T
+- Aupeo internet radio streaming | reviewed about 2002-2013 | review opens: There’s rather a lot of online radio out there | L
+- BlogRadio | reviewed about 2002-2013 | review opens: A year or so ago I had an epiphany | K
+- Coming Next | reviewed about 2002-2013 | review opens: The Symbian Calendar is lacking a good old agenda | T
+- Dukto | reviewed about 2002-2013 | review opens: Sometimes you need something that just works - no | L
+- Currencies Touch | reviewed about 2002-2013 | review opens: Offscreen are a company who have a veritable armada | A
+- NDrop (and other ways of accessing Dropbox) | reviewed about 2002-2013 | review opens: Dropbox is one of the most popular cloud storage | L
+- Friendchat | reviewed about 2002-2013 | review opens: One of the elements to Facebook that I use | P
+- iSpyCams | reviewed about 2002-2013 | review opens: I'm a sucker for webcams - being able to | G
+- Trill | reviewed about 2002-2013 | review opens: One of the more interesting tweets, as the N8 | L
+- Tap2It (TapSearch) | reviewed about 2002-2013 | review opens: Tap2it doesn’t sound very descriptive in the Ovi Store | A
+- NuevaSync | reviewed about 2002-2013 | review opens: Keeping one's device in sync with calendar and contacts | L
+- Toodledo Slim | reviewed about 2002-2013 | review opens: Toodledo is an online task manager with a vast | T
+- Formula 1 Timing App | reviewed about 2002-2013 | review opens: If you're going to be up (like me) at | G
+- eBuddy Mobile Messenger | reviewed about 2002-2013 | review opens: Forget your social networks and website-based “I’m your best | P
+- *Spark | reviewed about 2002-2013 | review opens: *Spark is another in a long line of “new | L
+- Foursquare | reviewed about 2002-2013 | review opens: Sitting in the recent Nokia World keynote, I spotted | P
+- nUnlock | reviewed about 2002-2013 | review opens: ThinkChange's nUnlock is a nice little utility application and | A
+- EchoEcho | reviewed about 2002-2013 | review opens: EchoEcho is a new cross-platform "where are you?" application | P
+- Data Monitor | reviewed about 2002-2013 | review opens: Do you have a monthly, weekly or even daily | A
+- Pixelpipe Send and Share | reviewed about 2002-2013 | review opens: David Gilson reviews the free Pixelpipe Send and Share | L
+- Webwag Mobile | reviewed about 2002-2013 | review opens: Ewan takes a look at 'a new Internet experience' | L
+- Symbian Foursquare | reviewed about 2002-2013 | review opens: With a new Foursquare app available for S60 5th | P
+- Locago | reviewed about 2002-2013 | review opens: Ewan Spence takes a look at Locago. A location | L
+- Touchnote | reviewed about 2002-2013 | review opens: For all the internet connectivity, software, shiny themes and | L
+- Wikitude | reviewed about 2002-2013 | review opens: Steve Litchfield takes Wikitude, the ambitious augmented reality browser | L
+- Track and Protect 2 | reviewed about 2002-2013 | review opens: Rafe reviews the updated version 2 of Klomptek's Track | A
+- SyncLion | reviewed about 2002-2013 | review opens: For years, there has been no easy and convenient | L
+- HandyPaint | reviewed about 2002-2013 | review opens: We've all seen the semi-viral videos, where someone (apparently) | L
+- Bolt Browser | reviewed about 2002-2013 | review opens: David Gilson looks in depth at Bolt, a Java | L
+- Sports Tracker / Polar WearLink with Bluetooth transmitter | reviewed about 2002-2013 | review opens: Steve Litchfield dons his sports gear and trials the | L
+- Nimbuzz | reviewed about 2002-2013 | review opens: Ewan surveys the freeware multi-service chat and calling client | P
+- Time Chime | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 12:53 | A
+- Moove | reviewed about 2002-2013 | review opens: Ewan investigates Moove, a unique music playback utility for | P
+- Endomondo | reviewed about 2002-2013 | review opens: Sports Tracker isn't the only game in town when | L
+- Egg Timer Touch | reviewed about 2002-2013 | review opens: David Gilson goes in search of the perfect 'egg' | A
+- Sticky Notes Review | reviewed about 2002-2013 | review opens: David Gilson looks at this productivity novelty.... # Posted | T
+- Alice's Adventures in Wonderland | reviewed about 2002-2013 | review opens: David Gilson sneeks a peek at a couple of | G
+- PDF+ Standard Edition | reviewed about 2002-2013 | review opens: # Posted by David in Reviews // Comments 16:54 | L
+- Wordpress for Nokia | reviewed about 2002-2013 | review opens: Ewan girds his sporran and risks valuable C: disk | P
+- Mobbler | reviewed about 2002-2013 | review opens: If you're into music discovery in a big way | L
+- Spotify Premium | reviewed about 2002-2013 | review opens: David Gilson dips into his wallet to subscribe to | L
+- Friends Birthday | reviewed about 2002-2013 | review opens: Launched in the Ovi Store (as freeware) is 'Friends | T
+- TouchCalc Lite | reviewed about 2002-2013 | review opens: The calculator genre has been a popular one in | L
+- Snaptu | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 20:32 | L
+- SMS Chat | reviewed about 2002-2013 | review opens: David Gilson reviews SMS Chat, an SMS manager application | P
+- Television | reviewed about 2002-2013 | review opens: Ewan takes a look at a new 'TV' system | L
+- Rseven (beta) - online mobile backup/sync | reviewed about 2002-2013 | review opens: David Gilson and Panashe Ngwerume review the new Rseven | K
+- eReader | reviewed about 2002-2013 | review opens: Ewan snuggles up in his favourite chair by the | L
+- Track and Protect | reviewed about 2002-2013 | review opens: Rafe takes a look at Track and Protect | A
+- Magic Message Manager | reviewed about 2002-2013 | review opens: Guest author Julian Grail takes on a review of | L
+- SPB Weather | reviewed about 2002-2013 | review opens: In this review, Ewan takes a look at SPB | L
+- Tube Map | reviewed about 2002-2013 | review opens: How do you find your way around the London | L
+- Psiloc World Traveler | reviewed about 2002-2013 | review opens: Ewan takes a tour round Psiloc's World Traveler, competing | L
+- iSearch Widget | reviewed about 2002-2013 | review opens: Where are you going to click to do your | A
+- Mind (Mind Mapper) | reviewed about 2002-2013 | review opens: Paper or phone... paper or phone... there's only one | N
+- Opera Mobile 10 (beta) | reviewed about 2002-2013 | review opens: Ewan Spence looks at the 'new' native S60 web | L
+- Vlingo | reviewed about 2002-2013 | review opens: Steve looks at a novel 'voice to everything' solution | A
+- Playlist DJ | reviewed about 2002-2013 | review opens: Rafe takes a quick look at PlaylistDJ. # Posted | L
+- Kinoma Play | reviewed about 2002-2013 | review opens: How about a new way to look at, integrate | L
+- Tweets60 | reviewed about 2002-2013 | review opens: Guest author David Gilson provides a brief look at | L
+- N97Compass | reviewed about 2002-2013 | review opens: Where is North? Can your phone tell you? Yes | A
+- Check Flights | reviewed about 2002-2013 | review opens: Ewan takes a quick look at Cellcity's Check Flights | L
+- Mundu Radio | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // 1 Comment | L
+- Mobile Task Manager | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 10:45 | A
+- Autorama (Photorama) | reviewed about 2002-2013 | review opens: Are you a panorama sort of person and do | L
+- Spb TV | reviewed about 2002-2013 | review opens: Steve Litchfield looks at the latest mobile TV sensation | L
+- Twittix | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 22:21 | P
+- Gravity | reviewed about 2002-2013 | review opens: Many moons ago, we all used IRC - and | P
+- Handy Shopper (S60 5th Edition) | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 06:26 | T
+- Twim | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 16:48 | P
+- T9Nav | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 10:24 | A
+- ProfiMail v3 | reviewed about 2002-2013 | review opens: Ewan looks at the brand new version 3 of | L
+- Handy Shell | reviewed about 2002-2013 | review opens: Since the dawn of time (ok, about 1995), developers | A
+- Resco Photo Viewer | reviewed about 2002-2013 | review opens: The fledgling Resco Image Viewer was reviewed by Ewan | L
+- Kyte.TV Mobile Producer | reviewed about 2002-2013 | review opens: Ewan back-fills our review section with a detailed look | P
+- ProfiMail | reviewed about 2002-2013 | review opens: Nick Anstee tells his own email story and ends | L
+- Strands Social Music Player | reviewed about 2002-2013 | review opens: If music be the glue that holds nations together | P
+- Shazam ID | reviewed about 2002-2013 | review opens: Ewan, Mr AAS music himself, and with the discography | L
+- Mobbler | reviewed about 2002-2013 | review opens: Have your mobile phone tell a big Orwellian database | L
+- GSync | reviewed about 2002-2013 | review opens: New writer Tim Salmon brings us a review of | L
+- ABBYY Business Card Reader | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 11:51 | N
+- DreamLife - The Life Information Manager? | reviewed about 2002-2013 | review opens: # Posted by Asri in Reviews // Comments 06:23 | T
+- CoPilot 7 | reviewed about 2002-2013 | review opens: Luke Barton looks at the CoPilot 7 satellite navigation | L
+- Hi-n-Bye | reviewed about 2002-2013 | review opens: Answer your calls with a wave of your hand? | K?
+- WorldMate Professional | reviewed about 2002-2013 | review opens: Ewan reviews MobiMate's WorldMate and finds an essential travel | L
+- ROUTE 66 Mobile 8 | reviewed about 2002-2013 | review opens: Guest writer Arjen Broeze has been trialling ROUTE 66 | L
+- Quickoffice UIQ 3 Reboot! | reviewed about 2002-2013 | review opens: # Posted by Asri in Reviews // Comments 11:53 | L
+- Trippo | reviewed about 2002-2013 | review opens: What to do when stuck for words when travelling? | L
+- Shozu (v4) | reviewed about 2002-2013 | review opens: So you've got the best picture or video in | L
+- midomi mobile | reviewed about 2002-2013 | review opens: An inspired idea or a silly novelty? I investigate | L
+- Handy Weather | reviewed about 2002-2013 | review opens: Steve is suitably impressed with Handy Weather, a tool | L
+- Twibble | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 16:58 | P
+- Yahoo! Go Client (v3) | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 00:42 | L
+- JoikuSpot | reviewed about 2002-2013 | review opens: Guest writer Noel Kennedy takes a detailed look at | L
+- RotateMe | reviewed about 2002-2013 | review opens: New writer Andrew Galpin has been testing RotateMe since | A
+- Wavelog | reviewed about 2002-2013 | review opens: While pictures and videos are easy, text blogging from | N
+- GooSync Premium and the search for freedom | reviewed about 2002-2013 | review opens: Steve Litchfield sets off on the road to cloud | L
+- Zyb | reviewed about 2002-2013 | review opens: Zyb allows your mobile phone to sync to a | P
+- Scribbler | reviewed about 2002-2013 | review opens: Got an idea? get it down as fast as | L
+- Nokia Channels | reviewed about 2002-2013 | review opens: Ewan takes a look at Nokia Channels, a media | L
+- Smart Educational Games for S60 3rd Edition Review | reviewed about 2002-2013 | review opens: Smart Educational Games, like many titles nowadays, tries to | G
+- SlingPlayer | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 16:39 | L
+- Quickoffice Premier 5.0 | reviewed about 2002-2013 | review opens: Review update: based on version 5.0.14.2 (December 2007) # | L
+- Nokia Internet Radio | reviewed about 2002-2013 | review opens: 84 # Posted by Steve in Reviews // Comments | L
+- Find On A Map | reviewed about 2002-2013 | review opens: A new service to plot your mobile's location using | L
+- Easy Search for UIQ 3 | reviewed about 2002-2013 | review opens: After waiting for almost a year and a half | A
+- SkyeQuiKey | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 11:21 | A
+- Mippin | reviewed about 2002-2013 | review opens: Application, service, web site - the lines start to | L
+- CorePlayer Mobile for UIQ 3 and S60 3rd Edition | reviewed about 2002-2013 | review opens: Formerly known as The Core Pocket Media Player (TCPMP) | L
+- Pdf+ versus Adobe Reader 2.5 versus Adobe Reader 1.5 | reviewed about 2002-2013 | review opens: Steve Litchfield pits the very latest build of Pdf+ | L
+- Adobe Reader 2.5 | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 10:40 | L
+- WirelessIRC for S60 3rd Edition | reviewed about 2002-2013 | review opens: The return of WirelessIRC to S60 has made a | P
+- 8GB HDD Necessary? Not with SoonR. | reviewed about 2002-2013 | review opens: Guest writer Ricky Cadden reviews SoonR - take all | L
+- Tunin.FM - Streaming Radio on Your S60 device | reviewed about 2002-2013 | review opens: # Posted by Ricky in Reviews // Comments 03:07 | L
+- FreeFlight and Odesys Backgammon - Java and proud of it! | reviewed about 2002-2013 | review opens: Steve Litchfield muses on the Java games scene and | G
+- IM+ vs. Agile - Battle of the Instant Messaging clients | reviewed about 2002-2013 | review opens: Guest writer Ricky Cadden, of Symbian-Guru.com , puts the | P
+- Tracker for S60 3rd Edition | reviewed about 2002-2013 | review opens: Just when a certain non-smartphone made everyone realise how | L
+- Handy Taskman | reviewed about 2002-2013 | review opens: Attila Katona (now a fully fledged AAS staff writer | A
+- Google Mail Client | reviewed about 2002-2013 | review opens: Google's dedicated Java midp client for managing and writing | L
+- Lifeblog | reviewed about 2002-2013 | review opens: Ewan revisits the (now) free Lifeblog on his Nokia | K
+- Projekt, the only REAL outliner for Symbian smartphones | reviewed about 2002-2013 | review opens: Kylom just announced recently the availability of Projekt for | T
+- PhoneBAK | reviewed about 2002-2013 | review opens: Attila reports back on a new security solution for | N
+- DreamConnect 3 for UIQ 3 | reviewed about 2002-2013 | review opens: Many users have been disappointed with the built-in UIQ | L
+- AquaCalendar for UIQ 3 | reviewed about 2002-2013 | review opens: Guest writer Asri al-Baker: The built in UIQ 3 | T
+- Spodtronic | reviewed about 2002-2013 | review opens: Podcasts and Internet Radio in one application? Ewan checks | L
+- Font Magnifier | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 12:09 | A
+- SMS Diary | reviewed about 2002-2013 | review opens: Asri takes a look at Ola Melen's SMS Diary | T
+- Merriam-Webster Dictionaries | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 12:53 | L
+- X-plore | reviewed about 2002-2013 | review opens: Over to Asri al-Baker : UIQ 3 has been | L
+- Best Profiles | reviewed about 2002-2013 | review opens: Attila is first on the scene at the release | A
+- LCG Jukebox | reviewed about 2002-2013 | review opens: They came up with a great Email replacement app | L
+- Theme DIY for S60 3rd Edition | reviewed about 2002-2013 | review opens: Ever wanted a built-in theme editor for your S60 | A
+- Personality Psychology Pro for S60 3rd Edition | reviewed about 2002-2013 | review opens: What colour would you paint a rose? Are you | U
+- Smartmovie vs Nokia Video Manager | reviewed about 2002-2013 | review opens: Luke Beaman investigates ways of getting high quality videos | L
+- iAudioguides | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 15:48 | K?
+- Handy Blacklist | reviewed about 2002-2013 | review opens: # Posted by Steve , Attila in Reviews // | A
+- Handy Converter | reviewed about 2002-2013 | review opens: # Posted by Steve , Attila in Reviews // | A
+- ThreadSMS | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 12:31 | L
+- Newscopier | reviewed about 2002-2013 | review opens: The little RSS Reader that can? Ewan looks at | K?
+- Digital Clock | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 10:21 | A
+- Collins English-French Dictionary | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 20:47 | L
+- OfficeSuite 3 | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 13:43 | L
+- Pdf+ | reviewed about 2002-2013 | review opens: Steve reviews the latest incarnation of Pdf+ for S60 | L
+- Aqua Calendar | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 14:25 | T
+- HanDBase 3 for S60 3rd Edition | reviewed about 2002-2013 | review opens: HanDBase is a complete database application for S60 3rd | L
+- iNES, a Nintendo Famicom & NES emulator | reviewed about 2002-2013 | review opens: iNES allows NES and Famicom games to run on | G
+- Mobiola Web Camera | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // 1 Comment | B
+- Documents To Go (UIQ 3) | reviewed about 2002-2013 | review opens: Steve tries out the latest office suite for UIQ | L
+- Y-Browser | reviewed about 2002-2013 | review opens: Steve Litchfield finds the oddly named Y-Browser to be | L
+- Handy Weather (UIQ 3) | reviewed about 2002-2013 | review opens: It's the latest incarnation of a well known Symbian | L
+- Papyrus | reviewed about 2002-2013 | review opens: Can Papyrus let you see what you're doing each | T
+- Virtual GameBoy for S60 3rd Edition | reviewed about 2002-2013 | review opens: The Virtual GameBoy emulator simulates the Nintendo Game Boy | G
+- PicoBlogger | reviewed about 2002-2013 | review opens: Ewan enthuses over the latest incarnation of PicoBlogger... # | P
+- TomTom NAVIGATOR 6 | reviewed about 2002-2013 | review opens: It's the latest TomTom sat-nav suite and it's as | L
+- MasterGear for Symbian S60 3rd Edition Review | reviewed about 2002-2013 | review opens: A review of MasterGear, a Sega Master System and | N
+- Swiss Manager Pro | reviewed about 2002-2013 | review opens: Steve Litchfield looks at a utility that really could | N
+- ALON MP3 Dictaphone | reviewed about 2002-2013 | review opens: Steve Litchfield tries this audio swiss army knife from | L
+- Best Full Screen Caller | reviewed about 2002-2013 | review opens: Ewan takes a look at this apparently useful utility | A
+- Resco Image Viewer | reviewed about 2002-2013 | review opens: Ewan draws the short straw and reviews an application | L
+- Road Angel Mobile | reviewed about 2002-2013 | review opens: Steve trials a new travel solution, promising to give | N
+- Blackballer | reviewed about 2002-2013 | review opens: Never want to be disturbed by the wrong caller? | A
+- ScummVM for S60 3rd Edition | reviewed about 2002-2013 | review opens: Krisse puts on some buccaneer boots, a three-cornered hat | G
+- Route 66 Mobile 7 for S60 3rd Edition | reviewed about 2002-2013 | review opens: So Route 66 is now available for S60 3rd | L
+- coBible NIV Version | reviewed about 2002-2013 | review opens: Guest reviewer Richard takes a look at ArcoDesign Technologies | L
+- Opera Mini 2 | reviewed about 2002-2013 | review opens: Ewan tries out Opera's latest free mobile wonder... # | L
+- Navicore Personal UK-Ireland 2006 | reviewed about 2002-2013 | review opens: Steve Litchfield takes Navicore Personal for a spin and | L
+- Wayfinder Navigator 6 | reviewed about 2002-2013 | review opens: Steve Litchfield revisits Wayfinder, one of the pioneers of | L
+- Headline | reviewed about 2002-2013 | review opens: Ewan looks at this fully functioned RSS reader for | L
+- OfficeSuite S60 | reviewed about 2002-2013 | review opens: It's the second Office suite for Series 60, with | L
+- BlueRadar | reviewed about 2002-2013 | review opens: Ewan reviews a utility that makes novel use of | L
+- Traffic TV | reviewed about 2002-2013 | review opens: Steve test drives Traffic TV, a Java-based traffic monitoring | L
+- Widsets | reviewed about 2002-2013 | review opens: Rafe reviews Widsets, a combined application and service that | K?
+- Best TaskMan | reviewed about 2002-2013 | review opens: Steve reviews Best TaskMan, currently the only way to | A
+- Podcasting: Nokia Podcast Reading Client | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 13:57 | L
+- Handy Safe 5.0 | reviewed about 2002-2013 | review opens: Steve reviews an application that truly deserves the adjective | L
+- Juvino | reviewed about 2002-2013 | review opens: Rafe looks at Juvino, which allows you to make | L
+- World Cup Mobile 2006 | reviewed about 2002-2013 | review opens: The World Cup is here, and with it a | G
+- ViewRanger | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 12:43 | L
+- YTime | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 08:16 | L
+- Google Earth Companion | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 08:12 | N
+- Clarissa Caller Advisor | reviewed about 2002-2013 | review opens: Ewan takes a look at Clarissa, the electronic equivalent | K
+- Flip Extender | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 12:52 | U
+- SmartMovie | reviewed about 2002-2013 | review opens: Summary: Very competent and reliable video encoding system, only | L
+- PhotoFix | reviewed about 2002-2013 | review opens: A useful photo-manipulation utility that has the potential to | L
+- Onskreen Fusion | reviewed about 2002-2013 | review opens: An innovative (but limited and potentially expensive) background content | L
+- Google Local for Mobile | reviewed about 2002-2013 | review opens: The application that promises the earth - literally! # | L
+- Mobile Search | reviewed about 2002-2013 | review opens: A unique utility that's now genuinely usable, albeit with | K
+- TimeTrack | reviewed about 2002-2013 | review opens: A competent and useful time tracker. # Posted by | T
+- XXL Screen Saver | reviewed about 2002-2013 | review opens: A proper replacement for Nokia's built-in minimalist screen saver | A
+- ShoZu | reviewed about 2002-2013 | review opens: With moblogging sites such as Flickr on the rise | L
+- Best Desk | reviewed about 2002-2013 | review opens: From a new (yet strangely familiar) development house comes | A
+- TWT SMS Reader | reviewed about 2002-2013 | review opens: A innovative text-to-speech aid for SMS messages. # Posted | U
+- MetrO | reviewed about 2002-2013 | review opens: A freeware tube routefinder that works for many cities | L
+- Roadmap of Great Britain, plus A-Z London Atlas | reviewed about 2002-2013 | review opens: A new range of electronic maps for the Nokia | L
+- Opera Mini | reviewed about 2002-2013 | review opens: Steve Litchfield gets to grips with the first version | L
+- JmIRC | reviewed about 2002-2013 | review opens: With WirelessIRC not receiving regular updates on Series 60 | P
+- WMAPlus! | reviewed about 2002-2013 | review opens: Steve gets to grips with the first Symbian OS | L
+- Salling Clicker | reviewed about 2002-2013 | review opens: Thomas Boys checks out a new solution for controlling | K?
+- Documents To Go (Series 80) | reviewed about 2002-2013 | review opens: When you already have a Word Processor and Spreadsheet | L
+- ROK TV | reviewed about 2002-2013 | review opens: A ground-breaking and innovative system that's only spoilt by | L
+- WorldMate Series 80 (for 9300 and 9500) | reviewed about 2002-2013 | review opens: Roll all your useful little application ideas into one | L
+- Go-DB Lite | reviewed about 2002-2013 | review opens: Steve Litchfield reviews Go-DB Lite, a new development system | L
+- Route 66 Mobile Britain 2006 | reviewed about 2002-2013 | review opens: Tour Steve's local area as he reviews Route 66 | N
+- DVDPlayer | reviewed about 2002-2013 | review opens: Steve takes an experienced look at the latest generation | L
+- HanDBase | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 19:58 | L
+- iSilo | reviewed about 2002-2013 | review opens: Squash a website into a single file that you | L
+- Quickoffice Premier 3.0 | reviewed about 2002-2013 | review opens: Quickoffice is an excellent piece of software. It deserves | L
+- Powerdesk | reviewed about 2002-2013 | review opens: Arjen finds that Powerdesk adds a lot of power | A
+- Documents To Go for UIQ | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 12:16 | L
+- Route 66 Mobile Britain 2005 | reviewed about 2002-2013 | review opens: Route 66 scores by being compatible with all Series | N
+- F(x) | reviewed about 2002-2013 | review opens: F(x) is much more than the sum of its | L
+- YData | reviewed about 2002-2013 | review opens: A possible replacement for anyone who (like me) has | L
+- ROK MMC Movie Player | reviewed about 2002-2013 | review opens: So, if you’re going on a long trip and | G
+- TomTom MOBILE 5 | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 10:56 | L
+- TomTom MOBILE 5 | reviewed about 2002-2013 | review opens: TomTom MOBILE 5 is a tremendous achievement and a | L
+- Notepad | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 10:38 | L
+- The World Factbook | reviewed about 2002-2013 | review opens: # Posted by Arjen in Reviews // Comments 12:35 | L
+- RMRData | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 16:06 | N
+- EZiTap FEP | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 09:40 | N
+- yFTP (9300 & 9500) | reviewed about 2002-2013 | review opens: YFTP does exactly what it says on the tin | N
+- YFTP (9210) | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 13:33 | N
+- RMR Bank | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 21:25 | N
+- Quick Contact | reviewed about 2002-2013 | review opens: QuickContact does what it sets out to do, making | A
+- RMR Expenses | reviewed about 2002-2013 | review opens: RMR Expenses does something that programs should never lose | T
+- ProfiMail | reviewed about 2002-2013 | review opens: For the occasional email user, the built in application | L
+- Azure | reviewed about 2002-2013 | review opens: Given that Azure is (a) freeware and (b) Open | L
+- Codescanner (IDE Version) | reviewed about 2002-2013 | review opens: CodeScanner (IDE version) is an immature product which shows | B
+- Advanced English Dictionary | reviewed about 2002-2013 | review opens: Provided you can stomach the huge hit on your | L
+- FIFA 2005 | reviewed about 2002-2013 | review opens: Do I like it? Oh yes I do. The | G
+- Handy Day 2005 | reviewed about 2002-2013 | review opens: It’s not needed by everyone, but those that want | T
+- Picoblogger | reviewed about 2002-2013 | review opens: Picoblogger succeeds in one of my cardinal rules of | P
+- doHeadlines | reviewed about 2002-2013 | review opens: If you use RSS much and want to use | K?
+- Quickoffice Premier | reviewed about 2002-2013 | review opens: Quickoffice is one of the most powerful sets of | L
+- Handy Expenses | reviewed about 2002-2013 | review opens: In short, this little program is a mature, efficient | T
+- Mobile High Speed (Mac OS) | reviewed about 2002-2013 | review opens: # Posted by Chris in Reviews // Comments 11:21 | B
+- SmartvCard and SmartvCal | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 08:34 | T
+- Opera for Series 60 | reviewed about 2002-2013 | review opens: From the intuitive menus to the quick shortcut keys | L
+- WirelessIRC | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 22:57 | P
+- WayFinder Satellite Navigation System | reviewed about 2002-2013 | review opens: WayFinder works very well indeed for basic navigation, and | L
+- WorldMate 2004 | reviewed about 2002-2013 | review opens: WorldMate is a collection of very useful utilities, none | L
+- Advanced English Dictionary | reviewed about 2002-2013 | review opens: # Posted by Andy in Reviews // Comments 20:28 | L
+- HotViewer | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 17:40 | L
+- Metronome | reviewed about 2002-2013 | review opens: If you need it, get it. If you don't | L
+- SMan | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 01:09 | A
+- Guitar Tuner | reviewed about 2002-2013 | review opens: Ewan is completely tone-deaf - I checked the guitar | L
+- TomeRaider | reviewed about 2002-2013 | review opens: It became a killer application for EPOC and for | L
+- Mobipocket Reader | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 06:09 | L
+- Handy Base | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 18:37 | L
+- RMR Task | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 08:51 | T
+- SmartProfiles | reviewed about 2002-2013 | review opens: he utility is trivial to install and use and | A
+- PC File Manager | reviewed about 2002-2013 | review opens: It has limited appeal, but for those who need | A
+- TimeLog | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 07:55 | T
+- DevMan | reviewed about 2002-2013 | review opens: # Posted by Steve in Reviews // Comments 09:23 | B
+- WebViewer | reviewed about 2002-2013 | review opens: Nokia should seriously consider bundling this with every device | L
+- London Underground Tube Map | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 09:59 | N
+- Fastxt | reviewed about 2002-2013 | review opens: # Posted by Rafe in Reviews // Comments 23:10 | L
+- MyList Pro | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 22:43 | T
+- MyList | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | T
+- Mobi Pocket Publisher | reviewed about 2002-2013 | review opens: From the olden days when Mobipocket files were easy | B
+- Mobi Reader | reviewed about 2002-2013 | review opens: # Posted by Dazler in Reviews // Comments 22:43 | L
+- Handy Book | reviewed about 2002-2013 | review opens: Read eBooks on your Series 60 phone. # Posted | L
+- Instant Messenger + | reviewed about 2002-2013 | review opens: This application is made for chatting and that's what | P
+- Nokia LAM GPS Module | reviewed about 2002-2013 | review opens: The integration between the TomTom maps and the GPS | B
+- Database Comparison | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | B
+- AppMan | reviewed about 2002-2013 | review opens: # Posted by Dazler in Reviews // Comments 22:43 | A
+- Active Desk | reviewed about 2002-2013 | review opens: Replace the default Desk application of your 9210. # | A
+- Handy Day | reviewed about 2002-2013 | review opens: # Posted by Rafe in Reviews // Comments 22:43 | T
+- Active Desk | reviewed about 2002-2013 | review opens: # Posted by Ewan in Reviews // Comments 22:43 | A
+- Rapid Reader | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | L
+- RedShift Commander | reviewed about 2002-2013 | review opens: Ewan checks out RedShoft Command and is reminded or | N
+- Zenomorph | reviewed about 2002-2013 | review opens: # Posted by Rafe in Reviews // Comments 22:43 | N
+- sCompress | reviewed about 2002-2013 | review opens: # Posted by Rafe in Reviews // Comments 22:43 | A
+- Handy Safe | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | L
+- YEdit | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | N
+- SmartAnswer | reviewed about 2002-2013 | review opens: Turn your expensive 9210 into an answering machine. # | K?
+- Opera browser for P800 | reviewed about 2002-2013 | review opens: Impressive browser technology from the dawn of the UIQ | L
+- MyStyle | reviewed about 2002-2013 | review opens: # Posted by Dazler in Reviews // Comments 22:43 | A
+- My Stationary | reviewed about 2002-2013 | review opens: # Posted by Richard in Reviews // Comments 22:43 | A
+
+## 4. Award lists, best-seller lists and "essential" articles
+
+- BerryBuzz / BeBuzz | 2009-2013? | LED colour by person and by app, BlackBerry | K
+- Color ID (Motek) | 2009-2013? | LED colour for each contact, BlackBerry | K
+- AvantGo | 1997-2009 | overnight copy of chosen websites, read offline | K
+- Microsoft Recite | 2009 | speak a note, find it by speaking | K
+- Nokia Bots | 2010-2011? | phone learns habits, sets silent mode itself | K
+- Nokia Feel | 2010? | pick a mood, phone suggests something | K?
+- ConnectedTV | 2002-2006? | personal TV guide and remote on a Palm | K?
+- Vindigo | 2000-2008 | what is good near this corner | K?
+- Nokia Situations | 2010-2012? | changes phone behaviour by time and place | A
+- Nokia Point & Find | 2009-2011? | point the camera, get information | A
+- Nokia Mobile Web Server | 2006-2010? | a website served from your phone | U
+- Nokia Sensor | 2005-2010? | profiles exchanged by Bluetooth with people near | P
+- Nokia ViNe | 2008-2010? | records route, photos and music together | T
+- Nokia Step Counter | 2007-2010? | counts steps | L
+- Nokia Sleeping Screen | 2010-2012? | clock and alerts on a dark screen | L
+- Nokia Bubbles | 2010-2012? | playful lock screen shortcuts | U
+- Nokia Big Screen | 2011-2012? | phone media on the television | L
+- Nokia Wellness Diary | 2006-2010? | diary of weight, exercise, mood | T
+- Nokia Sports Tracker | 2006-now | records runs by GPS | L
+- Swype (beta) | 2010-2018 | write by sliding across keys | L
+- Ovi Maps | 2008-now | maps and navigation, now HERE | L
+- Handy Calendar | 2007 list | replacement calendar | T
+- Advanced Call Manager | 2007 list | block and filter calls | A
+- Ultimate Voice Recorder | 2007 list | records calls and voice | L
+- PocketMirror | 1998-2010? | Outlook sync for Palm | L
+- Diet & Exercise Assistant | 2007 list | counts food and exercise | T
+- Ringo Pro | 2007 list | ringtone for each contact | A
+- SplashID | 2001-now | password safe | L
+- Traffic for Treo | 2007 list | live traffic on the Treo | L
+- KeySuite | 2007 list | Outlook data on Palm | B
+- MobiTV | 2007 list | live television on the phone | L
+- Spb Mobile Shell | 2007-2011 | finger-friendly home screen | L
+- Spb Pocket Plus | 2003-2009? | Today screen launcher and tabs | L
+- Microsoft Voice Command | 2003-2009 | calls, calendar and music by voice | A
+- Pocket Informant | 1999-now | calendar and tasks | T
+- Spb Diary | 2005-2009? | agenda on the Today screen | T
+- Spb Backup | 2004-2010? | copies the device | A
+- Spb Brain Evolution | 2007 list | brain training games | G
+- eWallet | 1999-now | cards and passwords | L
+- BeWeather | 2009-2013? | weather in the BlackBerry status bar | L
+- Shazam Encore | 2009 on | names a song | L
+- MemoryBooster | 2009 list | frees BlackBerry memory | A
+- QuickLaunch | 2009 list | shortcut menu on BlackBerry | A
+- Pageonce | 2008-2014? | bills, bank and travel in one | L
+- Tether | 2009 list | laptop internet through BlackBerry | A
+- ProOnGo | 2009 list | expense reports by receipt photo | B
+- Navita Translator | 2009 list | translates typed text | A
+- BerryPopup | 2009 list | messages pop up over anything | A
+- AddOnis | 2009 list | extra menu actions on BlackBerry | N
+- bQuiet | 2009 list | silences BlackBerry on a schedule | A
+- Hippopost | 2009 list | free photo postcards by post | L
+- BugMe! | 1997-2015? | handwritten sticky notes with alarms | T
+- File Manager Pro | 2009 list | browses BlackBerry files | L
+- AlertMatrix | 2009 list | loud alerts for chosen emails | B
+- RepliGo | 2009 list | document viewer | L
+- FaceCall | 2009 list | photo and data when someone calls | A
+- GreenDrive | 2008 contest | route that burns least fuel | L
+- TigerMap | 2008 contest | what is near, by map | L
+- Ticketek | 2008 contest | event tickets | L
+- Green Phone | 2008 contest | carbon footprint of travel | U
+- Nano Ganesh | 2008 contest | switches farm pumps by phone | N
+- mPedigree | 2008 contest | checks medicine is genuine by text | N
+- Whrrl | 2007-2011 | where friends are and went | P
+- Plusmo | 2006-2009? | web widgets on Java phones | L
+- Qik | 2008-2016 | live video from the phone | L
+- WebMessenger | 2008 list | many chat networks in one | P
+- Backup-Pal | 2008 list | box that copies a phone | N
+- Hava Player | 2008 list | home TV on the phone | L
+- Dynomite | 2004 list | puzzle game | G
+- SlideFree | 2004 list | hides the Palm writing area | N
+- SnapperMail | 2003-2008? | email client for Palm | L
+- Missing Sync | 2002-2013? | sync with a Mac | L
+- SplashBlog | 2005 list | photo blog from the phone | L
+- Quick News | 2005 list | feed reader for Palm | L
+- Quickword | 2001 list | word processor | L
+- Palm Reader | 2001 list | book reader | L
+- Quik Budget | 2001 list | budget | T
+- Life Balance | 2001-now | to-dos weighted by life goals | T
+- Iambic Office | 2001 list | office suite | L
+- Ultrasoft Money | 2001 list | personal finance register | T
+- Quicksheet | 2001 list | spreadsheet | L
+- TinySheet | 2001 list | spreadsheet | L
+- Eudora | 2001 list | email client | L
+- SplashPhoto | 2001 list | photo album | L
+- TealMovie | 2001 list | video player | L
+- ePocrates | 1999-now | drug reference for doctors | B
+- Active ECG | 2001 list | heart trace on a Palm | N
+- RSSReader (Java) | 2008 list | feed reader | L
+- World Flags (Java) | 2008 list | flags reference | G
+- Mobile Solar System (Java) | 2008 list | planets reference | G
+- Compass (Java) | 2008 list | compass from the sun | A
+- tieoncell | 2008 list | how to knot a tie | A
+- Counter (Java) | 2008 list | counts presses | T
+- Skype | 2006 awards | calls over the internet | P
+- phoneAlarm | 2006 awards | profiles, alerts and missed-call reminders | A
+- Spb GPRS Monitor | 2006 awards | counts mobile data | A
+- Intellisync | 2006 awards | syncs with many desktop programs | B
+- Across Lite Mobile | 2006 awards | newspaper crosswords on the device | G
+- BeeLineGPS | 2006 awards | GPS waypoints | N
+- OziExplorerCE | 2006 awards | moving map from your own maps | N
+- Memory-Map Navigator | 2006 awards | outdoor maps | L
+- Pocket Streets 2005 | 2006 awards | street maps offline | L
+- Franson GpsGate | 2006 awards | shares one GPS among programs | N
+- VITO QuickContact | 2006 awards | contacts with one hand | A
+- Visual CE Professional | 2006 awards | builds mobile databases | B
+- Wine Enthusiast Guide 2006 | 2006 awards | wines by cost and rating | G
+- Personal Cards / CodeWallet Pro | 2006 awards | cards and passwords | L
+- BarBack Drink Guide | 2006 awards | cocktail recipes | G
+- Pocket Cook | 2006 awards | recipes | G
+- Spb Finance | 2006 awards | money register | T
+- Cash Organizer '05 | 2006 awards | money register | T
+- Stock Manager | 2006 awards | share prices | L
+- IntelliGolf | 2006 awards | golf scores and GPS | T
+- Pocket Genealogist | 2006 awards | family tree | L
+- The Dog Ate It | 2006 awards | homework list | T
+- MySportTraining | 2006 awards | training log | T
+- MyPersonalDiet | 2006 awards | food log | T
+- NetFront 3.3 (Pocket PC) | 2006 awards | web browser fitted to a small screen | L
+- Egress | 2006 awards | feeds and podcasts | L
+- PocketRSS | 2006 awards | feed reader | L
+- NewsBreak | 2006 awards | feed reader | L
+- Agile Messenger | 2006 awards | many chat networks in one | P
+- eNotes | 2006 awards | notes | L
+- FlexMail 2006 | 2006 awards | email client | L
+- Pocket SpamFilter | 2006 awards | filters junk mail | A
+- Agenda Fusion | 2006 awards | calendar and tasks | T
+- PockeTTY | 2006 awards | terminal | B
+- Resco Pocket Radio | 2006 awards | internet radio | L
+- Pocket Player | 2006 awards | music player | L
+- VITO SoundExplorer | 2006 awards | records and organises sound | L
+- Pocket DVD Wizard | 2006 awards | puts DVDs on the device | N
+- Pocket Artist | 2006 awards | image editor | L
+- Griff Pocket Music Studio | 2006 awards | music sequencer | L
+- Pocket SlideShow | 2006 awards | presentations | L
+- NetRemote PRO | 2006 awards | controls home and PC by Wi-Fi | L
+- RemoteAmp | 2006 awards | controls Winamp from the sofa | L
+- Rudeo Control | 2006 awards | controls PC music from the sofa | L
+- Pocket Stars | 2006 awards | star chart, aimed at the sky | L
+- Lexisgoo English Dictionary | 2006 awards | dictionary | L
+- WordPal Vocabulary Builder | 2006 awards | vocabulary quizzes | L
+- Britannica Concise Encyclopedia | 2006 awards | encyclopedia offline | G
+- LingvoSoft Suite | 2006 awards | talking dictionaries | L
+- PocketBible | 1998-now | Bible reader | L
+- TextMaker | 2006 awards | word processor | L
+- ClearVue Suite | 2006 awards | document viewers | L
+- uBook | 2006 awards | book reader | L
+- WorldMate 2006 Professional | 2006 awards | travel clocks, weather, itinerary | L
+- MobiLearn Talking Phrasebooks | 2006 awards | spoken phrases in five languages | A
+- Math Tablet | 2006 awards | programmable maths | N
+- 1-Calc | 2006 awards | calculator | L
+- Resco Explorer 2005 | 2006 awards | file manager | L
+- CalliGrapher 8.3 | 2006 awards | reads natural handwriting | L
+- PenReader | 2006 awards | reads handwriting | L
+- SKTools 5 | 2006 awards | device maintenance | A
+- Sprite Backup | 2006 awards | copies the device | A
+- Pocket Mindmap | 2006 awards | mind maps | L
+- StyleTap | 2005-now | runs Palm programs elsewhere | N
+- Leonard Maltin's 2006 Movie Guide | 2006 awards | film reviews offline | G
+- Pocket Plan | 2006 awards | draws simple floor plans | L
+- VITO ButtonMapper | 2006 awards | gives buttons more jobs | A
+- PhatNotes | 2006 awards | notes by subject | L
+- PhatPad 2.0 | 2006 awards | handwritten notes and drawing | L
+- ActivePrint 4.5 | 2006 awards | prints from the device | L
+- GoToMyPC Personal | 2006 awards | use your PC from anywhere | L
+- ScreenShotCE | 2006 awards | takes screen pictures | A
+- Nyditot Virtual Display | 2006 awards | shows bigger screens than the device | N
+- 1-Pass | 2006 awards | password by button presses | A
+- TenGO | 2006 awards | six big keys, guesses the word | K?
+- Fitaly | 1996-2010? | keyboard laid out for one stylus | U
+- Tweaks2K2 .NET | 2006 awards | hidden settings | N
+- WisBar Advance 2 | 2006 awards | skins the interface | N
+- PocketBreeze | 2006 awards | agenda on the Today screen | T
+- Journal Bar | 2006 awards | quick entry on the Today screen | T
+- In Hand | 2006 awards | unit conversion | L
+- Fonix VoiceCentral | 2006 awards | calls and music by voice | A

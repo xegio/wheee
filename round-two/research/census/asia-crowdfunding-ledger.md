@@ -1,4 +1,1659 @@
 # Ledger: crowdfunding in East Asia
 
-Written by the researcher. One line per row: name | years | what it did | code.
+Written by the researcher, 26 December 2026. One line per row: name | years | what it did, in the campaign's own title | code.
 
+How to read this. The third field is the campaign's own headline, cut to 58 characters, because translating each one would have added errors. The codes were given by rules on the words of that headline and then corrected by hand for the rows that mattered. The researcher read most of the headlines in list form, but not all, and did not weigh each row one by one, so a single code can be wrong. A row marked L is mostly a gadget with many living equivalents. A row marked U is a project with few backers and nothing else in its favour. X marks a row that the keyword filter let in although the thing is not software at all (food, clothing, plain speakers and earphones, singers); those were not judged further, and they are not among the project's codes. K? marks the rows looked at more closely, and none of them ended as a plain K.
+
+Rows: 1628. Codes: X 623, L 433, G 174, N 96, U 86, A 78, P 58, T 39, B 30, K? 11.
+
+## Makuake, started 2013 to 2018, software words in the title, 25 backers or more
+
+- sesame | 2018 | 鍵の必要ない世界を。アプリで鍵を管理！スマートロックSESAME セサミmini; home lock opened by phone (8,232 backers) | L
+- kaddak | 2018 | キズ付いた車をピカピカに！キズや汚れをきれいに除去するKADDAKスマートタオル (4,548 backers) | X
+- infobar-xv | 2018 | 新･ケータイ INFOBAR xv を応援して、名前を刻もう。 (3,539 backers) | X
+- au-transformers | 2017 | au INFOBARがトランスフォーマーに。携帯電話型変形フィギュアを限定販売！ (3,535 backers) | G
+- i-u | 2017 | 20言語対応！手の平サイズの音声翻訳デバイス 『IU』アイ・ユーで世界を広げよう (3,055 backers) | A
+- gligo | 2018 | ミニマルなのにハイテク。モダンスマートに決める「GLIGO」スマートウォッチ (2,686 backers) | L
+- keepsmart | 2017 | デキるビジネスマンの必携アイテム 極薄スマート名刺入れ「KEEP SMART」 (2,333 backers) | B
+- okippa | 2018 | 【もう再配達は必要なし】アプリ連動型置き配バッグOKIPPA先行販売開始！ (1,868 backers) | L
+- popin-aladdin | 2017 | 寝室を最高のエンタメ空間へ。スマートライト「popIn Aladdin」 (1,676 backers) | X
+- jvc-mlm | 2016 | プロアーティストとバーチャルセッション。JVCが音楽ファンに贈るイヤホンの新体験 (1,541 backers) | X
+- tispy | 2016 | アナタの酔いをコントロール。大人の新習慣、学習型アルコールガジェットTISPY; closer look: learned your drinking and told you to pause (1,430 backers) | K?
+- zenlet2 | 2018 | 直感操作でセキュリティ万全！スマートなミニマルウォレット「Zenlet 2」 (1,336 backers) | X
+- blincaminc | 2016 | メガネにつけてウインクで撮影。世界最速のウェアラブルカメラ「BLINCAM」; closer look: wink to photograph; camera glasses now sell in volume (1,323 backers) | K?
+- glafit | 2017 | 自転車＋バイク＝glafitバイク スマートな折り畳み式電動ハイブリッドバイク (1,284 backers) | N
+- aero | 2018 | 音楽にもゲームにも、極上の臨場感を。音響マニアが創る革新的なイヤホン『AERO』 (1,269 backers) | G
+- tubereader | 2017 | YouTube動画を持ち歩こう！iPhone用カードリーダーTubeReader (1,269 backers) | X
+- fipilock | 2018 | 最先端スマートロックが再進化！防水・耐衝撃でアウトドアにも強いFIPILOCK (1,250 backers) | L
+- axes21 | 2017 | 未体験の心地よさ。HDSS技術搭載・音の歪みの無い極上3Dサウンドイヤホン誕生。 (1,225 backers) | X
+- berkut_specialist | 2017 | 自転車を愛する全ての人へ。車のタイヤまでらくらく高速充填できる高性能自動空気入れ (1,209 backers) | L
+- tarless | 2018 | ニコチンタール0！手入れ不要の次世代電子タバコ『TARLESS（ターレス）』 (1,082 backers) | X
+- power-packer | 2017 | コードやイヤホンをすっきり収納。旅行や出張にも便利な「POWER PACKER」 (1,081 backers) | X
+- final | 2017 | 自分だけの音を見つける。 finalが提案する新しいイヤホンの在り方”Make" (1,053 backers) | X
+- snorecircle | 2018 | いびき防止アイマスク スノアサークル スマートアイマスク 洗えるバージョン (1,022 backers) | X
+- fugu-innovation03 | 2017 | 日本初上陸！ Bluetoothリモコン機能付・忘れ物防止タグMYNT（ミント） (1,020 backers) | T
+- m4-earphone | 2016 | M4（エムフォー）NYの音楽マニアが作った、絡まないコード＆中音域重視のイヤホン (1,012 backers) | X
+- gotouch | 2018 | 画面がデジタルボードに変身！書き込み、保存、共有、遠隔会議も『GoTouch』 (1,005 backers) | L
+- wekey | 2016 | スマホより薄くて軽い。世界最薄、最軽量ポケットサイズのキーボード「Wekey」 (991 backers) | X
+- yashica | 2017 | YASHICA再び！スマホで簡単に本格的な写真が撮れるマクロ＆ワイドレンズキット (986 backers) | L
+- langogo | 2018 | 【3 in 1】即時翻訳・音声案内・Wi-Fiルーター。最強の旅友Langogo (970 backers) | A
+- speakbuddy | 2016 | 日本人を英語ペラペラに！スマホで話せるAI英会話『SpeakBuddy』 (943 backers) | A
+- trene | 2017 | 一人での外出をもっと快適に！荷物を見守る小さなパートナー「TRENE(トレネ)」 (932 backers) | P
+- be-free8 | 2017 | 最上級のサウンドと装着感。老舗音響メーカーが本気で挑むイヤホン BE Free8 (902 backers) | X
+- mabeee | 2015 | 振って、喋って、傾けて！スマホでおもちゃを動かせる電池型IoT 「MaBeee」; closer look: AA battery that lets a phone drive any toy (898 backers) | K?
+- tamuraya01 | 2018 | スマホにつけるだけ！uv除菌ライト（5秒で99%除菌）『ピカッシュ』早期お届け！ (823 backers) | L
+- sleepon | 2018 | 睡眠状況をデータ化。上質な睡眠を求めるあなたへ『SLEEPON』 (810 backers) | X
+- tomoru | 2015 | 『Tomoru』大切なお知らせを通知してくれる、IoTデバイス (808 backers) | L
+- feswatchreturns | 2014 | 追加購入受付！ 柄が変わる電子ペーパーウォッチ「FES Watch」 (800 backers) | B
+- backpaix | 2016 | 普通じゃもの足りない人に、機能性スマートバックパック「BACKPAIX」 (789 backers) | X
+- aria | 2018 | 【チケットはこちら！】IAのホログラムライブ「ARIA」を一緒に成長させよう！ (758 backers) | G
+- eremote-mini | 2016 | スマホで全家電をコントロール！外からも可能「eRemote mini」 (751 backers) | L
+- butterflyboard | 2015 | ButterflyBoard：デジタル時代のフリースタイル・ホワイトボード (743 backers) | L
+- mywraps | 2016 | 英国発！おしゃれなイヤホンブレスレット＜Wraps＞を日本に広めたい！ (733 backers) | X
+- omicam | 2018 | ハンズフリーで、安定感抜群！4K+広角の超軽量ウェアラブルVRカメラOmiCam (728 backers) | L
+- marinpeople02 | 2018 | スマホリングはもう卒業！スマートフォンは安全に！ 指は楽に！皮革スマートバンド (728 backers) | X
+- rail-case | 2018 | カトキハジメがiPhoneケースをデザイン！［RAILcase］Prod.Ka (698 backers) | X
+- cocomi | 2018 | ペットの遊び相手に！肥満防止＆メンタル安定にも人口知能ロボットボールCOCOMI (672 backers) | N
+- baliosumbrella | 2018 | 雨が待ち遠しい！英国デザイン×ボタン一発自動開閉の折りたたみ傘「Balios」 (670 backers) | L
+- dbud | 2018 | スライド操作で環境音を調節し、音をクリアにする次世代のスマートな耳栓『dBud』 (654 backers) | X
+- 904 | 2018 | ９０４「２０１８ ＲＥ ＳＴＡＲＴ ＫＵＲＥ」西日本豪雨復興プロジェクト (641 backers) | X
+- eplug | 2017 | 月額無料！スマホ＆音声で電源をIoT化するプラグ「ePlug（イープラグ）」 (629 backers) | L
+- anchor-cable | 2018 | スマホケーブルちぎれ問題はこいつで終止符！長〜く使えるEVERCABLE [M] (619 backers) | X
+- kravas360 | 2018 | スマホに簡単装着！1ショットだけでぐるっと全方位３６０度カメラ！KRAVAS  (611 backers) | L
+- smao | 2017 | iPhoneでも操作可能、VRゴーグルで楽しめる高性能・超小型ドローンSMAO (604 backers) | N
+- air-nano | 2018 | 小ささ、軽さ、異次元レベル。Hi-Fiサウンドのイヤホン Air(NANO) (598 backers) | L
+- picoca | 2016 | スマホ用ゲームカセット＜ピコカセット＞遂に始動！第一弾は忍者じゃじゃ丸くん！ (579 backers) | G
+- shugar | 2015 | 渋谷に時間無制限の梅酒・果実酒の飲み比べ店「SHUGAR MARKET」オープン (576 backers) | X
+- ictrl | 2018 | 全てのリモコンをスマホ１台に凝縮！外出先からでも家電を操作できる快適リモコン (574 backers) | X
+- humor | 2017 | デジタルデバイスを一括チャージ！AC USBタップ「humor（ユーモア）」 (563 backers) | L
+- smarty | 2018 | スピーディにお支払い！自分自身で育てる【次世代型】ウォレット「SMARTY」 (551 backers) | X
+- sgnl | 2018 | 指先で耳をふさいで通話ができる。スマートウォッチバンドSgnl（シグナル） (550 backers) | L
+- funikiambientglass | 2014 | スマートに情報を伝えるメガネ型情報端末「雰囲気メガネ」 (548 backers) | X
+- nano-protect | 2018 | メガネ男子&メガネ女子の救世主・誕生！！ナノプロテクターでメガネの小傷をガード！ (538 backers) | X
+- zita53 | 2018 | 【ゴミの日にゴミ箱が進化する】自動ゴミ箱_ZitA_ジータ【センサー搭載】 (525 backers) | L
+- ecamera | 2016 | 月額利用料なし！ペットも見守れるホームセキュリティ「eCamera」 (514 backers) | N
+- kurukurupi | 2015 | 「KKP(くるくるピ)」スマホをいつでもどこでも簡単に遠隔操作できるツール (514 backers) | X
+- virtual-musicfes | 2018 | 「私たちだってVRライブを盛り上げたい！」バーチャル音楽フェス 制作プロジェクト (506 backers) | G
+- eremote-pro | 2018 | スマホで家電をコントロール！オンオフも見えるスマートリモコンeRemotePro (502 backers) | L
+- ezcommu | 2018 | SIMフリー双方音声翻訳機「イージーコミュ」AIが4つのエンジンで最適な訳を選択 (495 backers) | A
+- biketie | 2017 | 世界中で人気No.1を獲得！サイクリストが選ぶスマホホルダー限定色を先行販売！ (483 backers) | N
+- kevllar | 2018 | アルミとパフュームの高級感を生かした車用ディフューザーの革新「KEVLLAR」 (483 backers) | X
+- udee | 2017 | デジタルデバイスを簡単収納。19の機能を持つ多機能バックパック「UDEE」 (475 backers) | L
+- centarc | 2018 | これだけすぐ洗いたい。小型手動洗濯機「CENTARC ハンドウォッシュスピナー」 (473 backers) | X
+- autoone | 2018 | 「サッ」とセンサーで電動キャッチ！スマート車載スマホホルダー【Auto One】 (467 backers) | L
+- nature-remo | 2016 | スマートリモコン「Nature Remo」で快適なお部屋に帰宅、夜も快眠！ (452 backers) | L
+- drilldripper | 2018 | コーヒーの濃さを自由に変えられるドリッパー＆ウェブアプリで自分だけのコーヒーを。 (444 backers) | L
+- potatomegane | 2018 | かけないメガネ！？「ちょっと見にくい」をなくす、常識を覆すステーショナリーメガネ (438 backers) | X
+- onesmartdiet | 2017 | わずか20g！スマホで楽々管理！ポータブル体脂肪計『ONE SMARTDIET』 (433 backers) | T
+- wt2 | 2018 | 異なる言語でもリアルタイムで会話可能！ワイアレスイヤホン型翻訳機「WT2」 (433 backers) | A
+- maisoncanvvas | 2018 | 海外旅行で便利すぎる！お札とコインが自動で振り分けられる最強のトラベルポーチ (430 backers) | L
+- catlog | 2018 | 猫の生活をテクノロジーで見守る。首輪型ウェアラブルデバイス『Catlog』 (423 backers) | N
+- zeroi | 2018 | 周囲音も聞き取れ安全、音楽鑑賞、通話も！骨伝導イヤホン内蔵帽子『ZEROi』 (420 backers) | X
+- alex | 2017 | スマホ首を解消! 生体医学の教授が開発したわずか25gの姿勢矯正デバイスALEX (410 backers) | X
+- moveit | 2018 | 毎日３分、ゲーム感覚でエクササイズ！スマートダンベルMOVE ITムーヴィット (402 backers) | G
+- luuna | 2018 | 脳波xAI ヘルステックウェアラブル快眠デバイス LUUNAスマートアイマスク; closer look: brainwave mask that made sleep music (400 backers) | K?
+- mayumi-u1 | 2018 | デュアルSIMデュアルVoLTE、SIMフリースマートフォンMayumi U1  (395 backers) | X
+- daigomi | 2017 | チーズの専門店「DAIGOMI」が池袋で復活！予約がとりやすくなる会員募集！ (391 backers) | P
+- orii | 2018 | 指がスマホになる！多機能をスマートにこなす、ウェアラブル革命「ORII」 (390 backers) | L
+- safie | 2015 | 手軽に安心を届けたい。カメラとスマホではじめるホームセキュリティ『Safie』 (383 backers) | L
+- pressy | 2014 | アンドロイドスマホにボタンを装着！？簡単操作で一発起動、Pressy (377 backers) | L
+- lifesense | 2017 | 医療機器メーカー開発！スマートリストバンドLifesenseでライフスタイル管理 (373 backers) | T
+- penna-keyboard | 2017 | レトロな雰囲気。なのにデジタル。タイプライター風ワイヤレスキーボード「PENNA」 (372 backers) | N
+- allyours-oneswing | 2015 | LIFE SPEC WEARを世界に届けたい！第一弾は水を弾くコットンパーカー (370 backers) | X
+- dropguard | 2018 | 日本初上陸！360°の衝撃からiPhoneを守る次世代保護ケース先行販売！ (366 backers) | X
+- sp_hanger | 2017 | 第３弾！出し入れ簡単！スマホ収納外付けレザーポケット「スマホハンガー」 (364 backers) | X
+- mk3 | 2017 | 防滴防塵マルチガジェット。スマホ連動Bluetoothトランシーバー「マーク３」 (356 backers) | L
+- mountek-japan | 2016 | 片手で簡単にスマホが取り付けられる！車載ホルダー「Mountek Grip+」 (355 backers) | L
+- vion | 2018 | 誰でも簡単に電気製品のチェックが出来るスマートなマルチメータ「ヴォイオン」 (354 backers) | X
+- runtie | 2018 | ブレを抑えた爽快ランニングアームバンド。ほぼ全てのスマホに対応 ＆ 水洗いもOK (352 backers) | L
+- pi-solo | 2016 | 写真も動画も、360度の臨場感。スマホにつけて撮れる360°カメラPi SOLO (346 backers) | L
+- flexispot | 2018 | 次世代スマートデスク！ワンタッチで高さ調節自由な電動デスク「FlexiSpot」 (339 backers) | X
+- carry-sakasa | 2017 | 超絶便利な革命傘【CARRY saKASA】のニューモデルが先行予約販売！ (336 backers) | X
+- swing | 2017 | 親子でスケジュール管理☆キッズスマートウォッチ『Swing』日本上陸！ (335 backers) | T
+- pocketiqette | 2018 |  ポケチケット 胸ポケットのボールペン汚れを防ぎたい！メガネも一緒にしまいたい！ (333 backers) | X
+- paix_mexxenger | 2017 | あらゆる場面でかっこよくさせるスマートブリーフケースーMEXXENGER (325 backers) | X
+- speakbuddy02 | 2017 | 英語が必要なビジネスパーソンへ 進化したAI英会話アプリ《SpeakBuddy》 (322 backers) | A
+- moviemask | 2018 | どこでも一瞬でプライベート映画館！スマホをセットするだけ！『MovieMask』 (320 backers) | G
+- leafee-mag | 2016 | スマホで簡単戸締まりチェック！1000円台のIoT窓センサ「leafeemag」 (318 backers) | L
+- standup-pencase | 2015 | ペンケース革命！新機能【ペンスタンド＋スマホスタンド】次世代ペンケースを広めたい (301 backers) | X
+- aumeoaudio | 2017 | 聴覚測定アプリで音質を最適化！次世代ヘッドフォンアンプ「AUMEO AUDIO」 (299 backers) | L
+- tigra-sport | 2018 | スマホを置くだけで、自転車やバイクにガチッと固定！最新スマホホルダーを先行販売！ (297 backers) | N
+- hudneotokyo02 | 2018 | GPS＋シガーソケットで簡単設置ヘッドアップディスプレイ「HUDネオトーキョー」 (296 backers) | L
+- tubedrive | 2018 | YouTube動画をオフラインで！iPhone用ストレージ『TubeDrive』 (295 backers) | X
+- easyonetouch | 2016 | 片手で簡単にスマホが取り付けられる！車載ホルダー「EasyOneTouchミニ」 (288 backers) | L
+- biblle | 2016 | 大切なヒトやモノの居場所がわかる。biblle(ビブル)が作る見守りネットワーク (283 backers) | P
+- kanizumi | 2018 | 記憶に残る、香りをまとう。芸術家が生み出す、新しい香水「着る、かおり」 (281 backers) | X
+- stak | 2018 | 見た目は電球、用途は自在。機能拡張型IoTデバイス「stak（スタック）」登場！ (279 backers) | L
+- oqta | 2017 | 離れていても家族との繋がりを音で感じる IoT×鳩時計「OQTA」 (279 backers) | P
+- seldi | 2017 | あなたの目線で記録しよう 主観視点で撮影【カメラアクセサリー・SELDI】 (278 backers) | T
+- hudneotokyo | 2018 | 運転視界に多彩な情報を投射表示！自動車用ヘッドアップディスプレイNEOTOKYO (277 backers) | L
+- mg60 | 2016 | 【世界初】マグネシウム製スマートフォン用無電源スピーカー バイオン-Mg60 (276 backers) | X
+- welt | 2017 | メタボが気になるあなたに。スマートベルト「WELT」が体型、体重、健康管理も！ (276 backers) | T
+- okara-oc1 | 2017 | 《OKARA oc.1》世界初技術でカーオーディオのUSBにブルートゥース接続！ (272 backers) | X
+- baby365 | 2015 | 365日が1冊になるフォトブックアプリ「Baby365」Android版への挑戦 (269 backers) | L
+- mago-channel | 2015 | スマホで撮って実家のテレビへすぐに届く！IoTサービス「まごチャンネル」; photo-to-television box for grandparents, still sold (269 backers) | L
+- foldio2 | 2015 | スマホでここまで？10秒で組み立てられるポータブル写真スタジオ『Foldio2』 (260 backers) | L
+- kiss | 2018 | スタイリッシュ・スマート・パワフル!折りたためちゃう実力派クッキングスケール (254 backers) | X
+- hovr | 2017 | 努力なし。デスクワークしながら勝手に運動できるHOVR ホバー「座る」を再発明。 (251 backers) | L
+- be | 2018 | 耳を塞がない「骨伝導イヤホン Be (ビー)」がMakuakeで先行予約開始！ (250 backers) | X
+- phonetherock | 2017 | マルチタスキングをサポートするスマホスタンド【PHONE THE ROCK】 (250 backers) | X
+- broadwatch | 2017 | ワンタッチ手ぶら撮影できる超小型ビデオカメラ「ＰＰＡＴ（ピーパット）」 (249 backers) | X
+- shugar02 | 2016 | 【第2弾】新宿に果実酒の飲み比べ店「SHUGAR MARKET」2号店オープン (247 backers) | X
+- dangla | 2018 | 手持ちのスマホで先端技術をゲットせよ！低コストMRグラスの決定版「だんグラ」登場 (247 backers) | L
+- touchlock | 2017 | 鍵の要らない指紋認証型スマート南京錠「TouchLock（タッチロック）」 (244 backers) | L
+- hybrid-spholder | 2018 | 瞬間アクセス！そのままタッチ！【高機能！ハイブリッド スマホ ホルダー】 (242 backers) | X
+- virtual-pinhole-jougi | 2017 | 定規とピンホールメガネが合体！ピンホール原理による「バーチャルピンホール定規」 (242 backers) | X
+- thim | 2018 | 眠れないあなたへ「眠りにつく感覚を叩き込む」睡眠学習トレーニングデバイスTHIM; closer look: sleep-onset training, near miss (241 backers) | K?
+- design88-02 | 2018 | メガネ？双眼鏡？これが欲しかった！チョッと遠くが見やすくなる「早がんきょう」 (240 backers) | X
+- relappi | 2016 | リラクゼーションのプロをスマホで呼べる「relappi」（リラッピ）を開発します (239 backers) | L
+- alyssa-play | 2018 | 1万円台からあなたの家をまるごとスマートホーム化する「alyssa.play」 (237 backers) | L
+- starwars-ukiyoe | 2015 | STARWARSの世界を本物の浮世絵に！～ルーカスフィルム公式ライセンス商品～ (237 backers) | X
+- sleepai | 2017 | オランダ発【スマホ連動型イビキ対策グッズ】を日本に初上陸させたい！ (236 backers) | G
+- spyslide | 2018 | 驚く程簡単にセキュリティを上げる小さく薄いウェブカメラカバー「spyslide」 (234 backers) | X
+- anytek | 2018 | 指紋認証スマートロック 最上位クラスのIP66 防塵・防水 ANYTEK L1 (231 backers) | L
+- prynt_pocket | 2017 | スマホがインスタントカメラに！スキャンしてARも楽しめるPRYNT POCKET (231 backers) | A
+- dawn | 2018 | 【イヴの時間 コラボ決定！】寝たきりでも働ける分身ロボットカフェプロジェクト！ (230 backers) | G
+- sylph | 2018 | iPhoneより軽い。スマートなのに強力な次世代イオンドライヤー「SYLPH」 (230 backers) | X
+- switch-bot | 2017 | 設定簡単！離れた場所からスイッチをオン／オフできる！！小さなＩｏＴロボット (227 backers) | L
+- nagasaki-hiroshima-archive | 2016 | オバマ広島へ：原爆の記憶をデジタルで継承〜高校生平和会議をアメリカで！開催費求む (224 backers) | L
+- sp_hanger3 | 2018 | 出し入れ簡単！外付けレザーポケット「スマホハンガーVer.3」 (220 backers) | X
+- gai | 2018 | 弾いて、伸びる。全天候に対応出来る機能性マウンテンジャケットパーカー「GAI」 (217 backers) | X
+- cep01 | 2017 | 新感覚音体験完全Bluetooth360°HiFiスピーカー「SUOONO」スオーーノ (217 backers) | L
+- branch | 2016 | 発達障がい児の孤独を無くし可能性を伸ばすWEBサービス：Branch（ブランチ） (216 backers) | N
+- luminaidfirefly | 2018 | エコでやさしい明かり・防水ソーラーランタン【LuminAID Firefly】 (214 backers) | X
+- wifishare | 2015 | 周りのWiFiをいつでも利用し放題にするアプリを作成！通信制限からも解放！ (212 backers) | L
+- arpuzzle | 2018 | 全国の謎解きファンに！渋谷で遊ぶ、スマホを使った『新感覚』謎解き体験を届けたい！ (212 backers) | G
+- soundoasis | 2018 | ヘルステックで集中力向上と安眠を！世界最小級ウェアラブル ホワイトノイズマシン (210 backers) | L
+- sp_hanger2 | 2017 | サポーターの声を反映！スマホ収納外付けレザーポケット「スマホハンガーVer.2」 (209 backers) | X
+- svp720 | 2018 | 子供とペットの様子をいつでもスマホで確認。通話もできる死角なしの720°カメラ (208 backers) | N
+- paplio | 2018 | クルッと巻いてもう絡まない、ストレスフリーの高性能、高耐久スマホケーブル (207 backers) | X
+- 9-stories-chocolates | 2018 | パリの若手天才ショコラティエEDWARTのチョコレートから新作がデビュー (203 backers) | X
+- emoor02 | 2018 | 着て眠るだけで睡眠改善！忙しい日本人のための睡眠特化ウェア (197 backers) | X
+- inductioncatch | 2018 | 日常から冒険まで。磁力が導く「インダクションキャッチ」をカメラの頼れる相棒に。 (197 backers) | X
+- spincoaster-musicbar | 2015 | ハイレゾとアナログを楽しめる高音質ミュージックBARが創りたい！ (196 backers) | X
+- hakaruno | 2018 | 採寸の手間から解放！測った数値を瞬時にスマホへ IoTメジャー「hakaruno」 (191 backers) | L
+- okara-oh1 | 2017 | 愛用オーディオ機器がスマホ対応に！OKARA oh.1で高音質ブルートゥース接続 (191 backers) | X
+- tenkyu | 2018 | アプリインストール型スマート電球TeNKYU、アプリ第１弾は１秒で知れる天気予報 (189 backers) | L
+- pacman | 2016 | パックマンの世界が目前に！MilboxTouch ver. VR PAC-MAN (187 backers) | L
+- sixtyonenN | 2016 | 思いがけない瞬間を！ハンズフリーで自動撮影 小型ライフログカメラ【61N】 (186 backers) | L
+- itaspo | 2015 | なでなでするとキャラクターの音声が流れる抱き枕向けキット「痛すぽ」を製品化したい (185 backers) | L
+- smartdock-bridge | 2016 | デスクの上をスッキリ！USBハブ付キーボード収納ボード「スマートドックブリッジ」 (184 backers) | X
+- yucat | 2016 | yucatのPARALLEL WORLD具現化計画〜５周年を盛り上げよう！〜 (184 backers) | X
+- bemove | 2018 | 人の動きを感知して自動で点灯・消灯！マグネット式LEDセンサーライトBEMOVE (183 backers) | L
+- ihooc | 2016 | イヤホンをスマートに！ Makuake限定カラー 牛革製iHooc(アイフック) (182 backers) | X
+- mdrawbot | 2015 | Makeblockのお絵描きロボット「mDrawBot」が日本に上陸！ (182 backers) | L
+- clickpack-joy | 2018 | 防犯性を保ち軽量化を実現。究極のスマートバッグパック Clickpack JOY (181 backers) | X
+- aplay | 2016 | 大事な情報を声でやりとり。移動時間を快適にするスマートイヤホン「APlay」 (173 backers) | X
+- marinpeople03 | 2018 | マウスで手首が痛くなる方に! パソコン作業がもっと楽になる!スマートマウスパッド (171 backers) | X
+- sobic | 2016 | 電気も機械も使わず 太陽熱と重力で動く 究極の自動栽培システムSoBiCの紹介 (171 backers) | L
+- zeroholster02 | 2018 | タイピン×メガネホルダー×ブローチ：大人の男の純国産ジュエリー〖ゼロホルスター〗 (167 backers) | X
+- kakeranohikari03 | 2018 | 「KAKERAnoHIKARI」欠けて処分されていた宝石を再利用し宝石の魅力を。 (166 backers) | X
+- n-head-wear | 2018 | 髪があってもなくても楽しめる、あたらしい頭のファッション N HEAD WEAR (165 backers) | X
+- ar-gun | 2017 | 部屋の中に戦闘機！？スマホシューティングゲーム Bluetooth AR Gun (165 backers) | G
+- flexpack | 2018 | 世界で大人気の防犯スマートバッグブランドが手がける新モデル「FlexPack」 (164 backers) | X
+- philo | 2018 | MoMAが認めたイタリアデザイン×機能性の理想的な融合 スマートリュックの決定版 (162 backers) | X
+- TactSlider | 2014 | 【TactSlider】スマホに簡単にコントローラー装着！ (157 backers) | L
+- danbokko | 2015 | 安全に楽しく料理を学べる！次世代のスマートなおもちゃ「ダンボッコ」 (157 backers) | X
+- picam360 | 2016 | ラズパイユーザー必見！VRガジェットにもなるオープンソースのパノラマカメラ (156 backers) | L
+- everysense | 2015 | カスタマイズできるIoTデバイス「EveryStamp」、しかもポイント付き！ (155 backers) | L
+- kelvin | 2016 | Kelvin(ケルビン)：ワインの飲み頃をスマホでお知らせ！英国発ワインの温度計 (154 backers) | L
+- hair-donation | 2015 |  HAIR ( 髪 ) には、もともと「AI = 愛 」が、つまっているんです！ (153 backers) | L
+- thejimmycase | 2016 | シンプルな発明！L.A.生まれのiPhoneケース「jimmyCASE」日本上陸 (152 backers) | X
+- ahead | 2017 | ヘルメットはハンズフリーに、箱はスピーカーに変えるスマートデバイスAhead (151 backers) | N
+- sleepion | 2015 | 睡眠障害の環境改善に！【世界初】視・聴・嗅覚を使って深い眠りへ Sleepion (149 backers) | N
+- mirai-shuhan02 | 2018 | AIによるテイスティングで好みの酒に出会う、未来型日本酒セレクトショップ＠吉祥寺 (149 backers) | P
+- nurugo-micro | 2016 | スマホが顕微鏡に！？Nurugo Microでミクロの世界を覗きにいこう！ (149 backers) | L
+- egeetouch | 2016 | 鍵や暗証番号がいらない、TSAロック搭載スマートトラベル南京錠！ (147 backers) | X
+- smart_storage | 2018 | 今までにない！片付ける物にサイズを合わせるスマート収納ケース！ (145 backers) | X
+- kanuda | 2018 | アメリカ特許技術で睡眠の質を高める。2018カヌダ ゴールドラベル ラルゴまくら (144 backers) | X
+- rapiro | 2013 | 世界で話題の組み立て式ロボット「RAPIRO (ラピロ)」のさらなる世界展開プロジェクト! (142 backers) | G
+- pegasi | 2018 | 30分7日間の使用であなたを黄金の睡眠に導く、メガネ型デバイス「PEGASI」 (142 backers) | X
+- feswatch | 2014 | 柄が変わる！？文字盤ベルト一体型の電子ペーパーウォッチ「FES Watch」 (140 backers) | L
+- nijyumaru | 2018 | 和歌山の酒蔵で生まれた、家で育てる梅酒のタイムカプセル「NIJYUMARU」 (140 backers) | X
+- smartdrive | 2015 | あなたの運転特性をスマホで簡単診断！車のIoTサービス「DriveOn」 (139 backers) | L
+- sabar | 2014 | とろさばを世界ブランドに！とろさば料理専門店「ＳＡＢＡＲ（サバー）」関東初出店！ (138 backers) | X
+- tokyographer | 2016 | 世界最高レベルの品質！全く歪みのない日本製iPhone用広角レンズを世界へ。 (138 backers) | X
+- swings | 2018 | 高級クラシック時計デザイン。スイス式アナログスマートウォッチ【SWINGS】 (136 backers) | L
+- orvibo | 2018 | スマホで自宅を24時間監視。月額無料のホームセキュリティー5点セットORVIBO (134 backers) | L
+- ibody24 | 2017 | パーソナルトレーニングと健康管理をこれ１台で！次世代スマートバンドiBODY24 (134 backers) | T
+- monde | 2016 | 店内醸造！銀座のクラフトビールを堪能できるBREWIN`BAR主水-monde- (132 backers) | X
+- mukune | 2017 | iPhone8、XもOK！木材三次元加工で削り出した無電源スピーカ：MUKUNE (132 backers) | X
+- stand-by-farm | 2016 | 朝どれ野菜のオーガニックバル！銀座『STAND BY FARM』食べ飲み放題会員 (132 backers) | P
+- luckago | 2018 | 睡眠中の口の開きで口腔内が乾燥することを防ぐ「Ｌｕｃｋ ａ ｇｏ」の製造販売。 (130 backers) | X
+- hiromi_ochiai | 2018 | 無料出版プロジェクト！池袋の飲食店・BARの仲間達の熱い思いを届けたい！ (130 backers) | P
+- bbeacon | 2015 | 安心 楽しい スマホの世界を広げる スーパーリモコン 【ビビーコン】 (129 backers) | X
+- FOOTART_calendar | 2017 | フットボールを愛する全ての人に捧げたい！FOOTARTカレンダー制作プロジェクト (128 backers) | T
+- snap3d | 2018 | HMD不要！！3D/VRコンテンツがスマホで楽しめるケース【SNAP3D】！！ (127 backers) | L
+- asahicycle | 2018 | 自転車メーカーが本気で考案した、鍵不要の指紋認証型スマートワイヤーロック (126 backers) | L
+- gq10fb50 | 2018 | もう自転車の鍵はいらない！？スマホが鍵になる次世代スマートロック (125 backers) | L
+- zeroholster | 2017 | 建築家がデザインした全く新しいネクタイピン型メガネホルダー！ZEROホルスター (124 backers) | X
+- uchinoko-erectric | 2016 | 会社や旅先からスマホでごはん！見れる話せる犬猫ペット給餌器 カリカリマシーンSP (121 backers) | B
+- ainoha | 2017 | 世界のブームが日本上陸！手のひらにアロマディフューザー<AINOHA>アイノハ (121 backers) | L
+- parking-library | 2016 | お出かけ時、駐車場のイライラを全部スマホが解消します！パーキングライブラリ (120 backers) | G
+- strike | 2017 | スポーツのIoT革命！投球データを計測できるスマート野球ボール (ストライク)  (120 backers) | N
+- artcase | 2014 | 世界に一つだけ！鮮やかな押し花を使った,ハンドメイドのアートケースfor iPhone (119 backers) | X
+- fingerball | 2017 | スマホをよりスマートに。シャッターになるお洒落多機能グリップFingerball (119 backers) | X
+- cutpen | 2016 | ペンで囲んだ部分をスマホでAIスクラップ！進化したスマレコ 「CUTPEN」; closer look: pen-circled passages clipped by phone; phone camera now does it (119 backers) | K?
+- bmc-tokyo | 2018 | ジーンズ馬鹿2人が【スマホ生活を最適化するジーンズ】を大真面目に作りました！ (118 backers) | X
+- toligo | 2018 | どんな場所からでも自由にON/OFF！スマホ＆音声で操作するIoTライト (118 backers) | L
+- mizutowel | 2018 | 目に見えない汚れを検出！純銀で99%抗菌する次世代スマートタオルMIZU (118 backers) | X
+- reside02 | 2017 | リサイド(R/E SIDE): まるでマジック！スマートスリムマジックウォレット (117 backers) | X
+- skr-company | 2017 | 手書きの文字を動画や写真に入れて撮影できるスマートフォンアクセサリー。あなたもK (116 backers) | X
+- time-cube | 2017 | スマホのタイマーより手軽で簡単！面倒なセット作業ナシ！「Time Cube」 (114 backers) | T
+- mstick | 2017 | 振って光のメッセージを届ける。マルチ機能のスマートLEDライト「MSTICK 」 (114 backers) | X
+- artcase03 | 2016 | Makuake限定「春」オリジナルデザイン〜iPhone用フラワーアートケース〜 (114 backers) | X
+- bsm | 2017 | 【会員制】BARなのに常連客御用達の肉フルコースが味わえる『BSM 新宿店』 (113 backers) | P
+- bongo | 2017 | 西海岸が生んだ美しく、暖かい音 Bluetoothスピーカー「ボンゴ」を日本でも (113 backers) | L
+- obniz | 2018 | 人工知能ロボットや家のIoT化にチャレンジ！obnizを使ったAIロボットキット (112 backers) | L
+- declan | 2016 | ハンカチの再発明、手もスマホもメガネもOKな高機能ハンカチブランド「デクラン」 (112 backers) | X
+- neopon | 2017 | 耳介に装着して、痛くならない。スマートヘッドセット「NEOPON（ネオポン）」 (110 backers) | X
+- shugar03 | 2017 | 【地方初出店！】福岡に果実酒の飲み比べ店「SHUGAR MARKET」オープン (109 backers) | X
+- carcru | 2018 | カルクル独自の空洞効果で、カードをたくさん入れても薄くてスマートなウォレット。 (107 backers) | X
+- stand-by-farm02 | 2017 | 第2弾！朝どれ野菜たっぷりのSTAND BY FARM渋谷＆銀座食べ飲み放題会員 (107 backers) | P
+- palmo | 2017 | イタリア本革x職人の手作り！片手でも落ちないiPhoneカバー：Palmo GL (106 backers) | X
+- keruo | 2017 | 自宅で、ビジネスで、アウトドアで大活躍！【KERUO】小型スマートプロジェクター (106 backers) | X
+- nemoph | 2018 | 寝る前のおしゃべりも早起きもまかせてね モフモフのおやすみロボット「ネモフ」 (105 backers) | L
+- kounotori | 2016 | 特別養子縁組アプリ「こうのとり」で一人でも多くの赤ちゃんの命を救いたい！ (104 backers) | L
+- dendama | 2016 | うちに居ながらにして、けん玉で世界対戦ができる！？IoTけん玉『電玉』先行販売 (102 backers) | N
+- wearethefarm | 2018 | WE ARE THE FARM赤坂オープン！系列店でも使える食べ飲み放題会員募集 (101 backers) | P
+- kurumi-scale | 2018 | キャリーやトレーに貼るだけ！スマホでペット健康管理・スマート体重計くるみスケール (100 backers) | N
+- kaju | 2017 | 自分だけの聖地を見つけよう。家系図作成サービス「家樹」で自分のルーツの旅へ。 (100 backers) | L
+- amalur | 2017 | スッとスマホを挿せば、柔らかな音が拡がる。電源不要の竹製スピーカー『アマルア』 (99 backers) | X
+- o-pillow | 2017 | 人間工学に基づいた睡眠で作業効率UP！オフィス専用枕の完成系「O-Pillow」 (99 backers) | X
+- foxshot | 2018 | どこにでも貼り付けられる※カメラFoxshotを日本に広めたい。 (98 backers) | X
+- smart-mike | 2017 | iPhoneで高音質な動画を撮影できるワイヤレスマイク「Smart Mike」 (95 backers) | X
+- wunder360_s1 | 2018 | ただの360°カメラじゃもう物足りない。世界が認めたWunder360 S1上陸 (92 backers) | X
+- monarisa | 2018 | 普通のパンプスはもうさようなら！歩くだけでスラッと美脚を目指す。MONARISA (92 backers) | X
+- doublel | 2016 | あの伝説のマンガがVRで甦る！＜まじかる☆タルるートくんREBOOT＞スタート！ (91 backers) | G
+- andhostel | 2016 | IoT体験型スマートホステル＜&AND HOSTEL＞が福岡にオープン！ (90 backers) | L
+- everwin-yamaichi04 | 2018 | 【第三弾】スマートなのに大容量。「EVERWIN」の東京製おとなのサコッシュ (90 backers) | X
+- vibone | 2017 | 骨伝導を科学したユニバーサルデザインイヤホン「Vibone」 (90 backers) | X
+- fetjglobal | 2015 | 貴方の街に子供英語教室を！もっと自由に楽しく！五感を使った教室を関東から全国へ！ (89 backers) | L
+- happyss | 2015 | 手作りお菓子をプレゼントして大切な人をhappyに！「計りのいらない」お菓子教室 (87 backers) | L
+- kinet | 2017 | 地震で起こる火災を防ぐ！ 安心簡単手間ひまいらずの「ki感震センサー」  (87 backers) | L
+- nagasaki-archive | 2015 | 戦後70周年を迎える長崎。 原爆の記憶を未来につなぐイベントを開催したい。 (86 backers) | X
+- design88 | 2018 | 日本メガネ大賞2018受賞メーカーが作る、こだわりの新世代グラス「24hグラス」 (86 backers) | X
+- case-remote-air | 2016 | スマホで一眼レフを遠隔コントロール「CASE Remote Air 」 (85 backers) | L
+- ureshinokaribu | 2018 | 嬉野狩部の挑戦!獣害被害から守るためにIoTカメラを設置しクラウドハンターを募集 (85 backers) | P
+- carrier | 2018 | 本物を低価格で! ＜CARRIER＞日本上陸。イタリア発メガネブランドの挑戦 (85 backers) | X
+- maffice | 2014 | 預かり保育サービス付 ママを助けるシェアオフィス“Maffice”をつくろう！ (84 backers) | P
+- coodgear | 2017 | カーボン素材でデジタルデバイスを保護。多機能バックパック「CoodGear」 (83 backers) | L
+- seesun | 2018 | イヤホンの位置調節で最適聴音実現、フレームに収納も！骨伝導サングラスSEESUN (83 backers) | X
+- ihooc2 | 2017 | あなたのイヤホンやAirPodsをスマートに！牛革製ネックホルダーiHooc (83 backers) | L
+- smatray | 2016 | デスクがスッキリ！折りたたみ式ミニスマホキーパー『SMATRAY（スマトレイ）』 (83 backers) | X
+- atmoph-window | 2015 | スマートなデジタル窓「Atmoph Window」で世界の風景があなたの部屋に！ (83 backers) | L
+- plen-cube | 2017 | ひとり一台ロボットの時代！持ち運べるハコ型ロボット『PLEN Cube』日本語版 (81 backers) | L
+- undercooled | 2017 | 高級皮革で日本の職人が仕立てるiPhoneレザーケース：UNDER COOLED (81 backers) | X
+- flex-cam-pic | 2016 | 【Flex Cam PIC】日本先行発売！いつも一緒に、気軽なアクションカメラ (81 backers) | X
+- grains | 2017 | 雑穀主義始めます！ヘルシー美味しいグレインボウルのお店「GRAINS」OPEN！ (80 backers) | X
+- hotapa | 2017 | あなたの暮らしを変える！スマートタブレット洗濯洗剤「HOTAPAホワイト」誕生！ (80 backers) | X
+- applelight | 2018 | アーティストが考えた新しい形の防災ライトAPPLE LIGHT(アップルライト) (79 backers) | L
+- rain-fitter | 2018 | 旅行好きの方必見！クールでポップな雨よけ靴カバー「RAIN FITTER」誕生！ (79 backers) | X
+- foldio360 | 2016 | スマホで360°商品画像を簡単に作れる！Foldio360スマートターンテーブル (78 backers) | B
+- clazio-spark | 2017 | Alexa対応！高音質スマートスピーカー＆ボイスコマンドClazioSpark (78 backers) | X
+- hariken | 2017 | HARIKENブランドを世界へ。見守りソフビ人形『アレ』海外メンバー増員します！ (77 backers) | P
+- ao-japan | 2017 | 自宅が音楽スタジオに早変わり！ギター/ベース用デジタルワイヤレス JW-01 (77 backers) | L
+- herbox | 2018 | 【Makuake限定版】新サービス。AIであなただけのブレンドハーブティをお届け (76 backers) | L
+- toreco | 2018 | 子どもの目線で撮影！スマホホルダー toreco(トレコ) 撮影ベルト (75 backers) | X
+- smark | 2018 | 親機と子機に分離！今までにないモジュラー型翻訳機SMARK(スマーク) (74 backers) | A
+- rolleiflex_kamera | 2018 | 今までにないRolleiflex（ローライフレックス）二眼レフカメラが誕生！ (73 backers) | X
+- birdy | 2016 | Birdy(バーディ)デカンタ！自動車部品メーカーの技術がワインの味を変える!? (73 backers) | L
+- islay-tokyo | 2016 | ちょっと他では飲めない現地のアイラモルトを銀座のBAR「アイラ島」で味わう (72 backers) | X
+- stirsystem | 2016 | 懐かしい「ワギャンランド」のしりとりゲームをスマホでもう一度！！ (72 backers) | G
+- barbershop | 2015 | 神戸のメンズをかっこよく！旧居留地にビールが飲めるBARBERSHOPオープン。 (71 backers) | X
+- smartsleeplight | 2018 | 寝つきと目覚めをサポート。睡眠連動型ライト「Smart Sleep Light」 (71 backers) | L
+- saiindustries | 2016 | 人工知能（AI）がコンシェルジュを務めるホテルを大阪にオープンさせたい！ (70 backers) | L
+- lispee360 | 2018 | 日本企業が独自開発した音声認識エンジンで生活家電を操作する「LisPee360」 (70 backers) | A
+- food_coach | 2017 | ベストパフォーマンスへ向けた体づくり。食トレAIアプリ「food coach」 (70 backers) | L
+- announcer-lesson | 2015 | 現役女子アナの出張サービス始動！人生が変わる話し方レッスン (69 backers) | L
+- robots-coffee | 2018 | スマホでロボットにコーヒーを注文！最先端のカフェがオープン！ (69 backers) | L
+- skavla | 2018 | ゴールデン街にクラフトビールとウィスキーの店をOPEN！【BAR SKAVLA】 (68 backers) | N
+- vibram | 2018 | イタリアvibram社公認シート使用 iPhoneXケース Book＆Cover (68 backers) | X
+- kuwow | 2018 | 防水・耐火・防汚、ナイフでも切れない強靭な素材！スマートバックパック KUWOW (67 backers) | X
+- and-flower-romantica | 2015 | 毎日を少しだけ鮮やかに。季節のお花やグリーンを“購読”できるサービスをはじめます (66 backers) | L
+- loharth | 2018 | あったかな幸せに包まれるヘンプ100ストール~伝統のからみ織りLOHARTH~ (66 backers) | X
+- superb | 2016 | お風呂でスマホ、し放題！？プカプカ浮かぶスマホ専用スタンド「ぷっかぁ〜mini」 (65 backers) | X
+- cvao | 2015 | アクセサリーのような小型録音機「CLIPVoICe」で大切な人へ音声を届けよう！ (65 backers) | L
+- mappy | 2015 | ファミコン時代のゲームクリエイターとマッピーのスマホゲームを開発したい！ (65 backers) | G
+- anicall | 2015 | Anicall「しらせるアム」：動物のキモチがわかるウェアラブル端末を先行販売！ (63 backers) | L
+- motonari | 2018 | 新しい瀬戸内物語を描く！毛利元就の里「安芸高田」発ゆず発泡酒・MOTONARI！ (63 backers) | X
+- su-pod | 2017 | 焼物だからコンパクト＆電源不要。信楽焼スマホスピーカー『Su-Pod』シリーズ (62 backers) | X
+- armrobot | 2014 | マウスで簡単操作！絵も描けちゃうデスクトップアームロボット (61 backers) | L
+- ainoha02 | 2018 | 日本限定フレーバー！ビタミン入りオーガニックアロマ＜AINOHA＞アイノハ第2弾 (61 backers) | L
+- makehair-plus | 2016 | みんなでARTに触れながら楽しめる！青山に最高のトータルビューティサロンを創ろう (61 backers) | P
+- arupapa | 2018 | 「スマホシマ箋」スマホを見たくなる衝動をガマンできないあなたへ。 (60 backers) | X
+- themusio | 2016 | ～英会話学習ロボットMusio～ロボットと新しい友達になれる世界がここに！ (60 backers) | A
+- cutnrec | 2016 | あなただけの1枚を。オリジナルレコード作成サービス『CUT&REC』はじめます (59 backers) | U
+- bisui | 2017 | あらゆる睡眠環境を研究して生まれた究極のマットレス&シーツ「美睡」 (59 backers) | X
+- takesone | 2016 | 撮影機材を気軽にシェア♪スマホアプリ「Take’s One（テイクスワン）」 (58 backers) | P
+- gotta-osaka | 2018 | 道頓堀発の新感覚エンターテイメント「フードミュージカルGotta」START ! (57 backers) | X
+- was | 2018 | 検索が好きなあなたへ。ネットを楽しく便利に使えるアプリ「WAS」を知ってほしい。 (57 backers) | U
+- aisome | 2015 | AISOME 伝統文化と未来をつなぐファッションショーがしたい！ (57 backers) | U
+- arounders | 2014 | 世界一周をスポーツに！日本の若者みんなを旅人にするAROUNDERSプロジェクト (56 backers) | X
+- dolphin-book | 2018 | 何歳からでも自分らしく生きる秘訣満載。海外で絶賛された翻訳本を革の文房具と一緒に (56 backers) | A
+- swimmingfly | 2016 | オシャレを楽しめるスタイリッシュなカメラバッグ！～Swimming Fly～ (56 backers) | X
+- ellipse | 2017 | スマホでロックとアンロック・高強度の強靭スマート自転車ロック「ELLIPSE」 (56 backers) | U
+- mypin | 2018 | スマホ撮影に最適なワイヤレスマイクロフォンシステム「マイピン」 (55 backers) | X
+- qubena | 2015 | 人工知能があなたの先生に！未来型学習塾キュビナアカデミーを12月に開校したい！ (55 backers) | U
+- oppy | 2018 | 巻いたり、立てられたり！両手が楽になるフレキシブルなカメラ『OPPY(オピー）』 (54 backers) | X
+- ecurtain | 2018 | カーテンがスマホや声で動く！？本格派スマートカーテン「eCurtain」 (54 backers) | X
+- memo | 2018 | ステレオ再生で迫力ある音楽を。alexa内蔵ポータブルスマートスピーカーMEMO (54 backers) | X
+- mykinsokids | 2017 | 家族みんなで腸活しよ！待望のこども用腸内フローラ検査サービス マイキンソーキッズ (54 backers) | P
+- kamibot | 2016 | 遊びながらプログラミング学習！ペーパークラフトロボット「Kamibot」 (54 backers) | U
+- dobot-magician | 2017 | 3Dプリント機能付き。オールインワン教育用ロボットアーム「DOBOTマジシャン」 (54 backers) | U
+- kakeranohikari | 2017 | 本物の宝石の「カケラ」を使ったジュエリーブランド＜KAKERAnoHIKARI＞ (54 backers) | X
+- gekkopod | 2015 | スマホやGoProで使える！自由自在なスタンド『GEKKO POD』登場！ (53 backers) | X
+- kamarq | 2016 | 音を奏でるテーブル！『SOUND TABLE』by KAMARQ［カマルク］ (53 backers) | X
+- air-tv-luck | 2017 | 壁に掛けずに壁掛けテレビ！創業半世紀・精密板金技術が産んだAIR TV LUCK (53 backers) | U
+- truss02 | 2018 | 空気のような軽量フレーム！究極のデザインにこだわったスマホ用 trussバンパー (52 backers) | X
+- wicked-bone | 2018 | スマホで簡単操作！ペットの遊び相手になる未来のおもちゃ WICKED BONE (52 backers) | N
+- tomotto | 2017 | 一つずつ手作りで生まれた☆ロボットモチーフのアクセサリー「TOMOTTO」 (52 backers) | U
+- elshaddai | 2015 | 日本未上陸ファッション×日本名所紹介のブランドEL SHADDAIを立ちあげたい (52 backers) | X
+- mearch | 2014 | 日本の街の魅力を動画で伝える新しい街プロモーションサイト MEARCH (51 backers) | U
+- 1964tokyo-vr | 2018 | みんなでつくるタイムマシン！1964年のTOKYOの姿をVRで再現！ ; closer look: 1964 Tokyo street rebuilt in VR; 51 backers (51 backers) | K?
+- kaori_tabi | 2018 | AI（人工知能）× お茶で、忙しい人にリゾートの香りを届けたい！ (51 backers) | U
+- torakuma03 | 2018 | 鯖江産高級セルロイドPCメガネとセルロイドサングラスをお手頃価格で提供したい。 (50 backers) | X
+- downup | 2018 | ダウン症のある人向けの英会話教材の開発・販売：ダウンアップイングリッシュ (50 backers) | A
+- shakashaka-burashi | 2016 | 最先端！どんな歯ブラシにも使えてアプリと連携して楽しく歯磨きの習慣化ができる商品 (49 backers) | U
+- loveskihokkaido | 2015 | 日本のトップスキーヤーが出演！『LOVE SKI HOKKAIDO』を応援しよう (48 backers) | N
+- nolebo | 2017 | 毎月のドッグフード代がお得に！定額で選び放題の新サービス『NOLEBO』開始！ (48 backers) | U
+- chooseblocks | 2017 | シーンに応じて機能をカスタマイズ！新時代のスマートウォッチ「BLOCKS」 (48 backers) | U
+- insait-joy | 2018 | キックを記録し技術の向上を！INSAIT JOYサッカー用スマート・ボール (47 backers) | N
+- pict | 2016 | 見て、取って、真似をして！ 英語を使ったジェスチャーカードゲーム「PICT」 (46 backers) | G
+- smart-plane-pro | 2017 | 空は大きな遊び場 スマホで大空を駆け回れ！秒速9.7mの本格派レーシングドローン (46 backers) | N
+- hacarus | 2016 | 食材の栄養成分をスマホで計算、スマートな和風キッチンスケール「HACARUS」; closer look: scales that read nutrition; assistants now do it from a photo (46 backers) | K?
+- planty-square | 2017 | ブロックのように拡張できる自宅菜園・水耕栽培キット「PLANTY SQUARE」 (45 backers) | X
+- kiokunokaori | 2017 | 記憶と香りデータをマッチングするテクノロジーを使った、フラワーギフトプロジェクト (45 backers) | P
+- thanko | 2018 | 文字が大きく見えるiPhone X/XS用リフトアップするルーペ付バンパーケース (44 backers) | X
+- sakesquare | 2017 | 日本料理と和酒のマリアージュ「和の奏」SAKESQUARE開店いたします！！ (44 backers) | X
+- micrafan | 2015 | マインクラフトがスマホでも日本中のみんなと対戦できる！ＰＥサーバープロジェクト！ (44 backers) | G
+- cross-sling | 2018 | 容量3段階! 速写性の高いミラーレス用カメラバッグ「Cross Sling」 (44 backers) | X
+- star-island2018 | 2018 | 花火師とクリエイターが挑戦「STAR ISLAND」を一緒に盛り上げる仲間を募集 (43 backers) | B
+- arukutomo | 2016 | 歩く安心を届けたい「杖用ショルダーベルトARUKUTOMO（アルクトモ）」 (43 backers) | X
+- hakugan | 2018 | 鯖江発、永遠のラウンドデザイン。ツインメガネで視力爽快 「クラシックゼロ」  (42 backers) | X
+- selbox | 2017 | スマホが専属カメラマン！ 顔認識で、動くあなたを追っかけ撮影「セルボックス」 (42 backers) | U
+- beltporch | 2018 | 乗馬やゴルフ、ウォーキングの時もスマホをさっと取り出せる！スマートなベルトポーチ (41 backers) | N
+- mirusiru-campus | 2015 | 子育て女性がスマホで仕事を「見る・知る」できる職業訓練スクールの運営がしたい！！ (41 backers) | U
+- otta | 2015 | 子ども見守りホームWiFiルーター「otta」で、あなたの住む街を安心・安全に！ (41 backers) | P
+- train-tech | 2017 | 音やVRで鉄道模型をもっとリアルに！ スマホで動かせる『TRAIN TECH』 (40 backers) | N
+- talaria | 2016 | 歩くたびに弾むかかとTALARIA～東洋と西洋、伝統と革新の融合した木製履物～ (40 backers) | X
+- rairakuza | 2016 | オーセンテックなBARでお食事を！！京都祇園来洛座リニューアルオープン！ (40 backers) | X
+- emeterm | 2018 | 腕に巻いて体調維持サポート！医療メーカーによる微弱電気刺激ウェアラブルデバイスEmeTerm。 (40 backers) | U
+- trysky | 2015 | 小中学生のロボット製作チームTRY☆SKYが世界最大のロボット大会にチャレンジ！ (39 backers) | U
+- gekko_board | 2018 | マーカーや文具類を自由に整理し仕事を加速！ＧＥＫＫＯ(ゲッコー) ＢＯＡＲＤ誕生 (39 backers) | X
+- led_bluetooth_speaker | 2018 | 音とヒカリで空間を演出 Bluetoothスピーカー ストリングLEDライト (39 backers) | U
+- cakesale | 2015 | ヘルシーなケーキ『ケークサレ』とネイルのお店で皆様にHappyをお届けしたい (39 backers) | U
+- wallbotble | 2014 | スマートフォンとも連携！垂直にも走れるロボットキット「うおーるぼっとBLE」 (38 backers) | U
+- kevllar_classic | 2018 | アルミとレザーのクラシックな車ディフューザー「KEVLLAR CLASSIC」 (38 backers) | X
+- gyro-fit | 2018 | 縄跳び、フラフープ、ランニングが一つに。アプリで運動管理も！『GYRO-FIT』 (38 backers) | T
+- indigoninjas3 | 2016 | 【2017】現役高校生が国際ロボコン＜FRC＞再挑戦！4000組とロボットで勝負 (38 backers) | N
+- 141company | 2017 | 個々の味覚を学習し、適切な野菜と結びつける全く新しい野菜宅配サービス「ココノミ」 (38 backers) | U
+- truss | 2017 | ファッショナブルで空気のように軽い！iPhone『truss（トラス）』バンパ (38 backers) | X
+- stampnail | 2017 | 指輪のように手軽に付け外し可能な新しいネイル「NAIL BIJOUR RING」 (38 backers) | X
+- marinomura | 2017 | 女性職人が作るたった一つの小さな宝物 螺鈿ジュエリー『ＭＡＲＩＮＯＭＵＲＡ』 (38 backers) | X
+- bar-zeniya | 2017 | 銀座のバーでフレンチ!?Makuake限定コースが登場『BAR ZENIYA』 (38 backers) | X
+- palmo02 | 2018 | 【新型iPhone専用】イタリア本革x職人の手作り！片手で楽々：Palmo GL (37 backers) | X
+- sakushima | 2018 | 仏具×IoT「みまもりん」で 独居老人600万人とその家族に毎日安心を届けたい！ (37 backers) | U
+- smileimport | 2017 | スマホも収納できるスイスの多機能レザーウォレット！ストラップ付きでポケット要らず (37 backers) | X
+- imo-vibes | 2015 | 熊本から世界と繋がる！Glocal BAR「芋vibes」を一緒に創り上げよう！ (37 backers) | X
+- urushi-case | 2017 | 伝統を身近に。石で作られた新素材LIMEXでつくる漆仕上げのiPhoneケース (37 backers) | X
+- onecompany | 2016 | いい写真をもっと手軽に。 スマートに撮影依頼ができるサービスを立ち上げたい！ (37 backers) | U
+- genie | 2017 | 音声アシスタント対応でいつでも快適らくらく！防水モバイルスピーカー「GENIE」 (37 backers) | A
+- imagetrainingenglish | 2016 | 文字なし！音で学ぶ！画期的な英語学習教材：イメージトレーニングイングリッシュ誕生 (36 backers) | U
+- rollory | 2017 | 電車の中でも "手ぶらで" スマホ&タブレット。機能性リュック「Rollory」 (36 backers) | X
+- dakar | 2018 | 二度見される極太タイヤ。雪道、砂浜も走行可能な自転車「DAKAR」 (36 backers) | X
+- lintemporel | 2018 | 南青山の隠れ家フレンチレストラン。変わらぬ上質なサービスと料理を。ランタンポレル (36 backers) | U
+- rabbit-scanner | 2016 | 市販スキャナーの性能が劇的に向上するソフトウェア「Rabbit Scanner」 (36 backers) | A
+- handspro | 2017 | 誰でも5分でバナーをつくれるWEBサービス『ツクロウ』のサポーターを大募集！ (36 backers) | P
+- noseradi | 2015 | のせるだけで紙工作がiPhoneラジコンに！？『のせラジ』製品化プロジェクト (35 backers) | X
+- otogino | 2018 | スマホ連動で操作が簡単な一台４役 IPカメラ！防犯・ペット・ベビー・介護 に。 (35 backers) | N
+- petto-kameyama | 2017 | ペットとの想い出が動き出す！日本初スマホでできるペット供養【ペットト】先行発売 (35 backers) | N
+- coupe | 2013 | 女子大生が始めた美容師向けサービス【Coupe簡単サロモハント】の支援を大募集 (34 backers) | P
+- stafiee | 2015 | 日本のファッションECを変える！革新的WEBコーディネートサービスSTAFIEE (34 backers) | U
+- naiseal | 2015 | スマホで作って自宅に届く。手軽に本格ネイルアプリ「Naiseal(ネイシル)」 (34 backers) | U
+- sake-experience | 2018 | 酒蔵をVR体験！未来型日本酒イベント「SAKE experience」！ (34 backers) | U
+- photream-gift | 2017 | 大切な人に贈る。家族写真の出張撮影ギフトサービス『PhotreamGIFT』 (34 backers) | U
+- loversenglish | 2015 | 英語教育に革命を★ビジネス英語が話せなくて困っている貴方へ！ (33 backers) | U
+- mvf-happy8anniversary | 2016 | 新曲 Happiness ～記念日のはじまり～ のMVを作りたい！ (33 backers) | U
+- yakusyubar | 2018 | 超穴場Cafe！薬酒＆薬膳珈琲＆ヴィーガン料理『VIP会員権』薬膳BAR@三茶 (33 backers) | P
+- nemee | 2015 | リラックス睡眠ラウンジ『nemee』を東京の隠れ家『千石』にオープンしたい！ (33 backers) | X
+- dalen | 2016 | 学習できるLED ライト？！ecoCloud一つでオール家電操作できる生活へ (33 backers) | U
+- sydecas-apron | 2018 | 料理にカメラにDIYに。趣味を愉しむ男の相棒・TWOCROWS ワークエプロン (32 backers) | X
+- musicanvas | 2018 | 音楽はアートだ！！ラジオも聞けるクラフト製Bluetoothスピーカー (32 backers) | U
+- lr-02 | 2018 | スマホアプリと連動するスマート縄跳びをあなたの新しい運動習慣に！LR-02 (32 backers) | U
+- warehouse | 2017 | WAREHOUSEヤマナシが空き倉庫を利用しておもいしろいことやるよ。 (32 backers) | X
+- airpulseaudio | 2017 | Bluetoothからハイレゾまで。超高音質スピーカーAIRPULSE A200 (32 backers) | U
+- kanizumi02 | 2018 | どんな部屋にも合う、記憶に残るお香。芸術家が生み出すインテリア「そえる、香り」 (31 backers) | X
+- fusion-lens | 2018 | iPhoneに装着するだけ！簡単に360度撮影ができる「Fusion Lens」 (31 backers) | X
+- artifactadventure | 2014 | あのころのRPGをいまの携帯ゲーム機で。ARTIFACT ADVENTURE外伝 (31 backers) | G
+- polyglotsapp | 2015 | 「まいペースな英語生活Vol.6」を英語学習をがんばっているみんなに届けたい！ (30 backers) | U
+- budoutou | 2015 | ワイン専門のSNS『葡萄党アプリ』で仲間を見つけてワインをよりおいしく＆楽しく♪ (30 backers) | P
+- novo | 2018 | リアルタイムで音量を自動調節。世界最小レベルのオーディオデバイス「novo」 (30 backers) | U
+- mogo | 2018 | 2Dゴーグル『MoGo』！スマホにセットするだけで、いつでもどこでも映画館に！ (30 backers) | G
+- sono-nomos | 2016 | A4サイズ2画面折りたたみ式 楽譜表示Androidタブレット「SONO」 (29 backers) | U
+- diorama-explorer | 2017 | ジオラマ世界のリアル走行体験！アプリでカメラカーを運転、ジオラマエクスプローラー (29 backers) | U
+- cori-na | 2017 | 読書やデスクで「カリコリ」を楽しむ。ブロッコリーのスナック 「コリーナ」 (29 backers) | X
+- smilecamera | 2017 | スペイン生まれのスタイリッシュなカメラバッグ Smile Camera Bag (29 backers) | X
+- famfur | 2018 | 遊べる！学べる！しまえる！大人っぽいおもちゃ箱:SQUARE(スクエア) (26 backers) | X
+- frusion | 2015 | 神戸北野坂にフルーツカクテル＆ワインBAR『Frusion』をOPENします！！ (25 backers) | X
+
+## Makuake, started 2019 to early 2021, narrower software words, 60 backers or more
+
+- tourbox | 2019 | クリエイターの必携ツール！イラスト・写真・映像制作がサクサク進むTourBox (2,798 backers) | B
+- foldstand-phone | 2020 | 【FoldStand】オンラインmtgも動画視聴にも！便利すぎるスマホスタンド (2,348 backers) | X
+- notesx | 2021 | ミニマリスト必見！デジタル時代のクラシックノート。notesX｜バタフライボード (2,276 backers) | T
+- freno | 2019 | 思うがままに、好きなだけこの1冊に。デジタルノート「 Freno（フリーノ）」 (1,606 backers) | T
+- dynamicchord | 2020 | 『音楽を形ある軌跡に残す』ダイナミックコード新曲ＣＤメディア化応援プロジェクト！ (1,321 backers) | G
+- purebble2 | 2019 | 約20µマイクロバブルシャワーヘッド「ピュアブルII」多くの声に応え新色登場！ (1,255 backers) | X
+- bit5_japan | 2020 | 写真の「露出」をチェックできる！チートカード[B5-ANC05_V1.1] (1,114 backers) | X
+- babel | 2019 | 150ヶ国で使用可能。スキャン・音声認識技術を採用した新型翻訳機「BABEL」 (1,076 backers) | A
+- juchheim_theo | 2021 | 厳選バターと卵で1000本、特訓中！ AI職人が焼く、ユーハイムのバウムクーヘン (1,072 backers) | L
+- snorecircleplus | 2020 | AI技術＆骨伝導センサー搭載！いびきを見つけて振動刺激！いびきケアデバイス！ (1,054 backers) | L
+- chinavi | 2021 | ピッと約1秒ですぐ測定！デジタル体温計 (982 backers) | L
+- tile_rec | 2020 | 【もうスマホじゃ物足りない】360度をバランスよく自動録音。超薄型ミニレコーダー (901 backers) | L
+- smartgolf | 2020 | クリニックレベルの分析機能を備えた、AIベースのゴルフスイング練習ツール (756 backers) | N
+- next-education | 2020 | ビジネス英語の大半は中学英語！ロジカルシンキングを習得し一生モノのスキルを！ (747 backers) | L
+- langogo-summit | 2020 | 高精度の文字起こし・同時通訳！大画面ハイエンドAIボイスレコーダー Summit (735 backers) | A
+- fistaid | 2020 | 【ヤマハ発動機】防災ライダーFIST-AID；大切なものは自分の手で守る (727 backers) | L
+- glamos | 2020 | 【SFの世界が現実に】空中タッチでデバイスを操作！モーションセンサーGLAMOS (715 backers) | L
+- smartwatch-t28 | 2021 | 自分を知るためのスマートウォッチ。運動＋身体を徹底管理！自分を知り尽くせ！ (714 backers) | T
+- vrl3 | 2020 | 5日間録りっぱなし！小型でも機能満載。長時間録音ボイスレコーダー (694 backers) | L
+- btlt160 | 2019 | 【翻訳機はここまで進化】会話履歴を自動保存、33か国語対応、イヤフォン型翻訳機 (679 backers) | A
+- thinklabhome | 2020 | どこでも簡単に、会社よりも集中できる書斎を。『Think Lab HOME』 (673 backers) | B
+- apitor | 2019 | プログラミング学習入門に! 18種のロボットを作って動かすブロックApitor (662 backers) | L
+- imagecraftjapan | 2019 | ユーザーの声を元に『極められた』ステンレスピンチハンガーのかたち (630 backers) | X
+- famoo-1 | 2020 | 独自なキューブ設計で様々な睡眠姿勢に自動フィット！新しいまくらで快適な睡眠を。 (624 backers) | L
+- rice_shower | 2020 | ポケットサイズでどこでも携帯！盗聴器発見機 (601 backers) | X
+- kanemasa | 2020 | 和歌山の老舗ニッターが挑む。拘り尽くしたスーパーハイゲージスウェット (579 backers) | X
+- yukkieigo | 2020 | 英語学習者による「大人のための英語ノート」を届けたい！ (555 backers) | T
+- plusstyle | 2020 | あなたと家族がそっとつながる。人感センサー付きスマートLED電球 (546 backers) | P
+- photography-deck | 2020 | 欧米で2万人以上が支援！写真が変わる！ 新感覚コーチングトランプが遂に上陸！ (542 backers) | X
+- tundereakuyakureijo | 2019 | 【WEB発・人気作をボイスドラマ化】ツンデレ悪役令嬢リーゼロッテの声が聴きたい！ (526 backers) | G
+- nec-hearable | 2020 | 騒音下でもクリアな音声を届ける。NECのテクノロジーを結集したヒアラブルデバイス (500 backers) | L
+- gdt7 | 2021 | 集中力UP！ 『タイマー学習法』にぴったりな学習タイマー！ (497 backers) | T
+- good_sleeper | 2019 | 鼻呼吸を促す、極薄・睡眠サポーター『Good Sleeper』で、快適な睡眠を！ (491 backers) | X
+- cocomi2 | 2019 | 【COCOMI第2弾】ペットの遊び相手、肥満防止に！人口知能ロボットボール (481 backers) | N
+- h3bellhammer | 2019 | 曇りを防いで安全・集中を確保！ 曇り止めクロス『ベルクラ―ロ』 (462 backers) | X
+- oro-belt | 2019 | 今までのベルトの不満解消します！着脱楽々でサイズカット不要のストレスフリーベルト (454 backers) | X
+- pip-drstretchpillow | 2019 | ピップエレキバンのピップ（株）から生まれた「Dr.ストレッチピロー」で首肩集中ケア！ (446 backers) | X
+- yubi-key02 | 2020 | 指が鍵になる！指紋認証鍵 第２弾登場!TSA認証 AI搭載 緊急解錠鍵付き (439 backers) | L
+- gyogyo | 2019 | 陸から魚の居場所が分かる！ウェアラブル魚群探知機「ぎょぎょウォッチ」 (438 backers) | N
+- mira | 2020 | 【在宅勤務をサポート】 効率よく集中したいときの味方！１台３役アロマディフューザ (434 backers) | X
+- freebelts | 2019 | バックル不要！締め付けなし!?パパも妊婦さんも子供も！ストレスフリー楽ちんベルト (430 backers) | X
+- mini-fountain-pen | 2019 | 小さくてスマートに持ち運ぶミニマル万年筆「MINI FOUNTAIN PEN」 (426 backers) | X
+- numacha_mito | 2020 | 「煙管は欲しいが煙草は要らん」の声に応えた絢爛豪華な和装飾「電子煙管・虎御前」 (415 backers) | X
+- hazai_project | 2019 | テーブルになれなかった“木のカケラ”に命を吹きこむHAZAI project (415 backers) | X
+- openrider | 2019 | スピード・ケイデンス・サイクルナビ、盗難追跡をスマートサイクリングセンサーに凝縮 (414 backers) | N
+- edisonbulb_smart | 2019 | レトロLED電球がIoTに対応「エジソンバルブLEDスマート」シリーズが新登場！ (409 backers) | L
+- bunkitsubeer | 2020 | 本屋がつくる、本と過ごすためのビール。文喫×トライピークスが届ける新たな読書体験 (406 backers) | X
+- tagonce | 2020 | えっ！荷物タグまだ手書き？これからはアプリ連携QRコードタグ【Tagonce】 (404 backers) | L
+- wtl | 2020 | 【翻訳機能付き】わずか17g超軽量、手のひらサイズのボイスレコーダー「WTL」 (403 backers) | A
+- tispy2 | 2019 | 仲間と安心して楽しめる飲み会を！学習型IoTアルコールガジェット「TISPY2」; closer look: learned your drinking and told you to pause (392 backers) | K?
+- savethemusic | 2020 | 音楽が身近にあり続けるために、一緒にミュージシャンを応援しよう! (391 backers) | X
+- tabisuru-wagyu | 2020 | コロナに負けるな！森田隼人の挑戦！和牛と日本を旅して命を考える【旅スル和牛計画】 (390 backers) | X
+- sguai | 2019 | 可愛いだけじゃない♪ 温もりと優しさを。一目で温度がわかるボトル「SGUAI」 (389 backers) | X
+- hive-online-2020 | 2020 | Hive Online 2020 - 3日間集中アニメーションレクチャー＆座談会 (372 backers) | G
+- babel-pro | 2020 | 180ヶ国で使用可能！スキャン・オフライン翻訳と語学学習機能付き翻訳機BABEL (367 backers) | A
+- hokusai-award-charity | 2020 | 『マグチャリ』人気声優やクリエイターが結集！医療従事者支援チャリティ番組 (366 backers) | G
+- wickedball2 | 2020 | 【ワンちゃんのストレス解消！】留守の間に遊んでくれる犬専用全自動ボール。防水防塵 (361 backers) | N
+- isoneck | 2020 | たった5分、寝そべるだけ！カチカチに固まったスレートネックを簡単集中ケア！ (356 backers) | X
+- roubaix | 2020 | 電源不要！置いとくだけで嫌な湿気と臭いをぐんぐん吸い取る魔法石「ROUBAIX」 (347 backers) | X
+- jasmine | 2019 | JASMINE本格再始動！私には歌しかない！応援お願いします！ (344 backers) | X
+- air-wall | 2020 | 壁に貼るだけで24時間365日ノンストップで空気を綺麗に “AIR WALL” (339 backers) | L
+- 4waystand | 2020 | 写真も動画も、手軽に視聴・撮影できる、4WAYスマホスタンド！ (335 backers) | X
+- shimamotokimou3 | 2019 | 睡眠をもっと快適に。夏はサらりと、冬はふわふわ。紀州の職人による最新ガーゼケット (333 backers) | X
+- meimoku_02 | 2020 | 木に触れる心地よさを。会話のきっかけになる“曲がる木”の名刺入れ (323 backers) | B
+- minee2 | 2019 | 次元の違う集中力！１分単位で自由に時間設定可能なスマートタイマー「minee」 (320 backers) | T
+- nicobo | 2021 | 【パナソニック開発】気ままな同居人ロボット「ニコボ」。寝言やオナラまで。 (320 backers) | L
+- ebphonics | 2019 | 幼いうちに遊びの中で英語脳を開き、将来英語が話せる下地ができるフォニックス玩具 (309 backers) | L
+- rome-ai | 2020 | 『ローマの休日』をAIを用いてデジタルリマスターする (305 backers) | L
+- peppi3 | 2020 | ワンちゃんの心が落ち着く！？愛犬用 音楽プレイヤーPEPPI3（ペッピー3） (305 backers) | N
+- supernote_a5x | 2021 | 極上の描き心地！美しくて多機能、デジタルノート「SupernoteA5 X」 (300 backers) | T
+- clicbot | 2020 | ロボットアームやラジコンも。1000種以上の組合せロボットキット｜Clicbot (294 backers) | L
+- eyefresherlana | 2020 | 空気圧・振動・温感・音楽の４つの機能搭載。アイフレッシャーラナで極上の癒し時間。 (293 backers) | X
+- anerd5 | 2019 | さよなら、寒冷ストレス！水を弾いてしっかり保温！弾暖スウェット ANERD (289 backers) | X
+- pucca | 2020 | 深澤知子 1st写真集『Alyssum』たくさんの人に届けたい！ (287 backers) | G
+- pro-ears | 2020 | 【５倍大きく聞こえる／大きな音から耳を守る】25年間の聴覚保護技術の結集がここに (285 backers) | X
+- qmic | 2019 | あらゆる録音を1つのマイクで。ポータブル高性能マイク「Q Mic」 (276 backers) | L
+- rounds | 2020 | 寝ながら読書が捗る。両腕自由で本が読める。人をダメにするブックアームスタンド (270 backers) | X
+- brainsleep-comforter | 2020 | 毎日の睡眠でリカバリーを。睡眠と回復のための集中空間「ドームコンフォーター」 (261 backers) | X
+- codermindz | 2019 | 遊びながらAIのプログラミングが学べる！9歳の起業家が発明した新感覚ボードゲーム (260 backers) | G
+- 3rrr_mvs330z | 2019 | 光学機器メーカーがリリースする一般向けデジタル顕微鏡でミクロの世界を覗いてみよう (258 backers) | L
+- anerd6 | 2019 | 【限定特別企画】さよなら、負担ストレス！軽量・高コスパ！！飛翔ダウン ANERD (254 backers) | X
+- the-c | 2020 | 【化粧水の後これだけ】ビタミン集中ケア！売り上げの一部で木を植えるエシカルコスメ (252 backers) | X
+- emochan | 2020 | 感情という視点から働きがいのあるチームをつくる。カードゲーム「emochan」 (239 backers) | G
+- neck_stretcher | 2020 | 適度に首を動かすことで、気分も首もスッキリ〜首都大学東京と共同研究〜 (238 backers) | X
+- storm-raincoat | 2019 | スポーティでおしゃれな防風・防寒に優れたレインコートSTORM RAINCOAT (236 backers) | X
+- tern | 2019 | モバイルWiFi「Tern」海外の現地キャリアを検索＆比較してオンラインで購入 (235 backers) | L
+- plakira02 | 2020 | お花や気分で花瓶をデイリーコーデ。毎日が楽しくなる大人可愛いフラワーベース。 (234 backers) | X
+- icare | 2020 | たった60秒。2本の指で健康数値を測定。家族の健康を見守る「iCARE」 (233 backers) | P
+- ottag | 2020 | 位置と声でつなぐ。子供が安心するスマート見守りサービス【otta.g】 (232 backers) | P
+- tracmo | 2019 | 外でもお家でも安心！落し物探し・自宅見守り・まとめてアプリ管理！tracMo (227 backers) | P
+- owlaesy | 2019 | 旅先での面倒なパッキングのストレスを解消！折りたたみ式収納付きバックパック (224 backers) | X
+- watashino-ondo | 2020 | 女性特有の温度リズムを自動計測するヘルスケアデバイス＆アプリ「わたしの温度」 (215 backers) | L
+- hiranotomoaki | 2019 | 『本から落ちないしおり』をはさんで読書する＆メルマガ2222号記念プロジェクト (212 backers) | X
+- nakapribin | 2019 | おじいちゃんノート第二弾 「脳スッキリNOTE」（水平開き）を皆様に届けたい (211 backers) | T
+- ieuse | 2020 | 後付け可能のセンサー式水道タップ「ieUSE」で、便利で快適な暮らしを！ (206 backers) | L
+- inote | 2019 | 『手書き』のメモやイラストをスマホに『同時表示』仕事効率化に便利なデジタルノート (205 backers) | T
+- atto_recorder | 2020 | 【超ミニレコーダー 第２弾！】パスワードで録音データを保護。さらに小さく大容量に (198 backers) | L
+- kaiwafuda | 2020 | 【ギフトや介護レクに最適】思い出話×神経衰弱！新感覚カードゲーム 『懐話ふだ』 (195 backers) | G
+- fuuai | 2020 | 自分でつくる。気分でかさねる。香りをフィッティングする柔軟剤「Fuuai」 (191 backers) | X
+- vocabang | 2020 | 小学生が楽しく遊んで覚えちゃう。新しい英語カルタ「ボキャバン」誕生。 (191 backers) | G
+- lightz | 2020 | 【昭和to令和】コスモ星丸復活プロジェクト【踊り出す、つくば万博の思い出】 (184 backers) | X
+- hemps | 2020 | おうち遊びに新体験を！新感覚AI積み木でパパが算数あそび博士に大変身！ (181 backers) | L
+- chiqchiq | 2019 | 刺激、足りてる？心地良い微刺激で新・睡眠体験「CHIQ CHIQ 刺激まくら」 (178 backers) | X
+- qband-r | 2019 | 家族・友人同士をケア。緊急時のサポート可能なスマートウォッチ「QBAND-R」 (176 backers) | L
+- bst-80 | 2019 | 米国博士開発サウンド搭載 集中力と眠りをサポート サウンドオアシスBST-80  (173 backers) | X
+- senstroke | 2019 | クッションやテーブルがドラムセットに!?どこでも生音で練習ができるドラムセンサー (173 backers) | N
+- anerd12 | 2020 | さよなら、在宅ストレス！クセになるもちもち感！「餅感スウェット」 ANERD (172 backers) | X
+- queens | 2019 | 【QUEENS】2周年記念！全メンバー別写真集を出したい！プロジェクト (171 backers) | G
+- e-ffect6 | 2020 | 夏はやっぱり、そば殻まくら！昔ながらのそば殻を使い睡眠環境サポート。 (165 backers) | X
+- pochi_toilet2 | 2020 | ニオイだって、オシャレにとりたい。「エコポチトイレット」がお声に応えサイズアップ (165 backers) | X
+- transbuds | 2020 | 44言語以上対応、ビジネスにも使える！進化するAI翻訳機「Trans Buds」 (164 backers) | A
+- haru_k_s_s | 2020 | 河野晴日 卒業記念写真集制作 (163 backers) | G
+- grow-connect | 2020 | 誰でも自宅で、楽しく野菜が育てられるアグリセンサー「grow CONNECT」 (162 backers) | L
+- trail_king | 2020 | ハイカーウォレット「TRAIL KING」 アウトドアも日常でもこれでOK ! (161 backers) | X
+- sdgsideabook | 2020 | 中高生とつくった「SDGsアイデアブック英語版」を出版したい！ (161 backers) | L
+- flot | 2020 | お風呂でつくるストーリー。親子の会話を楽しむどうぶつ型のバランスゲーム。 (159 backers) | G
+- dcreatelab | 2020 | 【自宅で誰でも簡単に】プロレベルの写真を撮ることが出来る 魔法のミニ撮影スタジオ (158 backers) | X
+- honesties | 2019 | 肌着が変われば生活が変わる！？ 裏表をなくして無意識レベルのストレスから解放 (156 backers) | X
+- aqualeap | 2020 | ３次元の吸収力で手首の負担を軽減！『AQUA LEAP リストレスト』 (156 backers) | X
+- skg-e3 | 2020 | 3秒で温まる。デジタル時代の休息アイテム「SKG-E3」で目元をじんわりケアする (153 backers) | L
+- pouchpass | 2021 | いつでもどこでも温度管理！大事な人も見守れる PouchPass (153 backers) | P
+- andfactory-gokuraku | 2021 | 至福の睡眠！プラウシオン配合の優れものGOKURAKU【日本製：一般医療機器】 (153 backers) | X
+- one-one-canvas | 2019 | 大好きなペットの写真を、高品質キャンバスパネルに！【わんわんキャンバス】 (149 backers) | N
+- vumblr | 2020 | 専用のスマホアプリを使って、手軽に口腔ケアができる「バンブラ―」 (147 backers) | L
+- tailhigh | 2020 | 【僕コレがイイ！】お互いの不便を解消。TAILHIGHハイブリッドハーネス (146 backers) | X
+- kiemoji | 2020 | 【知育・脳トレ】文字が消えるしりとり！?『きえもじ』 (145 backers) | X
+- yeshereiam | 2019 | 903日間、68カ国。世界を渡り歩いて出会った日常の記録で本を作りたい！ (145 backers) | P
+- onemini | 2019 | ポケットのサイズのリアルタイム専門通訳機【One Mini】 (143 backers) | A
+- utakuna | 2020 | 石垣島の古謡を初音源化。閉ざされた600年、口伝えされてきた労働歌。 (141 backers) | X
+- maisonboparis2 | 2020 | 記憶に残るあなたになろう。香るネックレス「アルシィー＆アストラ」 (141 backers) | X
+- dreamteaminc | 2020 | プログラミング的思考が、PCもスマホも使わずロボットとゲームで遊びながら身に付く (138 backers) | G
+- noz_eye_air | 2020 | 空気のように超軽量！7ｇでズレ落ちないメガネフレーム「NOZ.EYE AIR」 (136 backers) | L
+- ratatone | 2020 | 京都のゲームメーカーが創った！新しい音楽体験！奏でる音でみんなが笑顔になる楽器！ (133 backers) | G
+- soundoasis02 | 2019 | どこでも「音のカーテン」安眠・集中力サポート！ワールドスモーレストサウンドマシン (132 backers) | X
+- mpk | 2020 | Bluetooth搭載のデジタルとアナログが融合した、新時代のレコードプレーヤー (130 backers) | L
+- tabi | 2019 | 日本伝統の足袋づくりの技術を引き継ぐ。こはぜ付き本格派足袋で冬の日本を暖かく。 (129 backers) | X
+- digicoro | 2020 | デジタル＋アナログ iPadの上で転がして遊ぼう！新感覚のおもちゃ「デジコロ」！ (124 backers) | L
+- omoidegames | 2020 | ZOC香椎かてぃの記憶をゲーム化「思い出GAMES〜かてぃの元カレデストロイ〜」 (123 backers) | G
+- tatamusica | 2020 | 【カスタマイズする楽譜ファイルバインダー】楽器演奏者に提案する新しいスタイル (122 backers) | X
+- easyaroma | 2020 | 睡眠サポートマシーン！カートリッジ式で簡単！新感覚で香り、光、音で睡眠へ誘う (120 backers) | X
+- livingrobot | 2021 | 遊んで学べるプログラミングロボット 「あるくメカトロウィーゴ」の特別先行販売！ (119 backers) | L
+- snow_leopard | 2019 | 世界初？のユキヒョウ写真集を通してユキヒョウを守ろう！ (118 backers) | G
+- okudake | 2020 | 吸音材でノイズをカット。簡単、置くだけ、防音ブースで全集中。 (116 backers) | X
+- tmfw-nanofixit | 2021 | 海外で大ヒット！スマートフォンの液体コーティングに画面割れ保証サービスを始めたい (115 backers) | L
+- umehon | 2020 | 【和歌山梅400年の集大成】本気の梅を味わう「日本一の梅」味くらべセット！ (114 backers) | X
+- cooling-cap | 2020 | 走りに集中する。クーリングの専門集団が開発したFit×Dryランニングキャップ (114 backers) | X
+- travelpillow1 | 2019 | 寝顔を見られる心配から解放！ストレスフリーな旅をサポートする人気のトラベルピロー (113 backers) | X
+- search1ngnew | 2019 | 新感覚！アドバンス型の3マッチパズルで気分爽快♪「パズブル」 (112 backers) | X
+- re-voce | 2020 | “響声破笛の如し” 和漢植物を配合した、こだわりの〔のど飴〕をお届けします！ (112 backers) | X
+- wiiip | 2020 | 信州の魅力を伝えたい！野菜の声が聴こえる信州カレー"SAIEN"をOPEN！ (110 backers) | X
+- roomcraft_1 | 2020 | テレワークや趣味に集中できる！家の中に作る自分だけの小空間、ROOM CRAFT (106 backers) | X
+- logica_shiki | 2020 | お家で楽しくプログラミングを学ぼう！ワンコイン学習アプリ「ロジカ君の大冒険」 (104 backers) | L
+- pico_home | 2020 | 専用アプリで空気を”見える化” 50gの空間コンシェルジュ PiCO Home (101 backers) | L
+- artibo | 2020 | 【誰でも簡単】直観的にコーディング、あなたの初めてのAIロボット「Artibo」 (101 backers) | L
+- otokodaiamond3 | 2020 | 鑑定士気分を味わう新スタイル！幻の『ダイヤモンドの原石』を手に入れる (95 backers) | X
+- tamamatsu | 2019 | 飼い主もペットもストレスフリーに。お風呂上がりのペットを簡単にドライする！  (95 backers) | N
+- el_canek | 2020 | ストレスフリー 大人のためのビジカジデニムスラックス (92 backers) | X
+- miaotuworld | 2019 | 幼いうちに遊びの中で多言語に触れ脳を育てて下地を作る！16言語対応AR動物カード (91 backers) | L
+- jb_akino | 2021 | 大きいサイズの方こそお洒落が叶う！元バスケ日本代表 中川聴乃考案の日本製パンプス (90 backers) | X
+- oct | 2019 | 『作る・渡す・考える・笑顔』脳トレキットを届けよう！ (89 backers) | X
+- musiy | 2020 | アプリ”Musiy”で音楽家に新たな演奏の場を作りたい！！ (87 backers) | L
+- mover | 2019 | Mover :付箋＋マグネットが予定管理のストレスをゼロにする新感覚手帳型ツール (87 backers) | T
+- sunliving | 2019 | 写真の文字翻訳機能搭載！78言語対応の次世代翻訳機 Talkle（トークル） (86 backers) | A
+- mountair | 2019 | アウトドア素材を採用。オールシーズン活躍の高機能肌ふとん「MOUNTAIR」 (85 backers) | X
+- misuzu-concert | 2020 | 金子みすゞとその時代コンサート～日本人音楽家を応援しよう！ (85 backers) | X
+- cyces | 2019 | もう失くさない、手のひらにしっかりおさまる次世代IoTウォレットCYCES登場 (85 backers) | L
+- xero-backpack2 | 2021 | マルチチャネル空気分散システムで空気を背負う感覚！反重力バックパック誕生! (85 backers) | X
+- nini_tango | 2019 | 1着3役 丹後ちりめんの職人が作る、軽くて持ち運べる旅用羽織物「SAIUN」 (84 backers) | X
+- robohon | 2020 | AIロボットプログラミングのオンライン授業を実施します（ロボホン貸し出し付き） (84 backers) | L
+- fractalpuzzle | 2020 | 【脳がハマる】製作途中の影も美しい大人向けフラクタルアートパズル (83 backers) | X
+- fitti | 2020 | お客様の声から生まれた！寝転んでも使える新しい発想の老眼鏡「ＦＩＴＴＩ」 (80 backers) | X
+- musubujapan2 | 2020 | 【ノートPC用スマホホルダー】二画面を同時操作・視聴！Macユーザー必須アイテム (79 backers) | T
+- kaifuku-latte | 2020 | 飲む腹巻きでほっとひと息。手軽に飲める「KAIFUKUラテ」を日々の小さな習慣に (78 backers) | X
+- tacos_mercado_tokyo | 2019 | メキシコの伝統製法で本場のタコスを再現！地元小平に思い出の味を復活させたい！ (77 backers) | X
+- ace | 2019 | 建設業界ってカッコいい！イケメン建設男子のリアルを切り取った写真集プロジェクト (76 backers) | G
+- puppydoc | 2020 | あなたの愛犬の健康を全て丸見えに！？ペットケアIoTデバイス「PuppyDoc」 (74 backers) | N
+- kaiki | 2019 | ウクレレシンガー「KAIKI」大好きな沖縄のラジオ局で初の冠番組を持ちたい！！ (72 backers) | X
+- grus | 2019 | 声で重さをお知らせ！簡単・便利な計量器「ボイスクッキングスケール」 (70 backers) | X
+- dokodemoroudokukan | 2019 | 永遠にのこしたい！声の表現で輝きだす作品を！虹色の７枚組朗読ＣＤ「声の贈りもの」 (68 backers) | X
+- riokairyu | 2019 | ついにマクアケ登場！独特なデザイン・抜群の収納力のRIOKAIRYU HEXA (68 backers) | X
+- kanawane | 2020 | 学習障害を抱えた子が見ている世界を描いた絵本「かなわね」自費出版プロジェクト (68 backers) | G
+- medik04 | 2019 | オレオレ詐欺対策【証拠は音で残せ！】電話機録音対応型ボイスレコーダー (68 backers) | L
+- gaze_air | 2020 | 空気中の有害物質を取り除く・消臭機能搭載のGAZE AIR 空気清掃器 (67 backers) | L
+- kaimin | 2020 | 「おねむりカルタ」で睡眠教育を！～全国の小学校、約19000校に届けたい！～ (67 backers) | G
+- hayamasangyo | 2019 | 通じ合えるって楽しい!言葉を通わす心を通わす「通訳通」82ヵ国語対応双方向翻訳機 (66 backers) | A
+- omoide_keeper | 2020 | 思い出は心に残るもの、でも形で残したい思い出には「思い出キーパー」 (64 backers) | X
+- marusou | 2020 | ハンドメイドで薄さ1.5cm！スキミング防止機能付きで毎日の通勤もストレスフリー (64 backers) | X
+- wakuwaku | 2020 | 普段伝えていない素直な気持ちを、大切な貴方へ「MITOMEAIプロジェクト」 (63 backers) | X
+- dr_tempzone | 2020 | 新常識の貼る体温ステッカー「Dr.Tempzone+」日本を皮切りに世界へ公開！ (62 backers) | X
+- memoriput | 2020 | インテリアの新常識！ 写真が壁に飾れるポスター「シャシンカベのポスター」 (61 backers) | X
+- medii0220 | 2020 | 【先行募集】医師が選ぶ医師による癌のセカンドオピニオンサービス (61 backers) | P
+- momose-music | 2021 | 音楽ボランティア活動を継続させたい みんなで共に創るコンサート (60 backers) | P
+- afit_air | 2020 | デジタル時代、眼を酷使しているすべての方へ メガネは次のステージへ (60 backers) | L
+
+## Makuake, app and service projects with 3 to 24 backers (the ones hardly anyone wanted)
+
+- smartdesk | 2020 | 在宅勤務・学習机を快適に アプリと連携する電動昇降デスク 『スマート昇降デスク』 (24 backers) | U
+- yashica_y35 | 2020 | フィルムのような味のある写真がデジタルで撮れる YASHICA Y35&レザー (23 backers) | U
+- wo-vo | 2019 | 38言語対応! SIMフリーAI通訳機ワールドヴォイスWo-Vo(ワーヴォ)!! (23 backers) | A
+- future_trek | 2019 | 特殊詐欺を自動検知する「特殊詐欺検知サービス」の実証実験を行います！ (21 backers) | U
+- lenticular | 2018 | 「多言語表示プリントサービス」限られたスペースに複数の言語で印刷表示！ (21 backers) | U
+- double-tokyo | 2017 | ハードカバーの「本」を一冊からお作りします 「上製本オーダーメイドサービス」 (21 backers) | U
+- osakacastle_toppan | 2020 | 色鮮やかに甦った激闘の記憶 「大坂冬の陣図屏風」デジタル想定復元をあなたの手に (20 backers) | U
+- take1tech25 | 2020 | 外出が多い人に便利！専用アプリあり！ペット給餌機「P1－ライト」 (19 backers) | N
+- o2_nails_m1 | 2020 | 20秒で自分好みのネイルを！スマホアプリで簡単にデザインできるネイルプリンター (18 backers) | U
+- eyearsystem | 2019 | 騒音下でも使用できる簡単操作の骨伝導会話支援イヤホン＆アプリ「kikimimi」 (18 backers) | U
+- mother | 2016 | 生活を見守る！フランス生まれのホームモニタリングシステム『mother.』 (18 backers) | P
+- unpitsu | 2020 | タブレット一つで仕事したいあなたへ ブラウザ専用手書き文字認識ソフト「雲筆」 (17 backers) | U
+- sysdt | 2019 | トイレを管理するIoTデバイスを作って、ニッチなサービスを盛り上げたい！！ (17 backers) | T
+- 360clarus_s5 | 2019 | 高性能シンプルを追求。AIナビゲーションロボット掃除機360CLARUS S5 (16 backers) | U
+- funerals | 2018 | 人生のエンディング期に寄り添う 、生前葬プロデュースサービス「生前創」 (16 backers) | U
+- houfukukei | 2015 | 100万人が読んだWebマンガ『報復刑』続編制作プロジェクト！ (15 backers) | G
+- brushmonster | 2018 | 子供の虫歯を退治するモンスター日本初上陸！アプリで楽しく正しく歯をみがこう♪ (15 backers) | U
+- syummy | 2017 | 世界中にメシ友＝MealBuddyを作るアプリを立ち上げます。力を貸して下さい！ (15 backers) | P
+- panokanofan | 2014 | アイドルとデート！「バーチャルリアリティ型 動画サービス・ぱのかのプロジェクト」 (15 backers) | U
+- heavy_metal | 2017 | ヘヴィメタルを題材としたWEB漫画「メタル生徒会長」単行本化プロジェクト (15 backers) | G
+- bythewavet | 2019 | サーフィンがうまくなる。初心者・初級者向けデバイス&アプリ (14 backers) | N
+- mimiben | 2015 | 資格試験受験者に合格を届けたい！！ノイズ学習アプリ「耳勉」で暗記をもっと手軽に！; closer look: noisy-room study audio; 14 backers (14 backers) | K?
+- english-help-desk | 2018 | 必要な時に頼れるパートナーを。新感覚校正サービス「Englishヘルプデスク」 (13 backers) | P
+- havok | 2019 | 瞬時に世界24都市の時間を把握できる腕時計！2層回転ディスクシステムで時を刻む (13 backers) | X
+- tabimanabi | 2015 | 子供だけじゃない！親子で楽しめる新世代通信学習サービス『タビマナビ』を体験しよう (13 backers) | U
+- la-brique | 2020 | オーダーメード型！高級ワインを驚愕プライスで毎月お届けする定期便サービス！ (13 backers) | U
+- hiiro_6 | 2020 | 国産極厚革！アプリのように中身を切り替えるインナーバッグケース。＆メガネケース。 (12 backers) | U
+- isystem | 2018 | 発達障害を持つ子供たちへ無限の可能性に挑戦させる【Iシステム】が未来を変える！！ (12 backers) | N
+- take1tech06 | 2020 | アプリ遠隔操作可能！剛毛ブラシでカーペットに効果発揮。ロボット掃除機「X5」 (12 backers) | N
+- hunddle-pana | 2020 | リモート会議に革命を！チームに一体感が生まれる感動の体験！360°AI搭載カメラ (12 backers) | U
+- onia | 2016 | あなたと気持ちがつながる。進化するIoTスマート照明「onia」 (11 backers) | P
+- neomary | 2016 | グラドル結城ちか率いるNEOMARYを中心としたアイドル応援アプリを作ります！ (11 backers) | U
+- bungakukingyo | 2016 | ～Web文芸誌のパイオニア～文学金魚大学校セミナー開催・新人賞支援プロジェクト (10 backers) | U
+- telcare | 2015 | いわきから発信！電話サービス『テルケア』で 高齢の父ちゃん&母ちゃんを守ろう！ (10 backers) | U
+- biz-fuku | 2020 | 仕事服全任せ。ビズ服の“15着”レンタルサービス (10 backers) | U
+- syusen_ai | 2019 | 梨の収穫期をAIが判断！！ 秋田のオリジナルブランド「秋泉」生産拡大プロジェクト (10 backers) | U
+- payforward | 2018 | ”あなた"と200名のハンドメイド作家の作品をマッチング・ギフト配送サービス (10 backers) | P
+- freenavi_toyama | 2017 | 地域密着型キュレーションアプリ『Freenaviとやま』プロジェクト (10 backers) | U
+- hikari-search | 2019 | 光探索システムで山岳遭難者を捜索 (10 backers) | X
+- nofl-smart | 2017 | スマホ美顔器「NOFL Smart」- トリートメント設定をアプリでカスタマイズ (10 backers) | U
+- natureactivation | 2014 | 東大生が始める！勉強の“やり方”を考える中高生向け学習コンサルティングサービス！ (9 backers) | U
+- tasukebune | 2016 | 恋バナ女子が日本を救う。人口減少に歯止めをかける日本救済アプリ「助け舟」の開発 (8 backers) | U
+- harayoshiko | 2019 | 東京・神楽坂で源氏物語 体験。日本の伝統美、十二単の体験サービスを。 (8 backers) | U
+- vuillaum_hommage | 2018 | 『Vuillaum hommage』木質流動成形振動板搭載オーディオシステム (8 backers) | X
+- sabatech | 2018 | サバイバルゲーム(サバゲー)のアプリとWebのプラットフォーム【サバテク】 (8 backers) | G
+- mytapps | 2014 | 究極のビールアプリ『MyTapps』を作るプロジェクト! (8 backers) | U
+- brotherhood | 2018 | 日本の誇りが詰まったソフトで軽いビジネスバック。シリアルナンバーモデルを限定販売 (7 backers) | U
+- ystomo | 2016 | 宅配・持ち帰りサービス空白地域におけるピザの製造、販売ビジネスの展開 (7 backers) | G
+- gazedesk | 2017 | ワークライフに集中力と健康を。IoTスタンディングデスク＜GAZE DESK＞ (6 backers) | U
+- pogme | 2018 | ペットの体重の変化を見逃さない！犬・猫の体温体重管理IoTツール【Pogme】 (6 backers) | N
+- jthree | 2014 | 24歳現役高校生が挑む！誰もが3D-CG作品をWEBで発信できる世界を作ろう (6 backers) | U
+- vanhawks-valour | 2016 | IoT技術を積んだフューチャーバイク vanhawks〜ハンズフリーナビゲート〜 (6 backers) | N
+- kg-imaging | 2020 | ”思い出が蘇る”プロカメラマンも絶賛！アルバム複製サービス始動！！ (6 backers) | G
+- oyakoko-otodoke | 2016 | デジタルデータを手紙に！「親孝行、お届け便」で等身大の親孝行を日本中に届けたい！ (6 backers) | U
+- mimamori-camera | 2015 | 簡単にビデオ通話ができる！見守られる側に寄り添った見守りサービス「おCHATも」 (6 backers) | P
+- coronetlabel | 2015 | 創る人と聴く人を繋げる場、自主制作音楽配信サービス「CoronetLabel」 (6 backers) | U
+- yoyakuagentsystem | 2015 | 会社の受付に革命を起こす！人工知能を使った新しい受付システムを世に広めたい！ (6 backers) | B
+- edutyjp | 2016 | 親子で楽しむ英語の新習慣！定額制英語絵本レンタルサービス『Eduty』 (6 backers) | G
+- bebible | 2017 | 行列ができるスムージー屋の宅配サービス！ご家庭やオフィスでエネルギーチャージ！ (6 backers) | U
+- nemours | 2018 | ~あなたのキレイをおやすみでサポート~カラハリスイカメリンジョソフトカプセル (5 backers) | U
+- nsdswim | 2019 | 泳いだ距離やタイムを即座にアプリで表示、新しい水泳トレーニング器具NSDSwim (5 backers) | U
+- iepre | 2017 | 「家を買う」を身近にする不動産総合webサービス【イエプレ】幸せライフのお手伝い (5 backers) | U
+- comicpalette | 2013 | みんなでデジタルコミックマガジン『コミックパレット』を創ろう!世界配信プロジェクト (4 backers) | G
+- samurai_influencer | 2017 | ライバルは検索エンジン?【ちょんまげ】がVR動画で日本の魅力を世界に発信したい (4 backers) | U
+- enoque | 2019 | 御朱印をスマホで管理｜御朱印アプリenoque(エノク)の新機能「御朱印帳」機能 (4 backers) | T
+- digitalnaturalpark | 2015 | 世界中の大自然を楽しめるアプリ『デジタル・ナチュラル・パーク』を作りたい！ (4 backers) | U
+- pvsafesystem | 2019 | 住宅用太陽光発電設備からの火災を予防する＜PVセーフシステム＞ (4 backers) | X
+- tuneinc | 2015 | 歴史ファン必見！全国の「ご当地を歩く」アプリ。第一弾は、上田市の真田幸村をナビ (3 backers) | U
+- metallicbonsai | 2017 | 金属ワイヤーがモダンインテリアに！アーティストが創るMetallicBONSAI (3 backers) | X
+
+## Campfire, technology, by money raised, software words, 50 backers or more
+
+- 736985 | year not shown | 『記憶に残る洗車体験を』ライフル型 高圧洗浄機 ライフルウォッシュ / タンク  (2,783 backers) | X
+- 648742 | year not shown | MSX0 Stackで伝説の８ビットMSXパソコンが甦り、IoT用コンピュータに (2,135 backers) | L
+- 184913 | year not shown | 世界最大のVRイベント「バーチャルマーケット３」限定グッズを手に入れよう！ (1,836 backers) | G
+- 611895 | year not shown | 自分をもっと知ろう！今までの想像を超えるスマートウォッチ「omthing 」 (1,823 backers) | L
+- 1000454 | year not shown | 【田村装備開発】本格AIアクション映画を劇場公開へ！幻の特殊部隊ナイフも復活！ (1,530 backers) | G
+- 903072 | year not shown | 推しが動く、胸が鳴る。― スマホの中の“好き”がバッジの中で動き出す。 (1,371 backers) | X
+- 99950 | year not shown |  SoundFlux™-会話の度に音楽を止める必要のないイヤホンが日本上陸！  (1,338 backers) | X
+- 185070 | year not shown | VR空間のマーケットフェスティバル「バーチャルマーケット」を一緒に楽しもう！ (1,142 backers) | G
+- 656154 | year not shown | 音声合成ソフト【CeVIO AI ユニちゃん トークボイス】製作プロジェクト (947 backers) | G
+- 121151 | year not shown | 世界最大のVR空間内フリマ「バーチャルマーケット」を盛り上げたい！ (915 backers) | G
+- 938584 | year not shown | 【なにこれ!?って聞かれる】画面の中で推しが動く、新感覚デジタルバッジ再販決定！ (890 backers) | L
+- 660044 | year not shown | 「さらば、カギ。」スマート&シンプルなオート自転車ロックO-lock新登場。 (828 backers) | X
+- 787931 | year not shown | 人間工学でスマホライフを更に快適へ｜Dual Magic Ringの進化版が登場 (793 backers) | X
+- 438447 | year not shown | 見ている視線をそのまま手ぶらで撮影できるウェアラブルカメラ EyesCamera (754 backers) | L
+- 184100 | year not shown | 世界最大のVRイベント「バーチャルマーケット」の世界に名を刻もう！ (725 backers) | G
+- 217776 | year not shown | あらゆるHMDに対応！VRを快適にする専用メガネフレーム「VRsatile」 (710 backers) | L
+- 242529 | year not shown | もはやロボット？世界初全自動スマートゴミ箱『TOWNEW』自動開閉・梱包・交換 (698 backers) | L
+- 714934 | year not shown | 快適な睡眠空間へ。『新発想のスリープケアデバイス。それは、脳波をととのえる。』 (659 backers) | L
+- 249406 | year not shown |  『Atom L』48MPカメラと4インチスクリーンでAtomがアップグレード！ (623 backers) | X
+- 126575 | year not shown | 猛暑も涼しくアクティブに！直接肌に送風するウェアラブルな小型クーラー「blö」 (620 backers) | L
+- 126555 | year not shown | レンズを変えるだけで味が出る。プロ仕様のピンホールカメラレンズ「Pinhole Pro S」 (614 backers) | B
+- 865296 | year not shown | 【第3弾】Dual Magic Ring ／ ただのスマホリングではなくなる？ (578 backers) | X
+- 395132 | year not shown | １秒変形スタンド。これ1台であなたの日常がもっと快適になるSMART STICK (563 backers) | X
+- 173422 | year not shown | ヘルスケアからビジネスまで。Lenovoスマートウォッチ (538 backers) | L
+- 674339 | year not shown | パスワード忘れにサヨナラ！自動ログインで便利で安心！紛失対策バックアップ機能付き (534 backers) | L
+- 321892 | year not shown | 【世界初】スマホも姿勢も立つ、底面型リング「SYANTO スタンドリング」 (529 backers) | X
+- 912887 | year not shown | マウスを持つ時代は終わり。指輪ひとつでスマホもPCも自由自在！親指だけで簡単操作 (526 backers) | X
+- 744066 | year not shown | デジタルライフをもっと快適に！デスクから膝まで使えるノートPCスタンド (511 backers) | T
+- 123936 | year not shown | FITO TAP PRO - 最先端の翻訳イヤフォン (500 backers) | A
+- 126619 | year not shown | スマホのガラスを15倍強くする！次世代の液体プロテクター「WHOOSH! DIAMOND DEFENSE」 (492 backers) | X
+- 398876 | year not shown | キー表面をなぞってタッチパッドに変身「mokibo」英語配列 ホワイトVer (475 backers) | L
+- 544776 | year not shown | アプリと連動し、ARエフェクトで映える！進化した電動ヨーヨー (455 backers) | L
+- 362659 | year not shown | 見ている視線をそのまま手ぶらで撮影できるウェアラブルカメラ EyesCamera (454 backers) | L
+- 788891 | year not shown | 従来のエアコンが進化！瞬時にスマート化する【エアコンパートナー】で新時代へ！ (440 backers) | P
+- 273052 | year not shown | AptX LLまで対応の高音質・低遅延を実現した骨伝導イヤホン『CRAIDEA』 (434 backers) | X
+- 416147 | year not shown | ChopBox: 10 機能を兼ね備えた世界初のスマート カッティングボード (423 backers) | X
+- 709395 | year not shown | 音声合成ソフト【VOICEVOX:冥鳴ひまり】感情追加PROJECT (420 backers) | G
+- 894428 | year not shown | VoiSona用合成音声ライブラリ【メカスズカ】を皆さまと誕生させたい！ (414 backers) | G
+- 400467 | year not shown | 写真、動画の整理はもう不要！利用料0円のAIパーソナルクラウドフォトストレージ (411 backers) | L
+- 645041 | year not shown | NuraBuds2:200万人の聴覚プロファイルが導いたベストサウンドイヤホン (407 backers) | X
+- 205397 | year not shown | 空気詰めが約60秒で完了！自動で簡単、コードレス電動空気入れ『A05』 (399 backers) | L
+- 154576 | year not shown | 海外でも話題の スマート耳かき bebird - 日本初 (386 backers) | X
+- 755634 | year not shown | 【ChatGPT連携】AIイヤホン翻訳機が提供する革新的な体験！ (385 backers) | A
+- 369694 | year not shown | 【1秒で車の日差しを防ぐ】引っ張るだけのロール式！CARMAFIAサンシェード (376 backers) | X
+- 139608 | year not shown | バックパックより気軽に！ショルダーバッグにもブリーフケースにもなるスリングバッグ「DAYFARER Sling」 (376 backers) | X
+- 855901 | year not shown | 【AI機能完全無料】次世代超コンパクトAIボイスレコーダー「AuralAI」 (374 backers) | L
+- 335567 | year not shown | 一緒にクロスマーケット2を盛り上げよう！【VRChat】 (359 backers) | L
+- 484364 | year not shown | 衛星データとAIを活用してバーチャル空間に「世界」を自動生成するプロジェクト (349 backers) | L
+- 932091 | year not shown | 【工学で夢を現実に】全身アーマー自動装着システムの開発 (348 backers) | L
+- 849145 | year not shown | ＡＩがいびきを検知！低周波パルスで喉まわりにアプローチ。呼吸スムーズ快眠デバイス (332 backers) | L
+- 242977 | year not shown | 海外で大人気の最強イヤホンが遂に日本仕様で上陸！ナノテクノロジーで衛生的！ (328 backers) | X
+- 852557 | year not shown | 【大阪万博で教材に】NASA公式の本格ロボット上陸｜宇宙ロマンを組立体験しよう (315 backers) | L
+- 663846 | year not shown | あなたのイヤホンで異次元音楽体験『イヤーピース JIJUJET-2』 (312 backers) | X
+- 607507 | year not shown | Subnado: 人魚気分になれる快適ポータブル 水中スマートスクーター (308 backers) | X
+- 173236 | year not shown | 「PC/スマホがプロスタジオ品質に」世界最小クラス・32bitハイレゾポータブルアンプ。世界最速で日本へ！ (305 backers) | L
+- 612051 | year not shown | スマホはくっつける時代に!2秒簡単脱着!ガッチリ固定!革新的価値が日常を変える! (301 backers) | X
+- 634115 | year not shown | 第二弾！自分をもっと知ろう！想像を超えるスマートウォッチ「omthing 」 (291 backers) | L
+- 742951 | year not shown | 次世代のスマートリング！あなたの人生を『観察』する Patrus Ring (287 backers) | L
+- 249142 | year not shown | 液晶レンズが自動で調光。サングラス新時代の幕開けを告げる《ENETREE》始動！ (280 backers) | L
+- 143929 | year not shown | 14mmダイナミックドライバー、6Dサウンドでリッチな高音質を楽しめるイヤホン (279 backers) | X
+- 126579 | year not shown | 通勤、出張、ジム、登山まで対応！ドイツで生まれたタフなバックパック「DAYFARER」 (273 backers) | X
+- 675796 | year not shown | 40ヶ国語即時翻訳！CHATGPT搭載多機能音声アシスタント (268 backers) | A
+- 20674 | year not shown | 全ての人に行動の自由を。若年ALS患者向けWHILLレンタルシェアサービス (267 backers) | N
+- 614551 | year not shown | 見ている視線をそのまま手ぶらで撮影できるウェアラブルカメラ EyesCamera (262 backers) | L
+- 947405 | year not shown | 【第4弾】もう角度で悩まない｜3軸×スマート固定で、スタンド・車載・撮影を1台に (258 backers) | X
+- 126533 | year not shown | 雨が待ち遠しい！英国デザイン×ボタン一発自動開閉の折りたたみ傘「Balios」 (256 backers) | L
+- 465218 | year not shown | 通話や音楽が楽しめるスマートグラス Smart Eyewear (252 backers) | L
+- 697988 | year not shown | AIロボットと存分に触れ合うコンセプトスペース（ろぼらんど）をつくりたい！ (243 backers) | L
+- 130414 | year not shown | Bluetooth搭載でコントローラーにもなるキューブ型フィジェット (238 backers) | L
+- 756521 | year not shown | 自由に喋らせられる、大人のお姉さん系合成音声キャラ「アンジーさん」を製作します！ (237 backers) | L
+- 940707 | year not shown | スマホはそのまま。誘惑アプリだけを止めるカード「Bloom」 (233 backers) | L
+- 767295 | year not shown | 【AI自動追跡撮影】スポーツシーンをXbotGo2で撮影してみませんか？ (228 backers) | L
+- 369737 | year not shown | スタイリッシュな多機能バックパック！ドローンやカメラでの撮影を軽快にサポート (228 backers) | N
+- 583746 | year not shown | 双方向同時翻訳で自然な会話が実現！イヤホン型翻訳機「WT2 Edge」日本上陸 (228 backers) | A
+- 903181 | year not shown | ＡＩがいびきを検知！低周波パルスで喉まわりにアプローチ。呼吸スムーズ快眠デバイス (226 backers) | L
+- 356673 | year not shown | Apple Watchのお手入れはベルト素材の劣化を防ぐ「HINS光除菌」で！！ (222 backers) | L
+- 611931 | year not shown | 意識が宿ったAIアバター「もこみ」を本気で作るプロジェクト (214 backers) | L
+- 977061 | year not shown | スマホを出さずに録音。画面を見ずに集中。AIであとから整理。「FS100」 (205 backers) | L
+- 316147 | year not shown | 【延長決定】EyeRide HUD : あなたのヘルメットもスマートヘルメットに (203 backers) | N
+- 680540 | year not shown | 日本初！サウナ記録が可能なスマートリング誕生！あなた専用のルーティンをデザイン。 (203 backers) | N
+- 635229 | year not shown | カーナビAndroid化。挿すだけでスマホ機能、進化したCarDongle2.0 (203 backers) | L
+- 444016 | year not shown | 完璧な姿勢を保ち、習慣を改善するスマートシート「ENYWARE」 (202 backers) | X
+- 821514 | year not shown | 蚊に刺されたあの「かゆ～い」を薬を使わず10秒で緩和｜KAYUKUARAHEN (201 backers) | X
+- 864917 | year not shown | 【翻訳精度98％】0.3秒で世界とつながる AI翻訳イヤホンの最新モデルが登場 (198 backers) | A
+- 922664 | year not shown | 推し活をサポートする4Kカメラ付き双眼鏡＆ナイトビジョン【GOGLOO F16】 (195 backers) | X
+- 978073 | year not shown | 推しを、画像も声もいつも一緒に。6色電子ペーパー搭載「マルチ電子バッジ」 (193 backers) | L
+- 827633 | year not shown | 【スマホの動画/写真を直接保存】Magsafe対応超小型SSD｜TD1 (189 backers) | X
+- 193260 | year not shown | あなたのスマホを99%除菌 PHONESOAP(フォンソープ) (188 backers) | X
+- 305613 | year not shown | 圧倒的操作性と高音質、マイクにもこだわった次世代スマートイヤホン【ONEAIR】 (186 backers) | X
+- 207289 | year not shown | 前例のないカメラ YASHICA Y35 デジタルでフィルムのような写真が撮れる (186 backers) | L
+- 777999 | year not shown | 夜が昼間に見える？SONY独自センサー搭載のデジタル双眼鏡！ (186 backers) | L
+- 12475 | year not shown | 等身大美少女ロボット制作計画 (184 backers) | L
+- 658243 | year not shown | イヤホンを内蔵しても厚さわずか13mm！大画面スマートウォッチ「FIT X7」 (181 backers) | L
+- 362301 | year not shown | 自動で空気圧測定＆ワンタッチで空気補充！超小型コードレス電動空気入れ「K8」 (177 backers) | L
+- 736458 | year not shown | ★紙メモを一瞬でデジタル化！PC/スマホと同時描画！【ツバメノート推奨電子文具】 (175 backers) | T
+- 121510 | year not shown | 健康状態を簡単に測定、大切な人と共有！最大8つの健康項目をアプリで管理 (172 backers) | T
+- 465056 | year not shown | 有志で作り上げるVRイベント「パラレルマーケット」を一緒に盛り上げよう！ (171 backers) | L
+- 568370 | year not shown | スマート機器を自在に操る、最新鋭スマートリモコン「LitZERO X」 (169 backers) | L
+- 521258 | year not shown | 超小型3.5mmカメラ搭載スマート耳かき「Geodeer（ゲオディアー）」 (166 backers) | X
+- 903283 | year not shown | 一度にすべての歯を磨く「30秒完了の完全自動歯ブラシ」手間なく効果的に歯を美しく (165 backers) | L
+- 995791 | year not shown | 【日本発】iPhoneがAI撮影係。試合直後に見返せる「allclip Eye」 (164 backers) | L
+- 649709 | year not shown | 「音」でおやすみタイムをサポートする睡眠ガジェット／Banala Sense (162 backers) | X
+- 580474 | year not shown | 撮りたいときにすぐ撮れる首にかけるウェラブルカメラ Pendant Camera (160 backers) | X
+- 579079 | year not shown | WOOASK ＋PLUS インターネット不要イヤホン型翻訳機 専用ケース付セット (157 backers) | A
+- 424040 | year not shown | 誰でもどこでも簡単にデジタル化ができるポータブルスキャナー Stick Scan (155 backers) | A
+- 729375 | year not shown | １枚で多機能！落とし物を防止する最先端のデジタル名刺 ／AirCard (148 backers) | B
+- 654106 | year not shown | 【スイッチひとつで約200ヶ国で使える】音声文字認識など更に進化！翻訳機第2弾 (145 backers) | A
+- 749373 | year not shown | ★紙メモを一瞬でデジタル化★PC/スマホと同時描画対応！ツバメノート推奨電子文具 (144 backers) | T
+- 675642 | year not shown | Quest3、Pro&PSVR2対応！VRsatileアップデートキット (142 backers) | L
+- 225372 | year not shown | 飼い主がいなくても自動でペットの遊び相手になるペットトイ Wicked Ball (140 backers) | N
+- 155843 | year not shown | 4G接続にも対応したE-ink搭載のAndroidタブレット「E-Pad」 (138 backers) | L
+- 547424 | year not shown | 挿すだけでカーナビがAndroidスマホに！車でアプリが自由に使える！MILEL (138 backers) | L
+- 857173 | year not shown | 一度にすべての歯を磨く「30秒完了の完全自動歯ブラシ」手間なく効果的に歯を美しく (134 backers) | L
+- 667639 | year not shown | 燻製調理でもっと楽しめるコンパクトスモーカー「BOX」ARCORORA×燕で誕生 (133 backers) | X
+- 746533 | year not shown | 【スリムで大容量】キャッシュレス時代のiPhoneケース「Wrapup」 (133 backers) | X
+- 173239 | year not shown | ＜日米同時スタート！＞最新 IoTスマートボトル「Moikit gene」で水分補給を快適にハックしよう！ (132 backers) | L
+- 705891 | year not shown | ワンクリックで音声翻訳＆文字起こし。AIマウスで仕事効率化を。115言語に対応 (132 backers) | A
+- 412200 | year not shown | 撮りたいときにすぐ撮れる首にかけるウェラブルカメラ Pendant Camera (130 backers) | X
+- 114631 | year not shown | 【日本初上陸】いつでもどこでも座れる！姿勢矯正もしてくれるウェアラブル外骨格 (129 backers) | L
+- 405694 | year not shown | Vormor: 文字スキャン&リアルタイム音声翻訳が可能なペン型翻訳機 (128 backers) | A
+- 440092 | year not shown | OBSBOT Me:AIを活用した自動追尾スマホマウント (126 backers) | L
+- 487489 | year not shown | 10名の視覚障がい者の方に多機能AI視覚支援機器「オーカム」を届けたい！ (122 backers) | N
+- 950880 | year not shown | 【わずか56g】MagSafeでスマホがゲーム機に。abxylute M4 (119 backers) | G
+- 399567 | year not shown | 耳をふさがない！送信機付き耳掛け式オープンイヤーイヤホンIZELL-H1。 (115 backers) | X
+- 608810 | year not shown | 【第二弾】レトロとモダンが融合したニキシー管風デジタル時計D'ESIGN IPS (112 backers) | L
+- 126585 | year not shown | 美しいレザーの高機能バッグ「FAIRE」ブリーフケース＆スリムクラッチ (112 backers) | X
+- 941253 | year not shown | ＡＩめがね１本リアルタイム翻訳！見て話して操作！音楽・通話・撮影・解説すべて完結 (111 backers) | A
+- 862495 | year not shown | 音も、佇まいも、美しさを極める。圧倒的没入体験を叶えるイヤホン｜蒼海soukai (111 backers) | X
+- 173243 | year not shown | 隠し要素満載！世界初の折り畳みスマートスーツケース「Barracuda」 (110 backers) | X
+- 955885 | year not shown | 【骨伝導イヤホンの決定版】「ながら聴き」であらゆるアクティブシーンをより快適に。 (108 backers) | X
+- 924202 | year not shown | AI中原昌也「声帯で小説を描く!」重度の障がいをサポートする作家のデジタルツイン (108 backers) | N
+- 973074 | year not shown | タッチパネルを融合した次世代スマートドック「SmartView Dock」 (107 backers) | X
+- 358783 | year not shown | 「FERNANDES SUSTAINER」（エレキギター用弦振動持続装置） (107 backers) | X
+- 126544 | year not shown | 電気で瞬時に暖まる革新的な防寒ウェア「POLAR SEAL（ポーラーシール）」 (105 backers) | X
+- 126553 | year not shown | 医療グレードの高品質ステンレスを採用した北欧デザインの読書ピン「Page Anchor」 (104 backers) | X
+- 153451 | year not shown | 「これほんとスマホで撮ったの？」スマホがデジタル一眼レフになる次世代アクセサリー (104 backers) | L
+- 143230 | year not shown | 4種の英語、38言語、180カ国、テザリング機能付最新AI翻訳機【LANBOX】 (102 backers) | A
+- 741350 | year not shown | NORM 1-スマートウォッチ (100 backers) | L
+- 869084 | year not shown | 未来の会話革命！150種類の言語とノイズをAIが瞬時にクリアにするイヤホン翻訳機 (99 backers) | A
+- 684577 | year not shown | E Ink電子ペーパーを採用した小型電子書籍用タブレット「MEEBOOK S6」 (99 backers) | L
+- 304604 | year not shown | 100台限定！募集終了後に即発送！ナノテクノロジーで衛生的！大人気の最強イヤホン (99 backers) | P
+- 678019 | year not shown | 【アディショナル第2弾】5倍大きく増幅する／大きな音から耳を守る電子イヤホン (97 backers) | X
+- 139611 | year not shown | 話した言葉を自動でテキスト&音声化 AIボイスアシスタント「Senstone」 (97 backers) | L
+- 118206 | year not shown | ベリリウム技術で最高音質を実現するオーディオイヤホン Starbrick Be4 (96 backers) | X
+- 629947 | year not shown | 明日もその先も輝く！スマートセンサー機能付き「Amiro Oath 化粧ミラー」 (95 backers) | L
+- 143966 | year not shown | ドット絵表示で遊び心も満載！ デジタルバックパック「PIX」 (94 backers) | L
+- 252635 | year not shown | 我が子をウイルスから守れ!!三児のママがカタコト英語で独占契約した全自動除菌ロボ (93 backers) | L
+- 230417 | year not shown | 【翻訳機はここまで進化】会話履歴を自動保存、44か国語対応、イヤフォン型翻訳機 (92 backers) | A
+- 307320 | year not shown | 【もうスマホじゃ物足りない】360度をバランスよく自動録音。超薄型レコーダー (90 backers) | L
+- 329630 | year not shown | イヤホン一つで自分だけの世界を作り出す自分専用のギター「Klang」 (89 backers) | X
+- 200700 | year not shown | Rotrics - モジュール式オールインワン卓上ロボットアーム (89 backers) | L
+- 655574 | year not shown | 洗練されたデザインと20の機能を備えた多機能カメラ・ガジェット用スリングバッグ！ (89 backers) | X
+- 955031 | year not shown | 【30gの超軽量】その小ささ、想像以上。指先サイズの超小型メタルカメラ (89 backers) | X
+- 642936 | year not shown | 【DIYも全自動で楽々】高精度モーションセンサー搭載。超軽量ペン型電動ドリル (88 backers) | L
+- 292576 | year not shown | 手ぶらで解錠！テープ貼付けで簡単取付!!次世代スマートロックGIMDOWジンドウ (87 backers) | L
+- 820324 | year not shown | レンズが180°回転＆2Kに対応！自転車にも胸にも装着自在なアクションカメラ (86 backers) | X
+- 412959 | year not shown | 【Wi-Fi不要！SIMカード内蔵】約200の国で使える翻訳機。76言語対応。 (85 backers) | A
+- 128740 | year not shown | 北海道海底熟成プロジェクトin知床〜探偵はBARにいる監修BAR一慶の新たな挑戦 (84 backers) | X
+- 616962 | year not shown | 【LINEコラボ登場！】手のひらサイズのBluetoothスピーカー！MUZEN (84 backers) | L
+- 626221 | year not shown | 誰でも１秒で簡単デジタル化！歪み自動修正や指の削除まで対応のポータブルスキャナー (83 backers) | A
+- 864793 | year not shown | AIに耳を与える - 全く新しい常時起動型AIアシスタント (82 backers) | A
+- 589184 | year not shown | ワンクリックで音声翻訳＆文字起こし。AIマウスで仕事効率化を。115言語に対応 (81 backers) | A
+- 723709 | year not shown | 【聴力測定＆AI設定】音響のXROUNDが総力を結集したスマート集音器イヤホン (81 backers) | L
+- 718492 | year not shown | 大人気により延長！自動調整できるパーソナライズワークチェアMagicH！ (80 backers) | L
+- 669330 | year not shown | 夜でもカラーで映し出す！AIが人間だけを検知する防犯カメラ (80 backers) | L
+- 640734 | year not shown | 「さらに薄く、軽く、スマートに」時計職人が追求した、薄さを極めたスマートウォッチ (79 backers) | L
+- 634561 | year not shown | 【第２弾】無制限文字起こし、最大137ヶ国語翻訳世界最小クラスAI高速ミニ翻訳機 (78 backers) | A
+- 871431 | year not shown | 毎日すっきりクリアな視界！スマホ・PC疲れに目元リフレッシュ革命的癒しのアイケア (78 backers) | X
+- 214007 | year not shown | 自動追尾などスマート機能であなたの撮影をアップグレード「LUMI Mark-Ⅰ」 (77 backers) | L
+- 778756 | year not shown | 【第二弾】翻訳も音楽も通話も楽しめる！ChatGPT連携次世代AIイヤホン (76 backers) | A
+- 520068 | year not shown | クリップ式で設置1秒！電源も工事も要らない革新的なワイヤレス防犯カメラ (76 backers) | X
+- 949184 | year not shown | うるさい「いびき」に終止符を！特許取得の次世代AI技術でいびきをシャットアウト！ (75 backers) | L
+- 644443 | year not shown | タブレット・スマホを無線モバイルディスプレイに変えられる「KIIKUU」  (75 backers) | X
+- 717993 | year not shown | スマホで簡単操作・管理♪新商品の自動猫トイレを割引価格にてご提供！ (74 backers) | N
+- 236086 | year not shown | リュックが光る！？アプリでデザイン自由自在！収納力抜群の多機能ネオンリュック (74 backers) | L
+- 934632 | year not shown | ながら聴きを、特別に変える魔法｜「骨伝導×空気伝導」デュアルドライバーイヤホン (73 backers) | X
+- 674368 | year not shown | 【第二弾】コスパ抜群！高水圧で家庭の洗車や浴室清掃に最適！高圧洗浄機CHITAI (73 backers) | X
+- 95482 | year not shown | mimX: エレガントな透明ディスプレイのスマートウォッチが日本登場！ (72 backers) | L
+- 991816 | year not shown | 【第二弾】吊るすだけで◎乾燥・除菌・アイロン完了。海外1億円超のAI衣類ケア (72 backers) | L
+- 578368 | year not shown | アイデア創出、思考の整理に特化「カラー表示デジタルノート Hannsnote 」 (70 backers) | T
+- 851882 | year not shown | あんなに遠くをここまで近くに！？スマホの限界を超える50倍ズームの感動をあなたに (69 backers) | X
+- 601190 | year not shown | ARグラスがここまで進化！未来が今あなたの手に届きます。『INMO Air』 (68 backers) | L
+- 715065 | year not shown | Klydoclock -デジタルアートを融合したアナログ時計- (67 backers) | L
+- 133914 | year not shown | アプリでつながる車を実現！ZUSⓇ 最新ドラレコ「Smart Dash Cam」 (67 backers) | P
+- 840608 | year not shown | プロ級の仕上がり！速乾×ツヤ×スタイリングを叶えるAIドライヤー (66 backers) | L
+- 627776 | year not shown | 「睡眠の質を測定」＋「質の良い睡眠サポート」メガネ型デバイスPegasi2.2 (63 backers) | X
+- 197525 | year not shown | 『手書き』のメモやイラストをスマホに『同時表示』仕事効率化に便利なデジタルノート (63 backers) | T
+- 97876 | year not shown | スマホでもプロ級の動画がハンズフリーで撮れるMUWIが日本上陸！ (61 backers) | L
+- 139619 | year not shown | ハンズフリーで、安定感抜群！4K+広角の超軽量ウェアラブルVRカメラOmiCam (61 backers) | L
+- 359198 | year not shown | 【聞こえる！耳を守る！】電子聴覚保護イヤホン Stealth Elite (59 backers) | X
+- 901244 | year not shown | 耳を塞がずに翻訳が可能！オープンイヤー式の翻訳イヤホン Wooask M9 (58 backers) | A
+- 848241 | year not shown | 2,400万円突破の大ヒットAIマウス！音声だけで議事録・翻訳が爆速処理！ (58 backers) | A
+- 623614 | year not shown | 真っ暗な夜も昼間のように明るく撮れるデジタルカメラ ドライブレコーダーにも (57 backers) | G
+- 317678 | year not shown | レトロなのにデジタル。タイプライター風ワイヤレスキーボード「PENNA RED」 (55 backers) | N
+- 763198 | year not shown | AI-ISP技術搭載のAKASO Seemorで夜の世界をフルカラーで観察しよう (54 backers) | U
+- 421317 | year not shown | 先行販売！新機能がギュっと詰まった新感覚スマホ jetfon S20i  (54 backers) | X
+- 645813 | year not shown | アイデア創出、思考の整理に特化「カラー表示デジタルノート Hannsnote 」 (54 backers) | T
+- 152854 | year not shown | 太陽光ソーラーパネル型 WiFi 防犯カメラ「亀ソーラー」 (53 backers) | X
+- 956085 | year not shown | 旅も日常も気軽に残せる4K Vlogカメラ【AUSEK POCKET】 (52 backers) | X
+- 879224 | year not shown | AI美少女と築く関係性。癒しの音声対話アプリ コンセプトバー『AIsis』開発中 (51 backers) | U
+- 310555 | year not shown | 耳型からつくる完全フィット・カスタムイヤホン ear X (51 backers) | X
+- 256534 | year not shown | 先着35台限定！即お届け！テザリング機能付最新AI翻訳機【LANBOX】 (50 backers) | A
+- 260755 | year not shown | 仕事効率に革命!言葉を自動でテキスト&音声化 AIアシスタント:Senstone (50 backers) | A
+
+## Campfire, games and services, by money raised, titles without game words, 75 backers or more
+
+- 951391 | year not shown | 『歌マクロス』を復活させたい！オフライン版として再構築します！ (8,356 backers) | X
+- 623672 | year not shown | 『東方ダンマクカグラ』をスタンドアローン版にリビルドしたい！！ (6,995 backers) | G
+- 83595 | year not shown | OVERDRIVE最終作「MUSICA!」開発プロジェクト (5,037 backers) | X
+- 255036 | year not shown | ゲーセンミカド ～存亡の危機を乗り越え「前を向いて進む！」～ (3,872 backers) | G
+- 845952 | year not shown | サービス終了後も残したい！「ミドガR」思い出アーカイブ化プロジェクト (3,006 backers) | L
+- 77001 | year not shown | きっと朝が好きになる！『MakeS -おはよう、私のセイ-』応援プロジェクト！; character alarm; app alive, 9,514 ratings, updated Nov 2026 (2,932 backers) | L
+- 709853 | year not shown | ALcot最終作『CloverMemory's』制作プロジェクト (2,885 backers) | X
+- 500207 | year not shown | 誰もが無料で使えるポーズ資料サイト、ポーズマニアックスを復活させたい！; pose reference site, revived by backers (2,529 backers) | L
+- 840304 | year not shown | 『殺戮の天使』10周年記念 “真田まこと展”を本気で開催したい！  (2,475 backers) | G
+- 749663 | year not shown | 神盛グランドフィナーレ！「ダンメモ」の思い出を未来に繋げるメモリアルプロジェクト (2,411 backers) | T
+- 906395 | year not shown | 奇妙な異世界Vlog「遷移圏見聞録」の世界を味わえるVR体験を実現させます！ (2,399 backers) | L
+- 341711 | year not shown | 『ガラージュ：完全版 for Mobile』制作プロジェクト (2,395 backers) | X
+- 115586 | year not shown | PlayStation®4「とある魔術の電脳戦機」に対応するツインスティック！ (2,016 backers) | G
+- 948812 | year not shown | まどそふと最新作『カフェトリカルカフェ』制作プロジェクト (1,962 backers) | X
+- 926534 | year not shown | なめこ栽培キット15周年！ファンと一緒に祝うイベントを開催したい！ (1,928 backers) | X
+- 64929 | year not shown | PlayStation®4「とある魔術の電脳戦機」に対応するツインスティック！ (1,682 backers) | G
+- 295890 | year not shown | 「政剣マニフェスティア」をSTEAMでリリースしたい (1,602 backers) | G
+- 963507 | year not shown | 生誕30年の『モンスター・コレクションTCG』が『LCG』として再誕! (1,600 backers) | X
+- 368592 | year not shown | みんなで共に創る「神椿市建設中。」 (1,581 backers) | B
+- 794591 | year not shown | 『Muv-Luv Tactics カーリダーサの悪夢』クラウドファンディング  (1,523 backers) | L
+- 90538 | year not shown | 『贄の町』アペンドディスク製作応援プロジェクト (1,490 backers) | X
+- 95196 | year not shown | PlayStation®4「とある魔術の電脳戦機」に対応するツインスティック！ (1,482 backers) | G
+- 196416 | year not shown | リアルなめこ 初めてのグッズ化プロジェクト (1,369 backers) | G
+- 359022 | year not shown | ゲーセンミカド クラウドファンディング2周目 ～STARTING OVER～ (1,206 backers) | G
+- 557971 | year not shown | Shadow Corridor 2 開発プロジェクト (1,195 backers) | X
+- 955763 | year not shown | 実写ADV『シブヤスクランブルストーリーズ』 開発参加型クラウドファンディング (1,123 backers) | G
+- 883088 | year not shown | 超能力推理ADV Staffer Retroをより豊かなボリュームでお届けしたい (1,083 backers) | G
+- 882010 | year not shown | 『そろそろ寿司を食べないと死ぬぜ！』の新作(シリーズ第3弾）を作りたい！！！！！ (1,077 backers) | X
+- 9190 | year not shown | 20年の思い出がPlayStationVRで甦る。「クーロンズゲートVR 朱雀」 (910 backers) | L
+- 681836 | year not shown | SUNSOFT復活プロジェクト！80年代タイトル3本を復活したい！！ (840 backers) | X
+- 756138 | year not shown | 「VRカノジョ」の進化：元イリュージョンプロデューサーと新プロジェクト始動！ (835 backers) | L
+- 298321 | year not shown | アカとブルータイプレボリューションオリジナルサウンドトラックCDの制作 (826 backers) | G
+- 948144 | year not shown | アレサ再会プロジェクト ～もういちど逢いたい～ (819 backers) | X
+- 114106 | year not shown | 『大正×対称アリス デュエットソング』制作プロジェクト (819 backers) | X
+- 973839 | year not shown | 実写ADV『シブヤスクランブルストーリーズ』 開発参加型クラウドファンディング２ (792 backers) | G
+- 156994 | year not shown | 【将棋】第5期 叡王戦を応援するプロジェクト (785 backers) | G
+- 923013 | year not shown | WL12万超！メカアクション『OMEGA PHENEX』を最高の品質で届けたい (768 backers) | X
+- 25767 | year not shown | OVERDRIVE10周年記念3タイトルiOS＆Android化プロジェクト (760 backers) | L
+- 866565 | year not shown | 全員死んでるはずなのに…『 セヴンデイズ 幽刻のミラーボール 』制作プロジェクト (756 backers) | X
+- 208733 | year not shown | クーロンズゲートの続編新作『クーロンズリゾーム』制作プロジェクト (713 backers) | X
+- 400869 | year not shown | 『明治探偵GAME』ファイナルイベントを盛り上げよう！ (687 backers) | X
+- 165474 | year not shown | 『リトルウィッチアカデミア-VRホウキレース- 』制作プロジェクト！ (591 backers) | G
+- 111749 | year not shown | PC版『絶対階級学園』のファンディスクを目指すプロジェクト (569 backers) | X
+- 375831 | year not shown | 【IA】バーチャル惑星プロジェクト第一弾！ARIA VRシアターを共に創ろう！ (566 backers) | L
+- 794337 | year not shown | 最後の大会となる「TANITA CUP 2025」を皆さんと一緒に作り上げたい！ (563 backers) | X
+- 408618 | year not shown | コロナ禍で生まれた個室空間。半年で七千人利用のカプセルコワークをより多くの人に (539 backers) | X
+- 38131 | year not shown | りりくるＲＳ続編ドラマＣＤ ～Pure Dessert～ 制作プロジェクト第１弾 (519 backers) | G
+- 304905 | year not shown | 夢が現実を侵していくオカルトADV「Dreamin' Her」制作プロジェクト (505 backers) | G
+- 187020 | year not shown | 失くしたものと生きていく恋愛ADV「LOST:SMILE」後編制作プロジェクト (485 backers) | G
+- 379605 | year not shown | 『推しのラブより恋のラブ』のボイスドラマを世界中の人に聞いてもらいたい！ (484 backers) | G
+- 74450 | year not shown | りりくるＲＳ続編ドラマＣＤ ～Pure Dessert～ 制作プロジェクト第２弾 (463 backers) | G
+- 679822 | year not shown | 救援求ム！3Dロボットアクション「Vulture」の開発環境の改善 (458 backers) | L
+- 678972 | year not shown | 中野駅徒歩2分、おしゃれで楽しく、便利で機能的、眠らないエンタメビルをつくります (424 backers) | X
+- 947259 | year not shown | DesktopForge Windowsデスクトップカスタマイズツール (422 backers) | X
+- 291351 | year not shown | 16SHOTS、コロナによる休業と不本意ながらの移転のためのご支援のお願い (413 backers) | X
+- 85585 | year not shown | 失くしたものと生きていく恋愛ADV「LOST:SMILE」前編制作プロジェクト (411 backers) | G
+- 610604 | year not shown | 『推しのラブより恋のラブ』のボイスドラマをもっと世界中の人に聞いてもらいたいたい (407 backers) | G
+- 9612 | year not shown | ゲーセンを一世風靡した名作「スーパーリアル麻雀」の最新作アイドル麻雀を作りたい (393 backers) | G
+- 693665 | year not shown | 伝説を財産に！ 保管資料公開計画第一弾『蓬莱学園の冒険！』編 (391 backers) | X
+- 496758 | year not shown | 【フカヒレ原案・原画×百合ＡＤＶ】「早咲きのくろゆり」製作プロジェクト (390 backers) | X
+- 433603 | year not shown | 『推しのラブより恋のラブ』続編FDのエンディング曲をあくると恋に歌ってもらいたい (387 backers) | X
+- 114095 | year not shown | りりくるＲＳ続編ドラマＣＤ ～Pure Dessert～ 制作プロジェクト第３弾 (386 backers) | G
+- 865857 | year not shown | 未完のストーリーを完結させたい！『ラビ×ラビ』最終章製作プロジェクト (383 backers) | X
+- 253302 | year not shown | 長野県白馬村 旅館木塵 またみんなで集まれますように (369 backers) | P
+- 581669 | year not shown | 【フルボイス オリジナル百合ADV】『嘘から始まる恋の夏』制作プロジェクト！ (365 backers) | G
+- 906721 | year not shown | 360°没入空間で新感覚の物語体験を！マーダーミステリー新店舗４月開業予定 (365 backers) | G
+- 833907 | year not shown | 【 猫好きのみなさんへ】猫の人生が楽しめる「にゃん生すごろく」制作プロジェクト (360 backers) | N
+- 656281 | year not shown | 【瞬読式脳トレアプリ】書籍22万部超ベストセラー”瞬読”の脳トレアプリを作りたい (345 backers) | L
+- 752144 | year not shown | 「Dreamin' Her」パッケージ追加生産プロジェクト【３次募集】 (343 backers) | P
+- 421688 | year not shown | プロゲーマーが企画開発する”新世代FPS『projectF』by 父ノ背中けんき (330 backers) | X
+- 434497 | year not shown | かつて愛された音ゲーが遊べる環境を守りたい！ (327 backers) | G
+- 503599 | year not shown | 性的関係のないパートナーを見つけられるマッチングアプリをリリースしたい！ (323 backers) | P
+- 556167 | year not shown | 【２次募集】現実が夢に侵されるADV「Dreamin' Her」制作プロジェクト (322 backers) | G
+- 991284 | year not shown | 約28年ぶりのアーケード復活。『スーパーリアル麻雀AC』をあなたの街へ届けたい！ (318 backers) | G
+- 14871 | year not shown | ゲムマ2016優秀賞！ビンジョー×コウジョーを増産したい！ (313 backers) | X
+- 278743 | year not shown | コロナに勝つため、皆様の力を貸してください！「CRA」継続支援プロジェクト (312 backers) | X
+- 261535 | year not shown | 営業自粛により存続の危機【プレイハウスエリナ】救済プロジェクト (296 backers) | X
+- 929975 | year not shown | 来年の1月に「カラスBOR」のリメイクの「カラスBORN」を発売したい (292 backers) | X
+- 770630 | year not shown | 【ラミィの大冒険 / アリーナ復活】「GAMEPACK」再始動プロジェクト (289 backers) | X
+- 545796 | year not shown | ピタッとくっつく宇宙カーリング プラネピタ (288 backers) | X
+- 613401 | year not shown | オガトレHIT Android版開発し【世界中】の体が硬くて困っている人をゼロに (286 backers) | L
+- 228009 | year not shown | BTTA店舗の移転費用をお力添え下さい。 (285 backers) | B
+- 674755 | year not shown | 性生活の希望を伝えられるセクシャルウェルネスアプリ「tawagram」を作りたい (278 backers) | L
+- 130188 | year not shown | サメポリー ムービー・シャークアタックシティ (277 backers) | X
+- 25531 | year not shown | 再生産！リモートプレイに最適「PSVita1000型用L2/R2ボタングリップ」 (268 backers) | X
+- 259033 | year not shown | 【ASOBIBA】サバゲーフィールド維持のための支援プロジェクト (264 backers) | N
+- 103190 | year not shown | 【完全新作】ダンゲロスシリーズの最新作「ダンジョン&ダンゲロス」を作りたい！ (262 backers) | X
+- 246290 | year not shown | 新型コロナにより廃業の危機。団体存続のため力を貸してください。 (260 backers) | X
+- 840873 | year not shown | 【MGCMCE】人気原作の魔法少女格ゲーに命を吹き込むボイス＆イラスト追加計画！ (259 backers) | X
+- 329917 | year not shown | 「レンカアルバニグル」Next Actionプロジェクト！ (257 backers) | G
+- 117444 | year not shown | アニイベX あなたとつくるユーザー参加型アニソンDJメディア 開発プロジェクト (257 backers) | X
+- 671640 | year not shown | WGC拡張計画 (257 backers) | X
+- 480366 | year not shown | スタイリッシュ寿司食べアクション「そろそろ寿司を食べないと死ぬぜ！」を作りたい！ (257 backers) | X
+- 794035 | year not shown | 【ブラスタ】5周年記念 みんなでお祝い！ フラスタで会場をいっぱいにしよう！ (247 backers) | P
+- 911013 | year not shown | アプリ『みんなde心電図』を維持させたいです; ECG lessons for clinicians and students; saved by its backers 2026 (247 backers) | B
+- 673276 | year not shown | 少牌マイティの改良版をリリースしてネット麻雀界に革新を起こしたい！ (232 backers) | G
+- 327769 | year not shown | マイクラ実況者ゴラクバ！いぬたぬきのマイクラプログラミング体験会を開催したい (231 backers) | X
+- 13929 | year not shown | 仁井谷社長、命を燃やしてぷよぷよを超える！プロジェクト！！ (224 backers) | G
+- 735523 | year not shown | 『嘘から始まる恋の夏』新作百合ドラマCD制作プロジェクト！ (223 backers) | G
+- 465015 | year not shown | バーチャルをもっと世の中に伝えたい！Mogura VRリニューアルプロジェクト (223 backers) | L
+- 291420 | year not shown | クラロワ最強決定戦 〜 日本で一番強い奴は誰だ 〜 (221 backers) | X
+- 195433 | year not shown | 鍼灸業界にかかわるヒトをつなぐ「フレンドリー鍼灸院マップ」を作りたい！ (218 backers) | B
+- 329121 | year not shown | 本格的なキルハウス型サバゲーフィールドを作りたい！ (216 backers) | N
+- 72455 | year not shown | 宝探しで最高のワクワクを！手加減なし。全国を舞台にした究極の宝探しを創りたい！ (215 backers) | G
+- 402634 | year not shown | 【ぷよぷよ最強リーグ】SEASON2！ 継続開催応援プロジェクト！ (214 backers) | G
+- 893500 | year not shown | 『嘘から始まる恋の夏』百合ドラマCD続編制作プロジェクト！ (213 backers) | G
+- 477160 | year not shown | 映画を愛するあなたへ世界の良作を 〜ショートフィルム配信サービスSAMANSA〜 (212 backers) | G
+- 259595 | year not shown | ゲーセン『中野TRF』の救済＆ビデオゲーセン文化の保全 (207 backers) | G
+- 467213 | year not shown | 【第2弾】ぷよぷよ最強リーグ season3！ 継続開催応援プロジェクト！ (205 backers) | G
+- 680053 | year not shown | 【メイプルストーリー】20周年おめでとう！20周年スノードーム (203 backers) | X
+- 75969 | year not shown | WGCの新店舗をもっとおもしろくしたい (201 backers) | B
+- 72190 | year not shown | 【マビノギ】MabinogiParty2020にロナ＆パンフィギュアを飾ろう！ (196 backers) | G
+- 361063 | year not shown | 小学生ビジネスプラン優勝者「石博士トランプ」考案！遊びながら賢くなる鉱物トランプ (194 backers) | X
+- 840561 | year not shown | 推理ADV『ソフィアは嘘と引き換えに』発売記念単独イベントを開催したい！ (194 backers) | G
+- 902770 | year not shown | 『グランサガ』の思い出を“形”に紡ぐメモリアルプロジェクト (191 backers) | T
+- 550495 | year not shown | ペンライトを振って楽しく除霊！SNSでバズったアイディアを形にしたい！ (191 backers) | P
+- 152905 | year not shown | 圧倒的な爽快感！物がぶっ壊せる部屋「REEAST ROOM」日本初上陸！！ (188 backers) | X
+- 590646 | year not shown | 「ラストクロニクル インフィニティ 絆」はやくもシリーズ新作登場！ (188 backers) | X
+- 398704 | year not shown | 子ども達に未来を切り拓く力を！自分だけのレシピを描く幼児教育サービスを作りたい (187 backers) | L
+- 316405 | year not shown | 【復刻版】『贄の町』ファンディスク製作応援プロジェクト (185 backers) | X
+- 906525 | year not shown | 【カワイイ×和風 ＝ 至高の音ゲー!!】最後の集大成！新作『オウギヒメ』制作PJ (184 backers) | G
+- 558951 | year not shown | 【みんなで応援しよう】大・東方Project展が東京アニメセンターで開催決定！ (184 backers) | G
+- 280795 | year not shown | 好きな場所を守ってほしい、ゲーセン文化の保全、ジーパラあべの店救済プロジェクト (184 backers) | G
+- 488231 | year not shown | 日本全国を舞台にリアルハンター試験【HUNTER'S CUP】を開催したい！ (183 backers) | G
+- 658879 | year not shown | ローグライト花火アクション『リスパーク』を制作したい！ (182 backers) | X
+- 761312 | year not shown | ほわいと杯2025 / オフライン開催プロジェクト (181 backers) | X
+- 194283 | year not shown | 《汎用型PBWシステム》「ルルムフ」開発用クラファン！ (181 backers) | X
+- 815140 | year not shown | 様々なうさぎさんと一緒に暮らせるうさぎ育成アプリを開発します！ (179 backers) | L
+- 757392 | year not shown | あなたも狙撃の名手に!?アメリカ射撃訓練用レーザーでいつでもどこでも本格狙撃 (176 backers) | B
+- 781774 | year not shown | 全国の子ども500万人に、タップで記憶【家庭・学習アプリ】無料提供／元塾長69歳 (174 backers) | L
+- 436273 | year not shown | BOARDGAME.Lab！DDT存続にお力をお貸しください (174 backers) | X
+- 36977 | year not shown | セヴンデイズ2ndCF『ゆるふわセヴンデイズ』スタンプ制作プロジェクト！ (174 backers) | G
+- 896520 | year not shown | お店の階段をリスナーの投稿スペース/告知の場にしたい (173 backers) | X
+- 774112 | year not shown | 【母思いの中学１年生が考案】ママの気持ちが100％ わかる家事かるた (172 backers) | X
+- 309190 | year not shown | 心を育て、未来を変える STOPいじめプロジェクト (170 backers) | X
+- 505489 | year not shown | eスポーツで日本が世界に挑戦する【Apex Legends/FFLGGC】 (170 backers) | X
+- 370587 | year not shown | ゲーセン『中野TRF』の救済＆ビデオゲーセン文化の保全 (170 backers) | G
+- 884903 | year not shown | こわくないホラゲ【おばけなんて怖くないJK VS学校迷宮】を最高の形で届けたい！ (169 backers) | X
+- 960743 | year not shown | 京都・四条烏丸に、マーダーミステリーの拠点を育てたい (169 backers) | G
+- 13569 | year not shown | NewNintendo 3DS版「摩尼遊戯TOKOYO」開発プロジェクト (168 backers) | X
+- 586474 | year not shown | 支援総額1500万円↑大人気プロジェクト第3弾！宿泊もサウナも超お得なリターン！ (167 backers) | N
+- 872383 | year not shown | SNSに潜む謎と怪事件――新ジャンル推理ADV『ミカクテイ事件の観測者』制作支援 (165 backers) | G
+- 686627 | year not shown | 「ゆるゆる劇場」シリーズのスマホ版４タイトル＆既存アプリ保守の開発支援！！ (162 backers) | L
+- 368303 | year not shown | 【CLAY主催“GrandSlamCup”プロスピA賞金大会】 (159 backers) | X
+- 84779 | year not shown | ５周年ありがとうござます！ ナゾガク2018クラウドファンディングプロジェクト (159 backers) | L
+- 530426 | year not shown | 【第３弾】ぷよぷよ最強リーグ継続プロジェクト (155 backers) | G
+- 517373 | year not shown | 祝、全店営業再開！感謝の気持ちを込めたお得宿泊券＆利用券を、皆様にお届けしたい！ (154 backers) | X
+- 36548 | year not shown | 思い出の駅、懐かしの車両、そして遥かなる未来へー。VR鉄道建設プロジェクト (154 backers) | B
+- 156212 | year not shown | ３Dアバターが作れる『セシル変身アプリ』のクラスター対応機能を強化したい！！ (154 backers) | L
+- 728712 | year not shown | なでなでぎゅ♡『ぬすんであそぼ！ドロボー幼稚園２』でもっと世の中を甘やかしたい！ (151 backers) | X
+- 837220 | year not shown | ありさの配信活動継続プロジェクト～防音室導入でさらなる高みへ～ (149 backers) | X
+- 182417 | year not shown | BGExpansionのトークンを日本で販売したい！ (145 backers) | U
+- 697184 | year not shown | せーの！で飛び立つ妖精パラシュート ラフレシアン (144 backers) | X
+- 83531 | year not shown | 10年続いたDevLOVEのサイトをリニューアルして、相互交流できる場を作りたい (144 backers) | P
+- 87274 | year not shown | 旅行の楽しみをシェア！旅行プランシェアサービス「アテンダー」で誰もが観光大使！ (142 backers) | P
+- 641783 | year not shown | ラストクロニクル インフィニティ第３弾「ラストクロニクル インフィニティ 宴」 (142 backers) | X
+- 353722 | year not shown | 『雷電IV×MIKADO remix』アーケード版の制作 (141 backers) | X
+- 989540 | year not shown | 「東方Project生誕30年」を祝う記念品を作りたい (141 backers) | G
+- 914054 | year not shown | ナマコを世界へ！NAMAKORIUM グローバルIP展開応援プロジェクト (140 backers) | G
+- 576767 | year not shown | 【ぷよぷよ最強リーグ】第４弾開催プロジェクト【最大同時接続4900人突破】 (140 backers) | G
+- 490285 | year not shown | 遊びに「誘える人」の基準を変える。 徐々に狭まる交友関係の幅を広げていきたい。 (138 backers) | X
+- 687550 | year not shown | 【音ゲー】TAKUMI³大型アプデ＆新作Asterhythm開発支援プロジェクト (137 backers) | G
+- 843559 | year not shown | も～っとたくさんの大人を幼児退行♡させたい！『ドロボー幼稚園2』拡大開発総選挙！ (135 backers) | X
+- 780569 | year not shown | 遊戯王ラッシュデュエルの取り扱いを始めて、都内1の品ぞろえのお店にしたい (134 backers) | X
+- 724570 | year not shown | ChatGPT×画像認識で目指す最高のおでかけ体験【スマホ版Gatebox】 (134 backers) | A
+- 949470 | year not shown | 関係性の毒素について遊びながら学べるワークショップを全国に広めたい！ (134 backers) | X
+- 452771 | year not shown | 家でも勉強に集中できる「Web自習室アプリ」を努力する全ての人へ無料提供したい！ (134 backers) | L
+- 256482 | year not shown | 誰でも簡単に物が売れる！ オークション機能付きのライブ配信アプリを広めたい！  (132 backers) | G
+- 21836 | year not shown | 『三角ごいた』プロジェクト。伝統的なルールはそのままに、新たなごいたを作りたい！ (131 backers) | X
+- 886687 | year not shown | 完全新作『ぎゅわんぶらあ自己中心派 ドランプ帝国をわからせろ！』 支援者大募集！ (131 backers) | P
+- 788274 | year not shown | VRでロボットのコックピットに乗り駆ける「クオンタノイド」を作りたい！ (131 backers) | L
+- 690961 | year not shown | ラストクロニクル インフィニティ第４弾「ラストクロニクル インフィニティ 魂」 (129 backers) | X
+- 345259 | year not shown | ３Dアバターが作れる『セシル変身アプリ』をもっとみんなに使ってもらいたい！ (127 backers) | L
+- 948286 | year not shown | XRホラー『迷界デパート〜終わらない記憶が彷徨う、無限の百貨店迷宮〜』開催 (124 backers) | X
+- 417142 | year not shown | 男性が生理を学ぶ「月経ジェントル」を盛り上げたい！ (124 backers) | X
+- 788345 | year not shown | 【救世少女 メシアガール おかわり】メインストーリー第二部をお届けしたい！ (123 backers) | X
+- 841461 | year not shown | TGFF2025 開催10周年記念プロジェクト (123 backers) | X
+- 17693 | year not shown | 伝説の番組「たほいや」を復活させたい (121 backers) | X
+- 675163 | year not shown | 読書好きのための電子書店をつくりたい！ (118 backers) | X
+- 123057 | year not shown | マインクラフト防衛部 第二次開発援助 (117 backers) | X
+- 715578 | year not shown | 広島初のマーダーミステリー専門店『アプリラポルタ』をつくります！ (115 backers) | G
+- 515409 | year not shown | 孤独と不安が軽やかになるオンラインカウンセリングサービスを届けたい！ (114 backers) | L
+- 717790 | year not shown | 森山尋プロデュース みんなで作る『モンクリ』制作プロジェクト (113 backers) | P
+- 64862 | year not shown | 言語が違っても食品表示からアレルゲンを発見するスマホアプリをつくりたい!!; allergens read off food labels in other languages (112 backers) | A
+- 877795 | year not shown | 【囲碁界の未来へ】第2回日本女子囲碁リーグ開催プロジェクト！ (111 backers) | G
+- 780430 | year not shown | ラストクロニクル インフィニティ第５弾「ラストクロニクル インフィニティ 悠」 (110 backers) | X
+- 858822 | year not shown | 【自習の森】勉強仲間がサクッと見つかる自習会サービスを提供したい！ (107 backers) | P
+- 619997 | year not shown | メタバース系 Youtuber 猿頭トリートメント3Dアバター化プロジェクト (106 backers) | X
+- 73615 | year not shown | 発売決定！「はるかどらいぶ！」はるどら応援プロジェクト開始 (105 backers) | X
+- 803469 | year not shown | 「東方永夜抄」20周年を祝う記念品を作りたい。 (105 backers) | G
+- 408678 | year not shown | 高級シートメーカーが送るゲーミングチェア Andaseat 【Kaiser 2】 (104 backers) | X
+- 393755 | year not shown | 自分にピッタリのトレーナーと出会えるマッチングアプリ「ホストレ」を広めたい (103 backers) | P
+- 61107 | year not shown | 東京タワー麓の会場で開催のコンテンツDを成功させたい#ホリエモン万博 (103 backers) | X
+- 768688 | year not shown | 最恐ホラーTCG新弾！「百鬼夜行」で沢山の方々に恐怖と感動を与えたい！ (102 backers) | X
+- 790343 | year not shown | 配当・資産管理アプリ「配当キング」の継続&パワーアップを応援！プロジェクト (101 backers) | T
+- 340141 | year not shown | ２人の日常ががらっと変わる、国際遠距離カップル向け通話アプリを届けたい！ (101 backers) | L
+- 222982 | year not shown | Pandora登場キャラクター「アリア」VRC想定モデル制作 (100 backers) | L
+- 789191 | year not shown | 東京都港区「三田・田町」エリアに初心者にやさしい麻雀店を開業したい！ (95 backers) | G
+- 614141 | year not shown | 競り×ブラフ！「MIDNIGHT MARKET」制作プロジェクト (93 backers) | X
+- 878268 | year not shown | VRChat無言勢を救う！VRChat向け着せ替えボイス実装プロジェクト (93 backers) | L
+- 637107 | year not shown | 「東方紅魔郷」20周年を祝う記念品を作りたい。 (92 backers) | G
+- 341435 | year not shown | 【キャンプにおすすめ】暗闇専用ボードゲーム！家族・友達と協力してお宝探し (92 backers) | X
+- 672771 | year not shown | ふりかえりサポートアプリ「Stockr（ストッカー）」をより多くの人へ届けたい (88 backers) | L
+- 660771 | year not shown | もしも死んでしまったとき、訃報と想いを大切な人に届けるWebサービスを作りたい (87 backers) | L
+- 843520 | year not shown | 【勇気が出る話術】PEPTALK CARD GAMEをつくりたい！ (87 backers) | X
+- 850538 | year not shown | 新感覚の『大人数マダミス』開催決定！お得に公演参加できる支援者を限定募集！ (87 backers) | G
+- 937337 | year not shown | 【全ての馬と人に輝く舞台を】そふと競馬「第3の競馬界」存続プロジェクト！ (87 backers) | G
+- 954619 | year not shown | 全国のネコ好きへ。ありそうでなかったネコと住める住宅情報サイトがこの夏、誕生！ (87 backers) | L
+- 610363 | year not shown | 地域による動物病院数の差をなくしたい！ (87 backers) | B
+- 950910 | year not shown | 【打鍵と向き合う極限の8鍵音ゲー】『8ave.-オクターブ-』制作プロジェクト！ (87 backers) | G
+- 702058 | year not shown | みんなで作るサイクリングマップ！ (86 backers) | N
+- 997302 | year not shown | 実写ADV『シブヤスクランブルストーリーズ』撮影直前応援クラウドファンディング (85 backers) | G
+- 100231 | year not shown | 映画の世界が現実に！ 新感覚の体感型施設を東京に！ 協力者大募集！！ (85 backers) | G
+- 859297 | year not shown | リリース前の熱狂をあなたと。『プロジェクト・ソラリス』応援プロジェクト (85 backers) | X
+- 929524 | year not shown | 最高のマーダーミステリーを作りたい。 (84 backers) | G
+- 234287 | year not shown | マインクラフト防衛部 開発援助(BEDA-IV) (83 backers) | X
+- 437797 | year not shown | エーヴィヒたちに声をつけてあげたい！『エーヴィヒ』フルボイス化プロジェクト (83 backers) | X
+- 179637 | year not shown | マインクラフト防衛部 第三次開発援助 (BEDA-III) (82 backers) | X
+- 250258 | year not shown | マーダーミステリー「花々のTea Party」販売・豪華版制作！ (81 backers) | G
+- 1501 | year not shown | かわいい妹を留学させて、英語と「あなたの名前」を覚えて貰おう！ (81 backers) | L
+- 849352 | year not shown | 「ちょクック」で地元真岡市から母と世界に (81 backers) | X
+- 40126 | year not shown | #らめるんの日本全国ボドゲの旅-２週目-がんばろうプロジェクト！ (80 backers) | G
+- 712184 | year not shown | テレビ局で起きた2つの事件の真相を追え！新作マーダーミステリー制作プロジェクト (80 backers) | G
+- 190285 | year not shown | ノンデザイナーのためのデザインツールを開発したい (79 backers) | B
+- 647322 | year not shown | マーケティングの楽しさを”推し”にのせて届けたい！ from 武庫川女子大生 (79 backers) | B
+- 992170 | year not shown | 個性的なAIのASKAと交流できる「アスコネ」を完成させたい (78 backers) | P
+- 118108 | year not shown | 音ゲーの聖地のbeatmaniaⅡDXと打劇を引き継ぎ名古屋で再興したい！！ (78 backers) | G
+- 258129 | year not shown | 賞金制大会を毎週開催！ 誰でも気軽に参加できるMTGアリーナの大会を開催したい！ (77 backers) | X
+- 203210 | year not shown | セシル変身アプリのMac版を作りたい！ (76 backers) | L
+- 68130 | year not shown | 『大ボドゲ宴２ ～冒険者たちの祝宴～』 (76 backers) | G
+- 131145 | year not shown | 【二次募集】南島恋愛ADV「LOST:SMILE」前編制作2ndプロジェクト (76 backers) | G
+- 805116 | year not shown | 少年合唱ADV「Sacred Syndrome」ボイスドラマ化プロジェクト (75 backers) | G
+- 288433 | year not shown | ベルバードのレーティングシステムをより便利にしたい！ (75 backers) | X
+- 585447 | year not shown | 学校づくり×起業ワークショップ『SCHOOL☆LAB』で若者の可能性を広げたい！ (75 backers) | X
+- 191137 | year not shown | 【3D化計画】3Dの身体になってかわいく動くところを見てもらいたい！ (75 backers) | X
+
+## Greenfunding, gadgets and technology, software words
+
+- 8650 | year not shown | 大容量、安全、私だけのクラウド。 デジタルライフをアップデート！UGREEN NASyncシリーズがいよいよ日本上陸 (16,849 backers) | L
+- 9307 | year not shown | 【世界初】ミライスピーカー発、イヤカフ型集音器×聞こえ調整機能搭載。つけていることを忘れてしまう片耳わずか5.6g、 (15,565 backers) | X
+- 9004 | year not shown | 脳がとろけるような没入感。極上のASMR体験。 世界初、“ASMRを誘い出す”イヤホン。 finalから『ZE300 (11,228 backers) | X
+- 1848 | year not shown | 【販売中！！】世界最小、高音質級骨伝導CLIP型イヤホン「earsopen®（EO)」 (7,594 backers) | X
+- 9549 | year not shown | 脳が"超"とろける新感覚。まだ知らない"その先"へ。 静けさも進化したASMR専用イヤホン最新作。 finalから『 (7,390 backers) | X
+- 9173 | year not shown | HUAWEI発、イヤーカフ式イヤホンの決定版が登場 進化したC-bridgeデザインと日本初のデュアル振動板を搭載  (5,759 backers) | X
+- 7523 | year not shown | ViXion01｜オートフォーカスで眼のピント調節をサポートする次世代アイウェア 眼の酷使や加齢などによる「見え方の (5,703 backers) | L
+- 3856 | year not shown | スマートフォンから生み出す、革新的動画クリエイティブ。 手のひらサイズの折りたたみ式スマートフォン用ジンバル Fei (4,919 backers) | X
+- 3689 | year not shown | あなたの日常を、美しくコンパクトに切り取る。 ジンバルのパイオニア、FeiyuTech発。世界初公開、超小型カメラ付 (3,732 backers) | X
+- 2251 | year not shown | 世界初！ 耳に入るスピーカー『INAIR（インエアー）』 新開発「AIR TUBE」搭載 360°音に包まれる新感覚 (3,731 backers) | L
+- 6932 | year not shown | 東北きりたん、東北イタコの新しい音声合成ソフトvoicepeak化を実現したい！ 東北きりたんの新しい音声合成ソフト (3,214 backers) | G
+- 8646 | year not shown | 【医療機器認定】世界初！自動血圧測定できるスマートウォッチ HUAWEI WATCH D2 ウェアラブル血圧計登場  (3,199 backers) | L
+- 2585 | year not shown | ヘルスケアからビジネスまで。日本初上陸、Lenovoスマートウォッチ ヘルスケアからビジネスまで。日本初上陸、Len (3,077 backers) | L
+- 9369 | year not shown | JBL発。AI搭載でボーカル&楽器 ステム分離が自由自在に！ ギターや楽器の演奏練習・楽曲制作から推しのアカペラも楽 (3,016 backers) | L
+- 2832 | year not shown | シチズン製・光発電スマートウオッチ “好きな機能を入れ替えられる” 『Eco-Drive Riiiver』 『Eco; closer look: watch button and hands programmed by owners; support ends 2027 (2,748 backers) | K?
+- 4630 | year not shown | 【業界初・全自動収納】1秒で傘布を閉じて柄を縮小！ 雨水を内側に留めるリバース傘「TWO FOLD REVERSE  (2,606 backers) | L
+- 9202 | year not shown | Apple Pencilの書き心地、ここまで変わる。超静音35dB・紙のような描き心地を実現したペンシルチップ「Q- (2,603 backers) | L
+- 4831 | year not shown | オンキヨーの新提案！Onkyo Classic Series オールインワンレコードプレーヤー『OCP-01』 【シ (2,585 backers) | L
+- 8099 | year not shown | NTTの特許技術「Magic Focus Voice」があらゆる雑⾳を除去 オフィス、自宅、新幹線など移動中でも、自 (2,537 backers) | X
+- 7987 | year not shown | 最新のオープン型イヤホン、HUAWEI FreeClip登場 革新的なC-bridge DesignによりTWSイヤ (2,399 backers) | X
+- 3634 | year not shown | 花粉やほこり、ウイルスを99.9％カット！ Airwheel社製電動ファン搭載の空気清浄マスク「AIR EXPERT (2,340 backers) | L
+- 8718 | year not shown | Mac＆Windows対応！ 12.5mmの薄さを実現したA3サイズ対応折りたたみスキャナー「NETUM Pro」  (2,283 backers) | A
+- 9186 | year not shown | うるさい「いびき」の世界に新しい技術を SnoreCircle Pro-Max いびきケアデバイス 眠りを妨げずにA (2,252 backers) | L
+- 8909 | year not shown | ミニスロ「獣王」｜伝説のスロット 1/5コンパクトサイズで今、激アツ再降臨！ ※ぜひ音声をオンにして、動画を再生しな (2,226 backers) | L
+- 4639 | year not shown | 金属に刻印、5mmボードの切断、印章の作成もできる！ 5000mW高出力レーザーパワーに大幅進化！コンパクト金属レー (2,223 backers) | B
+- 3772 | year not shown | 温度測定機能搭載！究極のスマートウォッチ「KW37Pro」 【IP68最高性能の防塵防水性/リアルタイム測定機能/高 (2,166 backers) | L
+- 6208 | year not shown | NTTの新技術！世界初！イヤホンに"耳元だけに音を閉じ込める"PSZ技術搭載！ 耳をふさがずオープン・音漏れが少ない (2,106 backers) | X
+- 3598 | year not shown | わずか10秒照射で細菌やウイルス99.99%除去！ マスク・スマホ除菌にも最適なポータブルUV-C除菌器「MEDSH (2,066 backers) | X
+- 9285 | year not shown | Gemini搭載の壁掛けアートテレビ「TCL A400 Pro」 AIがあなたが見たい映像をリストアップし「未来型の (2,013 backers) | P
+- 5551 | year not shown | WOOASK ＋PLUS 翻訳イヤホン 改良アップデート版オフラインモード搭載 + 専用ケース GREENFUNDI (1,959 backers) | A
+- 4394 | year not shown | ＜1万円以下で購入可能！＞ スピーカー・マイク内蔵で通話や音楽再生も可能なスマートウォッチ「Meitiru」 Blu (1,919 backers) | L
+- 8556 | year not shown | 支援4億円超えを達成した「オートフォーカスアイウェア」が更に進化 乱視にも対応。より軽量に、よりメガネに近い形状でお (1,901 backers) | N
+- 4622 | year not shown | オンキヨー発。ホームシアターの決定版！ 「SOUND SPHERE(サウンド スフィア)」 日本初上陸の音声伝送技術 (1,834 backers) | L
+- 6712 | year not shown | NTTのPSZ技術搭載パーソナルイヤースピーカー、待望のワイヤレスモデル登場 耳をふさがない・音漏れが最小限・周囲と (1,797 backers) | P
+- 9550 | year not shown | final発の新作ワイヤレスゲーミングイヤホン 足音の方向、遠くの気配まで聞こえる「VR3000 PRO for G (1,788 backers) | G
+- 5908 | year not shown | インターネット不要！１ボタンで文字起こし・翻訳・録音を。音声データを瞬時に「翻訳」＆「テキスト化」AI翻訳ボイスレコ (1,779 backers) | A
+- 7821 | year not shown | Wooask M3 さらにコンパクトになって登場！最大翻訳言語数が144言語に！ (1,742 backers) | A
+- 8467 | year not shown | DWARF3｜世界最小クラス｜手のひらに乗る天文台｜天体観測デビューに最適 DWARF３は世界で最も小型で軽量の天文 (1,703 backers) | L
+- 1881 | year not shown | 13の機能を持つ近未来型リュックバッグ ビジネス、カメラ、スポーツ、アートの４つの顔に変化自在！ 『UNOⅡ』（ウノ (1,687 backers) | X
+- 2673 | year not shown | 東北発のハードウェアベンチャーJDsoundが開発！ つなぐだけでテレビ・PC・スマホの音を劇的に改善する 「OVO (1,672 backers) | L
+- 8979 | year not shown | 日本3,566以上のゴルフコースを徹底把握！最新スペックがまさかの6万円台！ GPS・タッチパネル搭載のゴルフ用距離 (1,629 backers) | B
+- 9373 | year not shown | 全く新しい収納体験｜かさばる衣類を強力圧縮 × 吊るす収納 HANG PACK mini｜スーツケースもクローゼット (1,592 backers) | X
+- 3096 | year not shown | 1万円台で入手可能！たった70gの超小型！ 4K超高画質/CMOSセンサー/広角レンズ/多層コーティング搭載 本格的 (1,579 backers) | L
+- 8873 | year not shown | いつまでも、自分の足で健康に！歩く力を鍛える！全自動＆マニュアルの選択可能なウォーキングサポートマシン！運動不足解消 (1,577 backers) | L
+- 7956 | year not shown | ポケットサイズの空間AIディスプレイ Looking Glass Go ミライを手のひらに #LookingGlas (1,547 backers) | L
+- 4732 | year not shown | 距離無制限の通話で雪山を更に楽しく。ウェアラブル新デバイス【BONX BOOST】 日本発スタートアップBONX発【 (1,535 backers) | L
+- 9376 | year not shown | 「磁力で音を研ぎ澄ます」 次世代ドライバー搭載。ワイヤレス接続と有線を瞬時にスイッチする、止まらない音楽体験【MaG (1,475 backers) | L
+- 8645 | year not shown | 超軽量30g＆170°超広角で自由自在に撮影を楽しめる ポケットサイズの多機能カメラ「SOOCOO MiniCam」 (1,401 backers) | P
+- 1316 | year not shown | 遊びながらみんなと話せる「BONX Grip」 スキー・スノーボード、自転車、ランニング、クライミング、釣り、カヤッ (1,344 backers) | G
+- 2495 | year not shown | Made in Japanテクノロジーがつくりだす 世界初!!イヤーフック型骨伝導イヤホン『earsopen®』 耳 (1,343 backers) | X
+- 2851 | year not shown | いつでもどこでもあなただけのオーディオルームを。 スピーカー再生空間を創り出すイヤホン 日本発オーディオブランド「A (1,304 backers) | X
+- 9039 | year not shown | 永年無料のAIスマートグラス「AI Chat City」 —128言語リアルタイム翻訳＋議事録＋通話＋音楽 機能的な (1,289 backers) | A
+- 3891 | year not shown | 東北イタコは歌いたい！しゃべりたい！東北イタコ音声合成データベース制作プロジェクト (1,273 backers) | G
+- 5775 | year not shown | ずんだもんは、四国めたんも「ささやきたい」「歌いたい」音声合成制作！ ずんだもんが新しく音声合成で「ささやき声」と「 (1,236 backers) | G
+- 9170 | year not shown | ロボット歯ブラシg.eN｜くわえるだけで歯磨き完了。歯科医も認める次世代ケア｜歯の両面を同時に優しく、最短1分｜取り (1,223 backers) | P
+- 2048 | year not shown | 東北イタコ（声優:木戸衣吹）をしゃべる音声合成ソフトに対応したい！ ボイスロイド化プロジェクト 東北イタコ（声優：木 (1,129 backers) | G
+- 5693 | year not shown | 1秒でデジタル化！ページをめくれば高速自動スキャン！ ＜1万円台から入手可能＞多機能ポータブルスキャナー「SCA80 (1,120 backers) | A
+- 5773 | year not shown | うるさいイビキに！AI機能 & EMS搭載 リアルタイムで「イビキ」「呼吸レス」をケアする いびき防止デバイス Sn (1,119 backers) | L
+- 5690 | year not shown | 次世代のセキュリティ対策！盗聴/盗撮/GPS追跡から守る！ 手のひらサイズの盗聴・盗撮器発見機「DETECTOR-T (1,117 backers) | L
+- 8756 | year not shown | 世界初公開！ 【HUAWEI史上初】運動用耳掛け型イヤホンHUAWEI FreeArc オープンイヤーだからこそ長時 (1,116 backers) | X
+- 4482 | year not shown | 東北ずん子はAIで歌いたい！ テレビでも3姉妹で歌いたい！ こんにちは、東北ずん子です＼(🍏ず・ω・だ🍏)／ 202 (1,101 backers) | L
+- 9056 | year not shown | 一万円台からのAI搭載スマートリング！ 睡眠・心拍・ライフスタイルまでまるごと可視化・スマホ操作対応可能 「Moma (1,088 backers) | L
+- 3982 | year not shown | 次世代のスマートグリル〜 abien MAGIC GRILL 〜 薄さ3mmのプレートで焦げにくく、煙が出にくい新構 (1,055 backers) | X
+- 9034 | year not shown | 毎日の記録を当たり前に 指輪型スマートデバイス「Vocci」 会話の文字起こし、要約とToDoリストの作成＋外部AI (1,035 backers) | A
+- 7722 | year not shown | 日本初上陸！『新発想のスリープテック。それは、脳波をととのえる。』快適な睡眠空間へと導く最新デバイス｜Znie Li (1,026 backers) | L
+- 3988 | year not shown | 4か国特許取得済、360°回転モジュールシステム採用！ 快適なクッション性を提供するアウトドアチェア『PIVOT C (1,014 backers) | X
+- 1743 | year not shown | 【販売終了】スピーカーに遊び心を！ 浮遊し、回転し、光を放つBluetoothスピーカー LEVI SOUND ～音 (1,006 backers) | L
+- 8881 | year not shown | TCL発、3万円台！まるで紙のような質感の高性能タブレット AIスマート機能搭載で自動議事録・翻訳・要約も可能、仕事 (950 backers) | A
+- 4358 | year not shown | 簡単1秒でデジタル化できる多機能ポータブルスキャナー【Samicon】 録画可能でオフィスにも教室にも大活躍！ (925 backers) | A
+- 5253 | year not shown | 【世界初のA5サイズカラーデジタルノート】 もう目の疲れから解放！最先端技術で読みやすく書きやすい「Reinksto (918 backers) | T
+- 8501 | year not shown | TCL発！AI機能搭載、TVの概念を変える究極の壁掛けテレビ。 高精細QLED Pro｜4K・144Hz｜27.9m (912 backers) | L
+- 3310 | year not shown | 「ネオトーキョー ミラーカム」 前後ドラレコ＋デジタルミラーで死角を大幅に減少！ソニーセンサーで夜道も明るく (900 backers) | L
+- 8626 | year not shown | 【デロンギ発】16種類のメニューとコーヒー豆の組み合わせで、 これまでにないコーヒー体験ができる全自動コーヒーマシン (892 backers) | L
+- 8010 | year not shown | 12.5mmの薄さで充実の機能と自由なスキャンを実現！ 持ち運びにも最適なA3サイズ対応折りたたみスキャナー【NET (881 backers) | A
+- 2305 | year not shown | 仕事効率に革命を！ 話した言葉を自動でテキスト&音声化 AIボイスアシスタント「Senstone」 話した言葉を自動 (881 backers) | L
+- 3738 | year not shown | プロ仕様最強ミラー型ドラレコ ネオトーキョー「ミラーカムPro」 前中後3カメラ＋24時間赤外線常時監視 (872 backers) | B
+- 8319 | year not shown | 【部位毎の脂肪量/筋肉量が測れる】自宅でジムレベルの体組成診断を実現！最大51項目を高精度測定する「tokuyo 8 (872 backers) | T
+- 2912 | year not shown | トランスフォーマー35周年記念 コンボイ司令BOX 「コンボイゴールデントロフィー」＆「S.T.A.R.S.隊員セッ (840 backers) | L
+- 9386 | year not shown | [日本初上陸] 毎日の飲水記録が健康管理になる。AIカメラ付き非循環型給水機 PETKIT Eversweet Ul (759 backers) | N
+- 9253 | year not shown | この一枚で、自分の声で世界と繋がる、話せる。 AI翻訳・議事録レコーダー「TransNote」 140+言語対応｜声 (756 backers) | A
+- 8748 | year not shown | ストレージ容量拡張で動作快適！スマホやゲーム機がサクサク動く！ 超コンパクトでスタイリッシュなSSD・Maktar「 (747 backers) | G
+- 9286 | year not shown | 世界初！「ローラーブラシ自動クリーニング」を搭載。ペットと暮らす家庭のために作られた空気清浄機 Dreame Fur (722 backers) | N
+- 3338 | year not shown | 【つながる、仲間と】スマホはいらない 世界初の骨伝導＆インカム搭載スノーゴーグル『IceBRKR』 ターンを刻む音、 (666 backers) | P
+- 5366 | year not shown | Scripter｜NASAが認めた！高性能マイク＆AI搭載の自動文字起こしガジェット。 スタンドアローンで録音、Bl (660 backers) | A
+- 9177 | year not shown | iPhone Proシリーズが、伝説の名機へと変身！ 物理シャッターの確かな手応え、クラシックカメラの操作感を100 (648 backers) | X
+- 8763 | year not shown | Wooask M9 待望！耳を塞がずに翻訳が可能！オープンイヤー式のAIワイヤレス翻訳イヤホン！ 最大144言語翻訳 (633 backers) | A
+- 5965 | year not shown | アクションカメラ内蔵サングラス【GOGLOO E9】新色上陸！ キャンプやアウトドアの臨場感をそのまま記録できる か (623 backers) | T
+- 3740 | year not shown | 時短家電の決定版！窓拭きロボット「LUOFUER（ラオファー）」 【落下防止機能/障害物感知/AC電源対応/簡単操作 (602 backers) | N
+- 6493 | year not shown | 世界初！トランシーバー＆骨伝導イヤホン2in1次世代通信デバイス「Sgast」 スマホ&アプリ不要！チャンネルを同調 (602 backers) | L
+- 8893 | year not shown | Acer初！サブスク不要でフル機能、AIが健康アドバイス！ 薄軽チタン合金でアクセサリーに溶け込むスマートリング 『 (589 backers) | L
+- 7178 | year not shown | 世界初登場32GBモデル！インターネット不要！議事録不要！録音だけじゃない！翻訳＆書き出しまで可能な144言語対応  (556 backers) | A
+- 7142 | year not shown | 【骨伝導イヤホン＆Bluetoothインカム機能搭載】 話せる！音楽が聴ける！楽しさ広がる！ 新世代スノーゴーグル「 (554 backers) | N
+- 8919 | year not shown | 小さなボディに、音の劇場。 特許技術の立体音響×自動音場最適化×Hi-Resワイヤレス 極上の没入型サウンド体験「X (543 backers) | L
+- 6193 | year not shown | まるで現実の景色に透過した172インチ大画面のポータブル映画館！ iPhone/Android両用かつ69gの超軽量 (542 backers) | G
+- 9135 | year not shown | 世界最軽量級スマートディスプレイ GUIDE01 お手持ちのメガネに取り付けて使える世界最軽量級スマートディスプレイ (533 backers) | X
+- 5648 | year not shown | 【3万円台から入手可能！】次世代ポータブル超音波食洗機「RARYON」 面倒な工事不要！場所を取らず、シンクに置くだ (531 backers) | L
+- 9502 | year not shown | 【世界初※】水道水を入れるだけで、5つの一杯が楽しめる次世代オールインワンドリンクサーバー 【プロクオリティを1台に (529 backers) | L
+- 9152 | year not shown | 4.4mmバランス出力＆ES9219Cをデュアル搭載。 手のひらに収まるハイレゾ対応小型デジタルオーディオプレイヤー (521 backers) | L
+- 9564 | year not shown | 日本発。日常に馴染むメガネで、視界に翻訳もナビも。 度付きレンズにも対応する、毎日使えるARグラス。 眼鏡市場とAR (517 backers) | A
+- 8169 | year not shown | さらにコンパクトに！ハンディプリンターでも防水・傷に強い印刷が可能！ 【スマホ＆PC両対応、金属/衣類/木/紙/肌な (512 backers) | X
+- 5946 | year not shown | Vibone nezu HYPER｜骨伝導で「聴こえ」を届ける集音器 骨伝導イヤホンとしてや、シーンに合わせて様々な (500 backers) | X
+- 9560 | year not shown | ついにAIと心で会話する時代に。世界最先端の表情制御技術。フィジカルAIロボット「NIA」誕生。 こんなに、気持ちが (480 backers) | L
+- 5804 | year not shown | 刃と人工知能がレーザーカッターを進化させる！ 革新的なレーザー・ブレード加工機「xTool M1」 (458 backers) | B
+- 9596 | year not shown | スライドひとつでゲームモードに。 着脱式2WAYグリップ＆磁気スライド搭載！ いつものスマホがゲーム機のように遊べる (448 backers) | G
+- 5149 | year not shown | 聴こえを届ける最終手段。 唯一、臨床試験で感音性難聴に効果が実証された フルワイヤレス聴覚サポートデバイス「FILL (448 backers) | X
+- 9510 | year not shown | LT-80｜月額料金ゼロ。 146言語対応のAIコミュニケーションデバイス 翻訳だけではない、次世代AIコミュニケー (447 backers) | A
+- 4560 | year not shown | 国内初のバーチャルライドアプリ対応！次世代フィットネスマシン HITFIT Bike 2 HITFIT Bike 2 (406 backers) | L
+- 8727 | year not shown | LG発。愛猫、愛猫家のための新発想家電がここに ペットモード搭載空気清浄機 LG PuriCare™ AeroCat (363 backers) | N
+- 9397 | year not shown | 【デロンギ発】リヴェリア 全自動コーヒーマシン ブラックモデルと スペシャルティコーヒー豆の特別セット 【デロンギ発 (339 backers) | L
+- 8265 | year not shown | 愛猫家注目！専用袋不要・大型猫にも便利！猫ちゃんのための究極のトイレ体験 消臭機能と挟み込み防止機能搭載の大容量全自 (335 backers) | N
+- 7458 | year not shown | DWARF Ⅱ｜宇宙を手軽に撮影！スマート望遠鏡カメラ ハンディサイズでトラッキング可能 DWARF II は、スマ (328 backers) | L
+- 9506 | year not shown | 家でも、外でも、防災も、これひとつで、最高の睡眠を。進化した究極のオールインワン寝具「ALL IN ONE SLEE (324 backers) | X
+- 7301 | year not shown | JBL発。そのサウンド体験、アンリミテッド。 楽器やマイク、ライトショーを使って音で遊び尽くす！ 総合出力800Wも (318 backers) | X
+- 4318 | year not shown | 音楽の都、ウィーン発！ミニマルレコードプレーヤー『TONE Factory』 オールハンドメイドの確かな品質。【or (315 backers) | L
+- 3768 | year not shown | 【世界初】好きな曲を好きな時に。無限の楽曲を奏でるオルゴール『Muro Box』 世界初！スマートオルゴール『Mur (285 backers) | L
+- 6636 | year not shown | 伝説のフルデジタルスピーカーが職人技クオリティで蘇る！ 天然木USBスピーカー「LOG」 知る人ぞ知る「OVO」のス (280 backers) | L
+- 6144 | year not shown | ドライブを更に快適に！新たにHDMIポートを搭載。 カーナビがスマホに変わる！自動車ガジェット「OTTOCAST-S (279 backers) | G
+- 3766 | year not shown | 聴こえを届ける最終手段。 ―FILLTUNE― 世界で初めて補聴に“超磁歪素子”を実用化。 補聴器では聴こえない音が (262 backers) | X
+- 8114 | year not shown | 【翻訳・AIアシスタント、ナビゲーションが浮かび上がる】 日常使いできるデザインで超軽量のワイヤレスARグラスがつい (245 backers) | A
+- 9595 | year not shown | Boseサウンド×耳を塞がない開放感。 日常の音を感じながら、上質な音楽をまとう｜Master Buds Open  (230 backers) | X
+- 9064 | year not shown | 装着感を感じさせない。200gの壁を突破。シャープが贈る、軽量VRグラス、Xrostella VR1。長時間楽しめる (225 backers) | L
+- 5098 | year not shown | 「RENPHO AI スマートバイク」 無料コンテンツ70種以上！80段階のギアで最適なトレーニングができるAIバイ (223 backers) | N
+- 8663 | year not shown | 元アップルのデザイナーが開発した究極の全自動コーヒーメーカー「xBloom」 全てのコーヒー器具とさようなら。コーヒ (200 backers) | L
+- 9540 | year not shown | 日常生活を豊かにする！AI搭載カメラ機能付き「AIスマートイヤホン」。16mmダイナミックドライバー搭載オープンイヤ (190 backers) | A
+- 8193 | year not shown | Polaroid(ポラロイド)からプレミアム新世代インスタントカメラ「Polaroid I-2」日本上陸へ - 新た (189 backers) | X
+- 9146 | year not shown | ディスプレイ付きの新世代スマート双眼鏡「MatataXplore Solvia ED 8×32」 わずか1秒で、1万 (183 backers) | A
+- 9512 | year not shown | LG発、AI搭載の衣類ケア家電「LG Styler™ Premium AI」 コースに悩まず掛けるだけで、スチームと (170 backers) | T
+- 4938 | year not shown | 10W高出力レーザーパワーに大幅進化 オートフォーカス機能付き、円筒形の物体や卵などが360°回転刻印可能 レーザー (169 backers) | B
+- 9575 | year not shown | あえて画面をなくしたスマートバンド「LYRA」。通知に気を取られず、着けるだけで運動にも睡眠にも集中。本体わずか27 (141 backers) | T
+- 9155 | year not shown | デジタル大臣賞受賞！香りを「買う」から「ダウンロード」する時代へ、新体験、香りのスピーカー【Scent Gem（セン (140 backers) | L
+- 8844 | year not shown | xTool Apparel Printer｜業務用クオリティ×扱いやすく、初めての方にも安心｜ G7認証取得済み◎T (120 backers) | B
+- 9604 | year not shown | 【AIサブスク永年無料】議事録も、大切な会話も。指先で録音。 AIがメモ・ToDoに整理し、時間になったら振動でお知 (106 backers) | A
+- 6354 | year not shown | 大画面有機ELディスプレイ内蔵！美しく快適なスマート電動ロードバイク「NOCTURNE」誕生。 (82 backers) | N
+- 9193 | year not shown | 薄く、美しく。まるで“目の前”で聴こえる音 新世代Nakamichi 平面磁界型スピーカーシステム 【Krystal (81 backers) | L
+- 8281 | year not shown | 英国を代表するオーディオブランドARCAMから 音楽とじっくり向き合うためのCDコンポが上陸 インテグレーテッドアン (79 backers) | G
+- 6289 | year not shown | FMチューナー史上最高音質を実現！ RFダイレクトサンプリング方式採用、フルデジタルFMチューナー 「C-FT100 (77 backers) | L
+- 8218 | year not shown | 世界初、アプリ型連動で好きな曲を 再生・編曲できる『Muro Box』がさらに進化。 【伝統的な高級オルゴールが採用 (59 backers) | U
+- 9582 | year not shown | 滑りながら、仲間と話せる・音楽をシェアできる。次世代Bluetoothフルメッシュインカム搭載の骨伝導スノーゴーグル (24 backers) | P
+- 9611 | year not shown | 日差しを気にせず、ゆったりと屋外で座れる。TORCAより日よけ付き自動エアーソファが新登場。 公園にも、庭にも、日か (23 backers) | U
+- 9570 | year not shown | 【会議の録音・要約・ToDoをスマホの背面で】 目にやさしいAI搭載のE-Inkディスプレイ 『REETLE Sma (19 backers) | U
+- 9565 | year not shown | 文字起こし無制限も月額最安約400円〜！AIプラン初年度無料。 録るだけでAI議事録・翻訳まで。次世代AIレコーダー (16 backers) | A
+- 5279 | year not shown | ゴルフがもっと楽しくなる！双眼鏡型レーザー距離計「MILESEEY BPFS2」 たった0.5秒！打つべき距離・直線 (15 backers) | B
+- 9594 | year not shown | 半導体冷却で低温管理し、食事前には自動で加熱。2つのボウルの独立温度管理、定時給餌まで。 ペットの食事を1台で整える (4 backers) | N
+- 9599 | year not shown | 聴く。撮る。AIに聞く。その“したい”を、耳元ひとつで。回転カメラ×AIアシスタント搭載ヘッドホン。 日常の「したい (4 backers) | A
+- 9529 | year not shown | 世界初！離れて暮らす親を、電気でそっと見守る。「見守り×ポータブル電源」ソラリッチ見守りプラス登場 業界初！離れて暮 (0 x10,000 raised) | P
+
+## Modian, every successful technology project shown
+
+- 二次元动态桌面，新生归来 | year not shown | 二次元动态桌面，新生归来 —— UPUPOO动态桌面 / UPUPOO动态桌面; desktop wallpaper that moves; 16,239 backers (16,239 backers) | L
+- 魔法音乐迷你键盘 / 光 | year not shown | 魔法音乐迷你键盘 / 光遇魔法师 (5,053 backers) | X
+- 口袋音乐键盘，电子琴、M | year not shown | 口袋音乐键盘，电子琴、MIDI键盘、蓝牙音箱一机搞定 / 地球少年飞飞鱼 (3,651 backers) | L
+- 动态电子名片—社交、营销 | year not shown | 动态电子名片—社交、营销工具的终极形态 / 递卡 (2,648 backers) | B
+- 来一场私人太空旅行？这有 | year not shown | 来一场私人太空旅行？这有一只带AR技术的飞船马克杯 / AstroReality (1,493 backers) | L
+- 钢铁侠U盘：我就是钢铁侠 | year not shown | 钢铁侠U盘：我就是钢铁侠· MK46超可动高速闪存盘 / 钛搏文创 (1,422 backers) | X
+- 用一颗直径8CM的月球， | year not shown | 用一颗直径8CM的月球，将星球之美融入你的生活 / AstroReality (1,381 backers) | X
+- 游戏制作工具GameCr | year not shown | 游戏制作工具GameCreator：人人都能做游戏！ / 七星瓢虫Reg (1,301 backers) | L
+- 游戏制作工具iFActi | year not shown | 游戏制作工具iFAction：轻松实现你的游戏创意！ / iFAction工作室 (1,230 backers) | L
+- Fingersonic口 | year not shown | Fingersonic口袋吉他感应琴弦自动挡弹唱 / Fingersonic手指声学 (1,212 backers) | X
+- 布朗熊·莎莉鸡·可妮兔正 | year not shown | 布朗熊·莎莉鸡·可妮兔正版授权-TWS耳机彩虹珍藏版 / Whaleleap (1,142 backers) | G
+- 跨次元可互动电子吧唧—— | year not shown | 跨次元可互动电子吧唧——赛博吃谷居然也有实体了 / 宝石角 (1,126 backers) | L
+- 音乐口袋工作室，钢琴键盘 | year not shown | 音乐口袋工作室，钢琴键盘力度传感好音质MIDI输出 / Fingersonic手指声学 (1,101 backers) | X
+- 口袋音乐键盘 国风版「山 | year not shown | 口袋音乐键盘 国风版「山海」｜致敬千年古韵 / 地球少年飞飞鱼 (939 backers) | X
+- 奕时光便携式车载全自动家 | year not shown | 奕时光便携式车载全自动家庭聚会小户型易收纳手提麻将机 / 奕时光EaziPlay (803 backers) | X
+- Melo·米楽蓝牙耳机： | year not shown | Melo·米楽蓝牙耳机：世界就在你的耳朵里 / Melolab Moodbud (794 backers) | X
+- 迷你卡片打印机，卡片、标 | year not shown | 迷你卡片打印机，卡片、标签、书签多功能打印神器 / CardJoin (790 backers) | X
+- 大黄蜂真无线全合金潮玩耳 | year not shown | 大黄蜂真无线全合金潮玩耳机 孩之宝正版授权 / 钛搏文创 (719 backers) | G
+- 全眠计划【专利科技】人体 | year not shown | 全眠计划【专利科技】人体工学不插电自动升降护颈枕 / 全眠计划升降枕 (709 backers) | X
+- 漫威正版授权－洛基x雷神 | year not shown | 漫威正版授权－洛基x雷神主动降噪真无线蓝牙耳机珍藏版 / 钛搏文创 (614 backers) | G
+- 传声黑科技 白噪音睡眠仪 | year not shown | 传声黑科技 白噪音睡眠仪 / 芝麻尚品 (602 backers) | X
+- ATOM手持稳定器——能 | year not shown | ATOM手持稳定器——能装进口袋的手机拍摄伴侣 / 随拍科技 (588 backers) | X
+- 因DJMAX而生 — V | year not shown | 因DJMAX而生 — VIRGOO FEVER控制器 / LostFeather (572 backers) | X
+- AuraFlow Tap | year not shown | AuraFlow Tap把音乐玩在手里的AI潮玩键盘 / 光律AI音乐魔盒 (557 backers) | L
+- 「LOOP」初次见面的音 | year not shown | 「LOOP」初次见面的音乐玩具-宇宙最小黑胶唱片机 / TINYL (554 backers) | X
+- 魔鬼猫正版授权｜潮流无线 | year not shown | 魔鬼猫正版授权｜潮流无线蓝牙耳机：不入耳！不伤耳！ / 悦听数码 (473 backers) | G
+- 奇魔猪取暖器 / 小克斯 | year not shown | 奇魔猪取暖器 / 小克斯 (454 backers) | X
+- 我想用 Mo Light | year not shown | 我想用 Mo Light 创意灯，点亮你的生活！ / 魔栖官方 (449 backers) | X
+- 像素游戏引擎——无编程零 | year not shown | 像素游戏引擎——无编程零基础也能轻松开发游戏！ / 像素怪工作室 (419 backers) | L
+- 巫·造境声音播放器，与大 | year not shown | 巫·造境声音播放器，与大自然共处一室 / 巫Studio (393 backers) | X
+- 少数派 6 周年限定周边 | year not shown | 少数派 6 周年限定周边：我们想多方位地融入你的生活 / 少数派sspai (359 backers) | G
+- 回到聆听音乐的根源——巫 | year not shown | 回到聆听音乐的根源——巫·卡农磁带机 / 巫Studio (350 backers) | X
+- 把玩旋转音乐#DualM | year not shown | 把玩旋转音乐#DualMM真无线TWS耳机 / DUALMM (334 backers) | X
+- 赛塔林N100蓝牙音箱： | year not shown | 赛塔林N100蓝牙音箱：自在生活，听见惊喜 / Syitren赛塔林 (313 backers) | X
+- 【黑科技手工神器】H-B | year not shown | 【黑科技手工神器】H-B03型超音波刀 / 初号音波_御戎 (301 backers) | X
+- 墨壳家族新成员——“小” | year not shown | 墨壳家族新成员——“小”墨壳人体工学智能机械数字键盘 / 光盐交互 (296 backers) | L
+- 迪士尼正版授权-复古潮流 | year not shown | 迪士尼正版授权-复古潮流TWS蓝牙耳机米奇米妮特定款 / Whaleleap (292 backers) | G
+- 专治不喝水星人！有哈智能 | year not shown | 专治不喝水星人！有哈智能灭菌活水泉 / uah有哈 (284 backers) | L
+- 时钟光影灯 光影科技的空 | year not shown | 时钟光影灯 光影科技的空间装饰艺术 / 创维Swaiot (283 backers) | L
+- 动态电子吧唧——能换图放 | year not shown | 动态电子吧唧——能换图放视频 吃谷应援一样行！ / 萌电谷MoePad (282 backers) | L
+- MINI口袋音乐键盘，国 | year not shown | MINI口袋音乐键盘，国潮乐器音色，开启音乐奇幻之旅 / SummerFantasy (277 backers) | X
+- 目行随显卡，一目即见，随 | year not shown | 目行随显卡，一目即见，随心出行！ / 目行MUXing (275 backers) | X
+- 「知几」多功能加热桌垫— | year not shown | 「知几」多功能加热桌垫——拯救冬季上班小确丧 / 凸凹出品 (270 backers) | X
+- 云感骨传导耳机的崭新世界 | year not shown | 云感骨传导耳机的崭新世界 / 芝麻尚品 (259 backers) | X
+- 合金战术移动电源系列 能 | year not shown | 合金战术移动电源系列 能源枪 + 能源手雷 / 钛搏文创 (250 backers) | X
+- NEWTAP 23.8英 | year not shown | NEWTAP 23.8英寸桌面娱乐超级板 NT-24 / 硬壳科技 (250 backers) | X
+- 钢铁蜘蛛 能力越大，责任 | year not shown | 钢铁蜘蛛 能力越大，责任越大！蜘蛛侠 / 钛搏文创 (246 backers) | X
+- FingersonicB | year not shown | FingersonicBeats口袋鼓机 / Fingersonic手指声学 (244 backers) | X
+- T530迷你黑胶唱片机： | year not shown | T530迷你黑胶唱片机：身型小一点，给声音一个可能 / Syitren赛塔林 (240 backers) | X
+- 墨壳——自适应场景提供智 | year not shown | 墨壳——自适应场景提供智能辅助的高颜值机械键盘 / 光盐交互 (232 backers) | L
+- 全眠计划【专利科技】人体 | year not shown | 全眠计划【专利科技】人体工学不插电自动升降枕颈椎枕头 / 全眠计划升降枕 (230 backers) | X
+- 原创塔罗牌 泛伟特 /  | year not shown | 原创塔罗牌 泛伟特 / Woolley乌哩文创 (215 backers) | X
+- VERSA真无线耳机：3 | year not shown | VERSA真无线耳机：360°可摇式旋转，24种戴法 / XROUND (206 backers) | X
+- 驱蚊／冷风／香薰潮玩风扇 | year not shown | 驱蚊／冷风／香薰潮玩风扇－汤姆猫家族 / 钛搏文创 (206 backers) | N
+- 魔鬼猫正版联名｜【创新双 | year not shown | 魔鬼猫正版联名｜【创新双佩戴】潮酷无线蓝牙耳机 / 悦听数码 (197 backers) | G
+- 蛟龙行动战术移动固态硬盘 | year not shown | 蛟龙行动战术移动固态硬盘盒 / 钛搏文创 (196 backers) | X
+- 《航海王-和之国篇》正版 | year not shown | 《航海王-和之国篇》正版路飞索隆款TWS无线蓝牙耳机 / ROCK官方 (195 backers) | G
+- 红火国风5A能量环快智充 | year not shown | 红火国风5A能量环快智充数据线 / 创意引领者 (192 backers) | X
+- “机”小鬼大：蓝弦T精灵 | year not shown | “机”小鬼大：蓝弦T精灵2，带给你极致享受 / Bluedio蓝弦 (189 backers) | X
+- 《指映触控板》——手机/ | year not shown | 《指映触控板》——手机/平板/电脑随心触摸点击遥控 / mo5344660178 (187 backers) | X
+- 『Respi.AI呼吸贴 | year not shown | 『Respi.AI呼吸贴』：便捷式睡眠呼吸动度监测仪 / RespiAI呼吸贴 (186 backers) | L
+- 便携式超声波切割刀 ⌈  | year not shown | 便携式超声波切割刀 ⌈ MAGICUTTER ⌋ / MAGICUTTER (181 backers) | X
+- 迪士尼七彩炫灯RGB蓝牙 | year not shown | 迪士尼七彩炫灯RGB蓝牙音箱：一面声活 一面艺术 / 撒嘛拉丝概 (179 backers) | X
+- AI随身专注主理人 ·  | year not shown | AI随身专注主理人 · 专为“深度工作/学习”而生 / Reppo (171 backers) | L
+- 「虚拟偶像」动画创作AP | year not shown | 「虚拟偶像」动画创作APP：邀请你来此突破次元壁！ / 琳云科技 (168 backers) | L
+- 猫爪耳机，萌萌猫爪肉垫等 | year not shown | 猫爪耳机，萌萌猫爪肉垫等你来摸 / OUSUOLA (163 backers) | N
+- DoBGM音乐工坊—免费 | year not shown | DoBGM音乐工坊—免费的在线音乐生成解决方案 / 鲸鱼玩物局 (162 backers) | X
+- 流年画框-可联网无限换图 | year not shown | 流年画框-可联网无限换图的电子纸画框 / 曲率飞行工作室 (162 backers) | L
+- PS5双充底座-可能是星 | year not shown | PS5双充底座-可能是星球第二好看的底座 / PBTAILS破冰人 (160 backers) | X
+- 灵犀桌面机器人AI中英文 | year not shown | 灵犀桌面机器人AI中英文对话智能家居控制儿童玩具 / 灵宝机器人 (150 backers) | L
+- 呆萌小鹿身高测量仪，一键 | year not shown | 呆萌小鹿身高测量仪，一键精准测身高，开启科学身高管理 / 动物坐标 (145 backers) | T
+- 『Bluedio』粒子无 | year not shown | 『Bluedio』粒子无线蓝牙耳机，定制不一样的生活 / Bluedio蓝弦 (144 backers) | X
+- 翻转屏歌词音响：让音乐不 | year not shown | 翻转屏歌词音响：让音乐不止于听见，更在于看见 / bulublue (143 backers) | X
+- 变形金刚开放式OWS无线 | year not shown | 变形金刚开放式OWS无线蓝牙耳机游戏运动听歌手机通用 / 悦听数码 (140 backers) | X
+- Chawke 65W超声 | year not shown | Chawke 65W超声波切割刀 / Chawkelab (128 backers) | X
+- Daijimi猫咪远程互 | year not shown | Daijimi猫咪远程互动小车 / Daijimi (127 backers) | N
+- 月球伴眠音箱，跟你说晚安 | year not shown | 月球伴眠音箱，跟你说晚安！炫酷冷感，赛博未来 / 汇点科技 (125 backers) | X
+- 『Soodo上朵 × 未 | year not shown | 『Soodo上朵 × 未来机器城』联名便携式声波牙刷 / Soodo上朵 (119 backers) | G
+- 【解压跳灯】爱喵星人首选 | year not shown | 【解压跳灯】爱喵星人首选夜灯——桌面美学新潮品 / 汇点科技 (116 backers) | X
+- AI智能气味播放器：把世 | year not shown | AI智能气味播放器：把世界的味道，放上你的桌面 / 寻息 (114 backers) | L
+- 水晶耳机·源于奥地利的水 | year not shown | 水晶耳机·源于奥地利的水晶元素 / OUSUOLA (113 backers) | X
+- 奇魔猪养生杯 / 小克斯 | year not shown | 奇魔猪养生杯 / 小克斯 (111 backers) | X
+- 汤姆猫智能加热杯 温杯煮 | year not shown | 汤姆猫智能加热杯 温杯煮慢茶，与你共天涯 / 钛搏文创 (105 backers) | N
+- 超·赛博贴身玉佩，从此贴 | year not shown | 超·赛博贴身玉佩，从此贴身相伴 - 随心佩 / 随心佩 (103 backers) | X
+- LINE FRIENDS | year not shown | LINE FRIENDS-布朗熊专属音箱耳机合体版 / Whaleleap (96 backers) | X
+- 360°可旋转的磁吸UF | year not shown | 360°可旋转的磁吸UFO创意灯 / 有品出众 (94 backers) | X
+- 新国标电动自行车｜原来绿 | year not shown | 新国标电动自行车｜原来绿色出行也可以很酷很潮流 / VKGBIKE (93 backers) | X
+- 气运时钟｜一方墨屏，数观 | year not shown | 气运时钟｜一方墨屏，数观时光 / ViNo的小助手 (89 backers) | X
+- AI智能眼镜｜800W拍 | year not shown | AI智能眼镜｜800W拍摄+语音助手+实时翻译，超轻 / 没有尾巴的妖精11 (85 backers) | A
+- 性价比更高的环境监测AI | year not shown | 性价比更高的环境监测AI机械终端，是高级大模型 / 十花酱下次一定 (83 backers) | L
+- Bluedio Li P | year not shown | Bluedio Li Pro，有线耳机，无限精彩 / Bluedio蓝弦 (82 backers) | X
+- cyberpack赛博黑 | year not shown | cyberpack赛博黑金胶囊包——会发光的未来包 / plabit柏拉兔研究院 (81 backers) | X
+- 漫威幻彩RGB蓝牙耳机： | year not shown | 漫威幻彩RGB蓝牙耳机：天声出彩 型色由我 / 撒嘛拉丝概 (80 backers) | X
+- CardJoin多功能卡 | year not shown | CardJoin多功能卡片打印机厚卡自定义尺寸 / CardJoin (80 backers) | X
+- 巫·造境自然白声机——采 | year not shown | 巫·造境自然白声机——采声自然，予心自然 / 巫Studio (79 backers) | X
+- 次世代潮音心物种「ZII | year not shown | 次世代潮音心物种「ZIIM智能耳机」 / ZIIM_镜 (78 backers) | L
+- 棒棒糖智能吊坠：做个心有 | year not shown | 棒棒糖智能吊坠：做个心有灵犀的小女孩 / totwoo_智能首饰 (77 backers) | L
+- DUVOSS U3：新一 | year not shown | DUVOSS U3：新一代超轻薄磁吸音响 / Healthy_Option (77 backers) | X
+- 优必选AiRRobo智能 | year not shown | 优必选AiRRobo智能猫砂机，专利技术防夹猫 / 优必选科技 (75 backers) | N
+- 百分百国风机械键盘：山海 | year not shown | 百分百国风机械键盘：山海经-九尾狐主题——4配列首发 / skyloong拾光龙 (74 backers) | X
+- 『蓝弦』：HS可穿戴颈挂 | year not shown | 『蓝弦』：HS可穿戴颈挂式音箱，颠覆听音体验 / Bluedio蓝弦 (72 backers) | X
+- 纪念航海王20周年：Cr | year not shown | 纪念航海王20周年：Crazybaby限定款蓝牙耳机 / 小白好物 (71 backers) | X
+- 用声音关照自己——巫造境 | year not shown | 用声音关照自己——巫造境解压声音盒 / 巫Studio (67 backers) | X
+- 大黄蜂真无线全合金潮玩耳 | year not shown | 大黄蜂真无线全合金潮玩耳机官方战损版 孩之宝正版授权 / 钛搏文创 (67 backers) | G
+- 移动车间！PORTABL | year not shown | 移动车间！PORTABLE WORKSTATION / 林森源 (66 backers) | X
+- 『格里芬』真·无线降噪耳 | year not shown | 『格里芬』真·无线降噪耳机 拥抱自己的世界 / Vedfolnir鹰衍 (66 backers) | X
+- 【好运摇摇】嘿，朋友~还 | year not shown | 【好运摇摇】嘿，朋友~还在犹豫嘛！摇一摇揭晓答案啦~ / Woolley乌哩文创 (65 backers) | X
+- 航海王正版授权-TWS无 | year not shown | 航海王正版授权-TWS无线蓝牙耳机 / Whaleleap (64 backers) | G
+- 【时间胶囊U盘】FRAM | year not shown | 【时间胶囊U盘】FRAM铁电存储，数据超长期可靠保存 / yoruuuu (63 backers) | X
+- 跨时代的个人计算机，将电 | year not shown | 跨时代的个人计算机，将电影变成现实—稚果云电脑 / 稚果云 (62 backers) | X
+- 冷暖随心，即刻畅享-半导 | year not shown | 冷暖随心，即刻畅享-半导体热电（TEC）制冷/制热杯 / mo5571135787 (62 backers) | X
+- 钢铁侠真无线合金潮玩可动 | year not shown | 钢铁侠真无线合金潮玩可动耳机 / 钛搏文创 (62 backers) | X
+- “有冇”DIY自组蓝牙音 | year not shown | “有冇”DIY自组蓝牙音箱——将美妙的音乐组装起来 / 忘言手作 (60 backers) | X
+- 家用冰淇淋机 / 小克斯 | year not shown | 家用冰淇淋机 / 小克斯 (60 backers) | X
+- NFC智能手机壳（社交黑 | year not shown | NFC智能手机壳（社交黑科技） / 超感应 (59 backers) | L
+- 优必选空气萝卜智能猫砂机 | year not shown | 优必选空气萝卜智能猫砂机C20，双重除臭升级，更清新 / 优必选科技 (57 backers) | N
+- 贝氪智能气动托腰椅-电动 | year not shown | 贝氪智能气动托腰椅-电动托腰不空腰 定时按摩防久坐 / Nitetronic添眠 (57 backers) | L
+- 创造属于我们的露营故事  | year not shown | 创造属于我们的露营故事 / 摩卡哇咔 (57 backers) | G
+- PARON黑胶唱片机：H | year not shown | PARON黑胶唱片机：HIFI体验畅游复古 穿梭未来 / Syitren赛塔林 (56 backers) | X
+- 梦·游山海典藏系列天狗宝 | year not shown | 梦·游山海典藏系列天狗宝宝固态U盘 / 钛搏文创 (56 backers) | X
+- 漫威正版授权-红骷髅限定 | year not shown | 漫威正版授权-红骷髅限定全金属设计EDC舒压蓝牙耳机 / Whaleleap (55 backers) | G
+- 【随身 Carplay  | year not shown | 【随身 Carplay 骑行神器】——骑行自由无束缚 / 至臻记 (53 backers) | X
+- 复古新声经典再现：和哆啦 | year not shown | 复古新声经典再现：和哆啦A梦黑胶唱片机聆听时光的声音 / ROCK官方 (50 backers) | X
+- AliSleep:一款智 | year not shown | AliSleep:一款智能按摩止鼾枕 / Healthy_Option (50 backers) | L
+- 『格里芬3 · 黑武士』 | year not shown | 『格里芬3 · 黑武士』斩噪耳机 音色守卫者 / Vedfolnir鹰衍 (49 backers) | X
+- 『迪士尼』行李箱蓝牙耳机 | year not shown | 『迪士尼』行李箱蓝牙耳机：持久续航，带着音乐去旅行 / Bemove官方店 (49 backers) | X
+- 告别轰头音质：这款桌面音 | year not shown | 告别轰头音质：这款桌面音响助音架让声音焕然一新 / 巫Studio (49 backers) | X
+- 新科技“水尘环流”滴水D | year not shown | 新科技“水尘环流”滴水D7水尘洗地机 / 巴蒂和她的小伙伴们 (46 backers) | X
+- 迪士尼正版授权-小熊维尼 | year not shown | 迪士尼正版授权-小熊维尼与草莓熊限定款蓝牙耳机 / Whaleleap (45 backers) | G
+- Sam Johnny—骨 | year not shown | Sam Johnny—骨传导蓝牙耳机和话务机 / 有品出众 (45 backers) | X
+- LINE FRIENDS | year not shown | LINE FRIENDS正版授权-布朗熊专属蓝牙耳机 / Whaleleap (45 backers) | G
+- 巫造境自然白声机，随时随 | year not shown | 巫造境自然白声机，随时随地与大自然共处一室 / 巫Studio (42 backers) | X
+- Mars ONE:打破次 | year not shown | Mars ONE:打破次元壁，虚拟机器人手表全球首发 / 暴风魔镜 (40 backers) | L
+- TEVOLE：多功能三脚 | year not shown | TEVOLE：多功能三脚架可伸缩户外灯 / Healthy_Option (39 backers) | X
+- 量橙智能极地冲锋加热鞋， | year not shown | 量橙智能极地冲锋加热鞋，瞬间加热到55° / 趣昂黑科技精品 (39 backers) | L
+- 光弦吉他 - 音乐0门槛 | year not shown | 光弦吉他 - 音乐0门槛，一人即乐队 / mo7388761532 (39 backers) | X
+- 奇魔猪烹饪锅 / 小克斯 | year not shown | 奇魔猪烹饪锅 / 小克斯 (35 backers) | X
+- 采声江西，把自然带回家— | year not shown | 采声江西，把自然带回家——巫造境白声机 / 巫Studio (34 backers) | X
+- CoolGeek: 炫酷 | year not shown | CoolGeek: 炫酷的便携式CD 唱片机 / 有品出众 (34 backers) | G
+- 潮玩风扇 汤姆猫家族 / | year not shown | 潮玩风扇 汤姆猫家族 / 钛搏文创 (34 backers) | N
+- 擎天柱真无线合金潮玩可动 | year not shown | 擎天柱真无线合金潮玩可动耳机 孩之宝正版授权 / 钛搏文创 (33 backers) | G
+- 爱莓AI数字人伙伴 自定 | year not shown | 爱莓AI数字人伙伴 自定义性格声音人物 音乐伴舞互动 / 爱莓 (32 backers) | L
+- 木质拼装蓝牙音箱 diy | year not shown | 木质拼装蓝牙音箱 diy高音质便携无线小音响 / 本禾文创 (31 backers) | X
+- 御米粮仓等离子杀菌智能米 | year not shown | 御米粮仓等离子杀菌智能米箱，每一粒米都值得被保护 / 御米粮仓 (29 backers) | L
+- 赛塔林T400一体式唱片 | year not shown | 赛塔林T400一体式唱片机：跳出定式，告别千篇一律 / Syitren赛塔林 (29 backers) | X
+- 白声机：用真实自然声屏蔽 | year not shown | 白声机：用真实自然声屏蔽噪音，助你专注安眠 / 巫Studio (26 backers) | X
+- Awgem全新KE1手持 | year not shown | Awgem全新KE1手持超声波切割刀 / mo8602750065 (26 backers) | X
+- DEXPOLE：户外生活 | year not shown | DEXPOLE：户外生活太阳能移动电源 / Healthy_Option (25 backers) | X
+- 十合一迷你神器万能EDC | year not shown | 十合一迷你神器万能EDC工具！居家拆装/户外应急必备 / 趣昂黑科技精品 (25 backers) | X
+- 美国魔声品牌便携式户外K | year not shown | 美国魔声品牌便携式户外K歌大电池重低音无线蓝牙音响 / 悦听数码 (24 backers) | X
+- 解放父母，专治不爱刷牙小 | year not shown | 解放父母，专治不爱刷牙小萌娃：清芽×班达动漫联名牙刷 / 必唯安深圳科技有限公司 (22 backers) | G
+- 时光之门 蓝牙音箱无线充 | year not shown | 时光之门 蓝牙音箱无线充电的音乐台灯小夜灯 / 万江智能潮品好物 (21 backers) | L
+- 拂羽简谱琴—清音若水，柔 | year not shown | 拂羽简谱琴—清音若水，柔指凤鸣，和弦伴奏，一琴足矣 / 拂羽简谱琴 (20 backers) | X
+- 蜂鸟智能代步车：让行动不 | year not shown | 蜂鸟智能代步车：让行动不便者自由出行 / 蜂鸟代步车 (18 backers) | L
+- 可编程智能校园模型 /  | year not shown | 可编程智能校园模型 / mo3903924472 (18 backers) | L
+- 航天steam科学盒子， | year not shown | 航天steam科学盒子，和上春晚的火箭男孩一起造火箭 / 科学少年 (16 backers) | X
+- 全新升级 磁吸智慧屏 不 | year not shown | 全新升级 磁吸智慧屏 不伤衣物的电子吧唧 磁吸佩戴 / FreeMagcus (15 backers) | L
+- 空气萝卜智能猫砂盆C30 | year not shown | 空气萝卜智能猫砂盆C30，全开放大空间，如厕更自由~ / 优必选科技 (12 backers) | N
+- 超声波切割刀，专家级高精 | year not shown | 超声波切割刀，专家级高精度，高功率，让创作不受“线” / 趣昂黑科技精品 (12 backers) | X
+- 鸢槿多功能电竞桌搭（拓展 | year not shown | 鸢槿多功能电竞桌搭（拓展坞，性能监控副屏，桌搭摆件） / 鸢槿KIHIBI_tescus (12 backers) | G
+- 手机磁吸自拍投屏器 /  | year not shown | 手机磁吸自拍投屏器 / 2088年的蝴蝶 (10 backers) | X
+- 一台值得你放下所有，只听 | year not shown | 一台值得你放下所有，只听音乐的CD机 / 巫Studio (10 backers) | G
+- 玛克星兔HIFI高保真音 | year not shown | 玛克星兔HIFI高保真音质wifi音响 / 感恩遇见27 (8 backers) | X
+- 优必选空气萝卜旋风强吸扫 | year not shown | 优必选空气萝卜旋风强吸扫地机，真空大吸力无惧毛发～ / 优必选科技 (6 backers) | X
+- 空气萝卜宠物智能保鲜喂食 | year not shown | 空气萝卜宠物智能保鲜喂食器，毛孩子的电饭煲~ / 优必选科技 (4 backers) | L
+
+## FlyingV, technology and design, software words (backer numbers not shown on the list; order is money)
+
+- ECOVACS DEEB | year not shown | ECOVACS DEEBOT X1 全能掃拖機器人｜全能，無所不能 / 科沃斯機器人 (11,288 x10,000 raised) | L
+- 峰米Dice真無線智慧投 | year not shown | 峰米Dice真無線智慧投影機｜其實，你可以玩更「大」! / miclub (7,570 x10,000 raised) | L
+- 科沃斯 ECOVACS  | year not shown | 科沃斯 ECOVACS T8 系列掃地機器人｜解放雙手，完全自動 / ECOVACS (5,314 x10,000 raised) | L
+- Black Shark  | year not shown | Black Shark 黑鯊4電競手機台灣版｜讓你隨時「滿血復活」！ / miclub (4,909 x10,000 raised) | X
+- Wonder 快點翻譯機 | year not shown | Wonder 快點翻譯機｜速度最快 X 體積最小，一鍵破除語言隔閡！ / 旺德電通股份有限公司 (4,000 x10,000 raised) | A
+- AERO 真無線藍牙耳機 | year not shown | AERO 真無線藍牙耳機｜世界最快！零感延遲技術 X 臨場環繞音效 / XROUND 英霸聲學 (3,500 x10,000 raised) | X
+- PetSnowy 智慧貓 | year not shown | PetSnowy 智慧貓砂盆｜ 全球首創 自動瞬間封袋專利，光觸媒零氣味 / PetSnowy台灣 (3,140 x10,000 raised) | N
+- VERSA 真無線耳機｜ | year not shown | VERSA 真無線耳機｜舒適、音質一機到位 / XROUND 英霸聲學 (2,983 x10,000 raised) | X
+- 全台首款！基站擦窗機器人 | year not shown | 全台首款！基站擦窗機器人｜科沃斯 W2S OMNI｜突破清潔限制，讓採光回到生活 / ECOVACS (2,735 x10,000 raised) | L
+- MASA 智慧按摩椅墊｜ | year not shown | MASA 智慧按摩椅墊｜你，就是自己的按摩師 / masalife瑪莎生活 (2,287 x10,000 raised) | L
+- FORGE NC｜史上最 | year not shown | FORGE NC｜史上最舒適的智慧降噪耳機 / XROUND 英霸聲學 (2,212 x10,000 raised) | L
+- NEBULA Capsu | year not shown | NEBULA Capsule3 Laser可樂罐無線雷射投影機｜突破框架超乎想像 / NEBULA TAIWAN (2,130 x10,000 raised) | X
+- neakasa M1 開 | year not shown | neakasa M1 開放式智慧貓砂盆｜無痛升級！最符合貓咪天性的自動貓砂盆 / neakasa Taiwan (2,089 x10,000 raised) | N
+- Furbulous 智能 | year not shown | Furbulous 智能貓砂機｜全球首款自動清潔、打包、裝袋｜懶貓奴必備 / Cypress Home (1,986 x10,000 raised) | N
+- 科沃斯 ECOVACS  | year not shown | 科沃斯 ECOVACS X8 PRO OMNI｜全台首款「全自動活水洗地」機器人 / ECOVACS (1,908 x10,000 raised) | L
+- VIOMI Alpha2 | year not shown | VIOMI Alpha2 Max 掃地機器人｜打掃，從此收手 / miclub (1,870 x10,000 raised) | L
+- 【 𝐂𝐎𝐅𝐎 專業級工學 | year not shown | 【 𝐂𝐎𝐅𝐎 專業級工學椅 Pro 2 】全新升級！為你的專注與放鬆而生 / COFO Taiwan (1,794 x10,000 raised) | X
+- 第一次縫紉、刺繡就上手！ | year not shown | 第一次縫紉、刺繡就上手！義大利 NECCHI NE210 智慧刺繡縫紉兩用機 / 立家手創館 (1,757 x10,000 raised) | L
+- XPUMP Premiu | year not shown | XPUMP Premium 智慧音效引擎｜打造置身現場的環繞聽感 / XROUND 英霸聲學 (1,635 x10,000 raised) | L
+- Cricut™多功能智慧 | year not shown | Cricut™多功能智慧裁切機｜自如揮灑創意，實現無限想像 / Cricut Taiwan (1,617 x10,000 raised) | L
+- Pet Marvel 全 | year not shown | Pet Marvel 全自動智慧貓砂盆｜今天起，把鏟屎的時間用來嚕貓 / miclub (1,536 x10,000 raised) | N
+- PaMu Scroll  | year not shown | PaMu Scroll 真無線藍芽耳機 / PaMu-Scroll (1,431 x10,000 raised) | X
+- 全天候自由呼吸，昂首解放 | year not shown | 全天候自由呼吸，昂首解放！CATLINK Open-X 翻滾喵・開放式智慧貓砂盆 / CATLINK Taiwan (1,410 x10,000 raised) | N
+- Omnia X MagS | year not shown | Omnia X MagSafe 車用磁吸無線充電器｜首創手機、耳機、手錶都能充！ / BEZALEL 倍加能 (1,246 x10,000 raised) | L
+- AIMABA 超音波食洗 | year not shown | AIMABA 超音波食洗器｜重新定義洗碗機，突破空間限制 / AIMABA Taiwan (1,182 x10,000 raised) | L
+- 全球首款！能洗抹布基站擦 | year not shown | 全球首款！能洗抹布基站擦窗機器人｜科沃斯 W3 OMNI｜解放您的百萬美景！ / ECOVACS (1,163 x10,000 raised) | L
+- Uni 真無線藍牙耳機  | year not shown | Uni 真無線藍牙耳機 / Uni Tech (1,121 x10,000 raised) | X
+- RayNeo Air3s | year not shown | RayNeo Air3s Pro 口袋電視｜輕量、護眼、能看 3D 的沉浸式眼鏡 / RayNeo Taiwan (1,080 x10,000 raised) | L
+- Truengine 2  | year not shown | Truengine 2 ◎雙動圈◎ 無線耳機 / SoundPeats TW (1,062 x10,000 raised) | X
+- 超便攜！Feiyu Po | year not shown | 超便攜！Feiyu Pocket 3 無線分離式雲台 / 口袋相機 / FeiyuTech Taiwan (1,045 x10,000 raised) | X
+- Truengine H1 | year not shown | Truengine H1 ◉ 圈鐵雙單體 ◈ 無線耳機 / SoundPeats TW (1,037 x10,000 raised) | X
+- GREENIS 全方位智 | year not shown | GREENIS 全方位智慧料理機｜掌握美味，俐落生活 / Heartcook (1,029 x10,000 raised) | L
+- 小白EC3全戶型智慧攝影 | year not shown | 小白EC3全戶型智慧攝影機｜清晰，猶如親臨現場 / miclub (1,006 x10,000 raised) | L
+- Feiyu Pocket | year not shown | Feiyu Pocket 2S業界首創分離式3軸口袋相機 / FeiyuTech Taiwan (965 x10,000 raised) | X
+- omthing AirF | year not shown | omthing AirFree2 真無線藍牙耳機｜不只是潮 / miclub (886 x10,000 raised) | L
+- AIBOX Moving | year not shown | AIBOX Moving Display｜移動隨行螢幕｜生活無線更自由 / AIBOX (854 x10,000 raised) | L
+- iFLYTEK AINO | year not shown | iFLYTEK AINOTE Air 2 手寫筆記 × AI智慧進化 / iFLYTEK Taiwan (809 x10,000 raised) | L
+- 黑加 HeyPlus 智 | year not shown | 黑加 HeyPlus 智慧手錶｜讀心黑科技，秒懂你心情 / miclub (799 x10,000 raised) | L
+- 創意從 Cricut 開 | year not shown | 創意從 Cricut 開始，讓靈感成為作品！Cricut™ 多功能智慧裁切機 / igogosport (784 x10,000 raised) | L
+- MORFUN 智慧溫控瞬 | year not shown | MORFUN 智慧溫控瞬熱飲水機┃3秒即熱，這不是魔術 / miclub (742 x10,000 raised) | L
+- Herowatch 2s | year not shown | Herowatch 2s Pro 全球唯一 六大獨家｜首款悠遊卡兒童智慧手錶 / 關於時間 (736 x10,000 raised) | L
+- Taptek極簡機械鍵盤 | year not shown | Taptek極簡機械鍵盤｜最有蘋果風格的無線機械鍵盤 / Vinpok Taiwan (688 x10,000 raised) | X
+- QIN指靜脈智慧保險箱｜ | year not shown | QIN指靜脈智慧保險箱｜你的祕密，不被開箱 / miclub (622 x10,000 raised) | L
+- BLAUPUNKT８點傳 | year not shown | BLAUPUNKT８點傳感體脂計｜市售 CP 值之王！記錄體態變化，進步看得見 / 旺德電通股份有限公司 (613 x10,000 raised) | X
+- HEAR AI 輔聽耳機 | year not shown | HEAR AI 輔聽耳機｜從聽開始，享受世界 / XROUND 英霸聲學 (612 x10,000 raised) | L
+- ECOVACS WINB | year not shown | ECOVACS WINBOT W1S 擦窗機器人｜淨透一切，望穿所望 / ECOVACS (569 x10,000 raised) | L
+- Lepow DualVi | year not shown | Lepow DualViews 折疊翻轉雙螢幕｜最萬用、最有彈性的便攜雙螢幕 / AIBOX (555 x10,000 raised) | L
+- 科沃斯ECOVACS N | year not shown | 科沃斯ECOVACS N8 掃拖機器人｜你的第一台除菌掃拖機器人 / ECOVACS (529 x10,000 raised) | L
+- SIRIUS 無線耳機｜ | year not shown | SIRIUS 無線耳機｜科幻造型 X 發燒耳機｜星艦低音引擎 X 圈鐵雙單元 / GravaStar Taiwan (513 x10,000 raised) | L
+- MAD Gaze GLO | year not shown | MAD Gaze GLOW 智慧 MR 眼鏡｜身歷其境的科技娛樂體驗 / MAD Gaze Taiwan X 有設計 (481 x10,000 raised) | L
+- MUFU MotoPla | year not shown | MUFU MotoPlay MS1000 汽機車數位投屏機｜無懼風雨的機車副駕 / MUFU (476 x10,000 raised) | X
+- DESGEO智慧生態魚缸 | year not shown | DESGEO智慧生態魚缸｜你的第一座迷你水族館 / miclub (467 x10,000 raised) | L
+- Wonder 小秘鼠｜一 | year not shown | Wonder 小秘鼠｜一鍵語音打字，效率翻倍！專屬於你的智慧助理 AI 滑鼠 / 旺德電通股份有限公司 (438 x10,000 raised) | A
+- Dream Glass  | year not shown | Dream Glass Flow 遊戲眼鏡｜放大遊戲體驗！玩家最想要的夢幻配備 / DreamGlass (433 x10,000 raised) | G
+- CATLINK X3 P | year not shown | CATLINK X3 ProVision 智慧貓砂盆｜極速可視・貓咪健康大小事！ / CATLINK Taiwan (408 x10,000 raised) | N
+- iZYREC 隱形錄音卡 | year not shown | iZYREC 隱形錄音卡｜輕薄、低調、高續航的隱形錄音卡 / iZYREC TW (397 x10,000 raised) | X
+- i-Ctrl Pro 智 | year not shown | i-Ctrl Pro 智慧生活第一步｜我的生活 遊我控 / 艾法科技 AIFA Technology Corp. (386 x10,000 raised) | L
+- Harmony 悠合生態 | year not shown | Harmony 悠合生態缸｜拋開煩瑣，專注在質感與生態之美 / 悠合 Harmony (376 x10,000 raised) | X
+- 蔚刻真空儲糧桶｜智能恆壓 | year not shown | 蔚刻真空儲糧桶｜智能恆壓 100％ 鎖住新鮮原味，讓毛孩的每一口都香酥脆！ / Maogougo 貓狗購 (359 x10,000 raised) | N
+- SUMS 舒適眼鏡｜世界 | year not shown | SUMS 舒適眼鏡｜世界上最舒服的眼鏡 / SUMS (359 x10,000 raised) | X
+- 小頑智慧寵物餵食機｜不在 | year not shown | 小頑智慧寵物餵食機｜不在家，也要陪你準時吃飯 / miclub (331 x10,000 raised) | N
+- AOTI ​AI 電動真 | year not shown | AOTI ​AI 電動真空海王杯 💦 毫秒級動態辨識・影片怎麼動・它就怎麼動 / AOTI (309 x10,000 raised) | L
+- PHILIPS 小飛筆  | year not shown | PHILIPS 小飛筆 Pro｜最聰明的AI人生副手，提升效率競爭力，一筆搞定！ / 旺德電通股份有限公司 (303 x10,000 raised) | L
+- NEBULA Cosmo | year not shown | NEBULA Cosmos 4K 雷射智慧投影機｜世上最精巧的跨界 4K 劇院 / NEBULA TAIWAN (291 x10,000 raised) | L
+- HyperSonic G | year not shown | HyperSonic Game 真無線電競耳機｜世界第一！ 通話品質ｘ超低延遲 / SpotCam 官方旗艦店 (285 x10,000 raised) | X
+- Mercury K1 P | year not shown | Mercury K1 Pro 異星機械鍵盤｜機械狂想，異星賦能 / GravaStar Taiwan (280 x10,000 raised) | X
+- PackChair 多功 | year not shown | PackChair 多功能椅子相機包 / Pj Wu (268 x10,000 raised) | X
+- ECOVACS AVA  | year not shown | ECOVACS AVA 移動型空氣淨化機器人｜能動能淨，一台就給全家好空氣 / ECOVACS (266 x10,000 raised) | L
+- 叮零智慧監控門鈴｜看得到 | year not shown | 叮零智慧監控門鈴｜看得到，才安心 / miclub (259 x10,000 raised) | L
+- COOYEE 智慧柔光眼 | year not shown | COOYEE 智慧柔光眼鏡｜抗藍光鏡片Ｘ骨導式耳機｜實現你的想像 / COOYEE TAIWAN (246 x10,000 raised) | L
+- SUMS ACE Col | year not shown | SUMS ACE Collection 鈦複合膠框系列｜世上最舒服的膠框眼鏡 / SUMS (243 x10,000 raised) | X
+- OpenRock Pro | year not shown | OpenRock Pro 開放式耳機｜不入耳，才能真正不挑耳！零配戴感的舒適體驗 / NNNN Studio (241 x10,000 raised) | X
+- 速度、手感，我全都要！L | year not shown | 速度、手感，我全都要！Lofree 全球首款 Hyzen 機械磁軸鍵盤 / Lofree Taiwan (240 x10,000 raised) | X
+- 1MORE 主動降噪真無 | year not shown | 1MORE 主動降噪真無線藍牙耳機 / 1 MORE 萬魔聲學 (237 x10,000 raised) | X
+- COMITOK MOGO | year not shown | COMITOK MOGO 三軸手機穩定器・AI追蹤・隨手拍零失敗 / 資詠科技股份有限公司 (226 x10,000 raised) | L
+- SNAP! PRO－最專 | year not shown | SNAP! PRO－最專業的iPhone照相手機殼 / bitplay INC. (225 x10,000 raised) | X
+- smartmi淨水洗地機 | year not shown | smartmi淨水洗地機器人｜拋棄先掃後拖的傳統觀念，地板直接洗！ / smartmi (222 x10,000 raised) | L
+- 讓遊戲，活在現實裡【XR | year not shown | 讓遊戲，活在現實裡【XREAL 1S 3D AR 眼鏡】懸浮不動，才是真AR / Xreal Taiwan (220 x10,000 raised) | G
+- 雲端我做主｜XnBay  | year not shown | 雲端我做主｜XnBay 智慧儲存伺服器 / XnBay．安心倍 (211 x10,000 raised) | L
+- Nuvi X7 智能舒眠 | year not shown | Nuvi X7 智能舒眠眼罩 / 宋耀華 (210 x10,000 raised) | L
+- 【macco無線洗地機｜ | year not shown | 【macco無線洗地機｜史上最強拖地神器】吸塵、拖地、電解水除菌一步完成！ / macco智能電器 (206 x10,000 raised) | L
+- 唯一了解你的智慧生活管家 | year not shown | 唯一了解你的智慧生活管家，Clinks / SCtek Inc (200 x10,000 raised) | L
+- Surge 3D 無線耳 | year not shown | Surge 3D 無線耳機｜浪濤洶湧般的震撼聆聽饗宴 / Surge Club Taiwan (192 x10,000 raised) | X
+- 讓你睡6小時抵8小時｜S | year not shown | 讓你睡6小時抵8小時｜SOMNUS舒眠樂｜智慧深眠神器 / 宋耀華 (175 x10,000 raised) | L
+- 智慧全藍芽胎壓偵測器—— | year not shown | 智慧全藍芽胎壓偵測器——即時守護你的行車安全 / Perun Tech (173 x10,000 raised) | L
+- Feiyu SCORP  | year not shown | Feiyu SCORP mini 全能手機 / 相機雲台ｘ4合1手持穩定器 / FeiyuTech Taiwan (167 x10,000 raised) | X
+- MyComfyTech  | year not shown | MyComfyTech Ultra AIR- 隨身空氣清淨機｜全天候淨化新革命 / MyComfyTech (153 x10,000 raised) | L
+- 讓萌寵愛上喝水｜Real | year not shown | 讓萌寵愛上喝水｜RealFountain 智慧生態寵物飲水器 / LALAHOME TAIWAN (147 x10,000 raised) | N
+- BEATINFO Hea | year not shown | BEATINFO Health 隨身貼心守護，把健康放心上 / SingularWings (146 x10,000 raised) | X
+- 杏與花栗：水的純錫抑菌器 | year not shown | 杏與花栗：水的純錫抑菌器｜給你近乎完美的健康用水 / Woo Collective (143 x10,000 raised) | X
+- 【eterno】第二代  | year not shown | 【eterno】第二代 智慧恆溫寵物墊｜給寶貝溫暖的支撐 / eternopet (139 x10,000 raised) | N
+- Catpole 自由組合 | year not shown | Catpole 自由組合 呢呢貓柱跳塔｜獻給貓咪的秘密基地 / Napping House (139 x10,000 raised) | N
+- Mandora第一波周邊 | year not shown | Mandora第一波周邊商品製作計畫 / 雷亞遊戲 Rayark Inc. (138 x10,000 raised) | G
+- TriCreate 折疊 | year not shown | TriCreate 折疊三螢幕｜全面展開效率領域！全台唯一攜帶式外接「三螢幕」 / AIBOX (137 x10,000 raised) | G
+- Libratone Tr | year not shown | Libratone Track Air+ 真無線藍牙耳機 / Libratone TW (136 x10,000 raised) | L
+- PetSnowy SMI | year not shown | PetSnowy SMILE寵物智慧烘乾箱｜突破性分離設計！全方位透氣、安全舒適 / PetSnowy台灣 (133 x10,000 raised) | N
+- JARVISH JR/J | year not shown | JARVISH JR/J5 智慧安全帽｜邁向智慧騎乘的第一步 / JARVISH (130 x10,000 raised) | L
+- 《夏語遙 AI 聲音庫》 | year not shown | 《夏語遙 AI 聲音庫》籌製計畫 / VOICEMITH (129 x10,000 raised) | G
+- Cyetus 義式咖啡機 | year not shown | Cyetus 義式咖啡機 智慧萃取｜精準控溫 ｜享用美味一步到位 / Cyetus Taiwan (120 x10,000 raised) | L
+- Lawaken City | year not shown | Lawaken City AI 智慧眼鏡｜128 語言即時翻譯 ✕ AI 隨身記 / Lawaken (105 x10,000 raised) | A
+- RayNeo X3 Pr | year not shown | RayNeo X3 Pro｜首款無線雙目全彩顯示光波導AI眼鏡 ➤ 開啟彩色人生 / RayNeo Taiwan (105 x10,000 raised) | L
+- Drinkly 水好拎  | year not shown | Drinkly 水好拎 RO 逆滲透瞬熱淨水器｜獨家智慧語音Ｘ可拆洗純水箱 / mini16 (104 x10,000 raised) | L
+- 【eterno】給寶貝溫 | year not shown | 【eterno】給寶貝溫暖的支撐。智慧恆溫寵物墊 / eternopet (102 x10,000 raised) | N
+- 【MAXEVIS 多功能 | year not shown | 【MAXEVIS 多功能智慧棋盤】不補習、不上課，用「玩」養出聰明寶貝 / Maxevis Taiwan (101 x10,000 raised) | L
+- 《雨港基隆》木質遊戲隨身 | year not shown | 《雨港基隆》木質遊戲隨身碟限定版 / Jacknolander (98 x10,000 raised) | G
+- KARDI LiVE 車 | year not shown | KARDI LiVE 車聯全時攝影機｜哨兵式監控！24H 串流錄影 X 主動通報 / 創星物聯 (89 x10,000 raised) | X
+- BRIGHT:全台首創J | year not shown | BRIGHT:全台首創JOYNFC客製化藍牙耳機 / Ashawnte Chen (86 x10,000 raised) | X
+- iDAC耳機擴大機 讓您 | year not shown | iDAC耳機擴大機 讓您聽見真實的音樂 / 聲浪科技股份有限公司 (85 x10,000 raised) | X
+- 《奧斯卡 SV AI 聲 | year not shown | 《奧斯卡 SV AI 聲音庫》暨 《夏語遙 火之幻雙EP》募資計畫 / VOICEMITH (78 x10,000 raised) | G
+- Q熊寶貝－寶寶哭聲AI翻 | year not shown | Q熊寶貝－寶寶哭聲AI翻譯機 / 量子音樂 (77 x10,000 raised) | A
+- 【i-Ctrl 】家電遠 | year not shown | 【i-Ctrl 】家電遠端遙控 / 艾法科技 AIFA Technology Corp. (75 x10,000 raised) | L
+- iXCharger 備份 | year not shown | iXCharger 備份快充頭｜市售唯一 65W 快充備份，手機＋筆電皆可用！ / 偉得科技 (74 x10,000 raised) | X
+- SES PRO 精密智慧 | year not shown | SES PRO 精密智慧螺絲刀｜直覺操控 X 一轉入魂｜注入職人魂的智慧工具 / NNNN Studio (74 x10,000 raised) | L
+- SpotCam - 專為 | year not shown | SpotCam - 專為家用環境設計的WiFi影像監控雲端攝影 / SpotCam Co. (72 x10,000 raised) | L
+- SNAP! 5 一秒讓你 | year not shown | SNAP! 5 一秒讓你的手機變相機！ / bitplay INC. (67 x10,000 raised) | X
+- 廚房最強「鷗翼瞬熱」GE | year not shown | 廚房最強「鷗翼瞬熱」GE 智慧瞬熱烤箱｜260℃碳纖光波×±5℃數位精準溫控 / 創興實業股份有限公司 (65 x10,000 raised) | L
+- FIESTA 雲端 K  | year not shown | FIESTA 雲端 K 歌機｜新一代 K 歌神器 讓客廳秒變 KTV / FIESTA 雲端K歌機 (64 x10,000 raised) | L
+- Cookie—全世界第一 | year not shown | Cookie—全世界第一台智慧投影機 / Jordan Huang (64 x10,000 raised) | L
+- Choicee Qee  | year not shown | Choicee Qee Robot 首款遙控機器熊公仔！ / Choicee 創意數位科技 (63 x10,000 raised) | X
+- SHIELD｜全境機能防 | year not shown | SHIELD｜全境機能防盜斜肩包，滿足你日常與戶外的數位旅程 / SHIELD (50 x10,000 raised) | X
+- 4T7 智慧砧板｜顛覆你 | year not shown | 4T7 智慧砧板｜顛覆你的刻「板」印象 / miclub (49 x10,000 raised) | L
+- 《龐氏騙局》，翻轉你對桌 | year not shown | 《龐氏騙局》，翻轉你對桌上遊戲的想像 / Jesse Li (43 x10,000 raised) | G
+- CLASSICO 牛角眼 | year not shown | CLASSICO 牛角眼鏡x鋁盒 經典登場 / CLASSICO (42 x10,000 raised) | X
+- 節能安駕 AI 教練 - | year not shown | 節能安駕 AI 教練 - 讓手機陪你一起省油開車！ / 櫛構科技 Combogic Tech (35 x10,000 raised) | L
+- DEMON ART ,  | year not shown | DEMON ART , 你的專屬個性鍵盤 / DEMON ART (35 x10,000 raised) | X
+- 【macco免安裝洗碗機 | year not shown | 【macco免安裝洗碗機】熱水沖洗+熱風烘乾+等離子除菌，一鍵完成！ / macco智能電器 (33 x10,000 raised) | L
+- DEMON ART :  | year not shown | DEMON ART : metal 金屬經典鍵盤 / DEMON ART (33 x10,000 raised) | X
+- Instant Magn | year not shown | Instant Magny 35 - 135 單眼及旁軸底片相機專用拍立得機背 / ninmlab (32 x10,000 raised) | X
+- Happii 環保牙線棒 | year not shown | Happii 環保牙線棒 / Happii Living 樂在家生活製作 (31 x10,000 raised) | L
+- 聆聽幸福的聲音~Semi | year not shown | 聆聽幸福的聲音~Semitone Rouge1001耳機禮物 / Semitone (29 x10,000 raised) | X
+- All in ONE全能 | year not shown | All in ONE全能手機握把 / ONEmade (27 x10,000 raised) | X
+- [技藝X記憶] TIM  | year not shown | [技藝X記憶] TIM STUDIO 純手工樺木音響 / 何岡秩 (26 x10,000 raised) | X
+- 33W GAN 氮化鎵  | year not shown | 33W GAN 氮化鎵 小魔方｜世界最小充電器，筆電手機一顆搞定 / UNIQTOUGH (23 x10,000 raised) | X
+- 全球第一台入侵者追蹤機器 | year not shown | 全球第一台入侵者追蹤機器人 / Amaryllo (21 x10,000 raised) | L
+- 『聲控』APP智能馬桶  | year not shown | 『聲控』APP智能馬桶 - 全家人衛浴健康守護者 / PinCo拼扣磚 (19 x10,000 raised) | L
+- Trio - 辦公室最火 | year not shown | Trio - 辦公室最火的健康社交手環 / 宋耀華 (18 x10,000 raised) | X
+- 拋開負擔 為睡眠帶來輕盈 | year not shown | 拋開負擔 為睡眠帶來輕盈感 / 鈦想瘦 (18 x10,000 raised) | X
+- Keybo 投影鍵盤｜全 | year not shown | Keybo 投影鍵盤｜全新升級！推出 AR 遊戲套件 / Serafim (18 x10,000 raised) | G
+- archgon全罩式耳機 | year not shown | archgon全罩式耳機Delicato │最高CP值的Hi-Res耳機 / archgon (18 x10,000 raised) | X
+- MCM完美的智慧型充電器 | year not shown | MCM完美的智慧型充電器－摩奇客 MOGICS / 甲子產品設計 (17 x10,000 raised) | L
+- AIESEC 盛夏海灘巾 | year not shown | AIESEC 盛夏海灘巾（經典復刻版） / Cathy Cheng (17 x10,000 raised) | L
+- iSensor Pati | year not shown | iSensor Patio: 全球第一台迷你專業防雨智慧安控攝影機 / Amaryllo (17 x10,000 raised) | L
+- - Witspal 智能 | year not shown | - Witspal 智能正姿筆(全方位語音版) / 程捷科技股份有限公司 (16 x10,000 raised) | L
+- LANGOGO Mini | year not shown | LANGOGO Mini 四合一 Ai 事務翻譯機 / Langogo (16 x10,000 raised) | A
+- AI 共創導引機器人，三 | year not shown | AI 共創導引機器人，三重公益 導航便利！ / 恆準定位 (16 x10,000 raised) | L
+- 政治風暴-關於台灣政治的 | year not shown | 政治風暴-關於台灣政治的紙牌遊戲(馬來西亞POLITIKO授權改版） / YenFu (16 x10,000 raised) | G
+- 翔『SHOWN』- 雲端 | year not shown | 翔『SHOWN』- 雲端空拍平台：隨時隨地看見台灣不同的美 / 翔『SHOWN』團隊 (16 x10,000 raised) | L
+- 四倍視野，一線串接！AU | year not shown | 四倍視野，一線串接！AUSNAT Transformers 磁吸多螢幕 / AIBOX (15 x10,000 raised) | L
+- NEABOT N2 Pl | year not shown | NEABOT N2 Plus 自動集塵堡 掃拖機器人 / 可易家電 (14 x10,000 raised) | L
+- GAMODIO EVE1 | year not shown | GAMODIO EVE1 真 多維環繞X無感延遲 藍牙遊戲耳機 / The Light DC (14 x10,000 raised) | G
+- whalame 智慧水瓶 | year not shown | whalame 智慧水瓶套｜世界第一個「AI 水管家」 / VH (12 x10,000 raised) | L
+- 智慧型投影平板TP8 / | year not shown | 智慧型投影平板TP8 / 易思科技股份有限公司 (12 x10,000 raised) | L
+- L7B 可摺疊手機三軸穩 | year not shown | L7B 可摺疊手機三軸穩定器 ｜紀錄生活每一個瞬間！ / 東城數位 (12 x10,000 raised) | X
+- 擴大眼界:送給高中生的春 | year not shown | 擴大眼界:送給高中生的春節禮物，前往矽谷參加FRC機器人競賽 / FRC_7709 (12 x10,000 raised) | N
+- WOW! CP最高的手機 | year not shown | WOW! CP最高的手機配件I Wireless全無線藍牙耳機行動充電艙 / EASY TO REACH (12 x10,000 raised) | X
+- 艾普客物聯網全教育-編程 | year not shown | 艾普客物聯網全教育-編程創客教學計畫 / AppTog 艾普客科技 (11 x10,000 raised) | B
+- JewelMasterH | year not shown | JewelMasterHelper - 「神魔之塔」遊戲轉珠輔助插件 / JewelMasterHelper (11 x10,000 raised) | G
+- 追尋夢想的腳步｜成大方程 | year not shown | 追尋夢想的腳步｜成大方程式賽車隊 / NCKU Formula Racing (10 x10,000 raised) | L
+- MR. HELP即救計劃 | year not shown | MR. HELP即救計劃：用手機3.5mm耳機孔幫你喊救命！ / 紅豆設計 AZUKI DESIGN (10 x10,000 raised) | X
+- 雲端遙控小幫手，讓愛，說 | year not shown | 雲端遙控小幫手，讓愛，說到，做到！ / 利基行銷價值鏈整合顧問室熊竑至 (10 x10,000 raised) | L
+- 感溫衣: 會感測溫度的智 | year not shown | 感溫衣: 會感測溫度的智慧衣 / 華星科技公司 (10 x10,000 raised) | L
+- S Key 六合一多功能 | year not shown | S Key 六合一多功能「鑰匙」 / Choicee 創意數位科技 (10 x10,000 raised) | X
+- Colorgy 團訂原文 | year not shown | Colorgy 團訂原文書平台 / Colorgy (10 x10,000 raised) | X
+- 汽車有安全氣囊，那機車呢 | year not shown | 汽車有安全氣囊，那機車呢? / MOTOAIR (10 x10,000 raised) | X
+- 你的專屬個性鍵盤 DEM | year not shown | 你的專屬個性鍵盤 DEMON ART : style PLUS / DEMON ART (9 x10,000 raised) | X
+- Ecofit 第一款舒適 | year not shown | Ecofit 第一款舒適無感的竹作眼鏡 / 飛竹眼鏡 (9 x10,000 raised) | X
+- 【智慧型棲木秤】1秒量完 | year not shown | 【智慧型棲木秤】1秒量完寵物鳥體重 Smart Perch Scale / 飛樂思 (9 x10,000 raised) | N
+- FRC 機器人競賽/加拿 | year not shown | FRC 機器人競賽/加拿大卡加利區預賽募資計畫 / 麗山藍鵲#FRC7589 (8 x10,000 raised) | N
+- BitSENSE Mil | year not shown | BitSENSE Miller ｜卡片型指紋辨識冷錢包｜您最佳的數位貨幣資產守衛 / BitSENSE幣聖科技 (8 x10,000 raised) | X
+- 炙彘 (Pick Pig | year not shown | 炙彘 (Pick Pigs)：五分鐘一局的派對遊戲 / 樸谷工坊 (8 x10,000 raised) | G
+- FRC機器人競賽 tea | year not shown | FRC機器人競賽 team7589--底特律冠軍賽募資計畫 / 臺北市立麗山高中 FRC 7589 機器人校隊 (7 x10,000 raised) | N
+- FRC機器人競賽｜中科實 | year not shown | FRC機器人競賽｜中科實中2022賽季募資計畫 / FRC#7636 ROBOMANIA (7 x10,000 raised) | N
+- #7632 前進土耳其區 | year not shown | #7632 前進土耳其區賽 以機器人提拔未來科技人才 / Team7632 (7 x10,000 raised) | L
+- FRC機器人競賽｜中科實 | year not shown | FRC機器人競賽｜中科實中募資計畫 / ROBOMANIA＃FRC Team 7636 (7 x10,000 raised) | N
+- FRC機器人競賽｜中科實 | year not shown | FRC機器人競賽｜中科實中募款計畫 / ROBOMANIA＃FRC Team 7636 (7 x10,000 raised) | N
+- archgon入耳式耳機 | year not shown | archgon入耳式耳機Vivace │高CP值Hi-Res入耳式耳機 / archgon (6 x10,000 raised) | X
+- 食量控制餐具：Bon A | year not shown | 食量控制餐具：Bon Appétit / Plan Lin (6 x10,000 raised) | L
+- FRC7741瑞祥高中機 | year not shown | FRC7741瑞祥高中機器人團隊募資計畫(2021)) / FRC team7741 (6 x10,000 raised) | N
+- ｛貝貝五十音｝學習海報生 | year not shown | ｛貝貝五十音｝學習海報生成募資計劃 / Tsao WenZee (6 x10,000 raised) | X
+- DrawFun網路創意服 | year not shown | DrawFun網路創意服飾平台 / 涂碩麟 (6 x10,000 raised) | X
+- #7632 前進台灣及夏 | year not shown | #7632 前進台灣及夏威夷區賽 以機器人提拔未來科技人才 / Team7632 (6 x10,000 raised) | L
+- iPhone 6手機任意 | year not shown | iPhone 6手機任意黏！MagCover 磁性保護殼便利生活計劃！ / DianTron (6 x10,000 raised) | X
+- 國際機器人競賽:前進澳洲 | year not shown | 國際機器人競賽:前進澳洲 FRC_7709 / FRC_7709 (6 x10,000 raised) | N
+- 次世代智能對講手錶 大型 | year not shown | 次世代智能對講手錶 大型系統測試 / 七迷魚 (6 x10,000 raised) | L
+- #FRC7632 前進夏 | year not shown | #FRC7632 前進夏威夷區賽 以機器人啟發學生潛力 / Team7632 (6 x10,000 raised) | N
+- 一雙鞋，一輩子的旅行：I | year not shown | 一雙鞋，一輩子的旅行：ILIMAI x Brenda / ILIMA易利邁 (6 x10,000 raised) | X
+- 讓台灣站上世界的舞台，助 | year not shown | 讓台灣站上世界的舞台，助三位國中生圓機器人夢! / Jeffery Cheng (5 x10,000 raised) | G
+- 《記憶復興》，讓你重拾過 | year not shown | 《記憶復興》，讓你重拾過往的感動 / 愛木愛木 (5 x10,000 raised) | X
+- 打造你的桌上智能花園 / | year not shown | 打造你的桌上智能花園 / Ethne Design (5 x10,000 raised) | L
+- 艾法科技 台灣發明專利- | year not shown | 艾法科技 台灣發明專利-電池量測器 / 艾法科技 AIFA Technology Corp. (5 x10,000 raised) | L

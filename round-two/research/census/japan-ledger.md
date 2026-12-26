@@ -4,9 +4,9 @@
 
 Codes: B = business, developers or one trade. P = worthless unless others join. L = lives on in something with many users. A = the phone or a general assistant does it. U = unwanted. T = list, planner, tracker, reminder. N = narrow. G = game, media or pure content. K = keep (looked at closer; the note says what became of it).
 
-Counts: L 307, G 288, P 139, B 38, T 19, N 16, K 11, U 5, A 2.
+Counts: L 307, G 288, P 140, B 37, T 19, N 16, K 11, U 5, A 2.
 
-**How the codes were given, and how far to trust them.** 264 rows were coded one by one. 561 rows (marked *) were coded by a word rule on the name and the register's own description, for example "web comic" gives G and "message board" gives P. The list was then read through by eye once. A rule can be wrong on a single row, and for starred rows "what it did" is the rule's category, not a description. Names are as the register prints them; where the register gave only a headline, the start of the headline stands as the name.
+**How the codes were given, and how far to trust them.** 264 rows were coded one by one. 561 rows (marked *) were coded by a word rule on the name and the register's own description, for example "web comic" gives G and "message board" gives P. Most of the starred rows were then skimmed by eye, not checked one by one. A rule can be wrong on a single row, and for starred rows "what it did" is the rule's category, not a description. Names are as the register prints them; where the register gave only a headline, the start of the headline stands as the name.
 
 
 ## INTERNET Watch (206)
@@ -26,7 +26,7 @@ Counts: L 307, G 288, P 139, B 38, T 19, N 16, K 11, U 5, A 2.
 - 新R25 | 2026 | news, magazine or portal* | G
 - comico | 2026 | web comic or comic shop* | G
 - Jooto | 2026 | list, notes or tracker* | T
-- bokete | 2026 | for developers, firms or research* | B
+- bokete | 2026 | members write captions for photos | P
 - plala（ドコモ光） | 2026 | network or telephone line* | L
 - jigブラウザ | 2026 | device support, browser or security | L
 - Digg | 2026 | social network or community* | P

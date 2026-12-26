@@ -1,0 +1,576 @@
+# Ledger: things imagined and never built
+
+One line per row: the thing | how many | code. The codes are those of the brief, plus one:
+X = set aside: a physical thing, a drug, surgery, a spaceship or an impossibility, so no software for one person.
+
+How rows were chosen. Technovelgy's timeline was fetched whole (4,387 inventions, 1634 to 2026). It has no votes or views, so "how many" is the number of different works of fiction whose entry matches a rough word pattern for the same wish. That count was made by a program and is an estimate (inference). Rows come from the everyday sections (communication, media, display, lifestyle, virtual person, storage, input, entertainment) and hand-picked rows of computer, culture, food, clothing, living space, work, travel and surveillance. Most imagined wishes stand first. Weapons, spacecraft, space travel, aliens, robots and most medicine were not triaged. The codes were set by reading each entry's one-line description, not its full page.
+
+## Counts
+
+Coded rows: 529 (Technovelgy 417, concept videos and wish lists 112). Of these: B 29, P 27, L 285, A 37, U 23, T 9, N 55, G 16, K 34, X 14. Set aside as X from the Technovelgy everyday sections, listed at the end: 231. Rows in the register not reached: about 3739.
+
+## Technovelgy, most often imagined first
+
+- Angel Music Player (2008): A device that beams music directly into your brain, without wires | about 115 works, "mind reading" | L
+- Orville (1965): Ask it questions verbally, and this plowshared guidance system will compute an | about 115 works, "mind reading" | A
+- Bedog (1977): A sentient creature designed to be a bed | about 85 works, "home that serves you" | U
+- Call Notification Unit (1982): A small portable device that let you know that you had a phone call at your ho | about 85 works, "home that serves you" | L
+- Chairdog (1964): A chair that is alive and partly sentient; it shapes itself to the person sitt | about 85 works, "home that serves you" | U
+- Computer-Controlled House (1950): A residence that is an autonomous robotic system | about 85 works, "home that serves you" | L
+- Comsole (Home Communications Console) (1976): A home computer, connected to data services | about 85 works, "home that serves you" | L
+- House Voice (1988): A house-based system that mediates technologies (like phone) with a verbal int | about 85 works, "home that serves you" | A
+- Immersive Home Video (2002): Technology lets users interact with home videos | about 85 works, "home that serves you" | K
+- Kitchen Korner (1996): Just exactly what futurists say you're going to get, like or not, in a refrige | about 85 works, "home that serves you" | L
+- Rotating House (1972): A single family home built upon a central pivot; it can be turned at will | about 85 works, "home that serves you" | L
+- Self-Adjusting Furniture (1950): Automatic adjustment for a perfect fit | about 85 works, "home that serves you" | L
+- Self-Powered Broom (1969): A broom for use in small apartments that cleans under its own power | about 85 works, "home that serves you" | L
+- Solar-powered Prefab House (1952): A pre-built house that can live off the grid | about 85 works, "home that serves you" | L
+- Vocalex Kitchen (1951): Voice command automatic kitchen | about 85 works, "home that serves you" | L
+- Waterbed (Hydraulic Bed) (1961): A bed that uses water instead of springs and stuffing | about 85 works, "home that serves you" | L
+- Automated Restaurant (1912): Food is prepared and served entirely automatically | about 78 works, "food made by machine" | L
+- Mirror Menu (1890): A menu appears on an upright display at the table in a restaurant | about 78 works, "food made by machine" | L
+- Nutri-Matic (1979): A drink dispenser that scans the person to determine what might go down well | about 78 works, "food made by machine" | U
+- Storer-Gulls Wings (1957): Recreational aid for lunar colonists; lightweight wings for cave flying | about 64 works, "lie detection" | G
+- Voicecorder (1969): A device that records verbal output and determines truth or falsehood | about 64 works, "lie detection" | U
+- Aeromuse Pillow (2010): A pillow that doubles as a music player | about 60 works, "machine-made art" | L
+- Computer Generated DigItal Music (1979): A computer composes music with a few simple inputs from the user | about 60 works, "machine-made art" | A
+- Computer-Created Dub (1984): Music created by an artificially intelligent computer for a specific audience | about 60 works, "machine-made art" | A
+- Mechanical Tune-Maker (1954): An electromechanical device that created unique music | about 60 works, "machine-made art" | A
+- Novel-Writing Machines (1948): A device that automatically produces fiction | about 60 works, "machine-made art" | A
+- Paint-to-Order Robot Artist (1953): A robotic mechanism that could produce a unique picture, given subject and art | about 60 works, "machine-made art" | A
+- Telautograph (1911): First fictional reference to a fax machine | about 60 works, "machine-made art" | L
+- Versificator (1948): A device that composes words to music | about 60 works, "machine-made art" | A
+- Alibi Archive (2003): A recording made of transmissions from a personal implant that perceived every | about 49 works, "implanted or in-ear link" | K
+- Audio Relay (1951): A communication device implanted behind the ear; also used as an alarm for wak | about 49 works, "implanted or in-ear link" | L
+- Communications Implant (1981): A surgically implanted device enabling the user to communicate with computer n | about 49 works, "implanted or in-ear link" | L
+- Handwriter (1992): A text input device implanted in your skin | about 49 works, "implanted or in-ear link" | N
+- Implanted Credit Card (1995): A credit card system that could be surgically implanted; uses radio frequency | about 49 works, "implanted or in-ear link" | L
+- Neck Radio (1970): Commercial radio from an implanted device | about 49 works, "implanted or in-ear link" | L
+- Phantoscope (phenomenoscope) (1995): A device that provides you with a computer-operable display; can be worn or su | about 49 works, "implanted or in-ear link" | L
+- Zag House (1950): A means of implanting dreams | about 49 works, "implanted or in-ear link" | K
+- Digital Running Shoes (1988): Shoes with a digital readout showing performance | about 48 works, "clothing that changes" | L
+- Email Shirt (2003): See your email on your shirt | about 48 works, "clothing that changes" | U
+- Inert-Wear (1970): Clothing made of dead fibers; clothing that is unmoving, static | about 48 works, "clothing that changes" | U
+- Plastirobe (1954): A dress that varies in opacity by distance | about 48 works, "clothing that changes" | U
+- Data Goggles (1992): Eyewear connected to a computer provides total immersion in the matrix | about 46 works, "glasses, lenses, virtual reality" | L
+- Eyephone(s) (1996): A projection system using small goggles to project an image directly on your e | about 46 works, "glasses, lenses, virtual reality" | L
+- Face Recognition Sunglasses (2015): Sunglasses that connect with a remote database to perform face recognition | about 46 works, "glasses, lenses, virtual reality" | K
+- Gogglelike Televisors (1938): A screen technology placed very close to the eyes | about 46 works, "glasses, lenses, virtual reality" | L
+- HUD Glasses (2006): Integrated glasses and projector provides a portable heads-up display for augm | about 46 works, "glasses, lenses, virtual reality" | L
+- Helmet Visor Display (1997): A heads-up display with a variety of advanced features | about 46 works, "glasses, lenses, virtual reality" | L
+- Joo Janta 200 Super-Chromatic Peril Sensitive Sunglasses (1979): Sunglasses that darken at the sight of danger | about 46 works, "glasses, lenses, virtual reality" | U
+- Lens Image (1953): A presentation of the night sky, calculated for any planet or point in space | about 46 works, "glasses, lenses, virtual reality" | L
+- Magic Spectacles (1935): Very early take on virtual reality hardware | about 46 works, "glasses, lenses, virtual reality" | L
+- Messaging Lens (2017): A contact lens that enables text messaging | about 46 works, "glasses, lenses, virtual reality" | N
+- Overlay Specs (2007): Glasses that provide an additional feature; an overlay that lets you see infor | about 46 works, "glasses, lenses, virtual reality" | L
+- Smart Contact Lenses (2001): Contact lenses that have a built-in computer display | about 46 works, "glasses, lenses, virtual reality" | L
+- Sunshades (1965): Sunglasses that darken and lighten based on ambient lighting | about 46 works, "glasses, lenses, virtual reality" | L
+- Televisor (1929): A viewing screen | about 46 works, "glasses, lenses, virtual reality" | L
+- Videoshades (1988): Sunglasses that let you watch what you want | about 46 works, "glasses, lenses, virtual reality" | L
+- Virtual Reality Construct (1966): A means of projecting a virtual reality experience without special headsets | about 46 works, "glasses, lenses, virtual reality" | L
+- Virtual Reality Video Game (1966): A description of a computer game simulation played in real time as entertainme | about 46 works, "glasses, lenses, virtual reality" | L
+- Visor (1985): A snap-down video screen for your eyes only | about 46 works, "glasses, lenses, virtual reality" | L
+- Purza the Pukha (1990): A toy with sensors used to monitor children in hospitals | about 44 works, "machine doctor or body check" | A
+- Tabletop Display (1930): A display monitor built into a flat, horizontal table surface | about 44 works, "machine doctor or body check" | L
+- Vision Plate (1930): A flat panel monitor | about 44 works, "machine doctor or body check" | L
+- 3D 'Chess' Game Board (1976): A flatbed 3D display which is used to play chess-style board games in three di | about 43 works, "3-D picture" | G
+- Avatar (1992): A computer-enhanced doppelganger; a computer-generated image that takes your p | about 43 works, "3-D picture" | L
+- Battle Tank Display (1957): Three-dimensional display showing tactical information for space battles | about 43 works, "3-D picture" | N
+- Blaupunkt Holostage (1986): A three-dimensional tabletop display | about 43 works, "3-D picture" | L
+- Creditor Jet-Balloon (1964): A small, hovering device that hounds debtors | about 43 works, "flying camera" | B
+- Diptray (1965): A hovering tray of drinks, used for parties | about 43 works, "flying camera" | U
+- Free Play (The Mind Game) (1985): A computer simulation that presents an enjoyable game for young people that is | about 43 works, "3-D picture" | G
+- Holo-Cube (1977): A very large holographic display, that a person could walk into | about 43 works, "3-D picture" | N
+- Maximum-security Booth (1956): A special phone booth for receiving high-security, scrambled telephone calls, | about 43 works, "3-D picture" | N
+- Projection Rig (1988): A portable holographic projector | about 43 works, "3-D picture" | B
+- Stereo Tank (1961): A receiver for three-dimensional televised images | about 43 works, "3-D picture" | L
+- Stereovision Tank (1961): Three dimensional mass media (the grandson of television) | about 43 works, "3-D picture" | L
+- Teledar (1951): Three-dimensional television | about 43 works, "3-D picture" | L
+- Virtual Assembly (1931): Use of holograms to accomplish an assembly of people | about 43 works, "3-D picture" | A
+- Facial Recognition (1962): A device that scans a person, compares to a database, and brings out more stor | about 41 works, "face, voice or body as key" | K
+- Kinagram (2008): Small print-size icons that presented a moving image | about 41 works, "face, voice or body as key" | L
+- Pocket Edition Law Library (1962): A complete reference section in the palm of your hand | about 41 works, "face, voice or body as key" | A
+- Police Sketch Artist Software (1985): A tablet-style computer with sketch pad software to help identify suspects | about 41 works, "face, voice or body as key" | G
+- Sound-Transposing Machine (1934): A device that scans a printed page and reads it out loud | about 41 works, "face, voice or body as key" | L
+- Thumb Print Phone ID (1965): Verifying identity on a phone call with thumb print | about 41 works, "face, voice or body as key" | L
+- Universal Card (1989): A device that mimics every credit card and identification card you possess | about 41 works, "face, voice or body as key" | L
+- Voice Encyclopedia (1969): Access to information via robotic voice recognition over the phone | about 41 works, "face, voice or body as key" | A
+- Mattress Sleep Sensor (1981): Sleep problems? Make sure you get your body out of bed each day | about 36 works, "induced or replaced sleep" | L
+- Napcap Induction Cap (2000): A device that aids sleep and relaxation by working with the subject's brain wa | about 36 works, "induced or replaced sleep" | L
+- Sleep Machine (1965): A device guaranteeing a good night's sleep | about 36 works, "induced or replaced sleep" | L
+- Automated Travel Bureau (1982): A computer program that allows individuals to book their travel arrangements t | about 34 works, "paper-thin screen or e-book" | L
+- Battery-Powered 3D Comic Book (1965): A comic book the pages of which were animated by battery power | about 34 works, "paper-thin screen or e-book" | G
+- Browser Paper (2006): A paper-thin computer display | about 34 works, "paper-thin screen or e-book" | L
+- Digital Paper Pad (2007): Just one molecule thick, it flips bits by flipping molecules | about 34 works, "paper-thin screen or e-book" | L
+- Electric Typewriter (1926): A typewriter that used the power of electricity to strike the letters onto the | about 34 works, "paper-thin screen or e-book" | B
+- Electronic Book (1979): An early reference and description of electronic book hardware and operation | about 34 works, "paper-thin screen or e-book" | L
+- Electronic Book Store (1961): A place to pick up your electronic books | about 34 works, "paper-thin screen or e-book" | L
+- Filament Paper Book (1965): Very small book, made for space travelers in an era when the smallest added we | about 34 works, "paper-thin screen or e-book" | L
+- Interactive Map (1961): A small book with a 'touch-screen' paper interactive map | about 34 works, "paper-thin screen or e-book" | L
+- Librareome Project (2006): Blasting libraries into bits to create a library of perfect digitized electron | about 34 works, "paper-thin screen or e-book" | L
+- Mediatron (1995): A paper-thin networked computer display | about 34 works, "paper-thin screen or e-book" | L
+- Mediatronic Display (1995): Electronic paper comes in big sheets | about 34 works, "paper-thin screen or e-book" | L
+- Opton (1961): Very early description of an electronic book, with storage media | about 34 works, "paper-thin screen or e-book" | L
+- Recorded Books (1952): Electronically recorded books | about 34 works, "paper-thin screen or e-book" | L
+- Runcible (1995): A book made of smart paper; every page is a flexible LCD (liquid crystal displ | about 34 works, "paper-thin screen or e-book" | L
+- SchoolBook (2008): A standard-issue laptop computer for school use | about 34 works, "paper-thin screen or e-book" | A
+- Smart Paper (1995): A very slim thin-film transistor display | about 34 works, "paper-thin screen or e-book" | L
+- Transmit-Paper (1972): Paper form with a built-in capability to transmit the information written with | about 34 works, "paper-thin screen or e-book" | T
+- Universal Checkbook (1956): Fully electronic banking system, which allows easy withdrawal of funds from an | about 34 works, "paper-thin screen or e-book" | L
+- Word Tab (1964): A feature of an e-paper document; touch the word tab and get more information | about 34 works, "paper-thin screen or e-book" | L
+- Zip Paper (2009): Very thin display like a single sheet of paper | about 34 works, "paper-thin screen or e-book" | L
+- Adam Selene (1966): A computer generates a human avatar for itself | about 30 works, "artificial companion or person" | L
+- Bio-Fabric (1970): Living cloth that constantly adapts itself to the personality and needs of its | about 30 works, "artificial companion or person" | U
+- Idoru (1996): A virtual person like a video game character; an entity given specific charact | about 30 works, "artificial companion or person" | L
+- Personality Simulator (Virtual Person) (1981): A computer program that presents the appearance of being a person | about 30 works, "artificial companion or person" | L
+- Point-Five Construct (Pseudo-Relationship) (2022): An artificial intelligence person, serving as a companion for a human person n | about 30 works, "artificial companion or person" | L
+- Simulogs (Simulated Playmates) (1966): Computer-generated playmates | about 30 works, "artificial companion or person" | G
+- Synthespian (1996): A synthetic media personality | about 30 works, "artificial companion or person" | L
+- Automatic Reversed Memory (1937): A device that activates memories and plays them back in reverse order | about 29 works, "memory recorded, kept or erased" | K
+- Bodyphone (1954): A unique designation for a personal phone you can carry with you | about 29 works, "phone you carry" | L
+- Cellphone Credit Card (1966): Cellphone that can act as a credit card | about 29 works, "phone you carry" | L
+- Cellphone Voice Mail (1966): Callers speak into their instrument, and the content of the call is stored by | about 29 works, "phone you carry" | L
+- Citizen Journalism (1990): The notion that ordinary people can make use of technological tools like cellp | about 29 works, "phone you carry" | P
+- Comlink (1976): Short for communications link; a small portable communicator | about 29 works, "phone you carry" | L
+- Communicator (1934): A small device that works to communicate over large distances | about 29 works, "phone you carry" | L
+- GPS Sunglasses (1999): Sunglasses that contain both global positioning system components and cell pho | about 29 works, "phone you carry" | L
+- Life Recorder (1966): Record the details of your life | about 29 works, "memory recorded, kept or erased" | L
+- Lifebox (1986): A device that captures a person's life experience in software | about 29 works, "memory recorded, kept or erased" | K
+- Memory Hole (1948): A receptacle for unwanted documents | about 29 works, "memory recorded, kept or erased" | A
+- Oblong (2021): A smartphone | about 29 works, "phone you carry" | L
+- Pocket Phone (or pocketphone) (1941): A telephone that is not hard wired to the network; a mobile or cell phone | about 29 works, "phone you carry" | L
+- Pocket Receiver (1955): An early visualization of the smartphone | about 29 works, "phone you carry" | L
+- Pocket wireless phone (1915): An entirely portable, pocket-sized, telephone | about 29 works, "phone you carry" | L
+- Portable Telephone (1948): The essence of a cell phone | about 29 works, "phone you carry" | L
+- Predator Wrist Display (1987): A wrist bracelet with a variety of useful functions | about 29 works, "phone you carry" | L
+- SimStim (1984): Stimulation of the brain and nervous system of one person using a recording (o | about 29 works, "memory recorded, kept or erased" | L
+- Voice-Enabled Smartphone (1966): A smartphone capable of complete voice-enabled operation | about 29 works, "phone you carry" | L
+- Watchphone (1988): A combination cell phone and wrist watch | about 29 works, "phone you carry" | L
+- Wireless Wrist Intercom (1936): A portable wireless intercom, worn on the wrist | about 29 works, "phone you carry" | L
+- Wrist Command (1989): A wearable communications device; the logical endpoint of mobile computing | about 29 works, "phone you carry" | L
+- Wrist-Talker (1962): A communications device worn on the wrist | about 29 works, "phone you carry" | L
+- Hush Corner (1956): A space made private by canceling sound waves in that area | about 27 works, "silencing sound or adverts" | K
+- Hush-a-Phone (1940): A special kind of telephone that reduced noise while talking | about 27 works, "silencing sound or adverts" | P
+- Photonomous (2008): A program that strips out the digital noise signature from a picture file | about 27 works, "silencing sound or adverts" | N
+- Ultraphone Ear-Disc (1928): Wireless receivers that fit directly over the ears; they also offered noise re | about 27 works, "silencing sound or adverts" | L
+- Wearable White-Noise Generator (1996): A device worn when the wearer preferred not to be the subject of audio recordi | about 27 works, "silencing sound or adverts" | N
+- 'Chatterbox' News-Receptor (1941): An appliance for listening to the news that lacked content controls | about 26 works, "robot newspaper / personal news" | L
+- 'Pape Machine (1969): Yet another name for the homeostatic newspaper; this one has special features | about 26 works, "robot newspaper / personal news" | L
+- Boob Cube (1998): Device for showing three-dimensional news broadcasts | about 26 works, "robot newspaper / personal news" | G
+- E-paper Newspaper (2002): A paper-thin, flexible LCD-style display that is large enough to display a ful | about 26 works, "robot newspaper / personal news" | L
+- Fido (1967): Combination television, news camera and surveillance device | about 26 works, "robot newspaper / personal news" | L
+- Home News Printer (1879): A device that prints out the newspaper of your choice right in your own home | about 26 works, "robot newspaper / personal news" | L
+- Homeopape (1969): A automated device that produces a newspaper without human assistance | about 26 works, "robot newspaper / personal news" | L
+- Homeostatic Newspaper (1953): An autonomous news-gathering and publishing entity; abbreviated as homeopape | about 26 works, "robot newspaper / personal news" | L
+- Homotropic News Vending Machine (1963): An autonomous news-selling robot, that was able to specifically seek out human | about 26 works, "robot newspaper / personal news" | B
+- Live News (1889): The modern concept of a news broadcast | about 26 works, "robot newspaper / personal news" | L
+- Mirror News DIsplay (1890): The news of the day in a selected country is presented on a readable display b | about 26 works, "robot newspaper / personal news" | L
+- News Roundup (1942): A device that presents brief story outlines, any of which can be chosen to fin | about 26 works, "robot newspaper / personal news" | L
+- News-Dispenser (1932): Audio news ready when you are | about 26 works, "robot newspaper / personal news" | L
+- Newsbox (News-Receptor) (1941): Also referred to as a microviewer; could search media programming for news on | about 26 works, "robot newspaper / personal news" | L
+- Newspad (1968): A notebook-sized computer and display screen for reading news stories or other | about 26 works, "robot newspaper / personal news" | L
+- Newspad Electronic Newspaper (1968): An electronic version of a newspaper | about 26 works, "robot newspaper / personal news" | L
+- Newstaper Gear (1972): The devices used by a person who serves as a reporter, cameraman and story fin | about 26 works, "robot newspaper / personal news" | L
+- Personal Interest Profile (PIP) (1978): A set of topics about which you would like to hear the latest news; known toda | about 26 works, "robot newspaper / personal news" | L
+- Personalized News (1911): First reference to news that is customized to the needs of each individual sub | about 26 works, "robot newspaper / personal news" | L
+- Polyceltron Iconoscope Televisor (1939): A portable camera and microphone setup that could broadcast on-the-spot news | about 26 works, "robot newspaper / personal news" | L
+- Radio-Facsimile Receiver (1939): A device that prints a newspaper in your home | about 26 works, "robot newspaper / personal news" | L
+- Recorded News (1889): This is the basic idea behind Tivo and VCRs | about 26 works, "robot newspaper / personal news" | L
+- Teleprinter (1961): A device that printed out a copy of today's newspaper | about 26 works, "robot newspaper / personal news" | B
+- Adnix (1985): A device that muted the television to lessen the impact of commercials | about 24 works, "advertising that finds you" | K
+- Advertising Airship (1982): A dirigible capable of reproducing full-color video ads on its sides | about 24 works, "advertising that finds you" | B
+- Airplane Window Ads (1952): An airplane window that allows you to - see advertisements! | about 24 works, "advertising that finds you" | B
+- Antiholo Generator (1977): Dispels intrusive hologram advertisements | about 24 works, "advertising that finds you" | K
+- Atmospheric Advertising (1889): A means of mass advertising to cities and countries | about 24 works, "advertising that finds you" | B
+- Automatic Commercial Deletion (1938): Device automatically detects commercials and turns off the set for the duratio | about 24 works, "advertising that finds you" | K
+- Commercial Fly (1964): An autonomous, fly-sized manufactured creature that presents commercial advert | about 24 works, "advertising that finds you" | B
+- Compulsive Subsonics (1952): An advertising agency works with every part of the audience's brain | about 24 works, "advertising that finds you" | B
+- E-Document Distribution (1990): A method of wirelessly distributing a document to a large group of people in a | about 24 works, "advertising that finds you" | L
+- Fixed Star Advertising (1945): In which the positions of the fixed stars are changed to form advertising | about 24 works, "advertising that finds you" | B
+- Free Telephone Call (1963): All telephone calls are free - in exchange for short commercials | about 24 works, "advertising that finds you" | L
+- Full-Motion Building Advertising Facade (1982): An advertising display that covers an entire skyscraper; it provides full-moti | about 24 works, "advertising that finds you" | B
+- Ghostsmoke (1977): An advertisement projected onto a fine mist | about 24 works, "advertising that finds you" | B
+- Holomist (1977): A means of projecting a commercial message onto a fine spray | about 24 works, "advertising that finds you" | B
+- Home Ad Blocker (1974): Device insulates house against intrusion by 3D advertisements | about 24 works, "advertising that finds you" | K
+- Localizer (1999): Devices that work together to form ad-hoc networks | about 24 works, "advertising that finds you" | N
+- Minority Report Ads (Biometric Personalized Ads) (2002): Advertisements that speak directly to the consumer in public settings | about 24 works, "advertising that finds you" | B
+- Mobile Advertisements (2006): Advertisements presented in mid-air in public spaces | about 24 works, "advertising that finds you" | B
+- Pocket-Sized Ad-Blocker (2006): A device that prevented targeted advertisements from reaching you | about 24 works, "advertising that finds you" | K
+- Projection Commercials (1974): A three-dimensional advertisement that is placed in your path in a public plac | about 24 works, "advertising that finds you" | B
+- Retinal Projection (1952): A method for projecting advertisements directly on the retina | about 24 works, "advertising that finds you" | B
+- Subliminal Billboards (1963): Enormous outdoor billboards that are totally blank - or are they? | about 24 works, "advertising that finds you" | B
+- Ersatz Window (1969): A display device used in a room without an actual view of the outside; it show | about 22 works, "fake window or room view" | K
+- Parlor Wall (TV Parlor) (1953): The original "big screen TV" takes up an entire wall of a room | about 22 works, "fake window or room view" | L
+- Polarized Window (1954): Rather than curtains, use the window to control the light | about 22 works, "fake window or room view" | K
+- Simulacrum Window (1955): A 'window' that provides a realistic outdoor view in an interior room | about 22 works, "fake window or room view" | K
+- Sky Ceiling (1961): Ceilings that consist of large screens, on which are presented images of the s | about 22 works, "fake window or room view" | K
+- Smart Wallpaper (2003): Wallpaper that can sense your mood and provide an appropriate color scheme | about 22 works, "fake window or room view" | L
+- Video Wallpaper (1999): Very thin, large scale display | about 22 works, "fake window or room view" | L
+- Wall Screen (1941): A large size display for video, anchored to a wall, or actually forming the wa | about 22 works, "fake window or room view" | L
+- Window Wavelength (1969): Display's that provide 'views' as if they were windows | about 22 works, "fake window or room view" | K
+- Window-Willie (1956): A robot that cleaned windows by electrostatic repulsion of dust and grime | about 22 works, "fake window or room view" | L
+- Black Cube Teaching Machine (1934): A device that offers recorded images, teaching the user | about 17 works, "learning in sleep or without effort" | L
+- Hypnobioscope (1911): The first fictional reference to sleep teaching | about 17 works, "learning in sleep or without effort" | K
+- Hypnopædia (Sleep-Teaching) (1932): The idea that a person can learn explicit subject matter while sleeping | about 17 works, "learning in sleep or without effort" | K
+- Mnemonic Pulse (1965): A feature of filmbook recordings that helps imprint knowledge on the mind of t | about 17 works, "learning in sleep or without effort" | K
+- Poppins (2002): An android body imprinted with the personality of a Master Nanny | about 17 works, "learning in sleep or without effort" | L
+- Toposcope (1957): A special helmet used in a form of sleep teaching | about 17 works, "learning in sleep or without effort" | K
+- Babel Fish (1979): A living fish which, when placed in your ear, will live there and translate an | about 15 works, "instant translation" | L
+- Battle Language (1965): A special-purpose language designed for both clear communication of informatio | about 15 works, "instant translation" | N
+- Opti-Phone (1939): Yet another name for a videophone | about 15 works, "video call" | L
+- Optophone (Opto) (1931): A video call system | about 15 works, "video call" | L
+- Phonotelephote (1889): A means of transmitting and receiving both voice and picture for a personal co | about 15 works, "video call" | L
+- Picphone (1974): A small telephone that has a screen to show pictures | about 15 works, "video call" | L
+- Polycarbon Phone Screen (1986): A telephone that provides videophone capability using a very thin screen that | about 15 works, "video call" | L
+- Telephot (1911): A device that combined the functions of telephone and television; a phone with | about 15 works, "video call" | L
+- Telephotography (1931): Sending pictures over a distance, displaying them on a vast screen | about 15 works, "video call" | L
+- Television 'Phone (1930): A video call | about 15 works, "video call" | L
+- Translation Program (1993): A computer program that translates speech from one language to another, in rea | about 15 works, "instant translation" | L
+- Translatophone (1901): A device that performs mechanical translation of one language into another | about 15 works, "instant translation" | L
+- Translator Discs (1970): Wearable devices that wirelessly connected to a speech translation computer | about 15 works, "instant translation" | L
+- Video Communicator (1909): A device that carried both voice and image, letting the two parties see each o | about 15 works, "video call" | L
+- Videophone (1928): A person-to-person communication device offering sight as well as sound | about 15 works, "video call" | L
+- Viewphone (1932): Comm that provided both sound and video | about 15 works, "video call" | L
+- Visiphone (1930): Visual as well as audio communication | about 15 works, "video call" | L
+- Zoom Call Visaphone System (1915): An amazingly early description of a modern zoom call on a big screen monitor | about 15 works, "video call" | L
+- Dream Park (1981): A vacation theme park in which the visitors participated fully in the differen | about 11 works, "chosen, shared or recorded dreams" | G
+- DreamTime Scleral Contact Lenses (1992): Full-size contact lenses that can provide an augmented reality view | about 11 works, "chosen, shared or recorded dreams" | L
+- Lucid Dreamer (1999): A machine that guarantees productive REM (rapid eye movement) sleep, and there | about 11 works, "chosen, shared or recorded dreams" | K
+- Peeper (1957): A device that unlocked the dreams and fantasies inherent in the user's brain | about 11 works, "chosen, shared or recorded dreams" | G
+- Electrosecretary (1961): An automatic transcription device | about 10 works, "speech to text / text to speech" | L
+- Lecton (1961): A device that would read aloud an electronic text book | about 10 works, "speech to text / text to speech" | L
+- Live Memo (1964): A paper memo or short letter that reads itself and can even argue with or exho | about 10 works, "speech to text / text to speech" | T
+- Memo-Voice (1959): Paper memos that read themselves out loud | about 10 works, "speech to text / text to speech" | T
+- Speakwrite (1948): A dictation machine that also transcribes the speech into typed words | about 10 works, "speech to text / text to speech" | L
+- Verse Transcriber (1971): A device that would produce perfect poetry, given the necessary parameters | about 10 works, "speech to text / text to speech" | A
+- Mood Organ (1968): A device which allows you to dial the mood you would like to have | about 8 works, "mood on demand" | K
+- Adjustable Television (1964): A television that allowed viewers to adjust the content of political speeches | 1 work | L
+- Aggressive-Response Service (1998): An answering service with an attitude | 1 work | A
+- Air Blast (1940): An air dryer for personal use | 1 work | L
+- Airboarding (2007): Typing in thin air to input characters into a computer | 1 work | N
+- Answerboard (2006): A forum or computer meeting location with experts on a particular topic | 1 work | L
+- Arachnofiber Uniforms (1992): Remarkable attire for a pizza delivery person; but given the violence of near | 1 work | N
+- Artificially Produced Speech (1938): Speech produced by mechanical means, rather than with vocal chords | 1 work | L
+- Associators (1948): Computer system finds correlations | 1 work | A
+- Atomician Sign Language (1948): Specialized sign language used by those who work with atomics | 1 work | N
+- Automated Hotel Reservation (1941): A hotel that did not use clerks; a self-service hotel | 1 work | L
+- Automated Wake-Up Call (1952): A device that provides automated wake-up calls | 1 work | L
+- Automatic-Electric Packing Machine (1911): A device able to pack randomly shaped objects combined into a single package a | 1 work | L
+- Automaton Lawyer's Clerk (1844): An autonomous clerk to lawyers | 1 work | A
+- Autosecretary (Autosec) (1990): A software agent able to accept your query and then seach the public net for r | 1 work | L
+- Bambakias Hotel (1998): A hotel that wants to exist! It just needs a little help | 1 work | L
+- Big Screen Control (1966): Display content from your personal device on a large shared screen | 1 work | L
+- Biosoft (1986): A biography that includes actual life experience from the subject; a biographi | 1 work | P
+- Black square (1981): A device for secret communication | 1 work | P
+- Blacknet (2007): An antisocial networking site | 1 work | P
+- Briefcase Computer (1977): A portable computer workstation | 1 work | L
+- CIC Virtual Earth (1992): A software application that presents detailed information about the Earth | 1 work | L
+- Caller Contact List (1966): A list of callers kept on the phone instrument | 1 work | L
+- Capillotomer (1942): An automatic shaving machine | 1 work | L
+- Carson Circuit (1946): A means of distinguishing betweem millions of different information sources - | 1 work | A
+- Cartograph (1936): A device that shows you a record of your travels - a GPS readout | 1 work | L
+- Celestial Armamentarium (1962): A small crystal planetarium, in which the stars and planets surrounding Aerlit | 1 work | L
+- Chest Disc (1928): A voice activated wireless transmitter | 1 work | N
+- Cinematophote (Blue Optic Plate) (1909): The first reference to a tablet-sized, handheld screen | 1 work | L
+- Communication Disk (1931): A wearable device that told the time as updated from a central source | 1 work | T
+- Communinet (1965): A public data network.i | 1 work | L
+- Computational Textile (2005): Wearable computer sensors | 1 work | L
+- Counselor (1952): An electronic source of advice for humans | 1 work | A
+- Credibility Rating (1990): How believable are your blog posts? your emails? your tweets? | 1 work | P
+- Credit Card (1888): A simple card that is used in place of money | 1 work | L
+- DVD/VCR (Entertainment Player) (1899): A device that accepts stored moving picture entertainment and makes it availab | 1 work | L
+- Dashboard TV (1955): A television placed in the dashboard of your car or similar vehicle | 1 work | L
+- Data Tiles (2002): Transparent panes that contain data and programs | 1 work | L
+- Data-Retrieval Programs (1990): Programs that searched the Net for specific information | 1 work | A
+- Datacase (1984): A portable suitcase, containing useful electronics for the mobile business-per | 1 work | L
+- Datapack (2001): A compact device for carrying data | 1 work | L
+- Delphi Pool (1975): A large group of people used as a statistical sampling resource; even if the c | 1 work | P
+- Dentata (1992): An anti-rape device | 1 work | N
+- Desk (Personal Computer) (1985): A computer for students | 1 work | L
+- Desk Secretary (1963): A desk with a computerized secretary built into it | 1 work | T
+- Desktop-TV (1998): Video available worldwide, prepared by everyone | 1 work | L
+- Direct Interface (1992): A form of computer interface that inputs text into a computer by thinking | 1 work | N
+- Discorporaphone (1966): For speaking with the electronic dead | 1 work | P
+- E-Sheet (2003): A disposable medium for reading electronic messages | 1 work | L
+- Electric Diaper (1928): A diaper that will indicate when it is wet | 1 work | L
+- Empathy Box (1964): A device which allows a group of people to empathize with a single person (lik | 1 work | P
+- Esper Photo Analysis (1982): A device that can find remarkable levels of detail from a photograph | 1 work | K
+- Fieldstim (1985): A device that used stimulation of a large skin area to impart images to the us | 1 work | N
+- Filmag (1943): A video magazine | 1 work | L
+- Finger Watch (1951): A ring that contains a working timepiece and a display | 1 work | L
+- Flash Crowd (Flash Mob) (1972): What you call a group of people who suddenly appear at an interesting location | 1 work | P
+- Flavor-Capsule (1952): A small pill used to turn ordinary water into a flavored beverage | 1 work | L
+- Flexible Car Map (1994): A nonrigid map that extrudes from the dashboard of a car when needed | 1 work | N
+- Flexible Wall Sheet Display (1958): A large clear sheet that displays information | 1 work | L
+- Floating Booths (1967): Comfortable bar booths that float around and come together for conversation | 1 work | U
+- Folding Terminal (2022): A computer that unfolds itself for use | 1 work | N
+- Forward Warehousing (2019): Using the trunks of cars as little warehouses | 1 work | B
+- Generate New Phone Number (1984): A software program that creates a new phone number for each call | 1 work | L
+- Giant Flat Panel Display (1936): Movie screen-sized flat panel display for live televised images | 1 work | L
+- Green Bullet (1953): A very compact (for 1950) radio transceiver, worn in the ear like a hearing ai | 1 work | L
+- Hand Telegraph (Texting) (1889): A means of sending and receiving text messages from a small instrument | 1 work | L
+- Handbag Computer (1974): Device capable of carrying on your conversation for you | 1 work | A
+- Handipad (2003): An electronic tablet for information browsing | 1 work | L
+- Hanky Bush (1990): A plant with leaves grown to resemble common, multipurpose tissues | 1 work | L
+- Headspace (2008): A virtual world in which a person could raise a virtual baby with full haptic | 1 work | P
+- Hearing Aid (1975): A service that allows people to anonymously talk with another person who only | 1 work | P
+- Hive-Sign (1972): Specialized sign language developed by an offshoot of humanity | 1 work | P
+- Humming-Code (1965): A personal communication | 1 work | P
+- Interactive Blackboard (1956): Early description of an interactive display device for lectures and demonstrat | 1 work | L
+- Interactive Video Column (1999): A video display in a chain convenience store that shows random scenes from oth | 1 work | L
+- Interests Profile (1966): An intelligent agent; a software program with your personal tastes on file | 1 work | L
+- Joymaker (1966): A networked personal digital assistant - that really is an assistant | 1 work | A
+- Jumble-Box (1980): A device that jumbles sensory input | 1 work | U
+- Kinetiscope Appliance (1899): A small object that could show a variety of artificially created or extrapolat | 1 work | L
+- Kinotrope (1990): Small bits of painted wood in a grid that spin around to form different pixela | 1 work | G
+- Law Expert System (LEX) (1991): Software capable of rendering a legal opinion | 1 work | A
+- Lawyer Program (1990): Software that could listen to legal argument | 1 work | A
+- Legislation Analyzer (1953): Device analyzes potentially biased bills | 1 work | A
+- Light-Sculpture (1973): A creative work that was both sculpture and light | 1 work | G
+- Logics (1946): Machines that let you request information, and then display it for you on a sc | 1 work | L
+- Logics Service (1946): A networked service that retains all of your personal information, schedules a | 1 work | L
+- Low-Gravity Velodrome (1984): A bicycle track in an orbital resort | 1 work | G
+- Massive Open Learning (1929): Teach using standard videos prepared by the best teachers | 1 work | L
+- Mechanotherapy (1956): A mechanism or device-based therapy that cures (or palliates) alcoholism | 1 work | A
+- Meson Filter (1951): Provides robots with the ability to tell the difference between jokes that pro | 1 work | B
+- Metallic Display Scroll (2010): A rollable video screen | 1 work | L
+- Minimic Film (1965): Very fine message medium | 1 work | B
+- Mnemiphot (1952): A device used to search for information, which is then presented on a convenie | 1 work | A
+- Monobloc Dating System (1998): A kind of pub with unique hardware and software for computer dating | 1 work | P
+- Mook (1997): Computer-based proxy that deals with communication | 1 work | A
+- Motion Capture Suit (1999): A tight fitting garment that uses sensors at various positions to record movem | 1 work | L
+- Motorized Combat Boots (2005): Russian army-surplus self-propelled footgear | 1 work | N
+- Moving Picture Player (1899): A machine that plays recorded pictures back for a single person - a combinatio | 1 work | L
+- Needlecast (2003): A tightbeam transmission of your very being | 1 work | P
+- Networked Telephone Answering Machine (1923): A device that would accept verbal messages and store them for replay from any | 1 work | L
+- Networked World (1899): Very early description of our dependence on technology and communication | 1 work | L
+- Onionskin Transparent Jeans (2011): See-through pants | 1 work | N
+- Online Employability Profile Testing (1966): An online test that determines the best areas in which you might search for a | 1 work | L
+- Online Job Search (1966): Networked assets allow ordinary people to search through nationwide job listin | 1 work | L
+- Padre Booth (1969): Device that provides religious aid and comfort on demand | 1 work | A
+- Pay Per View TV (1929): The broadcast of games and matches to private televisions for a fee | 1 work | L
+- Permanent Skywriting (1953): Non-wispy skywriting letters | 1 work | B
+- Personal Cache (1990): An online data repository used to store personal data | 1 work | L
+- Personalized Fashion Display (1965): A set of displays that show you dressed in different uniforms | 1 work | L
+- Photo Crystal (Cube) (1952): A small handheld display for a picture | 1 work | L
+- Photophone (1918): A device that provided a view of the other booth | 1 work | L
+- Pneumo-Slacks (1943): Pants that make you look beefier | 1 work | U
+- Pocket Display Projector (1971): A pocketsized projector capable of displaying high resolution images so they c | 1 work | L
+- Pocket Projector (1952): A personal device for replaying media | 1 work | L
+- Pocket-Caller (1940): Private communication device that fits in your pocket | 1 work | L
+- Pokkecon (1998): A device tied into a good will network | 1 work | P
+- Post Office (1983): A vault used to store time capsules left by travelers to the past; not your us | 1 work | N
+- Poster TV (1976): This display gives new meaning to the term "flat screen." | 1 work | L
+- Powdered Alcohol (1970): Alcohol in non-liquid form | 1 work | L
+- Primer (1995): A special software program that teaches basic language skills | 1 work | A
+- Projection (1974): A means of projecting your image to a distant place | 1 work | P
+- Reading Machine (1961): A projector which showed text on a screen or the ceiling for easy reading | 1 work | L
+- Reading Plaque (1990): A tablet-sized display for reading | 1 work | L
+- Reading Plate (1954): A flat screen that provided computer output for viewing | 1 work | L
+- Reciprocal Name (1966): A nickname or familiar name used to specify a more completely defined full nam | 1 work | L
+- Relay (1954): A central information system used to coordinate all of human culture and techn | 1 work | L
+- Reporting Machine (1964): A robotic roving reporter | 1 work | B
+- Rhetorizer (1964): A computerized assistant for writers | 1 work | A
+- Rifle Range (Virtual Shooting Range) (1963): Virtual skeet shooting gallery with clay pigeon traps created by aliens | 1 work | G
+- Rocket Racing (1939): Use of reaction mass vehicles for races held within the solar system | 1 work | N
+- SSA Machine (1969): A machine that compares two people for compatibility; it sees sub specie aeter | 1 work | P
+- Saga (1948): You become a part of the great adventures of history | 1 work | G
+- Sandbenders (1996): A highly customized computer system; the opposite of a box from Gateway or Del | 1 work | N
+- Sceneshifter (1954): An automated display device that produced random pictorial presentations | 1 work | L
+- Schrön Loop (1989): Small data storage device; a USB chip that stores terabytes | 1 work | L
+- Screening Software (1991): Rules-based software trained to eliminate spam email | 1 work | L
+- Seashell Radio (Thimble Radios) (1953): Small radios that fit into the ears like hearing aids or ear buds | 1 work | L
+- Selected Melanin Boosting (1984): The only way to get a designer tan | 1 work | N
+- Selective Television (1938): A special kind of 'television' that let the user choose any scene around the w | 1 work | K
+- Self-Satisfied Door (1979): A door that is much more satisfied with its functionality than it has any righ | 1 work | U
+- Sound Analysis (1949): Improving language teaching by showing the waveform of a spoken word or phrase | 1 work | L
+- Speedtalk (1949): A constructed language that uses a single sound to stand for a word, achieving | 1 work | N
+- Spot-Wavex Scrambler (1953): Provides a more personalized experience of television, by letting the announce | 1 work | B
+- Spotcast (1946): A new form of one-to-many communication | 1 work | L
+- Subvocal Input Device (1990): Attached sensors read nerve signals to determine what the user will say next | 1 work | N
+- Suit Designer (1988):  | 1 work | L
+- Talking Pamphlet (1974): An instructional pamphlet that instructs you through ordinary speech | 1 work | N
+- Talking Tape (1998): Adhesive-backed network connection, global positioning, voice synthesis and sp | 1 work | N
+- Tele-Audiovized Meeting (1931): Teleconferencing done right | 1 work | L
+- Telechart (1928): An interactive metal plate upon which were displayed celestial objects for int | 1 work | G
+- Telechronometer (1940): A watch that synchronizes itself to a remote source | 1 work | L
+- Telephonoscope (1882): A device that effectively transmits pictures and sound over long distances | 1 work | L
+- Telestereo (1928): A disk, upon which the projected image of the distant sender appears | 1 work | L
+- Teleview (1929): A device for seeing at a distance | 1 work | L
+- Television Sheet (1929): A large, flat screen television set | 1 work | L
+- Televisiophone (1931): A device that combines picture with sound for personal communication | 1 work | L
+- Tiered Internet (1975): The idea that some forms of Internet network traffic should be given priority | 1 work | N
+- Tik-Talker (1958): A method of scrambling spoken speech for encoded transmission | 1 work | N
+- Time Capsule (1983): A hollow block of metal, impervious to the elements, used by time travelers to | 1 work | N
+- Transmitter Eyes (1977): Closed circuit cameras that provided sight and sound to remote viewers of the | 1 work | N
+- Transparent Flat Panel Display (1936): A fifty-inch flat panel display that is (or can be) transparent | 1 work | L
+- Unichapel (Robotic Confession Booth) (1970): Automated religious confessional with monotone, programmed responses | 1 work | A
+- Universal Dictionary (1954): A machine that provided references to anything known | 1 work | L
+- Universal Technical Consultative Service (1964): Interstellar travel plans calculated, reserved and confirmed | 1 work | A
+- Video-Manicuring Program (1985): Manipulates live video images in real time | 1 work | L
+- Viewplate (1928): A flat panel viewing display | 1 work | L
+- Virtual Keyboard (1966): A keyboard that appears at the right moment in game play | 1 work | L
+- Virtual Kiss (Tactile Net) (1966): A phone-like device that will communicate a kiss in a tactile manner | 1 work | P
+- Virtual Meeting (1996): A meeting space that exists only in a computer; the descendant of today's web | 1 work | L
+- Virtual World Kiss (1981): Kissing mediated by a computer system | 1 work | P
+- Visi-Screen (1938): A display device | 1 work | L
+- Visiplate (1930): A flat screen for viewing remote images | 1 work | L
+- Vistascreen (1953): Large screen entertainment | 1 work | L
+- Visual Report Screen (1955): A device that allows a robot nanny to let the owners view what the robot sees | 1 work | L
+- Vivisector (1990): A program that takes another computer program apart, while it's running, to se | 1 work | N
+- Voice Dialing (1966): Speak the name of the person and call them on the phone | 1 work | L
+- Voice in the Ear (1953): Project a voice or sound to one individual's ears only | 1 work | K
+- Voxcoder (2006): Device for secure communication | 1 work | N
+- Web (Data Network) (1954): An information network | 1 work | L
+- Webcast (1987): A broadcast accomplished over a data network | 1 work | L
+- Whuffie (2003): A system in which one's actions, as perceived by others, directly procure the | 1 work | P
+- Wired Glove Interface Display (2002): A large screen display that uses a wired glove interface | 1 work | L
+- Wireless Access Point (1923): Infrastructure that provides power and wireless communication | 1 work | L
+- XV Wedge (1994): A piece of entertainment that consists of edited real experience | 1 work | L
+- Zero-G Ashtray (1942): An ashtray designed for use on a space station | 1 work | U
+
+## AT&T "You Will", 1993 to 1994 (from its Wikipedia article)
+
+- Check out a whole supermarket cart at once | not counted by the source | N (shop must install)
+- See a doctor from far away | not counted by the source | L
+- Assistant who lives in your computer | not counted by the source | L
+- Meeting in bare feet, by video | not counted by the source | L
+- Cross the country without asking directions | not counted by the source | L
+- Send a fax from the beach | not counted by the source | L
+- Phone call on your wrist | not counted by the source | L
+- Renew driving licence at a cash machine | not counted by the source | B
+- Learn languages with a far-away classmate | not counted by the source | P
+- Read a bedtime story to your child from far | not counted by the source | L
+- Borrow a book thousands of miles away | not counted by the source | L
+- Pay a toll without slowing | not counted by the source | L
+- Watch the film you want when you want | not counted by the source | L
+- Do business in a language you do not speak | not counted by the source | L
+- Watch your home from away | not counted by the source | L
+- Take lessons from faraway places | not counted by the source | L
+
+## Apple Knowledge Navigator 1987, Sun Starfire 1994
+
+- Talking butler that fetches research and calls | not counted by the source | A
+- Agent takes calls and filters your mother | not counted by the source | L
+- Simulation built together during a video call | not counted by the source | N
+- Tablet with speech and touch | not counted by the source | L
+- Desk-wide screen that mixes paper and files | not counted by the source | N
+- Presentation repaired live with search | not counted by the source | A
+
+## Microsoft Office Labs 2019 (2009), Productivity Future Vision (2011, 2015), as described by blogs and PCWorld
+
+- Speak through glass, words appear translated | not counted by the source | L
+- Newspaper on electronic paper that refreshes | not counted by the source | L
+- Card phone that opens into two screens | not counted by the source | L
+- Boarding card that leads you to the gate | not counted by the source | L
+- Fling a picture from tablet to wall | not counted by the source | L
+- Wrist band that unfolds into a phone | not counted by the source | N (hardware)
+- Bendable tablet like a mouse pad | not counted by the source | N (hardware)
+- Shopping list that shows and reorders in the shop | not counted by the source | T
+- Kitchen board that is a touch screen | not counted by the source | L
+- Wall that shows work of distant colleagues | not counted by the source | B
+
+## Philips Vision of the Future 1996 (CHI 97 paper and FutureLapse), more than 300 scenarios, only these published in what was opened
+
+- Family tree frame that gathers photos and letters | not counted by the source | P
+- Living-room Heart that runs all devices | not counted by the source | L
+- Personal wand that obeys your voice | not counted by the source | L
+- Emotion Container: gift with film clip and scent | not counted by the source | P
+- Shiva, one device for all messages and facts | not counted by the source | L
+- Interactive books with touch pages | not counted by the source | L
+- Machine at a concert hands you its recording | not counted by the source | N (bands must install)
+- Portable scanner in the ambulance | not counted by the source | B
+- Make-up and mirror concepts, seen in name only | not counted by the source | U
+
+## MIT home ideas of 1996 (Personal Information Architecture)
+
+- Dryer that sorts your socks | not counted by the source | N (hardware)
+- Flower pot that says what it needs | not counted by the source | L
+- Table that sets itself | not counted by the source | U
+- Tools that put themselves away | not counted by the source | U
+- Shirt that embroiders its design each morning | not counted by the source | U
+- Mirror that runs the house | not counted by the source | L
+- Building blocks that call up real buildings | not counted by the source | G
+- Napkin that passes on your number | not counted by the source | U
+
+## Forbes, 95 executives asked for one wished-for device, 2007
+
+- Phone that works everywhere, the top daily frustration | not counted by the source | L
+- Robot that cleans the house | not counted by the source | L
+- Search engine for lost keys and books | not counted by the source | L
+- Travelling bubble that shuts out noise and dirt | not counted by the source | L
+- Chip that plugs into the brain | not counted by the source | N (surgery)
+- Pill for youth | not counted by the source | X
+- Baggage that is never lost | not counted by the source | L
+- Teleportation | not counted by the source | X
+
+## Pew 2014, own words of US adults: top themes
+
+- Flying car or bicycle | not counted by the source | X
+- Time travel | not counted by the source | X
+- Longer life and cures | not counted by the source | X
+- Robot carer for the old (65 percent against) | order or favourites as shown | B
+- Glasses that always show information (53 percent against) | order or favourites as shown | L
+
+## "35 products not invented yet", AOL, 2025, order of votes
+
+- Zip on a bag of crisps | not counted by the source | X
+- A whole day without one advertisement (no. 2) | order or favourites as shown | K
+- Button on the TV that makes the remote ring (3) | order or favourites as shown | L
+- Scan of the breast without squeezing | not counted by the source | X
+- TV that recognises and mutes commercials (5) | order or favourites as shown | K
+- Sun protection that lasts a month | not counted by the source | X
+- Tooth decay reversed | not counted by the source | X
+- Glasses that name people I have met (9) | order or favourites as shown | K
+- Night vision in the windscreen | not counted by the source | N (hardware)
+- Freeze food in seconds | not counted by the source | X
+- Bottle with a puzzle for the drunk | not counted by the source | U
+- Food replicator | not counted by the source | X
+- Bananas that ripen one per day | not counted by the source | X
+- Mirror that shows the back of the head | not counted by the source | L
+- Code on a for-sale sign leads to the listing | not counted by the source | L
+- Cat toilet that cleans itself | not counted by the source | L
+- Machine that folds clothes | not counted by the source | N (hardware)
+- Car that is easy to fix | not counted by the source | X
+- Robot that clears the yard | not counted by the source | N (hardware)
+- Capsule wardrobe from your measurements | not counted by the source | A
+- Emergency numbers that change with the country | not counted by the source | L
+- Tap that keeps my water temperature | not counted by the source | L
+- Teeth cleaned in seconds | not counted by the source | L
+- Fridge stock with spoilage and recipes | not counted by the source | T
+
+## Ask MetaFilter 382602, "What app do you wish existed?", 2024, favourites in brackets
+
+- CO2 meter warns on my watch (0) | order or favourites as shown | N
+- Wish list of books that knows where to borrow each (2) | order or favourites as shown | T
+- One glowing colour, up or down, for any figure (1) | order or favourites as shown | N
+- Tricorder that scans for life (0) | order or favourites as shown | X
+- Traffic told in minutes, not colours (0) | order or favourites as shown | L
+- Say a title, camera finds the book on my shelf (3) | order or favourites as shown | K
+- Chores of my house, spread by themselves (2) | order or favourites as shown | T
+- G-force graph of theme-park rides (0) | order or favourites as shown | N
+- One copy of each attachment kept in Gmail (0) | order or favourites as shown | N
+- Conspiracy wall with red yarn (3) | order or favourites as shown | L
+- Video an unwanted thing and it is taken away (3) | order or favourites as shown | P
+- Text messages with wild typography (0) | order or favourites as shown | U
+- Camera finds the CDs I lack (0) | order or favourites as shown | N
+- Public toilets with directions and codes (1) | order or favourites as shown | P
+- All bus lines from this spot drawn on one map (0) | order or favourites as shown | L
+- Tell me which of two stops to wait at (0) | order or favourites as shown | N
+- Dead bookmarks replaced by archive copies (1) | order or favourites as shown | N
+- Text a link to my own reading feed (0) | order or favourites as shown | L
+- Type a time stamp with one key (0) | order or favourites as shown | N
+- Keep the route I drew, do not change it (0) | order or favourites as shown | N
+
+## Straight Dope threads on television sound, 2024 and earlier
+
+- Turn down announcers, keep the crowd | not counted by the source | K
+- Remove the laugh track | not counted by the source | K
+- Turn down music under documentaries | not counted by the source | K
+- Hear dialogue clearly | not counted by the source | L
+- Soften an accent I cannot follow | not counted by the source | N
+- TV always starts quietly | not counted by the source | U
+
+## Set aside from the everyday sections of Technovelgy (X, names only)
+
+Aerial Telegraph (1898); Ansible (1966); Argento-Platinoid Dispatch Box (1931); Artificial Intelligence Device (AID) (2000); Babble Machine (1899); Bugged Money (1998); Caleban Contact (1977); Chalf (Quick-Scribe Powder) (1964); Chalf-Memory Stick (1964); Claim Beacon (1969); Command Microphone (1982); Command-Disk (1931); Communicate with Extraterrestrials (1867); Companion Implant (2003); Cosmic Teletype (1938); Cosmograph (1932); Daisy Projector (1932); Dattoo (2009); Diabological Armory (1955); Dictatel (1981); Dirac Transmitter (also Tranceiver or Communicator) (1957); Distrans (1965); Dog Pod Grid (1995); Eccentric Projection (1974); Emissarial Projection (2004); EPR Phone (2009); Etherphone Receiver (1938); Ether-Traffic (1932); Fatline (1989); Fossil Shell Coin (1871); Geosynchronous Satellite (1945); Implanted Comlink (2004); Implanted Tranceiver (1972); Implanted Transceiver Disc (1942); Ingestible Communication Capsule (1934); Instantaneous Communication (1935); Interplanetary Communications Center (1942); Mail-Post Letter-Ball (1828); Mechanical Newsmachine (1955); Menograph (Mind-Writer) (1911); Menslator (1952); Mentophone (1950); Message Cylinder (1965); Message Cylinder (Message Bomb) (1931); Message Tree (1953); Messagecraft (1969); Metal Message In Space (1934); Moratorium (1969); Multiple Sample Voice (1937); Neck-Phone (1955); Open-Air Moving Picture Shows (1917); Optic Television (1984); Phased Acoustical Array (1995); Planetary Telegraphing (1897); Portal (1981); Pray-Machine (1967); Precrime Sleeve Communicator (2002); Preserved Brains (1938); Protophason Amplifier (1969); Psychode (1938); Psycho-Phone (1928); Public Call (1909); Quantum Communications Hub (2004); Reserve Bracelet (1944); Robot Voice (1944); Signal Skin (2004); Sniggertrance (1969); Soft Speaker (1940); Sono-Induction Coils (1937); Spacegram (1931); Space-Phone (1930); Stratovideo (Television Plane) (1950); Sub-Etha Sens-O-Matic (1979); Suction Mail Tube (1951); Sun-Telephone (1897); Talking Nail (1950); Taper (1961); Taprisiot (1977); Taprisiot Monitor Bead (1977); TBR (Talk Between Robots) Circuit (1954); Telaudiogram (1942); Telepath Transmitter (1949); Telescribe (1939); Telucid (1931); Third Eye (2006); Thumper (1965); Trans-Space Transmission (1976); Trumpaphone (1940); Trumps (1970); Ullran Enunciator (1952); Ultra-Communicator (1937); Ultraset (Ultrawave Set) (1939); Ultrawave (1934); Ultrawave Relay or Hyperwave Relay (1951); Ultrophone (1928); Vibrowriter (1934); Voder (1940); Whisper Line (1956); Whispering Gallery (1864); XV (1994); 3D Tank Display (1934); Computer Globe (1946); Computer Table Map (1946); Control Screen (1953); Control-Face (1996); Desktop Flat Panel Intercom (1936); Dimensoscope (1931); Domed Mapviewer (1960); Ego-Likeness (1965); E-paper Hologram (2003); Flat Photo (1989); Fluid Metal Letters (1956); Galactovue (1957); Giant Outdoor Display (1936); Holopad (1978); Holo-Scanner (1977); Hood Hologram (1993); Identificator (1964); Leaf Screens (1990); Ovoid 3D Galactic Model (1953); Photomnemonic Tablet (2008); Prime Radiant (1953); Psycho-Lease Encephalic Gadget (1969); Readout Skin (1992); Reality Graphics (1992); Retinal Vid-Screen (1954); Sights (1995); Solido (1956); Solido Projector (1952); Solidograph (1943); Solidograph-Projector (1948); Spherical Display (2010); Stim-Crib (1994); Tele-Screen (1932); Telesolidograph (1943); Ultra-Light Vision System (1931); Veldt (1951); Video-Glasses (1988); Viewing Tank (1969); Viewscreen Pentagon (1943); Visiglobe (1949); Vision Cube (1969); Wall Panel Status Mosaic (1938); Whologram (1969); Womb Room (1976); Airpolo (1943); Analogue (1956); Antigravity Globe Arena (1966); Dimensino (1961); Droud (1969); Feelies (Feely) (1932); Gravity Whip (1981); Life Chamber (1929); Nipple-Assist (1964); Nullboxing Bubble (1983); Semuta (1965); Sky-Bike (2008); Tasp (1970); Twist-Box (1988); Visi-Sonor (1952); Dental Switchboard (1956); Emblok (1998); Psypyx (1998); Airchair (1988); Boosterspice (1965); Bubblehead (1965); Coffiest (1952); Commuter Cooling Unit (1965); Credit Wake (1989); Depilatory Soap (1952); Dermal Spray (1960); Dermal-Mist Spray (1954); Drinking Bulb (1966); Dustplug (1986); Eloi (1990); External Eyelenses (2003); Free-fall Couch (1989); Fresher (1941); 'Fresher (1949); Glowglobe (1965); Glow-Worm Living (1897); Gnome (1983); Golden Lights (1965); Grass Carpet (1959); Hydropathic bed (1952); Live Carpet (1990); Living Grass Carpet (1961); Magnetic Levitating Bed (2007); Mall (Great City Bazaar) (1888); Manual Closet (1964); Microwave Beamer (1985); Mirrorshades - Surgically Inset Glasses (1984); Moddy (1987); Moon Moth (1976); Napcap Capsule (2000); Perky Pat Layout (1963); Radioactive Coding for Checks (1956); Refreshing Chamber (1940); Remote-Cast Snooper (1965); Resting Pits (1985); Self-Igniter (1949); Self-Lighting Cigarette (1941); Self-Service Cafeteria (1958); Simicolor (1965); Sleeping Plates (1966); Snake Contact Lens (1999); Soot-Extractor Nostril Plugs (Antisoot Plugs) (1952); Steel Drugs (1988); Stimic (1976); Suspensor Chair (1965); Suspensor Lamp (1965); Syrup Sac (1967); Towel (1979); Truffle Skins (1965); Visual Ad (1954); VR Dyslexia (1994); Watercouch (1980); Living Advertising Character (1956); Mediaglyphic (1995); Padloid (1992); Speaker Chips (2003); Trode-Net (1988); Vat Meat (Albert) (1951); Composite Person (1955); Plastex (1962); Stardrive (1953); Olfactory Wakeup Call (2003); Poison Snooper (1965); Diagnostic Sleeve (1993); Hypnoteleset (1952); Odalarm (1977)

@@ -1,4 +1,3874 @@
 # Wikipedia and Wikidata, 2013 to 2026: ledger
 
-name | years | what it did | code
+The register as fetched on 26 December 2026, one line per row: name | years (start-end, "?" where the register gives none) | what it did, in the register's own words | code.
 
+Codes: B business or trade; P worthless unless others join; L lives on; A an assistant does it; U unwanted; T another list or tracker; N narrow; G game, media or content; K keep; K? unsure, looked at; K* dug. A dash means **not judged**: the register gives no description, or none that a rule could read. Those rows were read by name only.
+
+How the codes were given: the names and descriptions were read quickly by eye in lists, about 3,700 of them; the codes K, K?, A, U, T and N were then set by hand, and B, P, L and G mostly by a keyword rule on the register's own description. So a single B, L, P or G may be wrong. Left out, and only counted: rows that are not software or a website (conferences, sweets, phones, Lego sets, television).
+
+
+## Ended 2013
+
+- 1000Memories | ?-2013 | Website | K? (looked at, not dug: heirs exist or an assistant does it)
+- 1Up Network | ?-2013 | American entertainment network | G
+- Academic Commons | 2005-2013 | website, journal published 2005-2013 | G
+- Adobe Distiller | ?-2013 | software application | L
+- Adrenaline Vault | 1995-2013 | defunct video game website | G
+- All About Lizzie | 2012-2013 | no description in the register | -
+- ally | 2010-2013 | defunct website | G
+- AltaVista | ?-2013 | Web search engine (1995–2013) | L
+- Amateur Surgeon Hospital | ?-2013 | 2012 video game | G
+- Apple TV (3rd generation) | 2012-2013 | 3rd-generation Apple home media player | L
+- Askville | ?-2013 | User-driven research site (2006-2013) | P
+- Astrid (application) | 2008-2013 | task management application | T
+- Atlantis (market) | ?-2013 | Darknet market | P
+- Awkward Black Girl | 2011-2013 | web series | G
+- Battlefield Online | 2010-2013 | 2010 free to play video game | G
+- Bebo | ?-2013 | American social networking website | P
+- Bento (database) | ?-2013 | database application | B
+- Bitzi | ?-2013 | no description in the register | -
+- Black Market Reloaded | ?-2013 | Darknet market | P
+- Blinkbox Music | ?-2013 | Former music streaming service | G
+- BlogTV | ?-2013 | Former live-streaming video blog service | G
+- Breakfast Network | ?-2013 | Defunct Singaporean website | G
+- Bullog.cn | 2006-2013 | Chinese blogging website | P
+- BuyMyTronics.com | ?-2013 | no description in the register | -
+- Camino (web browser) | ?-2013 | Discontinued open-source web browser | B
+- Check Mii Out Channel | ?-2013 | 2007 video game | G
+- ClaimID | 2006-2013 | defunct website | G
+- ComicSpace | ?-2013 | Social network and webcomic hosting service | G
+- Connotea | ?-2013 | Online reference management service | N
+- COTOJE.CZ | 2002-2013 | český internetový encyklopedický portál z let 2002-2013 | G
+- Cue (search engine) | ?-2013 | Former company | K (kept, but already judged in another file of this project)
+- DGamer | ?-2013 | Disney online video game service (2008–2013) | G
+- Diary of a Bad Man | 2010-2013 | British comedy drama web series | G
+- Digicam Print Channel | 2008-2013 | Japanese-exclusive downloadable Wii channel | L
+- Dipdive | ?-2013 | Social network | P
+- Directory Database of Research and Development Activities | 1998-2013 | website | L
+- Domino a Kaz | 2011-2013 | television series | G
+- Dragon Ball Online | 2010-2013 | 2010 video game | G
+- DualShock 2 | ?-2013 | no description in the register | -
+- EBuddy | 2003-2013 | discontinued web and mobile based instant messaging service | P
+- Elementgirls.de | 2006-2013 | Von SuperRTL 2006 gegründete Online-Community | P
+- Empires & Allies | 2011-2013 | 2011 social network game by Zynga | G
+- Everybody Votes Channel | 2007-2013 | downloadable software (channel) for Wii | L
+- Evntlive | ?-2013 | no description in the register | -
+- Exposed.su | ?-2013 | website | G
+- Extension:Google Maps | ?-2013 | archived MediaWiki extension | G
+- EZ2ON REBOOT | 2013-2013 | 2013 video game | G
+- Family Guy Online | 2012-2013 | 2012 video game | G
+- Flipnote Hatena | 2008-2013 | Flipnote sharing service for Flipnote Studio | P
+- Flipnote Studio | ?-2013 | Digital application for the Nintendo DSi | K? (looked at, not dug: heirs exist or an assistant does it)
+- Forecast Channel | 2006-2013 | Nintendo Wii software (channel) | -
+- FoxyTunes | ?-2013 | no description in the register | -
+- Fraps | ?-2013 | Screen recording and benchmark utility for Windows | L
+- Freedom Hosting | ?-2013 | Defunct Tor web hosting service | B
+- Fuduntu | ?-2013 | Linux distribution | B
+- FusionFall | 2009-2013 | 2009 video game | G
+- Games for Windows | 2006-2013 | Microsoft brand | L
+- GameSpy | 1999-2013 | American video game company | G
+- GeneTree | 1997-2013 | family history website | G
+- Girlamatic | 2003-2013 | Webcomic subscription service | G
+- Go.com | ?-2013 | Landing page for Disney Internet content | G
+- Google Currents (news app) | 2011-2013 | defunct magazine app for Android | G
+- Google Latitude | ?-2013 | location-aware feature of Google Maps | L
+- Google Play Magazines | 2012-2013 | defunct magazine service | G
+- Google Reader | 2005-2013 | Defunct RSS/Atom feed aggregator formerly operated by Google | L
+- Google Talk | 2005-2013 | Defunct instant messaging service | P
+- Groklaw | ?-2013 | Legal website | G
+- Gwibber | 2009-2013 | instant messaging client | P
+- Hackety Hack | ?-2013 | Ruby programming editor | B
+- Hatena Idea | ?-2013 | idea proposal service operated by Hatena | -
+- Hevre.co.il | 2002-2013 | a former Israeli social media site | P
+- Horror & Fantasy Club | 2009-2013 | Japanese webcomic service | G
+- Hotfile | ?-2013 | File hosting website | P
+- Husbands (TV series) | 2011-2013 | television series | G
+- Hyves | 2004-2013 | social networking site in the Netherlands | P
+- Iceape Internet Suite | ?-2013 | Internet suite based on SeaMonkey | L
+- IGoogle | 2005-2013 | customizable start page or personal web portal by Google | K? (looked at: small panels made to order; another file has them)
+- Inferno Cop | 2012-2013 | Japanese original net animation series | G
+- ipkg | ?-2013 | discontinued lightweight package management system | B
+- Is Anybody Down? | ?-2013 | Non-consensual pornography website | G
+- IsoHunt | ?-2013 | Torrent index site closed 2013 | G
+- JManga | ?-2013 | American manga website | G
+- Jyxo.cz | 2002-2013 | internetový vyhledávač | G
+- La Voz de Barcelona | 2008-2013 | no description in the register | -
+- Lakome.com | 2010-2013 | Independent Moroccan news website (2010–2013) | G
+- LANDpedia | 2006-2013 | Defunct Pokémon wiki, former Portuguese-language member of Encyclopaediae Pokémonis | G
+- Lavabit | ?-2013 | Open-source encrypted webmail service, founded in 2004 | L
+- Libero (web portal) | 1999-2013 | Italian Web portal | L
+- Lolita City | ?-2013 | Defunct child pornography website | G
+- Love in Memory | 2013-2013 | 2014 South Korean television series | G
+- Maqetta | ?-2013 | HTML editor | B
+- Marvel vs. Capcom 2: New Age of Heroes | ?-2013 | 2000 video game | G
+- Menshn | 2012-2013 | defunct social network created by Louise Mensch and Luke Bozier | P
+- Microsoft Messenger service | 1999-2013 | Instant messaging service | P
+- Min Nan Wikiquote | ?-2013 | version linguistique de Wikiquote | -
+- Modern Tales | ?-2013 | Webcomic subscription service | G
+- Mortal Kombat: Legacy | 2011-2013 | television series | G
+- MSN Messenger | 1999-2013 | deprecated instant messaging client | P
+- MSN TV | ?-2013 | Thin client that used a television for display | K? (looked at, not dug: too small a need, or done elsewhere)
+- MTV Overdrive | ?-2013 | ehemaliger Breitband-Videokanal des Musiksenders MTV | G
+- Multiply (website) | ?-2013 | Social networking website | P
+- Máquina de Quadrinhos | 2009-2013 | image-sharing website, (2009–2013) | P
+- NabiscoWorld | ?-2013 | American advergaming website | G
+- NACSIS Webcat | 1997-2013 | bibliographische Datenbank in Japan | B
+- Nawmal | 2007-2013 | Canadian digital-entertainment company | K* (dug (as Xtranormal), candidate 2)
+- Neil's Puppet Dreams | 2012-2013 | American TV series or program | G
+- News Channel (Wii) | 2007-2013 | channel on the Nintendo Wii | -
+- Nintendo Channel | 2007-2013 | online service (2007 – 2013) | -
+- One.lv | 1999-2013 | social website | P
+- OpenSpace.ru | 2008-2013 | website | G
+- Otome High! | 2011-2013 | no description in the register | -
+- pa-us.wikimedia.org | 2007-2013 | former website of Wikimedia Pennsylvania, now abandoned | G
+- Partypeeps 2000 | 2001-2013 | no description in the register | -
+- PC Tools (software) | 1986-2013 | collection of software utlities | -
+- Personal Ancestral File | 1983-2013 | genealogy software | N
+- Picnik | ?-2013 | Photo editing service | L
+- Pixie Hollow (video game) | ?-2013 | 2008 video game | G
+- planetxbox360.com | 2006-2013 | a defunct website with Xbox 360 video game reviews, news | G
+- PlayStation 2 | ?-2013 | Home video game console by Sony | G
+- Pokéteca | 2008-2013 | Defunct Pokémon wiki, former Spanish-language member of Encyclopaediae Pokémonis | G
+- Posterous | 2008-2013 | simple blogging platform started in May 2008 | P
+- Presseurop | 2009-2013 | news website (2009–2013) | G
+- Project V13 | ?-2013 | cancelled video game | G
+- Puffle Launch | 2011-2013 | minigame in Club Penguin, also released as a separate mobile app | G
+- Q117035313 | 2009-2013 | no description in the register | -
+- Q11982335 | ?-2013 | no description in the register | -
+- Q19937646 | 2002-2013 | website | -
+- Q20548775 | 2012-2013 | newspaper | G
+- Q25580404 | 2008-2013 | no description in the register | -
+- Q60379367 | 2006-2013 | no description in the register | -
+- Q6622298 | 2001-2013 | website | -
+- RIA Novosti | 1941-2013 | state-operated domestic Russian-language news agency | G
+- SchülerVZ | ?-2013 | former online community platform for students | P
+- Scooby Doo! & Looney Tunes Cartoon Universe: Adventure | 2014-2013 | 2014 video game | G
+- Serializer.net | ?-2013 | Webcomic subscription service | G
+- Shadow Cities | 2010-2013 | 2010 video game | G
+- Sheep Marketplace | ?-2013 | Darknet market | P
+- Silk Road (marketplace) | ?-2013 | 2011–2013 darknet market | P
+- Simtel | 1993-2013 | Software archive | G
+- Slando | 2006-2013 | website | G
+- Smolt (Linux) | ?-2013 | Computer program | B
+- SoftLayer | 2005-2013 | cloud computing provider | B
+- Spinner (website) | ?-2013 | Defunct music and entertainment website | L
+- Spring.me | ?-2013 | Defunct American social networking service | P
+- Star Wars 1313 | ?-2013 | cancelled Star Wars action-adventure video game | G
+- Stickam | ?-2013 | Live-streaming video website | G
+- Stories from 311 | 2012-2013 | 日本の漫画 | -
+- Strip Search (web series) | 2013-2013 | reality web series produced by Penny Arcade | G
+- SuperFuckers | 2012-2013 | American TV series or program | G
+- Tamagotchi Town | ?-2013 | 2006 Browser game | G
+- Team AlexandriZ | ?-2013 | website | G
+- TeamXbox | ?-2013 | Gaming media website | G
+- Teknoscape | ?-2013 | Australian electronic dance music website | L
+- The Daily Green | 2007-2013 | no description in the register | -
+- The Guild (web series) | 2007-2013 | American comedy web series by Felicia Day | G
+- The Oil Drum | ?-2013 | Energy discussion website | G
+- The Plant List | ?-2013 | Encyclopedic list of scientific plant names | G
+- The Punch (Australia) | ?-2013 | News website | G
+- The WB | ?-2013 | American television network (1995–2006) | G
+- TheSims2.com | 2004-2013 | The Sims 2 website | G
+- Thing X | ?-2013 | no description in the register | -
+- Toonix | 2010-2013 | 2010 Video Game | G
+- Toontown Online | 2003-2013 | 2003 video game | G
+- Toro Station | 2006-2013 | 『まいにちいっしょ』『週刊トロ・ステーション』内のコンテンツ | -
+- Track | 1996-2013 | web search engine | L
+- Trama Virtual | 2002-2013 | site | G
+- Turntable.fm | ?-2013 | Website | G
+- TV Guide Plus | ?-2013 | Discontinued electronic program guide service | B
+- U-Telemarket | 1983-2013 | ancien cybermarché | -
+- uboot.com | 1999-2013 | former online community / social network | P
+- UGO Networks | 1997-2013 | American website (1997, last updated 2013) | G
+- Urtak | ?-2013 | Former Public Opinion Website | G
+- User Metrics | 2012-2013 | former Wikimedia tool (2012-2013) | G
+- Utopia | 2013-2013 | Online Trading space | -
+- Vdio | ?-2013 | 2013 Internet television service | G
+- Virb | ?-2013 | former web template website | P
+- Vote for the Worst | ?-2013 | Entertainment website that encouraged voting for poor performers | P
+- Warhammer Online: Age of Reckoning | 2008-2013 | 2008 video game | G
+- Web Comic High! | 2008-2013 | Japanese webcomic service | G
+- Web-log.nl | 2003-2013 | Dutch blogging platform | P
+- Webcomics Nation | 2005-2013 | Webcomic hosting service | G
+- Weekly Toro Station | 2009-2013 | 2009 video game | G
+- Where I've Been | ?-2013 | Social networking application | T
+- Where's My Water?: Swampy's Underground Adventures | 2012-2013 | web series by Disney.com | G
+- WiiConnect24 | 2006-2013 | Internet service for Nintendo's Wii home video game console | G
+- Wikifonia | 2006-2013 | sheet music website, 2006-2013 | N
+- Wikimapy.cz | 2006-2013 | bývalý internetový wiki doplněk portálu mapy.cz | P
+- Wikitech | 2004-2013 | former Wikimedia special project, 2004-2013 | G
+- Windows Home Server | ?-2013 | Home server operating system by Microsoft released in 2007 | B
+- Windows Live Home | ?-2013 | Microsoft web portal from 2005 to 2013 | L
+- Windows Phone 7 | ?-2013 | First generation of Microsoft's Windows Phone mobile operating system | B
+- Windows SideShow | ?-2013 | Former feature by Microsoft | U
+- Xanga | ?-2013 | Defunct blogging and social media site | P
+- Yahoo Kids | ?-2013 | Japanese public web portal | L
+- Yahoo!百科事典 | 2008-2013 | Yahoo! JAPANが2008年11月27日から2013年12月3日まで運営していたオンライン百科事典検索サービス | L
+- YouHaveDownloaded | ?-2013 | Experimental web platform | L
+- YouTube Original Channel Initiative | ?-2013 | Program by Google to bring content to YouTube | B
+- Yug : nezavisimaya gazeta | 1938-2013 | newspaper | G
+- Рамблер-Карты | 2000-2013 | website | G
+
+## Ended 2014
+
+- (My) Immortal: The Web Series | 2013-2014 | no description in the register | G
+- 3615 Usul | 2011-2014 | web-série française sur le jeu vidéo | G
+- Aard Dictionary for Android | ?-2014 | free abandoned offline dictionary app | N
+- AllGame | 1992-2014 | defunct video game database | G
+- Animal Crossing Plaza | ?-2014 | Discontinued social networking service | P
+- Anime Web Turnpike | ?-2014 | Anime and manga web directory | G
+- Ann Arbor Chronicle | 2008-2014 | Digital news site covering Ann Arbor, Michigan | G
+- Argo Online | 2010-2014 | 2010 video game | G
+- atomicgamer.com | 2001-2014 | a defunct website with video game reviews | G
+- Avira AntiVir Sharepoint | ?-2014 | no description in the register | -
+- Azeroth Choppers | 2014-2014 | weekly web series by Blizzard Entertainment | G
+- Bioinformatic Harvester | ?-2014 | defunct bioinformatic meta search engine | B
+- Brothers With No Game | ?-2014 | British Comedy-drama web and Television series | G
+- BrowserChoice.eu | 2010-2014 | website created by Microsoft in March 2010 | L
+- Canvas Networks | 2010-2014 | 2010–2014 American imageboard website | P
+- CAOS Linux | 2003-2014 | Linux distribution | B
+- Cenci Journalism Project | ?-2014 | no description in the register | -
+- ChiliProject | 2011-2014 | software forge | B
+- Chop Chop (franchise) | 2014-2014 | video game series | G
+- CLANG | ?-2014 | cancelled video game | G
+- Comic Earth Star | 2011-2014 | Japanese manga magazine | G
+- Crime Library | ?-2014 | Defunct true crime website | G
+- Crossed | 2013-2014 | Web series about movies | G
+- Dick Figures | 2010-2014 | American adult-oriented animated comedy series | G
+- DJ3K | 2008-2014 | minigame in Club Penguin | G
+- Docking@Home | ?-2014 | BOINC based volunteer computing project researching protein structure | P
+- Dofus Arena | 2010-2014 | 2010 video game | G
+- Doxbin (darknet) | ?-2014 | Defunct document sharing website | P
+- Dragon Eclipse | 2013-2014 | 2013 video game | G
+- ECOST.com | ?-2014 | Former online retailer | B
+- Encyclopedia of Taiwan | 2005-2014 | website | G
+- Endorphin (software) | 2006-2014 | dynamic motion synthesis software package developed by NaturalMotion | -
+- Epinions | ?-2014 | Defunct general consumer review website | P
+- Final Fantasy Tactics S | 2013-2014 | 2013 mobile game | G
+- Find Your FaceMate | ?-2014 | American dating website | P
+- Firebase | 2010-2014 | cloud services provider and app development platform | B
+- Fotopedia | 2009-2014 | former online photo encyclopedia | G
+- Frankenstein, MD | 2014-2014 | American web series | G
+- Fred (YouTube) | 2006-2014 | web series and YouTube channel | G
+- From hand to hand | 1992-2014 | the popular Russian newspaper of announcements | G
+- Games for Windows – Live | ?-2014 | online gaming service | G
+- GMX Multi Messenger | 2006-2014 | instant messenger software and application launched by the German webmail provider GMX | L
+- Golf World | 1947-2014 | golf magazine | G
+- Google Chrome Frame | 2009-2014 | plug-in designed for Internet Explorer based on the open-source Chromium project | B
+- Google Ejabat | 2009-2014 | Arabic-language question-and-answer service by Google | P
+- Google Questions and Answers | 2007-2014 | free knowledge market offered by Google | A
+- Google Schemer | ?-2014 | To-do list system | T
+- Graphic.ly | ?-2014 | Defunct website | G
+- Gunshow (webcomic) | 2008-2014 | 2008 American webcomic | G
+- Hatena Album | 2012-2014 | image sharing service operated by Hatena | P
+- Hatena Coco | 2010-2014 | location sharing service operated by Hatena | P
+- HitBliss | ?-2014 | no description in the register | K? (looked at, not dug: too small a need, or done elsewhere)
+- Hotot (program) | ?-2014 | micro-blogging desktop client | P
+- House News | 2012-2014 | Hong Kong news website | G
+- Hungry Wolf | 2012-2014 | Flipnote animated short series | G
+- Ignis Lore:soul bringer | 2010-2014 | massively multiplayer online role-playing game | G
+- Itsmy | ?-2014 | Mobile gaming network with global user base | G
+- IWiW | 2002-2014 | defunct Hungarian social networking web service | P
+- Joystiq | 2004-2014 | video gaming blog | G
+- Jump Jupiter | 2009-2014 | 2009 video game | G
+- Justin.tv | 2007-2014 | Defunct live-streaming platform (2007-2014) | G
+- Koolmuzone | ?-2014 | Pakistani music website | L
+- Lego Teenage Mutant Ninja Turtles | ?-2014 | Lego series | G
+- Lexbase | ?-2014 | Swedish website and database | B
+- Lockerz | ?-2014 | Social commerce website | P
+- LucidDB | ?-2014 | open-source database package | B
+- Là-bas si j'y suis | 1989-2014 | radio program on France Inter from 1989 to 2014 and online media | G
+- Mac OS X Snow Leopard | ?-2014 | 2009 operating system version | B
+- Macworld | 1984-2014 | magazine and website dedicated to Apple products | G
+- Malviviendo | 2008-2014 | television program | G
+- Marble Hornets | 2009-2014 | YouTube web series | G
+- Me2day | 2007-2014 | South Korean micro-blogging platform | P
+- Memoria Pichilemina | 2013-2014 | Chilean cultural website | G
+- Messiah | 2013-2014 | Israeli internet series | G
+- Mevio | ?-2014 | American internet entertainment network (2004–2014) | G
+- Microsoft Flight | ?-2014 | Flight simulation video game by Microsoft Studios | G
+- Microsoft Office 2003 | 2003-2014 | office suite by Microsoft | L
+- Mitsuba | ?-2014 | computer graphics software | L
+- MOBTV | ?-2014 | Television channel | G
+- Mochi Media | ?-2014 | Games network | G
+- Monkey Quest | 2011-2014 | 2011 video game | G
+- Mozilla Raindrop | ?-2014 | messaging application | K? (looked at, not dug: too small a need, or done elsewhere)
+- My Opera | ?-2014 | no description in the register | P
+- MyDaughter | ?-2014 | British parenting website | G
+- Mō Hitotsu no Mirai o. | 2013-2014 | Japanese original net animation series | G
+- Ness Computing | ?-2014 | no description in the register | -
+- Netropolitan Club | ?-2014 | American social network | P
+- New 7 Wonders Cities | ?-2014 | 2011–2014 polled list of global cities | -
+- Newsweek Argentina | 2006-2014 | Argentine monthly news magazine | G
+- Nintendo Wi-Fi Connection | 2005-2014 | Online multiplayer gaming service (2005–2014) | G
+- Orkut | 2004-2014 | social networking site owned and operated by Google | P
+- PALGN | 2003-2014 | defunct Australia based video game news and reviews website | G
+- Patch-Tag | 2009-2014 | website | G
+- PcAnywhere | 1986-2014 | remote administration software | L
+- PHP 5.3 | 2009-2014 | version of programming language | B
+- PlayStation Portable | ?-2014 | Handheld video game console by Sony | G
+- Postini | 1999-2014 | discontinued American e-mail security service | L
+- Poucraft | 2014-2014 | Spanish web series | G
+- Q117035388 | 2001-2014 | no description in the register | -
+- Q12376780 | 2005-2014 | Estonian website | -
+- Q18693735 | ?-2014 | website | -
+- Q20623250 | ?-2014 | no description in the register | -
+- Quizilla | 2002-2014 | no description in the register | -
+- Remnants of Skystone | 2010-2014 | 2010 video game | G
+- Rev3Games | ?-2014 | Television channel | G
+- Samaritans Radar | ?-2014 | Former Twitter-based service | U
+- ShiftyLook | ?-2014 | American webcomic company | G
+- ShrekChan | ?-2014 | no description in the register | -
+- Skype Qik | 2014-2014 | video messaging service from Skype | P
+- Solar News Channel | ?-2014 | Defunct Television network in the Philippines | G
+- Sparktop | ?-2014 | American website for children with learning disabilities | G
+- Spickmich | 2007-2014 | Jugend-Zeitschrift | -
+- Springpad | 2008-2014 | defunct task management application | K* (dug, near miss)
+- Submissions Only | 2010-2014 | American TV series or program | G
+- TenPages.com | ?-2014 | Dutch Website for Books | G
+- TerraWorld | 2002-2014 | video game | G
+- That Guy with the Glasses | 2008-2014 | American internet reviewer website | P
+- The Global Mail | ?-2014 | Multimedia site for longform and project-based journalism | G
+- The Misfortune of Being Ned | 2013-2014 | US web series | G
+- The Morning After (web series) | 2011-2014 | Hulu original web series that premiered on January 17, 2011 | G
+- TimeFor.TV | 2009-2014 | International online TV guide with program overviews for over 2,000 TV channels | G
+- Tipo | 2003-2014 | former Israeli web portal | L
+- Toki Pona Wikisource | 2007-2014 | closed Wikimedia project | G
+- totalplaystation.com | 1999-2014 | website with video game reviews | G
+- Tout (company) | ?-2014 | Social networking service and microblogging service (2010–2014) | P
+- Tuga | ?-2014 | Linux distribution | B
+- Turma do Chico Bento (video game) | 2012-2014 | 2012 video game | G
+- TwitPic | ?-2014 | Archived service allowing Twitter picture posting | G
+- Ubuntu One | ?-2014 | Cloud service operated by Canonical Ltd. | L
+- UltimatePoker.com | ?-2014 | American poker website | G
+- Utopia (marketplace) | ?-2014 | Former darknet market | P
+- Video Game High School | 2012-2014 | web series | G
+- Videogum | ?-2014 | Pop culture Blog | G
+- Wallflowers (web series) | 2013-2014 | US television program | G
+- Web Therapy | 2008-2014 | web series | G
+- Wikipedia:Toolserver | ?-2014 | former Wikimedia project | G
+- Windows CE 5.0 | ?-2014 | Embedded operating system by Microsoft released in 2004 | B
+- Windows XP | 2001-2014 | 2001 Microsoft operating system version | B
+- World of the Living Dead | 2014-2014 | 2014 video game | G
+- Wreckamovie | ?-2014 | no description in the register | P
+- WTF Is...? | 2010-2014 | first impression video game review web series hosted by the British video | G
+- WWE Classics on Demand | ?-2014 | WWE subscription television program | G
+- XSight | ?-2014 | discontinuted software for qualitative data analysis | B
+- Ya.ru | 2007-2014 | social networking service | P
+- Yahoo Directory | 1994-2014 | web directory | L
+- Yahoo Music Radio | ?-2014 | Internet radio service | G
+- Yahoo Voices | ?-2014 | Former division of Yahoo! that focused on online publishing | L
+- Блоги@Mail.Ru | 2005-2014 | website | L
+- Файлы@Mail.Ru | 2008-2014 | Сервис файлообмена | L
+- 戀愛細胞 | 2014-2014 | 2015 South Korean television series | G
+
+## Ended 2015
+
+- 0x10c | ?-2015 | sandbox science fiction video game | G
+- 43 Things | 2005-2015 | social networking website | T
+- 9TV | ?-2015 | Defunct commercial television network in the Philippines | G
+- :Dryvrs | 2015-2015 | no description in the register | -
+- A Girl Who Sees Smells | 2013-2015 | webtoon series (2013-2015) | G
+- ABC@Home | ?-2015 | Non-profit BOINC based volunteer computing project | P
+- Adult Swim Video | 2004-2015 | 2004 Video on demand Website | G
+- AfterElton.com | ?-2015 | no description in the register | -
+- Angry Birds Stella | ?-2015 | 2014 video game | G
+- Aperture (software) | ?-2015 | photo editing and management computer program | B
+- Autodesk Ecotect Analysis | ?-2015 | environmental analysis tool that allows designers to simulate building performance | B
+- AutoProxy | ?-2015 | proxy extension for Firefox and Icecat | -
+- Avira AntiVir Premium Version 10 | ?-2015 | version of Avira AntiVir Premium | -
+- Avira AntiVir Professional Version 10 | ?-2015 | version of Avira AntiVir Professional | -
+- Avira AntiVir Professional Version 2012 | ?-2015 | version of Avira AntiVir Professional | -
+- Avira AntiVir Server Version 10 | ?-2015 | version of Avira AntiVir Server | B
+- Avira Internet Security 2012 | 2011-2015 | antivirus edition developed by Avira for private use | B
+- AyosDito.ph | ?-2015 | no description in the register | -
+- Baidu Yi | ?-2015 | Mobile operating system | B
+- BAM-Portal | 2001-2015 | deutsches Kulturportal | L
+- Barbie: Life in the Dreamhouse | 2012-2015 | 2012 CGI online web series by Mattel themed after the Barbie franchise | G
+- BarentsObserver | 2002-2015 | former Norwegian online newspaper | G
+- Battlefield Heroes | 2009-2015 | 2009 free to play video game | G
+- Beats Music | ?-2015 | Online music streaming service | G
+- BebaPay | ?-2015 | Electronic ticketing platform | L
+- Beep (soft drink) | ?-2015 | Canadian beverage brand | -
+- Blip.tv | ?-2015 | American media platform for web series | G
+- Bonsai | ?-2015 | CVS code management system | B
+- Brain Age Express: Sudoku | 2009-2015 | 2009 video game | G
+- CapGeek | 2009-2015 | Canadian hockey website | N
+- ChatON | 2011-2015 | global mobile communication service introduced by Samsung Electronics in September 2011 | -
+- Clewwa | 2008-2015 | Search Engine | L
+- Clix (website) | ?-2015 | Defunct Portuguese website | G
+- Club Nintendo | ?-2015 | Defunct customer loyalty program by Nintendo | B
+- CNBCe.com | ?-2015 | no description in the register | -
+- Cokemachineglow | ?-2015 | Canadian music webzine | G
+- Cotonete | ?-2015 | Portuguese online radio service | G
+- CrunchBang Linux | 2008-2015 | Linux distribution | B
+- Cálico Electrónico | 2004-2015 | web comic series | G
+- Dance Showdown | 2012-2015 | American TV series or program | G
+- Danganronpa: Unlimited Battle | 2015-2015 | Japanese action video game | G
+- Dead Island: Epidemic | 2014-2015 | cancelled 2014 MOBA video game | G
+- Deathswitch | ?-2015 | no description in the register | -
+- Dive In | 2014-2015 | defunct gaming service | G
+- Do Not Track (film) | 2015-2015 | 2015 web documentary directed by Brett Gaylor | -
+- Docstoc | ?-2015 | Defunct electronic document repository and online store | B
+- European Research Papers Archive | ?-2015 | Online database of research about European integration | B
+- Everyday | 1999-2015 | Estonian web portal | L
+- Evolution (marketplace) | ?-2015 | Former darknet market | P
+- Exo Next Door | 2015-2015 | South Korean web series | G
+- Extension:Wikibase Query | 2013-2015 | archived MediaWiki extension | G
+- Foinse | ?-2015 | Irish language newspaper | G
+- FriendFeed | 2007-2015 | real time RSS and social news aggregator | P
+- Friendster | 2002-2015 | social gaming site | G
+- GameTap | 2005-2015 | online video game service | G
+- Gather.com | ?-2015 | Defunct American social network website | P
+- Gayle | 2012-2015 | American web series | G
+- Geoloqi | 2010-2015 | website | G
+- German Medical eLibrary | 2009-2015 | Shut down digital library | G
+- Girl/Girl Scene | 2010-2015 | US television program | G
+- Girls With Slingshots | 2004-2015 | webcomic | G
+- Gitorious | 2008-2015 | société produisant un site et code de forge logicielle libre utilisant git, | G
+- Glbtq: An encyclopedia of gay, lesbian, bisexual, transgender, and queer culture | 2003-2015 | encyclopedia of gay, lesbian, bisexual, transgender and queer culture | G
+- Global Electronic Music Marketplace | ?-2015 | no description in the register | -
+- GNU Queue | ?-2015 | a 2000s-era load balancing and parallel processing system with a simplified in-line | -
+- Google Flu Trends | 2008-2015 | former web service operated by Google | N
+- Google Helpouts | 2013-2015 | online collaboration service from Google | K? (looked at, not dug: too small a need, or done elsewhere)
+- Google Moderator | ?-2015 | Google service (2008–2015) | L
+- Grantland | 2011-2015 | sports and pop culture website founded by Bill Simmons and owned by | G
+- GreenCine | ?-2015 | Defunct online DVD rental service | B
+- GreenCine Daily | ?-2015 | no description in the register | -
+- Grooveshark | 2006-2015 | Defunct web-based music streaming service | G
+- Hatsune Miku: Live Stage Producer | 2012-2015 | 2012 video game | G
+- Hawaii Health Connector | ?-2015 | health insurance marketplace | P
+- Heroes Reborn: Dark Matters | 2015-2015 | web series | G
+- Homestar Runner | 2000-2015 | Flash-animated Internet comedy cartoon series | G
+- HopStop | ?-2015 | Online city transit guide | L
+- Hunting Season (web series) | 2012-2015 | 2012 American web-series | G
+- I Want to Draw a Cat For You | ?-2015 | Online startup company | A
+- Info Exame | 1986-2015 | site web | G
+- IPhoto | ?-2015 | Digital photograph manipulation software by Apple | L
+- IReport | ?-2015 | Citizen journalism initiative by CNN | G
+- Is It A Good Idea To Microwave This? | 2007-2015 | web series showing the results of microwaving items | G
+- Justice League: Gods and Monsters Chronicles | 2015-2015 | animated web series | G
+- K: The Lost King | 2012-2015 | 2012 video game | G
+- Kaiten Mutenmaru | 2007-2015 | Japanese webcomic series | G
+- Katamari Amore | ?-2015 | 2011 video game | G
+- KBS網絡電視劇 | 2015-2015 | 2015 South Korean television series | G
+- Kids' WB | ?-2015 | American children's programming block | B
+- Kipo | 2015-2015 | webcomic | G
+- Life In Additional Time | 2015-2015 | 2015 web series | G
+- Light Kingdom | 2008-2015 | website | G
+- loadedinc.com | 2002-2015 | a defunct website with video game reviews, news | G
+- Magharebia | 2008-2015 | defunct news website of the Maghreb region operated by the United States | G
+- Makai Picnic | 2015-2015 | 2015 video game | G
+- ManyEyes | 2007-2015 | Data visualization software | B
+- MasterPlex QT | ?-2015 | curve-fitting software | -
+- MasterPlex ReaderFit | ?-2015 | Software | L
+- Microsoft InfoPath | ?-2015 | Microsoft Office suite application to design rich XML-based forms | L
+- Mindie | 2013-2015 | application de partage de vidéos musicales | L
+- Mistergooddeal | 2000-2015 | site de commerce en ligne | G
+- modojo.com | 2005-2015 | a defunct website with video game reviews, news | G
+- Moving | 2015-2015 | webtoon by Kang Full | G
+- Netlog | 2004-2015 | Belgian social networking website | P
+- Night School: The Web Series | ?-2015 | British web series based on CJ Daugherty's book series | G
+- Nintendo Video | 2011-2015 | Defunct video streaming application | G
+- Nova politsiia | 2015-2015 | Ukrainian comedy web series | G
+- ONE PIECE ドンジャラ | 2014-2015 | 2014 video game | G
+- ONE PIECE 海賊大富豪 | 2013-2015 | 2013 video game | G
+- One Sunny Day | 2014-2015 | South Korean web series | G
+- OneDrive Groups | ?-2015 | Online service by Microsoft | L
+- OnGamers | ?-2015 | Online magazine | G
+- Park Bench with Steve Buscemi | 2014-2015 | web series | G
+- Perfectmatch.com | ?-2015 | Online dating service in Washington | P
+- Photospuren | 2012-2015 | Webseite über historsiche Fotografie und Ahnenforschung | L
+- PHP 5.4 | 2012-2015 | version of programming language | B
+- Playpen (website) | ?-2015 | Darknet American child pornography site | G
+- PlayStation Home | 2008-2015 | Social gaming platform developed by London Studio | G
+- Poupéegirl | ?-2015 | Japanese social networking website | P
+- Presto (browser engine) | 2003-2015 | web browser engine | B
+- Prismatic (app) | ?-2015 | social news curation and discovery app | K* (dug, near miss)
+- Q11854395 | 2005-2015 | no description in the register | -
+- Q11961043 | 2000-2015 | no description in the register | -
+- Q16356433 | 2000-2015 | videohra | -
+- Q56250516 | 2013-2015 | no description in the register | -
+- Q65211044 | 2013-2015 | no description in the register | -
+- Q66622231 | 2003-2015 | no description in the register | -
+- Q94697311 | 2011-2015 | no description in the register | -
+- RaidCall | ?-2015 | gaming VoIP software | G
+- Railo | 2002-2015 | free CFML implementation | -
+- RapidShare | ?-2015 | Online file hosting service | P
+- Rara (service) | ?-2015 | Defunct music streaming media service | G
+- Rdio | 2010-2015 | defunct music streaming service | G
+- Reissued.com | 2014-2015 | US online marketplace for vintage, rare, and one-of-a-kind merchandise 2014-2015 | P
+- RF8 | 2014-2015 | web radio de Radio France (2014-2015) | G
+- Rock macabre | 2015-2015 | television series | G
+- Rockman Xover | 2012-2015 | 2012 video game | G
+- rwikidata | ?-2015 | R package | -
+- Saint Seiya: Soul of Gold | 2015-2015 | Japanese ONA series | G
+- Scribtex | 2009-2015 | online collaborative LaTeX editor | P
+- Secret Message | 2015-2015 | web /TV show | G
+- SecuROM | ?-2015 | Sony DRM software | B
+- Series.ly | ?-2015 | no description in the register | G
+- Shadazzle | 2012-2015 | British comedy web series | G
+- Shift (MSNBC) | ?-2015 | Online streaming network | G
+- Simfy | 2007-2015 | Music subscription service, 2010–2015 | L
+- SkillPages | ?-2015 | Social platform for finding skilled people | P
+- Sky Active | ?-2015 | Interactive features on the Sky Digital TV platform | G
+- Slash (software) | 2001-2015 | the content management software used by website Slashdot | B
+- Smash Land | 2015-2015 | 2015 video game | G
+- Sushi Drop | 2013-2015 | minigame in the Club Penguin app | G
+- TextSecure | 2010-2015 | Defunct encrypted messaging app | P
+- The Button (Reddit) | 2015-2015 | experimental meta-game on Reddit.com | G
+- The Rhythm of Fighters | ?-2015 | 2014 video game | G
+- TheBacklot.com | 2005-2015 | Culture website | G
+- Tofu (web series) | 2015-2015 | 2015 British online documentary series created by Russell T Davies | G
+- Toro's Friend Network | 2011-2015 | a video game | G
+- Trove (app) | ?-2015 | social news aggregation web and mobile application | P
+- Try to Fight! | ?-2015 | no description in the register | -
+- TVF Pitchers | 2015-2015 | web series | G
+- Tvtag | ?-2015 | Social networking website and mobile app | P
+- Valleywag | ?-2015 | Gawker Media blog | G
+- Video Game Fun Club | 2007-2015 | website | G
+- Videolog.tv | ?-2015 | no description in the register | -
+- We Broke Up (web series) | 2015-2015 | 2015 South Korean television series | G
+- WeUA | 2014-2015 | website | G
+- What the Cut !? | 2012-2015 | French web series | G
+- wikispot | ?-2015 | defunct wiki-hosting service | P
+- Windows Driver Kit | ?-2015 | Software tool for developing device drivers | B
+- Windows Media Center | 2002-2015 | digital video recorder and media player created by Microsoft | L
+- Windows Mobile 5.0 | ?-2015 | Version of Windows Mobile, released in 2005 | L
+- Windows Server 2003 | ?-2015 | Version of Windows Server, released in 2003 | B
+- Wish Upon the Pleiades | 2015-2015 | Japanese anime television series | G
+- Wuala | 2008-2015 | online storage, file synchronization, versioning and backup service | L
+- Xi3 Piston | ?-2015 | Xi3 Modular Computer | -
+- Xinmsn | ?-2015 | Internet portal featuring Singapore-related content | L
+- Yahoo Philippines | ?-2015 | no description in the register | -
+- Yahoo Pipes | 2007-2015 | web application | K? (looked at: small panels made to order; another file has them)
+- Yfrog | ?-2015 | Defunct online image hosting service | P
+- YP Map | 1999-2015 | disused web map | L
+- Молоток.Ру | 1999-2015 | торговая онлайн-площадка | -
+- みんなでビシバシ | 2014-2015 | 2014 video game | G
+- わグルまスター | 2014-2015 | 2014 video game | G
+- 中国战地2模组资源网 | 2006-2015 | 网站 | -
+- 戦国無双 シュート | 2014-2015 | 2014 video game | G
+- 酷盘 | ?-2015 | Software | -
+
+## Ended 2016
+
+- "L’exploitation" | 2016-2016 | Colloque 2016 "Penser la transformation" | -
+- 't Verschil | ?-2016 | defunct bookstore in Antwerp | G
+- 1080 Nerd Scope | 2015-2016 | Wöchentliches Gaming-Format mit Florian Mundt (LeFloid), Max Krüger (Frodoapparat) und Robin Blase | G
+- AbsolutePunk | ?-2016 | American music website | L
+- Addicted (web series) | 2016-2016 | Chinese drama in 2016 | G
+- Advogato | 1999-2016 | Defunct free software online community | P
+- Agents of S.H.I.E.L.D.: Academy | 2016-2016 | American web-series | G
+- Agents of S.H.I.E.L.D.: Slingshot | 2016-2016 | web series | G
+- Alice Order | 2016-2016 | 2016 video game | G
+- Alien Blue | ?-2016 | iOS application for Reddit (2010–2016) | -
+- Angry Kid | 1999-2016 | British live-action/stop-motion animated television series | G
+- Apache Continuum | 2005-2016 | continuous integration server for building Java-based projects | B
+- Arto | 1998-2016 | defunct Danish social media platform (1998-2016) | P
+- Asphalt Overdrive | 2014-2016 | 2014 video game | G
+- Aupeo | 2008-2016 | internet-radio | G
+- Avira AntiVir Professional Unix/Linux version 3.1 | ?-2016 | version of Avira AntiVir Professional for Unix/Linux | B
+- Avira AntiVir Server Unix/Linux version 3.1 | ?-2016 | version of Avira AntiVir Server for Unix/Linux | B
+- Bad Internet | 2016-2016 | YouTube Premium sketch comedy web series | G
+- BBC Lab UK | 2008-2016 | British science website | K? (looked at, not dug: too small a need, or done elsewhere)
+- BBC Radio Explorer | ?-2016 | no description in the register | K* (dug, candidate 1)
+- Be Positive | 2016-2016 | South Korean web series | G
+- Becoacht.com | ?-2016 | Online platform for sports coaching | G
+- Bibcast 2016 | 2016-2016 | Virtuelle Konferenz | -
+- Bitstrips | ?-2016 | Defunct Canadian media and technology company | K? (looked at, not dug: heirs exist or an assistant does it)
+- Boredat | ?-2016 | Internet message board | P
+- Brotherhood: Final Fantasy XV | 2016-2016 | Japanese original net animation series | G
+- Carmilla (web series) | 2014-2016 | Canadian web series | G
+- ChaCha (search engine) | ?-2016 | Human-guided search engine | A
+- Chinese Muslim Networks | 2003-2016 | Chinese website | G
+- Choco Bank | 2016-2016 | South Korean web series | G
+- Chyrp | ?-2016 | lightweight open-source blogging engine written in PHP | P
+- Club Sunday | 2008-2016 | 日本のオンライン漫画プラットフォーム | -
+- Compete.com | ?-2016 | Defunct American website | G
+- Consensus (website) | ?-2016 | no description in the register | -
+- Copy.com | ?-2016 | defunct cloud service | L
+- Counter-Strike: Source + Garry's Mod | 2006-2016 | video game compilation | G
+- Cure | 2001-2016 | Japanese website | G
+- Cute Overload | ?-2016 | no description in the register | -
+- Death Note: New Generation | 2016-2016 | television series | G
+- Demandware | 2004-2016 | Cloud-based sales software platform developed by Salesforce | B
+- Desura | ?-2016 | defunct video game distribution platform | G
+- Die Иow | 2011-2016 | bande dessinée | -
+- Digital Library from the Meiji Era | 2002-2016 | library in Japan | B
+- Don't Hug Me I'm Scared | 2011-2016 | British web series | G
+- DontStayIn | ?-2016 | Social networking website | P
+- Drugstore.com | ?-2016 | Former internet retailer | B
+- Ed-Inbot | 2004-2016 | no description in the register | -
+- Elder Sign | 2012-2016 | 2012 video game | G
+- European Library | 2005-2016 | web service providing access to resources of national libraries across Europe | B
+- EverQuest Next | ?-2016 | cancelled MMO video game | G
+- Examiner.com | ?-2016 | Former news website | G
+- Exaro | ?-2016 | no description in the register | -
+- EyeOS | 2005-2016 | web-based operating system (free software until version 2.5; proprietary since) | B
+- Firefox OS | 2013-2016 | Linux-based mobile operating system by Mozilla | B
+- Fling | 2014-2016 | defunct messaging app | P
+- Flying Witch Petit | 2016-2016 | Japanese original net animation series | G
+- Freebase (dataset) | 2007-2016 | online knowledge base (2007–2016) | -
+- Friends Reunited | 2000-2016 | portfolio of social networking websites | P
+- Full Screen Mario | 2013-2016 | 2013 browser game created by American programmer Josh Goldberg | G
+- GamePolitics.com | 2005-2016 | blogging site | P
+- gamestyle.com | 1999-2016 | a defunct website with video game reviews | G
+- GameTrailers | 2002-2016 | video game news website | G
+- gamingexcellence.com | 2000-2016 | a defunct website with video game reviews, news | G
+- Gawker | ?-2016 | Defunct blog on celebrities and media | G
+- GMod Tower | 2009-2016 | 2009 video game mod for Garry's Mod | G
+- Go-Go Boy Interrupted | 2014-2016 | American TV series or program | G
+- Gogh, The Starry Night | 2016-2016 | Chinese-South Korean web-drama | G
+- Good Girls Revolt | 2015-2016 | American web-television series | G
+- Google Code | ?-2016 | website | L
+- Google Swiffy | ?-2016 | software tool that converted SWF files to HTML5 | B
+- GoSupermodel | 2006-2016 | website | G
+- Gundam Spirits | 2014-2016 | 2014 video game | G
+- Gunslinger Stratos | ?-2016 | Video game series | G
+- Hibana: Spark | 2016-2016 | Japanese television series | G
+- High-End Crush | 2015-2016 | South Korean web series | G
+- Homestuck | 2009-2016 | webcomic by Andrew Hussie | G
+- Horace and Pete | 2016-2016 | American comedy-drama web series | G
+- Hudson (software) | 2005-2016 | continuous integration tool | -
+- HuffPost Live | ?-2016 | Former video streaming network | G
+- Humortadela | ?-2016 | Site de Humor Brasileiro | G
+- IAd | 2010-2016 | Discontinued mobile advertising platform | B
+- IdeaPad Y series | ?-2016 | Discontinued range of gaming laptops produced by Lenovo | G
+- Idol Connect: Asterisk Live | 2016-2016 | 2016 video game | G
+- Imberbe | 2014-2016 | TV show aired between 2014 and 2016 | G
+- Item Creator | ?-2016 | tool for Wikidata | B
+- ITunes Radio | 2013-2016 | Former Internet radio service by Apple | G
+- IWon | ?-2016 | Defunct charity gaming website | G
+- Joli OS | 2011-2016 | Linux distribution | B
+- Jumping Rabbit | 2015-2016 | 2015 video game | G
+- Kamen Rider Amazons | 2016-2016 | Japanese tokusatsu web drama | G
+- Kamen Rider Megaton Smash | 2015-2016 | Japanese game | G
+- Kaymu Pakistan | ?-2016 | Former Pakistani e-commerce portal | B
+- KET ED | ?-2016 | Former television programming service in Kentucky, United States | G
+- KickassTorrents | ?-2016 | Defunct file-sharing website | P
+- Koyomimonogatari | 2016-2016 | Japanese original net animation series | G
+- Kuro5hin | ?-2016 | Technology-related discussion website (1999–2016) | P
+- La Nueva Provincia | 1898-2016 | Argentinian newspaper | G
+- Lalaloopsy Kitchen | 2015-2016 | cooking web series | G
+- Lego Fusion Town Master | ?-2016 | 2014 video game | G
+- Lego Minifigures Online | 2014-2016 | 2015 video game | G
+- Let's Speak English | 2014-2016 | webcomic created by Mary Cagle | G
+- Letterkenny Problems | 2013-2016 | no description in the register | -
+- level7.nu | ?-2016 | a defunct website with video game reviews, news | G
+- Livemocha | ?-2016 | Defunct online language learning community | P
+- LiveStation | ?-2016 | Former television and radio online distributor | G
+- Loquo | ?-2016 | website | G
+- Love for a Thousand More | 2016-2016 | South Korean web series | G
+- Love is More Than a Word | 2016-2016 | 2016 China web series | G
+- Madan no ou to vinadîsu | 2015-2016 | 2015 video game | G
+- Mailbox (application) | ?-2016 | defunct freeware email management application | B
+- Malaria Control Project | 2006-2016 | BOINC based volunteer computing project | P
+- Matchmaker.com | ?-2016 | Internet dating service | P
+- Microsoft Academic Search | ?-2016 | former academic search engine | B
+- Microsoft Research Maps | ?-2016 | Online repository of US aerial imagery | B
+- Mixcrate | ?-2016 | Defunct online audio distribution platform | B
+- MixRadio | 2007-2016 | online music streaming service | G
+- Mobli | ?-2016 | Former social mobile photo and video-sharing website | P
+- Momokuri | 2015-2016 | Japanese original net animation series | G
+- Mp3skull | ?-2016 | MP3 file sharing website | P
+- Namco Arcade | ?-2016 | 2012 video game | G
+- Nationaal Kompas Volksgezondheid | ?-2016 | no description in the register | -
+- Neon Alley | ?-2016 | American anime streaming website | G
+- Nexus Player | ?-2016 | streaming media player co-developed by Google and Asus | G
+- Nightmare High | 2016-2016 | 2016 Korean web drama series | G
+- No Mario's Sky | 2016-2016 | 2016 video game | G
+- NPT BOOM | ?-2016 | no description in the register | -
+- NTVPara.com | ?-2016 | no description in the register | -
+- Offbeatr | ?-2016 | Pornography website | G
+- Open Source Vulnerability Database | ?-2016 | no description in the register | -
+- Origo | 2007-2016 | Norwegian social media site | P
+- Panfu | ?-2016 | 2007 video game | G
+- Pheed | 2012-2016 | Pay-per-view social media platform | P
+- PHP 5.5 | 2013-2016 | version of programming language | B
+- Picasa | 2002-2016 | former image organizer and image viewer by Google | L
+- Picasa Web Albums | 2006-2016 | image sharing service from Google | P
+- Planet Vader | 2015-2016 | 2015 video game | G
+- Pokémon Prism | ?-2016 | cancelled video game developed by Koolboyman and RainbowDevs | G
+- Pokémon Uranium | 2016-2016 | 2016 fan made Pokémon game | G
+- Pop'n Rhythmin | 2013-2016 | 2013 video game | G
+- Portfolio.com | 2007-2016 | American business website | B
+- Power Soccer | 2005-2016 | 2005 video game | G
+- Princess Connect! | 2015-2016 | 2015 video game | G
+- Project Spark | 2014-2016 | 2014 video game | G
+- Pronoun (publishing platform) | ?-2016 | American book publishing platform | B
+- Psycho Series | 2012-2016 | scripted web series created by McJuggerNuggets | G
+- Q1301260 | 2002-2016 | no description in the register | -
+- Q139973916 | 2003-2016 | no description in the register | -
+- Queer Lala Times | ?-2016 | Online publication in China, 2013–2016 | G
+- QuickTime Player | ?-2016 | software | L
+- Readability (service) | 2009-2016 | service for cleaning up web pages for reading | -
+- RedPanels | 2015-2016 | far-right webcomic | G
+- Roommates (web series) | 2016-2016 | American web series | G
+- Sabrina Online | 1996-2016 | American furry webcomic by Eric W. Schwartz | G
+- Sailor Moon Crystal | 2014-2016 | original net animation series produced by Toei Animation | G
+- Samsung Ativ | ?-2016 | Windows-based personal computers | L
+- Scare PewDiePie | ?-2016 | Web series starring PewDiePie | G
+- SF Signal | 2003-2016 | former blog and fanzine | G
+- Shards of War | 2014-2016 | video game & esports discipline | G
+- Shelfari | ?-2016 | Defunct social cataloging website for books | T
+- Shomi | ?-2016 | Canadian subscription video on demand service | G
+- Sing It! | 2016-2016 | American situation comedy web series created by Benny Fine and Rafi Fine | G
+- SkyScout | 2006-2016 | abandonware consumer electronics astronomical instrument model | N
+- Songza | ?-2016 | Free music streaming and recommendation service | G
+- Sonic Jump Fever | 2014-2016 | 2014 vertical platform game | G
+- Sonic Runners | 2015-2016 | 2015 video game | G
+- Soranet | 1999-2016 | former South Korean pornographic website, known for its illegal and exploitative content | G
+- SoundStudio | 2014-2016 | minigame in Club Penguin, also released as a separate mobile app | G
+- Special Force II | 2013-2016 | 2013 video game | G
+- StarWipe | ?-2016 | Defunct celebrity gossip satirical website | G
+- StickDeath | 1996-2016 | no description in the register | -
+- Street Fighter: Resurrection | 2016-2016 | web series | G
+- Sudden Attack 2 | 2016-2016 | 2016 video game | G
+- TakePart | ?-2016 | no description in the register | -
+- Tape.tv | ?-2016 | Defunct music video streaming provider | G
+- Tay (chatbot) | 2016-2016 | Chatbot developed by Microsoft | A
+- The Brunei Times | 2006-2016 | English-language newspaper published from 2006 to 2016 | G
+- The Fashion (website) | ?-2016 | no description in the register | -
+- The Sound of Your Heart (TV series) | 2016-2016 | 2016 South Korean television series | G
+- The Spoony Experiment | 2007-2016 | internet series | G
+- The Starters | 2006-2016 | comedy series about basketball recorded in audio-only and video formats, released as | G
+- The Toast (website) | ?-2016 | 2013–2016 feminist writing website | G
+- ToileF1.com | 2002-2016 | no description in the register | -
+- Tom Clancy's EndWar | ?-2016 | 2008 video game | G
+- Tomorrow Boy | 2016-2016 | South Korean web series | G
+- Torrentz | 2003-2016 | BitTorrent metasearch engine | G
+- Totally Disappointed | 2016-2016 | Brazilian web series | G
+- Turbo Fast | 2013-2016 | American web television series | G
+- TwitchCon 2016 | 2016-2016 | 2nd iteration of TwitchCon in San Diego, California | -
+- UC网盘 | ?-2016 | Software | -
+- Venere.com | ?-2016 | Online hotel reservation platform | L
+- Vessel (website) | 2015-2016 | Defunct video streaming service | G
+- Vixen (web series) | 2015-2016 | animated web series | G
+- Wake Up, Girl ZOO! | 2015-2016 | original net animation, anime television series directed by Kenshiro Morī | G
+- Warsow (video game) | 2005-2016 | open-source first-person shooter game | G
+- WatWasWaar | 2007-2016 | voormalige website | G
+- WEB Magazine Pokopoko | 2011-2016 | no description in the register | -
+- WebObjects | 1996-2016 | application server and framework for webapps | B
+- What.CD | 2007-2016 | Private BitTorrent tracker (2007–2016) | G
+- WHIH Newsfront | ?-2016 | faux news web series | G
+- White House app | 2010-2016 | official app of the White House | -
+- Wii Street U | 2013-2016 | Google Street View on Wii U | L
+- Windows Home Server 2011 | ?-2016 | Home server operating system by Microsoft released in 2011 | B
+- Windows Phone 8 | ?-2016 | Second generation of Microsoft's Windows Phone mobile operating system | B
+- Witch Hunt | 2014-2016 | a South Korean action-fantasy webtoon by Park So, serialized on Naver Webtoon | G
+- WooYun | 2010-2016 | Defunct Chinese vulnerability disclosure platform | -
+- Xbox 360 | ?-2016 | Microsoft video game console | G
+- XoJane | 2011-2016 | American online women's magazine | G
+- Ya.Online | 2008-2016 | Instant Messenger | -
+- Yahoo Games | ?-2016 | Defunct casual games website | G
+- Yahoo Labs | ?-2016 | Yahoo's research arm | B
+- Yahoo! Japan Talent Database | ?-2016 | website | L
+- Yandex.Dictionaries | 2005-2016 | website | G
+- Zone Téléchargement | 2010-2016 | site de téléchargement direct fermé par les autorités françaises | G
+- スカッズ 最凶の絆 | 2015-2016 | 2015 video game | G
+- 金山快盘 | ?-2016 | Software | -
+
+## Ended 2017
+
+- &美少女 NEXT GIRL meets Tokyo | 2017-2017 | FODで配信された日本のインターネットテレビのドラマ | -
+- 17776 | 2017-2017 | multimedia online speculative fiction narrative | G
+- 24saat.org | ?-2017 | online news website in Azerbaijan | G
+- 360手机卫士极客版 | ?-2017 | Software | -
+- ABCnews.com.co | 2016-2017 | spoof website | G
+- Agent*In | 2017-2017 | German wiki-based online encyclopedia critical of anti-feminism | G
+- AIM (software) | 1997-2017 | Defunct instant messaging service | P
+- AirDine | ?-2017 | no description in the register | -
+- AlphaBay | 2013-2017 | 2014–2023 darknet market | P
+- Alto Mail | ?-2017 | multi-service email client and proprietary email intelligence engine | L
+- Angry Birds Action! | ?-2017 | 2016 mobile game | G
+- Angry Birds Fight! | ?-2017 | 2015 video game | G
+- Anime Network Online | ?-2017 | no description in the register | G
+- AOL Radio | 2001-2017 | Online radio service (1999–2017) | G
+- App.net | 2012-2017 | social networking service (SNS) and microblogging service | P
+- ARA News | 2013-2017 | Arabic online news service | G
+- Asheron's Call | ?-2017 | 1999 video game | G
+- Asheron's Call 2: Fallen Kings | ?-2017 | 2002 video game | G
+- Asia Television | 1957-2017 | television broadcaster in Hong Kong. Now IPP & AP with new investors | G
+- Atta Community | 2012-2017 | website | G
+- Autolist | ?-2017 | former tool for Wikidata | B
+- Azubu | ?-2017 | Former live streaming e-sports website | G
+- Badil | 2014-2017 | Moroccan news website | G
+- Battle Brave | 2015-2017 | 2015 video game | G
+- Battleship Girl | 2016-2017 | mobile game | G
+- BBC Store | ?-2017 | 2015–2017 video on demand store | G
+- Beall's List | 2008-2017 | defunct website listing predatory open-access publishers and journals | G
+- Beme (app) | ?-2017 | Video messaging social network service | P
+- BEWE | 2006-2017 | no description in the register | -
+- Bibcast 2017 | 2017-2017 | Virtuelle Konferenz | -
+- Blitzr | ?-2017 | plateforme musicale | L
+- Bravely Archive: D's Report | 2015-2017 | 2015 video game | G
+- Brink: Complete Pack | 2011-2017 | video game bundle | G
+- Buenos Aires Herald | 1876-2017 | Argentinian newspaper | G
+- Chaos.com | ?-2017 | Former Australian online retailer | B
+- Childs Play (website) | 2016-2017 | child pornography website later operated by Australian police as a sting operation | G
+- Chroma | 2016-2017 | web series about movies | G
+- Clipfish | 2006-2017 | former German video platform | G
+- Cloud Pirates | 2016-2017 | 2016 video game | G
+- Club Penguin | 2005-2017 | Massively multiplayer online game (2005–2017) | G
+- CodePlex | 2006-2017 | web-based collaborative software platform | P
+- Comet on Alnadia | 2016-2017 | 2016 video game | G
+- Con Man (web series) | 2015-2017 | American web series | G
+- Consumerist | ?-2017 | Non-profit consumer affairs website | K? (looked at, not dug: too small a need, or done elsewhere)
+- Critical Role campaign one | 2015-2017 | first campaign of the web series Critical Role | G
+- Daisuki (website) | ?-2017 | Defunct Japanese anime streaming website | G
+- DASHED | ?-2017 | Food delivery service | B
+- Delicious (website) | ?-2017 | Discontinued American social bookmarking web service | P
+- Demae Channel | ?-2017 | Food delivery service for the Wii | B
+- Diapers.com | ?-2017 | Online retailer for baby products | B
+- Dinner with Don | ?-2017 | American web television series | G
+- DMOZ | 1998-2017 | open content directory of Web links established in 1998 | L
+- DNAinfo | ?-2017 | Online news service that focused on New York City and Chicago | G
+- DNIESTER News Agency | 2009-2017 | website | G
+- Docs.com | ?-2017 | public document sharing service from Microsoft | P
+- DSiWare | 2009-2017 | online service by Nintendo | -
+- DualShock 3 | ?-2017 | no description in the register | -
+- Efritin.com | ?-2017 | Nigeria online marketplace | P
+- Ekhanei.com | 2006-2017 | website | G
+- Electric Jukebox | 2014-2017 | British music streaming product | G
+- ExtraTorrent | ?-2017 | Website providing torrent files and magnet links | G
+- F-Spot | ?-2017 | free and open source image manager | -
+- Fatso (service) | ?-2017 | New Zealand media rental service | G
+- FatWallet | ?-2017 | Comparison shopping website | L
+- FFFFOUND! | ?-2017 | Social bookmarking web site | P
+- FileServe | ?-2017 | Defunct file hosting service | P
+- Firebug (software) | ?-2017 | web development add-on for Firefox | B
+- Footballidentity | 2009-2017 | 2009 video game | G
+- FusionFall Retro | ?-2017 | 2017 video game | G
+- Gaikai | ?-2017 | Company which provides technology for the streaming of high-end video games | G
+- Galeries.nl | 2000-2017 | Nederlandse website over kunst | G
+- Garaku no Mori | 2013-2017 | Japanese webcomic service | G
+- Gentoo/FreeBSD | ?-2017 | A free operating system based on FreeBSD | B
+- GhostTunes | ?-2017 | Former online music store and digital library | G
+- Go Princess Go | 2015-2017 | television series | G
+- Good Morning Call | 2016-2017 | Japanese television series | G
+- Google Map Maker | ?-2017 | Collaborative mapping tool | P
+- Google Spaces | ?-2017 | Discontinued mobile app for group discussions and messaging developed by Google | U
+- Gothamist | ?-2017 | New York City–centric blog | G
+- Grams (search) | ?-2017 | Discontinued search engine | L
+- Groove Music | ?-2017 | Microsoft audio player software application | L
+- Guvera | ?-2017 | Former music streaming service | G
+- Half.com | ?-2017 | EBay subsidiary closed in 2017 | -
+- Heat Street | ?-2017 | Former news, opinion, and commentary website | G
+- HipChat | 2010-2017 | web service for internal/private chat | P
+- Hitbox (service) | ?-2017 | Defunct video streaming service | G
+- I Am... | 2017-2017 | 2017 South Korean web series | G
+- Idol Drama Operation Team | 2017-2017 | 2017 South Korean television show | G
+- imhonet.ru | 2007-2017 | website | G
+- Imzy | 2016-2017 | website | P
+- indoona | 2009-2017 | Software | -
+- Ivey League | ?-2017 | Poker training website | G
+- Java.net | 2003-2017 | defunct Java technology related community website with a web-based source code repository | P
+- Jelly (app) | ?-2017 | Search-engine app acquired by Pinterest | P
+- JuniorMedia News | 2013-2017 | no description in the register | -
+- Justice League Action Shorts | 2017-2017 | web-series of animated shorts | G
+- KakaoMusic | 2013-2017 | South Korean music streaming service launched by Kakao | G
+- KDirStat | 2001-2017 | graphical disk usage analyzer for KDE | B
+- Khabaristan Times | ?-2017 | Pakistani news satire website (2014–2017) | G
+- Kinect | ?-2017 | Motion-sensing input device for the Xbox 360 and Xbox One | -
+- kulturnoe-nasledie.ru | ?-2017 | former website | G
+- Lasagna Cat | 2007-2017 | parody web series | G
+- Liberasion of Azure | 2016-2017 | 2016 video game | G
+- Macromedia Director | ?-2017 | deprecated multimedia application authoring platform | B
+- Mageo | 1995-2017 | český diskusní server | B
+- Magic School | 2017-2017 | 2017 South Korean television series | G
+- Makeoutclub.com | ?-2017 | Social networking service (1999–2017) | P
+- Mapbox Editor | 2013-2017 | discontinued Web-based map customization tool | L
+- Marine Corps Yumi | 2012-2017 | Japanese manga series | G
+- Martmuseumbot | 2016-2017 | Chatbot tour through permanent and temporary presentations. | P
+- Maruko TV Drama | 2017-2017 | 2017 Taiwanese live-action TV drama | G
+- Meez | ?-2017 | Former social media network | P
+- Megalia | ?-2017 | 2015–2017 South Korean website | G
+- Men with Sword | 2016-2017 | Chinese web series | G
+- Microsoft Access 2007 | 2007-2017 | 2007 edition of Microsoft Access | L
+- Microsoft Office 2007 | 2007-2017 | version of Microsoft Office | L
+- Microsoft Office for Mac 2011 | ?-2017 | productivity software | L
+- Might & Magic Showdown | 2017-2017 | 2017 video game | G
+- Miiverse | 2012-2017 | Defunct social networking service on Nintendo 3DS and Wii U | P
+- Mininova | 2005-2017 | Dutch BitTorrent website, 2005 to 2017 | G
+- Minions Paradise | 2015-2017 | 2015 mobile game | G
+- Mobile Suit Gundam Thunderbolt | 2015-2017 | Japanese original net animation series | G
+- MOCPlans | ?-2017 | no description in the register | -
+- Moirai (video game) | 2013-2017 | 2013 horror video game | G
+- Musicovery | ?-2017 | Interactive webradio service | G
+- My Only Love Song | 2017-2017 | 2017 South Korean television series | G
+- My Sky | 2017-2017 | 2017 web series | G
+- MyVideo | 2006-2017 | Video hosting website | P
+- Nanbaka | 2017-2017 | Japanese original net animation series | G
+- National Audiovisual Institute | 2009-2017 | Polish institute | B
+- Newsvine | 2006-2017 | Defunct online newspaper | G
+- Nigma | 2005-2017 | Russian search engine | L
+- Nokia OZO | ?-2017 | Audio software technology | -
+- Norm Macdonald Live | 2013-2017 | Comedy podcast | G
+- nzgamer.com | 2004-2017 | a defunct website with video game reviews, news | G
+- OoVoo | ?-2017 | video chat and instant messaging client developed by ooVoo LLC | P
+- Opera Coast | 2015-2017 | discontinued mobile browser developed by Opera Software | B
+- Out with Dad (web series) | 2010-2017 | Canadian web series | G
+- Panoramio | 2005-2017 | 2005–2016 geotagging photo sharing service owned by Google | P
+- Parlamentní listy | 2003-2017 | discussion, news and commentary internet portal operating since C.E.2008, rated by critics | G
+- Personal, Inc. | ?-2017 | Washington, D.C.-based tech startup | K* (dug, near miss)
+- Phanfare | 2004-2017 | no description in the register | -
+- Pixelmon | ?-2017 | Minecraft mod | -
+- Platinum Demo – Final Fantasy XV | 2016-2017 | prologue for the 2016 video game Final Fantasy XV | G
+- play.tm | 2001-2017 | a defunct website with video game reviews, news | G
+- Playfire | ?-2017 | Gaming social network | G
+- PlayStation 3 | ?-2017 | Home video game console by Sony | G
+- Pono (digital music service) | ?-2017 | Failed high-resolution audio download service | L
+- PORT.ro | 1996-2017 | no description in the register | -
+- Precarious Woman Executive Miss Black General | 2017-2017 | Japanese original net animation series | G
+- Presto (streaming company) | ?-2017 | Defunct Australian streaming service | G
+- Q1007411 | 2002-2017 | former Hungarian massively multiplayer online social game | G
+- Q12072799 | 2008-2017 | website | -
+- Q125825340 | 2014-2017 | no description in the register | -
+- Q17312207 | 2011-2017 | no description in the register | -
+- QQ旋风 | 2009-2017 | no description in the register | -
+- Raptr | ?-2017 | Social-networking website and instant messenger | P
+- Reshanism | 2017-2017 | Kurdish satirical social web-series hosted by Reshan Hamo | G
+- Revision3 | ?-2017 | Web television network | G
+- Rewrite IgnisMemoria | 2017-2017 | game developed by VISUAL ARTS | G
+- Rock Band Network | ?-2017 | Former service that allowed user-generated songs to be added to Rock Band | G
+- Rotten.com | ?-2017 | Shock website (1996–2012) | G
+- RuneScape: Idle Adventures | ?-2017 | video game | G
+- Russian Anonymous Marketplace | ?-2017 | Defunct Russian-language darknet market | P
+- Russkiy Kurier | 2003-2017 | periodical literature | -
+- Saveup | ?-2017 | no description in the register | U
+- SEASR: Location Entities To Google Map | ?-2017 | tool for extracting locations from a text that can be displayed on | L
+- Seeso | ?-2017 | Former subscription streaming service | G
+- Sente | 2004-2017 | reference management software | N
+- Shoes.com (defunct company) | ?-2017 | American online footwear and apparel retailer (1996-2017) | B
+- Shrek Kart | 2009-2017 | 2009 video game | G
+- Snapster | 2015-2017 | Software | -
+- Snarlbear | 2012-2017 | webcomic by Natalie Riess | G
+- So.cl | 2011-2017 | Defunct social networking service | P
+- Sore: Istri dari Masa Depan | 2017-2017 | 2017 Indonesian web series by Yandy Laurens | G
+- SourceFed | ?-2017 | Former YouTube channel and news website | G
+- Star Trek Continues | 2013-2017 | fan-created web series set in the Star Trek universe | G
+- Steam Greenlight | 2012-2017 | service on which Steam users would vote on indie games to determine | G
+- Streetlife (website) | ?-2017 | British social networking website | P
+- Style.com | ?-2017 | Luxury e-commerce website | B
+- Sumazi | ?-2017 | Social media platform | P
+- Swiftfox | ?-2017 | discontinued web browser based on Mozilla Firefox | B
+- Switch | 2017-2017 | 2017 Indonesian web series | G
+- T411 | 2006-2017 | Yellow pages and tracker of Torrents | G
+- Tabloid Nakita | 1998-2017 | Indonesian tabloid and website | G
+- Tactical Intervention | 2013-2017 | 2013 video game | G
+- Teenage Mom: The Series | 2017-2017 | 2017 internet series produced by GMMTV | G
+- Television Without Pity | ?-2017 | Former website | G
+- The Cambodia Daily | 1993-2017 | English and Khmer language news site | G
+- The Dragon Dentist | 2017-2017 | Anime TV series and net animation | G
+- The Lady (web series) | ?-2017 | 2014 Italian TV series or program | G
+- The Many Faces of Ito | 2017-2017 | Japanese television series | G
+- Till Death Tear Us Apart | 2017-2017 | 2017 Chinese web series | G
+- Toons.TV | 2013-2017 | multiplatform entertainment channel | G
+- TrackID | 2005-2017 | mobile music and audio search engine created by Sony | L
+- Tribuna Catalana | 2000-2017 | no description in the register | -
+- Tropes vs. Women in Video Games | 2013-2017 | YouTube video series created by Anita Sarkeesian | G
+- TwitchCon 2017 | 2017-2017 | 3rd iteration of TwitchCon in Long Beach, California | -
+- Ultraman Orb: The Origin Saga | 2016-2017 | Japanese web drama series | G
+- Vidme | 2014-2017 | 2016-2017 video hosting service | P
+- Vine (service) | 2013-2017 | Defunct American social network for short videos (2013–2017) | P
+- VIP Gymnasium | 2017-2017 | Taiwanese series | G
+- Virtualtourist | ?-2017 | Travel-oriented community website | P
+- Vyšehrad (TV series) | 2016-2017 | television series | G
+- Walking Papers | 2009-2017 | tool for printing maps for data collection during field surveys for OpenStreetMap | N
+- WeeWorld | ?-2017 | Scottish social networking and messaging website | P
+- WeSearchr | ?-2017 | no description in the register | -
+- When We Were Young | 2017-2017 | no description in the register | -
+- Where's My Perry? | ?-2017 | 2012 video game | G
+- WhereYouGo | ?-2017 | unmaintained Android application for Wherigo | N
+- Wii Remote Plus | ?-2017 | no description in the register | -
+- Wii U | ?-2017 | Home video game console by Nintendo | G
+- Wikidata Query | ?-2017 | discontinued query service for Wikidata that was replaced by WDQS | B
+- Wikinezka | 2007-2017 | Defunct Pokémon wiki, former Polish-language member of Encyclopaediae Pokémonis | G
+- Windows 10 Version 1511 | 2015-2017 | version of the Microsoft Windows operating system released on November 2015 | B
+- Windows Essentials | 2005-2017 | discontinued suite of tools for productivity offered by Microsoft | L
+- Windows Live Mail | 2006-2017 | Email client, electronic calendar and newsreader, developed by Microsoft | L
+- Windows Live Movie Maker | 2007-2017 | logiciel informatique | L
+- Windows Live Writer | ?-2017 | software application | L
+- Windows Movie Maker | 2000-2017 | Video editing software for Windows | L
+- Windows Phone 8.1 | ?-2017 | Third generation of Microsoft's Windows Phone mobile operating system | B
+- Windows Photo Gallery | ?-2017 | Photo organiser software | L
+- Windows Vista | 2007-2017 | personal computer operating system by Microsoft that was released in 2007 | B
+- Wizardry Schema | 2014-2017 | 2014 video game | G
+- Wuffle Comics | 2012-2017 | webcomic series by Piti Yindee | G
+- Xaphir | ?-2017 | no description in the register | -
+- xb1.co.uk | ?-2017 | a defunct website with video game reviews, news about Xbox One | G
+- Xbox Fitness | ?-2017 | Xbox One console service | K (kept, but already judged in another file of this project)
+- xboxexclusive.com | 2001-2017 | a defunct website with Xbox video game reviews, news | G
+- xengamers.com | ?-2017 | a defunct website with video game reviews | G
+- Yahoo!翻訳 | ?-2017 | Yahoo! JAPANのかつてのサービスの一つ | L
+- ZeroPC | ?-2017 | Web desktop | -
+- Zo Zo Zo Zombie-kun | 2017-2017 | Japanese original net animation series | G
+- Карта российской науки | ?-2017 | website | G
+- パパ活 | 2017-2017 | 日本のインターネットテレビドラマ番組 | G
+- 愛娜啊，吃飯吧 | 2017-2017 | no description in the register | -
+
+## Ended 2018
+
+- 4sweep | ?-2018 | power tool for Foursquare Superusers | N
+- A Very English Scandal (TV series) | 2018-2018 | British series about Jeremy Thorpe | G
+- A-Teen | 2018-2018 | web series | G
+- A.I.C.O. -Incarnation- | 2018-2018 | Japanese ONA series | G
+- Ace of Spades (video game) | 2012-2018 | 2012 video game | G
+- AirPort Extreme | ?-2018 | Residential gateway | -
+- Aktuálne.sk | ?-2018 | former Slovakian news website | G
+- Alioth (Debian) | 2003-2018 | fusionForge system for free software and documentation development | B
+- Amazon Game Circle | 2012-2018 | online multiplayer social gaming network | G
+- Anime Strike | ?-2018 | Defunct American streaming channel | G
+- Anno Online | 2013-2018 | 2013 video game | G
+- applenapps.com | 2011-2018 | iPhone and iPad app and game reviews, news | G
+- Army of Darkness: Defense | 2011-2018 | 2011 video game | G
+- Autopano | 2002-2018 | Software for creating panoramic images | -
+- Backpage | ?-2018 | Defunct classified advertising website | P
+- Basketball Fever | 2018-2018 | 2018年成志超执导，佟梦实和邢菲主演的电视剧 | -
+- Book Drum | ?-2018 | Defunct wiki of profiles of books | P
+- Break.com | ?-2018 | Former entertainment and humor website | G
+- Call of Duty: Heroes | 2014-2018 | 2014 free-to-play real-time strategy video game developed by Faceroll Games | G
+- Caller's Bane | 2013-2018 | 2013 video game | G
+- Champion Cross | 2014-2018 | Japanese webcomic website (2014–2018) | G
+- Chikka | 2000-2018 | defunct text messenger (2000–2018) | -
+- Chronicle: RuneScape Legends | 2016-2018 | 2016 video game | G
+- Clever | 2018-2018 | Russian online quiz | -
+- Club Penguin Island | 2017-2018 | 2017 online role-playing video game | G
+- CongressEdits | 2014-2018 | former Twitter bot | -
+- corebird | ?-2018 | Twitter client | L
+- Curators of Sweden | ?-2018 | Swedish social media campaign | P
+- Depsy | 2015-2018 | promoting credit for software | -
+- Develop (UK magazine) | ?-2018 | UK trade magazine | G
+- dictionaryofengineering.com | ?-2018 | former online engineering dictionary, now dissolved | L
+- Divine Gate | ?-2018 | Japanese mobile game and anime series | G
+- Do Not Believe His Lies | 2014-2018 | 2014 video game | G
+- Dogolachan | 2013-2018 | Brazilian far-right imageboard | P
+- DramaFever | ?-2018 | Defunct internet television site | G
+- El Nacional (Venezuela) | 1943-2018 | Venezuelan newspaper | G
+- Elemental 3 | 2016-2018 | discontinued 2016 web game | G
+- Entertain TV | 2006-2018 | Produktname für Triple-Play-Bündelangebote der Telekom Deutschland | -
+- Epitonic | ?-2018 | Music website | L
+- Eurasmus | ?-2018 | no description in the register | -
+- EveryBlock | ?-2018 | Network of news websites | K (kept, but already judged in another file of this project)
+- EverymanHYBRID | 2010-2018 | YouTube series and alternate reality game | G
+- Extension:Google Search-2 | ?-2018 | archived MediaWiki extension | G
+- Extension:MassAction | ?-2018 | archived MediaWiki extension | G
+- Extension:Suhosin | ?-2018 | archived MediaWiki extension | G
+- Fantage | ?-2018 | 2008 video game | G
+- Favstar | ?-2018 | Twitter usage tracking website | G
+- Fi (TV series) | 2017-2018 | Turkish psychological thriller television series | G
+- Freestartr | ?-2018 | no description in the register | -
+- FunOrb | ?-2018 | Online game website | G
+- FusionFall Heroes | 2013-2018 | 2013 video game developed by Grigon Entertainment | G
+- GamesTM | 2002-2018 | magazine | G
+- Girls | 2013-2018 | Norwegian television series (2013–2018) | G
+- Girls For Rest | 2018-2018 | no description in the register | -
+- Go90 | 2015-2018 | American video streaming service | G
+- Google Goggles | ?-2018 | Image recognition application created by Google | K (kept, but already judged in another file of this project)
+- Google Play Newsstand | 2013-2018 | defunct news aggregator and digital newsstand by Google | L
+- Google Wave | ?-2018 | Software framework for real-time collaborative editing online | U
+- GotNews | ?-2018 | no description in the register | -
+- Great Detective Pikachu: Birth of a New Duo | 2016-2018 | 2016 video game developed by Creatures | G
+- Grime Memories | 2015-2018 | former news/media website | G
+- Guardian (web series) | 2018-2018 | Chinese television web series | G
+- Gulli.com | ?-2018 | no description in the register | -
+- Gurl.com | 1996-2018 | Former social networking website | P
+- Hatreon | 2017-2018 | crowdfunding platform | P
+- Hawaii Army Weekly | 1966-2018 | defunct U.S. Army newspaper | G
+- HighBeam Research | ?-2018 | Former online archive | G
+- Hroty týdne s Konstantinem Sulimenkem | 2016-2018 | satirický webový seriál o momentálním dění | G
+- HuffPost Arabi | 2015-2018 | website | G
+- Hungryhouse | 2006-2018 | UK-based platform for the online ordering of takeaway food | -
+- Immortals (TV series) | 2018-2018 | Turkish television series | G
+- Infinity Blade | ?-2018 | 2010 video game | G
+- Infinity Blade II | ?-2018 | 2011 video game | G
+- Infinity Blade III | ?-2018 | 2013 video game | G
+- Inthemix | ?-2018 | Former online music publication | G
+- Itaewon Class | 2016-2018 | Webtoon | G
+- Jimmy: The True Story of a True Idiot | 2018-2018 | Japanese comedy television series | G
+- Kidnesia.com | 2009-2018 | Indonesian childerns website | G
+- Kimi to Kiri no Labyrinth | 2017-2018 | 2017 video game | G
+- Klout | 2008-2018 | 2008–2018 American website and mobile app | G
+- Kohviradio | 2003-2018 | no description in the register | -
+- Kraina Grzybów TV | 2013-2018 | Polish artistic universe created by Wiktor Stribog, being an internet channel on | G
+- Legenne | 2017-2018 | 2017 video game | G
+- Les Emmerdeurs | 2018-2018 | web-série française | G
+- Linux Game Database | ?-2018 | online database for Linux games | G
+- Loulou | 2017-2018 | web-série française sortie de 2017 à 2018 | G
+- Mangamura | 2016-2018 | Japanese manga piracy website | G
+- Maplin (retailer) | 1976-2018 | British electronics retailer | B
+- Marzia (YouTube channel) | ?-2018 | no description in the register | -
+- Masamune Datenicle | 2016-2018 | Japanese original net animation series | G
+- Microsoft Classroom | 2016-2018 | discontinued blended learning platform by Microsoft (2016–2018) | L
+- Microsoft Reader | 2013-2018 | application for reading PDF and XPS files | L
+- Miitomo | 2016-2018 | discontinued free-to-use social networking mobile app developed by Nintendo | U
+- MixBit | ?-2018 | Video sharing service | P
+- Monster High (web series) | 2010-2018 | web series | G
+- MOOMA | ?-2018 | website dedicated to Israeli music | L
+- Musical.ly | 2014-2018 | Short form Chinese video social media platform (2014–2018) | P
+- My Fairy Girl | 2018-2018 | no description in the register | -
+- My Stepmom | 2017-2018 | no description in the register | -
+- Neihan Duanzi | 2012-2018 | 原字节跳动公司出品，现已被责令下架关停的App | -
+- NeverForget84.com | ?-2018 | Khalistan promoting website | G
+- NHBooks | 2015-2018 | an unofficial app for nhentai.net on Android | -
+- Nike+iPod | ?-2018 | Activity tracker device | T
+- Nintendo Anime Channel | ?-2018 | no description in the register | G
+- Nintendo Zone | ?-2018 | Online distribution service | B
+- nowgamer.com | 1993-2018 | a defunct website with video game reviews, news | G
+- NRG360 | 1999-2018 | former Israeli news website | G
+- Osomatsu-san: Yokubari! NEET Island | 2017-2018 | 2017 video game | G
+- Path (social network) | 2010-2018 | social network | P
+- PewTube | 2017-2018 | defunct video-sharing service | P
+- PHP 5.6 | 2014-2018 | version of programming language | B
+- PHP5 | ?-2018 | no description in the register | -
+- Pix2pix | 2017-2018 | 2017 Website to make images based on Drawnings | A
+- Plenti | ?-2018 | Short-lived rewards program from American Express | B
+- Pokémon Brick Bronze | 2015-2018 | 2015 video game released on Roblox | G
+- Pornokitsch | ?-2018 | British "geek culture" blog | G
+- Project Wonderful | ?-2018 | Online advertising service | B
+- PubMed Central Canada | ?-2018 | Canadian national digital repository | B
+- PureVolume | ?-2018 | Music files streaming Web site | G
+- PVP Live | ?-2018 | American esports news website | G
+- Q12715429 | 2002-2018 | no description in the register | -
+- Q137396680 | 2015-2018 | no description in the register | -
+- QQ Pet | 2005-2018 | no description in the register | -
+- Queer Games Bundle | 2018-2018 | video game bundle | G
+- Quicksales | ?-2018 | Australian online auction site, 2005–2018 | P
+- Racked | 2007-2018 | defunct shopping and retail website (2007–2018) | L
+- Radical.fm | ?-2018 | Digital music streaming service | G
+- redcoon | 2003-2018 | Discount-Onlineshop | B
+- RuneScape Classic | 2001-2018 | 2001 online video game | G
+- Sayay | 2018-2018 | Pakistani web television series created by Taimoor Salahuddin | G
+- Scatter Extension | ?-2018 | browser extension | B
+- Schloss Einstein/Webisoden | ?-2018 | no description in the register | -
+- Sense8 | 2015-2018 | American science fiction television series | G
+- sgn.cc | ?-2018 | Sport Gaming Network: a defunt website about video games | G
+- Shadowrun Chronicles: Boston Lockdown | 2015-2018 | 2015 video game | G
+- Shandy Bass | ?-2018 | no description in the register | -
+- Silex | 2010-2018 | web framework | B
+- Smoking | 2018-2018 | Japanese television series | G
+- Smotri.com | 2007-2018 | website | G
+- Softkey | 2001-2018 | no description in the register | -
+- SoldierFront | 2013-2018 | 2013 video game | G
+- Sonic Mania Adventures | 2018-2018 | series | G
+- SOS | 2018-2018 | defunct online shooter game from 2018 | G
+- Speedy Deletion Wiki | ?-2018 | defunct wiki | P
+- Spinlister | ?-2018 | Website and Mobile App | G
+- Stargate Origins | 2018-2018 | science fiction adventure web series | G
+- Storify | 2010-2018 | social networking service | P
+- Story of Yanxi Palace | 2018-2018 | Chinese television series (2018), telling the love story between Qianlong Emperor and | G
+- StumbleUpon | 2001-2018 | Discovery and advertisement engine | B
+- Sweet Revenge (South Korean TV series) | 2017-2018 | 2017-2018 South Korean web series | G
+- Sword Gai: The Animation | 2018-2018 | Japanese ONA series | G
+- Tagged (web series) | ?-2018 | American psychological thriller web series | G
+- Taiwan Publishing Information Website | 2015-2018 | no description in the register | -
+- Tango (platform) | ?-2018 | Mobile computer vision platform for Android developed by Google | L
+- Tanuki to Kitsune | 2018-2018 | Japanese original net animation series | G
+- Tbh | ?-2018 | American anonymous social media app | P
+- Terra Battle 2 | 2017-2018 | 2017 video game | G
+- The Awl | ?-2018 | Defunct website focused on news and culture | G
+- The Frisky | 2008-2018 | 2008–2016 women's entertainment and lifestyle website | G
+- The Hairpin | ?-2018 | Women's website in The Awl network | G
+- The magical world of Andrew Bennett | 2018-2018 | web-série française | G
+- The Tenor Show | 2006-2018 | British comedy web series | G
+- Tomaatnet | 2001-2018 | no description in the register | -
+- Top Management (TV series) | 2018-2018 | South Korean YouTube Original web series | G
+- Tourist ツーリスト | 2018-2018 | 2018 Japanese television series | G
+- TravelBird | 2010-2018 | Handelsunternehmen mit Sitz in Amsterdam | L
+- Tripsta S.A. | ?-2018 | no description in the register | -
+- TVShowsOnDVD.com | ?-2018 | Website dedicated to discussing DVD releases | N
+- Universal Jobmatch | 2012-2018 | Employment Site | L
+- ur1.ca | 2008-2018 | defunct URL shortener service | L
+- Verrit | 2017-2018 | 2017–18 American political website | G
+- Voddler | 2005-2018 | video-on-demand provider | G
+- WarCry Network | ?-2018 | Video game fan website | G
+- Welcome To Heal Inn | 2018-2018 | no description in the register | -
+- Wikipedia Zero | 2012-2018 | former project by the Wikimedia Foundation providing Wikipedia free of charge on | G
+- WildStar | 2014-2018 | 2014 video game | G
+- Windows Embedded CE 6.0 | ?-2018 | Embedded operating system by Microsoft released in 2006 | B
+- Windows Server 2012 | 2012-2018 | Windows 8-based member of the Windows Server server operating systems line | B
+- Workopolis | 2000-2018 | Canadian website specializing in online job searching | L
+- World of Speed | 2017-2018 | 2017 video game | G
+- Wulo | 2018-2018 | peer-to-peer ridesharing platform | P
+- X-Trap | ?-2018 | anticheat software | -
+- Xmarks Sync | ?-2018 | Browser bookmark synchronizer | B
+- Yahoo Messenger | ?-2018 | Instant messaging protocol | P
+- Yahoo Music | 2001-2018 | Music service by Yahoo!, 2001 to 2018 | G
+- Yandex Photos | 2007-2018 | Fotohosting de la compañía Yandex | B
+- Youniverse (web series) | 2018-2018 | Thai TV series | G
+- Z Launcher | ?-2018 | Application launcher for Android by Nokia | K? (looked at, not dug: too small a need, or done elsewhere)
+- デスゲーム | 2018-2018 | 日本のウェブテレビ番組 | G
+- パズ松さん | 2016-2018 | 2016 video game | G
+- 愛情，在記憶中停留 | 2018-2018 | no description in the register | -
+- 戦場のツインテール | 2016-2018 | 2016 video game | G
+- 東風荘 | 1997-2018 | 日本の麻雀オンラインゲーム | G
+- 淘氣鬼偵探 (第二季) | 2018-2018 | no description in the register | -
+
+## Ended 2019
+
+- A Girl Named Jo | 2018-2019 | US television series | G
+- A-Teen 2 | 2019-2019 | South Korean web series | G
+- Adobe Shockwave | ?-2019 | deprecated multimedia platform used to add animation and interactivity to web pages | L
+- Adobe Shockwave Player | ?-2019 | Software plug-in for viewing multimedia and video games | G
+- Adobe Story | ?-2019 | Discontinued script development tool | B
+- Age of Empires: Castle Siege | 2014-2019 | free-to-play medieval MMO tower defense game | G
+- Amazon China | 1999-2019 | Chinese shopping website | L
+- Amazon Storywriter | 2015-2019 | cloud-based screenwriting app by Amazon | L
+- Angry Birds (video game) | ?-2019 | 2009 video game | G
+- Angry Birds Epic | ?-2019 | 2014 video game | G
+- Angry Birds Island | ?-2019 | 2018 video game | G
+- Angry Birds Seasons | ?-2019 | 2010 video game | G
+- Angry Birds Star Wars | ?-2019 | 2012 video game | G
+- Antergos | 2013-2019 | Linux distribution | B
+- Art of the Drink | 2006-2019 | beverage podcast | G
+- ArtValue | 2007-2019 | online artwork valuation website using | G
+- Avira Professional Security | 2011-2019 | antivirus edition developed by Avira for corporates | B
+- Baidu Browser | 2011-2019 | web browser developed by Baidu | B
+- Battleborn (video game) | ?-2019 | 2016 multiplayer first-person shooter video game | G
+- BBM (software) | ?-2019 | Instant messaging software | P
+- Beast Boxing 3D | ?-2019 | 2010 video game | G
+- Black Blog | 2011-2019 | website | G
+- Bloggkommentatorerna | 2008-2019 | svensk blogg | G
+- Blox | 2004-2019 | Polish blog service (2004–2019) | G
+- Booze and Boobs | 2018-2019 | российский комедийный веб-сериал Ирины Вилковой | -
+- Brave New World i | 2018-2019 | 2018 video game | G
+- Castle Rock (TV series) | 2018-2019 | American web television series | G
+- Circa News | 2012-2019 | American online newspaper and entertainment service | G
+- CiteULike | 2004-2019 | reference management website (2004-2019) | N
+- Critters: A New Binge | 2019-2019 | online television series | G
+- Crown Lake | 2019-2019 | American streaming series | G
+- Cute or not? | ?-2019 | Facebook page deactivated in September 2019 | G
+- CyberBunker | ?-2019 | Former Internet service provider | G
+- Daqri | 2010-2019 | website | G
+- DeepDotWeb | ?-2019 | Darknet news website | G
+- Delivery Knight | 2016-2019 | Webtoon by Lee Yungyun | G
+- Discord Store | 2018-2019 | discontinued digital media store | G
+- Disney Digital Network | ?-2019 | American worldwide multi-channel network | -
+- Dossiê Márcio Seixas | 2017-2019 | Web série e controvérsia envolvendo o dublador "marcio seixas" | -
+- Dragonfly (search engine) | ?-2019 | prototype Internet search engine to comply with Chinese censorship requirements | L
+- Drawn to Death | 2016-2019 | 2016 video game | G
+- Dream Market | ?-2019 | Online black market | -
+- EastSiders | 2012-2019 | US television series (2012–2019) | G
+- Eclipse Buckminster | ?-2019 | software for sharing of complex assemblies of software components | P
+- Escape the Night | 2016-2019 | American murder-mystery reality web series | G
+- European Holocaust Research Infrastructure | 2010-2019 | European research infrastructure providing access to Holocaust sources and expertise | B
+- Extension:Back-and-Forth | ?-2019 | archived MediaWiki extension | G
+- Extension:CategoryOnUpload | ?-2019 | archived MediaWiki extension | G
+- Extension:PureWikiDeletion | ?-2019 | Archived MediaWiki extension | G
+- Extension:TODOListProgressBar | ?-2019 | MediaWiki extension | P
+- Extension:UserPreferences | ?-2019 | archived MediaWiki extension | G
+- Extension:Woopra | ?-2019 | archived MediaWiki extension | G
+- Facebook Graph Search | ?-2019 | Semantic search engine by Facebook | L
+- factions MP | 2013-2019 | multiplayer mode of the game The Last of Us | G
+- Field Trip (application) | ?-2019 | no description in the register | K (kept, but already judged in another file of this project)
+- Fight League: Gear Gadget Generators | 2019-2019 | Japanese original net animation series | G
+- Fight of the Living Dead | 2015-2019 | television series | G
+- Flixster | 2006-2019 | Former American movie website | G
+- Flower and the Beast | 2017-2019 | Japanese television drama | G
+- GameRankings | 1999-2019 | defunct American website that collected review scores from both offline and online | P
+- Ganfyd | 2005-2019 | defunct medical encyclopedia | G
+- gebaren.ugent.be | 2004-2019 | former online dictionary | N
+- Genographic Project | ?-2019 | Citizen science project | K? (looked at, not dug: too small a need, or done elsewhere)
+- GeoCities | ?-2019 | Web hosting service active from 1994 to 2009 | B
+- Girls in the City | 2019-2019 | 2019 Indonesian TV series | G
+- Global Wrestling Network | ?-2019 | Defunct professional wrestling streaming service | G
+- Glucosio | ?-2019 | diabetes management software | T
+- Google Allo | 2016-2019 | instant messaging app by Google | P
+- Google Daydream | 2016-2019 | Discontinued virtual reality platform by Google | L
+- Google Play Artist Hub | 2012-2019 | hub helping artists to upload and sell their music through the Google | G
+- Google Search Appliance | ?-2019 | rack-mounted device | L
+- Google+ | 2011-2019 | defunct social networking service | P
+- Hanazuki: Full of Treasures | 2017-2019 | American animated children's web television series | G
+- Hatena Diary | 2003-2019 | blog service operated by Hatena from 2003 to 2019 | G
+- Hatena Group | 2004-2019 | groupware service operated by Hatena | -
+- Hatena Haiku | 2007-2019 | microblogging service operated by Hatena from 2007 to 2019 | P
+- Hatena Keyword | 2003-2019 | user-edited web encyclopedia operated by Hatena from 2003 to 2019 | G
+- Heroes of Incredible Tales | ?-2019 | video game | G
+- Hey, Your Cat Ears Are Showing!, season 2 | 2019-2019 | no description in the register | -
+- Horror humanum est | 2016-2019 | French animated web series | G
+- HuffPost Maghreb | 2013-2019 | online newspaper | G
+- IBM Lotus Domino | ?-2019 | software platform sold by IBM | -
+- Inbox by Gmail | 2014-2019 | email service developed by Google | K (kept, but already judged in another file of this project)
+- Intel Quark | ?-2019 | Line of CPUs designed for small size and low power consumption | -
+- Isla Presidencial | 2010-2019 | web animation page from Venezuela | -
+- JAIRO | 2008-2019 | no description in the register | -
+- Jaws.io | 2019-2019 | 2019 video game | G
+- Jeremy Renner Official | 2017-2019 | Application created by American actor Jeremy Renner | P
+- Jew Watch | 1998-2019 | American far-right website | G
+- Kamen Rider Battle Rush | 2016-2019 | Japanese game | G
+- Kengan Ashura | 2019-2019 | Japanese ONA series | G
+- Kiddyzuzaa Land | 2018-2019 | British animated spin-off web series | G
+- Kuniao Browser | ?-2019 | Chinese web browser | B
+- Kwesé Sports | ?-2019 | Sport website owned by Econet Media | G
+- Limetown (TV series) | 2019-2019 | American drama television series | G
+- Looking for Alaska (miniseries) | 2019-2019 | drama television miniseries | G
+- Los Angeles’ Strategic Extraction and Restoration zones | 2011-2019 | defunct policing software | -
+- Machinima, Inc. | 2000-2019 | U.S.-based multiplatform online entertainment network | G
+- Mad Tracks | ?-2019 | 2006 video game | G
+- Magine | 2013-2019 | cloud-based TV platform | L
+- Mario Royale | 2019-2019 | 2019 fan-made browser game | G
+- mb-importer | ?-2019 | MusicBrainz: Import unified digital media | G
+- MetaWiki | ?-2019 | former website operated by Sunir Shah (NOT Wikimedia Meta-Wiki) | G
+- Microsoft Band | ?-2019 | Smartwatch by Microsoft | G
+- Microsoft Health dashboard | ?-2019 | no description in the register | T
+- Mighty Magiswords | 2016-2019 | American Flash animated fantasy-comedy television series | G
+- Minecraft Monday | ?-2019 | Minecraft esports competition | G
+- Minecraft: Story Mode | ?-2019 | 2015 video game | G
+- Miru Tights | 2019-2019 | Japanese original net animation series | G
+- Moshi Monsters | 2008-2019 | 2008 children's video game | G
+- MoviePass | ?-2019 | American subscription-based movie ticketing service | L
+- Mozilla Thimble | 2012-2019 | simple web-based HTML and CSS editor geared toward beginners | B
+- Munchery | ?-2019 | Online food ordering and meal delivery service | B
+- My First First Love | 2019-2019 | 2019 South Korean web drama | G
+- Netease Comics | 2015-2019 | Defunct Chinese digital comics platform operated by NetEase, offering original and licensed | G
+- o.pl | 1998-2019 | nieistniejący portal internetowy w Polsce | L
+- Op8 | 2019-2019 | 2019 video game | G
+- Openload | 2015-2019 | file-sharing website | P
+- Orange Is the New Black | 2013-2019 | American comedy-drama series | G
+- Ouibox | ?-2019 | no description in the register | P
+- OUTeverywhere | ?-2019 | LGBTQ website | P
+- Pacific Standard | 2008-2019 | American magazine | G
+- PagePlus | ?-2019 | Desktop publishing software for Windows (1991–2019) | L
+- panda.tv | 2015-2019 | Chinese live streaming website | G
+- Paye ta shnek | 2012-2019 | website | G
+- Petscop | 2017-2019 | web series created by Tony Domenico (2017–2019) | G
+- PHP 7.0 | 2015-2019 | version of programming language | B
+- PHP 7.1 | 2016-2019 | version of programming language | B
+- pingen | 2005-2019 | een vorm van mobiele communicatie | -
+- Plated (meal kits) | 2012-2019 | American meal kit service owned by Albertsons Companies, Inc | -
+- PledgeMusic | ?-2019 | British former online direct-to-fan music platform | L
+- Poli-sons | 2009-2019 | no description in the register | -
+- POPLINE | ?-2019 | no description in the register | -
+- Porn Wikileaks | 2010-2019 | Database privacy breach | B
+- PROMISE project | 2017-2019 | two-year project that explored the policy-related, legal, technical and scientific issues related | B
+- Puchiguru Love Live! | 2018-2019 | discontinued 2018 video game | G
+- Q113320287 | 2019-2019 | no description in the register | -
+- Q139955645 | 2004-2019 | no description in the register | -
+- Quizzle | 2008-2019 | no description in the register | -
+- Radionomy | 2008-2019 | web radio service | G
+- Raidió na dTreabh | 2016-2019 | no description in the register | -
+- Rape Day | 2019-2019 | cancelled controversial video game | G
+- Readyyy! | 2019-2019 | defunct 2019 video game | G
+- Recode | ?-2019 | American technology news website | G
+- Redwatch | ?-2019 | British far-right website | G
+- Rejseplanen | 1998-2019 | website | G
+- Resident Evil 2: 1-Shot Demo | 2019-2019 | demo for the 2019 survival horror video game remake Resident Evil 2 | G
+- Reverse Memories | 2019-2019 | 2019 video game | G
+- Rewrite | 2019-2019 | 2019 Indonesian web series | G
+- Rigeng Project | ?-2019 | no description in the register | -
+- Roman Empire (TV series) | 2016-2019 | American drama series | G
+- Saint Seiya: Saintia Shō | 2018-2019 | Japanese ONA series | G
+- Skam Austin | 2018-2019 | television series | G
+- Skam NL | 2018-2019 | television series | G
+- Skvrna | 2019-2019 | television series | G
+- Skynet Action | 2019-2019 | drama series | G
+- Slash Média | 2016-2019 | Swiss webzine | G
+- slidetoplay.com | 2008-2019 | iOS games review website | G
+- Sorry for Your Loss | 2018-2019 | web TV series | G
+- Splinter News | ?-2019 | American news and opinion website | G
+- Spring (application) | ?-2019 | E-commerce platform | B
+- SPRINT | 1997-2019 | web portal | L
+- State Agency for E-Government of Ukraine | 2014-2019 | government agency in Ukraine | B
+- Stranded with Sam and Colby | 2019-2019 | American reality documentary series | G
+- Szortal | 2011-2019 | Polish web portal (2011–2019) and online literary monthly (2012–2019) devoted to speculative | P
+- Teleblik | 2006-2019 | website | G
+- Texture (app) | ?-2019 | Digital magazine app | G
+- The Disastrous Life of Saiki K.: Reawakened | 2019-2019 | Japanese original net animation series | G
+- The Leader (web series) | 2019-2019 | Chinese state-backed animated web series | G
+- The OA | 2016-2019 | 2016 American mystery drama television series | G
+- The Witches' Voice | ?-2019 | Wiccan and Pagan community website, 1997–2019 | P
+- ThinkProgress | 2005-2019 | American news website owned by the Center for American Progress | G
+- This is Horosho | 2010-2019 | Latvian web series | G
+- Thunderbolt | 2000-2019 | independent video games website | G
+- TinyPic | 2004-2019 | Former free image hosting website | P
+- Transparent (TV series) | 2014-2019 | American comedy-drama web video series | G
+- Urbanista | 2008-2019 | Hungarian blog | G
+- Vcash | ?-2019 | Defunct Malaysian e-wallet service | L
+- Versus Battle | 2013-2019 | российское интернет-шоу на YouTube в жанре рэп-баттлов | G
+- VS.hu | 2013-2019 | website | G
+- Watchbox | 2017-2019 | former German video on demand streaming service | G
+- WatchESPN | ?-2019 | ESPN streaming media outlet | G
+- Wii Shop Channel | 2006-2019 | digital application distribution platform for the Nintendo Wii | B
+- WiiWare | 2008-2019 | digital distribution service and software format for the Wii | B
+- WikiDevi | 2010-2019 | wiki with tech specs of many devices | P
+- Wikilivres | 2006-2019 | defunct wiki which hosted texts and images in the public domain according | G
+- Wikimedia Zero Wiki | ?-2019 | no description in the register | G
+- Wikimedia's internal wiki | ?-2019 | no description in the register | G
+- Wikimetrics | 2013-2019 | former Wikimedia tool (2013-2019) | G
+- Wikipedia Pages Dramatized by Socks | 2017-2019 | Israeli web series | G
+- Wikispaces | 2004-2019 | wiki hosting service | P
+- WikiTribune | 2017-2019 | for-profit, user-curated news website | G
+- Wild District | 2018-2019 | 2019 Colombian television series | G
+- Yahoo Maps | ?-2019 | Website | L
+- Yahoo Screen | 2006-2019 | On-demand streaming service for TV shows, movies, webisodes and other new media. | G
+- Yahoo! Bookstore | 2003-2019 | bookstore of Yahoo! JAPAN | L
+- Yahoo!掲示板 | 1998-2019 | no description in the register | -
+- YossarianLives | ?-2019 | no description in the register | U
+- YouTube Gaming | 2015-2019 | video game streaming service developed by Google | G
+- Za oponou | 2019-2019 | TV show aired in 2019 | G
+- Zo (chatbot) | ?-2019 | Chatbot developed by Microsoft | A
+- マジカルデイズ the Brats's Parade | 2016-2019 | no description in the register | -
+
+## Ended 2020
+
+- 10 daily | ?-2020 | Australian media news website | G
+- 100 Nichi Go ni Shinu Wani | 2019-2020 | Japanese manga series | G
+- 13th Seminar Series on Advanced Techniques & Tools for Software Evolution | 2020-2020 | academic workshop | G
+- 5 Plus | ?-2020 | Defunct television network in the Philippines | G
+- 7 Seeds | 2019-2020 | Japanese original net animation series | G
+- Abyss: Another Universe | 2019-2020 | webtoon spinoff of the 2019 Abyss drama series | G
+- Adobe Flash | ?-2020 | Discontinued multimedia platform used to add animation and interactivity to websites | L
+- Adobe Flash Player | 1999-2020 | deprecated browser extension software for viewing multimedia, Rich Internet Applications, and streaming | G
+- Adober Studios | ?-2020 | Filipino YouTube multi-channel network | L
+- Africa4. Regards croisés sur l'Afrique | 2014-2020 | Blog | G
+- Alkislarla Yasiyorum | 2004-2020 | no description in the register | -
+- American FactFinder | ?-2020 | decommissioned website used to distribute data collected by the United States Census | B
+- Among Us 2 | ?-2020 | cancelled video game sequel from InnerSloth | G
+- Androidify | 2011-2020 | virtual avatar mobile app developed by Google | L
+- Angry Birds Rio | ?-2020 | 2011 video game | G
+- Angry Birds Star Wars II | ?-2020 | 2013 video game | G
+- Anne Frank Video diary | 2020-2020 | YouTube series made by Anne Frank House | G
+- Aotearoa Ethnic Network | 2004-2020 | online community | P
+- Apache Marmotta | 2013-2020 | open platform for linked data | B
+- Baki | 2018-2020 | Japanese original net animation series | G
+- BATON=RELAY | 2020-2020 | スマートフォン向けゲームアプリ | G
+- Best Gore | 2008-2020 | 2008–2020 Canadian shock website | G
+- Best Mistake | 2019-2020 | South Korean web series | G
+- Blade of the Immortal (2019 TV series) | 2019-2020 | Japanese original net animation series | G
+- Blue Oath | 2019-2020 | 2019 video game | G
+- Bookogs | 2015-2020 | bibliographic database operated by Discogs | B
+- Brata | 2018-2020 | Indonesian web series (2018–2020) | G
+- Breaking Bad: Criminal Elements | 2019-2020 | 2019 video game | G
+- Bricomania | 1994-2020 | TV show and website about DIY | G
+- Calls (TV series) | 2020-2020 | 2021 American-French web television series | G
+- CANON iMAGE GATEWAY オンラインアルバム | ?-2020 | no description in the register | -
+- Cheese Nips | ?-2020 | Cheese-flavored cracker | -
+- Churails | 2020-2020 | Pakistani drama web series | G
+- CIAYO Comics | ?-2020 | Indonesian webcomic platform | G
+- Cliqz | 2015-2020 | web browser developed by Cliqz GmbH | B
+- Coding Analysis Toolkit | ?-2020 | web-based suite of CAQDAS tools | L
+- Crucible (video game) | 2020-2020 | 2020 cancelled free-to-play multiplayer video game developed by Relentless Studios | G
+- DataMarket | ?-2020 | no description in the register | -
+- DC Super Hero Girls: Super Shorts | 2019-2020 | web-series of animated shorts | G
+- DIG Weekly Bundle 127 | ?-2020 | video game bundle | G
+- Disney Deluxe | ?-2020 | Defunct Japanese video streaming service | G
+- Drifting Dragons | 2020-2020 | Japanese original net animation series | G
+- DVD Verdict | ?-2020 | DVD review web site | P
+- EGroups | ?-2020 | Former email list management website | B
+- EGU General Assembly 2020 | 2020-2020 | no description in the register | -
+- El Hermano de Pou | 2013-2020 | Spanish web series | G
+- Ending Again | 2020-2020 | South Korean web series | G
+- Endomondo | 2007-2020 | fitness tracking mobile application | T
+- Endomondo LLC | ?-2020 | no description in the register | T
+- Eternal Love of Dream | 2020-2020 | 2020 Chinese television series | G
+- Extracurricular (TV series) | 2020-2020 | 2020 South Korean television series | G
+- FarmVille | 2009-2020 | 2009 video game | G
+- Firefox Send | 2019-2020 | former file sharing and encryption service by Firefox | P
+- First Romance | 2020-2020 | 2020 Chinese web series | G
+- fnintendo.net | 2008-2020 | a defunct website with video game reviews | G
+- Fotolog | 2002-2020 | Social networking website | P
+- FreeRayshawn | 2020-2020 | American web television series | G
+- Gameplanet | 2000-2020 | a defunct website with video game revies, nes | G
+- Georgie Pie | ?-2020 | Defunct New Zealand fast food chain | -
+- Girls from Ipanema | 2019-2020 | Brazilian television series | G
+- GirlsDoPorn | ?-2020 | Former American pornographic website | G
+- Goedam | 2020-2020 | 2020 South Korean series | G
+- Google App Maker | 2016-2020 | Application development tool | B
+- Google Play Music | 2011-2020 | defunct online music locker, music store, and music streaming service | G
+- Gossip Girl Indonesia | 2020-2020 | 2020 Indonesian drama web series | G
+- Groom | 2018-2020 | French web series | G
+- Guardian Project | 2019-2020 | 2019 video game | G
+- GUTS | 2013-2020 | defunct feminist magazine and blog | G
+- Hatsune Miku: Dreamy Vocal | 2018-2020 | 2018 video game | G
+- HBO Go | 2008-2020 | subscription video-on demand service | G
+- HBO Now | ?-2020 | Former American video-on-demand streaming service | G
+- Hearts and Hari | ?-2020 | 2020 South Korean web series | G
+- Hello Stranger (web series) | 2020-2020 | 2020 Philippine web series | G
+- Heroes Wiki | 2006-2020 | former wiki | P
+- High Life | 1879-2020 | French social directory | P
+- HockeyApp | ?-2020 | service to recruit and manage testers, distribute apps, and collect crash reports | -
+- Hooky (webcomic) | 2015-2020 | fantasy webcomic by Míriam Bonastre Tur | G
+- Hooq | 2015-2020 | Singapore-based video streaming provider | G
+- How Deadly | 2019-2020 | Australian digital series | G
+- HQ (video game) | 2017-2020 | live trivia game show app | G
+- I-Chu | ?-2020 | Japanese mobile game | G
+- INA-Rxiv | 2017-2020 | preprint server of Indonesia | B
+- IncrediMail | ?-2020 | no description in the register | K* (dug, near miss)
+- Indonesia Lawyers Club | ?-2020 | no description in the register | -
+- InfraKit | 2016-2020 | Software | -
+- International Museum Day 2020 | 2020-2020 | evento Wikimedia | G
+- itWikiCon 2020 | 2020-2020 | third itWikiCon's edition | -
+- jeugdliteratuur.org | ?-2020 | former website about young adult literature | G
+- Kibe Loco | ?-2020 | Brazilian comedy website | G
+- KissAnime | 2012-2020 | Anime-focused file streaming site (2012–2020) | G
+- Kotaku UK | 2014-2020 | British version of the video game website Kotaku | G
+- Kultur Burgenland | ?-2020 | Website and Database about cultural heritage and museums in Burgenland (Austria) | B
+- Lasso (video sharing app) | ?-2020 | video sharing app by Facebook | P
+- LIFELIKE 2020 - 8th Edition in the Evolution of the Workshop Series of Autonomously Learning and Optimizing Systems (SAOS) | 2020-2020 | academic workshop | G
+- Lightbox (service) | ?-2020 | Former streaming service | G
+- Logitech Control Center | ?-2020 | discontinued Mac OS X utility software for Logitech devices | L
+- Love Plus Every | 2019-2020 | 2019 video game | G
+- LyricWiki | 2006-2020 | defunct Wiki-based lyric database | P
+- Magical Boy | 2018-2020 | webcomic by The Kao | G
+- Mammut Connect | ?-2020 | ecosystem of NFC-based outdoor apparel | -
+- Mapleworth Murders | 2020-2020 | American comedy-mystery short-form web series | G
+- Microsoft Office 2010 | 2010-2020 | version of the Microsoft Office suite | L
+- Mirage of Steelblue | 2018-2020 | 2018 video game | G
+- Mixer (service) | 2016-2020 | live streaming video platform owned by Microsoft | G
+- Mozdev.org | ?-2020 | Defunct software development website | B
+- National Emergency Library | 2020-2020 | digital lending project by the Internet Archive | G
+- Naver Matome | 2009-2020 | かつて存在したウェブサイト | G
+- Need Supply Co. | ?-2020 | no description in the register | -
+- Nega Fulô | ?-2020 | Discontinued Brazilian cachaça brand | -
+- Northern Neck Ginger Ale | ?-2020 | Ginger ale | -
+- Não Salvo | 2008-2020 | no description in the register | -
+- O Human Star | 2012-2020 | science fiction webcomic | G
+- Obbod TV | 2016-2020 | no description in the register | -
+- Olympics at Sports-Reference.com | ?-2020 | defunct sports statistics website | B
+- Online Cinema | 2020-2020 | リモートワークで制作された日本のWebドラマシリーズ | -
+- Onyx Equinox | 2020-2020 | Mexican animated web series | G
+- Open-Access-Tage 2020 | 2020-2020 | wissenschaftliche Konferenz | -
+- Origin Access | 2016-2020 | subscription-based video gaming service | G
+- Pe'er project | 2007-2020 | Israeli digital library | G
+- Peakware | 1998-2020 | peakware.com website | G
+- Peepel | ?-2020 | Office program package | B
+- PHP 7.2 | 2017-2020 | version of programming language | B
+- Pizza-Online.fi | 2007-2020 | former food delivery service in Finland | B
+- Playond | ?-2020 | mobile video game subscription service | G
+- PlayStation Vue | ?-2020 | Former American streaming television service | G
+- Pluragraph | ?-2020 | former website collecting social media profiles of politicians | P
+- Pokémon: Twilight Wings | 2020-2020 | Japanese ONA series | G
+- Python 2 | 2000-2020 | programming language version | B
+- Q11975631 | 2010-2020 | Norwegian website | -
+- Q61355689 | 2016-2020 | no description in the register | -
+- Q6544013 | 2000-2020 | no description in the register | -
+- Q6558080 | 2003-2020 | no description in the register | -
+- Queen Sono | 2020-2020 | 2020 South African television series | G
+- Queering Wikipedia 2020 Conference | 2020-2020 | a Wikimedia conference related to LGBTIQ+ topics, participation and methods | G
+- Questia Online Library | ?-2020 | Former online research library | B
+- Quibi | 2018-2020 | American short-form mobile video platform | U
+- Qwant Causes | 2019-2020 | moteur de recherche solidaire respectant la vie privée de ses utilisateurs, développé | -
+- rC3 2020 | 2020-2020 | no description in the register | -
+- Reborn to Master the Blade: From Hero-King to Extraordinary Squire | 2020-2020 | Japanese ONA series | G
+- ResidualVM | ?-2020 | jeu vidéo | -
+- S Voice | ?-2020 | Discontinued intelligent personal assistant | A
+- Sans filtre | 2019-2020 | série web d'entrevues vidéo | -
+- Sara's School Life | 2019-2020 | cancelled life simulation stealth game inspired by Yandere Simulator | G
+- Semi and the Magic Cube | 2018-2020 | no description in the register | -
+- Skam España | 2018-2020 | television series | G
+- Sky On Demand | ?-2020 | Defunct video on demand service in the Philippines | G
+- Slate Star Codex | 2013-2020 | former long-form blog by Scott Alexander | G
+- Smittestopp | 2020-2020 | Norwegian coronavirus pandemic mobile app | N
+- Soup.io | ?-2020 | Microblogging site | P
+- Stockholm municipalities shared open data portal | ?-2020 | Non working Open data platform from Stockholm municipalities | B
+- Super Shiro | 2019-2020 | 2019 television anime series | G
+- Survive (TV series) | 2020-2020 | American web television series | G
+- SWFObject | 2006-2020 | free JavaScript library for Flash content | B
+- Taalunieversum | 2000-2020 | internet portal | L
+- Tencent Dajia | ?-2020 | Former opinion blog by Tencent | G
+- Tencent Weibo | 2010-2020 | Chinese microblogging website launched by Tencent in April 2010 | P
+- Terraserver.com | 1997-2020 | website | G
+- The Beautiful World of Jeffree Star | 2019-2020 | documentary web series | G
+- The House Spirit Tatami-chan | 2020-2020 | Japanese original net animation series | G
+- The Outline (website) | ?-2020 | News and culture website | G
+- Total Eclipse (web series) | 2018-2020 | American web series | G
+- Touhou Cannonball | 2019-2020 | 2019 video game | G
+- Trilulilu | ?-2020 | Romanian website | G
+- Tuber (app) | ?-2020 | Web browser mobile app | L
+- TV by the Numbers | ?-2020 | Web site devoted to US television ratings data | G
+- Twitch Sings | 2019-2020 | karaoke game developed by Twitch | G
+- Ubisoft Club | 2015-2020 | free reward system by Ubisoft | -
+- uMatrix | 2014-2020 | an add-on for Firefox, Chrome and Opera browsers | L
+- USgamer | 2013-2020 | defunct video game news website | G
+- Voat | 2014-2020 | defunct social news aggregation website | P
+- Voxed | 2016-2020 | Argentine defunct imageboard website | P
+- Web Comic Action | 2011-2020 | Japanese webcomic service | G
+- Whatevr | 2002-2020 | Belgische internetsite | G
+- Wiki Loves Love | 2016-2020 | photo contest in Wikimedia Commons | G
+- WikiConference North America 2020 | 2020-2020 | 2020 Wikimedia conference that took place online | G
+- Wikimedia Space | 2019-2020 | discontinued platform for movement news and conversations | G
+- Wikinfo | 2003-2020 | online free encyclopedia | G
+- Windows 10 Mobile | 2015-2020 | mobile operating system developed by Microsoft | B
+- Windows 7 | 2009-2020 | personal computer operating system by Microsoft that was released in 2009 | B
+- Windows Phone | ?-2020 | Family of mobile operating systems developed by Microsoft | B
+- Windows Server 2008 | ?-2020 | Version of Windows Server, released in 2008 | B
+- WinToets | ?-2020 | Software | -
+- WinWin | 2007-2020 | Online marketplace | P
+- Wunderlist | 2011-2020 | cloud-based task management computerized application | T
+- Xambox | 2004-2020 | document management software | B
+- Xbox One | ?-2020 | Home video game console | G
+- Yahoo Groups | ?-2020 | Collection of online discussion boards (created 2001; closed 2020) | L
+- Yandex.Store | 2013-2020 | digital app distribution platform for Android | B
+- Yatedo | 2009-2020 | French web search engine | L
+- Zumi.pl | 2007-2020 | former locator website | G
+- コズミックブレイク2 | 2015-2020 | 2015 video game | G
+- プロジェクトレストレーション | 2016-2020 | no description in the register | -
+- 夜中メイクが気になったから | 2012-2020 | ラジオ大阪の番組 (2012-2020) | G
+- 東京ラブストーリー | 2020-2020 | 2020年日本電視劇 | -
+- 轻盐 | 2020-2020 | Chinese question-and-answer website | P
+
+## Ended 2021
+
+- 14th Annual Biocuration Conference (2021) | 2021-2021 | edition of annual conference series | G
+- 3rd International Workshop on Experience with SQuaRE Series and Its Future Direction (IWESQ 2021) | 2021-2021 | academic workshop | G
+- 9lives | 2001-2021 | no description in the register | -
+- A Beauty of Revenge | 2021-2021 | 2021 South Korean drama | G
+- Abyss Horizon | 2018-2021 | 2018 action role playing video game | G
+- Adult Trainee | 2021-2021 | 2021 South Korean web series | G
+- Ancient Girl's Frame | 2021-2021 | Japanese-Chinese original net animation series | G
+- Anime on Demand | ?-2021 | German video on demand service | G
+- AnimeLab | ?-2021 | no description in the register | G
+- Antares | 2021-2021 | Indonesian television series | G
+- Apache Trafodion | 2017-2021 | a tool for managing distributed data | B
+- Arctic Knot Conference 2021 | 2021-2021 | Wikimedia Language Conference in 2021 | G
+- Beamte nationalsozialistischer Reichsministerien | 2017-2021 | database of Nazi officials | B
+- Bin Weevils | ?-2021 | Discontinued British MMO video game | G
+- BoltBus | ?-2021 | American commercial intercity bus service | -
+- Boystown (website) | 2019-2021 | defunct child pornography website | G
+- Brackets (text editor) | 2012-2021 | Discontinued editor for web development | B
+- BTS Meal | ?-2021 | no description in the register | -
+- Carnets de Traverse | 2007-2021 | travel blog | G
+- CentOS | 2002-2021 | Linux distribution | B
+- Centricide | 2019-2021 | web series created by Gregory "Jreg" Guevara | G
+- Channel 9 (Microsoft) | ?-2021 | Video and podcast hosting website for Microsoft employees | G
+- Cinderella is Online | 2021-2021 | 2021 Japanese drama series | G
+- Cog (software) | 2005-2021 | deprecated audio player software for macOS | L
+- ComicsAlliance | ?-2021 | Defunct website about comic books | G
+- Couple of mirrors | 2021-2021 | TV show aired in 2021 | G
+- COVID Tracking Project | 2020-2021 | collaborative volunteer-run effort to track the COVID-19 outbreak in the United States | P
+- Cow Clicker | 2010-2021 | 2010 video game | G
+- Crime Puzzle | 2021-2021 | TV show aired since 2021 | G
+- Critical Role campaign two | 2018-2021 | second campaign of the web series Critical Role | G
+- Crush | 2021-2021 | 2021 Chinese romantic drama television series | G
+- Danger Zone | 2021-2021 | 千羽之城『追凶者』を原作としてヴィック・チョウ（周渝民）とウー・シンクオ（吳興國）、サンダリン・チャン（張榕容）、クリストファー・リー（李銘順）、バレント・チュウ（朱軒洋）、ジンファー・セン（曾敬驊）出演のミステリーサスペンスドラマである。 | -
+- DealExtreme | 2005-2021 | Chinese web shop | -
+- Delicious Romance | 2021-2021 | 2021 China Web drama | G
+- Dimsum | 2016-2021 | discontinued Malaysian video streaming service | G
+- Dr. Mario World | 2019-2021 | 2019 mobile game | G
+- Dragon Quest of the Stars | 2015-2021 | 2015 video game | G
+- Dragon Quest Rivals Ace | 2017-2021 | 2017 video game | G
+- Earth System Knowledge Platform | 2012-2021 | no description in the register | -
+- ehrana | 2010-2021 | no description in the register | -
+- Encryptr | ?-2021 | password manager with zero-knowledge remote storage | L
+- Framasphère | 2014-2021 | pod du réseau social libre Diaspora* | P
+- From the Desk of Donald J. Trump | 2021-2021 | former blog | G
+- Fui Vazado! | 2021-2021 | no description in the register | -
+- GccEmacs | 2019-2021 | modified Emacs capable of compiling and running Emacs Lisp as native code | -
+- goo Wikipedia記事検索 | 2006-2021 | no description in the register | -
+- Google Bookmarks | 2005-2021 | defunct online bookmarking service (2005–2021) | T
+- Google Cardboard | ?-2021 | Discontinued virtual reality platform | L
+- Google Cloud Print | 2010-2021 | remote printing service run by Google | K (kept, but already judged in another file of this project)
+- Gotham City Impostors | 2012-2021 | 2012 video game | G
+- GTA RPZ | 2021-2021 | serveur communautaire | -
+- Halifax Media Co-op | 2006-2021 | defunct Canadian news media cooperative | G
+- HARBOR BUSINESS Online | ?-2021 | Japanese online newspaper | G
+- Hay Day Pop | 2020-2021 | cancelled match-and-solve puzzle mobile game developed by Supercell | G
+- HBO España | 2016-2021 | Spanish video on demand streaming service | G
+- Hell's Paradise: Jigokuraku | 2018-2021 | Japanese manga series | G
+- HitFix | ?-2021 | Entertainment news website (2008–2021) | G
+- Hoax Slayer | ?-2021 | Website critically analyzing urban legends | G
+- Hololive presents Hoshimachi Suisei's MUSIC SPACE | 2020-2021 | Japanese Internet radio program | G
+- Houseparty (app) | 2016-2021 | Defunct social networking app | P
+- HTTPS Everywhere | 2010-2021 | browser extension for making web browsers use HTTPS instead of HTTP when | B
+- Hungarian Spectrum | ?-2021 | Hungarian daily blog | G
+- hwids | ?-2021 | inactive software package of hardware identification databases | B
+- Imperfect the Series | 2021-2021 | 2021 Indonesian TV series or program | G
+- indiegamewebsite.com | 2017-2021 | website with video game reviews | G
+- International Museum Day 2021 | 2021-2021 | Wikimedia event | G
+- Jingga dan Senja | 2021-2021 | 2021 Indonesian television series | G
+- Journals@CAU | 2011-2021 | portal for journals and other periodicals | L
+- Jubilothèque | 2006-2021 | Ancienne bibliothèque numérique | -
+- Kamen Rider City Wars | 2017-2021 | Japanese game | G
+- Katana Maidens ~ Toji No Miko: Kizamishi Issen no Tomoshibi | 2018-2021 | 2018 video game | G
+- Kemono Friends 3: Planet Tours | 2019-2021 | 2019 video game | G
+- Kinza browser | ?-2021 | web browser developed by Dayz Inc. | B
+- Krass Klassenfahrt | 2019-2021 | German web series | G
+- Kratt Sälli | 2020-2021 | AI-based collection cataloguing using the nationwide museum information system MuIS, which aims | B
+- Kusoge-tte Iuna! | 2020-2021 | Japanese original net animation series | G
+- L.A. by Night | 2018-2021 | web series using the Vampire: The Masquerade system | G
+- La Maison du Rouge | 2016-2021 | educational BDSM multimedia project by Lucy Sweetkill and Dia Dynasty (2016–2021) | B
+- LevelUp | ?-2021 | American mobile ordering platform | -
+- Libres! | 2021-2021 | no description in the register | -
+- Lightweight Portable Security | 2011-2021 | Linux distribution | B
+- LiveLeak | 2006-2021 | British video sharing website (2006–2021) | P
+- Locast | ?-2021 | Former American over-the-top streaming television service | G
+- MapCraft | ?-2021 | MapCraft is a tool for tracking mapping progress during a mapping party | L
+- Marika | 2018-2021 | web-série | G
+- MEETin | ?-2021 | Web-based social community | P
+- Metacafe | 2003-2021 | Video sharing website | P
+- MetroLyrics | 2002-2021 | website displaying song lyrics | G
+- Microsoft Academic | 2016-2021 | former online bibliographic database, developed by Microsoft Research, shut down in 2022 | B
+- Microsoft Academic Knowledge Graph | ?-2021 | RDF representation of the Microsoft Academic Graph | B
+- Microsoft Silverlight | 2007-2021 | application framework for writing and running rich Internet applications | B
+- Minecraft Earth | 2019-2021 | 2019 augmented reality spin-off video game of Minecraft | G
+- Minsar Studio | 2016-2021 | SaaS for mixed reality | -
+- Mo Dao Zu Shi | 2018-2021 | Chinese donghua series | G
+- MOV | 2017-2021 | タクシー配車アプリ | -
+- Männerkitsch | ?-2021 | funk-Format mit Auseinandersetzung zum Thema Männlichkeit | -
+- Ncase M1 | ?-2021 | Discontinued small form factor computer case | -
+- Nearby | ?-2021 | US social networking service | P
+- NetPincér | 1999-2021 | internet food ordering service | G
+- NEWSru | 2000-2021 | former Russian news website | G
+- Next Big Sound | ?-2021 | no description in the register | -
+- NK.pl | ?-2021 | Polish social network peaking around 2009, closed 2021 | P
+- Nurbaya | 2021-2021 | 2021 Indonesian musical series | G
+- Oil in Life | 2010-2021 | JUNSが制作・配信していたインターネット音楽番組 (2010-2021) | G
+- One Love The Series | 2021-2021 | 2021 Lao serie | G
+- OpenSym 2021 | 2021-2021 | no description in the register | -
+- Pagoom | 2021-2021 | an Israeli television series | G
+- Pallontallaajat.net | ?-2021 | former Finnish travel website | L
+- Paradise Garden | 2021-2021 | 2022 Indonesia television series | G
+- Periscope (service) | 2015-2021 | mobile live video streaming application | G
+- Phabricator | 2010-2021 | unmaintained suite of web-based software development collaboration tools | B
+- PHP 7.3 | 2018-2021 | version of programming language | B
+- PlayStation Video | 2010-2021 | online film and television programme distribution service | G
+- Pompo: The Cinéphile | 2017-2021 | Japanese manga series | G
+- Project Tokyo Dolls | 2017-2021 | 2017 video game | G
+- Queering Wikipedia 2021 | 2021-2021 | Wikimedia LGBT+ online event (WM LGBT+ UG Working Days) | G
+- R2D2 (компьютерный вирус) | 2017-2021 | no description in the register | -
+- rC3 2021 | 2021-2021 | no description in the register | -
+- Referata Wikidata | 2009-2021 | former virtual testing site, how to manage lists, records, forms, tables, matrices, | P
+- Relatieplanet | 2002-2021 | dating site | P
+- Ruqqus | 2019-2021 | defunct open source social news aggregation website and discussion portal | P
+- Saint Seiya Shining Soldiers | 2020-2021 | 2020 mobile video game | G
+- Satan Shoes | ?-2021 | Series of custom Nike Air Max 97 shoes | G
+- SCP Unity | 2016-2021 | abandoned Unity remake of the 2012 video game SCP - Containment Breach. | G
+- Semantic Error | 2021-2021 | South Korean original net animation | -
+- ShareMap.org | ?-2021 | website | L
+- Sixteenth East Asia Summit | 2021-2021 | no description in the register | -
+- Souq (company) | ?-2021 | English-Arabic language e-commerce platform | B
+- Stand News | 2014-2021 | Hong Kong non-profit online news website | G
+- Story Discussion | 2017-2021 | Telugu Drama Webseries by Rohit & Sasi | G
+- Sulli Deals | ?-2021 | 2021 app harassing Muslim women | -
+- Super Mario 3D All-Stars | 2020-2021 | 2020 video game compilation developed by Nintendo | G
+- Super Mario Bros. 35 | 2020-2021 | discontinued 2020 video game developed by Arika | G
+- Super Mario Maker | ?-2021 | 2015 video game | G
+- Superstar Iz*One | 2020-2021 | Mobile game | G
+- Sweet Teeth | 2021-2021 | 2021 Chinese romantic comedy television series | G
+- Sword Art Online: Memory Defrag | 2016-2021 | 2016 video game | G
+- Tawana Proxy | 2016-2021 | no description in the register | -
+- Terça Livre | 2014-2021 | defunct far-right news portal | G
+- The Curry Songs | 2020-2021 | 2020 Japanese TV series | G
+- The Daily Star (Lebanon) | 1952-2021 | Lebanese online newspaper published in English and Arabic | G
+- The Five Juanas | 2021-2021 | Mexican TV drama series | G
+- The Heike Story (anime) | 2021-2021 | Japanese original net animation series | G
+- The Idolmaster: SideM Live on Stage! | 2017-2021 | 2017 video game | G
+- The Innocent (TV series) | 2021-2021 | Spanish television series | G
+- The Online Citizen | ?-2021 | Sociopolitical platform in Singapore | -
+- The Sufferfest | ?-2021 | application de formation complète pour les cyclistes et les triathlètes | N
+- The Summer | 2021-2021 | no description in the register | -
+- Thodex | ?-2021 | Defunct Turkey-based cryptocurrency exchange | B
+- Threads | 2019-2021 | shut-down Instagram messaging app developed by Facebook | P
+- Tilt Brush | 2016-2021 | virtual reality application | N
+- Tom Clancy's Elite Squad | 2020-2021 | 2020 video game | G
+- Toro and Friends: Onsen Town | 2019-2021 | 2019 video game | G
+- totallygn.com | 2005-2021 | a defunct website with video game reviews | G
+- Tut.By | 2000-2021 | website | G
+- TV.com | 2005-2021 | defunct website that covered television shows and movies | G
+- Vahşi Şeyler | 2021-2021 | no description in the register | -
+- Virtual Masterclass | 2021-2021 | no description in the register | -
+- Virtual queue systems at Disney Parks | ?-2021 | Virtual queuing systems used at Disney Parks | -
+- Vlad Love | 2021-2021 | Japanese original net animation series | G
+- VTimes | 2020-2021 | Russian online newspaper | G
+- We All Listen To Each Other: The Coldmirror Podcast | 2021-2021 | German audio podcast | G
+- Whedonesque.com | ?-2021 | Weblog regarding Joss Whedon's works (2002–2021) | G
+- White House Market | ?-2021 | Defunct darknet marketplace | P
+- WikiConference North America 2021 | 2021-2021 | 2021 Wikimedia conference that took place online | G
+- Wikimania 2021 | 2021-2021 | virtually held 13-17 August 2021 | G
+- Windows Embedded Automotive | 1998-2021 | Discontinued family of Embedded operating systems by Microsoft based on Windows CE | B
+- Windows Embedded Compact 7 | ?-2021 | 2011 release of the Windows Embedded CE operating system | B
+- Witch Creek Road | 2017-2021 | horror comic series | G
+- Woke | 2017-2021 | web series | G
+- Xtube | 2006-2021 | pornographic video hosting service and social networking site based in Toronto, Ontario | G
+- Yahoo Cricket | 2009-2021 | cricket-related website hosted and administered by Yahoo! India | L
+- Yandex.Area | 2016-2021 | Russian Social service | P
+- Yandex.Ether | 2018-2021 | бывший персональный видеосервис и платформа для блогеров с возможностью бесплатного просмотра контента, | -
+- Yasuke (TV series) | 2021-2021 | 2021 original net animation series | G
+- You Are My Hero | 2021-2021 | 2021 Chinese medical drama web series | G
+- YouTube Space | ?-2021 | Facilities for creating YouTube content | G
+- ZeroNet | ?-2021 | Peer to peer web hosting | B
+- Немцы | 2021-2021 | российский сериал 2021 года | -
+
+## Ended 2022
+
+- 15th Annual Biocuration Conference (2022) | 2022-2022 | edition of annual conference series | G
+- 3-byōgo, Yajū. Gōkon de Sumi ni Ita Kare wa Nikushoku deshita | 2022-2022 | Japanese original net animation series | G
+- A Certain Magical Index: Genuine Mobile Game | 2017-2022 | 2017 video game | G
+- AcousticBrainz | ?-2022 | project aims to crowd source acoustic information for all music in the | P
+- Alan Baby | 2021-2022 | application informatique française (2021-2022) | -
+- AngularJS | 2010-2022 | open source web application framework | B
+- Apple Daily (Taiwan) | 2003-2022 | newspaper in Taiwan | G
+- Aquadonk Side Pieces | 2022-2022 | 2022 mini-series of Aqua Teen Hunger Force | G
+- Archivio Meraviglioso | 2020-2022 | progetto tematico GLAM Wikimedia | G
+- Atelier Online: Alchemist of Bressisle | 2018-2022 | 2018 free-to-play mobile game | G
+- Atom (text editor) | 2014-2022 | free and open-source text and source code editor | B
+- AutoPage | ?-2022 | social network | P
+- Bad Signal: The Series | 2021-2022 | Indonesian television series | G
+- Bait La Zemer Ha-Ivri | 2017-2022 | the Hebrew music website of the National Library of Israel with more | B
+- bash.im | 2004-2022 | развлекательный Интернет-сайт | N
+- Beaker (web browser) | ?-2022 | web browser software | N
+- Because We Forget Everything | 2022-2022 | Japanese television series | G
+- Bibliogram | 2020-2022 | alternative front end for Instagram | -
+- Black Surgenight | 2020-2022 | 2020 Chinese warship personification game | G
+- Black Survival | 2015-2022 | 2015 video game | G
+- BlackBerry 10 | 2013-2022 | discontinued proprietary mobile operating system by BlackBerry | B
+- BlackBerry OS | 1999-2022 | operating system | B
+- blackPanther OS | 2002-2022 | Linux distribution | B
+- Blender.io | ?-2022 | Cryptocurrency mixer | B
+- Bollnäs Municipality Open Data portal | ?-2022 | not available | L
+- Bravehearts: The Untold Stories of Heroes | 2022-2022 | Army web series | G
+- Bulli Bai case | ?-2022 | 2022 Indian online mock auction of Muslim women | P
+- Calla | ?-2022 | proximity chat implementation of Jitsi | P
+- Car Thing | ?-2022 | Music streaming device | L
+- CastlesFortsBattles | 2013-2022 | website covering castles in the United Kingdom | G
+- Central State Electronic Archives of Ukraine | 2007-2022 | central archive agency of Ukraine specialized on electronic records | G
+- Chastny Korrespondent | 2008-2022 | Online Russian newspaper under Creative Commons license | G
+- Cheating Trip | 2021-2022 | South Korean web series | G
+- ChicagoNow | ?-2022 | Blogging website | P
+- Choco Milk Shake | 2022-2022 | 2022 TV Mini Series | G
+- Chowhound | ?-2022 | American food and cuisine website | G
+- Chuza! | 2006-2022 | no description in the register | -
+- Cinderella Chef | 2018-2022 | 2018 Chinese web anime series | G
+- Citizen News | 2017-2022 | Hong Kong independent news website | G
+- Club Penguin Rewritten | 2017-2022 | 2017 video game | G
+- CNN+ | 2022-2022 | American video streaming service | G
+- Conflict News | 2014-2022 | ehemalige Nachrichtenwebseite von Gissur Simonarson | G
+- Coronahelpers | 2020-2022 | Nederlandse website | G
+- COVID-19 Contact-Confirming Application | 2020-2022 | COVID-19 app created by the Ministry of Health, Labour and Welfare | -
+- COVID-19 Vaccination Certification System (South Korea) | 2021-2022 | COVID-19 확산 기간 동안의 시설 이용 허가를 위한 인증 체계와 모바일 앱 | -
+- Covidliste | 2021-2022 | linking Covid-19 vaccination facilities with unvaccinated volunteers to reduce vaccine wastage rates | P
+- credo.press | 2002-2022 | Information and analytical Internet portal about religion in Russia | L
+- Cyberpunk: Edgerunners | 2022-2022 | Japanese original net animation series | G
+- Dark Sky | ?-2022 | former weather app, bought by Apple | K (kept, but already judged in another file of this project)
+- Data-driven community engagement for Wiki Loves Monuments | 2022-2022 | visualizations of the Italian cultural heritage on the Wikimedia projects | G
+- Debian Buster | ?-2022 | Debian v10.0 | -
+- DECnet | ?-2022 | Network protocol suite | B
+- Digital Archives of the National Archives of Finland | 2003-2022 | arkivdatabas i Finland | -
+- DMM動画 | ?-2022 | no description in the register | -
+- DNA Says Love You | 2022-2022 | 2022年台灣網路劇 | -
+- Dossier médical partagé | 2011-2022 | dossier patient informatisé en France | -
+- dpadmagazine.com | 2007-2022 | a defunct website with video game reviews | G
+- Dragalia Lost | 2018-2022 | 2018 video game | G
+- Dubsmash | ?-2022 | American video sharing social media service | P
+- Duowei News | ?-2022 | Chinese language news website based in New York City | G
+- Edmodo | 2008-2022 | Discontinued learning management system | B
+- EgyBest | 2009-2022 | Egyptian website | G
+- Ejednevnik | ?-2022 | Belarusian news portal | G
+- Emporis | ?-2022 | German real estate data company (1996–2022) | N
+- Emporis Building Directory | ?-2022 | defunct database of buildings maintained by Emporis | B
+- Eren the Southpaw | 2017-2022 | Japanese manga series | G
+- Everipedia | 2014-2022 | blockchain-based online encyclopedia | G
+- Exandria Unlimited | 2021-2022 | Spin-off of the web series Critical Role | G
+- Facebook Gaming | 2020-2022 | official application for Android devices developed by Facebook | G
+- Fear the Walking Dead: Dead in the Water | 2022-2022 | webisode series | G
+- Final Fantasy Record Keeper | 2014-2022 | 2014 free-to-play mobile role-playing game | G
+- Findicator | ?-2022 | Finnish online service | -
+- First Love Again | 2022-2022 | 2022 South Korean television mini series | G
+- Foodi | ?-2022 | Bangladeshi meal delivery and grocery delivery website | B
+- Fri tanke | 2006-2022 | Norwegian news website | G
+- Fukuoka City COVID-19 Countermeasure Portal website | ?-2022 | 感染症対策のためのポータルサイト（2022年11月末にポータルサイトの公開は終了） | L
+- Funimation | 1994-2022 | Defunct American video streaming service | G
+- game-over.net | 1998-2022 | website with video game reviews, news | G
+- GBase | ?-2022 | defunct Swiss video game website | G
+- Geekologie | ?-2022 | Technology news website | G
+- Geekoscopy | ?-2022 | popular science publication | G
+- Geez & Ann the Series | 2022-2022 | 2022 Indonesian television series | G
+- Genesis Masterwork Apocalypse | 2020-2022 | Video game | G
+- GeoTime | 2005-2022 | geospatial analysis software, now used in surveillance software by PenLink | B
+- Getaway (web series) | 2022-2022 | 2022 Singaporean BL web series | G
+- GolfTV | ?-2022 | Defunct streaming service | G
+- Google Hangouts | 2013-2022 | communication software by Google | L
+- Government Chief Information Officers' Portal, Japan | 2013-2022 | 過去のIT総合戦略室のサイト | L
+- Gummibär & Friends: The Gummy Bear Show | 2016-2022 | web animated series | G
+- Happy Ending Romance | 2022-2022 | 2022 South Korean web series | G
+- Harem Camp! | 2022-2022 | Japanese original net animation series | G
+- Harry Potter: Wizards Unite | 2019-2022 | free-to-play location-based augmented reality mobile game developed by Niantic and WB Games | G
+- Hatebase | ?-2022 | no description in the register | -
+- Hayaller ve Hayatlar | 2022-2022 | 2022 Turkish web series | G
+- How to Deutschland | 2022-2022 | funk-Format für ukrainische Geflüchtete und Unterstützer | -
+- hubiC | 2011-2022 | Software | -
+- Hydra Market | ?-2022 | Defunct dark web marketplace | P
+- Härryda Municipality open data | ?-2022 | ceased to be | -
+- Håbo Municipality open data | ?-2022 | ceased to be | -
+- i-revo | 2006-2022 | Japanese portal website | L
+- IGN Russia | 2013-2022 | Russian-language version of the video game news website IGN | G
+- Interfax-Religion | ?-2022 | Russian religious news service | G
+- International Museum Day 2022 | 2022-2022 | Wikimedia event | G
+- Internet Explorer | 1995-2022 | discontinued web browser by Microsoft | B
+- Internet Explorer 11 | ?-2022 | Web browser by Microsoft for Windows released in 2013 | L
+- IPod Touch | ?-2022 | Series of mobile devices by Apple (2007–2022) | G
+- Kotaro Lives Alone | 2022-2022 | Japanese original net animation series | G
+- Kungsbacka Municipality Open Data portal | ?-2022 | ceased to be | L
+- Last Period | 2016-2022 | 2016 video game | G
+- Layangan Putus | 2021-2022 | Indonesian television series | G
+- Lexico | ?-2022 | dictionary website | L
+- Lichess app (2015–2024) | 2015-2022 | discontinued predecessor of the Lichess mobile app | -
+- LIFELIKE 2022 - 10th Edition in the Evolution of the Workshop Series of Autonomously Learning and Optimizing Systems (SAOS) | 2022-2022 | academic workshop | G
+- Lighter and Princess | 2022-2022 | 2022 Chinese television series | G
+- Litakcent | 2007-2022 | no description in the register | -
+- Lurkmore | 2007-2022 | online encyclopedia focusing on Internet subcultures, folklore, and memes | G
+- Marvel Realm of Champions | 2020-2022 | 2020 video game | G
+- Match Island | 2022-2022 | Indonesian dating-game web series | G
+- Max Steel | ?-2022 | Mattel media franchise | G
+- McPlant | ?-2022 | McDonald's vegetarian burger | -
+- Mimicus | 2022-2022 | South Korean web series | G
+- Mushoku Tensei: Game ni Natte mo Honki Dasu | 2021-2022 | 2021 video game | G
+- My Ice Girl | 2022-2022 | 2022 Indonesia television series | G
+- My Lecturer My Husband Season 2 | 2022-2022 | Indonesian television series | G
+- News360 | 2010-2022 | former personalized news aggregation app for smartphones, tablets and the web | K* (dug, near miss)
+- Newszilla | 2000-2022 | no description in the register | -
+- Nukees | 1997-2022 | webcomic | G
+- O Hostel da Joana | 2019-2022 | no description in the register | -
+- OER World Map | ?-2022 | collaboratively maintained database documenting open education | B
+- Ongezellig | 2018-2022 | animated web series | G
+- Open data Svalöv | ?-2022 | ceased to be | -
+- OpenStax CNX | 1999-2022 | American educational website (1999-2022) | B
+- OttoBib | 2006-2022 | web tool to generate a bibliography | N
+- Outrage (webtoon) | 2018-2022 | webcomic and graphic novel | G
+- Overwatch (2016 video game) | 2016-2022 | 2016 multiplayer first-person shooter video game | G
+- Pantaya | ?-2022 | Defunct American OTT streaming service | G
+- PHP 7.4 | 2019-2022 | version of programming language | B
+- Pixelmator Classic | 2007-2022 | graphic editor | L
+- Plus and Minus (TV series) | 2022-2022 | 2022 Taiwanese TV series or program | G
+- Plus Music | 2008-2022 | former digital media store and streaming service | G
+- Politologi.dk | ?-2022 | Danish poll aggregator and prediction model website | G
+- Project Xandata | 2022-2022 | 2022 first-person shooter game | G
+- Publons | ?-2022 | defunct website for researchers to share and receive credit for peer review | P
+- Q110103107 | 2022-2022 | television series | G
+- Q111083024 | 2020-2022 | no description in the register | -
+- Q117035488 | 2015-2022 | no description in the register | -
+- Q125938979 | 2006-2022 | no description in the register | -
+- Q56404305 | 2001-2022 | no description in the register | -
+- Q6574320 | 2006-2022 | website | -
+- Queering Wikipedia 2022 Meeting | 2022-2022 | online meeting of LGBT+ Wikimedians and allies | G
+- Qwant Music | 2016-2022 | search engine | L
+- Repost Network | ?-2022 | no description in the register | -
+- Resett | 2017-2022 | Norwegian website | G
+- Rotten Websites | ?-2022 | website database hosted on the Miraheze Wiki farm | P
+- Russia 1985–1999: TraumaZone | 2022-2022 | 2022 documentary series by Adam Curtis | G
+- Réinfo covid | 2020-2022 | site web complotiste | G
+- Saint Seiya Cosmo Fantasy | 2016-2022 | 2016 video game | G
+- Serigala Terakhir 2 | 2022-2022 | 2022 Indonesian television series | G
+- She (TV series) | 2020-2022 | Indian crime drama web television series | G
+- She's Adopted a High School Boy! | 2018-2022 | Japanese manga series | G
+- SimplePolitics.news | ?-2022 | former News App | G
+- Small and Mighty | 2022-2022 | 2022 Taiwanese drama | G
+- Sore wa Rei no Shiwaza desu | 2020-2022 | Japanese manga series | G
+- Spinnup | ?-2022 | Record label | G
+- SSNDOB | ?-2022 | Criminal marketplace | P
+- Street Alcohol Fighter | 2021-2022 | 2021 South Korean television show | G
+- StudiVZ | 2005-2022 | website | P
+- Sweb.cz | ?-2022 | Czech free web host terminated in 2022 | -
+- Switter | 2018-2022 | Defunct social networking site for sex workers | P
+- T Sports | ?-2022 | Bangladesh's sports TV channel | G
+- Takopi's Original Sin | 2021-2022 | Japanese manga series | G
+- Talks With Liem Le | 2021-2022 | podcast | G
+- Tatami Time Machine Blues | 2022-2022 | Japanese original net animation series | G
+- TERA (video game) | 2011-2022 | 2011-2022 South Korean MMORPG | G
+- The Blue Whisper | 2022-2022 | 2022 Chinese television series | G
+- The Fame Game (TV series) | 2022-2022 | 2022 Indian television series | G
+- The Lily | 2017-2022 | online newspaper | G
+- The Outsiders | 2022-2022 | Croatian web series | G
+- Thermae Romae Novae | 2022-2022 | 2022 Netflix original net animation series | G
+- TJ | 2011-2022 | российское интернет-издание и агрегатор новостей | G
+- Transindex | 1999-2022 | news site | G
+- Treason (TV series) | 2022-2022 | British television series | G
+- U17 Comics | ?-2022 | Chinese webcomic platform | G
+- Upstream PH | ?-2022 | Philippine over-the-top content platform | G
+- Uta Macross: Smartphone De Culture | 2017-2022 | 2017 Video game | G
+- V Live | ?-2022 | South Korean live video streaming service | G
+- VG Cats | 2001-2022 | webcomic | G
+- WikiDonne - Lilith: traduciamo la libertà - Afghan Women Artists 2022 | 2022-2022 | PCTO WikiDonne | -
+- Wikimania 2022 | 2022-2022 | virtual conference held 11-14 August 2022 | G
+- Wikimania 2022, Baku Meetup | 2022-2022 | Wikimania 2022 in-person event | G
+- Wikimedia Summit 2022 | 2022-2022 | international conference for the Wikimedia Movement in Berlin, 9–11 September 2022 | G
+- Windows DVD Maker | ?-2022 | Discontinued DVD authoring program | B
+- WorldCat Identities (identifier) | 2007-2022 | former site for detailed bibliographic information about an identity | G
+- Xi | ?-2022 | text editor back end | L
+- YouTube Vanced | 2017-2022 | Modified third-party YouTube application | G
+- Yūki Yūna wa Yūsha de Aru: Hanayui no Kirameki | 2017-2022 | 2017 video game | G
+- Z | 2017-2022 | Japanese webcomic service | G
+- Öppna data från Lerums kommun | ?-2022 | former open data portal of a Swedish municipality | B
+- Öppna data från Lunds kommun | ?-2022 | finns ej mer psi sida | -
+- Öppna data från Ragunda kommun | ?-2022 | finns ej visar tom sida | -
+- Öppna data från Staffanstorps kommun | ?-2022 | ceased to be | -
+- Öppna data från Vetlanda kommun | ?-2022 | ceased to be | -
+- ねこホーダイ | 2022-2022 | のら猫バンクが提供していた会員制サービス | -
+- 青春守藝人 | 2021-2022 | no description in the register | -
+
+## Ended 2023
+
+- 1Up.com | 2003-2023 | American entertainment website that focused on video games | G
+- A Town Without Seasons | 2023-2023 | 2023年Disney+日本劇集 | -
+- Achievement Hunter | 2008-2023 | defunct video gaming website and division of Rooster Teeth Productions | G
+- AddThis | ?-2023 | Social bookmarking service | P
+- Adventure Corner | 2002-2023 | video game website | G
+- Adventure-Treff | ?-2023 | German video game website | G
+- Aggretsuko | 2018-2023 | Japanese Sanrio characters, anime television series | G
+- Amazon Drive | ?-2023 | Cloud storage application | L
+- Angel Flight | 2023-2023 | no description in the register | -
+- ANMP 2020 | 2020-2023 | no description in the register | -
+- AnonFiles | ?-2023 | defunct cloud storage and file hosting service | P
+- Apollo (app) | ?-2023 | 2017–2023 third-party Reddit client for iOS | L
+- Arch pavouk | 2013-2023 | internetová stránka (databáze) o architektuře | G
+- au災害対策アプリ | ?-2023 | no description in the register | -
+- Azure Kinect | ?-2023 | Developer kit and computer peripheral | B
+- BayFiles | ?-2023 | File hosting service | P
+- Big Big Channel | 2017-2023 | online video platform operated by TVB | G
+- Blim TV | ?-2023 | Defunct Mexican streaming service from Televisa | G
+- Burning Flames | 2022-2023 | 2024 Chinese television series | G
+- Burst Witch | 2021-2023 | 2021 video game | G
+- BuzzFeed News | ?-2023 | Defunct American news website | G
+- Canal do Otário | 2012-2023 | YouTube channel and a website | G
+- Clover (mobile app) | 2014-2023 | dating app | P
+- Clyde | 2023-2023 | chatbot by Discord | A
+- Commons:Wiki Loves Africa 2023/Tyap Wikimedians | 2023-2023 | Wiki Loves Africa photographic contest in the Tyap community | G
+- Core: Licht | 2022-2023 | 2022 video game | G
+- Cortana (virtual assistant) | 2014-2023 | Discontinued personal assistant developed and launched by Microsoft | A
+- Crash Bandicoot: On the Run! | 2021-2023 | 2021 mobile game developed by King | G
+- Crunchyroll Manga | ?-2023 | Online manga platform and smartphone app | G
+- DCWiki | 2015-2023 | 디시인사이드에서 개설한 미디어위키 기반 위키 | -
+- Denoise AI | ?-2023 | AI-powered image denoising software from Topaz Labs | -
+- Destiny Child | 2016-2023 | 2016 gacha game | G
+- Diary of Our Days at the Breakwater | 2023-2023 | Japanese live-action web series | G
+- Diccionario biográfico español | 2011-2023 | biographical dictionary | L
+- Digital Benin | 2020-2023 | a digital plaform presenting objects and documentation related to the Kingdom of | -
+- Documenting the Palestinian narrative on Wikidata Workshop | 2023-2023 | Wikimedia project page | G
+- Doona! | 2023-2023 | 2023 South Korean web series | G
+- Dragon Quest The Adventure of Dai: A Hero's Bonds | 2021-2023 | 2021 video game | G
+- EA Classics Mega Collection | 2023-2023 | video game bundle | G
+- Echo VR | 2017-2023 | 2017 video game published by Oculus Studios | G
+- Echoes of Mana | 2022-2023 | 2022 video game | G
+- Echonox 24/36 | ?-2023 | cancelled video game | G
+- Ecodiari | 2008-2023 | no description in the register | -
+- Electronic Archiving System | 2007-2023 | Dutch scientific online repository | B
+- Electronic Filing System (USPTO) | ?-2023 | web-based system for submitting patent applications and related documents electronically | B
+- Ello (social network) | 2014-2023 | social networking website | P
+- Evil Dead: The Game | 2022-2023 | 2022 video game developed by Saber Interactive | G
+- Exclu | ?-2023 | Encrypted messaging app | P
+- Facebook Watch | 2017-2023 | video on demand service operated by Meta Platforms | G
+- Final Fantasy VII: The First Soldier | 2021-2023 | 2021 mobile battle royale game | G
+- Flattr | 2010-2023 | internet-based micropayment service | B
+- Flimmit | 2007-2023 | ehemalige Video-on-Demand-Plattform | G
+- Fudanshi Shōkan | 2020-2023 | original net animation | -
+- GameBox | 2020-2023 | 韓國雲端遊戲服務 | -
+- Gas (app) | ?-2023 | Defunct anonymous social media app oriented towards adolescents | P
+- Gay Star News | 2011-2023 | news website related to LGBT | G
+- Gimme Radio | ?-2023 | Internet radio in San Francisco | G
+- Girl Cafe Gun | 2019-2023 | 2019 video game | G
+- GO Dine | ?-2023 | no description in the register | -
+- Golden Courtyard: New Year Wishes in Winter | 2023-2023 | no description in the register | -
+- Google Currents (social app) | 2011-2023 | Defunct internal enterprise communication software developed by Google | B
+- Google Glass | ?-2023 | Optical head-mounted computer glasses | U
+- Google Optimize | ?-2023 | Web analytics and testing tool | B
+- Google Stadia | 2019-2023 | Google cloud gaming service | G
+- Goo地図 | 2000-2023 | defunct Japanese web map service | L
+- GOV.UK Verify | 2011-2023 | identity assurance system developed by the UK Government Digital Service | B
+- Grasshopper (mobile app) | 2017-2023 | Mobile software application | -
+- Grimace Shake | ?-2023 | Promotional milkshake sold by McDonald's | -
+- Gundam Build Metaverse | 2023-2023 | Japanese original net animation series | G
+- Harvey OS | ?-2023 | distributed operating system | B
+- hast-to-hyperscript | ?-2023 | hast utility to transform to something else (react, vue, etc) through a | L
+- He-Man.org | 1997-2023 | former website | G
+- Holaspirit | 2016-2023 | governance software for holacracy and shared governance, merged into Talkspirit in 2023 | B
+- Hoshimachi Suisei & Tadokoro Azusa's Parallel Scramble | 2021-2023 | Japanese Internet radio program | G
+- Huddles (app) | ?-2023 | Video-sharing application | P
+- I Love Amy | 2022-2023 | South Korean manhwa series | G
+- Inetbib | 1994-2023 | former German librarians maillinglist (1994-2023) | B
+- International Museum Day 2023 | 2023-2023 | activities highlight sustainability and wellbeing and ICOM's new Museum Definition | -
+- Island (South Korean TV series) | 2022-2023 | 2022 South Korean web series | G
+- jdem.cz | 2007-2023 | former URL shortener | L
+- Josei Prime | ?-2023 | Japanese website | G
+- Kividoo | 2015-2023 | subscription video on demand service | G
+- Kuromi's Pretty Journey | 2023-2023 | Japanese original net animation series | G
+- Kyoukai Senki: Kyokkou no Souki | 2023-2023 | no description in the register | -
+- LBRY | ?-2023 | Blockchain-based file-sharing and payment network | P
+- Leichtathletik-Datenbank | 2011-2023 | deutsche Datenbank | B
+- Line Blog | 2014-2023 | blog hosting service by Line Corporation | G
+- LINE LIVE | 2015-2023 | LINEによるライブ配信プラットフォーム (2015-2023) | P
+- Love Live! School Idol Festival | 2013-2023 | discontinued 2013 video game | G
+- Love Live! School Idol Festival All Stars | 2019-2023 | discontinued 2019 video game | G
+- Mage & Demon Queen | 2018-2023 | fantasy-comedy webcomic by Color_LES | G
+- MagSafe Battery Pack | ?-2023 | no description in the register | -
+- Maktoob | ?-2023 | Email service provider in Middle East and North Africa | L
+- Microsoft Office 2013 | 2013-2023 | Microsoft Office version | L
+- Microsoft Security Essentials | ?-2023 | Discontinued antivirus product for Microsoft Windows | L
+- Mind Parachutes | 2016-2023 | Site of book summaries | K? (looked at, not dug: too small a need, or done elsewhere)
+- Mineplex | ?-2023 | Minecraft minigame server | G
+- Monclick | 2005-2023 | negozio online | -
+- More.tv | ?-2023 | российский онлайн-сервиc, Cоздаёт оригинальные проекты more originals, предоставляет контент платных телеканалов, иностранных | -
+- NFS Most Wanted Complete | 2020-2023 | video game bundle | G
+- Night Has Come (TV series) | 2023-2023 | 2023 South Korean television series | G
+- NoiseTrade | ?-2023 | Defunct online distribution platform | B
+- Novaya Gazeta | 1993-2023 | Russian independent newspaper | G
+- Nutaku: Love Forever | 2023-2023 | video game bundle | G
+- Oddbins | 1963-2023 | former British alcohol retail chain | -
+- Omegle | 2009-2023 | Randomized online chat website (2009–2023) | P
+- OneDev Community Edition | 2018-2023 | Self-hosted Git Server with CI/CD and Kanban | B
+- OpenUI5 | 2008-2023 | Open source toolkit by SAP for development of enterprise-ready web applications | B
+- paper.li | 2010-2023 | 2010-2023 socially networked news aggregator | K? (looked at, not dug: heirs exist or an assistant does it)
+- Paravi | ?-2023 | Japanese streaming service | G
+- Pavouk české architektury | 2013-2023 | český internetový portál | G
+- Pebble (social network) | ?-2023 | American social media platform | P
+- PHP 8.0 | 2020-2023 | version of programming language | B
+- PlusParavi | 2018-2023 | 情報サイト | G
+- Pluto (Japanese TV series) | 2023-2023 | Japanese original net animation series | G
+- Pokémon Essentials | 2007-2023 | fangame creation tool | G
+- Pokémon TCG Online | 2011-2023 | 2011 video game | G
+- prepped | ?-2023 | platform and service with tools and training to improve job search skills | L
+- Principal.cat | 2022-2023 | online newspaper | G
+- Pré-forum Jeun'Ess | 2023-2023 | rencontre internationale de jeunes autour de l'économie sociale et solidaire | P
+- Q116171255 | 2022-2023 | no description in the register | -
+- Q119217877 | 2017-2023 | no description in the register | -
+- Queering Wikipedia 2023 Conference | 2023-2023 | hybrid Conference of LGBT+ Wikimedians | G
+- Race | 2023-2023 | South Korean web series | G
+- RARBG | 2008-2023 | BitTorrent metasearch engine | G
+- Rocket Arena (video game) | ?-2023 | 2020 video game | G
+- Rovio Classics: Angry Birds | ?-2023 | no description in the register | -
+- RT en Français | 2014-2023 | French version of the Russian international news channel RT | G
+- RTÉ Aertel | ?-2023 | Irish teletext service | -
+- RusTeam.permian.ru | 2000-2023 | website on the history of the national football teams of the Russian | G
+- Salto (streaming service) | 2019-2023 | French subscription video streaming service | G
+- Samoyiki | 2014-2023 | Bengali News Portal from Norway | G
+- School of Dragons | 2013-2023 | 2013 video game | G
+- SciGraph | 2017-2023 | scientific linked data platform | B
+- Ser o no ser | 2022-2023 | Spanish web series | G
+- Sharpen AI | ?-2023 | AI-powered image sharpening software from Topaz Labs | -
+- Shinsekai: Into the Depths | 2019-2023 | 2020 video game by Capcom | G
+- Skyrock (social network site) | 2002-2023 | French social networking service (SNS) and blogging platform | P
+- Smile of the Arsnotoria | 2021-2023 | Japanese mobile game | G
+- Societas Linguistica Hongkongensis | 2013-2023 | 香港非政府組織 | -
+- Spellbreak | 2020-2023 | free-to-play battle royale online video game | G
+- Star Wars: Visions | 2021-2023 | American-Japanese animated anthology series set in the Star Wars universe | G
+- State of the Map Brasil 2023 | 2023-2023 | Frist edition of the convention series in Brasil about OpenStreetMap | G
+- State Register of Films | 1998-2023 | Ukrainian 1998–2023 register | -
+- Stitcher | ?-2023 | American podcasting company | G
+- Superdino | 2022-2023 | South Korean animated television series | G
+- Surat Cinta untuk Starla the Series | 2022-2023 | 2022 Indonesian television series | G
+- Surviv.io | 2017-2023 | Browser-based battle royale video game | G
+- Swipp | 2013-2023 | Software | -
+- Swords of Legends Online | 2014-2023 | 2014 video game | G
+- Taiwan Crime Stories | 2023-2023 | 2023 Taiwan crime and mystery series distributed by Disney+ | G
+- Taiwan Social Distancing | ?-2023 | mobile app | N
+- Test Wikimedia Commons | 2019-2023 | Test version of Wikimedia Commons | G
+- The Idolmaster Cinderella Girls | 2011-2023 | mobile game by Cygames and Bandai Namco | G
+- The New Employee | 2022-2023 | 2022 South Korean drama | G
+- The Village | 2010-2023 | российское интернет-издание | G
+- The Villain of Romance | 2023-2023 | 2023 South Korean webdrama | G
+- Todas as Flores | 2022-2023 | Brazilian TV series or program | G
+- Trademark Electronic Search System | 1993-2023 | online search system for the United States Patent and Trademark Office's database | B
+- TRT İzle | ?-2023 | no description in the register | -
+- txti | 2014-2023 | Text sharing services in United States | P
+- UTip | 2017-2023 | plateforme de financement participatif | L
+- Velvet Code | 2022-2023 | 2022 Chinese warship personification action role-playing game | G
+- Veridik | ?-2023 | média d'information en ligne français | -
+- Victorian Forts and Artillery | ?-2023 | website dedicated to the study of Victorian Forts and Batteries with associated | G
+- Virtual Console | ?-2023 | Line of downloadable video games for several Nintendo platforms | G
+- Vnutri Lapenko | 2019-2023 | российский веб-сериал | -
+- Voot | ?-2023 | Defunct Indian subscription video on demand service | G
+- VRV (streaming service) | ?-2023 | Defunct video streaming service | G
+- Wahoo RGT | ?-2023 | complete indoor training app | N
+- Wakanim | 2009-2023 | Defunct European anime streaming service | G
+- Webs (web hosting) | ?-2023 | Freemium Web hosting and website building service | B
+- Wikibase Registry | 2018-2023 | database of Wikibase installations | B
+- Wikimuseums | 2023-2023 | actividad de Wikimedistas de Uruguay en 2023 | -
+- Wikipedia course and environment | 2023-2023 | actividad de Wikimedistas de Uruguay en 2023 | -
+- Windows 8 | 2012-2023 | personal computer operating system by Microsoft that was released in 2012 | B
+- Windows 8.1 | 2013-2023 | personal computer operating system by Microsoft that was released in 2013 | B
+- Windows CE | ?-2023 | Discontinued embedded operating system by Microsoft | B
+- Windows Embedded Industry | ?-2023 | Industrial embedded operating system by Microsoft | B
+- Windows IoT | 1994-2023 | embedded operating system by Microsoft | B
+- Windows RT | ?-2023 | 2012 device-oriented operating system from Microsoft | B
+- World's End Harem | 2016-2023 | Japanese manga series | G
+- WtFOCK | 2018-2023 | television series | G
+- Yahoo Japan | 2019-2023 | Japanese portal website | L
+- Yao-Chinese Folktales | 2023-2023 | Chinese animated television series | G
+- Zenly | 2014-2023 | Location-based software | -
+- Zippyshare | 2006-2023 | Defunct file-sharing website (2006–2023) | P
+- ZOWA | ?-2023 | ASMR dedicated video site, app | G
+- さらば、銃よ 警視庁特別銃装班 | 2023-2023 | 2023年にLeminoで配信されたオリジナルドラマ | -
+- バスネット | 2006-2023 | 鳥取県全域の鉄道・バス時刻表サイト | G
+- 脱獄ごっこ | 2019-2023 | スマートフォン向けゲームアプリ | G
+
+## Ended 2024
+
+- 4 Cut Hero | 2014-2024 | 2014–2024 South Korean webtoon | G
+- 8-Track Heaven | ?-2024 | Website dedicated to 8-track tapes | G
+- A.frame | ?-2024 | no description in the register | -
+- AniWave | ?-2024 | File streaming website (2016–2024) | G
+- Anyland | 2016-2024 | 2016 video game | G
+- Artportál | 2003-2024 | website | G
+- Ask.fm | 2010-2024 | 2010–2024 social website | P
+- B Square Bulletin | 2019-2024 | Digital news site covering Bloomington, Indiana | G
+- Baaz | 2016-2024 | Arabic social networking service | P
+- BNN Breaking | ?-2024 | News website (2022–2024) | G
+- Boomerang (TV network) | 1992-2024 | American cable television channel | G
+- Caffeine (service) | ?-2024 | Live streaming video platform | G
+- CapFriendly | ?-2024 | Canadian hockey website | N
+- CartoonNetwork.com | 1998-2024 | former official website of Cartoon Network | G
+- CartoonNetwork.hu | ?-2024 | no description in the register | -
+- Channel3Now | ?-2024 | Defunct news aggregation website | G
+- Chess24 | 2014-2024 | Internet chess server | N
+- Cinderella Nine | 2017-2024 | 2017 free-to-play video game | G
+- Citra (emulator) | ?-2024 | Discontinued Nintendo 3DS emulator | B
+- Clash Mini | 2021-2024 | discontinued mobile game developed by Supercell | G
+- Class of '09: The Double Up | 2023-2024 | video game bundle | G
+- Club Illico | 2013-2024 | former streaming service owned by Vidéotron | G
+- CNN Philippines | ?-2024 | Defunct free-to-air television network in the Philippines | G
+- Coco (website) | 2003-2024 | chat website | P
+- Cohost | 2022-2024 | social media platform developed by the Anti Software Software Club (2022–2025) | P
+- Commons:Wiki Loves Africa 2024 | 2024-2024 | Wiki Loves Africa photographic contest | G
+- Commons:Wiki Loves Africa 2024/Tyap Wikimedians | 2024-2024 | Wiki Loves Africa photographic contest in the Tyap community | G
+- Complètement Lycée | 2021-2024 | Canadian parody of teen series | G
+- Concord (video game) | 2024-2024 | 2024 video game developed by Firewalk Studios | G
+- COVID-19 Vaccination Certificate Application | 2021-2024 | immunity passport app released by the Government of Japan | B
+- Crackle (service) | ?-2024 | Defunct American video streaming service | G
+- Craft Warriors | 2018-2024 | 2018 video game | G
+- CrowdTangle | 2012-2024 | Facebook and Instagram public content analysis tool | B
+- Cursed Princess Club | 2019-2024 | Webtoon series by LambCat | G
+- DanMachi: Memoria Freese | 2017-2024 | 2017 video game | G
+- Dashing Youth | 2024-2024 | 2024 Chinese television series | G
+- DB Streckenagent | ?-2024 | App der Deutschen Bahn | N
+- Debian Bullseye | ?-2024 | Debian v11.0 | -
+- didbaniran | ?-2024 | no description in the register | -
+- Diet Coke with Splenda | ?-2024 | no description in the register | -
+- Digitalizar: ¿para qué?, ¿para quiénes? | 2024-2024 | ciclo de formación para gestores culturales sobre buenas prácticas para la digitalización | -
+- Disney Tsum Tsum Land | 2017-2024 | defunct puzzle mobile game (2017–2024) | G
+- DPRK Today | ?-2024 | China-based North Korean News site | G
+- Dragon Quest Tact | 2020-2024 | 2020 video game | G
+- Dragon Quest The Adventure of Dai: Cross Blade | 2020-2024 | 2020 arcade video game | G
+- Dragons of Wonderhatch | 2023-2024 | 2023 Japanese television series | G
+- Dream SMP | ?-2024 | Minecraft multiplayer server | B
+- Enciclopedia Libre Universal en Español | 2002-2024 | defunct wiki encyclopedia | G
+- Extreme Gamer | 2002-2024 | Canadian videogame website | G
+- Finale (scorewriter) | 1988-2024 | proprietary music notation software developed and released by MakeMusic | N
+- FMovies | ?-2024 | Series of file-streaming websites | G
+- Forum Régional YouthConnekt Sénégal | 2024-2024 | programme d'autonomisation et de dynamisation des jeunes sénégalais pour le développement | B
+- Freeso | 2017-2024 | 2017 Video Game mod | G
+- Funhaus | 2015-2024 | American gaming and entertainment YouTube channel | G
+- Galaxy Fantasy | 2023-2024 | 2023 video game | G
+- Game Informer | 1991-2024 | American monthly video game magazine | G
+- gamecrate.com | 2014-2024 | website with video game reviews, news | G
+- gamefocus.ca | ?-2024 | website with video game reviews | G
+- Gigwise | ?-2024 | Defunct British music website | L
+- GNOME Wiki | ?-2024 | deprecated documentation service of the GNOME Project | -
+- Google Podcasts | 2018-2024 | Podcast application (2018–2024) | G
+- Gran Turismo Sport | 2017-2024 | 2017 racing video game developed by Polyphony Digital | G
+- Great Russian Encyclopedia | 2004-2024 | universal encyclopedia in Russian | G
+- Gypsievan | 2020-2024 | Website | G
+- HAKUNA Live | 2018-2024 | ライブ配信サービス | P
+- Happy Birth-Die | 2024-2024 | 2025 Indonesian television show | G
+- Harbuk | 2018-2024 | Syrian e-commerce platform (2018–2024) | B
+- Harus Kawin | 2024-2024 | 2024 Indonesian TV series or program | G
+- HexChat | 2010-2024 | IRC client | B
+- High School Return of a Gangster | 2024-2024 | 2024 South Korean web series | G
+- HSR Institutional Repository | 2009-2024 | former repository of HSR in Rapperswil, Switzerland | B
+- ICQ | 1996-2024 | cross-platform instant messaging system and VoIP client | P
+- Incognito Market | ?-2024 | Defunct darknet market active from 2020 to 2024 | P
+- instela | 2004-2024 | social networking site | P
+- International Museum Day 2024 | 2024-2024 | activities highlight quality education and industry, innovation, and infrastructure | B
+- Intuit Mint | 2006-2024 | web-based personal financial management service | T
+- jakparty.soy | 2022-2024 | Imageboard | P
+- Jamboard | 2017-2024 | digital whiteboard developed by Google | L
+- JUMPUTI HEROES | 2018-2024 | mobile game | G
+- Kaboom JS | ?-2024 | no description in the register | -
+- Kamen Rider Outsiders | 2022-2024 | web drama of Kamen Rider series | G
+- KISS Linux | 2019-2024 | Linux distribution (2019 - 2024) | B
+- Koo (social network) | 2020-2024 | Indian social network service, 2020–2024 | P
+- Light Gap Explanation | 2022-2024 | video game developed by Congyun | G
+- Lily of the Valley | 2024-2024 | South korean webtoon | G
+- litteratursiden.dk | 2002-2024 | no description in the register | -
+- Live with Yourself! | 2017-2024 | comedy webtoon by Andrew "Shen" Tsyaston and David J. Catman | G
+- Lore Olympus | 2017-2024 | webcomic | G
+- Losing Money To Be A Tycoon | 2022-2024 | no description in the register | -
+- M-CAS | 2015-2024 | Software | -
+- Magia Record | 2017-2024 | Japanese role-playing video game | G
+- Manga Cross | 2018-2024 | Japanese webcomic website | G
+- Manyland | 2013-2024 | 2015 video game | G
+- Medical Heritage Library | 2010-2024 | Digital medical library | B
+- Meta Spark Studio | 2017-2024 | Augmentist Software (Augmented Reality) by Meta Platforms | -
+- Mibbit | 2007-2024 | defunct web based IRC client | B
+- Microsoft Start | 2021-2024 | news aggregator from Microsoft | L
+- Mighty Doom | 2023-2024 | 2023 video game | G
+- Minecraft Legends | 2023-2024 | 2023 video game developed by Mojang Studios and Blackbird Interactive | G
+- Mom,I'm Sorry | 2024-2024 | no description in the register | -
+- Mountain Dew Voo-Dew | ?-2024 | Variant of Mountain Dew | -
+- MP3.com | ?-2024 | Music website (1997–2024) | L
+- Mr. Plankton | 2024-2024 | 2024 South Korea web series | G
+- Naver SeriesOn | ?-2024 | no description in the register | -
+- NDL online | ?-2024 | no description in the register | -
+- Neofetch | ?-2024 | System information shell tool | -
+- Netcomics | ?-2024 | American publishing company | G
+- Nevertheless : The Shapes of Love | 2024-2024 | 2024 Netflix produced Japanese drama | G
+- Next-Gen Gaming Blog | 2011-2024 | British online publication covering video games | G
+- Nier Reincarnation | 2021-2024 | 2021 role-playing mobile game | G
+- Nine Media News and Current Affairs | ?-2024 | Defunct news and current affairs division of Nine Media Corporation | G
+- Noggin (brand) | 1999-2024 | American entertainment brand | G
+- Normannia | 2004-2024 | digital library | G
+- OCS (TV network) | 2008-2024 | French series of dedicated movies/series TV channels operated by Orange S.A | G
+- OECD iLibrary | 2010-2024 | virtual library | B
+- Omnivore | ?-2024 | read-it-later application | -
+- Only for Fans | 2024-2024 | 2024 South Korean web series | G
+- OpenStreetMap help | ?-2024 | Q&A site related to OpenStreetMap | P
+- Opskove.ru | 2001-2024 | website of Pskov Oblast Committee of Culture dedicated to cultural heritage monuments | G
+- Oshinoko | 2024-2024 | no description in the register | -
+- Paint 3D | ?-2024 | Retired 3D Graphics software developed by Microsoft | B
+- Paragon: The Overprime | 2022-2024 | 2022 video game developed by Netmarble | G
+- Photocase | 2001-2024 | German photo agency, 2001-2024 | B
+- Popcornflix | ?-2024 | American streaming service | G
+- Portal64 | 2022-2024 | demake of Portal for the Nintendo 64 | L
+- Private Bodyguard | 2024-2024 | 2024 Indonesian TV series | G
+- Propnight | 2021-2024 | 2021 survival horror video game | G
+- Q116313981 | 2024-2024 | no description in the register | -
+- Q116785791 | ?-2024 | no description in the register | -
+- Q127424685 | 2014-2024 | no description in the register | -
+- Q56389989 | 2006-2024 | no description in the register | -
+- Romhacking.net | 2005-2024 | website focused on classic video game modifications | G
+- Salonized | 2015-2024 | software for salon management | B
+- Santa Barbara county open data | ?-2024 | no description in the register | -
+- Scratchpads | 2010-2024 | discontinued software framework for biodiversity websites | B
+- SeriesYonkis | ?-2024 | Spanish website and associated criminal law case | G
+- Silent Hill: Ascension | 2023-2024 | 2023 video game developed by Behaviour Interactive, Bad Robot Games, dj2 Entertainment | G
+- Skiff (email service) | ?-2024 | Email service and collaboration suite | P
+- Skiff Calendar | ?-2024 | online calendar service from Skiff | L
+- Skiff Drive | ?-2024 | cloud storage service from Skiff | L
+- Skiff Pages | ?-2024 | online editor from Skiff | L
+- Somos | 2024-2024 | 2024 Argentinian web series | G
+- SpotPass | ?-2024 | no description in the register | -
+- Spy.pet | ?-2024 | Defunct website for exploring Discord's data which had over 300 million user. | B
+- Star+ | ?-2024 | Defunct streaming service in Iberian America | G
+- Swapnote | ?-2024 | Nintendo 3DS messaging software | B
+- Tachiyomi | ?-2024 | Android Manga reader | G
+- Taimanin RPG Extasy | 2023-2024 | 2023 port of Taimanin RPG | -
+- TakeLessons | ?-2024 | Online marketplace for lessons | P
+- takt op. Symphony | 2023-2024 | 2023 strategy-RPG video game developed by DeNA | G
+- Tanabata no Kuni (TV series) | 2024-2024 | 2024 Japanese TV series or program | G
+- TAPSONIC TOP | 2017-2024 | 2017 video game | G
+- Taringa! | 2004-2024 | Argentine social network | P
+- Team Fortress: Source 2 | ?-2024 | cancelled unofficial remake of Team Fortress 2 in Source Engine 2 | -
+- TF Comics | 2013-2024 | webcomic sub-series by Valve Corporation | G
+- The Crew (video game) | 2013-2024 | 2014 video game | G
+- The Eminence in Shadow: Master of Garden | 2022-2024 | 2022 video game | G
+- The Influencer | 2024-2024 | 2024 South Korean television series | G
+- The King of Fighters All Star | 2018-2024 | 2018 video game | G
+- The Messenger (website) | 2023-2024 | American news website (2023–2024) | G
+- The Radio Adventures of Dr. Floyd | 2004-2024 | Short audio and video series created for podcasting | G
+- The Siberian Times | ?-2024 | Russian online newspaper in English | G
+- The Spirealm | 2024-2024 | web-series | G
+- The Traitors (web series) | 2024-2024 | 2024 documentary miniseries about the 1990s in Russia | G
+- The Wagadu Chronicles | ?-2024 | MMO online role-playing game | G
+- THRUD: Broken Heaven | 2023-2024 | 2023 video game | G
+- Timberwolves Brasil | ?-2024 | Minnesota Timberwolves fan account | G
+- Time Defenders | 2021-2024 | discontinued tower defense game developed by Nexciting | G
+- Tira | 2023-2024 | no description in the register | -
+- TouchArcade | ?-2024 | website focused on iOS gaming | G
+- TV Cream | ?-2024 | British television nostalgia website | G
+- TV Dogatch | ?-2024 | 日本のウェブサイト | G
+- Uriminzokkiri | ?-2024 | North Korean news website | G
+- Veoh | ?-2024 | Defunct video streaming website | G
+- Vinted in Canada | 2021-2024 | no description in the register | -
+- Visegrád Post | 2016-2024 | Hungarian disinformation website, 2016–2024 | G
+- VMware Workstation Player | ?-2024 | defunct virtualization software package for x64 computers running Microsoft Windows or Linux | B
+- Vrai | 2021-2024 | former streaming service owned by Vidéotron | G
+- Whim | 2017-2024 | defunct Finnish mobility as a service app | L
+- Wiki For Climate Change 2024 - Maghreb region | 2024-2024 | The objective of this campaign is to contribute to increasing the number | G
+- WikiBiblioCon | 2023-2024 | Meet & work with Wikimedians in libraries @ 112th BiblioCon 2024 | G
+- Witch Weapon | 2018-2024 | 2018 video game | G
+- World Cosplay | ?-2024 | no description in the register | -
+- World Flipper | 2019-2024 | 2019 video game | G
+- Xbox Live Arcade | ?-2024 | Digital video game download service | G
+- xEditsXnearby in Sweden | 2024-2024 | digital travellogue built with Wikidata items | B
+- Yuzu (emulator) | 2018-2024 | Discontinued Nintendo Switch emulator | B
+- Zona Merah | 2024-2024 | action and thriller television series | G
+- ワクチン接種円滑化システム | 2021-2024 | システムの一つ | -
+- 父娘ぐらし 55歳独身マンガ家が8歳の娘の父親になる話,1 | 2021-2024 | 日本の漫画作品 | -
+
+## Ended 2025
+
+- 12ft | ?-2025 | Defunct website for bypassing paywalls | G
+- 3 Kings (2024) | 2024-2025 | 2024 video game | G
+- 324 | 2007-2025 | no description in the register | -
+- Adobe Aero | 2019-2025 | Augmented reality authoring and publishing tool | B
+- Ai sponge | 2023-2025 | AI-generated Twitch stream | -
+- Amazon Freevee | 2019-2025 | ad-supported video on demand streaming service from Amazon | G
+- AMDVLK | ?-2025 | Vulkan graphics driver for Linux developed by AMD | B
+- Amino (app) | ?-2025 | Online social networking service (2012–2025) | P
+- Anime Onegai | 2019-2025 | Empresa de entretenimiento especializada en el doblaje y distribución anime | G
+- Archetyp Market | 2020-2025 | Seized darknet marketplace | P
+- Atari VCS (2021 console) | ?-2025 | Video game console developed by Atari | G
+- Bitch x Rich | 2023-2025 | South Korean web series | G
+- Black Beacon | 2025-2025 | video game developed by Glohow Holdings | G
+- BlogTalkRadio | ?-2025 | Podcast platform | G
+- BluTV | ?-2025 | Turkish video streaming service | G
+- Bullet/Bullet | 2025-2025 | Japanese original net animation series | G
+- CBP One | 2020-2025 | discontinued mobile app by the US government | B
+- Clear Linux OS | 2015-2025 | Linux distribution | B
+- Commons:Wiki Loves Africa 2025 | 2025-2025 | Wiki Loves Africa photographic contest | G
+- Commons:Wiki Loves Africa 2025/Tyap Wikimedians | 2025-2025 | Wiki Loves Africa photographic contest in the Tyap community | G
+- COVIDtests.gov | ?-2025 | defunct U.S. federal government website | B
+- Dataportal Väst | 2020-2025 | Open data catalog portal | B
+- Dead or Love | 2025-2025 | 2025 Japanese TV series | G
+- Dell G Series | ?-2025 | Series of gaming computers | G
+- Digital Management of Curatorial Processes (Obatalá plug-in) | 2024-2025 | Obatalá plug-in for the Tainacan platform: curatorial cycle management, loans, tracking of | B
+- DirecTV Stream | ?-2025 | American streaming television service | G
+- DirSync Pro | ?-2025 | discontinued computer file synchronization software | L
+- Discord: The last Meadow | 2025-2025 | 2025 browser clicker | B
+- Documenting the Palestinian Residential Communities Workshop | 2025-2025 | Wikimedia project page | G
+- Doxie Din Show | 2017-2025 | silent slapstick comedy web series (2017–2025) starring the dachshund Doxie Din | G
+- DreamLab | 2015-2025 | distributed computing project using smartphones for scientific research | N
+- DSLReports | ?-2025 | Telecommunications information service | -
+- Edit-a-thon from Kuwait to Iran | 2025-2025 | Wikimedia project | G
+- Edit-a-thon wiki loves earth | 2025-2025 | wikimedia project page | G
+- Episodes.fm | 2024-2025 | podcast aggregator and subscription helper web service | G
+- ESPN3 | 2005-2025 | online streaming service owned by ESPN Inc. | G
+- Eversoul | 2023-2025 | 2023 video game | G
+- Fillos de Galicia | 1997-2025 | web portal and virtual community | P
+- FindArticles | ?-2025 | Website providing access to press articles | G
+- Firefish | 2022-2025 | discontinued open source, decentralized social media platform on the Fediverse | P
+- FiveThirtyEight | 2008-2025 | Defunct American political website | G
+- FreeDOS | 1998-2025 | freely-licensed PC-compatible DOS clone | B
+- Gartic | 2008-2025 | Internet Drawing Online Game | G
+- GeoFuego Harmonization: MODIS to VIIRS-equivalent fire-hotspot calendar for Argentina | 2000-2025 | 2026 dataset and code on Zenodo: MODIS fire hotspots converted to VIIRS-equivalent | B
+- Goo (search engine) | 1997-2025 | Japanese internet search engine and web portal | L
+- goo dictionary | 1999-2025 | Japanese online dictionary | L
+- Google URL Shortener | 2009-2025 | discontinued URL shortening service | L
+- gooブログ | 2004-2025 | no description in the register | -
+- Guilded | ?-2025 | Defunct online communications platform | -
+- Habilidades Digitales Verdes en Wikimedia 2025 | 2025-2025 | curso organizado por Wikimedistas de Uruguay, con la colaboración del GdT Justicia | G
+- Harir contest 2025 | 2025-2025 | Wikimedia project page | G
+- Heesu in Class 2 | 2025-2025 | Korean drama | G
+- HelloGiggles | ?-2025 | Entertainment and lifestyle website | G
+- Higurashi no Naku Koro ni Mei | 2020-2025 | 2020 video game | G
+- HP Spectre | ?-2025 | Discontinued laptop computer series by HP | G
+- HP-UX | ?-2025 | Operating system | B
+- Humane Inc. | ?-2025 | American technology company | U
+- Infidelity, It's a Disease | 2025-2025 | 2025 Chinese web series | G
+- Is It Wrong to Try to Pick Up Girls in a Dungeon? Battle Chronicle | 2023-2025 | 2023 video game | G
+- JioCinema | ?-2025 | Indian video on-demand streaming service | G
+- Kidflix | 2021-2025 | smashed website with child pornography content | G
+- King's Raid | 2016-2025 | 2016 Korean role-playing mobile game | G
+- Kinja (website) | ?-2025 | Online news aggregator | G
+- KKTV | ?-2025 | Taiwanese digital distribution platform | B
+- Krugosvet | 2000-2025 | Russian-language encyclopedia | G
+- Kuwaiti Women Competition | 2025-2025 | Wikimedia project page | G
+- Le ninja Blog | 2011-2025 | 2011 Discontinued Comedy Blog | G
+- Lecteurs.com | ?-2025 | site web de catalogue de bibliothèque | G
+- Mariliendre | 2025-2025 | Spanish web series | G
+- MasterChef Creators | 2025-2025 | 2025 Brazilian web series or program | G
+- Merc Storia | ?-2025 | Japanese mobile video game & anime series | G
+- Mercy for None | 2025-2025 | South Korea drama series | G
+- MetroCard | ?-2025 | Public transit payment system (1994–2025) | L
+- Microsoft Excel 2019 | ?-2025 | Microsoft software | L
+- Microsoft Office 2016 | 2015-2025 | tenth version of Microsoft Office, a productivity suite | L
+- Microsoft Office 2019 | 2018-2025 | version of the Microsoft Office productivity suite | L
+- Microsoft Office Excel 2016 | ?-2025 | Microsoft software | L
+- Microsoft PowerPoint 2016 | ?-2025 | software | L
+- Microsoft PowerPoint 2019 | 2018-2025 | presentation software | L
+- Microsoft Word 2016 | ?-2025 | Microsoft software | L
+- Microsoft Word 2019 | ?-2025 | Microsoft software | L
+- Mola (streaming service) | ?-2025 | Indonesian on-demand streaming service | G
+- Monkeybuzz | ?-2025 | Brazilian online music magazine | G
+- MrDeepFakes | 2018-2025 | defunct deepfake pornography website | G
+- Multimedia Information System | 2001-2025 | Hong Kong digital library | G
+- My Boyfriend Is a Sculpture | 2025-2025 | 2025 South Korean web series | G
+- New York Journal of Books | 2010-2025 | literary website | G
+- Newtopia | 2025-2025 | 2025 South Korean television series | G
+- NHK+ | ?-2025 | Japanese video streaming service | G
+- O Picapau Amarelo | 2024-2025 | Brazilian television series produced by SBT for the +SBT streaming service | G
+- O Senhor e a Serva | 2025-2025 | Brazilian series | G
+- OSDN | ?-2025 | Web-hosted software development forge service including source code repository management | B
+- OSM History Viewer | ?-2025 | defunct OSM tool | B
+- OSM Route Manager | ?-2025 | defunct OSM tool | B
+- oszone.net | 2001-2025 | website | G
+- Peach (social network) | ?-2025 | Former social media app | P
+- Photon Media | ?-2025 | An online newspaper based in Taiwan that reports on both Hong Kong | G
+- PHP 8.1 | 2021-2025 | version of programming language | B
+- Pocket (service) | 2007-2025 | service for saving web pages and other online media for later consumption | G
+- Postal: Bullet Paradise | ?-2025 | cancelled video game | G
+- Pyro | ?-2025 | cancelled/unreleased video game | G
+- Q137262807 | 2025-2025 | no description in the register | -
+- Ratebeer | 2000-2025 | beer rating website | N
+- Re:Zero: Witch's Re;surrection | 2024-2025 | 2024 video game | G
+- Reckon | 2017-2025 | American news website | G
+- Red (platform) | ?-2025 | Berlin-based digital media platform | G
+- Red Fox | 2025-2025 | South Korean animated series | G
+- Refollow | 2025-2025 | Brazilian web series | G
+- Relevo | 2022-2025 | sports-related website | G
+- Rensga Hits! | 2022-2025 | Brazilian web series distributed by Globoplay | G
+- ReproductiveRights.gov | 2022-2025 | United States government website | B
+- Revenged Love | 2025-2025 | 2025 Chinese television series | G
+- RisiKo! Digital | 2002-2025 | 2002 video game | G
+- Rockstar Games Social Club | 2008-2025 | digital rights management, multiplayer and communications service | B
+- Romantics Anonymous (TV series) | 2025-2025 | 2025 Japanese television series | G
+- Ruangguru Academy of Champions | 2024-2025 | 2024 Indonesian reality web series | G
+- Run For Money 〜逃走ごっこ〜 | 2022-2025 | 日本のゲームアプリ (2022 - 2025) | G
+- SeatGuru | ?-2025 | Defunct aircraft seating map website | K (kept, but already judged in another file of this project)
+- Sharing Kuwait with the world competition 2025 | 2025-2025 | Wikimedia Project | G
+- Siam Rath | 1950-2025 | Thai newspaper (founded 1950) | G
+- Siamsport | 1985-2025 | newspaper | G
+- Skype | 2003-2025 | Retired telecommunications software service/application | -
+- SMG4 | 2009-2025 | Australian YouTube channel and YouTube web series | G
+- soygem.party | 2024-2025 | imageboard | P
+- Sploder | 2007-2025 | 2007 video game | G
+- Star Wars: Hunters | 2024-2025 | 2024 video game developed by NaturalMotion and BossAlien | G
+- Sweet Baby Inc detected | 2024-2025 | Steam curator linked to a harassment campaign | -
+- Système d'information de gestion des ressources humaines et des moyens | 2007-2025 | logiciel de gestion administrative au sein du ministère de l'éducation nationale français | -
+- série Food Checking | 2020-2025 | émission du journal Le Parisien | G
+- The Chaser | ?-2025 | an UK-based online newspaper that reports on news from Hong Kong, the | G
+- The Eternal White | 2025-2025 | 2025 Argentine web series | G
+- The Man in the suit | 2023-2025 | American horror web-series | G
+- The Murky Stream | 2025-2025 | 2025 South Korean television series | G
+- The Norwegian Language Council term wiki | 2013-2025 | dictionary about Norwegian academic terms | B
+- The Omar Herz Show | ?-2025 | Palestinian Instagram creators | -
+- The Simpsons: Tapped Out | 2012-2025 | 2012 video game | G
+- The Trauma Code: Heroes on Call | 2025-2025 | 2025 South Korean series | G
+- Therapy | 2025-2025 | 2025 South Korean web series | G
+- ThisAV | ?-2025 | Pornographic website | G
+- Tiny Tiny RSS | 2005-2025 | web-based feedreader | L
+- Topikki | 2024-2025 | former Finnish online magazine | G
+- Tottoko | ?-2025 | Fukuoka Urban Beautification Award official website (database) | B
+- Tribe Nine | 2025-2025 | 2025 video game | G
+- Trigger (South Korean TV series) | 2025-2025 | 2025 South Korean television series | G
+- TVPlayer | ?-2025 | British internet television service | G
+- Twelve (TV series) | 2025-2025 | South Korean television series | G
+- Typepad | ?-2025 | blogging service | P
+- UN Maps Learning Hub | ?-2025 | hub to learn mapping in OSM through "OSM basics" and "OSM advanced" | B
+- VIVOplay | 2013-2025 | Venezuelan online television channel | G
+- Vodkaster | ?-2025 | website | G
+- Whonamedit? | 1994-2025 | online dictionary of medical eponyms | N
+- Wiki Workshop 2025 | 2025-2025 | online workshop with Wikimedia theme | G
+- Wikipesija | 2021-2025 | successor to the Toki Pona Fandom wiki, starting in 2021 | P
+- Windows 10 | 2015-2025 | personal computer operating system by Microsoft that was released in 2015 | B
+- Windows 11, version 22H2 | ?-2025 | 2022 update to Windows 11 | L
+- wowshop | ?-2025 | WOWOWコミュニケーションズ運営のECサイト | G
+- Zap2it | ?-2025 | Website providing TV listings in US and Canada | G
+- 緑のgoo | 2007-2025 | no description in the register | -
+
+## Ended 2026
+
+- 15.ai | 2020-2026 | freeware text to speech artificial intelligence web application | L
+- 4Columns | 2016-2026 | arts criticism essay website | G
+- Adobe Animate | ?-2026 | interactive multimedia content authoring app | B
+- Alsharekh Archive | 2016-2026 | archive of digitized images of Arabic literary journals | G
+- Always Meet Again | 2026-2026 | 2026 South Korean TV Series | G
+- Amara (organization) | ?-2026 | Captioning website | G
+- Amazon Mechanical Turk | 2005-2026 | micro-work service subsidiary of Amazon | P
+- Angelfire | ?-2026 | Website hosting service | B
+- Anna's Archive | 2022-2026 | shadow library search engine | B
+- Apple Support Community | 1998-2026 | inactive official support website for Apple Inc. products and services | L
+- ArcMap | ?-2026 | main component (end of service planned in March 2026) of the “ArcGIS | B
+- Ask.com | 1996-2026 | search engine | L
+- Askehavn | 2025-2026 | whitelisted Minecraft SMP server | B
+- Asus ZenFone | ?-2026 | Discontinued series of smartphone models | G
+- Atelier Resleriana: Forgotten Alchemy & the Liberator of Polar Night | 2023-2026 | 2023 video game | G
+- Attack on Titan: Brave Order | 2021-2026 | 2021 video game | G
+- Autistici/Inventati | 2001-2026 | left-wing Italian hacktivist non-profit collective that provided Internet communication services | G
+- Bato (website) | ?-2026 | Chinese file hosting website | P
+- BET+ | ?-2026 | Defunct internet video on demand service | G
+- Blade & Soul Heroes | 2024-2026 | 2024 video game | G
+- BugMeNot | ?-2026 | Defunct Internet service | G
+- Can This Love Be Translated? | 2026-2026 | 2026 South Korean drama | G
+- Candy Caries | 2026-2026 | 2026 Japanese stop-motion anime short web series | G
+- Celeste (frozen pizza) | ?-2026 | Frozen pizza brand | -
+- Chibi Godzilla Raids Again | 2023-2026 | Japanese anime television series | G
+- Chtyvo | 2005-2026 | Ukrainian ebook digital library website | G
+- Code Geass Lelouch of the Rebellion: Lost Stories | 2022-2026 | 2022 video game | G
+- Counter:Side | 2019-2026 | 2019 side-scrolling urban fantasy RPG game by Studio BSide | G
+- Darths & Droids | 2007-2026 | parody webcomic started in 2007 based on Star Wars and Dungeons & | G
+- Debian Bookworm | ?-2026 | Debian release | -
+- Detaly | 2017-2026 | Israeli news site in Russian and Ukrainian | G
+- DLive | ?-2026 | American video live streaming service | G
+- Equinix Metal | ?-2026 | no description in the register | -
+- Event:Latin American Month 2026 | 2026-2026 | editatón en línea organizada por grupos Wikimedia | G
+- Excite (web portal) | ?-2026 | Internet portal | L
+- Final Fantasy VII: Ever Crisis | 2023-2026 | 2023 video game developed by Applibot | G
+- GANSO! BanG Dream Chan | 2025-2026 | no description in the register | -
+- Gentleman's Relish | ?-2026 | British anchovy paste | -
+- Google Assistant | ?-2026 | Defunct virtual assistant from Google | A
+- gooメール | 1998-2026 | gooの提供していたメールサービス | -
+- GridGain Systems | 2007-2026 | Software | -
+- GRIP OS | ?-2026 | discontinued go-to-market software for B2B SaaS (2026) | B
+- H3h3Productions | 2011-2026 | American YouTube channel | G
+- Happy Tree Friends | 1999-2026 | American adult animated series | G
+- Haunted House Secrets | 2026-2026 | 2026 Taiwanese web drama series | G
+- HiAnime | ?-2026 | Defunct file streaming website | G
+- Highguard | 2026-2026 | 2026 video game by Wildlight Entertainment | G
+- I-mode | 1999-2026 | mobile Internet service (1999–2026) popular in Japan during the 2000s | G
+- Infowars | ?-2026 | American far-right conspiracy theory and fake news website (1999–2026) | G
+- Ishim | 2008-2026 | Israeli website with database for the Israeli film, television and radio industries | G
+- Juno Download | 2006-2026 | online music store | G
+- KakaoTV | ?-2026 | South Korean online streaming platform | G
+- Kokumin Quiz | 2026-2026 | 2026 Japanese TV series | G
+- LabelsBank.com | ?-2026 | Website that sold counterfeit US postage | G
+- Lanxi Zhen | 2019-2026 | ongoing Chinese webcomic written by MTJJ and illustrated by Sungua serialized on | G
+- Link! Like! Love Live! | 2023-2026 | 2023 video game | G
+- LuckyLand Slots | 2018-2026 | former social casino (sweepstakes) platform operated by VGW | P
+- Mac Pro | ?-2026 | Series of computers by Apple | G
+- Mandiner | 2009-2026 | former Hungarian right-wing magazine and news websites (2009–2026) | G
+- Mario Kart Tour | 2019-2026 | 2019 racing video game | G
+- Matogrosso | 2010-2026 | website | G
+- menu | 2018-2026 | Japanese online food ordering and delivery service | B
+- Microsoft Office 2021 | 2021-2026 | version of the Microsoft Office productivity suite | L
+- Microsoft Publisher | ?-2026 | desktop publishing software | K? (looked at, not dug: too small a need, or done elsewhere)
+- Model Media | ?-2026 | Chinese internet pornography website | G
+- Motherless (website) | ?-2026 | Defunct pornographic website | G
+- Myrient | ?-2026 | Video game preservation website | G
+- Nina | 2021-2026 | online music store | G
+- Nina Protocol | ?-2026 | American audio streaming and media service provider | G
+- Open Diary | ?-2026 | Online diary community | T
+- Panda and Gummy Bear | 2025-2026 | Chinese animated TV series | G
+- PastVina | 2025-2026 | Czech investigative project | -
+- PDF Studio | ?-2026 | commercial desktop application for PDF documents | -
+- Phind | 2022-2026 | Defunct AI search engine (2022-2026) | A
+- PHP 8.2 | 2022-2026 | version of programming language | B
+- Pillowfort | ?-2026 | American microblogging and social networking website | P
+- Podcast Generator | 2006-2026 | Free and open-source podcast publishing application | G
+- POPOPO | 2026-2026 | 日本のテレビ電話サービス | -
+- Project Mariner | ?-2026 | Research prototype by Google DeepMind | B
+- PubPub Legacy | 2016-2026 | publishing platform | B
+- PunterNet | 1999-2026 | escort rating service | -
+- Rec Room (video game) | 2016-2026 | VR game (2016–2026) | G
+- Reference.com | ?-2026 | Online encyclopedia | A
+- Robot Cache | ?-2026 | Spanish video game company | G
+- Salon (website) | 1995-2026 | American progressive news and opinion website | G
+- SHIVERR FILES | 2025-2026 | Webseries series directed by Dragan Ellis | G
+- ShopStyle | ?-2026 | Digital shopping platform | L
+- Showmax | ?-2026 | Defunct video on demand and streaming service | G
+- Sistema archivistico nazionale | ?-2026 | Italian archival website | G
+- Sistema Informativo Unificato per le Soprintendenze Archivistiche | ?-2026 | Italian database | B
+- Sora (text-to-video model) | ?-2026 | OpenAI text-to-video models (2024–2026) | G
+- Sora 2 | 2025-2026 | second iteration of text-to-video model developed by OpenAI | G
+- Taiwan Today | ?-2026 | Taiwanese digital newsletter | G
+- The Amazing Digital Circus | 2023-2026 | Australian adult animated web series | G
+- The Bear (TV series) | 2022-2026 | American comedy-drama television series | G
+- The Chambermaid's Daughter | 2026-2026 | 2026 Philippine romantic comedy vertical series | G
+- The Daily Stormer | 2013-2026 | American neo-Nazi and white supremacist news and commentary website | G
+- The Sims Mobile | 2017-2026 | 2017 life simulation video game developed by Maxis | G
+- The World Factbook | ?-2026 | Reference book produced by the CIA | G
+- The Zoo | 2026-2026 | 2026 Taiwanese TV drama | G
+- Totsum Data Explorer | 2026-2026 | discontinued desktop application for asking questions about data files with an AI | B
+- Tripod (web hosting) | 1992-2026 | web hosting service | B
+- TV Time | ?-2026 | Social television network service | T
+- VeriMe | ?-2026 | German discontinued digital signature service | -
+- Verity (web series) | 2026-2026 | 2026 horror web series | G
+- Victory+ | ?-2026 | Over-the-top sports streaming service | G
+- web4nature | 2021-2026 | Platform promoting sustainable web design and digital environmental awareness | B
+- Wikinews | 2004-2026 | Defunct free-content news wiki | P
+- World Dai Star: Yume no Stellarium | 2023-2026 | 2023 video game | G
+- WWE Network | ?-2026 | Defunct WWE produced subscription network | -
+- YesAsia | ?-2026 | Online retailer of Asian entertainment products | B
+- YggTorrent | 2017-2026 | directory and torrent tracker of the French-speaking world | G
+- バカンスの法則 | 2026-2026 | no description in the register | -
+
+## Ended 2027
+
+- Drift Spirits | 2013-2027 | 2013 video game | G
+- PHP 8.3 | 2023-2027 | version of programming language | B
+- PHP 8.5 | 2025-2027 | version of programming language | B
+- SkyShowtime | 2022-2027 | streaming service | G
+- Vevo | 2009-2027 | American video hosting service | P
+- Wiki Workshop 2027 | 2027-2027 | online workshop for Wikimedia research | G
+- Windows Server 2016 | 2016-2027 | eighth version of Windows Server, released in 2016 | B
+
+## End year not given by the register (many ended before 2013)
+
+- .NET My Services | ?-? | Discontinued Microsoft product | L
+- 123 Importados | ?-? | Brazilian fraudulent online store | B
+- 123Movies | ?-? | Former online illegal movie streaming site network | G
+- 123people | ?-? | no description in the register | -
+- 1mdc | ?-? | Digital gold currency | -
+- 20/20 (spreadsheet software) | ?-? | no description in the register | -
+- 2collab | ?-? | no description in the register | P
+- 3721 Internet Assistant | ?-? | no description in the register | -
+- 386BSD | ?-? | Unix-like operating system | B
+- 3D Maze | ?-? | Screensaver for Microsoft Windows | L
+- 3D Movie Maker | ?-? | Movie making program by Microsoft | K? (looked at, not dug: heirs exist or an assistant does it)
+- 68K/OS | ?-? | Operating system for the Sinclair QL microcomputer | B
+- 86-DOS | ?-? | Computer operating system | B
+- A Sharp (Axiom) | ?-? | Programming language | B
+- A/UX | ?-? | Computer operating system | B
+- A9.com | ?-? | Subsidiary of Amazon based in Palo Alto, California | -
+- Aardvark (search engine) | ?-? | Knowledge market website | L
+- Abaco (web browser) | ?-? | Discontinued Plan 9 web browser | L
+- Abandonware | ?-? | Software no longer sold or maintained | -
+- Ablo | ?-? | Social networking service | P
+- Access Linux Platform | ?-? | no description in the register | -
+- Acorn MOS | ?-? | Computer operating system | B
+- ActiMates | ?-? | Series of interactive toys released by Microsoft Kids | G
+- Actions on Google | ?-? | Application development platform | B
+- Active Channel | ?-? | Internet Explorer website viewing technology | G
+- Active Desktop | ?-? | Feature of Internet Explorer 4.0's Windows Desktop Update | L
+- ActiveMovie | ?-? | Digital media player software for Microsoft Windows | L
+- ActiveSync | ?-? | Microsoft data synchronization app | B
+- AdInterax | ?-? | no description in the register | -
+- Adobe Atmosphere | ?-? | 3D computer graphics software platform | B
+- Adobe BrowserLab | ?-? | no description in the register | -
+- Adobe Contribute | ?-? | Specialized HTML editor | B
+- Adobe Device Central | ?-? | Software application | L
+- Adobe Edge | ?-? | Web development tool suite | B
+- Adobe Encore | ?-? | DVD authoring software tool | B
+- Adobe Fireworks | ?-? | Discontinued bitmap and vector graphics editor by Adobe, Inc. | L
+- Adobe Flash Builder | ?-? | Integrated development environment | B
+- Adobe Flash Catalyst | ?-? | no description in the register | -
+- Adobe Font Folio | ?-? | Collection of OpenType fonts | B
+- Adobe Fuse CC | ?-? | 3D computer graphics software | B
+- Adobe GoLive | ?-? | WYSIWYG HTML editor and web site management application | B
+- Adobe ImageReady | ?-? | Bitmap graphics editor | L
+- Adobe LiveCycle | ?-? | Java EE server software | B
+- Adobe Media Player | ?-? | Discontinued desktop media player | L
+- Adobe Muse | ?-? | Offline website builder developed by Adobe Systems | B
+- Adobe OnLocation | ?-? | no description in the register | -
+- Adobe PageMill | ?-? | HTML editor software | B
+- Adobe PhotoDeluxe | ?-? | Image editing software line | L
+- Adobe Presenter | ?-? | Educational software by Adobe Systems | B
+- Adobe Scout | ?-? | Software | L
+- Adobe Soundbooth | ?-? | Digital audio editor | L
+- Adobe Streamline | ?-? | Discontinued line tracing software | L
+- Adobe Type Manager | ?-? | Computer program for managing fonts | B
+- Adobe Ultra | ?-? | Discontinued vector keying application | L
+- Aegean Sea (website) | ?-? | Chinese defunct website | G
+- After Dark (software) | ?-? | Computer screensaver software | K? (looked at, not dug: too small a need, or done elsewhere)
+- Agora (web browser) | ?-? | Email-based web browser | L
+- AirMosaic | ?-? | no description in the register | -
+- Al Jazeera Türk | ?-? | no description in the register | -
+- Aldus PageMaker | ?-? | Desktop publishing program | B
+- Aldus Persuasion | ?-? | Discontinued presentation program | B
+- Alexa Toolbar | ?-? | no description in the register | -
+- ALIWEB | ?-? | Internet search engine | L
+- AlltheWeb | ?-? | Internet search engine | L
+- Alphatk | ?-? | Text editor software | L
+- ALTT | ?-? | Subscription based video on demand platform | G
+- Amaya (web editor) | ?-? | Web browser and web editor | L
+- Amen (website) | ?-? | Social networking service | P
+- Amie Street | ?-? | Online music store from 2006-2010 | G
+- Amiga Unix | ?-? | Operating system | B
+- Amina – Chechen Republic Online | ?-? | Chechen web portal | P
+- AmiZilla | ?-? | no description in the register | -
+- AMosaic | ?-? | Web browser port for Amiga computers | L
+- AMSD Ariadna | ?-? | no description in the register | -
+- AMSN | ?-? | Instant messaging client | L
+- Amunzi | ?-? | African based social networking service | P
+- Ananova | ?-? | Web-oriented news service | G
+- Ancestry24 | ?-? | no description in the register | -
+- Ancient UNIX | ?-? | no description in the register | -
+- Aniboom | ?-? | Animation studio | K? (looked at, not dug: heirs exist or an assistant does it)
+- Animation Insider | ?-? | no description in the register | -
+- Anonplus | ?-? | Social networking platform | P
+- AOL Explorer | ?-? | Web browser | L
+- AOL Seed | ?-? | no description in the register | -
+- AOL Toolbar | ?-? | no description in the register | -
+- AOLpress | ?-? | HTML editor | B
+- Apache Harmony | ?-? | Java programming language Open source implementation | B
+- Apple DOS | ?-? | Family of disk operating systems | B
+- Apple GS/OS | ?-? | Apple IIGS operating system | B
+- Apple Pascal | ?-? | Programming system for Apple II and III | B
+- Apple ProDOS | ?-? | Apple II disk operating system | B
+- Apple SOS | ?-? | Apple III operating system | B
+- AppleJack | ?-? | Command-line interface for Mac OS X | L
+- AppleWorks | ?-? | Office software suite from Apple | L
+- Apture | ?-? | Web service | -
+- Arachne (web browser) | ?-? | Graphical web browser for DOS and Linux | B
+- Arena (web browser) | ?-? | Web browser and Web authoring tool for Unix | B
+- Argo (web browser) | ?-? | Early web browser | L
+- Argüman | ?-? | Argument analysis and mapping software | B
+- Arora (web browser) | ?-? | Free and open-source web browser | L
+- Artifact (app) | ?-? | News app | G
+- ARX (operating system) | ?-? | Operating system developed by Acorn Computers Ltd | B
+- AsianAve | ?-? | Social networking service | P
+- Ask Jeeves | ?-? | no description in the register | A
+- AskMeNow | ?-? | American mobile search company (2005–2008) | A
+- AskMoses.com | ?-? | Defunct Jewish knowledge website | G
+- AskSam | ?-? | no description in the register | -
+- AT&T Pogo | ?-? | Web browser | L
+- Atari DOS | ?-? | Operating system | B
+- Atari TOS | ?-? | Operating system of the Atari ST range of computers | B
+- Atlas Supervisor | ?-? | First operating system | B
+- Audimated | ?-? | no description in the register | P
+- Autodesk Softimage | ?-? | Discontinued 3D graphics software | B
+- Automatic Media | ?-? | Former web content site | G
+- Automatix (software) | ?-? | no description in the register | -
+- Avatars United | ?-? | Web community | P
+- Avid Elastic Reality | ?-? | 3D animation software | B
+- AWeb | ?-? | Web browser for Amiga computers | L
+- Baby Shaker | ?-? | 2009 video game | G
+- Baidu Space | ?-? | Online social networking service | P
+- Banyan VINES | ?-? | Discontinued network operating system | B
+- Baudline | ?-? | Signal analyser | -
+- BBC Jam | ?-? | Former online educational service from 2006 to 2007 | B
+- BBM Enterprise | ?-? | BlackBerry instant messaging client | L
+- BBN Time-Sharing System | ?-? | Computer operating system | B
+- BeatThatQuote.com | ?-? | British price comparison website | L
+- Beenz.com | ?-? | Defunct website | G
+- Beeper Mini | ?-? | no description in the register | -
+- Beonex Communicator | ?-? | Internet application suite | L
+- BeOS | ?-? | Operating system for personal computers | B
+- Bert is Evil | ?-? | Parody website | G
+- BESYS | ?-? | Operating system | B
+- Bixee.com | ?-? | no description in the register | -
+- Blackdown Java | ?-? | no description in the register | -
+- Blekko | ?-? | Web search engine | L
+- Blippy | ?-? | Defunct social networking service | P
+- BLIS/COBOL | ?-? | Operating system | B
+- BlogPulse | ?-? | no description in the register | -
+- BlogScope | ?-? | no description in the register | -
+- Bolt (website) | ?-? | Former social networking site | P
+- Boo.com | ?-? | British eCommerce business | B
+- BookArmy | ?-? | Closed HarperCollins book recommendation website | P
+- BootVis | ?-? | Microsoft computer application | L
+- BOS/360 | ?-? | Early IBM System/360 operating system | B
+- BotSeer | ?-? | Web-based information system | -
+- Briefcase (Microsoft Windows) | ?-? | Special folder in Microsoft Windows | L
+- Brunching.com | ?-? | Humor website | G
+- BSD/OS | ?-? | Unix-like operating system | B
+- Buena Vista Internet Group | ?-? | no description in the register | -
+- Bump (application) | ?-? | Discontinued file sharing app | P
+- BumpTop | ?-? | Desktop application | K? (looked at, not dug: too small a need, or done elsewhere)
+- Business Catalyst | ?-? | no description in the register | -
+- Butler SQL | ?-? | no description in the register | -
+- BuyBlue.org | ?-? | no description in the register | -
+- BuzzTracker | ?-? | no description in the register | -
+- C-Store | ?-? | Database management system | B
+- CA-Cricket Presents | ?-? | Presentation software program | B
+- Cake Browser | ?-? | Swipeable mobile web browser | B
+- Cake Financial | ?-? | American financial services social network | P
+- Caldera WebSpyder | ?-? | no description in the register | -
+- Cambridge Distributed Computing System | ?-? | Operating system | B
+- Cancer In Common | ?-? | no description in the register | P
+- Capazoo | ?-? | Former social network | P
+- CAPICOM | ?-? | ActiveX control created by Microsoft | B
+- Cardfile | ?-? | Software of personal information manager type | T
+- Carpooling.com | ?-? | no description in the register | -
+- Cartoon Orbit | ?-? | Children's online gaming network | G
+- CatOS | ?-? | no description in the register | -
+- CB UNIX | ?-? | Unix variant developed by the Columbus, Ohio branch of Bell Labs | B
+- CD Player (Windows) | ?-? | Program in Windows 95 to Windows 2000 | B
+- CDC Kronos | ?-? | Time-sharing operating system | P
+- CDC SCOPE | ?-? | 1960s Control Data Corporation operating systems | B
+- CDP.pl | ?-? | no description in the register | -
+- Cedega (software) | ?-? | no description in the register | -
+- Cello (web browser) | ?-? | Web browser | L
+- CERN httpd | ?-? | Early web server | B
+- CherryOS | ?-? | PowerPC G4 emulator | B
+- Chess Live | ?-? | Internet chess server | B
+- Chime.in | ?-? | Social networking service | P
+- ChipMixer | ?-? | Cryptocurrency laundering service | B
+- Chippewa Operating System | ?-? | Computer operating system for 1960s-era mainframes | B
+- Chiron FS | ?-? | no description in the register | -
+- Chopper (video game) | ?-? | 2009 video game | G
+- Chorki (search engine) | ?-? | Defunct Bangladeshi search engine | L
+- Christchurch Recovery Map | ?-? | no description in the register | -
+- CiaoWeb | ?-? | Defunct Italian web portal | L
+- Claris Home Page | ?-? | WYSIWYG HTML editor | B
+- Classic Mac OS | ?-? | Apple operating systems from 1984 to 2001 | B
+- Classic Shell | ?-? | Windows computer program | B
+- Classical Lounge | ?-? | Social network for classical music enthusiasts | P
+- Classilla | ?-? | Web browser for Power Macintoshes | L
+- Clipboard Viewer | ?-? | no description in the register | -
+- ClipBook Viewer | ?-? | Computer program | B
+- Cloob | ?-? | Persian-language social network | P
+- CoComment | ?-? | no description in the register | -
+- Coherent (operating system) | ?-? | Unix operating system clone | B
+- Color Labs | ?-? | no description in the register | P
+- Communist Party People Net | ?-? | Chinese website | G
+- Comodo IceDragon | ?-? | Web browser | L
+- Compatible Time-Sharing System | ?-? | Computer operating system | B
+- Concurrent CP/M | ?-? | no description in the register | -
+- Concurrent CP/M 8-16 | ?-? | no description in the register | -
+- Concurrent CP/M with Windows | ?-? | no description in the register | -
+- Concurrent CP/M-68K | ?-? | no description in the register | -
+- Concurrent CP/M-86 | ?-? | no description in the register | -
+- Concurrent CP/M-86 with Windows | ?-? | no description in the register | -
+- Concurrent CP/M-86/80 | ?-? | no description in the register | -
+- Concurrent DOS | ?-? | no description in the register | -
+- Concurrent DOS 286 | ?-? | no description in the register | -
+- Concurrent DOS 386 | ?-? | no description in the register | -
+- Concurrent DOS 386/MGE | ?-? | no description in the register | -
+- Concurrent DOS 68K | ?-? | no description in the register | -
+- Concurrent DOS 8-16 | ?-? | no description in the register | -
+- Concurrent DOS 86 | ?-? | no description in the register | -
+- Concurrent DOS V60 | ?-? | no description in the register | -
+- Concurrent DOS XM | ?-? | no description in the register | -
+- Concurrent PC DOS | ?-? | no description in the register | -
+- Conduit (software) | ?-? | Synchronization program for GNOME | B
+- Conkeror | ?-? | Mozilla-based web browser | L
+- ConnectU | ?-? | 2000s social networking website | P
+- Constitutional Forum | ?-? | Defunct constitutional reform website | G
+- Convergent Technologies Operating System | ?-? | Operating system | B
+- Cooliris (plugin) | ?-? | Web browser extension | L
+- Couple (app) | ?-? | Mobile messaging app | P
+- CP/M | ?-? | Discontinued family of computer operating systems | B
+- CP/M 8-16 | ?-? | no description in the register | -
+- CP/M Plus | ?-? | no description in the register | -
+- CP/M-68K | ?-? | no description in the register | -
+- CP/M-80 | ?-? | no description in the register | -
+- CP/M-8000 | ?-? | no description in the register | -
+- CP/M-85 | ?-? | no description in the register | -
+- CP/M-86 Plus | ?-? | no description in the register | -
+- CP/M-86/80 | ?-? | no description in the register | -
+- Cray Operating System | ?-? | System software for supercomputers | -
+- Creative Writer | ?-? | Word processor for children released in 1993 | K? (looked at, not dug: heirs exist or an assistant does it)
+- Creative Writer 2 | ?-? | Computer-based word processing program | B
+- Cricket Paint | ?-? | Raster graphics editors | L
+- Cromemco DOS | ?-? | 1977 microcomputer operating system | B
+- CruiseControl | ?-? | Software continuous build framework | B
+- Cuil | ?-? | Defunct search engine | L
+- Cyberdog | ?-? | Suite of computer applications for Internet use | L
+- Cybermentors | ?-? | Peer mentoring service | P
+- CyberRebate | ?-? | Defunct online retailer | B
+- Daily Jolt | ?-? | no description in the register | P
+- Daily Radar | ?-? | American website portal (1999–2001) | L
+- DailyBooth | ?-? | Photoblogging website | P
+- Dalvik (software) | ?-? | Virtual machine used by Android for executing Java apps | B
+- Dartmouth Time-Sharing System | ?-? | Discontinued operating system | B
+- Dazzle Draw | ?-? | Raster graphics editor for Apple II computers | L
+- Deepnet Explorer | ?-? | Web browser for Microsoft Windows | L
+- DeepPeep | ?-? | Defunct search engine | L
+- Democracy and Freedom Web | ?-? | Defunct Chinese online publication | G
+- Dependent ML | ?-? | Experimental programming language | B
+- Derive (computer algebra system) | ?-? | Computer algebra system | B
+- DesktopBSD | ?-? | Unix-derived operating system | B
+- DG/UX | ?-? | Operating system | B
+- Diary-X | ?-? | Defunct diary website (2000–2006) | T
+- Digita (operating system) | ?-? | no description in the register | -
+- Digital Media Initiative | ?-? | Cancelled BBC technology project | -
+- Digital Sound System 80 | ?-? | no description in the register | -
+- DigitaOS | ?-? | Operating system | B
+- Diplomacy Monitor | ?-? | no description in the register | -
+- Direct cable connection | ?-? | Feature of Microsoft Windows | L
+- Direct Hit Technologies | ?-? | no description in the register | -
+- DirectBand | ?-? | Datacasting network | -
+- DirectX Media | ?-? | Microsoft Windows multimedia-related APIs | L
+- Disaboom | ?-? | Social networking service | P
+- DiskDoubler | ?-? | Disk compression utility | B
+- Diskeeper | ?-? | Hard-drive defragmentation program | B
+- Disney v. VidAngel | ?-? | 2016 copyright infringement case | -
+- Display PostScript | ?-? | 2D graphics engine | L
+- Domain/OS | ?-? | Discontinued operating system | B
+- Domino's App feat. Hatsune Miku | ?-? | Food delivery app launched in 2013 | B
+- DOS/V | ?-? | Variant of PC DOS/MS-DOS developed for Japan | B
+- Dotmusic | ?-? | 1995–2003 British music webzine | G
+- Double Tools for DoubleSpace | ?-? | no description in the register | -
+- DR DOS | ?-? | no description in the register | -
+- DR-WebSpyder | ?-? | Graphical web browser for DOS and Linux | B
+- DriveSpace | ?-? | Disk compression utility | B
+- Dunkindonuts.org | ?-? | Website formed to list complaints about Dunkin' Donuts; deactivated in 2000 | G
+- DVD Decrypter | ?-? | Microsoft Windows software application | L
+- DYNIX | ?-? | Operating system | B
+- Ecocho | ?-? | Search engine | L
+- EConozco | ?-? | Spanish language social networking service | P
+- ECRUSH | ?-? | American social networking websites (1999–2011) | P
+- EDonkey2000 | ?-? | Peer-to-peer file sharing application | P
+- Ehoron.com | ?-? | no description in the register | -
+- Ekiga | ?-? | Voice and video conferencing software | L
+- Embedix Browser | ?-? | no description in the register | -
+- Embrowser | ?-? | no description in the register | -
+- Emojli | ?-? | 2014–2015 social media mobile application | P
+- Empas | ?-? | 1998–2009 South Korean web portal | L
+- Empathy (software) | ?-? | Open source instant messaging and VoIP client | P
+- Encarta | ?-? | 1993–2009 digital multimedia encyclopedia | G
+- Endless.com | ?-? | American e-commerce website | B
+- EOS (8-bit operating system) | ?-? | Operating system | B
+- Epigram (programming language) | ?-? | Functional programming language | B
+- EQuibbly | ?-? | no description in the register | P
+- Erwise | ?-? | Discontinued graphical web browser | L
+- Essembly | ?-? | no description in the register | P
+- Esuvee | ?-? | no description in the register | -
+- ETA10 | ?-? | 1980s supercomputer | -
+- Eudora (email client) | ?-? | Proprietary email client | L
+- Eumel | ?-? | Operating system | B
+- European Feminist Forum | ?-? | Web-based dialogue space | -
+- Everloop | ?-? | Defunct American social media website for children | P
+- Ex.plode.us | ?-? | Former internet search engine | L
+- EX.UA | ?-? | Defunct Ukrainian file sharing service | P
+- Excelsior JET | ?-? | no description in the register | -
+- Expeditionary Combat Support System | ?-? | no description in the register | -
+- Eyegroove | ?-? | American video-focused social network | P
+- Ezboard | ?-? | no description in the register | P
+- EZGenerator | ?-? | Template-based web editing software | -
+- Facebook Paper | ?-? | Standalone mobile app by Facebook | U
+- FaceGlat | ?-? | Haredi Jewish social networking service | P
+- Falha de S. Paulo | ?-? | Former Brazilian satire website, published 2010 | G
+- Faves.com | ?-? | Social bookmarking software | P
+- Fetion | ?-? | Instant messaging software | -
+- Fight Hunger | ?-? | no description in the register | -
+- FilesTube | ?-? | Defunct metasearch engine | L
+- Find My Friends | ?-? | no description in the register | -
+- Find My iPhone | ?-? | no description in the register | -
+- Fine Artist | ?-? | Raster graphics editor software | K? (looked at, not dug: heirs exist or an assistant does it)
+- FIPS (computer program) | ?-? | no description in the register | -
+- FireChat | ?-? | Mobile messaging app | -
+- Firefly (website) | ?-? | Social networking service | P
+- Firefox Lite | ?-? | no description in the register | -
+- Firestarter (firewall) | ?-? | Personal firewall | B
+- FireTune | ?-? | no description in the register | -
+- Firstpex | ?-? | no description in the register | -
+- FitFinder | ?-? | Former social networking site | P
+- FizTV | ?-? | Television channel | G
+- FlashPaper | ?-? | no description in the register | -
+- FLEX (operating system) | ?-? | Single-tasking operating system for the Motorola 6800 | B
+- FlexOS | ?-? | Discontinued modular real-time multiuser multitasking operating system | B
+- FlexOS 186 | ?-? | no description in the register | -
+- FlexOS 286 | ?-? | no description in the register | -
+- FlexOS 386 | ?-? | no description in the register | -
+- FlexOS 68K | ?-? | no description in the register | -
+- Flickr | ?-? | Image and video hosting website | P
+- Fling (social network) | ?-? | Social media service | P
+- Flirtboat | ?-? | Dating game website | G
+- Flirtomatic | ?-? | Online dating site | P
+- Flock (web browser) | ?-? | Discontinued web browser | L
+- Fluid (web browser) | ?-? | WebKit2-based site-specific browser (SSB) for Mac OS X | L
+- Focus.com | ?-? | Business social networking platform | P
+- Foodie.fm | ?-? | no description in the register | P
+- Foodily.com | ?-? | no description in the register | P
+- Forestle | ?-? | Search engine | L
+- Fortress (programming language) | ?-? | Programming language | B
+- Freecode | ?-? | Website | G
+- FreePBX Distro | ?-? | Software system | -
+- FreeShop | ?-? | Defunct piracy software for the Nintendo 3DS | B
+- Fresco (web browser) | ?-? | Web browser by ANT Software Limited | L
+- FrontlineSMS | ?-? | no description in the register | -
+- Full Tilt! Pinball | ?-? | 1995 video game | G
+- FullPaint | ?-? | no description in the register | -
+- Fundly | ?-? | Defunct American crowdfunding platform | P
+- Furl | ?-? | no description in the register | -
+- Galeon | ?-? | Discontinued web browser | L
+- GamerDNA | ?-? | Video game social media company | G
+- Games Domain | ?-? | Former video game website | G
+- GarageBand.com | ?-? | Online community of independent musicians | P
+- Gazelle (web browser) | ?-? | Web browser research project | B
+- GazoPa | ?-? | no description in the register | -
+- Gears (software) | ?-? | Google software to create web apps | L
+- GEMDOS | ?-? | no description in the register | -
+- GEORGE (operating system) | ?-? | Series of operating systems | G
+- GetBack (website) | ?-? | Social networking and multi-media website | P
+- GetRight | ?-? | Download manager for Windows | L
+- Ghostzilla | ?-? | Web browser | L
+- GIFBuilder | ?-? | Free GIF image editing software | -
+- Gigablast | ?-? | Free and open-source web search engine | L
+- Gizmo5 | ?-? | Peer-to-peer internet telephony and instant messaging software application | G
+- Global Network Navigator | ?-? | Website | G
+- GM-NAA I/O | ?-? | Early operating system for IBM 704 | B
+- GNO/ME | ?-? | Operating system | B
+- GNU Compiler for Java | ?-? | Java compiler in GCC with direct C++ interop support | B
+- GNU Oleo | ?-? | Spreadsheet program | B
+- Goatse.cx | ?-? | Internet shock site | G
+- Gogoyoko | ?-? | no description in the register | P
+- Gold Age | ?-? | Defunct digital currency exchange | -
+- Goodwizz | ?-? | no description in the register | T
+- Gooey (software) | ?-? | Internet chat service | P
+- GOOG-411 | ?-? | Phone directory search service by Google | A
+- Google Answers | ?-? | Former online knowledge market by Google | A
+- Google Base | ?-? | Defunct Google database | B
+- Google Blog Search | ?-? | Blog search engine | G
+- Google Browser Sync | ?-? | Former Firefox extension by Google | L
+- Google Building Maker | ?-? | Google Earth web application | N
+- Google Buzz | ?-? | Defunct social networking service | P
+- Google Checkout | ?-? | 2006–2013 online payment processing service by Google | B
+- Google Closure Tools | ?-? | JavaScript developer toolkit | B
+- Google Cloud Connect | ?-? | Cloud computing plug-in for Microsoft Office | B
+- Google Code Search | ?-? | Beta product from Google | L
+- Google Contributor | ?-? | Program to replace advertising with payments | B
+- Google Desktop | ?-? | Computer program | B
+- Google Directory | ?-? | Discontinued web directory hosted by Google | L
+- Google Duo | ?-? | Defunct video chat mobile app by Google | P
+- Google Expeditions | ?-? | Virtual reality platform by Google | K? (looked at, not dug: too small a need, or done elsewhere)
+- Google Express | ?-? | Same-day shopping service from Google | L
+- Google Fast Flip | ?-? | Online news aggregator from Google | G
+- Google for Health | ?-? | Health-related product portfolio | L
+- Google Friend Connect | ?-? | Defunct social networking service | P
+- Google Fusion Tables | ?-? | Data management web service | B
+- Google Gesture Search | ?-? | Discontinued application for Android 2.0 and above | L
+- Google Image Labeler | ?-? | Feature in Google Images | L
+- Google Image Swirl | ?-? | Image search enhancing tool | U
+- Google Insights for Search | ?-? | Service by Google | L
+- Google Lively | ?-? | Defunct virtual-world website | U
+- Google Mashup Editor | ?-? | Online mashup creation service | L
+- Google Music Search | ?-? | Music search service by Google China | L
+- Google News & Weather | ?-? | Former news aggregator application by Google | L
+- Google Notebook | ?-? | Online computing tool, 2008–2012 | T
+- Google Now | ?-? | Intelligent personal assistant | K (kept, but already judged in another file of this project)
+- Google Offers | ?-? | Discount service provided by Google | L
+- Google Pack | ?-? | Google software | L
+- Google Page Creator | ?-? | Website creation and hosting service by Google | B
+- Google Pay Send | ?-? | Mobile payment system developed by Google | B
+- Google PowerMeter | ?-? | Former software project by Google | T
+- Google SearchWiki | ?-? | Search engine feature | L
+- Google Sidewiki | ?-? | Web annotation tool | U
+- Google Squared | ?-? | Information retrieval program | A
+- Google Surveys | ?-? | Business product by Google | B
+- Google Sync | ?-? | File synchronization service from Google | L
+- Google Toolbar | ?-? | Discontinued web browser toolbar for Internet Explorer | B
+- Google Video | ?-? | 2005–2012 free video hosting service | P
+- Google Web Accelerator | ?-? | Web accelerator produced by Google | L
+- Google Web Light | ?-? | Service offered by Google | L
+- GoPubMed | ?-? | no description in the register | -
+- GPHPedit | ?-? | IDE for web development in PHP | B
+- GreenBrowser | ?-? | Discontinued freeware web browser | L
+- Grid.org | ?-? | no description in the register | -
+- Grono.net | ?-? | Polish social networking website | P
+- Groovle | ?-? | Defunct web search site | G
+- Grouper social club | ?-? | American, online trip-planning service | P
+- GroupPrice | ?-? | no description in the register | -
+- Hakia | ?-? | Former Internet search engine | L
+- HD share | ?-? | no description in the register | P
+- Heello | ?-? | Online social networking service | P
+- Helix (multimedia project) | ?-? | Multimedia project | G
+- Hello (social network) | ?-? | Online social network | P
+- Hi5 | ?-? | American social networking service | P
+- Highlight (application) | ?-? | Social networking app | P
+- HijackThis | ?-? | Malware and adware detection tool | B
+- Hike Messenger | ?-? | Instant messaging app | -
+- Hollywood and Swine | ?-? | Satirical news website | G
+- Honeywell CP-6 | ?-? | Operating system | B
+- HotDog (software) | ?-? | HTML editor | B
+- HotJava | ?-? | Web browser | L
+- Hotjobs.com | ?-? | no description in the register | -
+- Hotline Connect | ?-? | no description in the register | -
+- HotWired | ?-? | First commercial online magazine | G
+- Hover! | ?-? | Video game published by Microsoft | G
+- HyperACCESS | ?-? | Family of terminal emulation software by Hilgraeve | -
+- I Am Rich | ?-? | Notably expensive iOS application | U
+- IBM 7090/94 IBSYS | ?-? | Early-to-mid 1960s operating system for the scientific line of IBM mainframes | B
+- IBM Academic Operating System | ?-? | no description in the register | -
+- IBM Basic Programming Support | ?-? | Computer programs for mainframes | B
+- IBM Home Page Reader | ?-? | IBM web browser designed for the blind | N
+- IBM Lotus Symphony | ?-? | Office suite for Windows, Macintosh and Linux | B
+- IBM Office/36 | ?-? | no description in the register | -
+- IBM OfficeVision | ?-? | no description in the register | -
+- IBM PC DOS | ?-? | Computer operating system | B
+- IBM Unica NetInsight | ?-? | no description in the register | -
+- IBM ViaVoice | ?-? | Speech recognition software | L
+- IBM WebExplorer | ?-? | Discontinued web browser for IBM OS/2 | L
+- IBox | ?-? | no description in the register | -
+- Icebox Animation | ?-? | American animation studio | -
+- IChat | ?-? | Messaging application for Mac OS X | -
+- ICraveTV | ?-? | Canadian TV website | G
+- IdeaList | ?-? | no description in the register | -
+- IdeaPlane | ?-? | British social networking platform | P
+- Idris (operating system) | ?-? | Operating system | B
+- Imagine Radio | ?-? | no description in the register | -
+- Imaging for Windows | ?-? | Software product for scanning paper documents | L
+- ImaHima | ?-? | no description in the register | P
+- IMAX 432 | ?-? | Former operating system | B
+- Imeem | ?-? | Defunct social media website | P
+- ImHalal | ?-? | Search engine with Islamic cultural values | L
+- IndexMaster | ?-? | no description in the register | -
+- Infinity Plus | ?-? | Science fiction webzine active from 1997 to 2007 | G
+- Informationsdienst gegen Rechtsextremismus | ?-? | no description in the register | -
+- Infoseek | ?-? | Search engine | L
+- InkBall | ?-? | 2004 video game | G
+- Inquisitor (search software) | ?-? | no description in the register | -
+- Instantbird | ?-? | Cross-platform instant messaging client | L
+- Interactive Application System | ?-? | Old DEC operating system | B
+- Interactive Unix | ?-? | no description in the register | -
+- International Lyrics Server | ?-? | no description in the register | -
+- Internet Explorer for Mac | ?-? | Web browser for Apple computers developed by Microsoft | B
+- Internet Explorer for UNIX | ?-? | Web browser by Microsoft for UNIX systems | B
+- Ipchains | ?-? | User-space portion of Linux kernel packet filtering system | B
+- Ircle | ?-? | IRC client | B
+- IRIX | ?-? | Computer operating system | B
+- Is Anyone Up? | ?-? | Defunct pornographic website | G
+- ITunes Ping | ?-? | Music-oriented social networking system | P
+- IWeb | ?-? | HTML editor | B
+- Ixquick | ?-? | no description in the register | -
+- JamVM | ?-? | no description in the register | -
+- Jasik Debugger | ?-? | Debugger tool for the classic Mac OS | B
+- Jiepang | ?-? | Chinese social networking service | P
+- Jikes | ?-? | Open-source Java compiler | B
+- Jing (software) | ?-? | Retired screen sharing software | P
+- Jollo | ?-? | Online machine translation service | A
+- JRockit | ?-? | Proprietary Java virtual machine | B
+- Jubii | ?-? | no description in the register | -
+- Juice (JVM) | ?-? | no description in the register | -
+- JumpStation | ?-? | Early internet search engine | L
+- JumpTV | ?-? | no description in the register | -
+- Jupiter JVM | ?-? | Open-source Java virtual machine | B
+- Juvenation | ?-? | no description in the register | P
+- JX (operating system) | ?-? | Java-based microkernel operating system | B
+- K virtual machine | ?-? | no description in the register | -
+- Kaffe | ?-? | Java virtual machine | B
+- Kanji CP/M-86 | ?-? | no description in the register | -
+- Kartoo | ?-? | Meta search engine | L
+- Kazaa | ?-? | Defunct peer-to-peer file sharing application | P
+- Kazehakase | ?-? | Web browser for Unix systems, 2003–2009 | B
+- Keek | ?-? | 2011 social networking website | P
+- Kelkoo Group | ?-? | European price comparison service | L
+- KidZui | ?-? | Web browser designed for children | K? (looked at, not dug: too small a need, or done elsewhere)
+- Kik (app) | ?-? | Freeware instant messaging mobile app | P
+- Kiwibox | ?-? | Social network | P
+- Knetwit | ?-? | Social networking and study aid website | P
+- Knol | ?-? | Google publishing project (2007–2011) | L
+- Koders | ?-? | no description in the register | -
+- KOffice | ?-? | Former office suite for the KDE Desktop Environment | L
+- KompoZer | ?-? | no description in the register | -
+- Konfabulator | ?-? | no description in the register | K? (looked at: small panels made to order; another file has them)
+- Koofers | ?-? | no description in the register | P
+- Koprol | ?-? | Indonesian social networking service | P
+- Krrb | ?-? | Classified advertising website | P
+- Kylo (web browser) | ?-? | Discontinued web browser | L
+- L1 and L2 (programming language) | ?-? | no description in the register | -
+- La Nevera Roja | ?-? | Spanish online food delivery platform | B
+- LAN Manager | ?-? | Microsoft network operating system | B
+- Langmaker | ?-? | Website | G
+- Larswm | ?-? | Tiling window manager software | B
+- LeapFish | ?-? | no description in the register | -
+- Lebanonwire | ?-? | Lebanese online newspaper (1999–2015) | G
+- Lego Digital Designer | ?-? | Discontinued computer-aided design software | N
+- Lettrs | ?-? | no description in the register | -
+- Library.nu | ?-? | Popular linking website | G
+- Lightbox.com | ?-? | no description in the register | -
+- LightningPaint | ?-? | Grayscale bitmap graphics editor for Apple Macintosh personal computers | L
+- LimeWire | ?-? | Peer-to-peer file sharing application | P
+- Line Mode Browser | ?-? | Command-line web browser | L
+- LinkExpats | ?-? | no description in the register | P
+- List of defunct instant messaging platforms | ?-? | no description in the register | -
+- List of defunct social networking services | ?-? | no description in the register | P
+- List of failed and overbudget custom software projects | ?-? | no description in the register | -
+- List of mergers and acquisitions by Yahoo | ?-? | no description in the register | -
+- Live.ly | ?-? | Chinese live-streaming service, now TikTok | G
+- LiveDaily | ?-? | Entertainment site | G
+- Livermore Time Sharing System | ?-? | Operating system | B
+- Location View | ?-? | no description in the register | -
+- Locker (software) | ?-? | Open source software package | -
+- LokiTorrent | ?-? | no description in the register | -
+- Looloo | ?-? | Defunct review and place discovery app | P
+- Lost Zombies | ?-? | Social network | P
+- Lotus 1-2-3 | ?-? | Spreadsheet software | L
+- Lotus SmartSuite | ?-? | Productivity software | L
+- Lucifox | ?-? | E-book reading and management software | B
+- LunarStorm | ?-? | Swedish social networking website | P
+- M (virtual assistant) | ?-? | Discontinued virtual assistant by Facebook | A
+- Mac OS Runtime for Java | ?-? | no description in the register | -
+- MacDraw | ?-? | Vector graphics drawing application | L
+- MachTen | ?-? | Unix-like operating system | B
+- MacHTTP | ?-? | no description in the register | -
+- MacMinute | ?-? | Apple Macintosh news and information website) | G
+- MacPaint | ?-? | Graphics editing software by Apple Computer | L
+- MacProject | ?-? | Management application | B
+- MacPublisher | ?-? | no description in the register | -
+- Macromedia Authorware | ?-? | E-learning authoring tool | B
+- Macromedia FreeHand | ?-? | Discontinued graphics software | L
+- Macromedia HomeSite | ?-? | HTML editor owned by Adobe Systems | B
+- Macromedia xRes | ?-? | Image editing software by Fauve Software | L
+- MacsBug | ?-? | Low-level debugger, originally for Motorola 68000 | B
+- Macsyma | ?-? | Computer algebra system | B
+- MacTerminal | ?-? | Classic Mac OS terminal emulator | B
+- MacWeb | ?-? | no description in the register | -
+- MacWWW | ?-? | 1992 web browser | L
+- Madster | ?-? | File-sharing service | P
+- Magic Cap | ?-? | Operating system | B
+- Magnetic Pages | ?-? | Disk magazine software | G
+- Maguss | ?-? | 2018 video game | G
+- ManBeef.com | ?-? | Hoax website | G
+- Map24 | ?-? | no description in the register | -
+- Marratech | ?-? | Business enterprise | B
+- Maxine Virtual Machine | ?-? | Open source software | -
+- Media Whores Online | ?-? | no description in the register | -
+- Meebo | ?-? | Instant messaging client | P
+- Meerkat (app) | ?-? | Defunct live streaming mobile application | G
+- Meetro | ?-? | Software | P
+- Megaphone desktop tool | ?-? | Pro-Israel lobbying software tool | B
+- Megaupload | ?-? | Defunct file hosting service (2005–2012) | P
+- Memepool | ?-? | American weblog active from 1998 to 2013 | G
+- MemeStreams | ?-? | Social networking website | P
+- MessageMe | ?-? | Instant messaging software | P
+- MetaLib | ?-? | no description in the register | -
+- MetroMates | ?-? | no description in the register | P
+- Michigan Terminal System | ?-? | Mainframe operating system | B
+- Microsoft 3D Viewer | ?-? | Retired 3D model viewing application by Microsoft | B
+- Microsoft adCenter Analytics | ?-? | no description in the register | -
+- Microsoft Ancient Lands | ?-? | Multimedia software | L
+- Microsoft Art Gallery | ?-? | 1993 interactive guide to London National Gallery | L
+- Microsoft AutoRoute | ?-? | Discontinued software by Microsoft | K? (looked at, not dug: too small a need, or done elsewhere)
+- Microsoft BackOffice Server | ?-? | Computer software package | L
+- Microsoft Band 2 | ?-? | Smartwatch by Microsoft | G
+- Microsoft Binder | ?-? | no description in the register | -
+- Microsoft Bob | ?-? | Microsoft software product | U
+- Microsoft Bookshelf | ?-? | CD-ROM reference collection by Microsoft | L
+- Microsoft Chrome | ?-? | Former set of application programming interfaces for DirectX | B
+- Microsoft Comic Chat | ?-? | Graphic IRC client by Microsoft | K? (looked at, not dug: heirs exist or an assistant does it)
+- Microsoft Cordless Phone System | ?-? | no description in the register | -
+- Microsoft Dangerous Creatures | ?-? | 1994 educational PC program | B
+- Microsoft Data Analyzer | ?-? | no description in the register | -
+- Microsoft Delta | ?-? | Discontinued source control software | L
+- Microsoft Diagnostics | ?-? | Computer software tool | B
+- Microsoft Digital Image | ?-? | Discontinued raster graphics editor and image organization suite | K? (looked at, not dug: too small a need, or done elsewhere)
+- Microsoft Download Manager | ?-? | Computer program | B
+- Microsoft Edge Legacy | ?-? | Web browser developed by Microsoft (2015–2020) | B
+- Microsoft Entertainment Pack | ?-? | Series of computer game compilations | G
+- Microsoft Exchange Client | ?-? | no description in the register | -
+- Microsoft Expression Design | ?-? | Vector and raster graphics editor | L
+- Microsoft Expression Encoder | ?-? | Transcoding and non-linear video editing software application | L
+- Microsoft Expression Media | ?-? | no description in the register | -
+- Microsoft Expression Web | ?-? | Discontinued HTML editor by Microsoft | B
+- Microsoft Fax | ?-? | no description in the register | -
+- Microsoft FrontPage | ?-? | Website editing and administration tool | L
+- Microsoft Gadgets | ?-? | Single-purpose applications on a Microsoft Windows desktop screen | K? (looked at: small panels made to order; another file has them)
+- Microsoft GIF Animator | ?-? | Historical computer software | L
+- Microsoft HealthVault | ?-? | Former personal health record by Microsoft | T
+- Microsoft Java Virtual Machine | ?-? | Discontinued Java virtual machine | B
+- Microsoft Kaizala | ?-? | Discontinued corporate mobile messaging app | P
+- Microsoft Kin | ?-? | Former mobile phone line by Microsoft | L
+- Microsoft Liquid Motion | ?-? | Software to create Java animations | B
+- Microsoft Live Labs Deepfish | ?-? | Software | L
+- Microsoft Live Labs Listas | ?-? | no description in the register | -
+- Microsoft Lync | ?-? | no description in the register | -
+- Microsoft Mail | ?-? | Several Microsoft email products | L
+- Microsoft MapPoint | ?-? | Discontinued software by Microsoft | L
+- Microsoft Mesh | ?-? | Collaboration platform by Microsoft | P
+- Microsoft Money | ?-? | Personal finance management software program | T
+- Microsoft Multimedia Viewer | ?-? | Multimedia authoring tool by Microsoft | B
+- Microsoft Music Central | ?-? | CD-ROM music encyclopedia by Microsoft Home | G
+- Microsoft Office Accounting | ?-? | Defunct accounting software application from Microsoft | B
+- Microsoft Office Communicator | ?-? | no description in the register | -
+- Microsoft Office Document Scanning | ?-? | no description in the register | -
+- Microsoft Office Picture Manager | ?-? | Raster graphics editor by Microsoft | L
+- Microsoft Pascal | ?-? | Implementation of Pascal programming language | B
+- Microsoft Personal Web Server | ?-? | Web server software | B
+- Microsoft Photo Editor | ?-? | Raster graphics editor | L
+- Microsoft PhotoDraw | ?-? | Vector/raster graphics editing software | L
+- Microsoft Picture It! | ?-? | Photo editing application | L
+- Microsoft Plus! | ?-? | Software | L
+- Microsoft SideWinder | ?-? | Digital video game controllers | G
+- Microsoft Sort | ?-? | Early software utility from Microsoft | L
+- Microsoft Streets & Trips | ?-? | Discontinued mapping program by Microsoft | K? (looked at, not dug: too small a need, or done elsewhere)
+- Microsoft Tips | ?-? | Application bundled with the Microsoft Windows operating system | B
+- Microsoft V-Chat | ?-? | Freeware 3D chat program | P
+- Microsoft Vizact | ?-? | Program to create interactive documents | B
+- Microsoft WebMatrix | ?-? | Web development software | B
+- Microsoft Word Viewer | ?-? | Freeware program | B
+- Microsoft Works | ?-? | Productivity software suite | L
+- MidasWWW | ?-? | 1992 web browser | L
+- MiGente.com | ?-? | Former social networking website | P
+- Mika VM | ?-? | no description in the register | -
+- Milblogging.com | ?-? | Web portal for military blogs (founded 2005) | L
+- MINCE | ?-? | no description in the register | -
+- Minnesota Internet Users Essential Tool | ?-? | Internet application suite | L
+- Mint (web analytics software) | ?-? | no description in the register | -
+- MIPS RISC/os | ?-? | Operating system | B
+- Mirsky's Worst of the Web | ?-? | Former website | G
+- Mivasocial | ?-? | Social network platform | P
+- Mixx | ?-? | no description in the register | P
+- Mks vir | ?-? | Polish antivirus software | B
+- MNOS (operating system) | ?-? | Operating system | B
+- Mobile 3D Graphics API | ?-? | no description in the register | -
+- Mod ruby | ?-? | no description in the register | -
+- MOG (online music) | ?-? | Former online music service | G
+- MonoDevelop | ?-? | Integrated development environment, discontinued for macOS | B
+- MOSH (Nokia) | ?-? | no description in the register | -
+- Mothra (web browser) | ?-? | no description in the register | -
+- MozDex | ?-? | no description in the register | -
+- Mozilla Prism | ?-? | Former free software entity | -
+- Mozilla Sunbird | ?-? | Discontinued calendar software | T
+- MP/M | ?-? | Discontinued family of computer operating systems | B
+- MP/M 8-16 | ?-? | no description in the register | -
+- MP/M II | ?-? | no description in the register | -
+- MP/M-286 | ?-? | no description in the register | -
+- MP/M-80 | ?-? | no description in the register | -
+- MP/M-86 | ?-? | no description in the register | -
+- MS-DOS | ?-? | Microsoft computer operating system | B
+- MS-DOS 4.0 (multitasking) | ?-? | Multitasking operating system released 1986 | B
+- MS-DOS 7 | ?-? | Computer operating system | B
+- MS-DOS 8 | ?-? | no description in the register | -
+- MS-Net | ?-? | Operating system | B
+- Ms. Dewey | ?-? | Discontinued web search engine by Microsoft | U
+- MSAV | ?-? | Antivirus program | B
+- MSDE | ?-? | no description in the register | -
+- MSN China | ?-? | Chinese Internet portal | P
+- MSN Groups | ?-? | Defunct social network by Microsoft | P
+- MSX-DOS | ?-? | 8-bit operating system by Microsoft | B
+- Mugshot (website) | ?-? | Social networking website | P
+- Muine | ?-? | Open source audio player | L
+- Multics | ?-? | Time-sharing operating system | P
+- MultiFinder | ?-? | Multitasking extension for Classic Mac OS | -
+- Multiple Console Time Sharing System | ?-? | Operating system | B
+- Multiuser DOS | ?-? | Family of CP/M- and DOS-compatible multi-user multi-tasking operating systems | B
+- Mulu (company) | ?-? | no description in the register | P
+- MuMATH | ?-? | Computer Algebra Program | B
+- MuPAD | ?-? | Computer algebra system (CAS) | B
+- Music Boulevard | ?-? | Retail music information and sales website | B
+- Music Mogul | ?-? | no description in the register | P
+- Musicmatch Jukebox | ?-? | Audio player and manager software | L
+- Mxit | ?-? | Defunct South African instant messaging platform | -
+- Myartspace | ?-? | Defunct social networking site | P
+- MyMFB | ?-? | Muslim-oriented social networking website | P
+- Myriad Search | ?-? | no description in the register | -
+- Myspace IM | ?-? | Discontinued instant messaging client for Myspace | L
+- Mystery Seeker | ?-? | no description in the register | -
+- MyToons | ?-? | Defunct online business | B
+- MyVetwork | ?-? | Online community serving the US military | P
+- NanoVM | ?-? | no description in the register | -
+- Napster | ?-? | Online peer-to-peer file sharing software | P
+- National Institute for Environmental eScience | ?-? | English research institute | B
+- Natter (social network) | ?-? | Social network | P
+- Naymz | ?-? | Social networking platform | P
+- NCSA Mosaic | ?-? | Early web browser (1993–1997) | L
+- NeoPlanet | ?-? | Graphical web browser | L
+- Nestopia | ?-? | Nintendo Entertainment System emulator | B
+- NetCaptor | ?-? | Internet Explorer program, 1997 to 2005 | B
+- Netdisaster | ?-? | Prank website | G
+- NetMeeting | ?-? | Discontinued videoconferencing software | G
+- NetMind | ?-? | no description in the register | K (kept, but already judged in another file of this project)
+- Netscape (web browser) | ?-? | Family of web browsers | L
+- Netscape 6 | ?-? | Discontinued Internet suite | L
+- Netscape Browser | ?-? | Web browser | L
+- Netscape Communicator | ?-? | Discontinued Internet software suite | L
+- Netscape Navigator | ?-? | Web browser by Netscape released in 1994 | L
+- Netscape Navigator 2 | ?-? | Discontinued proprietary web browser | L
+- Netscape Navigator 9 | ?-? | Last version of the classic web browser, essentially rebranded Firefox | L
+- Nettby | ?-? | Social networking websites | P
+- New Century Network | ?-? | News aggregator website | G
+- NewsWatcher | ?-? | no description in the register | -
+- Newton OS | ?-? | Discontinued operating system by Apple Inc | B
+- NewWave | ?-? | 1988 graphical desktop environment by Hewlett-Packard | -
+- Newzbin | ?-? | Former British Usenet indexing website | B
+- Next-Generation Secure Computing Base | ?-? | Software architecture by Microsoft | L
+- NeXTSTEP | ?-? | Operating system from NeXT Computer | B
+- NHS Connecting for Health | ?-? | Former NHS agency | -
+- Nightingale (software) | ?-? | Open source audio player | L
+- NinjaVideo | ?-? | no description in the register | -
+- NLOGIT | ?-? | no description in the register | -
+- Nokia Asha platform | ?-? | Mobile operating system | B
+- Nokia X platform | ?-? | Linux kernel-based mobile operating system and software platform | B
+- Norton AntiBot | ?-? | Cybersecurity software | B
+- Norton Commander | ?-? | Discontinued orthodox file manager software | L
+- Norton Desktop | ?-? | no description in the register | -
+- Norton Power Eraser | ?-? | no description in the register | -
+- Norton SystemWorks | ?-? | no description in the register | -
+- NOS (operating system) | ?-? | Operating system | B
+- NOS/VE | ?-? | Operating system | B
+- Not Another Completely Heuristic Operating System | ?-? | Operative System | -
+- NotScripts | ?-? | no description in the register | -
+- Novell DOS | ?-? | no description in the register | -
+- Nowthatsfuckedup.com | ?-? | Internet shock site | G
+- NTBackup | ?-? | Backup application | L
+- NutshellMail | ?-? | Social network aggregation service | K* (dug, near miss)
+- Nutuge.com | ?-? | no description in the register | -
+- Nvu | ?-? | no description in the register | -
+- Oddpost | ?-? | Defunct webmail service | L
+- Odigo Messenger | ?-? | Defunct social networking service | P
+- Office Pirates | ?-? | US website focused on satirical humor | G
+- OggConvert | ?-? | Audio and video transcoder | G
+- Ogrish.com | ?-? | Internet shock site | G
+- Oink's Pink Palace | ?-? | Defunct BitTorrent tracker and music sharing community website | G
+- Olé (search engine) | ?-? | Search engine website | L
+- OmniGraphSketcher | ?-? | no description in the register | -
+- OmniWeb | ?-? | Web browser | L
+- One Million Monkeys Typing | ?-? | Defunct collaborative fiction website | P
+- Oniguruma | ?-? | Open-source Library in Programming | B
+- Onkosh | ?-? | no description in the register | -
+- OnSmash | ?-? | Hip hop blog | G
+- Open Source Cinema | ?-? | Canadian production website | G
+- OpenFeint | ?-? | Social platform for mobile games | G
+- OpenOffice.org | ?-? | Office suite software | L
+- OpenSolaris | ?-? | Open source operating system from Sun Microsystems based on Solaris | B
+- Operating System Projects | ?-? | Teaching operating system | B
+- Operation D-Elite | ?-? | Federal operation against torrent tracker site | G
+- OptimJ | ?-? | no description in the register | -
+- Oracle PowerBrowser | ?-? | no description in the register | -
+- Oregano (web browser) | ?-? | Commercial web browser | L
+- Origyn Web Browser | ?-? | Open source web browser | L
+- ORVYL and WYLBUR | ?-? | Time-sharing monitor for IBM computers | P
+- OS/2 | ?-? | Operating system from IBM | B
+- OS/4 | ?-? | Discontinued UNIVAC computer operating system | B
+- OS/7 | ?-? | Operating system | B
+- OSF/1 | ?-? | Variant of Unix developed by the Open Software Foundation | B
+- Our First Time | ?-? | 1998 internet hoax | G
+- Outlook Express | ?-? | Microsoft e-mail client software | L
+- Outpost Gallifrey | ?-? | Former Doctor Who Fan Website | G
+- Overture Services, Inc. | ?-? | no description in the register | -
+- PageSpinner | ?-? | no description in the register | -
+- Palm OS | ?-? | Mobile operating system | B
+- PalmDOS | ?-? | no description in the register | -
+- Panos (operating system) | ?-? | Discontinued operating system | B
+- Parler | ?-? | American alt-tech social networking service | P
+- Parrot virtual machine | ?-? | Software to run programming languages | B
+- PartitionMagic | ?-? | Utility software program | B
+- PayDirect | ?-? | Former money transfer service | -
+- PC-LISP | ?-? | Lisp implementation | -
+- PC-MOS/386 | ?-? | Operating system | B
+- PC-Talk | ?-? | Communications software program | B
+- PC-UX | ?-? | Operating system | B
+- PC-UX/V | ?-? | no description in the register | -
+- Penet remailer | ?-? | Internet software to protect user identity | L
+- Personal CP/M | ?-? | no description in the register | -
+- Personal CP/M-80 | ?-? | no description in the register | -
+- Personal CP/M-86 | ?-? | no description in the register | -
+- PhantomJS | ?-? | Headless browser | B
+- Phase One Media Pro | ?-? | no description in the register | -
+- Photosynth | ?-? | Discontinued app and service | K (kept, but already judged in another file of this project)
+- PHP-GTK | ?-? | PHP library for GTK+ GUI applications | B
+- PHPEdit | ?-? | Integrated development environment | B
+- PicoSpan | ?-? | no description in the register | P
+- Piczo | ?-? | Social network and blogging website | P
+- Pikimal | ?-? | no description in the register | -
+- Ping.fm | ?-? | Social networking web service | P
+- Pipilika | ?-? | Web search engine | L
+- PIRCH (IRC client) | ?-? | Shareware IRC client | B
+- Planet Cancer | ?-? | Defunct online community for young adults with cancer | P
+- PlanetAll | ?-? | Defunct social networking site | P
+- Playahead | ?-? | no description in the register | P
+- PlayerScale | ?-? | Gaming infrustructure provider | G
+- PLUN.ASIA | ?-? | Vietnamese gay social networking service | P
+- Plurix | ?-? | Operating system | B
+- Polymer (library) | ?-? | Open-source JavaScript library of Web Components | B
+- Polyvore | ?-? | Defunct American social commerce website | P
+- Poparazzi | ?-? | Defunct social networking app | P
+- Postbox (email client) | ?-? | Desktop email client, 2008–2024 | L
+- PostRank | ?-? | Social media analytics service | P
+- Pownce | ?-? | Free social networking and micro-blogging site | P
+- PowWow (chat program) | ?-? | Internet instant message and chat program | P
+- PRIMOS | ?-? | Operating system | B
+- PrintKey 2000 | ?-? | no description in the register | -
+- Prodigy (online service) | ?-? | Online service that operated from 1984 to 2001 | -
+- Program Manager | ?-? | Graphical shell for early Windows systems | L
+- Project Monterey | ?-? | 1990s Unix coalition | B
+- Propeller.com | ?-? | Social news aggregator by AOL-Netscape | P
+- Pseudo.com | ?-? | Streaming content service | G
+- Puffin Browser | ?-? | Web browser | B
+- Punkrock.net | ?-? | Online punk community | P
+- Purple Skirt | ?-? | Online store | B
+- Putlocker | ?-? | Online illegal movie streaming site network | G
+- Qaiku | ?-? | Micro-blogging and lifestreaming service | G
+- Qmodem | ?-? | Comms and terminal emulator DOS software | B
+- QText | ?-? | DOS Hebrew-English word processing application | B
+- QtParted | ?-? | Open-source partition editor | L
+- QtWeb | ?-? | Web browser | L
+- Quechup | ?-? | no description in the register | P
+- Quick View | ?-? | Windows file viewer software | L
+- QuickC | ?-? | IDE for the C programming language | B
+- Quickoffice | ?-? | Discontinued freeware proprietary productivity suite for mobile devices | L
+- Quiet Internet Pager | ?-? | Third-party closed-source freeware multiprotocol IM client | B
+- QuteCom | ?-? | Voice over IP client | L
+- Qwiki | ?-? | American video software company | K? (looked at, not dug: heirs exist or an assistant does it)
+- Realm of Thought | ?-? | no description in the register | -
+- Red Ryder (software) | ?-? | Terminal emulator | B
+- Redcore | ?-? | Freeware web browser based on Chromium | L
+- RefME | ?-? | no description in the register | N
+- Registrar (software) | ?-? | Human resources software | -
+- Rentboy.com | ?-? | Social networking website for male sex workers | P
+- Reply (Google) | ?-? | App by Area 120, Google's experimental workshop | A
+- Research Unix | ?-? | Original Unix operating system from Bell Labs | B
+- ResEdit | ?-? | Developer tool for Apple Macintosh | B
+- Reversi | ?-? | Strategy board game | G
+- Rhapsody (operating system) | ?-? | Apple operating system | B
+- RichCopy | ?-? | File copy utility | L
+- Ripple (charitable organisation) | ?-? | Click-to-donate website | P
+- RISC iX | ?-? | Discontinued Unix operating system | B
+- RocketMail | ?-? | Defunct free webmail website | L
+- Rockmelt | ?-? | Chromium-based web browser | L
+- Rollyo | ?-? | Internet search engine | L
+- ROX Desktop | ?-? | Desktop environment for X Window System | -
+- RSTS/E | ?-? | Computer operating system | B
+- RSX-11 | ?-? | Family of computer operating systems | B
+- RSX-15 | ?-? | no description in the register | -
+- Rupture (social networking) | ?-? | Video game-themed social website | G
+- S5-DOS | ?-? | no description in the register | -
+- SableVM | ?-? | no description in the register | -
+- SageTV | ?-? | Open-source media center application | G
+- SalamWeb | ?-? | Muslim compliant web browser developed by Salam Web Technologies DMCC | L
+- San Francisco Digital Inclusion Strategy | ?-? | no description in the register | -
+- San Francisco Municipal Wireless | ?-? | no description in the register | -
+- SASI (software) | ?-? | Student information system software | B
+- Save Toby | ?-? | Website | G
+- Scene7 | ?-? | American software subsidiary | -
+- SceneOne | ?-? | Defunct television channel and website in the United Kingdom | G
+- Sci-Mate | ?-? | no description in the register | -
+- Science.tv | ?-? | Defunct video website focused on science-based topics | G
+- ScientificMatch.com | ?-? | no description in the register | P
+- SCP QDOS | ?-? | no description in the register | -
+- ScriptX | ?-? | Discontinued development tool (1990–1996) | B
+- Scroogle | ?-? | no description in the register | -
+- ScuttlePad | ?-? | no description in the register | P
+- SearchMe | ?-? | Defunct visual web search engine | L
+- Seesmic | ?-? | Blog software | G
+- Sega Heroes | ?-? | 2018 video game | G
+- SegaSoft | ?-? | Video game developer | G
+- Segfault (website) | ?-? | no description in the register | -
+- Send Me to Heaven | ?-? | Android application known for encouraging risky behavior | U
+- Sesam (search engine) | ?-? | Defunct Scandinavian search engine | L
+- Sevenload | ?-? | German-based video-sharing website | P
+- SHARE Operating System | ?-? | Operating system | B
+- SharedCopy | ?-? | no description in the register | -
+- ShareReactor | ?-? | no description in the register | -
+- SharpOS | ?-? | Operating system written in C# | B
+- Shiira | ?-? | Web browser | L
+- Sidewalk.com | ?-? | no description in the register | -
+- Simpy | ?-? | no description in the register | -
+- Sinclair QDOS | ?-? | Operating system | B
+- Singingfish | ?-? | Multimedia search engine | L
+- Sintran III | ?-? | Real-time operating system | B
+- Siris 8 | ?-? | Operating system for Iris 80 and Mitra 15 computers | B
+- SixDegrees.com | ?-? | Social networking service (1997–2000) | P
+- SkillJam | ?-? | no description in the register | -
+- Skype for Business | ?-? | Enterprise instant messaging and video conferencing software by Microsoft | B
+- SleepOut.com | ?-? | Online marketplace | P
+- SlipKnot (web browser) | ?-? | Early web browser | L
+- SMART Information Retrieval System | ?-? | Information retrieval system | -
+- Smart Personal Objects Technology | ?-? | Discontinued intelligent technology standard | -
+- SMSQ/E | ?-? | Operating system | B
+- Snak | ?-? | IRC client | B
+- Society for Preventing Parents from Naming Their Children Jennifer | ?-? | Satirical website | G
+- Socratic (Google) | ?-? | Educational technology company | A
+- SodaHead.com | ?-? | Polling technology provider | P
+- Sones GraphDB | ?-? | no description in the register | -
+- Songbird (software) | ?-? | Music player | L
+- Sonico.com | ?-? | Defunct social networking service | P
+- Sonique (media player) | ?-? | Audio player for Microsoft Windows | L
+- Soso (search engine) | ?-? | Chinese search engine | L
+- Sourcetrail | ?-? | Software visualization tool | -
+- SpaceTime (software) | ?-? | 3D web browser | U
+- Sparrow (email client) | ?-? | Email client | L
+- Speechbot | ?-? | no description in the register | -
+- Sphere (website) | ?-? | no description in the register | -
+- Spire (social networking service) | ?-? | no description in the register | P
+- Sportasy | ?-? | no description in the register | -
+- Spotify Live | ?-? | Defunct social audio service | P
+- SPRING | ?-? | no description in the register | -
+- Sprite (operating system) | ?-? | Operating system | B
+- Sputnik (JavaScript conformance test) | ?-? | Conformity test for JavaScript implementations | B
+- Sputnik (search engine) | ?-? | Russian search engine | L
+- SQL Server Compact | ?-? | Microsoft relational database | B
+- Squawk virtual machine | ?-? | Java micro edition virtual machine | B
+- Stage6 | ?-? | Video sharing website | P
+- Starbright World | ?-? | Former online community for chronically ill children | P
+- Starmatic | ?-? | Photo sharing and filtering app | P
+- Stata Labs | ?-? | no description in the register | -
+- Steel (web browser) | ?-? | Discontinued web browser | L
+- Stet (software) | ?-? | Software package | -
+- Stock Generation | ?-? | Defunct Ponzi scheme | -
+- StockPickr | ?-? | no description in the register | P
+- Stride (software) | ?-? | Communication tool | -
+- Students Circle Network | ?-? | no description in the register | P
+- SunOS | ?-? | Operating system from Sun Microsystems | B
+- SuperPaint | ?-? | 1973 graphics program | B
+- SuperPaint (Macintosh) | ?-? | 1986 graphics software for Apple Macintosh | L
+- SuperWaba | ?-? | no description in the register | -
+- Suprnova.org | ?-? | BitTorrent tracker | G
+- Surespot | ?-? | 2013–2022 instant messaging app | -
+- Surfbook | ?-? | no description in the register | P
+- Susning.nu | ?-? | Former Swedish language wiki | P
+- Symbian | ?-? | Discontinued mobile operating system | B
+- Symbolic Assembly Program | ?-? | Assembler for the IBM 704 computer | -
+- System Commander | ?-? | Hard Disk software, including a partition manager | B
+- System Policy Editor | ?-? | Discontinued Windows administration tool | L
+- Tables (Google) | ?-? | Cloud-based collaborative database software | B
+- Tafiti | ?-? | Discontinued animated search engine launched by Microsoft | U
+- TakaTuka | ?-? | no description in the register | -
+- Talkbiznow | ?-? | Business networking site | B
+- Taltopia | ?-? | Online artistic community | P
+- Tamarin (software) | ?-? | Virtual machine software for ECMAScript | B
+- Tapingo | ?-? | Mobile food delivery app | B
+- Taptu | ?-? | no description in the register | -
+- TAURUS | ?-? | Software system for the London Stock Exchange | -
+- TBD.com | ?-? | Defunct news website | G
+- Tea Party Community | ?-? | Social networking and political networking website | P
+- Tech Support Comedy | ?-? | Web-based community | P
+- Technorati | ?-? | Search engine and a publisher advertising platform | B
+- TENEX (operating system) | ?-? | 1969 operating system by BBN | B
+- TenFourFox | ?-? | no description in the register | -
+- Teoma | ?-? | Internet search engine | L
+- Tez (software) | ?-? | Digital payments application for Indians | B
+- The All-Seeing Eye | ?-? | Internet game server browser | G
+- The Farmer's Market | ?-? | Former Dark Web market | P
+- The Internet Pilot to Physics | ?-? | Historical website | G
+- The Lifehouse Method | ?-? | no description in the register | -
+- THE multiprogramming system | ?-? | First implementation of paged virtual memory | -
+- The Pirate Bay | ?-? | Website providing torrent files and magnet links | G
+- The Romp (website) | ?-? | Entertainment website | G
+- Third Voice | ?-? | Web annotation browser plug-in | B
+- Thottbot | ?-? | Unofficial World of Warcraft website | G
+- Thought Leader | ?-? | South African news and opinion platform | G
+- Threedegrees | ?-? | no description in the register | -
+- Timberwolf (web browser) | ?-? | Port of Firefox to the AmigaOS 4 platform | L
+- Time Sharing Operating System | ?-? | Operating system | B
+- Timeworks Publisher | ?-? | Desktop publishing application | -
+- TinyVM | ?-? | Virtual machine software | B
+- TkWWW | ?-? | Web browser and editor | L
+- Tlen.pl | ?-? | no description in the register | -
+- Togetherville | ?-? | no description in the register | P
+- Torch (web browser) | ?-? | Proprietary, adware supported web browser | L
+- TorChat | ?-? | Anonymous instant messaging application | P
+- Toro (magazine) | ?-? | no description in the register | -
+- Total Entertainment Network | ?-? | no description in the register | -
+- Towns OS | ?-? | no description in the register | -
+- Trance.nu | ?-? | no description in the register | -
+- Transaction Management eXecutive | ?-? | Operating system | B
+- Transformation Story Archive | ?-? | Archive website of works regarding transformation in fiction | G
+- TravBuddy.com | ?-? | no description in the register | P
+- Trexy | ?-? | no description in the register | -
+- Tribe.net | ?-? | Social networking website | P
+- TRIPOS | ?-? | Operating system | B
+- Trojan Room coffee pot | ?-? | Predecessor of the webcam | -
+- Tropes Zoom | ?-? | Desktop search engine | L
+- TRSDOS | ?-? | Operating system for Tandy TRS-80 computers | B
+- Tru64 UNIX | ?-? | Computer operating system | B
+- True/Slant | ?-? | Defunct American online newspaper | G
+- TrueCrypt | ?-? | Discontinued source-available disk encryption utility | B
+- TrueOS | ?-? | Unix-like, desktop-oriented operating system | B
+- Trusera | ?-? | Health-focused social-networking platform (2007–2009) | P
+- TSS (operating system) | ?-? | 1960s timesharing system for IBM mainframes | P
+- Tsū (social network) | ?-? | no description in the register | P
+- Tunepics | ?-? | Social networking service | P
+- Turbo C Sharp | ?-? | Discontinued C# IDE | B
+- Turbo Delphi | ?-? | no description in the register | -
+- TV Links | ?-? | User contributed online video directory | L
+- TVGoHome | ?-? | Parody website | G
+- Twine (social network) | ?-? | no description in the register | -
+- Twoo.com | ?-? | 2011–2022 social network | P
+- UCSD Pascal | ?-? | 1977 programming language implementation | B
+- UdiWWW | ?-? | Browser | L
+- Ukonline | ?-? | Defunct web portal of the UK government | B
+- Ultamatix | ?-? | no description in the register | -
+- UltraHLE | ?-? | 1999 Nintendo 64 emulator | B
+- Ultrix | ?-? | Series of discontinued Unix operating systems by DEC | G
+- UNETix | ?-? | Early implementation of UNIX | B
+- Unica NetTracker | ?-? | no description in the register | -
+- UniFLEX | ?-? | Operating System | B
+- Universal Time-Sharing System | ?-? | Operating system | B
+- Universal Typeface Experiment | ?-? | Crowdsourced typeface based on handwriting | P
+- University of Michigan Executive System | ?-? | Operating system | B
+- UNIX System III | ?-? | Discontinued UNIX variant | B
+- UNIX/32V | ?-? | Unix operating system port for DEC VAX architecture | B
+- UNOS (operating system) | ?-? | Real-time operating system | B
+- Unsanity | ?-? | no description in the register | -
+- Upcoming | ?-? | Social event calendar website | T
+- Upptalk | ?-? | Proprietary voice-over-IP service and software application | L
+- Urchin (software) | ?-? | Discontinued web statistics analysis program | B
+- Uzbl | ?-? | Open source minimalist web browser | L
+- V (operating system) | ?-? | Microkernel operating system | B
+- VAXELN | ?-? | Real-time operating system | B
+- Veropedia | ?-? | Advertising-supported online encyclopedia | G
+- VERSAdos | ?-? | Operating system | B
+- Version 6 Unix | ?-? | 6th Edition of Research Unix alias UNIX Time-Sharing System | P
+- Version 7 Unix | ?-? | 1979 minicomputer operating system | B
+- Viaweb | ?-? | Defunct e-commerce store | B
+- VidAngel | ?-? | Video streaming service | G
+- Video for Windows | ?-? | Video-playing suite introduced in Windows 3.1 | L
+- Viewster | ?-? | Defunct video on demand service | G
+- Viewzi | ?-? | Defunct American internet search engine company | A
+- Vimperator | ?-? | Firefox extension | -
+- Vinismo | ?-? | Defunct online wine database | B
+- ViolaWWW | ?-? | Popular web browser in the early 1990s | L
+- Virgin Digital | ?-? | Online music store | G
+- Virtual DOS machine | ?-? | Subsystem for 32-bit Windows for running 16-bit DOS & Windows programs | B
+- Virtual Magic Kingdom | ?-? | 2005 video game | G
+- VisiPics | ?-? | Windows software for duplicate image search | L
+- Visual FoxPro | ?-? | Programming language | B
+- Visual InterDev | ?-? | Discontinued Microsoft web development environment | B
+- Visual J Sharp | ?-? | Programming language | B
+- Visual J++ | ?-? | Defunct Java implementation | B
+- Visual Test | ?-? | no description in the register | -
+- Volunia | ?-? | Online search engine | U
+- Vox (blogging platform) | ?-? | Former Internet blogging service | P
+- Voyager (web browser) | ?-? | Discontinued web browser for Amiga computers | L
+- VPNLab | ?-? | Criminal VPN service | -
+- VSTa | ?-? | Operating system | B
+- VVCap | ?-? | Computer program | B
+- W3Catalog | ?-? | Retired early Internet search engine created in 1993 | L
+- WASTE | ?-? | Instant messaging client | P
+- Wavii | ?-? | Developer of iPhone app | B
+- Web Platform Installer | ?-? | Discontinued installer software | -
+- Webcal (company) | ?-? | no description in the register | -
+- WebChat Broadcasting System | ?-? | Virtual community | P
+- Webjay | ?-? | Web-based playlist service | -
+- Weblo | ?-? | no description in the register | -
+- WebSphere sMash | ?-? | no description in the register | -
+- WebSpyder | ?-? | no description in the register | -
+- Webvan | ?-? | American online grocery business (1996–2001) | B
+- Werkenntwen | ?-? | German social networking site | P
+- Whisper (app) | ?-? | Social media mobile app | P
+- Whitehouse.com | ?-? | Adult entertainment website | G
+- Whrrl | ?-? | Social location-based service | P
+- Wii system software | ?-? | Operating system for the Nintendo Wii | B
+- Wikia Search | ?-? | Defunct free and open-source web search engine by Wikia | L
+- WikiProfessional | ?-? | no description in the register | -
+- Win4Lin | ?-? | Discontinued Linux software | B
+- Windows 3.1 | ?-? | 1992 Microsoft operating system version | B
+- Windows Address Book | ?-? | Address book application in Windows XP and before | L
+- Windows Anytime Upgrade | ?-? | Discontinued service by Microsoft | L
+- Windows CardSpace | ?-? | Discontinued identity selector app by Microsoft | L
+- Windows Deployment Services | ?-? | Microsoft server technology, 2008 to 2022 | B
+- Windows Desktop Gadgets | ?-? | Widget engine for Windows Vista and 7 | K? (looked at: small panels made to order; another file has them)
+- Windows Desktop Update | ?-? | Optional feature included with Internet Explorer 4 | L
+- Windows Easy Transfer | ?-? | File transfer program by Microsoft | K? (looked at, not dug: too small a need, or done elsewhere)
+- Windows File Manager | ?-? | File manager bundled with Microsoft Windows in the 1990s | L
+- Windows File Protection | ?-? | Microsoft Windows security sub-system | L
+- Windows Journal | ?-? | Windows notetaking application | T
+- Windows Live Personalized Experience | ?-? | Personal web portals developed by Microsoft | L
+- Windows Live Spaces | ?-? | Former blogging website from Microsoft | P
+- Windows Maps | ?-? | Web mapping software by Microsoft | L
+- Windows Marketplace | ?-? | Online marketplace for Microsoft Windows | P
+- Windows Media | ?-? | Multimedia framework for Microsoft Windows | B
+- Windows Meeting Space | ?-? | Discontinued peer-to-peer collaboration program | P
+- Windows Messaging | ?-? | Windows email client | L
+- Windows Messenger | ?-? | Instant messaging client | L
+- Windows Mobile | ?-? | Family of mobile operating systems by Microsoft (2000–2013) | B
+- Windows MultiPoint Server | ?-? | Operating system based Microsoft Windows Server using Remote Desktop Services technology | B
+- Windows on Windows | ?-? | Discontinued subsystem for 32-bit Windows for running 16-bit Windows programs | B
+- Windows Photo Viewer | ?-? | Image viewing software | L
+- Windows Ultimate Extras | ?-? | Optional features of the Ultimate edition of Windows Vista | L
+- WinG | ?-? | Windows 3.x graphics API | B
+- WinHelp | ?-? | File format for help documentation | L
+- Winplot | ?-? | no description in the register | -
+- WireShare | ?-? | Peer to peer file sharing software | P
+- WiseNut | ?-? | Crawler-based search engine | L
+- Wiser.org | ?-? | no description in the register | -
+- Wolfoo | ?-? | Vietnamese animated series by SConnect | G
+- Wonka VM | ?-? | no description in the register | -
+- Wonkblog | ?-? | 2011–2019 The Washington Post blog | G
+- Woo Media | ?-? | Former social network | P
+- Word Lens | ?-? | Augmented reality translation application | A
+- Word Magazine | ?-? | Influential online magazine, active from 1995–2000 | G
+- WordMARC | ?-? | Word processing software | L
+- World Chess Network | ?-? | no description in the register | -
+- World Wide Web Wanderer | ?-? | Web crawler | -
+- World Wide Web Worm | ?-? | Early internet search engine | L
+- Worldchanging | ?-? | no description in the register | -
+- WorldWideWeb | ?-? | First web browser, later renamed Nexus | L
+- Worm Game | ?-? | no description in the register | -
+- Worth1000 | ?-? | Image manipulation website (2002–2013) | P
+- Wowloud | ?-? | Defunct online music streaming service in Malaysia | G
+- Wretch (website) | ?-? | Former Taiwanese community website | P
+- X.desktop | ?-? | Early user interface built on the X Window System | -
+- XB Browser | ?-? | Web browser designed to run on both the Tor and XeroBank anonymity | L
+- Xbox (console) | ?-? | Home video game console | G
+- XChat (IRC client) | ?-? | IRC client | B
+- XDarwin | ?-? | no description in the register | -
+- Xenix | ?-? | Microsoft Unix operating system | B
+- Xerox Operating System | ?-? | Operating system | B
+- Xfire | ?-? | Instant messaging service and game server browser | G
+- XMule | ?-? | no description in the register | -
+- Xombrero | ?-? | Minimalistic web browser designed to replace Firefox | L
+- Xoom (web hosting) | ?-? | Defunct free unlimited-space web hosting site | B
+- XploRe | ?-? | Statistics software | B
+- Yahoo 360° | ?-? | Social network service | P
+- Yahoo Kickstart | ?-? | Professional network Social media | P
+- Yahoo Livetext | ?-? | Video messaging app | P
+- Yahoo Mash | ?-? | Social networking service | P
+- Yahoo Meme | ?-? | Defunct website | P
+- Yebol | ?-? | Defunct search engine | L
+- Yippy | ?-? | American metasearch engine | L
+- Yo (app) | ?-? | Smartphone app | U
+- Yookos | ?-? | Nigerian online social networking service | P
+- Yooz | ?-? | Iranian search engine | L
+- Yudit | ?-? | no description in the register | -
+- Z-DOS | ?-? | Operating system | B
+- Z80-RIO | ?-? | Operating system | B
+- ZAC Browser | ?-? | Web browser for autistic children | N
+- Zeal (web) | ?-? | Web directory | L
+- Zeus Web Server | ?-? | Web server program | B
+- ZipRealty | ?-? | Real estate listing website | G
+- Zombie Cafe | ?-? | 2011 video game | G
+- Zoombu | ?-? | no description in the register | -
+- Zoopy | ?-? | Online and mobile social media community | P
+- ZSNES | ?-? | Super NES emulator | B
+- ZuiTube | ?-? | no description in the register | -
+- Zune | ?-? | Microsoft's former digital media brand | G
+- Zune HD | ?-? | 2009 portable media player by Microsoft | L
+- Zune Social | ?-? | Defunct social network | P
+- ZunZuneo | ?-? | Online social networking service in Cuba | P
+- Zuula | ?-? | Web metasearch engine | L
+- ZygoteBody | ?-? | 3D web application of the human body | B
+- Ésope (operating system) | ?-? | no description in the register | -

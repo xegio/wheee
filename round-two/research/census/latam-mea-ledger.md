@@ -1,4 +1,655 @@
 # Ledger: Latin America, Middle East, Turkey, Africa
 
-One line per row: name | years | what it did | code. Codes: B business, P needs other people, L lives on, A assistant or phone does it, U unwanted, T planner or tracker, N narrow, G game, media or content, K keep, K? look closer.
+One line per row: name | years | what it did | code. Codes: B business, P needs other people, L lives on, A an assistant or the phone does it, U unwanted, T planner or tracker, N narrow, G game, media or content, K keep, K? looked at more closely.
 
+Rows: 624. B 65, P 150, L 199, A 31, U 40, T 5, N 33, G 92, K or K? 9. Years with a question mark come from memory and were not checked. In the sections by country, rows marked [memory] were in no list that was opened: 32 of them.
+
+The codes are a judgement from the register's own line, not from a search on each row.
+
+## Startup Graveyard Africa (131 rows, whole register)
+
+- 54gene | 2019-2023 | African genomics research | B
+- WhereIsMyTransport | 2016-2023 | Public transport mapping | K? -> L (dug)
+- Dash | 2019-2023 | Easy mobile money transactions | L
+- Sendy | 2015-2023 | Logistics platform | B
+- Vibra | 2021-2023 | Digital assets and blockchain technologies | L
+- Pivo | 2021-2023 | Banking for small businesses | B
+- Bundle Africa | 2021-2023 | Social payments app | L
+- KippaPay (The Product) | 2021-2023 | Agency banking platform | B
+- Lazerpay | 2021-2023 | Blockchain payment gateway | B
+- Zumi | 2016-2023 | B2B e-commerce platform | B
+- Hytch | 2021-2023 | Logistics startup | B
+- Kloud Commerce | 2021-2022 | Direct-to-consumer retail | B
+- Kune Food | 2020-2021 | Food delivery service | L
+- WeFarm Shop | 2014-2022 | Agricultural products marketplace | N
+- Notify Logistics | 2018-2022 | Shared warehouse space | B
+- Zazuu | 2018-2023 | Cross-border payment network | L
+- Okadabooks | 2013-2023 | Online book store | L
+- Pillow | 2022-2023 | Crypto investment platform | L
+- Snapt | 2012-2022 | Software-based load balancers | B
+- Wabona | 2012-2015 | African video streaming service | L
+- OyaPay | 2017-2019 | Offline payment solution | U
+- Mxit | 2005-2021 | Instant messaging app | P
+- DealDey | 2011-2019 | E-commerce platform | L
+- Showroom.ng | 2014-2016 | Furniture marketplace | P
+- ConnectMed | 2017-2016 | Telemedicine platform | L
+- Redbird | 2018-2023 | Health-tech startup | N
+- Afrostream | 2014-2017 | Movie streaming platform | L
+- Bkam | 2012-2016 | Ride-hailing service | P
+- Ousta | 2012-2017 | Ride sharing app | P
+- Zoto | 2015-2018 | Mobile recharge and payments solution | L
+- Jumia Food | 2013-2023 | Food delivery service | L
+- Cova | 2021-2024 | All-in-one asset tracker | T
+- LetsChat | 2021-2024 | Messaging app for Africa | P
+- Thepeer | 2021-2024 | API for fintech startups | B
+- RejaReja | 2020-2024 | Kenyan online marketplace | B
+- Mocality | 2009-2013 | Business directory platform | P
+- HerRyde | 2022-2024 | Women's safe ride-hailing service | P
+- TiketMobile | 2013-2016 | Mobile ticketing system | L
+- Easy Taxi | 2011-2016 | Ride-hailing service | P
+- Legwork | 2007-2013 | Social network | P
+- Tress | 2014-2019 | Hairstyle inspiration | L
+- Gro Intelligence | 2012-2024 | Agritech data & analytics | B
+- iProcure | 2012-2024 | B2B agritech startup | B
+- Copia Global | 2013-2024 | Mobile commerce for rural Kenya | L
+- WeJapa | 2019-2021 | Talent marketplace | B
+- BuyCoins Pro | 2017-2024 | Cryptocurrency trading platform | L
+- Passerine Aircraft | 2017-2020 | Electric-powered delivery drones | B
+- Saida | 2015-2022 | Fintech startup | L
+- Wala | 2017-2019 | Crypto-powered payments app | U
+- Nefsak | 2008-2016 | E-commerce platform | L
+- Capiter | 2020-2023 | B2B marketplace | B
+- Chopnownow | 2020-2024 | Food delivery service | L
+- Quizac | 2019-2024 | Gamified learning app | P
+- PrivPay | 2022-2023 | Private M-PESA transactions | N
+- Bento Africa | 2017-2025 | HR platform for businesses | P
+- Edukoya | 2021-2025 | Online K-12 Learning | L
+- Joovlin | 2020-2024 | Supply chain management | L
+- Fluidcoins | 2021-2023 | Crypto payment gateway | U
+- Brimore | 2017-2023 | Social commerce platform | B
+- La Reina | 2022-2023 | Online fashion rental platform | P
+- Milezmore | 2021-2023 | Logistics & supply-chain management solutions | B
+- Climate Edge | 2016-2023 | Solutions for farmers and suppliers | U
+- TalentBase | 2016-2021 | HR management | B
+- Brantu | 2016-2024 | Digital fashion marketplace | L
+- Tulaa | 2016-2019 | Financing for small farmers | N
+- Lipa Later | 2018-2025 | Financing for small businesses | B
+- Medsaf | 2016-2025 | Healthtech drug supply chain | B
+- Afristay | 2006-2025 | Online travel agency | L
+- Collect Africa | 2021-2025 | Simplify payments for SMEs | B
+- Raise | 2018-2025 | Digitize equity management | B
+- myPadi | 2016-2018 | Making school stress-free | P
+- Fibre Lifestyle | 2016-2020 | Affordable housing | L
+- Lidya | 2016-2025 | Credit for small businesses | B
+- Paxful | 2015-2025 | Peer-to-peer cryptocurrency marketplace | P
+- Ogelle | 2019-2024 | Video-on-demand platform for African content creators | P
+- iROKOtv | 2011-2025 | Nigerian films on-demand | G
+- Heroshe | 2019-2025 | Cross-border e-commerce platform | L
+- MVX | 2019-2024 | Digital freight startup | G
+- Spinlet | 2006-2016 | Music streaming service | L
+- GoMyWay | 2015-2017 | Ride-hailing service | P
+- FanBants | 2021-2025 | Fantasy sports platform | G
+- Okra | 2019-2025 | Open banking solutions | P
+- KOKO Networks | 2013-2026 | Smart commerce platform | N
+- VMedKit | 2018-2021 | Democratizing mental healthcare through VR | N
+- Mobidoc | 2016-2019 | Healthcare at your fingertips | L
+- Africa Courier Express (ACE) | 2013-2018 | Connecting Merchants to Africa | U
+- Bongalow | 2019-2023 | Platform for aspiring homeowners | N
+- Cassbana | 2020-2024 | Financial identities for the unbanked | L
+- Teliman | 2018-2024 | Moto-Taxis in Mali | P
+- Oga Hotels | 2016-2024 | Standardised budget hotels | L
+- Awa Bike | 2017-2023 | Smart bike rentals | N
+- S&T Media | 2014-2023 | Interactive digital advertising | B
+- Zenafri | 2016-2024 | Educational content for children | G
+- Swift Lab | 2013-2024 | Drone delivery | B
+- GoldenEye (Aerospace and Defense) | 2018-2022 | Precision aerial solutions | P
+- Freshbag | 2019-2024 | Connecting the farm to the street vendor | B
+- Quabbly | 2021-2024 | Automate business operations without code | U
+- Showmax | 2015-2026 | Africa's homegrown streaming service | G
+- 54 Collective | 2018-2025 | Venture builder for African startups | B
+- Meditell | 2014-2015 | Medication adherence through mobile reminders | T
+- Momint | 2021-2025 | Blockchain for the real world | U
+- Inseco | 2017-2025 | Nature's solution to a sustainable future | B
+- TradeHub | 2023-2025 | Empowering local manufacturing | B
+- Zarttech | 2020-2026 | Talent outsourcing | T
+- aptLearn | 2022-2026 | Making tech education accessible | L
+- Chimoney | 2022-2026 | API for cross-border payments | B
+- Barter by Flutterwave | 2017-2024 | Lifestyle payment app | L
+- Bonto Kenya | 2022-2025 | Remittance startup | L
+- YallaXash | 2018-2025 | Money transfer | L
+- Baia Group | 2019-2023 | Simple commerce via messaging | B
+- Bizao | 2019-2025 | Simplify payments | L
+- Patricia.ng | 2017-2024 | Crypto financial services provider | L
+- Livestock Wealth | 2015-2026 | Crowdfarming company | P
+- Float | 2020-2023 | Global banking and treasury platform | L
+- Brass | 2020-2026 | Banking for local businesses | L
+- FoodCourt | 2021-2026 | Cloud kitchen | L
+- Gigbanc | 2023-2026 | Global bank account | L
+- GoLemon | 2024-2026 | Groceries and household essentials deliveries | L
+- BitMEX | 2014-2026 | P2P crypto trading platform | P
+- Kulipa | 2023-2026 | Stablecoin card-issuing APIs | B
+- Twiga Foods | 2013-2026 | Simplifying Africa's food supply chains | P
+- MonieWorld | 2024-2026 | Send money to Nigeria in seconds | L
+- Klump | 2021-2026 | Stress-free payments in instalments | L
+- YoLa Fresh | 2023-2026 | Modernising Africa's fresh food supply chain | P
+- Voyance | 2019-2026 | Making data science accessible | B
+- Alerzo | 2019-2026 | Connecting informal retailers | B
+- Trakka (Finstaq Technologies) | 2024-2024 | Several bank accounts, one control center | L
+- Komaza | 2006-2023 | African forestry through smallholder partnerships | N
+- Glover | 2021-2026 | Enabled customers in Nigeria and Ghana to trade gift cards, convert airtime to cash, and pay bills | L
+- Mobius Motors | 2011-2024 | Kenya's home-grown automaker building rugged vehicles for the African market | N
+- MySpace Properties | 2008-2026 | A diversified real estate and property development company in Kenya | N
+
+## Africa: named in Disrupt Africa, WeeTracker, Techpoint, Technext, Techweez, Innovation Village, Techmoran, not in the Graveyard
+
+- Paperight | 2008-2014 | copy shops legally print any book on demand | K? -> U (dug: too few books sold)
+- Moneysmart | 2011-2015 | pulls bank transactions and sorts your spending | L
+- Sterio.me | 2013-2015 | a recorded lesson rings your phone when texted | N
+- Trevolta | 2013-2015 | crowd money for your trip | P
+- Efritin | 2015-2017 | classified adverts, Nigeria | P
+- OLX Nigeria, Kenya, Ghana, South Africa | to 2018, 2022 | classified adverts | P
+- Gloo.ng | 2012-2019 | groceries online | L
+- MallforAfrica | 2011-2021 | buy from US shops | L
+- Kaymu / Jumia Market | to 2017 | marketplace | P
+- Jumia Travel | to 2019 | hotel booking | L
+- Careers24 Nigeria | to 2019 | job adverts | P
+- Bounce News | to 2019 | news gathered from many sites | G
+- Kwese TV and Kwese Play | 2017-2019 | pay television and streaming | G
+- Kwese iflix | to 2019 | films on the phone | G
+- Gokada ride service | to 2020 | motorcycle taxis | P
+- Little Shuttle | to 2020 | booked minibus seats, Nairobi | P
+- SWVL Kenya | to 2023 | booked minibus seats | P
+- NopeaRide | 2018-2022 | electric taxis, Nairobi | P
+- DiDi South Africa | 2021-2022 | ride hailing | P
+- Uber in Nigeria, Uganda, Ivory Coast | to 2025, 2026 | ride hailing | P
+- Uber Eats Egypt | to 2020 | food delivery | L
+- Bolt Food Nigeria | to 2023 | food delivery | L
+- Sky.Garden | to 2022 | marketplace, Kenya | P
+- Qefira | to 2023 | classified adverts, Ethiopia | P
+- Ice3x | to 2021 | crypto exchange, South Africa | L
+- Vella Finance crypto | to 2023 | crypto account | L
+- Moneymie | to 2022 | bank for immigrants | N
+- KaChing | to 2025 | parking without a ticket, South Africa | L
+- KippaPay cards, Carbon debit card | to 2024 | debit card | L
+- M-Pesa South Africa | 2010-2016 | money by phone | U
+- MTN Mobile Money South Africa | to 2016 | money by phone | L
+- MTN Ayoba | 2019-2026 | messaging and small apps | P
+- Home Fibre app, Safaricom | to 2021 | manage home internet | L
+- Safaricom Public Likes | to 2017 | paid likes scheme | U
+- Safaricom Songa | 2018-? | music streaming | L
+- Safaricom Masoko | 2017-? | shop | L
+- Safaricom Platinum bundle | to 2020 | all in one tariff | N
+- Lyca Mobile South Africa | 2018-2024 | cheap phone network | L
+- Wikipedia Zero | 2012-2018 | Wikipedia with no data charge | L
+- YouTube Go | to 2022 | save videos on poor networks | L
+- Opera Max | 2014-2017 | shrinks data used by all apps | A
+- Bolt browser | to 2011 | full web on simple phones | L
+- HumanIPO | to 2015 | technology news | G
+- Zumi women's media | to 2019 | magazine | G
+- StarSat | to 2025 | pay television | G
+- 2go | 2007- | chat rooms on simple phones | P
+- Dr Math on Mxit | 2007-2015? | volunteer tutors answer homework by chat | A
+- Yoza Cellphone Stories | 2010-2013? | short novels on simple phones | G [memory]
+- Yookos | to 2017? | social network | P
+- Mobimii | to 2012? | mobile social network | P
+- Iroko desktop service | to 2015 | films on a computer | G
+- Google SMS Tips and Trader, Uganda | 2009-2013? | answers to questions by text | A
+- Question Box, Uganda | 2008-2012? | call a person who looks it up | A
+- Daktari 1525, Safaricom | 2013-? | call a doctor | L [memory]
+- MedAfrica | 2011-? | symptom checker and doctors list | A [memory]
+- Loon balloons | to 2021 | internet from balloons | B
+- Mocality agents | to 2013 | business directory | L
+- Notify Rent-a-Shelf | to 2022 | shelf space for traders | B
+- Reach Robotics | to 2019 | fighting toy robot | G
+- MAMA South Africa | 2013-2017 | pregnancy tips by text | L
+- Web3Bridge | to 2026 | trains blockchain developers | B
+- Moove Nigeria | to 2026 | cars on credit for drivers | B
+- Baxi | to 2026 | agent banking | B
+- Airtel Kenya fibre | to 2026 | home internet | L
+- OPay, ORide and OFood | 2019-2020 | motorcycles and food | P
+- Raise, Bento | to 2025 | company tools | B
+
+## Brazil
+
+- Orkut | 2004-2014 | social network, communities | P
+- Fotolog | 2002-2016 | one photo a day with comments | P
+- Robô Ed | 2004-2016 | chat robot loved by schoolchildren | A
+- Cadê? | 1995-2012? | web search | L
+- Kit.net | to 2011? | free home pages | L
+- Humortadela | 1995-? | jokes and cartoons | G
+- Trama Virtual | 2004-2013 | independent bands and paid downloads | G
+- Voxcards | 2000s | greeting cards by e-mail | L
+- Zipmail | 1998-? | free e-mail | L
+- ZAZ | 1996-1999 | internet provider and portal | L
+- Blogger Brasil | to 2010s | blogs | L
+- Terra Sonora | to 2015? | music streaming | L
+- Peixe Urbano | 2010-2020s | daily deals | L
+- SBT On Line | 1990s | internet provider | L
+- Easy Taxi Brasil | 2011-2017 | call a taxi | P
+- Buscapé independent company | 1999- | price comparison | L
+- Submarino | 1999-2022? | shop | L
+- Videolog | 2004-2015 | video sharing | P
+- Youpix | 2006- | internet culture | G
+- Overmundo | 2006- | culture by readers | P
+- Fulano.com.br | 2000s | quizzes for prizes | G
+- Mega Filmes HD | to 2015 | pirated films | G
+- Vizer app | to 2020 | pirated films | G [memory]
+- Falha de S. Paulo | 2010 | parody of a newspaper | G
+- Mundo Canibal | 1998- | cartoons | G
+- Monkeybuzz | to 2023? | music magazine | G
+- 123 Importados | 2009-2015 | shop that did not deliver | U
+- Assustador | 2000s | horror site | G
+- Cartola FC site | 2005- | fantasy football | L
+- Meu Carro Falha | 2010s | public list of car faults | P
+- Tudo Sobre Todos | 2015 | sells personal records | U
+- BrasiliApp | 2018-2022 | what each deputy spends of public money | K? -> N (dug)
+- Guiabolso | 2012-2022? | reads your bank account, sorts spending | L
+- Vivo TU Go | 2013-2018 | your number on any device over wifi | L
+- Minha Claro Residencial | to 2026 | home account app | L
+- NSports in Vivo | to 2020s | sport streaming | G [memory]
+- Oi Móvel | 2002-2022 | phone network | L
+- Vivo ON | to 2016? | cheap messaging tariff | L
+- Voice mail of the networks | to 2020s | recorded messages | L
+- UOL Messenger | to 2010s | chat | P
+- UOL chat rooms | 1996- | chat rooms | P
+- Uber Eats Brasil | 2016-2022 | food delivery | L
+- Tribal Brasil | to 2023 | cards for firms | B
+- Melvi | to 2024 | health marketplace | P
+- Apprenty | to 2025 | apprentice courses | B
+- Latú | to 2025 | insurance for firms | B
+- Favo Brasil | to 2022 | groceries through neighbours | P
+- Frubana | 2018-2025 | food for restaurants | B
+- Secret in Brazil | 2014-2015 | anonymous posts | P
+- Conectiva Linux | 1995-2007? | Linux in Portuguese | L
+- Diciopédia | 1990s-2010s | encyclopaedia on disc, Portugal | A
+- SAPO Messenger | to 2010s | chat, Portugal | P
+- Zeebo | 2009-2011 | cheap games console | G [memory]
+- SimSimi in Brazil | to 2018 | rude chat robot | U
+- TV Time | 2011-2026 | log the series you watch | T
+- YouTube Vanced | to 2022 | YouTube with no adverts | L
+- Nova Launcher | to 2025-26 | change the home screen | L
+- CPqD Alcance+ | 2013-? | simple phone screen for blind and old people | A [memory]
+- Muni | 2020-2022 | group buying, Colombia and Brazil | P
+- Instagram filters by users | to 2025 | face filters | L
+
+## Spanish America
+
+- Taringa! | 2004-2024 | posts, links, votes | P
+- MetroFLOG | 2004-2010s | photo diary with comments | P
+- Sonico | 2007-2010s | social network | P
+- Loventine | 2000s | dating | P
+- EstudiLN, La Nación | 2000s | school helper for pupils | A
+- Alamaula | 2009-2018? | classified adverts | P
+- DeRemate | 1999-2008 | auctions | P
+- Patagon | 1998-2000s | online bank and shares | L
+- Cuevana (first) | 2009-2010s | pirated films | G
+- Con vos en la web | 2010s | privacy advice, state | G
+- Blim TV | 2016-2023 | streaming | G
+- Club Nintendo México site | to 2010s | magazine | G
+- Esmas | 2000-2010s | portal | G
+- Decidir.com | 1999-2000s | portal, then payments | B
+- Mi Media Manzana | 2013-2019 | serious dating | P
+- Picap Colombia | to 2020 | motorcycle taxis | P
+- Cryptofacil | to 2020 | crypto exchange | L
+- Valiu | to 2021 | money to Venezuela | N
+- Perfekto | 2020-2023 | rescued imperfect groceries | L
+- Gestionix | to 2023 | accounts for small firms | B
+- Kavak Colombia and Peru | to 2023 | used cars | L
+- Petro | 2018-2024 | state cryptocurrency | U
+- Favo Peru | 2019-2024 | online supermarket | L
+- Merqueo | 2017-2024? | online supermarket | L
+- Jüsto | 2019-2025? | online supermarket | L
+- Algramo | to 2025-26 | refill cleaning products by weight | N [memory]
+- RoomVa | to 2020s | rooms | P [memory]
+- SinDelantal | 2012-2020 | food delivery | L
+- Beat | 2011-2022 | ride hailing | P
+- iFood Colombia and Mexico | to 2022 | food delivery | L
+- Domicilios.com | to 2022 | food delivery | L
+- Uber Eats Colombia and Argentina | to 2020 | food delivery | L
+- Shopee Argentina, Chile, Mexico, Colombia | 2021-2023 | marketplace | L
+- Glovo Latin America | to 2020 | delivery | L
+- Grin and Yellow scooters | 2018-2020 | rented scooters | N
+- Rumbo, WhereIsMyTransport | 2020-2023 | routes and alerts for minibuses, Mexico City | K? -> L (dug)
+- Phoenix, Mexico | 2010s | listed by Failory | B
+- Ropero | 2010s | second-hand clothes, Mexico | P
+- Vivalatina | 2010s | shop, Mexico | L
+- Yogome | 2010-2018 | learning games for children | G [memory]
+- Medicall Home | 1998-? | doctor on the line, paid on the phone bill | A
+- Retio | 2012-? | citizens report crime and traffic | P
+- LetGo in the region | to 2020 | classified adverts | P
+- Movistar Aura | 2018-2020s | network's assistant | A
+- DiDi Food in some countries | to 2020s | food delivery | L
+- Psyalive | 2010s | talk to a psychologist | L
+
+## Turkey
+
+- Yonja | 2003-2010s | dating | P
+- 80630 | 2000s | social network | P
+- AC90 Activity Corner | 2000s | social network | P
+- Vidivodo | 2007-2012 | video sharing | P
+- Alkışlarla Yaşıyorum | 2006- | video sharing | P
+- İzlesene | 2006-2020s | video sharing | P
+- TTNET Müzik | 2009?-2016 | music with the home line | L
+- TTNET Vitamin | 2000s-? | school lessons | L
+- Grafi2000 | 2000- | cartoons and jokes | G
+- bobiler.org | 2006- | joke pictures | G
+- Forumezi | 2000s | pirated albums | G
+- Wardom | 2000s | hacking forum | U
+- Divxplanet | 2000s | film subtitles by users | P
+- KralOyun | 2000s | small games | G
+- Antoloji | 1999- | poems by readers | P
+- GittiGidiyor | 2001-2022 | marketplace | P
+- Markafoni | 2008-2017 | private sales of clothes | L
+- 1v1y | 2011-2018 | clothes | L
+- BuldumBuldum | 2006-2018 | gifts and gadgets | L
+- TazeDirekt first company | to 2016 | farm food delivered | L
+- Bilio.com | to 2016 | shop | L
+- İndirdik | to 2016 | discounts | L
+- incir.com | 2015-2016 | second-hand clothes | P
+- Papyon | to 2017 | recipe boxes | L
+- Butikbebe | to 2017 | baby clothes | L
+- Bukoli | 2014-2017 | collect parcels at a corner shop | L
+- Kidimami | to 2017 | baby goods | L
+- Webnak | to 2018 | find a lorry | B
+- PatiBuddy | to 2019 | find a pet sitter | P
+- Sinemia | 2014-2019 | cinema subscription | L
+- ŞefGibi | to 2019 | cooking boxes | L
+- UberXL Istanbul | to 2019 | vans on call | P
+- Barty | to 2022 | parties and nightlife | P
+- TutumluAnne | 2013-2022 | second-hand children's things | P
+- Superpeer | 2019-2024 | paid video calls with experts | P
+- Hepsipay for firms | to 2025 | payments | B
+- Al Jazeera Türk | 2014-2017 | news | G
+- Giggem | 2010s | musicians meet | P
+- AlaMarka | 2010s | luxury sales | L
+- Altivi | 2000s | auctions | U
+- Bamarang | 2010s | household sales | L
+- Baskuda / Bidolu | to 2006 | shop | L
+- Clubboon | 2010s | private sales | L
+- Limonn (Hakko, Artman) | to 2013 | private sales | L [memory]
+- DesignLocks | 2010s | designed goods | L
+- Estore | 1999-2000s | shop | L
+- Evimister | 2010s | home goods | L
+- Evim.net | 2000s | home decoration | L
+- Gamoba | 2010s | game accessories | L
+- Gurunzi | 2010s | goods famous people advise | U
+- irmik.com | 2010s | market for restaurants | B
+- KuponGezgini | 2010s | all daily deals in one place | L [memory]
+- Lastikpabuc | 2010s | sports shoes, later reopened | L [memory]
+- Limango Turkey | 2009-2015? | private sales | L [memory]
+- Memurfoni | 2010s | group buying for civil servants | L [memory]
+- Modajenik | 2011 | clothes | L [memory]
+- Pabbuc | 2000s | shoes | L [memory]
+- Paramini | 2010s | baby sales | L [memory]
+- Haberturk list: 17 further shops shown only as pictures without a name in text | 2000-2017 | small online shops | L
+- 0.facebook | 2010-2010s | Facebook with no data charge | L
+
+## Israel
+
+- iOnRoad | 2011-2016? | phone camera warns of collision and leaving lane | K? -> L (dug: living copies nobody uses)
+- Trailze Outdoor | 2015-2021 | marked paths and offline trails | L
+- DayTwo | 2015-2024 | predicts your sugar after a meal | K? -> L (dug)
+- Nutrino | 2011-2018 | food advice from glucose data | N [memory]
+- Drippler | 2011-2018? | tips and tricks for your exact phone | K? -> A (dug)
+- Soluto | 2010-2016? | finds what slows your computer | K? -> N (other census agrees)
+- Serendip | 2012-2014 | music from friends' taste | P
+- Applicasa | to 2014 | tools for app makers | B
+- Gigantt | to 2014 | project plans | B
+- Pay (Pepper Pay) | 2017-2022 | pay friends | P
+- Bubble Dan | 2019-2022 | shared vans by app | P
+- Wi-Charge | 2012-2026 | power through the air | B
+- BeyondMinds | to 2022 | machine learning for firms | B
+- Face.com | 2009-2012 | names the faces in photos | A
+- Snaptu | 2007-2011 | Facebook and news on simple phones | L
+- Onavo Extend | 2011-2018 | shrinks and shows data use | A
+- Jinni | 2009-2015? | finds films by mood | A [memory]
+- BillGuard | 2010-2017 | spots unfair charges on your card | L
+- KitLocate | 2011-2014 | location with little battery | B
+- Moodies (Beyond Verbal) | 2012-2010s | reads your mood from your voice | U [memory]
+- Umoove | 2010-2010s | control with head and eyes | N
+- Tonara | 2008-2020s | listens and turns the page of music | N
+- Zlango / Lango | 2004-2010s | language of little pictures | P [memory]
+- Metacafe | 2003-2021 | video sharing | P
+- G.ho.st | 2006-2010 | a computer desktop on the web | L
+- Ceedo | 2005-2010s | your programs on a USB stick | L
+- Odigo | 1998-2004? | chat | P
+- Mirabilis ICQ | 1996-2024 | chat | P
+- iMesh | 1999-2016 | file sharing | P
+- Genieo | 2009-2010s | home page made from what you read | U
+- Wibiya | 2008-2013 | toolbar for websites | B
+- Everything.me | 2011-2015 | home screen that suggests apps | L [memory]
+- Flok | 2011-2017? | loyalty cards | B
+- IsRealli | 2000s | publicity blog | G
+- MOOMA | 2000s | songs and artists | G
+- Rounds | 2009-2017? | games in video chat | P
+- Yo | 2014-2010s | sends the word yo | U
+- Atraf | 2000s-2021 | dating, hacked | P
+- FaceGlat | 2011-? | social network for the religious | P
+- Babylon | 1997- | click any word to translate | A
+- Ginger page | 2007- | corrects your English | A
+- Answers.com on the desktop | 1999-2010s | click a word for an answer | A
+- Telmap | 1999-2013 | navigation from the network | L
+- Just Eat at Ten Bis | to 2026 | food delivery | L
+
+## Arab countries and Iran
+
+- Maktoob | 2000-2010s | Arabic mail and portal | L
+- Qaym | 2000s-2010s | restaurant opinions | P
+- Yamli | 2007- | type Arabic in Latin letters | A [memory]
+- Google Ta3reeb | 2009-2010s | type Arabic in Latin letters | A
+- Microsoft Maren | 2009-2010s | type Arabic in Latin letters | A
+- Kngine | 2010-2017? | answers questions in Arabic | A [memory]
+- Taghreedat | 2011-2010s | volunteers translate the web | P
+- Dandin | 2010s | independent Arabic music | G
+- Kalam TV | 2000s | video sharing | P
+- Bey2ollak | 2010-2010s | drivers report Cairo traffic | L [memory]
+- Sheeel, Taw9eel | 2010s | deals and shopping, Kuwait | L
+- HuffPost Arabi | 2015-2018 | news | G
+- Souq | 2005-2019 | shop, became another | L [memory]
+- Arabic Yahoo Answers | to 2021 | people answer questions | P
+- Cobone | 2010- | daily deals | L [memory]
+- Matsadaash | 2010s | warns of false stories | N
+- King Abdullah Arabic Health Encyclopedia | 2012-? | health articles in Arabic | A
+- Secret Dubai | to 2010 | blog | G
+- Emirates Discussion Forum | 2000s | forum | P
+- BlackBerry services in the Gulf | to 2010s | chat | P
+- Cloob | 2004-2017 | Persian social network | P
+- Alo (Iran) | 2010s | Persian social network | P
+- Parsijoo | 2010-2020? | Persian web search | U [memory]
+- Yooz | 2015-2020? | Persian web search | U [memory]
+- Persian Gigapedia | to 2012 | pirated books | G
+- Bamilo | 2014-2019? | shop | L
+- Kikojas | 2010s-2025 | who is where, places | P [memory]
+- Cedarmap | 2010s-2025 | maps for programs | B [memory]
+- iGap | 2010s | chat | P
+- Amadnews | to 2019 | news | G
+
+## Dead websites and programs that these languages' own Wikipedias list (Portuguese, Spanish, Arabic, Persian, Turkish, Hebrew), mostly world products
+
+- Nupedia | - | listed as closed or ended | G
+- GeoCities | - | listed as closed or ended | L
+- Delicious | - | listed as closed or ended | L
+- Google Answers | - | listed as closed or ended | A
+- RapidShare | - | listed as closed or ended | L
+- Yahoo! Answers | - | listed as closed or ended | P
+- Megaupload | - | listed as closed or ended | L
+- Panoramio | - | listed as closed or ended | P
+- Demonoid | - | listed as closed or ended | G
+- GameDaily | - | listed as closed or ended | G
+- Grooveshark | - | listed as closed or ended | L
+- Yahoo! Photos | - | listed as closed or ended | L
+- WiserEarth | - | listed as closed or ended | P
+- Yahoo! View | - | listed as closed or ended | G
+- Goatse | - | listed as closed or ended | U
+- Islamophobia Watch | - | listed as closed or ended | G
+- Wareztuga | - | listed as closed or ended | G
+- Edmodo | - | listed as closed or ended | P
+- JANJAN | - | listed as closed or ended | G
+- 123Movies | - | listed as closed or ended | G
+- Ask.com | - | listed as closed or ended | L
+- Stand News | - | listed as closed or ended | G
+- 12ft | - | listed as closed or ended | N
+- Valhalla88 | - | listed as closed or ended | U
+- Revolution Muslim | - | listed as closed or ended | U
+- Azubu | - | listed as closed or ended | G
+- Gawker | - | listed as closed or ended | G
+- HitFix | - | listed as closed or ended | G
+- MTV Iggy | - | listed as closed or ended | G
+- ChipMixer | - | listed as closed or ended | U
+- AltaVista | - | listed as closed or ended | L
+- Google Videos | - | listed as closed or ended | L
+- Ogrish | - | listed as closed or ended | U
+- Windows Live Spaces | - | listed as closed or ended | P
+- Meebo | - | listed as closed or ended | L
+- Google Blogsearch | - | listed as closed or ended | L
+- TV.com | - | listed as closed or ended | G
+- Yahoo! 360 | - | listed as closed or ended | P
+- Vox (blogs) | - | listed as closed or ended | P
+- Picnik | - | listed as closed or ended | L
+- CTpedia | - | listed as closed or ended | G
+- La tormenta en un vaso | - | listed as closed or ended | G
+- Google+ | - | listed as closed or ended | P
+- Ask.fm | - | listed as closed or ended | P
+- Zap2it | - | listed as closed or ended | L
+- Squidoo | - | listed as closed or ended | P
+- UGO | - | listed as closed or ended | G
+- Suck.com | - | listed as closed or ended | G
+- Is Anyone Up | - | listed as closed or ended | U
+- Bert is Evil | - | listed as closed or ended | G
+- Offbeatr | - | listed as closed or ended | P
+- Trojan Room coffee pot | - | listed as closed or ended | G
+- Windows Live personal page | - | listed as closed or ended | L
+- BreachForums | - | listed as closed or ended | U
+- One Million Monkeys Typing | - | listed as closed or ended | G
+- KissAnime | - | listed as closed or ended | G
+- AniWave | - | listed as closed or ended | G
+- Putlocker | - | listed as closed or ended | G
+- Webvan | - | listed as closed or ended | L
+- Boo.com | - | listed as closed or ended | L
+- ABCnews.com.co | - | listed as closed or ended | U
+- Broadcast.com | - | listed as closed or ended | L
+- Computer.com | - | listed as closed or ended | U
+- Cyberian Outpost | - | listed as closed or ended | L
+- CyberRebate | - | listed as closed or ended | U
+- Rotten.com | - | listed as closed or ended | U
+- Chess24 | - | listed as closed or ended | L
+- iGoogle | - | listed as closed or ended | L
+- Google Code Search | - | listed as closed or ended | B
+- My Opera | - | listed as closed or ended | P
+- isoHunt | - | listed as closed or ended | G
+- 43 Things | - | listed as closed or ended | T
+- Fan Arb | - | listed as closed or ended | G
+- Google Base | - | listed as closed or ended | P
+- GameTrailers | - | listed as closed or ended | G
+- Moshi Monsters | - | listed as closed or ended | G
+- Encyclopedia Dramatica | - | listed as closed or ended | G
+- Klout | - | listed as closed or ended | U
+- Google Dictionary | - | listed as closed or ended | A
+- FightHunger | - | listed as closed or ended | G
+- 2collab | - | listed as closed or ended | N
+- GameSpy | - | listed as closed or ended | G
+- UK Online | - | listed as closed or ended | G
+- Google Buzz | - | listed as closed or ended | P
+- BuzzFeed News | - | listed as closed or ended | G
+- 15.ai | - | listed as closed or ended | A
+- CodePlex | - | listed as closed or ended | B
+- Technorati | - | listed as closed or ended | L
+- FriendFeed | - | listed as closed or ended | P
+- Google Desktop | - | listed as closed or ended | A
+- AllGame | - | listed as closed or ended | G
+- Mininova | - | listed as closed or ended | G
+- BrowserChoice.eu | - | listed as closed or ended | N
+- HighBeam Research | - | listed as closed or ended | N
+- Storify | - | listed as closed or ended | N
+- Vine | - | listed as closed or ended | P
+- TVShowsOnDVD | - | listed as closed or ended | G
+- Dubsmash | - | listed as closed or ended | P
+- Oxford Dictionaries site | - | listed as closed or ended | A
+- ComicsAlliance | - | listed as closed or ended | G
+- Periscope | - | listed as closed or ended | P
+- Aliweb | - | listed as closed or ended | L
+- Musical.ly | - | listed as closed or ended | P
+- Questia | - | listed as closed or ended | L
+- World Wide Web Wanderer | - | listed as closed or ended | N
+- Team Xbox | - | listed as closed or ended | G
+- Jaiku | - | listed as closed or ended | P
+- JumpStation | - | listed as closed or ended | L
+- KickassTorrents | - | listed as closed or ended | G
+- Emporis | - | listed as closed or ended | N
+- Parler | - | listed as closed or ended | P
+- SixDegrees | - | listed as closed or ended | P
+- Friendster | - | listed as closed or ended | P
+- Vivisimo | - | listed as closed or ended | L
+- imeem | - | listed as closed or ended | P
+- Bebo | - | listed as closed or ended | P
+- Powerset | - | listed as closed or ended | L
+- WooYun | - | listed as closed or ended | B
+- WebHelp | - | listed as closed or ended | A
+- YIFY | - | listed as closed or ended | G
+- Omegle | - | listed as closed or ended | P
+- Keek | - | listed as closed or ended | P
+- Bestgore | - | listed as closed or ended | U
+- RARBG | - | listed as closed or ended | G
+- Netlog | - | listed as closed or ended | P
+- Joost | - | listed as closed or ended | G
+- Justin.tv | - | listed as closed or ended | P
+- Wikispaces | - | listed as closed or ended | L
+- Silk Road | - | listed as closed or ended | U
+- Skype | - | listed as closed or ended | L
+- Meetro | - | listed as closed or ended | P
+- Xfire | - | listed as closed or ended | P
+- Stage6 | - | listed as closed or ended | G
+- StumbleUpon | - | listed as closed or ended | K? -> L (other census agrees)
+- Google Friend Connect | - | listed as closed or ended | P
+- Television Without Pity | - | listed as closed or ended | G
+- Spring.me | - | listed as closed or ended | P
+- Lockerz | - | listed as closed or ended | U
+- MSN Groups | - | listed as closed or ended | P
+- Tout | - | listed as closed or ended | P
+- Ello | - | listed as closed or ended | P
+- Meerkat | - | listed as closed or ended | P
+- Zune Social | - | listed as closed or ended | P
+- The Dissolve | - | listed as closed or ended | G
+- iTunes Ping | - | listed as closed or ended | U
+- Windows Live sign-in | - | listed as closed or ended | L
+- Gameplanet | - | listed as closed or ended | G
+- MSN China | - | listed as closed or ended | G
+- MOSH | - | listed as closed or ended | P
+- So.cl | - | listed as closed or ended | U
+- Tipeez | - | listed as closed or ended | P
+- Sidewalk.com | - | listed as closed or ended | L
+- Microsoft Academic Search | - | listed as closed or ended | L
+- Windows Marketplace | - | listed as closed or ended | L
+- Windows Marketplace for Mobile | - | listed as closed or ended | L
+- tbh | - | listed as closed or ended | P
+- Posterous | - | listed as closed or ended | L
+- Seesmic | - | listed as closed or ended | L
+- Emojli | - | listed as closed or ended | U
+- Mugshot | - | listed as closed or ended | P
+- TinyPic | - | listed as closed or ended | L
+- OpenFeint | - | listed as closed or ended | P
+- GirlsDoPorn | - | listed as closed or ended | U
+- Lexico | - | listed as closed or ended | A
+- Google Talk | - | listed as closed or ended | L
+- Windows Live Messenger | - | listed as closed or ended | P
+- Windows Live Writer | - | listed as closed or ended | N
+- Google Now | - | listed as closed or ended | A
+- Kazaa | - | listed as closed or ended | P
+- Outlook Express | - | listed as closed or ended | L
+- FrontPage | - | listed as closed or ended | L
+- Lotus 1-2-3 | - | listed as closed or ended | L
+- Claris Home Page | - | listed as closed or ended | L
+- Adobe PageMill | - | listed as closed or ended | L
+- Nvu | - | listed as closed or ended | L
+- Lynx browser | - | listed as closed or ended | N
+- Lotus Symphony | - | listed as closed or ended | L
+- Galeon | - | listed as closed or ended | L
+- S-PLUS | - | listed as closed or ended | N
+- Derive | - | listed as closed or ended | A
+- Arora | - | listed as closed or ended | L
+- Atom | - | listed as closed or ended | B
+- Finale | - | listed as closed or ended | N
+- Anthem | - | listed as closed or ended | G
+- Nitter | - | listed as closed or ended | N
+- Symbian | - | listed as closed or ended | B
+- LMule | - | listed as closed or ended | P

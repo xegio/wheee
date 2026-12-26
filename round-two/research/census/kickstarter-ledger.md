@@ -5,7 +5,7 @@ One line per row: name | year of the campaign, number of backers (Kickstarter) o
 Codes: B business, developers or one trade. P needs other people. L lives on. A an assistant or the phone does it. U unwanted. T list, planner, tracker. N narrow. G game, media, course, book. K keep, K? looked at closer. One code is added because this register needs it: **X = a physical object whose value is not software** (pillows, belts, chargers), so it is outside the question. A code is the researcher's judgement from the row's own words (inference), not a finding, and no search was made per row. "succ" means funded, not delivered. Years are the year the campaign opened.
 
 
-Rows: 1440. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 39, T 35, A 1. About 60 Indiegogo rows are the same product as a Kickstarter row and are counted twice.
+Rows: 1441. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 38, T 35, K 2, A 1. K? means looked at closer; part F says how each ended. Many Indiegogo rows are the same product as a Kickstarter row, so products are fewer than rows.
 
 ## A. Kickstarter apps, software and web: the 330 with the most backers (330 rows)
 
@@ -770,7 +770,7 @@ Rows: 1440. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 39, T 35,
 - WakaWaka Power: the Best Compact Solar Power Station & Light | 2012, 5622 backers, succ | Super efficient Personal Solar Power Station to charge your iPad, iPhone or | X
 - NORTH DRINKWARE : Mt. Hood, The Oregon Pint Glass | 2015, 5620 backers, succ | North Drinkware designs and produces handmade glasses for drinking craft beer. Made | X
 - Scanbox - Turn your iPhone into a portable scanner | 2012, 5585 backers, succ | Easy to use, affordable & super portable. Scanbox allows you to use | L
-- Bonjour / Smart Alarm Clock with Artificial Intelligence | 2016, 5576 backers, succ | Your alarm clock is now a personal assistant. By learning about your | K?
+- Bonjour / Smart Alarm Clock with Artificial Intelligence | 2016, 5576 backers, succ | Your alarm clock is now a personal assistant. By learning about your | K
 - FlowMotion Smartphone Stabilizer / The End of Shaky Videos | 2016, 5508 backers, succ | FlowMotion ONE - Capture smooth cinematic videos with your smartphone. Auto-follow tracking, | X
 - GoChess: The Most Powerful Chess Board Ever Invented | 2023, 5492 backers, succ | Experience the Magic with Self-moving pieces / Real-time coaching / Online play | L
 - Chineasy: The easiest way to learn Chinese | 2013, 5475 backers, succ | Chineasy: A bright and engaging illustrated methodology for learning Chinese through fun | L
@@ -1396,7 +1396,7 @@ Rows: 1440. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 39, T 35,
 - WUUK: The World’s Most Advanced Smart Doorbell | 2019, $963k | SD storage / Easy install / Motion alerts / 980ft Wifi Range | L
 - B&B PURE: customized headphones that adjust to you | 2018, $962k | The innovative and customizable headphone that adjusts to your unique hearing profile. | L
 - SkyValet Luggage: Smart Luggage with Shark Wheels | 2019, $961k | The most advanced airline approved luggage with Shark Wheels, a Wireless Charger, | X
-- Bonjour - The Smart Alarm Clock with Voice Command | 2016, $954k | Friendly. Helpful. Smart. Bonjour is your personal assistant to make the most | K?
+- Bonjour - The Smart Alarm Clock with Voice Command | 2016, $954k | Friendly. Helpful. Smart. Bonjour is your personal assistant to make the most | K
 - Sentien Audio - Your New Superpower. | 2021, $944k | The open-ear headset that merges offline and online realities. Smart glasses for | U
 - PaMu: Waterproof Wireless Earbuds -Never fall out! | 2018, $938k | Hi-Fi Sound/Auto-connects/Touch Control/In-Ear Mic/Waterproof/Portable Charging Pod/Never falls out | X
 - Wynd Halo & Purifier: Keep your home’s air healthy | 2019, $929k | The world's smartest air monitor meets the most powerful purifier in its | L
@@ -1458,3 +1458,36 @@ Rows: 1440. Counts: L 446, X 281, N 167, G 157, P 153, B 108, U 53, K? 39, T 35,
 - Kaibo Flex:The Next Gen Bone Conduction Headphones | 2022, $707k | Open-ear / Stereo Sound Quality / Smart Touch / Quick Charging / | X
 - BladeX, The Slimmest On-the-Go Monitor. | 2019, $705k | Slim, lightweight, touchscreen. BladeX is a super portable monitor to double your | X
 - ADO Air: The Best Ultra-light Folding E-Bike | 2023, $695k | 16 KG / Maintenance-Free Carbon Belt / Torque Sensor / Hydraulic Disc | X
+
+## E. Found by word search over all 453,986 Kickstarter projects, below the cut-off (1 row)
+
+- Kapture: the audio-recording wristband | 2013, 1228 backers, succ | tap to save the last sixty seconds of what was said | K? (settled elsewhere)
+
+## F. The K? rows after a closer look
+
+"Checked" means that a page or a store record was opened. "Unchecked" is the researcher's general knowledge or reasoning.
+
+- Bonjour | K, the one candidate | checked
+- Here Active Listening | already judged in postmortems.md (candidate 2 there); not repeated | checked
+- Kapture | already judged in near-misses/what-did-they-just-say.md; not repeated | checked
+- SkyGuru | alive, free, updated 22 December 2026, 15 American and 89 Russian ratings; no change found that touches why few use it | checked, near miss
+- EyeQue VisionCheck 2 | alive, 1,322 Trustpilot reviews at 4.3; needs its own gadget | checked, L
+- UPRIGHT GO, Backbone, LUMOback | UPRIGHT is alive (3,942 ratings, updated June 2026), so L; the need is a nag | checked for UPRIGHT only
+- PIVOTtheWorld | needs a photo archive for each city; another researcher reached N for Urban Archive | near miss, not dug
+- SHADOW | dream diary; a record to keep up | T, unchecked
+- imitone | niche of people who make music | N, unchecked
+- Meet the Pilot | earphones of the large makers translate now | L, unchecked
+- Memoto | a camera that takes a picture of your day; needs a device | not software, unchecked
+- SCiO, LVL, Airing, Scanadu Scout | the value was a sensor or a device that software cannot replace | not software, unchecked
+- Muzo (2 rows) | silence from a box on the window or table; sound physics, not software | U, unchecked
+- Knocki (2 rows), Dot, Twine, Sevenhugs, NEEO, AnyMote | home control; many live products | L, unchecked
+- Vi | running coach in the ears | L, unchecked
+- Vector | the robot itself | not software, unchecked
+- Neurio, Point | home sensors to be fitted | L or B, unchecked
+- HAPIfork | eat slowly by a buzzing fork | U, unchecked
+- IRL Glasses | a filter that darkens screens | not software; see the never-done leads, unchecked
+- Unlogo | took company logos out of videos | U, unchecked
+- Cardiia | pulse by phone camera | L, unchecked
+- FRICKbits, Timebound, James Burke Connections App | content or a toy | G, unchecked
+- Impakt | shop by your values | L, unchecked
+- SketchChair | design a chair and cut it | N, unchecked
