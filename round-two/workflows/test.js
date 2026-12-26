@@ -6,7 +6,7 @@ export const meta = {
 
 const PART = (typeof args !== 'undefined' && args && args.part) || 'all'
 
-const HEAD = `You are one of about fifteen researchers working in parallel for a small research project. Its repository is the current directory, /home/user/wheee. Start work at once and do not plan at length.
+const HEAD = `You are one of about sixteen researchers working in parallel for a small research project. Its repository is the current directory, /home/user/wheee. Start work at once and do not plan at length.
 
 THE PROJECT
 A person asked for ideas for software that would be broadly useful: valuable to the vast majority of people, fully valuable to one person alone, and exciting. They want two groups of candidates, in these words:
@@ -18,12 +18,12 @@ An earlier round taught two things. About half of all "nobody does this" claims 
 
 const PROVE = `
 YOUR JOB: PROVE THAT IT EXISTS
-You are the fresh researcher. You succeed by finding the thing, not by confirming the idea. Do not read the folders round-two/research/census or round-two/research/invent: the people who wrote those notes believe in the idea, and you must not borrow their view.
+You are the fresh researcher. You succeed by finding the thing, not by confirming the idea. Read nothing in round-two/research except your own notes file: the people who wrote the other notes believe in the idea, and you must not borrow their view.
 
 THE IDEA
 SLICE
 
-YOUR ROUTE
+WHERE YOU LOOK
 ROUTE
 
 HOW TO WORK
@@ -70,7 +70,7 @@ HOUSE RULES
 - NEVER call a tool whose name begins with mcp__hearthbot__. It would end your work at once.
 - You know nothing about the person who commissioned this and must not try to find out.
 - The repository is public: nothing private in your files, and do not name any AI model in them. Call yourself "the researcher".
-- Web searches are rationed: at most 40 for you. Opening pages whose addresses you already have is not rationed. If a site refuses, do not hammer it and do not try to get round the block: note it and move on. Do not disguise your requests as a browser, do not sign in anywhere, do not download or run anyone's code, and do not download any file larger than 100 MB.
+- Web searches are rationed: at most 40 for you, unless your job above sets a lower number. Opening pages whose addresses you already have is not rationed. If a site refuses, do not hammer it and do not try to get round the block: note it and move on. Do not disguise your requests as a browser, do not sign in anywhere, do not download or run anyone's code, and do not download any file larger than 100 MB.
 - Stop and hand back after about seventy tool calls, with whatever you have.
 `
 
@@ -105,6 +105,32 @@ const SCHEMA = {
   required: ['notes_file', 'verdicts'],
 }
 
+const JUDGE = `
+YOUR JOB: JUDGE 34 CANDIDATES
+Thirty-two researchers read registers of dead products and of wishes, 35,886 rows in all, and handed back 34 possible candidates. They are in round-two/research/census-candidates.md, in the researchers' own words and with the researchers' own scores. Read that file whole, in pieces if you must. Read nothing else in round-two/research: other people's opinions are there and you must form your own.
+
+YOUR LENS
+SLICE
+
+HOW TO WORK
+1. Merge candidates that are the same idea found twice, and say so.
+2. Judge each idea against the words of the person who asked, and nothing stricter or looser: valuable to the vast majority of people; fully valuable to one person alone; exciting; "Leave out another to-do list, planner, tracker or reminder app unless it does something truly new." For "tried but failed": the need is real, people built it and it died or almost nobody uses it, and something is different now. A living copy with few users does not disqualify an idea. A living thing with many users that does the same job does. Mark any idea that needs camera glasses, because few people own them.
+3. Give each idea a verdict: "strong", "possible" or "falls", with one or two sentences that name the deciding fact.
+4. Rank your best eight. For each, give the one question whose answer would decide it.
+5. You need no web research. You may make at most five searches, only to settle a fact that decides a verdict.
+`
+
+const JSCHEMA = {
+  type: 'object',
+  properties: {
+    notes_file: { type: 'string' },
+    verdicts: { type: 'array', items: { type: 'object', properties: { numbers: { type: 'array', items: { type: 'integer' }, description: 'the candidate numbers in the file that this verdict covers' }, name: { type: 'string' }, verdict: { type: 'string', enum: ['strong', 'possible', 'falls'] }, reason: { type: 'string' }, needs_glasses: { type: 'boolean' } }, required: ['numbers', 'name', 'verdict', 'reason'] } },
+    ranking: { type: 'array', items: { type: 'object', properties: { rank: { type: 'integer' }, name: { type: 'string' }, why: { type: 'string' }, deciding_question: { type: 'string' } }, required: ['rank', 'name', 'why', 'deciding_question'] } },
+    overall: { type: 'string', description: 'three or four sentences on the set as a whole' },
+  },
+  required: ['notes_file', 'verdicts', 'ranking', 'overall'],
+}
+
 const BIG = `The large products and their features. The Apple and Google app stores in at least six countries (United States, United Kingdom, Germany, Japan, Korea, Brazil), and what Apple, Google, Microsoft, Amazon, Samsung, Spotify, Meta and the large assistants have shipped or announced in 2025 and 2026, from their own release notes and help pages.`
 const SMALL = `The small and the far. GitHub and other open-source hosts, the browser add-on stores, Product Hunt and Hacker News launches of the last twelve months, patents and research prototypes, and products in Chinese, Japanese, Korean, German and Spanish, searched in those languages.`
 
@@ -117,36 +143,38 @@ const WHAT = `What just did that? Your computer makes a sound, flashes a window 
 const MAP = `Photograph the map on the sign. At a zoo, park, campus or trailhead you take one picture of the map board or leaflet. The phone reads the names on it, lines the picture up with the real world by itself, and shows your own dot moving on that very picture. Claimed history: about nine attempts since 2009 needed the user to line the picture up by hand, and the best reached 100,000 downloads in fifteen years. Claimed change: reading the names and matching them to open map data can now be done by the phone.`
 
 const JOBS = [
-  { key: 'radio-prove-big', part: 'one', kind: 'prove', slice: RADIO, route: BIG + ` Look hard at Spotify (Daily Drive today, prompted playlists for podcasts, the DJ), YouTube and YouTube Music, Apple Podcasts, Amazon, the NPR and BBC apps, and at podcast clips in short-video feeds.` },
-  { key: 'radio-prove-small', part: 'one', kind: 'prove', slice: RADIO, route: SMALL + ` Look hard at Chinese, Japanese and Korean audio apps (Ximalaya, Dedao, Voicy, radiko and the like) and at small podcast apps that cut episodes into pieces.` },
-  { key: 'radio-deepen', part: 'one', kind: 'deepen', slice: RADIO + `\nEarlier notes: round-two/research/census/yc-acquired.md, apple-amazon.md, postmortems.md and wiki-late.md. Also answer: how many people used each attempt and what they said when it closed; what the makers and buyers said about why; whether a program may lawfully and by the publishers' terms play chosen minutes of other people's podcast files; and what listeners do today for hands-busy listening.` },
-  { key: 'sleep-prove', part: 'one', kind: 'prove', slice: SLEEP, route: BIG + ' ' + SMALL + ` Look hard at sleep headbands and their apps (Dreem, Philips, Muse, Elemind and newer ones), at sleep features of watches and rings, at language-learning apps, and at the patent record.` },
-  { key: 'sleep-deepen', part: 'one', kind: 'deepen', slice: SLEEP + `\nEarlier notes: round-two/research/census/visions.md. The studies to read in full: the 2020 meta-analysis (Hu, Cheng, Chiu and Paller), every trial done at home and not in a laboratory (among them Göldi and Rasch 2019, Whitmore and others 2022 on names and faces, and the 61-person smartwatch trial named in the earlier notes), anything from 2024 to 2026, and anything on harm from badly timed cues. Say plainly whether there is evidence that it works at home with ordinary devices.` },
-  { key: 'guide-prove', part: 'one', kind: 'prove', slice: GUIDE, route: BIG + ' ' + SMALL + ` Look hard at Apple Music and Apple Music Classical, Spotify, YouTube Music, Shazam, Genius, and at chord, stem and practice apps for musicians. Confirm from Apple's own developer pages whether the claimed framework exists and what it returns.` },
-  { key: 'guide-deepen', part: 'one', kind: 'deepen', slice: GUIDE + `\nEarlier notes: round-two/research/census/microsoft.md and discs-consoles.md. The question that decides this idea is wanting: find every piece of evidence for and against the claim that ordinary listeners want music explained while it plays (sales of the old guides, audiences for video and podcast explainers of songs, use and removal of lyric-annotation features, studies of whether notes raise or lower enjoyment). Read those studies in full.` },
-  { key: 'things-prove', part: 'one', kind: 'prove', slice: THINGS, route: BIG + ' ' + SMALL + ` Look hard at tools that find from your inbox which companies hold your data, at account-closing and data-request services, at archive and timeline tools, at the data-transfer programmes of the large companies, and at anything that watches for closing notices.` },
-  { key: 'things-deepen', part: 'one', kind: 'deepen', slice: THINGS + `\nEarlier notes: round-two/research/census/korea.md, china.md, japan.md and wiki-late.md. Also answer: how often services that hold people's things close or delete idle accounts, with counts by year from the census ledgers and from published lists; what people lost and said; what the new laws really require and from when; and whether software acting as the user may sign in and fetch, by law and by the services' terms.` },
-  { key: 'north-prove', part: 'one', kind: 'prove', slice: NORTH, route: BIG + ' ' + SMALL + ` Also read in full the studies of the feelSpace belt and of any single-point or audio compass, and say whether a tap on one wrist or a sound in the ears has ever been shown to give the sense that the belt gave.` },
-  { key: 'what-map-prove', part: 'one', kind: 'prove', slice: WHAT + `\n\nA SECOND IDEA, judged separately:\n` + MAP, route: BIG + ' ' + SMALL + ` For the first idea look hard at Windows, macOS and Linux utilities and at phone makers' own tools. For the second look hard at map apps for hikers and at research prototypes.` },
-  { key: 'quick-senses', part: 'one', kind: 'quick', slice: `1. Earphones that, when you take them off or switch to hearing the world, tell you in one line what you missed: "two announcements, the doorbell, someone said your name twice".
+  { key: 'radio-prove-big', part: 'a', kind: 'prove', slice: RADIO, route: BIG + ` Look hard at Spotify (Daily Drive today, prompted playlists for podcasts, the DJ), YouTube and YouTube Music, Apple Podcasts, Amazon, the NPR and BBC apps, and at podcast clips in short-video feeds.` },
+  { key: 'radio-prove-small', part: 'a', kind: 'prove', slice: RADIO, route: SMALL + ` Look hard at Chinese, Japanese and Korean audio apps (Ximalaya, Dedao, Voicy, radiko and the like) and at small podcast apps that cut episodes into pieces.` },
+  { key: 'radio-deepen', part: 'a', kind: 'deepen', slice: RADIO + `\nEarlier notes: round-two/research/census/yc-acquired.md, apple-amazon.md, postmortems.md and wiki-late.md. Also answer: how many people used each attempt and what they said when it closed; what the makers and buyers said about why; whether a program may lawfully and by the publishers' terms play chosen minutes of other people's podcast files; and what listeners do today for hands-busy listening.` },
+  { key: 'sleep-prove', part: 'a', kind: 'prove', slice: SLEEP, route: BIG + ' ' + SMALL + ` Look hard at sleep headbands and their apps (Dreem, Philips, Muse, Elemind and newer ones), at sleep features of watches and rings, at language-learning apps, and at the patent record.` },
+  { key: 'sleep-deepen', part: 'a', kind: 'deepen', slice: SLEEP + `\nEarlier notes: round-two/research/census/visions.md. The studies to read in full: the 2020 meta-analysis (Hu, Cheng, Chiu and Paller), every trial done at home and not in a laboratory (among them Göldi and Rasch 2019, Whitmore and others 2022 on names and faces, and the 61-person smartwatch trial named in the earlier notes), anything from 2024 to 2026, and anything on harm from badly timed cues. Say plainly whether there is evidence that it works at home with ordinary devices.` },
+  { key: 'guide-prove', part: 'a', kind: 'prove', slice: GUIDE, route: BIG + ' ' + SMALL + ` Look hard at Apple Music and Apple Music Classical, Spotify, YouTube Music, Shazam, Genius, and at chord, stem and practice apps for musicians. Confirm from Apple's own developer pages whether the claimed framework exists and what it returns.` },
+  { key: 'guide-deepen', part: 'a', kind: 'deepen', slice: GUIDE + `\nEarlier notes: round-two/research/census/microsoft.md and discs-consoles.md. The question that decides this idea is wanting: find every piece of evidence for and against the claim that ordinary listeners want music explained while it plays (sales of the old guides, audiences for video and podcast explainers of songs, use and removal of lyric-annotation features, studies of whether notes raise or lower enjoyment). Read those studies in full.` },
+  { key: 'things-prove', part: 'b', kind: 'prove', slice: THINGS, route: BIG + ' ' + SMALL + ` Look hard at tools that find from your inbox which companies hold your data, at account-closing and data-request services, at archive and timeline tools, at the data-transfer programmes of the large companies, and at anything that watches for closing notices.` },
+  { key: 'things-deepen', part: 'b', kind: 'deepen', slice: THINGS + `\nEarlier notes: round-two/research/census/korea.md, china.md, japan.md and wiki-late.md. Also answer: how often services that hold people's things close or delete idle accounts, with counts by year from the census ledgers and from published lists; what people lost and said; what the new laws really require and from when; and whether software acting as the user may sign in and fetch, by law and by the services' terms.` },
+  { key: 'north-prove', part: 'b', kind: 'prove', slice: NORTH, route: BIG + ' ' + SMALL + ` Also read in full the studies of the feelSpace belt and of any single-point or audio compass, and say whether a tap on one wrist or a sound in the ears has ever been shown to give the sense that the belt gave.` },
+  { key: 'what-map-prove', part: 'b', kind: 'prove', slice: WHAT + `\n\nA SECOND IDEA, judged separately:\n` + MAP, route: BIG + ' ' + SMALL + ` For the first idea look hard at Windows, macOS and Linux utilities and at phone makers' own tools. For the second look hard at map apps for hikers and at research prototypes.` },
+  { key: 'quick-senses', part: 'b', kind: 'quick', slice: `1. Earphones that, when you take them off or switch to hearing the world, tell you in one line what you missed: "two announcements, the doorbell, someone said your name twice".
 2. When you look away from a film or fall asleep, it goes back by itself to the last scene you really saw.
 3. Point the phone at any silent screen with captions, in any country, and hear the captions spoken in your own language.
 4. Keep one secret everywhere at once: until you have watched the match or the episode, every notification, widget and page on the phone hides the result, judged by meaning.
 5. Undo for the whole phone: take back the last tap in any app after a slip of the thumb.` },
-  { key: 'quick-archives', part: 'one', kind: 'quick', slice: `1. Search inside the paper books you own: one photograph of the shelf, then ask a question and get the book and the page.
+  { key: 'quick-archives', part: 'b', kind: 'quick', slice: `1. Search inside the paper books you own: one photograph of the shelf, then ask a question and get the book and the page.
 2. The photo library that shows its own holes: which months and which people are missing, and where those pictures probably are.
 3. Old home videos of one room joined into a place you can look around in on an ordinary screen.
 4. A child's own drawings cut out by the phone and made into puppets that the child moves and voices in one take, with nothing leaving the phone.
 5. Tell me how two recordings of the same song differ, moment by moment.` },
-  { key: 'quick-moments', part: 'one', kind: 'quick', slice: `1. A walk with no planned route that speaks only at the moment you must turn back to be home on time.
+  { key: 'quick-moments', part: 'b', kind: 'quick', slice: `1. A walk with no planned route that speaks only at the moment you must turn back to be home on time.
 2. A two-minute sound recording in a hotel room or a flat for rent that says what the noise is and what it is likely to be at three in the morning.
 3. At the moment you are about to pay for something, it tells you that you already have it through a card, a job, a phone plan or an insurance you hold.
 4. A telephone number of your own that any borrowed phone can ring and that does what your phone would: read your boarding time, block your cards, ring your sister.
 5. Type a talk you dread having and see it acted twice: as you mean it, and as the other person may hear it.
 6. A size reader on the shopper's side: photograph a garment that fits you, and any shop's size chart is read against it.` },
+  { key: 'judge-user', part: 'a', kind: 'judge', slice: `The ordinary person. Picture people of every age and trade in several countries, most of whom never read about technology. For each idea ask: would most of them want this, would they come across it without being told, and would they still use it after a month?` },
+  { key: 'judge-historian', part: 'b', kind: 'judge', slice: `The historian of failed products. For each idea ask: exactly why did the earlier attempts end, and does what is said to be different now remove that cause, or does it only make the same thing cheaper to build?` },
 ]
 
-const KIND = { prove: PROVE, deepen: DEEPEN, quick: QUICK }
+const KIND = { prove: PROVE, deepen: DEEPEN, quick: QUICK, judge: JUDGE }
 
 const safe = async (prompt, opts) => {
   try { return await agent(prompt, opts) } catch (e) { log('lost ' + opts.label + ': ' + (e && e.message)); return null }
@@ -158,7 +186,7 @@ log('part ' + PART + ': ' + jobs.length + ' tests')
 const results = await parallel(jobs.map(j => () => {
   const body = KIND[j.kind].split('SLICE').join(j.slice).split('ROUTE').join(j.route || '')
   return safe((HEAD + body + TAIL).split('KEY').join(j.key),
-    { label: 'test ' + j.key, phase: 'Test', schema: SCHEMA, effort: 'high', model: 'opus' })
+    { label: 'test ' + j.key, phase: 'Test', schema: j.kind === 'judge' ? JSCHEMA : SCHEMA, effort: 'high', model: 'opus' })
 }))
 const out = {}
 jobs.forEach((j, i) => { out[j.key] = results[i] })
