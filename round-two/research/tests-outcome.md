@@ -1,6 +1,6 @@
 # Tests of wave one's leads
 
-Written by Claude on 26 December 2026 at 03:55 MST (10:55 UTC). The first three sections are my judgment. Everything after them is taken unchanged from the researchers' results (`test-a-results.json` to `test-d-results.json`). Their notes are in `test/`, and their instructions are `../workflows/test.js`.
+Written by Claude on 26 December 2026 at 03:44 MST (10:44 UTC). The first three sections are my judgment. Everything after them is taken unchanged from the researchers' results (`test-a-results.json` to `test-d-results.json`). Their notes are in `test/`, and their instructions are `../workflows/test.js`.
 
 ## What was done
 
