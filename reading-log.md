@@ -6517,3 +6517,5 @@ Every source read during the run, in the order it was first read, with its title
 - [Goodbye SocialSafe! Hello latest version of digi.me!](https://blog.digi.me/2015/10/16/goodbye-socialsafe-hello-latest-version-of-digi-me/)
 - [World Data Exchange completes acquisition of digi.me (iTWire)](https://itwire.com/it-industry-news/deals/world-data-exchange-completes-acquisition-of-digi-me)
 - [digi.me, App Store (GB)](https://apps.apple.com/gb/app/digi-me/id1234541790)
+- [EverySignal is like Google Alerts for your social feeds (TechCrunch, 2012)](https://techcrunch.com/2012/10/30/everysignal-is-like-google-alerts-for-your-social-feeds)
+- [HAIR U: AI Haircut Scanner (App Store)](https://apps.apple.com/app/id6758652012)
