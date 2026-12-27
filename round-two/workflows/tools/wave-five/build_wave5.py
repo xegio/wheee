@@ -4,7 +4,9 @@
 It takes the code that is reused unchanged from the built round-two/workflows/wave-four.js, by line ranges that are
 checked first, and the new texts from the *.part.js files in this folder.
 
-  python3 build_wave5.py a        writes round-two/workflows/wave-five.js
+  python3 build_wave5.py a                       writes round-two/workflows/wave-five.js
+  python3 build_wave5.py b RESULTS.json [N]      writes round-two/workflows/wave-five-test.js, the second run (tests, panel, writer);
+                                                 N is how many of the first picks get a second test if they survive (16 if left out)
 """
 import os, re, sys
 S = os.path.dirname(os.path.abspath(__file__))
@@ -29,6 +31,44 @@ def line(text, start, new):
     assert len(hits) == 1, (start, len(hits))
     ls[hits[0]] = new
     return '\n'.join(ls)
+
+def const_text(text, name):
+    m = re.search(r"(?ms)^const " + name + r" = `.*?^`$", text)
+    assert m, name
+    return m.group(0)
+
+if sys.argv[1] == 'b':
+    import subprocess, tempfile
+    results = os.path.abspath(sys.argv[2])
+    n_second = sys.argv[3] if len(sys.argv) > 3 else '16'
+    tmp = tempfile.mkdtemp() + '/raw-b.js'
+    subprocess.check_call([sys.executable, REPO + '/round-two/workflows/tools/wave-four/build_wave4.py', 'b', results, tmp, '--second', n_second])
+    t = open(tmp).read()
+    t = rep(t, "name: 'wave-four-test',", "name: 'wave-five-test',")
+    t = rep(t, "description: 'Wave four, second run:", "description: 'Wave five, second run:")
+    t = rep(t, const_text(t, 'GROUPS'), const_text(part('groups.part.js'), 'GROUPS'))
+    t = rep(t, 'wave4-@@KEY@@', 'wave5-@@KEY@@', 2)
+    t = rep(t, "DIR: 'wave4-tests'", "DIR: 'wave5-tests'", 2)
+    t = rep(t, 'You are one of about ten researchers working in parallel', 'You are one of about sixteen researchers working in parallel')
+    old_origin = [l for l in t.split('\n') if l.startswith('The ideas of this wave come from records of real people:')]
+    assert len(old_origin) == 1
+    t = rep(t, old_origin[0], "The ideas of this wave were invented by researchers who each started from a part of life, from a new ability of 2025 or 2026, or from a habit or a loved local product in one language area. So besides the search for a product that exists, check the origin at its source. If the idea leans on a new ability, open the maker's own developer page and say whether an outside developer may really do what the idea needs, on which devices and under which limits, and quote the sentence. If it leans on a local product, a habit or a figure of use, open the source and say whether it shows what the idea's researcher claims, and how the local product fares at home: a thing that exists with many users anywhere is not \"never done\", and a thing loved in one country that was tried elsewhere and died may be \"tried but failed\". If it leans on a study, read it in full and say what it does not show.")
+    t = line(t, '    origin_check: {', "    origin_check: { type: 'string', description: 'the origin checked at its source: for a new ability, the maker\\'s developer page and the sentence that allows or forbids what the idea needs; for a local product, a habit or a figure, whether the source says what the idea\\'s researcher claims; for a study, whether you read it in full and what it does not show' },")
+    t = rep(t, 'was judged by three earlier panels of three judges. Of those nine judges, nine let S1 pass, nine S5, eight S2 and seven S3.',
+            'was judged by four earlier panels of three judges. Of those twelve judges, twelve let S1 pass, twelve S5, eleven S2 and nine S3.')
+    old_weigh = [l for l in t.split('\n') if l.startswith('None of the four standing candidates has been tried on real people:')]
+    assert len(old_weigh) == 1
+    t = rep(t, 'HOW TO WEIGH THE RECORD OF REAL PEOPLE\n' + old_weigh[0],
+            'HOW TO WEIGH WANTING\nNone of the four standing candidates has been tried on real people: every "people would use it" about them is a judgment. The same is true of the new ideas. Weigh shown wanting for exactly what it is. People who already do the thing by hand, pay for a clumsy version of it, or do it again every day though nobody makes them count for much. A survey answer, a few voices in a forum, a researcher\'s own sense that people would love it, or a thing that is loved in one country count for little. A new ability is no evidence of wanting at all.')
+    t = rep(t, 'for example S3 or X17', 'for example S3 or Y17')
+    t = rep(t, 'round-two/research/wave4-outcome.md', 'round-two/research/wave5-outcome.md')
+    assert 'wave4' not in t and 'Wave four' not in t and 'wave-four' not in t, [m.start() for m in re.finditer('wave4|Wave four|wave-four', t)][:5]
+    # ids such as X36 may stay inside the ideas' own texts: researchers refer there to ideas judged in wave four
+    open(REPO + '/round-two/workflows/wave-five-test.js', 'w').write(t)
+    print('wrote wave-five-test.js', len(t), 'characters')
+    sys.exit(0)
+
+assert sys.argv[1] == 'a'
 
 mid = '\n'.join(w4[101:160])   # RULES, TAIL, IDEA, SCHEMA
 mid = rep(mid, 'wave4-@@KEY@@', 'wave5-@@KEY@@', 2)
