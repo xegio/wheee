@@ -1,14 +1,14 @@
-# Round two: the candidates (after the exhaustive search and a third wave)
+# Round two: the candidates (after the exhaustive search, a third wave and a fourth wave)
 
-Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). **Updated the same day at 14:45 MST (21:45 UTC) after a third wave of search.** New since the morning: the one-page summary, a note at the top of three entries, a line above each ranking and above the pick, and Part 9. Everything else stands as written in the morning. This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
+Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). **Updated the same day at 14:45 MST (21:45 UTC) after a third wave of search, and again at 20:39 MST (03:39 UTC on 27 December) after a fourth wave.** New in the evening update: the one-page summary, points 5 and 7 of Talk that melts, a note at the top of The room that dings, a line above each ranking and above the pick, additions to Parts 4, 6 and 7, and Part 10. New since the morning: the one-page summary, a note at the top of three entries, a line above each ranking and above the pick, and Part 9. Everything else stands as written in the morning. This replaces the first report of 25 December, which is kept unchanged as `03-candidates_round-two_first-report.md`. After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
 
-Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. Nothing here has been tried on real people.
+Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. None of the four candidates has been tried on real people.
 
 ## One-page summary
 
-**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you three and one.** That is fewer than this morning, when I gave you four and three. You then said to keep searching. The third wave found no new idea that passes, and two fresh panels of judges no longer let three of the morning's seven pass. Part 9 tells what happened.
+**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you three and one.** That has not changed since this afternoon. You then chose a different kind of search, and it ran this evening: a fourth wave that looked only where real people had already tried things. It found no new idea that passes. Part 10 tells what happened.
 
-**My pick is unchanged: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Four researchers in turn tried to prove that it exists, and none found it. All nine judges of three panels put it first. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
+**My pick is unchanged: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Four researchers in turn tried to prove that it exists, and none found it. All twelve judges of four panels put it first. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
 
 **Never done (ranked)**
 
@@ -18,7 +18,7 @@ Every score is out of 10 and is a judgment, not a measurement. Claims are marked
 | 2 | Since when? | You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates. | 5 | 3 | 5 |
 | 3 | The room that dings | A phone on the shelf watches you tidy. Each thing you put away flashes clean with a note, and the hour ends as a ten-second film. | 6 | 3 | 5 |
 
-No fourth or fifth passes. The nearest are "Half an ear" (new: live sports commentary that drops to a murmur until something happens), "The walk you know by heart" (counted this morning), "The voice she can hear" (new) and "the dog that is only a sound".
+No fourth or fifth passes. The nearest are "Half an ear" (live sports commentary that drops to a murmur until something happens), "The walk you know by heart", "The voice she can hear" and "the dog that is only a sound". The fourth wave added none to this group.
 
 **Tried but failed (ranked)**
 
@@ -26,17 +26,19 @@ No fourth or fifth passes. The nearest are "Half an ear" (new: live sports comme
 |---|------|------------|-----------|---------------|-----|-------|
 | 1 | Get back the pictures you are not in | The family's photographer is hardly in any picture. It finds the days you were surely there and writes one ordinary message to the people who were with you. | Facebook Moments, 2015 to 2019. PicSee, 2025 to 2026. | 6 | 4 | 6 |
 
-No second passes. The nearest are "The adverts turn to rain" and "A radio station of real voices" (both counted this morning), then "your own page" and "Called It".
+No second passes. From the fourth wave the nearest are "Your own life between the songs" (ten seconds of sound from your own old videos, now and then between two songs) and "Where is that?" (it tells you where an address is from a place you already know). From before, the nearest are "The adverts turn to rain" and "A radio station of real voices".
 
 **What you should know before choosing**
 
-- **"Use" is low everywhere, 3 or 4 out of 10.** For none of the four did anyone find people asking for it. That is the common weakness of the whole list, and three waves of search have not cured it.
-- **How firmly each one stands.** Three panels of three judges have now read these candidates, nine judges in all. Talk that melts and the pictures you are not in passed nine times of nine. Since when? passed eight times and The room that dings seven. I count only what most of the nine let pass. The adverts turn to rain passed four times, The walk you know by heart twice and A radio station of real voices twice.
-- **The third wave started from wanting, and from failures whose cause is known.** Eighteen researchers brought 28 ideas, and fresh researchers made 22 tests of the best. The two that looked strongest fell at their second test: one because a well-used app had already brought the dead thing back, the other because it was built in 2003 and sold from 2011.
-- **Camera glasses:** none of the 28 new ideas needs them, and of the 88 before only three did. None came near the top.
-- **The first step, if you choose Talk that melts,** is a listening test before any building: about twenty people who already fall asleep to talk, the melt against a plain fade on alternating nights, then a free choice. All three panels named this test. The two endings you suggested, pink noise and a warm heartbeat, can be tried in it.
+- **"Use" is low everywhere, 3 or 4 out of 10.** For none of the four did anyone find people asking for it. That is the common weakness of the whole list, and four waves of search have not cured it.
+- **How firmly each one stands.** Four panels of three judges have now read these candidates, twelve judges in all. Talk that melts and the pictures you are not in passed twelve times of twelve, Since when? eleven times and The room that dings nine. I count only what most of the judges let pass.
+- **The fourth wave looked where real people had already tried things.** Thirty-five researchers read research prototypes, trial findings and patents that never shipped. They wrote down 6,042 of them and brought back 49 ideas. Fresh researchers tested the nineteen that the judges ranked and read each original study at its source. All nineteen fell. About two thirds already exist in some form, and in the rest the study shows less than was claimed. Hardly any research team says why its work stopped, so the cause of a failure can almost never be named.
+- **The simple form of Talk that melts needs nobody's permission.** Ordinary podcasts are open to any player, so the app can play the programme itself and melt what it plays. Reaching into other apps, such as television and video apps, depends on the phone's maker and on each app, and may not be possible. I would build and test the simple form first.
+- **Camera glasses:** none of the 49 new ideas needs them, nor did any of the 28 of the third wave, and of the 88 before only three did. None came near the top.
+- **The first step, if you choose Talk that melts,** is a listening test before any building: twelve to twenty people who already fall asleep to talk, their own programme at home, the melt against a plain fade, then a free choice. All four panels named this test. The two endings you suggested, pink noise and a warm heartbeat, can be tried in it.
+- **Is the search finished?** In my judgment, yes. Two different kinds of search in a row have found nothing new that passes. What the four candidates lack is a trial with real people, and no further reading can supply it.
 
-**How the search was done.** A census of 35,886 dead products and wishes, 116 newly invented ideas in two waves, and about 200 researchers and judges in all, of whom 88 tried to prove that the best ideas already exist, or read their history and their studies. None knew anything about you. The details are in Parts 5 and 9 and in the files listed at the end.
+**How the search was done.** A census of 35,886 dead products and wishes, 116 newly invented ideas in two waves, 6,042 things that were tried with real people and 49 ideas drawn from them, and about 260 researchers and judges in all, of whom 109 tried to prove that the best ideas already exist, or read their history and their studies. None knew anything about you. The details are in Parts 5, 9 and 10 and in the files listed at the end.
 
 ---
 
@@ -76,11 +78,14 @@ No second passes. The nearest are "The adverts turn to rain" and "A radio statio
 
 **Why nobody has done it.** A missing idea, by my judgment and the researchers'. Nothing in it needed new technology: muffled speech was made with ordinary tools in 2012. Makers of sleep products chose silence, noise or a fade. There may also be a good reason not to, which nobody has tested: half-understood speech may make a listener strain to follow.
 
-**5. Why it could work now.** Two things changed in 2026, and neither is the heart of it. Since iOS 27 an iPhone app can be chosen as the place where another app's sound goes, and can change that sound on the way. Five sound-effect apps in the American store already work like this (6 to 39 ratings each; verified by the researcher from the store). So "in the app you already use" is possible in practice. Apple wrote that route for makers of speakers and could refuse this use. Without it the idea lives inside its own player, which covers open podcast feeds and your own files but not television, YouTube or books locked to one shop. And speech tools on the phone can now find where words and syllables begin, which should let the melt keep the voice (inference, untested).
+**5. Why it could work now.** The idea has two forms, and only the second depends on anything new. (Rewritten on the evening of 26 December to say this plainly. The facts about the iPhone are those of the morning.)
+
+- *Its own player.* The app plays the programme itself and melts what it plays. Ordinary podcasts are published as open feeds that any player may fetch, and files you own can be opened, so this form needs no permission from the phone's maker or from any other app. It does not reach television, YouTube or books locked to one shop. Nothing stopped anyone from building it years ago. What is newer is that speech tools on the phone can now find where words and syllables begin, which should let the melt keep the voice (inference, untested).
+- *Inside the app you already use.* Since iOS 27 an iPhone app can be chosen as the place where another app's sound goes, and can change that sound on the way. Five sound-effect apps in the American store already work like this (6 to 39 ratings each; verified by the researcher from the store). But Apple wrote that route for makers of speakers, its rules say that the "sole purpose" of such an app must be to deliver that connection (Part 9), and it could refuse this use. On Android an app may capture the sound of another app only if you approve it and the playing app allows it, and the maker of any app can switch that off (Android's developer page "Capture video and audio playback", read on 26 December 2026; verified). Which television and video apps switch it off was not checked. So this form is an uncertain extra, and the idea should not depend on it.
 
 **6. The best argument against it.** Nobody asked for it. Nearly half of bedtime listeners use the story to hold worry away, and when the words go the worry has room again. A volume fade is free and everywhere. The melt may keep people awake, and the best part happens when the listener is already asleep. Every small sleep player found has a handful of ratings, so the question you asked about "Since when?" applies here too: who goes looking for it? It would have to spread by a thirty-second clip that people play to each other.
 
-**7. My confidence.** New 7. People would use it 4. Can be built 7. The three final judges gave 7 for new, 4 to 5 for use and 6 to 7 for build.
+**7. My confidence.** New 7. People would use it 4. Can be built 7. The three final judges gave 7 for new, 4 to 5 for use and 6 to 7 for build. The panel of the fourth wave, in the evening, gave 7 for new, 4 to 5 for use and 6 for build.
 
 **Added after the report, on 26 December 2026: two endings you suggested.** These came from you, on a call after you had read the report. They are ideas and not findings, they did not come from the research, and neither has been searched or tested.
 
@@ -108,6 +113,8 @@ This is the leading idea of the first report. Nothing in the new search changed 
 **7. My confidence.** New 5. Use 3. Build 5, for the face only. The final judges gave 6, 4 and 5.
 
 ### 3. The room that dings
+
+**After the fourth wave: still counted, by the smallest margin of the four.** Nine of twelve judges have let it pass. One judge of the fourth panel calls it a near miss, for two reasons that this entry already gives: its heart, a note for each thing put away, was tried in a laboratory with three toys and 11 adults, and marking twenty things before you start is work that few would repeat the next week.
 
 **1. What it is.** You prop your phone on a shelf facing the messy room and press start. Each time you put one thing away, that spot on the screen flashes clean with a small note and the count climbs, and at the end you get the whole hour as a ten-second film.
 
@@ -174,6 +181,8 @@ This is the leading idea of the first report. Nothing in the new search changed 
 Put in your earphones for a walk and a dog comes along, made only of sound: paws at your knee, a run ahead, a sigh when you sit. Two researchers did not find it. The one real audio dog drew 47 US ratings in eight years, and nobody was found wanting a dog by ear. All three final judges call it a near miss: charming for one walk.
 
 ### Ranking of this group
+
+**After the fourth wave** the ranking is unchanged. All three judges of the fourth panel gave it as 1 Talk that melts, 2 Since when?, 3 The room that dings, and no idea of the fourth wave joins the group.
 
 **After the third wave** the ranking is: 1 Talk that melts, 2 Since when?, 3 The room that dings. Four of the six later judges put Since when? above The room that dings. The walk you know by heart is now a near miss, behind a new near miss called Half an ear. What follows is the ranking as written in the morning.
 
@@ -255,6 +264,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### Ranking of this group
 
+**After the fourth wave** there is still one candidate in this group, Get back the pictures you are not in, first for all three judges of the fourth panel. The new ideas nearest to it are near misses and are described in Part 10.
+
 **After the third wave** one candidate is left in this group: Get back the pictures you are not in. The adverts turn to rain is the nearest miss, and A radio station of real voices the next. What follows is the ranking as written in the morning.
 
 1. Get back the pictures you are not in. 2. A radio station of real voices. 3. The adverts turn to rain. The first has the best history and the clearest change. None of the three is strong.
@@ -263,13 +274,15 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ## Part 3. Which one I would pick, and why
 
+**After the fourth wave the pick stands again.** The new ideas came with records of real people, which Talk that melts does not have, and all three judges of the fourth panel still chose it. Each says that the choice is by margin and not by strength, and each named the same listening test: twelve to twenty people who already fall asleep to talk, two or three weeks at home with their own programme, the melt against a plain fade, then a free choice. If fewer than half chose the melt, or if people said that it made them strain to listen, all three would drop it and take the pictures you are not in.
+
 **After the third wave the pick stands.** All three judges of both later panels chose Talk that melts again, and each named a listening test of the same kind as the step that would decide it.
 
 **Talk that melts.**
 
 - It is the only idea that both survived repeated hard searching and attaches to something very many people already do every night. It asks for no new habit, no record and no second person.
 - It is fully valuable to one person alone, and a thirty-second clip explains it to anyone.
-- A small maker can build it: first as a player for open podcasts and your own files, and on the iPhone possibly as a sound choice that works with any app.
+- A small maker can build it: first as a player for open podcasts and your own files, which needs nobody's permission, and on the iPhone possibly as a sound choice that works with any app, which is uncertain (point 5 of its entry).
 - It largely escapes the commonest weakness of this list, delight for one evening, because people press play at bedtime anyway.
 
 What speaks against the pick: it is a pleasure, not a need. It must be offered as company at night and a gentler ending than silence, never as a cure for bad sleep. And everything rests on one untested question, whether people prefer the melt to a plain fade.
@@ -280,7 +293,7 @@ If you would rather have a "tried but failed" idea, I would take the pictures yo
 
 ## Part 4. Camera glasses
 
-You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses. Only three of the 88 ideas need glasses. None came near the top, so the lists above are unchanged by the rule.
+You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses. Only three of the 88 ideas need glasses. None came near the top, so the lists above are unchanged by the rule. None of the 28 ideas of the third wave and none of the 49 of the fourth needs glasses.
 
 | Idea | What it is | Where it ended |
 |------|------------|----------------|
@@ -313,6 +326,8 @@ The other 69 new ideas were judged by three judges and not tested. Every idea, v
 - No researcher or judge was told anything about you. Every prompt said that the researcher knows nothing about the person who commissioned the work and must not try to find out.
 - **What I could see without looking for it** is what the first report lists: your account details, a list of installed skills of which one shows a professional field, a list of connectors of which I used only the one for medical literature, and the project chat. Since then I have also heard what you said on calls in this thread: your instructions about the search and about usage, the rule on camera glasses, your opinion of one candidate, and passing remarks about your own life. The instructions I followed. The opinion is quoted under "Since when?" and did not change its rank. The remarks I left out of this file and did not use.
 - **Does any candidate resemble any of that?** "Since when?" touches the professional field, as the first report says. Two candidates concern falling asleep, which is near that field in a loose way. They came from inventors who knew nothing about you, and my reasons for ranking them are written above. Two candidates are about photo libraries, a subject that came up on a call after the first report. Both were found before or apart from that. The detail is in the thread and not here, because this repository is public. You should still weigh that I may be biased without knowing it.
+- **The fourth wave.** Its 63 researchers and judges were told nothing about you, like all the others. The registers were chosen by where records of real people exist, and not by subject. One phrase in the instructions for the researcher who read sleep trials goes back to you: "a slow steady beat that is felt or heard", which follows the heartbeat ending you had suggested. That researcher was also told to leave Talk that melts alone. Nothing that came back from it passed.
+- **What you said about the pick, after it was made.** On the evening of 26 December you pointed out that the pick lies near your own field and your own habits, and said that candidates must not be weighted towards you. They were not, and here is the trail. Talk that melts was invented in the second wave by two researchers whose instructions were about changing the sound of other apps and about models that make sound and pictures in real time. Neither set of instructions mentions sleep or medicine (I checked them again in `workflows/invent.js`). Three judges who knew nothing about you put it first of 88 ideas, and twelve judges in four panels have let it pass. I knew of the professional field from the list of skills, as said above, and I did not know of the habit until you mentioned it, which was after the pick. I did not raise the idea for either reason, and I have not lowered it for them since. The fourth panel judged it again by the same standard as the new ideas, and it kept its place on their reading alone.
 
 ## Part 7. What I could not do, and what you can check in ten minutes each
 
@@ -325,6 +340,7 @@ Things you can check yourself:
 3. **The walk.** In an assistant's voice mode, at bedtime, say: "Walk me slowly from my old home to my old school, one corner at a time, with long silences, and stop after ten minutes."
 4. **Since when?** Ask the assistant in your photo library to show one mark on your face across the years.
 5. **The pictures.** Send one relative: "Have you any pictures of me from that day? I took all the ones I have."
+6. **Your own programme.** Look in any podcast app for the programme you would fall asleep to. If it is there, the simple form of Talk that melts covers it and needs nobody's permission.
 
 ## Part 8. How the five lessons of round one were used
 
@@ -360,7 +376,72 @@ They handed back 28 ideas. Three judges ranked them. Fresh researchers then test
 
 **Is the search finished?** In my judgment, yes, for this kind of search. You left it to me to decide when to stop. Three waves have looked at 35,886 dead products and 116 invented ideas. The third was aimed at the known weakness and found nothing that passes, and its best finds fell to the same two walls as before: a living product, or a cause of death that nobody recorded. What every candidate lacks is evidence from real people, and no search of this kind can supply it. The next useful step is a small test with people.
 
+## Part 10. The fourth wave (evening of 26 December)
+
+**Why it was run.** After the third wave I wrote that this kind of search was finished, and that what every candidate lacked was evidence from real people. You then chose "a different kind of search". So the fourth wave looked only in places where real people had already used the thing: what research teams built and tried with people and never offered to the public, what trials found, and what makers patented and never shipped.
+
+**How I read your two groups for this wave.** A thing that a research team built and tried with people, and that never reached the public, counts as "tried but failed" when its makers say what held it back and that obstacle is gone today. An idea drawn from a trial finding, or from a patent that was never built, counts as "never done" if no product delivers it. I told you this reading before the wave started. It is my reading of your brief, and you may see it differently.
+
+**What was done.** Thirty-five researchers each read one register, row by row.
+
+- Twenty-seven read research prototypes. The registers were: the main conference on people and computers, in four periods from 2000 to 2026, and its short papers and demonstrations; the conferences on everyday computing, on new ways of handling a computer, on working together, on phones and cars, on design research, on things to touch, on accessibility, on sound and music, on play and on television; the same kind of work published in Japanese (papers, and makers' showcases), in Korean and in Chinese; the MIT Media Lab in two periods; company laboratories in America and elsewhere; pilots that broadcasters, newspapers and museums ran with their real audience; university studios that put things into homes for months; design schools; and juried showcases.
+- Five read trials whose findings held when others repeated them: on mood, on memory, on closeness between people, on sleep and on the senses.
+- Three read patents that never shipped: Apple's; those of Google, Microsoft, Amazon, Meta, Samsung, Spotify, Netflix and Snap; and those of Sony, Nintendo, Philips, Disney, Bose, Sonos, Panasonic, Sharp, Casio and the large carmakers.
+
+Together they wrote down 6,042 prototypes, findings and patents, out of much longer lists that they first sieved by title and summary, and handed back 49 ideas. Two of the three patent readers handed back none, and said why. One found that most of what those makers patented for ordinary people did ship somewhere, and that the rest watches the viewer, needs friends to join, can only be built by the device's maker or is too slight to be a product. The other found that none of its best twelve survived its own search.
+
+Three judges read all 49 and ranked nineteen. Fresh researchers then tested all nineteen, two of them twice, which makes 21 tests. Each tester had two jobs: to prove that the thing already exists, and to read the original study or patent at its source and say whether it shows what was claimed. A panel of three judges then judged the nineteen together with the four candidates of this report. In all 63 researchers and judges worked on the wave, and none knew anything about you.
+
+**What it found: no new idea passes.** None of the three judges let a single one through, even with a reservation. The ideas are listed in the order in which the first judges ranked them.
+
+| Idea | Who tried it with people | Why it fell |
+|---|---|---|
+| **Your own life between the songs.** Now and then, between two songs, ten seconds of sound from your own old videos. | A family radio of holiday sounds, Sheffield and Microsoft Research, 2010: six families, one visit each. | It was never offered to anyone, so nothing failed with users. The obstacle said to be gone was named by a later team and not by its makers, who found instead that a sound means little to someone who took no part in recording it. All three judges call it a near miss. |
+| **A different picture at every call.** When someone you love rings, the phone shows a different picture of the two of you. | Facetones, a phone app from 2011 with more than two million downloads. | An Android app of 2015 already did it with people's own pictures and left no trace of use. Apple patented the idea in 2010. And the maker sold Facetones about 16 months before the change at Facebook that was said to have ended it. |
+| **This hour, before.** A picture on your phone that you took at this hour of the day in another year. | PhotoClock, Simon Fraser University, 2023: 12 people for eight weeks. | The same app was free in the store, was kept up after the iPhone system of 2023 that was said to make the difference, and was then withdrawn without a stated reason. One judge calls it a near miss. |
+| **The map where near means quick.** A map that bends, so that what is ten minutes away sits on the ten-minute ring. | Traffigram, University of Washington: 20 people for four weeks in Seattle, 2017. | The computing problem was solved before that trial. A public live version by the company Mapbox drew a crowd in 2017 and ended without a stated reason, and at least eight similar maps of 2026 have almost no users. |
+| **The road becomes the sea.** The phone hears the traffic and finishes each passing car as a wave. | Listening trials in Sweden (2016, 90 students) and Finland (2024, 290 people online). | A patent filed in 1995 already lays ocean surf over motorway noise, and a public trial in Melbourne in 2017 turned live motorway sound into surf. In the Finnish trial one of the gains was absent among people who noticed that the two sounds were the same, and a user of this app always knows what the sound is. |
+| **The alarm you beat.** You tell the phone when you mean to wake, and it stays silent if you manage it. | Japanese trials of waking by yourself, 2010 to 2014. In the one read in full, 11 students for one week. | Three small iPhone apps already let you beat the alarm. They have nought to two ratings each in the United States. |
+| **The room that laughs when you do.** Alone with a comedy, an audience laughs when you laugh. | Laughing dolls, Tokyo, 2010, with eight people in the comparison. A later study of 2015 with 90 people. | In the later study a companion that answered your laugh was no better than one that laughed at fixed moments. |
+| **Send me rain.** You text a word and one real work of art comes back. | Send Me SFMOMA, a museum's service from 2017 to 2020: 6.4 million works sent by text message. | A public success that faded. About 58 per cent of all use fell in the first six or seven weeks, nobody published how many people came back, and the cost that closed it could have been avoided even in 2017. One judge calls it a near miss. |
+| **The crossword of your own life.** A daily crossword made from your own old mail and pictures. | Muse, Stanford, about 2012. The crossword was part of a program that was downloaded more than 6,000 times. Nobody counted who used the crossword. | It was public, so it is not "never done". Nobody says why it ended, so it cannot be "tried but failed" either. Tested twice. |
+| **Walk as someone else.** Your footsteps sound lighter in your earphones, and you feel lighter. | Studies in London and Madrid, 2015 to 2026, with 22 to 84 people, for minutes at a time. | Against a person's own ordinary steps the lighter feeling is small or absent in the makers' own studies, and no independent group has repeated it. An open phone app did the technical part in 2022 and nobody took it up. |
+| **The film that eats at your pace.** The film you watch at supper slows a little, and you eat more slowly. | ViFeed, National University of Singapore and others, 2025: 24 people, one meal for each condition. | The slowing rests on that one meal. The week at home tested written hints and not a slowed film, and apps for eating slowly are hardly used. |
+| **The picture that stops glowing.** An old tablet shows your photographs dimmed and tinted to the room, so that they look like prints. | A picture screen for bedrooms, Microsoft Research and Newcastle, 2017: 12 people for two weeks. | The home screens of Google and Amazon already match a picture's brightness and colour to the room. |
+| **Hold your voice.** You hum, and the phone trembles in your hands with your voice, inside slow music. | A porcelain object that trembled with the voice, MIT, 2014: 36 people, one session of about six minutes each. | A product called SoundSelf already turns the voice into vibration and music, and the maker of the original judged the small motors in phones too limited. |
+| **Where is that?** You share an address, and it tells you where that is from a place you already know. | Going My Way, MIT, 2009: eight people for three to five weeks, five of them in the test. | The makers never say what kept it from the public, and Google was granted a patent on the core of it in October 2025. All three judges call it a near miss. |
+| **The message that joins the song.** A notice arrives as a short phrase in the key and on the beat of the song you are playing. | SoundSignaling, MIT, 2018: six people for ten days, with their own music. | The trial changed the song itself and never played a fitted phrase. The obstacle its makers named had gone by 2021 and nobody built it. All three judges call it a near miss. |
+| **The ping that tells you what kind of message it is.** A short sound after the ping says whether someone is asking, answering or just being nice. | Nokia and the University of Duisburg-Essen, 2010: 20 people for four weeks. | An app that does this was on sale in 2014. Its maker's present app has 68,032 installs, and a newer one that judges the meaning of messages has about 929 after a year. Tested twice. |
+| **Somebody on the sofa.** The phone listens to your television and plays a recording of someone watching the same episode. | CollaboraTV, United States, 2008: 16 people for four weeks. | The trial tested typed notes between friends and not a recorded stranger. Since 2015 an app has listened to a film and played commentary in step with it. |
+| **The other window.** An old phone stands in your best window, and the television in a dark room shows your own sky all evening. | A designer's own home in London, from 2005, for more than three years. | It was never offered to anyone, so there is no failure to repair, and a camera app with more than ten million installs does the working parts. |
+| **Your music breathes slower than you.** Whatever you play swells and sinks a little slower than you breathe. | BrightBeat, MIT, 2016 to 2019: 32 people, one session. | The studies used plain noise or a piece written for the purpose and never people's own songs, and a browser add-on that does it has no users. |
+
+**Why they fell: three walls.**
+
+- **Most already exist.** About two thirds of the nineteen exist in some form: a product with users, a public version that came and went, or a patent that describes it. The researcher who proposed each one had searched and found nothing, and a second researcher found it. That has happened in every wave.
+- **Read in full, the studies show less than was claimed.** The makers of the family radio found that a sound means little to someone who took no part in recording it. The larger laughing study found no gain from answering the viewer. The lighter steps are small against a person's ordinary steps. The slowed film rests on one meal. The musical message is not what its trial tried.
+- **Research teams do not say why they stopped.** For "tried but failed" your brief asks why it failed, with evidence. A paper names the limits of a prototype, and that is not the same thing. For hardly any of the nineteen did the makers say why the work ended. The clearest case is the museum's text message service, which closed over the cost of each message, and that cost could have been avoided even then.
+
+**What a record of real people turned out to be worth.** Less than I hoped when I proposed this wave. The longest records are two to eight weeks with six to twenty people, often paid, and one designer's own household. The two with a large public, the museum's service and the caller pictures, look like a fashion, as far as their own figures show: a burst and then a thin line. A record of real people shows that a thing was built and that some people liked it for a while. Under your brief it also moves the idea into "tried but failed", where it then needs a named cause of death that has since gone.
+
+**What it changed in this report.** Nothing in the lists. The panel judged the four standing candidates again, by the same words of your brief and against the new ideas. Counting all four panels, twelve judges: Talk that melts and the pictures you are not in passed twelve times of twelve, Since when? eleven, The room that dings nine. One judge of this panel calls The room that dings a near miss. All three chose Talk that melts as the best of everything and named the same test, which is in Part 3.
+
+**One thing that became clearer about the pick.** A question of yours this evening, whether it could take the sound from another app, made me check and rewrite point 5 of its entry. The simple form is its own player for ordinary podcasts and your own files, and it needs nobody's permission. Reaching into other apps is an uncertain extra on the iPhone and on Android alike, because the phone's maker or the playing app can refuse.
+
+**What it cost.** More than I told you. Before the start I estimated 35 points of the session figure and 6 of the weekly figure. From your reset at 14:52 MST to the end of the last run at 20:31 MST the wave took about 95 points of the session figure, 80 in one window and 15 in the next, and 17 of the weekly figure, my own work included. That is nearly three times the estimate. Researchers who read whole papers and long lists cost about two and a half times as much as those of the third wave, and I tested nineteen ideas where I had planned twelve. I told you when I saw it, at 15:56 MST, and split the tests around the session reset so that no figure came near your limits. The highest readings I took were 80% for the session, 58% for the week and 5% for the weekly figure of the thread's own model.
+
+**What was not covered.**
+
+- The other 24 of the 49 ideas were ranked by no first judge and were not tested. They are listed in `research/judged-so-far.md`.
+- The registers were sieved by words before anyone read them by eye. One researcher counts 5,395 rows for a single conference from 2000 to 2010, of which 1,178 were read by eye. A thing described in unusual words can have been missed.
+- The patent readers could not open Google Patents, Justia or Espacenet from this machine. They worked from the American patent office's own search and from an open copy of about one patent in six.
+- Store searches were refused in part, as in every wave, and no researcher could try an app or show anything to a person.
+
+**Is the search finished?** In my judgment, yes, and now for both kinds of search. You left it to me to decide when to stop. Four waves have looked at 35,886 dead products and wishes, 116 invented ideas and 6,042 things that were tried with real people. The last two waves were each aimed at the known weakness, from two different sides, and both came back with nothing that passes. More reading would most likely find more near misses of the same kinds. What the four candidates lack is a trial with real people, and that is a step for after you have chosen.
+
 ## Where the notes are
+
+Fourth wave: `05-plan_wave-four.md` (the plan, and what was built in the end), `research/wave4-outcome.md` (the outcome, written by a researcher from the records; I compared its verdicts, scores and rankings with the records and looked up the deciding fact for each idea in the tester's own record, and I did not open the testers' sources again), `research/wave4-results.json`, `research/wave4-results-all-ranked.json`, `research/wave4-test-first-results.json` and `research/wave4-test-results.json` (everything the researchers and judges returned), `research/wave4/` and `research/wave4-tests/` (their notes), `research/judged-so-far.md` (every idea of all four waves with its verdicts), `workflows/wave-four.js`, `workflows/wave-four-test-first.js` and `workflows/wave-four-test.js` (their instructions), and `workflows/tools/wave-four/` (how those were built and rehearsed).
 
 Third wave: `research/wave3-outcome.md` (the outcome, written by a researcher from the records; I checked its verdicts and the facts quoted in this report against the records, and not every line), `research/wave3-outcome-draft.md` (the same before the confirming round), `research/wave3-results.json` and `research/wave3-confirm-results.json` (everything the researchers and judges returned), `research/wave3/` and `research/wave3-tests/` (their notes), `workflows/wave-three.js` and `workflows/wave-three-confirm.js` (their instructions).
 

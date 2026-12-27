@@ -1,6 +1,6 @@
 # What the fourth wave found
 
-No new idea passes. This wave looked for ideas in a different place: in things that research laboratories, universities, museums and companies had already tried with real people, most of which never reached the public or did not last. The first judges ranked 49 ideas, and the best of them went to fresh researchers who tried to prove that each one already exists or that its story does not hold. This file covers 25 entries, which come down to 19 different ideas, because some researchers found the same thing separately. Three final judges then read everything. None of the three let a single new idea pass, not even with a reservation. In most cases the thing already exists, or its makers never named a cause of failure that has since gone away. The four candidates from the earlier waves still stand, which makes three for "never done" (one of the three judges says two) and one for "tried but failed". That is four at most and not ten, and none of the judges wanted to pad the lists.
+No new idea passes. This wave looked for ideas in a different place: in things that research laboratories, universities, museums and companies had already tried with real people, most of which never reached the public or did not last. Thirty-five researchers brought back 49 ideas. Three first judges read all of them and ranked 19, and every one of those 19 went to fresh researchers who tried to prove that it already exists or that its story does not hold. This file covers 25 entries, which come down to 19 different ideas, because some researchers found the same thing separately. Three final judges then read everything. None of the three let a single new idea pass, not even with a reservation. In most cases the thing already exists, or its makers never named a cause of failure that has since gone away. The four candidates from the earlier waves still stand, which makes three for "never done" (one of the three judges says two) and one for "tried but failed". That is four at most and not ten, and none of the judges wanted to pad the lists.
 
 Because nothing new passed, this file has no full entries and no list of ten-minute checks. It gives the table of what was tested, the rankings, what fell and why, and what is left to test. None of the 25 entries needs camera glasses, so none of them fell for that reason.
 
@@ -125,3 +125,13 @@ Each line ends with how the deciding fact is known. "Read" means that a research
 There are none. No new idea that the first judges ranked was left without a test, and each of the three final judges left this list empty.
 
 What the judges would test instead is the leading candidate, S1, in the way described above. The doubter adds a second check for S5: whether ten people who send the message get back pictures of themselves that they had never seen.
+
+## Checked against the records
+
+Added by Claude on 26 December 2026 at 20:34 MST. The file above was written by a researcher from the dossier and the three judges' answers. I compared it with the records it was written from: `wave4-test-results.json`, `wave4-test-first-results.json` and the testers' notes in `wave4-tests/`.
+
+- Every test verdict in the table, every judge's verdict and scores, the rankings, the picks and the tests the judges ask for agree with the records.
+- For each idea that fell I looked up the deciding fact in the tester's own record and found it there. I did not open the testers' sources again myself.
+- I corrected one sentence in the first paragraph. It said that the first judges ranked 49 ideas. They read 49 and ranked 19.
+- One thing the file does not say: the other 24 of the 49 ideas were ranked by no first judge and were therefore never tested. They are listed in `judged-so-far.md`.
+
