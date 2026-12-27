@@ -1,17 +1,17 @@
 export const meta = {
   name: 'wave-four-test',
-  description: 'Wave four, second run: fresh researchers try to break the twelve ideas that the judges ranked highest, a second researcher follows where the first fails to, a panel of three ranks the survivors against the four standing candidates, and a writer drafts the outcome',
+  description: 'Wave four, second run: fresh researchers try to break the ideas that the first judges ranked, a second researcher follows where the first fails to, a panel of three ranks the survivors against the four standing candidates, and a writer drafts the outcome',
   phases: [
-    { title: 'Test', detail: 'a fresh researcher tries to break each of the best twelve and checks its origin at the source; a second one follows where the first fails to', model: 'opus' },
+    { title: 'Test', detail: 'a fresh researcher tries to break each ranked idea and checks its origin at the source; a second one follows where the first fails to', model: 'opus' },
     { title: 'Panel', detail: 'three judges rank the tested ideas against the four standing candidates', model: 'opus' },
     { title: 'Write up', detail: 'one writer drafts the outcome from the dossier and the judges\' answers, adding no facts', model: 'opus' },
   ],
 }
 
-const N_SECOND = 12
-
 /*DATA*/
 const picked = DATA.picked
+// A second test goes to survivors among the first N_SECOND picks.
+const N_SECOND = DATA.n_second || 12
 // DATA.done holds tests that an earlier, shorter run already made, by test key. DATA.first_only stops after the first tests.
 const DONE = DATA.done || {}
 const FIRST_ONLY = !!DATA.first_only

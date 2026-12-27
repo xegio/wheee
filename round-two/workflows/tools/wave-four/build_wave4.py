@@ -6,6 +6,7 @@ and from line ranges of round-two/workflows/wave-three.js (code that is reused u
   python3 build_wave4.py b RESULTS.json OUT.js      writes the second run, with the first run's picks built in
      optional: --drop X12,X40   leave these picks out      --keep 12   keep only the first N picks
                --first-only     stop after the first tests  --done FILE.json   reuse the tests of an earlier, shorter run
+               --second N       give a second test to survivors among the first N picks (12 if left out)
 """
 import re, json, sys, os
 S = os.path.dirname(os.path.abspath(__file__))
@@ -66,6 +67,7 @@ elif mode == 'b':
         picked = picked[:int(extra[extra.index('--keep') + 1])]
     data = {'picked': picked, 'untested': res.get('untested', []), 'n_ideas': res.get('n_ideas', len(res.get('ideas', [])))}
     if '--first-only' in extra: data['first_only'] = True
+    if '--second' in extra: data['n_second'] = int(extra[extra.index('--second') + 1])
     if '--done' in extra:
         done = json.load(open(extra[extra.index('--done') + 1]))
         if 'result' in done and 'tests' not in done: done = done['result']
