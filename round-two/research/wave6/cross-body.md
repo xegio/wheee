@@ -84,3 +84,61 @@ P play and laughter, B beauty, W wonder, C closeness, K calm and comfort, M prid
 
 Filled: 48 of 48; six are marked weak on the brief's own terms (6, 12, 24, 36, 42, 48) and three lie on judged ideas (29, 41, 47).
 
+## 3. The sieve
+
+Glad to be given, and most people could want it: 4 Awake too, 9 The voice only you know, 13 The marching company, 28 The laugh jar, 34 Your people laugh with you, 35 Each yawn turns the evening down, 37 The sheep count you, 40 The snorer becomes the sea.
+Hard search: 9, 35, 37, 40. Light search: 4, 13, 34, 43.
+
+## 4. Proof attempts (24 of 24 web searches used; English, German, Japanese, one Spanish and French)
+
+### 40. The snorer becomes the sea: falls (near miss)
+- Not found as a product: a wave timed to each snore. English and Japanese web searches, store searches (many refused with 403), GitHub "snoring ocean" 0, "snore masking" 1 with 0 stars. (verified)
+- But it is written down word for word in US patent 10,242,657 (Snorehammer Inc; status shown "Expired - Fee Related"): "the breaking of an ocean wave would be timed to coincide with the loudest few seconds of a snore (i.e., 'smart masking')", with the next snore foretold from the last ones. (verified) What became of the company was not found; no cause of failure is known.
+- Bose: EP 4,421,798 A2 describes masking "time aligned with the pattern" of a bed partner's breathing. (verified)
+- The job is sold: Ozlo Sleepbuds (3,096 US ratings), soundcore's sleep earbuds with "adaptive snore masking" from the case, 229.99 dollars, December 2026 (verified, The Gadgeteer); Drown (15 US ratings). (verified)
+- Wanting is real: a third of 2,005 US adults sometimes or always sleep in another room because of a bed partner (survey for the American Academy of Sleep Medicine, 24 to 29 March 2023, verified through a page reader; snoring is named without a share).
+- Against: a bought product does the job and nobody was found asking for the wave itself; a phone's speaker is weak just where a snore is strong.
+
+### 35. Each yawn turns the evening down a notch: found, one day old
+- **Three Yawns** (GitHub, created 26 December 2026, 1 star): "After your third yawn of the night, your screen dims and shows the bedtime list you wrote"; camera, Mac, Windows, Linux; the second yawn already warms the screen. (verified, readme). It is the same signal and nearly the same answer. What it lacks: the lamps and the sound, and no list.
+- Its own test is the best evidence there is on whether the thing works: of the first clips all 8 yawns with an open mouth were counted and NONE of the 10 that were covered, barely open or cut off; in the second batch 10 of 11 with 2 false counts. (verified) People cover their mouths, so about half are missed.
+- **Yawn Time** (iPhone, 2 June 2026, 0 ratings): films of people yawning, to make you yawn. (verified) Yawnie (school concept) is in the project's files.
+- For it: yawns come most in the hour before bed and the hour after rising; 15 to 23 a day in people with insomnia, perhaps no different from good sleepers. (reported by a review read in part, 10.1111/jsr.70142) "A large proportion" of 2,431 Dutch adults regularly go to bed later than they would like. (verified, abstract, 10.1177/1359105314540014; the share is not in the abstract)
+- What it does not show: that anybody asked for it, or that a dimming evening sends people to bed. Not handed back as new.
+
+### 37. The sheep count you: not found, but few would want it
+- Counting-sheep apps exist and stand empty: 3, 2, 0 and 0 US ratings (Count Sheep To Sleep & Relax 2021, Sheep Machine 2021, Counting Sheep to Zzz 2025, Insomnia Sheep 2024). None listens to the breath, by its description. (verified) An earlier researcher called sheep "a joke that lasts two nights", and sounds that follow the breath were tested and fell (X29). Dropped. Store searches for it were refused twice, so this is a weak "not found".
+
+### 9. The voice only you know: tried but failed, handed back
+**Who tried.** Laboratories, for more than twenty years, with sliders and filters on a recording: Shuster and Durrant 2003, Vurma 2014, Won and others 2014, Kimura and Yotsumoto 2018. (the first three as told in SELFIX; the last read, abstract and general discussion, verified)
+**What held it back, in their words.** Kimura and Yotsumoto: "our study indicated that there was no such universal filter. The sound chosen as the best own voice representative differed greatly across the participants." The makers of SELFIX: earlier attempts "failed to converge on a universal filter, likely due to unguided search across vast acoustic spaces". None became a thing that people can use, as far as found. (inference)
+**What is different.** SELFIX (Zurich, Interspeech, September to October 2026, read in full): not only equalising, but also pitch and length of the throat; four sliders without names; 25 people, one sentence, an ordinary laptop. With all four, better than with one (t(24) = 4.36, p < .001); the same person came back to the same setting over three trials (all pairwise r at least 0.75). All raised the low tones; men also lowered the pitch by about three quarters of a semitone.
+**What the study does not show.** The match rating of 76 of 100 is people's own and has no comparison with a sham; the authors say that men may have moved the voice towards how they LIKE to sound; nobody was asked whether they would use it, nor whether they minded their voice less; one short sentence.
+**Copies.** OwnVoice (GitHub, 1 December 2026, 0 stars): Windows, needs Python; "Hear your recorded voice the way you hear yourself while talking"; one slider and presets from the same papers. (verified) So it is NOT "never done". No store app found: Apple searches answered partly (three of about eight), German and Japanese web searches gave voice recorders and articles.
+**Wanting.**
+- 4,000 and more Americans asked by YouGov, December 2019: 16 per cent very uncomfortable hearing a recording of themselves, 27 somewhat, 23 very comfortable. (verified through Statista and iHeart)
+- The film that shows the trick the other way round, hearing yourself as others do with your hands before your ears: 26.7 million views, 3.8 million likes, 25,700 comments by 23 February 2023. (verified through a page reader)
+- People asking for exactly this: Straight Dope 2011 (14 posts) and 2015 ("letting others hear your voice the way that you hear it"), Sound Design Stack Exchange 2018 (388 views, score 5), Adobe forum 2019 (718 views, but a commissioned job). (verified) Four in eight years is little.
+- Voice notes: 5 per cent of British smartphone owners send them daily, 63 per cent never have. (verified, YouGov) That weakens the daily use.
+**Best argument against.** It is a wonder for one evening. The others still hear the thin voice, so it changes nothing real; a quarter of people like their recorded voice; and getting used to one's recordings cures the cringe for nothing.
+**Its strongest form.** Set once, by ear, in two minutes, speaking and comparing. From then on every clip of your own library in which you speak plays to you, and only to you, in the voice you know; and there is one button for handing the phone to somebody: "this is how I sound to me". An assistant cannot do it when asked: only your own ear, now, can say when it is right.
+Scores: new 5, use 3, build 8.
+
+### Light checks
+- 13 Marching company: marching-song recordings and dozens of step-pace apps exist (Lockstep, CadenceSync, FeetBeat, Whistle Pace); no caller who follows your step was found in one search. Near to the fallen "music at the speed of your feet". Dropped, not proved new.
+- 4 Awake too: lists of sleeplessness quotations are many; the clock that tells the time in lines from books is loved by makers (literature-clock 723 stars). No version made of real diaries for the hour at which you lie awake was found in one search and one GitHub query. Against: it lights a screen at three in the morning, and nobody was found asking. Kept as a lead, not as a candidate.
+- 34 Your people laugh with you: not found in one search (soundboards only). But the project's test of X8 read a study of 90 people in which laughter that answers the viewer added nothing over laughter at fixed moments. The family voices are new, the cause of the fall is not touched. Dropped.
+- 43 Boo: HicStop and FlipUpHicCup exist; hiccups come a few times a year. Dropped.
+- 28 The laugh jar: laughter-recorder (GitHub, 24 December 2026, 0 stars) keeps the last minute so that a laugh can be saved. Needs a phone listening at table to other people. Dropped.
+
+## 5. Verdict
+
+48 cells filled, one idea handed back, with a low score for use. Two ideas thought up here from nothing (yawns that dim, and the voice as you hear it) turned out to have been made by single persons within the last four weeks. The material as a whole is poor for this purpose: what the body says is either slow and noisy (pulse), already sold (steps, sleep, snoring) or good for one evening (inference).
+
+## 6. Could not open
+Three papers of the Japanese information society on one's own voice (refused, 150 bytes each); US 11,071,843 on Google Patents (automatic refusal); the page on Android apps that stop a film when the viewer sleeps (shared page allowance used up); about ten of eighteen store searches (403).
+
+## 7. Added after a second look at OwnVoice's own test page (verified, app/README)
+- Its maker, trying it on one voice on 1 December 2026, first "heard no difference between versions" of the fixed filter; only free sliders (low tones +7 dB, pitch -1.6 semitones) sounded close, and one method then gave an "electrical" sound.
+- It cites Suzuki and others 2026: a fixed step filter was rated LESS like one's own voice than the plain recording. (reported; paper not read) This supports the named cause of failure (no single filter fits all) and warns that a careless version makes things worse.
+- Ratings of the marching apps named above: U.S. Military Cadences 32 (2015), Whistle Pace 0, LockStep 0, CadenceSync 0. (verified, Apple lookup, US, 27 December 2026)

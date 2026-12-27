@@ -107,3 +107,41 @@ Fact: a star stands straight above every place whose latitude equals the star's 
 Own calculation with the Yale Bright Star Catalogue, positions carried to 2027 (script in the scratchpad), "overhead" meaning within the distance given:
  London: Eltanin, magnitude 2.2, 3 km. Lisbon: Vega, 0.0, 10 km. Delhi: Elnath, 1.7, 2 km. Istanbul: Algol, 2.1, 5 km. Tokyo: Mirach, 2.1, 9 km. Madrid: Sadr, 2.2, 8 km. Sao Paulo: Kraz, 2.7, 1 km. Nairobi: Alnilam, the middle of Orion's belt, 1.7, 12 km. Manila: Denebola, 2.1, 20 km. Lagos: Bellatrix, 1.6, 16 km. Berlin: Rastaban, 2.8, 26 km. Mexico City: Arcturus, 0.0, 41 km. New York: Algol, 39 km. Paris: Alkaid, 1.9, 35 km. Sydney: Phact, 2.6, 21 km. Weak ones: Chicago (magnitude 4.0 within 55 km), Shanghai (2.8).
  Over all latitudes from 40 south to 60 north: within half a degree (55 km) the median best star is of magnitude 2.5, the worst 4.25; 88 in 100 latitudes have one of 3.5 or brighter, which a town sky still shows. verified by running it.
+- Existence, (b): github.com/benjhirsch/zenith_star (8 November 2025, 0 stars): a command-line Python tool; give a time and an address or coordinates and it names the naked-eye star nearest the point overhead. verified, read its page. So the calculation exists; no app, no pointing at the sky from where one stands, no lasting star for a house.
+- zstarview ("Zenith Star View", desktop, Matsue, Japan): whole sky with Earth of glass at any chosen place. verified, PyPI description. Not this.
+- "Star In A Star" (Daniel Cummings, 2019): an essay on the sky as a map of the Earth, with city stars found by pointing arms. No program. verified.
+- Star-naming apps: OSR Star Finder, 4,874 US, 323 British, 149 German ratings (since 2014); Find My Star, 9. verified. These sell a star that has nothing to do with the buyer.
+- The Night Sky (Dublin, since January 2017), maker of printed star maps of a place and a date: claims "over 42,000 reviews". verified as the maker's own claim: https://www.thenightsky.com/llms.txt
+- Apple store, ten wordings, about half refused with 403; web in English, Japanese and French: many sky maps, none that starts from a place one loves. Cosmic-Watch (640 US ratings) shows Earth and sky together. Not searched: Google Play directly, Chinese.
+
+### (c) The photograph that rises to its own cloud
+- Material checked: NASA's snapshot service returned true-colour pictures for 11 August 2003 and 21 July 2016 over Portugal; the ten-minute archives of Himawari-8 (from 2015) and GOES-16 (from 2017) are open. verified by request.
+- NEAREST: moments-from-space.com, 'Your personal "Moment from Space"', a personal picture from space. Seen only as a search result; the page could not be opened (shared budget spent), so what it sells and since when is not known. reported. That is enough to take the clean "never done" away.
+- SnapPlanet, Postcards from space (Sentinel Hub): pictures from space by place and date, not from one's own photographs. reported.
+- My verdict: one evening's wonder, nearest thing for sale as a gift. Not handed back.
+
+### (d) Just out of frame
+- EverPic: Photo Memories (first version 2 March 2021, last 3 November 2026): opens your photo and adds the place, the weather that day, events of the same date, the song at number one. 0 US ratings. verified. The nearest cousin in five years drew nobody.
+- WikiSpot, Inquire (16 US ratings), ExploreMap, What's Around?: the encyclopaedia round where you stand. reported, Inquire verified.
+- An assistant shown the photo does it when asked. Not handed back.
+
+### (a) again: can it work on the first day?
+Own test with Open-Meteo's archive (free, hourly weather since 1940): 2025 as "today", photographs scattered over 2017 to 2024 with sunny days twice as likely. A like day means felt high within 1.5 degrees, felt low within 2.5, same rain class, wind within 6 km/h, sunshine within 3 hours. With 25, 50 and 100 days a year with an outdoor picture, a like day existed for 60, 73 and 83 of 100 days in Berlin; 44, 58 and 71 in Chicago; 82, 88 and 93 in Delhi. verified by running it; the number of photo days is assumed, and that the picture shows a person in outdoor clothes is assumed too. Sao Paulo was refused (too many requests).
+
+### (a) once more: who comes nearest, and who does it by hand
+- By hand: Bustle, 4 November 2025, on a log in a notes app of the weather and the outfit that was comfortable, looked up when dressing; begun by one Instagram post of 13 October; one commenter: "I'm so happy that I'm not alone with the weather/wardrobe anxiety!" No counts given. verified: https://www.bustle.com/style/dress-for-any-weather-hack-doc-notes-app . Winter cyclists and runners keep temperature and clothing charts (several forum threads). reported.
+- OOTD Pal (28 May 2026): scans the camera roll and finds the outfit pictures by itself, with weather on new ones; no lookup by today's weather is named. 6 US ratings, 2 in Japan. verified in the listing. One feature away.
+- WeatherHop (Colin Whooten; version 2023.04 in the stored copy; no longer returned by Apple's lookup in US, China or Japan on 27 December 2026): your own photos behind the forecast of the places you photographed. It matches place, not weather. verified in the stored listing. Why it went is not known.
+- Weather Memory (Surging River Technology, about 2022, no longer returned by the lookup): log the weather, the sky and your mood. verified in the stored listing.
+- YesterWeather, China (2021): 117 ratings in China; Weather Wear (January 2025, 0 US ratings): compare with what you wore yesterday, made "to see if there is any demand". verified.
+- Japanese, Chinese and Korean wordings in the store: two gave nothing, the rest were refused; web search in English, Japanese and Chinese found no app that matches today's weather with the whole old library unasked.
+
+## 5. What I hand back
+
+1. LIKE THE EVENING ON THE PIER (never done, with a very near neighbour). The forecast is one of your own days: "today will feel like 14 May 2022, the pier with Jonas", with the picture, in which you can see what you had on. Comes from three cells in "getting ready and leaving". 
+   Best argument against: Today's Fit already does the useful half and has five ratings; people who want clothing advice take a generic drawing (Weather Fit, thousands of ratings); half of the pictures will show a cake or a child. A strict judge will write "exists, few users".
+2. THE STAR OVER HER ROOF (never done as an app; the sum exists as a command-line tool with 0 stars). Name a house, and get the real bright star that passes straight over its roof every night for good; outdoors the phone points you to it and says when it stands there.
+   Best argument against: you need a clear night and a reason to be outside; once learned, the star needs no phone; an assistant can work out the star when asked; nobody was found asking for it.
+Not handed back: the photograph that rises (one evening, and a seller of pictures "from space" of your moment exists), just out of frame (EverPic, five years, 0 US ratings; an assistant does it), and the untested marked cells.
+
+Refused: Apple's store search answered about half of the questions with 403; the shared page opener ran out once (moments-from-space.com and the encyclopaedia's page on the International Star Registry not opened); the encyclopaedia's own interface gave no answer; the Internet Archive was offline for one of five checks; Open-Meteo refused the fourth city. The one shop page opened for star art was empty.

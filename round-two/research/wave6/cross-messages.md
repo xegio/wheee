@@ -88,3 +88,62 @@ Mark: * = one of the eight kept in Part 3.
 - pride: the letter you never sent: one of your own unsent drafts.
 
 Filled: 48 of 48. Two of them are marked as better left alone, and four lean on ideas already judged.
+
+## Part 3. The sieve
+
+Dropped because an assistant with access to the mail or a chat export does it when asked: thank-yous and kind words, recipes in the thread, dreams, first messages, predictions, names. inference
+Dropped because the maker already does it: songs and links people sent you (Apple's "Shared with You", since 2021, for Messages). inference from memory, not checked
+Dropped for supply, by a count of my own in the public corpus of 55,835 English texts (343 writers, mostly Singapore and India, to 2015): a dream is told in 8 messages by a strict pattern, about 1 in 7,000. **The dream book you never kept starves.** verified (count), https://github.com/kite1988/nus-sms-corpus
+
+Eight kept: good morning, the door, good night (these three are one idea: "Somebody says good night"); ten years behind; you wrote this here; songs people sent you; the kind words; the recipe in her own voice; the diary you already wrote; the dream book. Four tested: greetings, ten years behind, wrote this here, the diary.
+
+### Supply of greetings, counted in the same corpus
+- "good morning" and its short forms: 341 messages, 0.61%. "good night", "sweet dreams", "sleep well": 497, 0.89%. "good luck", "take care", "have fun", "safe trip": 604, 1.08%. Loose patterns, a few false hits in each sample of twelve. verified (count)
+- Of 38 writers with 300 messages or more, 37 wrote at least one good night and 30 at least one good morning. verified (count)
+- So a close person who sends 20 messages a day leaves about 45 good mornings and 65 good nights a year, in text. For voice messages no corpus was found; the rate may differ. inference
+
+## Part 4. Do they exist?
+
+### The diary you already wrote: it exists, unused. Dropped.
+- 拾言-聊天记录成日记 (China, first version 3 September 2026): paste or import chats, "sorted by day", "faithful to the original, no invention", "that year today: what you talked about on this day in past years comes up by itself". 1 rating in China, 0 in the US. verified (store text)
+- AutoDiary (GitHub, February 2025, 1 star), Chat2Diary (QQ, January 2025, 6 stars), voile (April 2026, 2 stars: "chats are the most honest diary"). verified (search result of GitHub)
+- Relive: Chat Memories (16 November 2026): random day or on this day, 0 US ratings. verified (store text)
+
+### You wrote this here
+- Memoir (Lee Hoffman, 2013, iPhone, free): reminded you "of past memories when you return to specific places" from photos, check-ins and status posts; messages and mail are not named. verified (Technology Review, 6 December 2013, stored copy)
+- Timelinize (GitHub, 3,732 stars): joins messages, mail, photos and places in one timeline on your own computer. verified for the stars and its line; whether it sets messages on a map was not opened
+- Weakness: needs two exports (chat and location) before it gives anything; most lines are "here" and "2 min". Dropped before the last round. inference
+
+### Greetings in the voice of people you know
+- Alarms with a voice that somebody has to record for you: MorningVoice (24 June 2026, 0 US ratings), Couple Alarm (27 April 2026, 6), Zzz: Alarm Recorded by Friends, TAY Wakeup, My Voice Alarm (2011, 43), Voice Alarm: Arka. verified for the first two and My Voice Alarm, reported (titles) for the rest
+- Shelves for voices you bring in one by one: Leaf (2023, 39), Memory of Voice (0), Voice Hugs (13 May 2026, 0). verified (store texts)
+- A made copy of the voice: Forevermore (6 February 2026, 821 US ratings). verified (store text). The one with an audience in this family makes new sentences.
+- None found that takes the greeting out of voice messages already held. Searched: Apple (US, Brazil, India, Japan, half of the calls refused), web in English, Portuguese and Spanish, Google Play only through the web, GitHub. Weak evidence.
+
+### Ten years behind
+- Nobody was found who lets a person's own chat arrive again, on the lock screen, at its true minutes. The parts exist, all tiny. inference from the rows below
+- discord-chat-replay (GitHub, Cerlancism, 2 February 2023, 2 stars): "Rewind past Discord chat activity in realtime". Its page could not be opened, so whether it waits for the true hours is not known. **This may be the thing.** reported (search line)
+- gmail-onthisday, "Gmail - On This Day, That Year" (GitHub, 8 March 2018, 5 stars; also in the Chrome store, page opened empty): shows mail of the same date. reported. Email Past (Chrome store): title only.
+- Relive (0 US ratings) and 拾言 (1 rating) show a past day when you open them. verified
+- 4SquareAnd7YearsAgo, 2011, grew into Timehop (188,755 US ratings): "a daily email showing where they had been on the same day in the past". Posts and photos, by the day and not by the minute; messages are not in it. verified for both (https://www.headspacegroup.co.uk/how-the-ghost-in-mario-kart-inspired-timehop/ and the store)
+- The form has a public when the content is somebody else's: Dracula Daily sends each part of the novel on its own date; 1,600 subscribers in 2021, 200,000 on 17 May 2022, more than 240,000 in October 2023, sixth run from May 2026. verified (Wikipedia). It was also a shared joke with a crowd, which one's own chat is not.
+- The maker of the Pepys diary site, on the same form: "The passing of time gives those little drips of events added weight." verified (Nieman Lab, 2012). His blog's first interest fell off. verified
+- A single small group of studies: people were more curious about an ordinary talk of months ago than they had foreseen (4.77 of 7 against 3.15, 48 people); but video still won a little. verified in the project file wave4/trial-mood.md; nobody has repeated it.
+- Searched in English, Chinese and German on the web, GitHub, Hacker News, Apple's store (many calls refused).
+
+### Evidence of wanting for the greetings
+- One man, in his own words, plays his parents' saved voicemails: he had "more than once" pulled over to play one after another; they hold just this kind of line: "Please drive very carefully ... Love you. Bye." and "Kiss everybody." verified (NPR Illinois, 2015)
+- A second person plays "random voice notes" from her late mother, one "last night" and one "yesterday"; no steady habit is stated. verified (Medium)
+- 47% of 6,090 US adults regret not having recorded a talk with somebody close who has died; 33% had done so (YouGov, 31 May to 1 June 2022). verified. It asks about recording, not about hearing again.
+- India's good morning messages were common enough for Google to build picture cleaning for them; the page gives no count of such messages (its 20 billion is New Year's Eve). verified (YourStory). It shows that people send greetings, not that they want old ones back.
+- Against: 41% of US adults call voice notes "not applicable" and 10% use them several times a week (YouGov, February 2026, project file). 47% of British smartphone users never get any (June 2022, project file).
+
+## Part 5. What is handed back, and what is not
+
+1. **Somebody says good night.** Never done, weak. Its best point: a greeting is the one line in the whole archive that does not wear out when it is repeated, because it was made to be said every day. That answers "a delight for one evening" better than any other cell. inference
+   Against: the unpleasant surprise (a former partner, the dead), the need for voice messages, the thin supply of clean lines, and every shelf for kept voices is empty except the one that makes new sentences.
+2. **Ten years behind.** Never done with a doubt (the Discord tool). Its best point: a chat becomes a serial, and people come back to serials. Against: Relive and its kin have no users, most lines are "ok", and it can reopen what was closed.
+
+Not handed back but worth a note to whoever defends the standing sleep idea (Y60, Y70, Y73): **voice messages are a better material for the family murmur than old videos.** Each is one known person, close to the microphone, with no shrieks or music, and on Android they lie in one folder. A few of them laid over one another make the table behind the door without any separating of voices. inference, untested. Limit: only where people send them.
+
+Searched but not opened: half of the calls to Apple's store were refused; Chrome store pages came back empty; "Gmail will break your heart" (a column on rereading old chats) and scienceblog's piece on rereading were refused; GitHub project pages were not opened.

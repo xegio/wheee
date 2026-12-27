@@ -100,3 +100,71 @@ Filled: 48 of 48. Four of them are joined to a neighbour or lie near a judged id
 
 Dropped at the sieve though liked: the kettle's overture (three minutes of build for one joke), the snore that ends as a wave (Soundcore sells earphones with a mask that follows the snore, reported from memory and not checked), the window open and the cars out (near a judged idea, needs a microphone outside), what this house says at night (near a judged idea), somebody stops to listen (near the crowd ideas), tonight's laughter (needs company).
 Cut from testing for lack of searches and strength: Yes chef, toothbrush, cat, window. They were looked for only once or not at all, so nothing is claimed about whether they exist.
+
+## 4. A. Abroad: the voices around you lose their words (cells On the way, At work, and the same thing at home)
+
+**What it is.** You put in your earphones, lay the phone on the table, and the people around you go on talking in their own voices, but you can no longer follow a word, as if you were sitting in a cafe abroad. When they stop, there is silence; when one of them starts again, the murmur starts again, made out of that very voice.
+
+**How it differs from the candidate "talk that melts".** That one changes a programme you chose, to fall asleep. This one works on living people you did not choose, awake, and only while they speak. The sound trick is the same family (inference).
+
+### Do people want it?
+- Currys asked about 1,000 desk workers in Britain: over-talkative neighbours came first of all distractions, 23%. (verified, The Star, 19 February 2024; a shop's poll)
+- 42% of people over 55 and 33% of those of 16 to 24 named loud phone talk among their three worst irritations on public transport, 9,468 asked in Asia and the Pacific, 2017. (verified by an earlier researcher, wave5/able-speech-sound-models.md)
+- "Noise-cancelling tech almost always fails to block human voices (our brains are hard-wired to listen for voices after all)." (verified, Hacker News 18177211, October 2018)
+- The state itself is loved where it happens by accident. "Not being able to understand the simultaneous conversations around me was one of the most liberating parts of living overseas ... unburdened by the lives" of others (verified, Salon, 18 September 2016). An American teaching in Slovakia: "Here, I get that every day" of the retreat from "humanity's constant chatter" (verified, The Rumpus, September 2015).
+- Apple put "Babble" among eight new background sounds in iOS 26. (verified, MacRumors, 9 June 2025)
+- myNoise: 1,292 US ratings, 4.7; its page names the open-plan office among its uses. (verified, store lookup, 27 December 2026)
+- What this does not show: nobody was found asking for the voices themselves to be turned to murmur. Most people put on music, and are content.
+
+### Does it work? Read closely, and it is mixed
+- FOR. Keus van de Poll and others 2015, the method and results read in full. 20 office workers in Stockholm: one voice spoiled memory for digits; the same voice under many voices, no worse than silence; pink noise was the weakest cover. Many voices and water were found more pleasant than pink noise. 54 students at Gavle, with headphones: writing went faster the more voices there were, one to seven. After strict correction only one against seven holds. Silence was still found far more pleasant than anything. (verified)
+- FOR. Kobayashi and Kondo 2014, read in full. A cover made on the spot from about one second of the speaker's own voice, cut into eighths of a second, shuffled and layered, hides the words at a level about 10 decibels lower than ordinary covers; the speaker's own voice works best of all. The whole recipe is on one page. Eleven listeners. In their figures the speaker's own voice also gave the highest annoyance. (verified)
+- FOR. Vasilev and others 2019: reading was disturbed by speech one understands, more than by Mandarin that one does not. (verified, abstract)
+- AGAINST. Zaglauer and others 2017, 26 people: memory got better from one to six covering voices but stayed far from silence, and annoyance and effort did not fall. (verified, abstract)
+- AGAINST. Yadav and others 2017: four people talking at once distracted more than one. (verified, abstract)
+- AGAINST. Renz and others 2018: speech played backwards hides words better than steady noise but annoys more. (verified, abstract)
+- None of them used earphones that cancel noise. With the voices first weakened by the earphones the cover can be much quieter; that is the point on which the whole thing hangs, and nobody has tested it. (inference)
+
+### Does it exist? Not found
+- Looked: web in English (six wordings), German, Japanese, Spanish; GitHub (nine wordings); Apple's US, German and Japanese stores (about twelve wordings, half of them refused); Hacker News. No add-on store, because a browser is the wrong place. Google's store only through the web search.
+- **Babble**, by Sonare, a daughter of Herman Miller, developed by Applied Minds, 2005: a box on the desk that multiplies and scrambles the voice of the person who talks, so that the others cannot follow. "A waterfall of voices, both tantalizingly familiar and yet incomprehensible." (verified, New York Times of 30 May 2005 as quoted in comp.dsp; NPR, 14 June 2005). Planned below 400 dollars; 695 in 2007 (verified, eekim.com). In 2011 someone in Malaysia could find neither the thing nor a review of it (verified, same page). No longer seen on sale; when and why it ended was not found. It is the other way round: the talker had to buy it for the listeners' sake, and it added noise to the room.
+- **SoundCurtain**, FutureAcoustic, iPhone, 2009: listens and answers with noise, rain or tones that follow the surroundings. Praised for a coffee-house buzz, weaker with "more structured noise" (verified, Computerwoche, 7 May 2009; Gizmodo, 16 March 2009: needed earphones with a microphone, "no comparison to actual noise-canceling headphones"). Not in Apple's store today under that name (verified, one search); no cause found. It did not use the voices.
+- **SpeechMasking**, iPhone, 2017: fixed recordings of a voice-like cover, 1 US rating (verified). **Drown**, April 2026: silent until a noise comes, then rain or brown noise, 15 US ratings, for the night (verified). A patent of 2021, US 11,074,902, on babble noise and a microphone: title only.
+- **The Babble sound in every iPhone since iOS 26** is the real rival: always on, same strangers for ever, not matched to who is speaking. (inference)
+- Does an assistant do it when asked? No: it lies in the ear and in the second. (inference)
+
+### Can an outsider build it?
+Yes. An app may send its sound to wireless earphones in full quality while recording ("apps using the play-and-record category may also allow routing output to paired Bluetooth A2DP devices") and may ask for a particular microphone, so the phone's own microphone on the table can do the listening and the earphones keep cancelling. (verified, Apple's pages allowBluetoothA2DP and setPreferredInput; the combination was not tried.) The usual delay of wireless sound does not matter, because the cover is built from the last seconds and not laid on the same instant (inference). Nothing is kept: two seconds of sound live in memory (inference).
+
+**Why nobody has.** The knowledge sits with builders of offices, who sell loudspeakers in ceilings and protect the talker's secrets. For the listener it needed earphones that first take most of the voice away, and those became common only in the last years (inference).
+
+**Best argument against.** Music does it, with pleasure thrown in, and the Babble sound in the phone does perhaps most of it for nothing. A murmur of a voice still pulls at the ear; two of three groups that asked found it no less annoying. It opens the microphone on other people, which is hard to explain to them even if nothing is kept. A single test decides it: two people talking, earphones on, four covers (music, Babble, brown noise, this), and ask at once and again after a week.
+
+## 5. B. The dog that hears you (cells At work and The evening at home)
+
+**What it is.** A dog that is only a sound lies somewhere in your room, and it hears what you do: you open the crisps and paws come over the floor and somebody sits down and breathes; you sigh, and it sighs; the bell rings and it is up before you. There is nothing to feed, no screen and no score, and mostly it sleeps.
+
+**This is B18, widened by its missing half.** B18 walked beside you on the street, competed with your music, and died after "one walk" in the judges' eyes. At home it competes with nothing, and it lives off your own day, because it answers what really sounds.
+
+- New for it: Apple's listener names over 300 sounds live on the device. (verified) That it knows a packet, a door bell, a knock, a sigh is from memory. (inference)
+- The sound is what people miss. A photographer on her dead dog: "No tick-tick-tick of nails on laminate flooring. No metallic clang of collar against bowl. No BOOF at the postman ... The silence wasn't peaceful. It was awful." Her advice: "Record the bark ... when the house feels too still, you can press play." (verified, dogphotography.substack.com, 22 February 2026) Best Dog Sounds, 2017: "Do you miss your dogs and want to hear their sounds?", 4 US ratings (verified).
+- What this does not show: these are people who lost a real one, not people who want a made one. The earlier count stands: the one audio dog drew 47 US ratings in eight years.
+- Exists? Two web searches, GitHub (three wordings), the store (three of eight wordings answered): not found. Nearest: Talking Dog, 2008, 410 US ratings, repeats what you say with a picture; Bark Back, November 2026, 0 ratings, answers a real dog (verified). Guard-dog apps that bark at a noise exist by memory; the store refused that search.
+- **Best argument against.** The likeness fails at the first moment you look down. The phone must lie open and listening all evening on its charger, a small loudspeaker is not a dog by the sofa, and the first false alarm at the television's door bell is funny once. For somebody who has just lost a dog it may be cruel.
+
+## 6. C. You have been humming (cell At work, wonder)
+
+**What it is.** An old phone in the kitchen, or the computer you work at, pricks up its ears only at your own humming and whistling. In the evening it says: "'Dancing Queen', on and off since ten. And for a minute, near four, the tune of the ice-cream van."
+
+- Found: 74.6% of a Finnish survey sample hum, sing or talk aloud because of the tune in their head (verified, Williamson and others 2014, table; it does not say that they are unaware of it). Naming hummed tunes is a service for outsiders: ACRCloud, over a million songs (verified, its page).
+- Exists? Two web searches, GitHub (two wordings), one store search that answered: many apps name a tune when you hum at them on purpose; none was found that notices by itself. Two store wordings were refused.
+- Asked for by nobody that I found. **Best argument against.** Idle humming is out of tune, broken off and often no song at all, so most evenings it will say something wrong or nothing. A microphone open all day for a smile in the evening is a bad bargain. After two weeks you know your five tunes.
+
+## 7. The rain plays the piano: dropped
+Not found as a thing for one's own window (three searches, GitHub two wordings); nearest a student's wall instrument of 2016 at New York University played by projected drops. Dropped because a microphone behind glass hears a hiss and not drops (inference), and because it needs rain.
+
+## 8. Order, counts, and what refused
+Order: A, then B, then C at a distance. Only A rests on evidence that the wish is large and that the trick does something.
+Cells filled: 48 of 48. Web searches: 24. Pages opened by script and read: about 20; the shared page tool was not used.
+Refused: Apple's store search on about half the wordings (403), Wikipedia (too many requests), CNN's 2005 page on Babble (gone), hackster.io, eweek.com, mumsnet, ChatterBlocker's page, the thesis of 2018 at Gavle, Kim and de Dear 2013.
+Open: how Babble ended; what the Babble sound of iOS 26 does for a listener with noise-cancelling earphones; the whole text of US 11,074,902.
