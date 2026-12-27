@@ -48,3 +48,15 @@ What happened instead: at 14:52 MST on 26 December Beast used a usage reset and 
 ## How to build it
 
 Start from `workflows/wave-three.js`, which already chains the stages (researchers, judges, tests with a second test for survivors, panel, writer). Replace the eighteen jobs and their three templates with the registers above, written as a census: one line per row in the notes, the best six read in full, at most three handed back. Keep the house rules and the limit of twelve opened pages for each researcher. The dry run used for wave three is `workflows/tools/dry-run.js`.
+
+## What happened (26 December 2026, 15:14 to 20:31 MST)
+
+- **Run 1, 15:14 to 17:15 MST.** 35 researchers wrote down 6,042 prototypes, findings and patents and handed back 49 ideas. Two of the three patent readers handed back none. Three judges read all 49 and ranked 25 of them, which are nineteen different ideas, because some were handed in by two or three researchers.
+- **First tests, 17:17 to 17:35 MST.** Fresh researchers tested the best seven. All seven fell.
+- **Second half, 19:53 to 20:31 MST, after the session reset.** The other twelve ranked ideas were tested. I had planned five and added the seven below the cut, because the best seven had all fallen and the extra cost was small. Two ideas had a second test. A panel of three judged all nineteen against the four standing candidates, and a writer drafted the outcome.
+- **Result.** No new idea passes. The panel let the four standing candidates pass again: Talk that melts, Since when? and the pictures you are not in with all three judges, The room that dings with two of three. The outcome is `research/wave4-outcome.md`, and the report has a new Part 10.
+- **Cost.** About 95 points of the session figure, 80 in one window and 15 in the next, and 17 of the weekly figure, my own work included. The estimate told to Beast before the start was 35 and 6.
+- **People.** 62 researchers and judges and one writer, and afterwards two checkers of the updated report (`workflows/wave-four-check.js`).
+- **The check, 20:41 to 20:45 MST, and the corrections, to 20:59 MST.** One checker compared every number of the new parts with the records, and one read the whole report for plain language, for what the brief asks and for anything about the person that does not belong in a public file. They made 55 remarks. Every remark that changes a fact was looked up in the records and held. All are corrected in the report, which lists the main ones at its end. `workflows/tools/wave-four/apply_check_fixes.py` holds the edits.
+- **Tools added on the way.** `workflows/tools/wave-four/replay-wave-four.js` runs a finished run again from its record without asking any researcher, which is how the number of ideas to test was raised from twelve to nineteen. `update_report.py` and `part10.md` in the same folder are the edits made to the report.
+

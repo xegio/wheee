@@ -9184,3 +9184,4 @@ Every source read during the run, in the order it was first read, with its title
 - [Turn Photos Into Wordle Puzzles with AI (summary post)](https://localguy-theta.vercel.app/posts/ai-photo-to-wordle-browser-inference/)
 - [Gemini introduces Personal Intelligence (Google)](https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence/?hl=es)
 - [Pholu on Google Play](https://play.google.com/store/apps/details?id=com.pholu.app)
+- [Apple Podcasts, the listing of one programme, opened to see whether it is published as an ordinary podcast (its name is left out of this public log)](https://podcasts.apple.com/)

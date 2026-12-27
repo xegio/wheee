@@ -71,7 +71,7 @@ WHAT TO CHECK
 - "The longest records are two to eight weeks with six to twenty people, often paid, and one designer's own household."
 - The panel's verdicts on the four standing candidates (S1 Talk that melts, S2 Since when?, S3 The room that dings, S5 Get back the pictures you are not in), the totals of twelve, eleven and nine, "All twelve judges of four panels put it first" as far as the new panel goes, the scores quoted for the new panel, and the listening test as the three judges describe it.
 - The three walls and the paragraph on what a record of real people was worth: is each example true to the records.
-- The bullet in Part 6 about the second wave's instructions: do the two jobs mention sleep or medicine; does the sleep-trial job in wave-four.js contain the quoted phrase and tell its researcher to leave the melting idea alone.
+- The bullet in Part 6 about the second wave's instructions: does it describe the jobs in workflows/invent.js correctly (this clause was reworded after the run, because the repository is public); does the sleep-trial job in wave-four.js contain the quoted phrase and tell its researcher to leave the melting idea alone.
 
 WHAT TO HAND BACK
 Every statement that the records contradict ("wrong"), that you could not find in any record ("unsupported"), or that a careful reader would misunderstand ("misleading"). Quote the report's words exactly, say what the record says and where, and propose a short corrected wording. Do not report matters of style. If a statement is right, do not list it. Write down what you checked, row by row, in your notes file round-two/research/wave4-check/facts.md.

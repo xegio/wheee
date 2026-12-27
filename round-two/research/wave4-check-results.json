@@ -1,0 +1,457 @@
+{
+ "note": "Shortened on 27 December 2026 before it was first committed: remarks 1 to 5 of the reader and parts of remarks 1 and 5 of the facts checker quoted or discussed wording about the person who asked for the report, and this repository is public. Everything else is as the two checkers returned it.",
+ "facts": {
+  "notes_file": "/home/user/wheee/round-two/research/wave4-check/facts.md",
+  "checked": "I compared all 19 rows of the Part 10 table, cell by cell, with the 21 test records, the ideas as first written and the three judges' verdicts. I also checked the one-page summary, points 5 and 7 of Talk that melts, the notes above the entries and rankings, and the two Part 6 bullets. These counts hold: 35 researchers (27, 5, 3), 6,042 rows, 49 ideas, two patent readers with none and their reasons, 21 tests, the row order, every near-miss and tested-twice note, the totals 12/12/11/9, and the panel's scores for the pick. The figure 63 holds only if the writer of the outcome file is counted. For \"about two thirds exist\" I counted 13 of 19: X45, X6, X5, X47, X46, X34, X11, X9, X18, X26 and X10 (these two as patents), X32 and X29; X20, X12 and X4 exist only in part, and X1, X8 and X7 do not. reading-log.md lists Android's page \"Capture video and audio playback\" (line 4610),. One further check, of wording in Part 6 about the person, is left out of this file. I did not check usage figures, what was said to the person and when, or the counts of earlier waves.",
+  "problems": [
+   {
+    "where": "Part 6, bullet \"What you said about the pick, after it was made\"",
+    "quote": "[The sentence in Part 6 on who invented the pick. Shortened here.]",
+    "kind": "misleading",
+    "what": "The record names a third second-wave researcher who wrote down the same idea independently. research/invent-ideas.md under B72 and research/invent/dev-creative.md line 54 say \"Two colleagues wrote the same idea down independently (need-night-tired.md, idea 2; dev-app-sound.md, idea 1)\". One first judge also wrote \"Three inventors reached it separately\" (judge-results.json). The paragraph named only two, so the omission matters. [Shortened: part of this remark concerned the person.]",
+    "severity": "must fix",
+    "fix": "Say that three researchers wrote the idea down and that two of them handed it in. [Shortened.]"
+   },
+   {
+    "where": "Part 10, \"Why they fell: three walls\", first bullet",
+    "quote": "The researcher who proposed each one had searched and found nothing, and a second researcher found it.",
+    "kind": "wrong",
+    "what": "This is not true of \"each one\". In wave4-results-all-ranked.json the proposing researchers themselves named the existing thing for several ideas: PhotoClock in Apple's store (X6), Mapbox and two bending maps of 2026 (X5), Google's Nest Hub, which does \"the core of it\" (X9, X30), Muse (X11) and the museum's service (X34). The testers added new finds for others, such as the 2015 app and Apple's patent (X45), the 1995 patent (X47), the alarm apps (X46), SoundSelf (X18), the 2014 app (X32) and the browser add-on (X29).",
+    "severity": "must fix",
+    "fix": "\"For about half of these the proposing researcher had searched and not found it, and a second researcher did. For the others the first researcher had already named the older version.\""
+   },
+   {
+    "where": "Part 3, paragraph \"After the fourth wave the pick stands again\"",
+    "quote": "Each says that the choice is by margin and not by strength",
+    "kind": "wrong",
+    "what": "Only the doubter says this: \"The pick is by margin, not by strength\" (wave4-test-results.json, panel, doubter, overall_why). The person judge says that the confidence is \"modest, 4 of 10\". The brief judge says that \"its weakness is that no real person has tried it\" and lets it pass without a reservation.",
+    "severity": "must fix",
+    "fix": "\"One of them says that the choice is by margin and not by strength, all three point out that nobody has tried it, and each named nearly the same listening test\""
+   },
+   {
+    "where": "One-page summary, \"How the search was done\"; also Part 10, \"Is the search finished?\"",
+    "quote": "6,042 things that were tried with real people",
+    "kind": "wrong",
+    "what": "The 6,042 include 481 rows from the three patent readers (146 + 156 + 179), which are patents and press items about things never shipped, and 331 trial findings (69 + 62 + 65 + 64 + 71). Part 10 itself correctly says \"6,042 prototypes, findings and patents\". The same slip is in \"looked only where real people had already tried things\" and \"looked only in places where real people had already used the thing\".",
+    "severity": "must fix",
+    "fix": "\"6,042 research prototypes, trial findings and patents\" in both places. Where the report says \"only\": \"looked at things research teams had tried with people, at trial findings, and at patents never shipped\""
+   },
+   {
+    "where": "Part 6, bullet \"The fourth wave.\"",
+    "quote": "The registers were chosen by where records of real people exist, and not by subject.",
+    "kind": "misleading",
+    "what": "The five trial jobs in workflows/wave-four.js are divided by subject: mood, memory, closeness, sleep and the senses. The late Media Lab job also names \"the work on dreams and sleep\". [One sentence left out here: it concerned the person.] The three patent registers were not chosen for records of real people either.",
+    "severity": "must fix",
+    "fix": "\"The registers of prototypes were chosen by where records of real people exist. The five on trials were divided by subject, and one of the five was sleep.\""
+   },
+   {
+    "where": "Part 10, \"What a record of real people turned out to be worth\"",
+    "quote": "The longest records are two to eight weeks with six to twenty people, often paid, and one designer's own household.",
+    "kind": "wrong",
+    "what": "Two errors. The six people are those of SoundSignaling, whose trial lasted ten days and not two weeks (t15-x10); the smallest trial of two weeks or more had eight people (t14-x26). And a longer record is left out: the second source of The other window is a trial in seven inside offices over 16 weeks (t18-x12, studies; also the idea's own record).",
+    "severity": "should fix",
+    "fix": "\"Most of the longer trials ran two to eight weeks with eight to twenty people, some of them paid. Longer still were one in seven offices for 16 weeks and one designer's own household for more than three years.\""
+   },
+   {
+    "where": "Part 10, \"Research teams do not say why they stopped\"; also table, row Send me rain",
+    "quote": "The clearest case is the museum's text message service, which closed over the cost of each message, and that cost could have been avoided even then.",
+    "kind": "misleading",
+    "what": "The closing notice says that running a short code that received over 6 million texts \"is expensive\", and it gives a second reason: \"the first priority for all our digital experiences is to encourage and/or enhance IRL encounters with art\". The tester stresses that the idea had left this second cause out (t08-x34, history and origin_check), and the doubter repeats both. A change of priorities could not have been avoided by using another channel.",
+    "severity": "should fix",
+    "fix": "\"...which closed, in its own words, because the text number was expensive and because visits to the museum came first. The cost could have been avoided even then.\""
+   },
+   {
+    "where": "Part 10, table, row Send me rain; and \"What a record of real people turned out to be worth\"",
+    "quote": "The two with a large public, the museum's service and the caller pictures, look like a fashion, as far as their own figures show: a burst and then a thin line.",
+    "kind": "misleading",
+    "what": "For the museum the record also shows an \"even\" volume after the first burst and a second viral wave in January and February 2020, just before it was switched off (t08-x34, need_evidence and history). So \"A public success that faded\" is not the full story. For Facetones no curve of use exists: downloads doubled to 2 million while weekly advertising went from 3.7 to 2.5 million, and \"no active-user figure\" was found (t02-x45).",
+    "severity": "should fix",
+    "fix": "\"The museum's service had a burst, then a thin even line, then a second burst just before it closed. For the caller pictures only a hint exists: downloads doubled while the advertising shown did not grow.\" In the table: \"A public success that came in bursts.\""
+   },
+   {
+    "where": "Part 10, table, row A different picture at every call",
+    "quote": "Apple patented the idea in 2010.",
+    "kind": "wrong",
+    "what": "US 8,331,916 was filed on 31 August 2010 and granted on 11 December 2012 (t02-x45, nearest).",
+    "severity": "should fix",
+    "fix": "\"Apple applied for a patent on the idea in 2010 and was granted it in 2012.\""
+   },
+   {
+    "where": "Part 10, table, row The alarm you beat",
+    "quote": "Japanese trials of waking by yourself, 2010 to 2014. In the one read in full, 11 students for one week.",
+    "kind": "wrong",
+    "what": "The tester read three Japanese papers in full (t06-x46, studies): the home trial with 11 students, a laboratory trial with 15 men over two nights (Aritake 2012) and a five-year questionnaire of 362 students. The home trial had one week of waking by oneself and one week of being woken.",
+    "severity": "should fix",
+    "fix": "\"Japanese trials of waking by yourself, 2010 to 2014. In the one home trial read in full, 11 students, one week by themselves and one week woken by a call.\""
+   },
+   {
+    "where": "One-page summary, \"No second passes\" under Tried but failed",
+    "quote": "From the fourth wave the nearest are \"Your own life between the songs\" (ten seconds of sound from your own old videos, now and then between two songs) and \"Where is that?\"",
+    "kind": "unsupported",
+    "what": "The first is supported. \"Where is that?\" is not among the nearest of this group: the person judge ranks it fifth of six, the brief judge sixth and last, and the doubter puts it in the other group, as fourth of never done (wave4-test-results.json, panel, rankings). \"The message that joins the song\" is also a near miss for all three and is in this group for all three. The person judge puts \"This hour, before\" second.",
+    "severity": "should fix",
+    "fix": "Name \"Your own life between the songs\" and \"The message that joins the song\" here. Mention \"Where is that?\" as a near miss that one judge would count as never done."
+   },
+   {
+    "where": "One-page summary, bullet \"The fourth wave looked where real people had already tried things\"",
+    "quote": "Fresh researchers tested the nineteen that the judges ranked and read each original study at its source.",
+    "kind": "wrong",
+    "what": "Not each. The 2019 footsteps study was read only as an abstract and the 2015 one through an extraction (t10-x4). The CHI 2018 map paper was closed, and only parts of the thesis were read (t04-x5). The two window studies from Washington were read as abstracts (t18-x12), as were two of the waking trials (t06-x46). Facetones has no study at all.",
+    "severity": "should fix",
+    "fix": "\"...and went back to the original studies and patents, most of them read in full and some only in part or as an abstract.\""
+   },
+   {
+    "where": "One-page summary, same bullet",
+    "quote": "About two thirds already exist in some form, and in the rest the study shows less than was claimed.",
+    "kind": "misleading",
+    "what": "The two thirds are right (13 of 19 by my count). The rest did not all fall for that reason. \"The other window\" fell because it was never offered to anyone and a camera app does the parts; its quotations were found accurate (t18-x12). \"Your own life between the songs\" fell mainly because nothing failed and the obstacle came from another team (t01-x1).",
+    "severity": "small",
+    "fix": "\"...and most of the rest rest on a study that shows less than was claimed, or on a trial that never failed at anything.\""
+   },
+   {
+    "where": "Part 10, \"What was not covered\", third bullet",
+    "quote": "The patent readers could not open Google Patents, Justia or Espacenet from this machine. They worked from the American patent office's own search and from an open copy of about one patent in six.",
+    "kind": "wrong",
+    "what": "This describes two of the three readers. The reader of Apple's patents built the register from news sites, mainly MacRumors, Cult of Mac and Engadget, plus Hacker News titles (wave4/patents-apple.md and seed_findings), and sorted most rows by title or news story. Google Patents was not wholly closed either: that reader used a stored copy of one page, and the makers' reader opened five patent pages.",
+    "severity": "should fix",
+    "fix": "\"The patent readers were mostly refused by Google Patents, Justia and Espacenet. The reader of Apple's patents worked from news sites, one from the American patent office's own search, and one from an open copy of about one patent in six.\""
+   },
+   {
+    "where": "Part 10, \"What was done\", last paragraph; Part 6, bullet \"The fourth wave.\"",
+    "quote": "In all 63 researchers and judges worked on the wave",
+    "kind": "wrong",
+    "what": "35 researchers + 3 first judges + 21 tests + 3 final judges = 62. The 63rd is the writer of the outcome file (the last agent call in workflows/wave-four-test.js, which wrote wave4-outcome.md). A reader who adds up the paragraph gets 62.",
+    "severity": "small",
+    "fix": "\"In all 62 researchers and judges and one writer worked on the wave\""
+   },
+   {
+    "where": "Part 10, table, row Your own life between the songs; repeated in \"Read in full, the studies show less than was claimed\"",
+    "quote": "a sound means little to someone who took no part in recording it",
+    "kind": "misleading",
+    "what": "The makers wrote more carefully: \"if one wasn't actively engaged (or focused) in the act of recording, its value as a memory cue seems to diminish\" (t01-x1, origin_check).",
+    "severity": "small",
+    "fix": "\"a sound seems to lose value as a memory for someone who took no part in recording it\""
+   },
+   {
+    "where": "Part 10, \"Research teams do not say why they stopped\"",
+    "quote": "For hardly any of the nineteen did the makers say why the work ended.",
+    "kind": "missing",
+    "what": "True as worded, but there is a second stated case among the nineteen. The company behind Facetones sold it \"to sharpen focus on patent suits\" (TechCrunch, 2 January 2014, in t02-x45 history and wave4-tests/t02-x45.md; the first researcher calls this cause \"well sourced\"). The table gives only the date of the sale and not the reason.",
+    "severity": "small",
+    "fix": "Add: \"The other is the caller pictures: the company sold them, by press reports, to concentrate on patent suits, which nothing today changes.\""
+   },
+   {
+    "where": "Part 10, table, row The other window",
+    "quote": "A designer's own home in London, from 2005, for more than three years.",
+    "kind": "wrong",
+    "what": "2005 is the year of the essay, written after about six months of living with it. The test record gives \"about 2004 to at least 2008\" (t18-x12, history).",
+    "severity": "small",
+    "fix": "\"A designer's own home in London, from about 2004, for more than three years.\""
+   },
+   {
+    "where": "Part 10, table, row Walk as someone else",
+    "quote": "Studies in London and Madrid, 2015 to 2026, with 22 to 84 people, for minutes at a time.",
+    "kind": "misleading",
+    "what": "The makers' 2026 study in Paris had 12 people and is left out. It is also the one recent study in which the light steps did beat ordinary steps (p = .015), and it bears on the next cell, \"small or absent\" (t10-x4, origin_check and studies).",
+    "severity": "small",
+    "fix": "\"Studies in London, Madrid and Paris, 2015 to 2026, with 12 to 84 people, for minutes at a time.\""
+   },
+   {
+    "where": "Part 10, table, row Your music breathes slower than you",
+    "quote": "BrightBeat, MIT, 2016 to 2019: 32 people, one session.",
+    "kind": "misleading",
+    "what": "BrightBeat (2016 and 2017) had the 32 people and used white noise. The 2019 study with a composed piece was a separate one with 19 other people (t19-x29, studies). The next cell speaks of both sounds.",
+    "severity": "small",
+    "fix": "\"BrightBeat, MIT, 2016: 32 people, one session. A music study of 2019: 19 people, one session.\""
+   },
+   {
+    "where": "Part 10, table, row The road becomes the sea",
+    "quote": "Listening trials in Sweden (2016, 90 students) and Finland (2024, 290 people online).",
+    "kind": "misleading",
+    "what": "Under the heading \"Who tried it with people\" a reader will think that people heard traffic turned into sea. The Swedish students heard a synthetic noise called either a waterfall or machinery, and \"the sound was not traffic\". In Finland one fixed mix of motorway and beach was given two names (t05-x47, studies).",
+    "severity": "small",
+    "fix": "Add: \"Both gave one sound two different names. Neither turned live traffic into waves.\""
+   }
+  ],
+  "verdict": "Yes, once the five \"must fix\" items are corrected: the inventors of the pick, who had found each existing thing, what the judges said about margin, what the 6,042 are, and how the registers were chosen. No new idea passing, the panel's verdicts and totals, and nearly all numbers in the table agree with the records."
+ },
+ "reader": {
+  "notes_file": "/home/user/wheee/round-two/research/wave4-check/reader.md",
+  "checked": "I read all 450 lines of the report once from top to bottom and held it against the seven points, the summary rule, the privacy rule and the plain-language rule. The summary is 917 words without table bars; it names all four counted candidates, both rankings and the pick. I compared about 20 repeated numbers: scores, passes (12, 12, 11, 9), rankings, 6,042, 35,886, 116, 21 tests and the glasses counts agree, and four do not add up for a reader. Where a count did not add up I looked it up in the stored records (six result files, the wave four plan and outcome file, one instruction file), and I read all twelve judges' picks and tests. No web search was made and nothing but my notes file was written.",
+  "problems": [
+   {
+    "where": "Part 6, last bullet (What you said about the pick, after it was made)",
+    "quote": "[Left out.]",
+    "kind": "personal",
+    "severity": "must fix",
+    "what": "[Left out of this file, because this repository is public. The remark was about wording in Part 6 that concerned the person who asked for the report. It was acted on.]",
+    "fix": "[Left out.]"
+   },
+   {
+    "where": "Part 6, fourth bullet (Does any candidate resemble any of that?)",
+    "quote": "[Left out.]",
+    "kind": "personal",
+    "severity": "must fix",
+    "what": "[Left out of this file, because this repository is public. The remark was about wording in Part 6 that concerned the person who asked for the report. It was acted on.]",
+    "fix": "[Left out.]"
+   },
+   {
+    "where": "Part 6, fourth bullet",
+    "quote": "[Left out.]",
+    "kind": "personal",
+    "severity": "should fix",
+    "what": "[Left out of this file, because this repository is public. The remark was about wording in Part 6 that concerned the person who asked for the report. It was acted on.]",
+    "fix": "[Left out.]"
+   },
+   {
+    "where": "Part 6, third bullet (What I could see without looking for it)",
+    "quote": "[Left out.]",
+    "kind": "personal",
+    "severity": "should fix",
+    "what": "[Left out of this file, because this repository is public. The remark was about wording in Part 6 that concerned the person who asked for the report. It was acted on.]",
+    "fix": "[Left out.]"
+   },
+   {
+    "where": "Part 6, third bullet against the last bullet",
+    "quote": "[Left out.]",
+    "kind": "inconsistent",
+    "severity": "must fix",
+    "what": "[Left out of this file, because this repository is public. The remark was about wording in Part 6 that concerned the person who asked for the report. It was acted on.]",
+    "fix": "[Left out.]"
+   },
+   {
+    "where": "Part 10, What it cost",
+    "quote": "From your reset at 14:52 MST to the end of the last run at 20:31 MST the wave took about 95 points of the session figure, 80 in one window and 15 in the next, and 17 of the weekly figure, my own work included.",
+    "kind": "personal",
+    "severity": "should fix",
+    "what": "It shows a stranger how much of a private account was used and when the person acted, and \"MST\" (also in line 3) points to where the person lives. It is also 45 words long and full of terms that are explained nowhere: \"points\", \"session figure\", \"window\", \"the thread's own model\".",
+    "fix": "\"It cost nearly three times what I had told you. I said so when I saw it and spread the work so that you stayed below your limits. The figures are in the thread.\" In line 3 give the time in UTC only."
+   },
+   {
+    "where": "Part 10, What was not covered, first bullet",
+    "quote": "The other 24 of the 49 ideas were ranked by no first judge and were not tested.",
+    "kind": "inconsistent",
+    "severity": "must fix",
+    "what": "The same part says \"Three judges read all 49 and ranked nineteen\", and 49 less 19 is 30. The record (wave4-results.json, \"ranked\"; wave4-outcome.md, first paragraph) shows that 25 of the 49 were ranked and that these come down to 19 different ideas, because some researchers found the same thing. The report never says so.",
+    "fix": "In \"What was done\": \"Three judges read all 49 and ranked 25 of them, which are nineteen different ideas because some were found twice.\" The 24 is then clear."
+   },
+   {
+    "where": "One-page summary, My pick; also Part 1, Talk that melts, point 4",
+    "quote": "Four researchers in turn tried to prove that it exists, and none found it.",
+    "kind": "misleading",
+    "severity": "must fix",
+    "what": "Three did. The record of the fourth (finalists-results.json, b72-evidence, where_looked) says \"Existence was not searched again, as instructed.\" That researcher read the studies. Point 4 itself describes only a first, second and third researcher, so a careful reader also sees three against four. This sentence is the main support for \"never done\".",
+    "fix": "\"Three researchers in turn tried to prove that it exists, and none found it. A fourth read the studies behind it.\" Correct it in both places."
+   },
+   {
+    "where": "Part 1, The room that dings, point 4",
+    "quote": "Three researchers. None found the whole thing.",
+    "kind": "misleading",
+    "severity": "must fix",
+    "what": "Same fault. One of the three (finalists-results.json, b33-evidence, where_looked) says: \"As instructed, whether the thing exists was not searched again\". Only two search records are shown below the sentence.",
+    "fix": "\"Two researchers searched for it and neither found the whole thing. A third read the studies.\""
+   },
+   {
+    "where": "Part 1, The room that dings, point 4, First researcher",
+    "quote": "because Google Play could not be searched as a sto…",
+    "kind": "missing",
+    "severity": "should fix",
+    "what": "The record of where the search looked is cut off in the middle of a word, for a candidate that counts.",
+    "fix": "Finish the sentence from the record, for example \"could not be searched as a store.\""
+   },
+   {
+    "where": "Part 2, Get back the pictures you are not in, point 4",
+    "quote": "*Where the researchers looked:* three researchers; their records are in `research/tests-outcome.md`.",
+    "kind": "missing",
+    "severity": "should fix",
+    "what": "The person asked for \"what exists or was tried, and where you looked\". This is the only counted candidate that answers with a file name alone.",
+    "fix": "Add one or two sentences: which stores, which languages, how many searches, and what could not be opened."
+   },
+   {
+    "where": "Part 2, Get back the pictures you are not in, point 5",
+    "quote": "Both earlier products died because other people had to join, so the difference touches the cause.",
+    "kind": "misleading",
+    "severity": "should fix",
+    "what": "Point 4 just above gives Facebook's stated reason as \"people weren't using it\". That others had to join is reported for PicSee only. For Facebook Moments it is the writer's reading, given as a fact, and the whole \"tried but failed\" claim rests on it.",
+    "fix": "\"PicSee died because other people had to join. I believe the same held for Facebook Moments, but its owner said only that people were not using it.\""
+   },
+   {
+    "where": "Part 1, Since when?, points 4 and 7",
+    "quote": "New 5. Use 3. Build 5, for the face only.",
+    "kind": "missing",
+    "severity": "should fix",
+    "what": "The other two \"never done\" entries have a line \"How sure I am that it is new\" with the reason. This one has only the number, so the reader cannot see why a \"never done\" idea gets 5. The judges' own score was 6.",
+    "fix": "Add: \"How sure I am that it is new: 5 out of 10, because ...\" with the reason from the first report."
+   },
+   {
+    "where": "One-page summary, bullet The simple form of Talk that melts; also point 5 (\"this form needs no permission from the phone's maker or from any other app\")",
+    "quote": "**The simple form of Talk that melts needs nobody's permission.** Ordinary podcasts are open to any player, so the app can play the programme itself and melt what it plays.",
+    "kind": "misleading",
+    "severity": "must fix",
+    "what": "Two things are stated as facts that are the writer's judgment. An iPhone app from the store still has to be let in by Apple, and whether a maker of a podcast minds a changed version is not discussed. \"Can melt what it plays\" sounds proven, while point 5 says of the melt \"inference, untested\".",
+    "fix": "\"The simple form does not depend on any other app. Ordinary podcasts can be fetched by any player. That the words can be melted well while the voice stays is my expectation and not yet tried. On an iPhone, Apple still checks every app before it enters the store.\""
+   },
+   {
+    "where": "Part 1, Talk that melts, point 5",
+    "quote": "Nothing stopped anyone from building it years ago. What is newer is that speech tools on the phone can now find where words and syllables begin, which should let the melt keep the voice (inference, untested).",
+    "kind": "misleading",
+    "severity": "should fix",
+    "what": "The first sentence is a judgment sold as a fact, and it pulls against the second. The point is headed \"Why it could work now\", and the reader ends up unsure whether anything has changed.",
+    "fix": "\"As far as I can judge, a rough version could have been built years ago. What is newer is ... So 'why now' is weak for this idea: it seems to have been missed and not blocked.\""
+   },
+   {
+    "where": "Whole report, first met in the one-page summary",
+    "quote": "about 260 researchers and judges in all",
+    "kind": "misleading",
+    "severity": "should fix",
+    "what": "Nowhere does the report say that the researchers and judges are runs of an AI program and not people. A plain reader will picture 260 persons and twelve independent human judges. In a report whose main weakness is \"no real people\", this matters.",
+    "fix": "Add once at the top: \"'Researchers' and 'judges' in this report are separate runs of an AI program, each working alone. They are not people, and judges of the same kind may share the same blind spots.\""
+   },
+   {
+    "where": "Part 3, first paragraph against The test that would decide it",
+    "quote": "twelve to twenty people who already fall asleep to talk, two or three weeks at home with their own programme",
+    "kind": "inconsistent",
+    "severity": "should fix",
+    "what": "Further down the same part says: \"twenty people who already sleep to talk, alternating nights against a plain fade for two weeks, and a free choice in the third week\". Part 10 then points to \"the same test, which is in Part 3\". The second text carries no mark that it is older, so the reader cannot tell which size and length is meant.",
+    "fix": "Keep one description: \"twelve to twenty people, two weeks of alternating nights, then a third week of free choice\", and refer to it from the other places."
+   },
+   {
+    "where": "Part 1 and Part 2, headings of the nearest misses",
+    "quote": "### Nearest to a fifth place, not counted: the dog that is only a sound",
+    "kind": "inconsistent",
+    "severity": "should fix",
+    "what": "The group now has three, and the summary says \"No fourth or fifth passes\" and names \"Half an ear\" first. In Part 2 the heading \"Nearest to a fourth and fifth place, not counted\" lists \"Your own page\" and \"Called It\", while the summary names four other ideas as nearest to second place. Neither section is marked as morning text.",
+    "fix": "Put one line under each heading: \"Written in the morning, when the list was longer. The nearest today are named in the summary.\""
+   },
+   {
+    "where": "One-page summary, Tried but failed, against Part 10, table",
+    "quote": "From the fourth wave the nearest are \"Your own life between the songs\" (ten seconds of sound from your own old videos, now and then between two songs) and \"Where is that?\"",
+    "kind": "inconsistent",
+    "severity": "small",
+    "what": "Part 10 says \"All three judges call it a near miss\" of three ideas: these two and \"The message that joins the song\". The third is missing here. The sentence is also 45 words long.",
+    "fix": "Add the third idea, or write \"two of the three nearest\". Give each idea its own short sentence."
+   },
+   {
+    "where": "Part 10, What was done, and Part 9",
+    "quote": "In all 63 researchers and judges worked on the wave",
+    "kind": "inconsistent",
+    "severity": "small",
+    "what": "The numbers in the text add up to 62 (35 researchers, 3 judges, 21 tests, 3 judges). In Part 9 \"In all 51\" stands against 18 + 3 + 22 + 6 = 49. The missing ones seem to be the writers of the outcome files, whom the report does not count aloud.",
+    "fix": "\"... and one more wrote the outcome file, which makes 63.\" In Part 9: \"... and two wrote the outcome files, which makes 51.\""
+   },
+   {
+    "where": "One-page summary, both tables",
+    "quote": "| Different now | Use | Build |",
+    "kind": "hard to read",
+    "severity": "should fix",
+    "what": "The columns \"New\", \"Use\", \"Build\" and \"Different now\" hold bare numbers and are not explained at the tables. Under \"Different now\" a reader expects words and finds \"6\".",
+    "fix": "One line above the first table: \"The numbers are my confidence from 1 to 10 that it is new, that people would use it and that it can be built.\" In the second table: \"Truly changed (1 to 10)\"."
+   },
+   {
+    "where": "One-page summary, How firmly each one stands",
+    "quote": "Talk that melts and the pictures you are not in passed twelve times of twelve, Since when? eleven times and The room that dings nine. I count only what most of the judges let pass.",
+    "kind": "hard to read",
+    "severity": "small",
+    "what": "\"Passed\" is not explained. The reader does not know what a judge decides.",
+    "fix": "\"Twelve judges were asked of each idea whether it honestly meets your brief. All twelve said yes to Talk that melts and to the pictures, eleven to Since when? and nine to The room that dings.\""
+   },
+   {
+    "where": "One-page summary, first step",
+    "quote": "the melt against a plain fade, then a free choice",
+    "kind": "hard to read",
+    "severity": "small",
+    "what": "\"The melt\" and \"a plain fade\" are the writer's shorthand and are not explained in the summary.",
+    "fix": "\"some nights the words dissolve, other nights the sound just gets slowly quieter, and at the end each person chooses\"."
+   },
+   {
+    "where": "One-page summary, How the search was done",
+    "quote": "A census of 35,886 dead products and wishes, 116 newly invented ideas in two waves, 6,042 things that were tried with real people and 49 ideas drawn from them, and about 260 researchers and judges in all, of whom 109 tried to prove that the best ideas already exist, or read their history and their studies.",
+    "kind": "hard to read",
+    "severity": "should fix",
+    "what": "56 words without a verb. \"Census of wishes\" is odd, and the report never says what the first and second waves were, although it speaks of a third and a fourth. \"Tried with real people\" is also too much for all 6,042: Part 10 says they include patents that were never built.",
+    "fix": "\"First I listed 35,886 dead products and unmet wishes. Then 116 new ideas were invented, in two rounds. Last came 6,042 prototypes, trial findings and patents, which gave 49 more ideas. The best were then checked one by one.\""
+   },
+   {
+    "where": "One-page summary, length",
+    "quote": "## One-page summary",
+    "kind": "hard to read",
+    "severity": "small",
+    "what": "It is 917 words plus two tables, at the top edge of one page. The bullet on the fourth wave and \"How the search was done\" repeat Part 10.",
+    "fix": "Cut the fourth wave bullet to two sentences: \"The fourth wave tested nineteen ideas that others had tried with people. All nineteen fell; most already exist.\""
+   },
+   {
+    "where": "Part 10, What was done, first bullet",
+    "quote": "The registers were: the main conference on people and computers, in four periods from 2000 to 2026, and its short papers and demonstrations; the conferences on everyday computing, on new ways of handling a computer, on working together",
+    "kind": "hard to read",
+    "severity": "should fix",
+    "what": "One list of 112 words. \"Register\" is not explained (it means a source list), nor is \"MIT\".",
+    "fix": "\"Twenty-seven read research prototypes: the papers of about a dozen conferences on how people use computers, work published in Japanese, Korean and Chinese, company and university laboratories, and trials by broadcasters and museums. The full list is in the plan.\""
+   },
+   {
+    "where": "Part 10, table, rows This hour, before; The map where near means quick; The message that joins the song; Your own life between the songs",
+    "quote": "The obstacle its makers named had gone by 2021 and nobody built it.",
+    "kind": "hard to read",
+    "severity": "should fix",
+    "what": "Four rows speak of an \"obstacle\", \"the computing problem\" or \"the iPhone system of 2023 that was said to make the difference\" and never say what it was. A reader of this report alone cannot follow why the idea fell.",
+    "fix": "Name the obstacle in three or four words in each row, from the tester's record."
+   },
+   {
+    "where": "Part 10, Why they fell, first bullet",
+    "quote": "The researcher who proposed each one had searched and found nothing, and a second researcher found it.",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "It is said of \"about two thirds\" without exception, and \"each one\" can be read as all nineteen. The table itself says of some that only parts or a patent were found.",
+    "fix": "\"Often the researcher who proposed an idea had found nothing, and a second one then found it.\""
+   },
+   {
+    "where": "Part 10, What a record of real people turned out to be worth, against How I read your two groups",
+    "quote": "Under your brief it also moves the idea into \"tried but failed\", where it then needs a named cause of death that has since gone.",
+    "kind": "inconsistent",
+    "severity": "small",
+    "what": "Earlier in the same part an idea drawn from a trial finding counts as \"never done\", and the reading is called \"my reading of your brief\". Here it is given as what the brief itself does.",
+    "fix": "\"By my reading of your brief, a prototype tried with people belongs in 'tried but failed', and then it needs a named cause that has since gone.\""
+   },
+   {
+    "where": "Part 6, last bullet",
+    "quote": "They were not, and here is the trail.",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "That the candidates were not weighted is the writer's own claim about itself, given as a fact. The bullet above says \"I may be biased without knowing it\".",
+    "fix": "\"I do not believe they were.\""
+   },
+   {
+    "where": "Head of the report",
+    "quote": "None of the four candidates has been tried on real people.",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "The report says that Facebook Moments and PicSee were used by the public and that the heart of The room that dings was tried on 11 adults. A reader will stumble.",
+    "fix": "\"None of the four has been tried on real people in the form described here.\""
+   },
+   {
+    "where": "Part 2, Get back the pictures you are not in, point 3",
+    "quote": "the lake in 2023, your father's seventieth, a wedding",
+    "kind": "personal",
+    "severity": "small",
+    "what": "The other counted entries with invented detail say \"(A made-up example.)\". This one does not, so a stranger may take the father, the sister and the dates for the person's own family.",
+    "fix": "Add \"(A made-up example.)\" at the end of the point."
+   },
+   {
+    "where": "End of Part 10",
+    "quote": "What the four candidates lack is a trial with real people, and that is a step for after you have chosen.",
+    "kind": "missing",
+    "severity": "must fix",
+    "what": "The report has no clear closing statement that the choice is now the person's and that nothing has been started. This half sentence is the only trace, and a file list follows it.",
+    "fix": "Add as a last short section: \"The choice is now yours. You can take one of the four, or none. I have designed and built nothing, and I will start nothing, not even the listening test, until you say so.\""
+   },
+   {
+    "where": "Head of the report, second line",
+    "quote": "Everything else stands as written in the morning.",
+    "kind": "inconsistent",
+    "severity": "small",
+    "what": "The list of evening changes leaves out the third reason for the pick in Part 3 (\"first as a player for open podcasts and your own files, which needs nobody's permission\"), which follows the evening rewrite of point 5.",
+    "fix": "Add \"one reason in Part 3\" to the list of what is new."
+   }
+  ],
+  "verdict": "Yes, once the \"must fix\" items are corrected: the privacy leaks in Part 6, the two overstated counts of researchers who searched for the idea, the 24 against 30, the claim that nobody's permission is needed, and the missing closing statement that the choice is the person's. All seven points are present for all four counted candidates, though three of the entries have a thin or broken spot, and the scores, rankings and pick agree throughout."
+ }
+}
