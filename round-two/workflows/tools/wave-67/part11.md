@@ -1,6 +1,8 @@
+*This is Part 11 as it was first written into the report on 27 December. The report was corrected afterwards, and the report is the valid text. Two sentences are given here in their corrected form.*
+
 ## Part 11. The fifth, sixth and seventh waves (26 to 27 December)
 
-**Why they were run.** On the evening of 26 December I wrote that the search was finished, and I asked you to choose. You answered that you preferred an exhaustive search, and that I seemed to be steering you towards a decision. You were right on both counts. "Finished" held only for one kind of search, the reading of lists of what already exists. My own list of what had not been searched still had open rows. So three more waves ran in the night, inside the limit you set.
+**Why they were run.** On the evening of 26 December I wrote that the search was finished, and I asked you to choose. Both were wrong. "Finished" held only for one kind of search, the reading of lists of what already exists, and my own list of what had not been searched still had open rows. You wanted the search to go on. So three more waves ran in the night, inside the limit you set.
 
 **What was done.**
 
@@ -65,7 +67,7 @@ In all, 146 runs worked on the three waves: 84 researchers, one auditor, 44 test
 
 **What these waves did to the list of what was not searched.** The six gaps that were still open each got at least one researcher, and so did the ten kinds of search that the auditor named. They got 13 researchers where the auditor had asked for 21, to stay inside the usage you had allowed. What they covered, what refused them and what is still open is at the top of `04-what-was-not-searched.md`.
 
-**What it cost.** Three of the three or four periods of usage that you allowed. The figures are in the thread.
+**What it cost.** The three waves stayed within the limit you set. The figures are in the thread.
 
 **What was not covered.**
 

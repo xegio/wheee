@@ -5,6 +5,9 @@ Three checkers (workflows/wave-67-check.js) made 66 remarks on the update that
 update_report.py had written. Each remark that changes a fact was looked up in the
 records before it was applied here. Run once from the repository root. Every edit
 asserts that its anchor occurs exactly once, so a second run stops at the first edit.
+
+After the run, the old wording of seven sentences about the person was shortened in this
+file (corrections_after_recheck.py), so it documents the corrections and cannot be run again.
 """
 import json
 
@@ -81,9 +84,9 @@ Why the new ideas fell, and the whole search in numbers, is in Part 11.
 t = between(t, '## One-page summary\n', '## Part 1. Never done\n', SUMMARY)
 
 # ---------------------------------------------------------------- notes under Talk that melts
-t = rep(t, 'These came from you, on a call after you had read the report.',
+t = rep(t, '(old wording about the person, shortened after the run) [1]',
         'These came from you after you had read the report.')
-t = rep(t, 'a box on the shelf, which you suggested.** This came from you, on a call.',
+t = rep(t, '(old wording about the person, shortened after the run) [2]',
         'a box on the shelf, which you suggested.** This came from you.')
 t = between(
     t, '**Added on 27 December 2026: a second kind of sound, found by the search.**',
@@ -95,10 +98,10 @@ t = between(
 # ---------------------------------------------------------------- notes under The room that dings
 t = rep(t, 'In an open list of 282,333 short videos with 300,000 views or more, the 936 cleaning films had a middle value of 1.5 saves per 1,000 views, against 3.2 for all the videos. Calm films of that kind are watched in passing and seldom kept, so watching people clean is weak evidence of wanting to clean. A save is a rough sign, and the list is a sample that others compiled.',
         'The researcher drew a sample of 46.2 million short videos from an open list that others had compiled, and 282,333 of them had 300,000 views or more. Among these, the 936 cleaning films had a middle value of 1.5 saves per 1,000 views, against 3.2 for all 282,333. I read this as a sign that such films are watched in passing and seldom kept, which would make watching people clean weak evidence of wanting to clean. A save is a rough sign.')
-t = rep(t, 'These thoughts came from you, on a call.', 'These thoughts came from you.')
-t = rep(t, '- *The film is a time-lapse of you working.* You called it that, and it is the part you found clever.',
+t = rep(t, '(old wording about the person, shortened after the run) [3]', 'These thoughts came from you.')
+t = rep(t, '(old wording about the person, shortened after the run) [4]',
         '- *The film is a time-lapse of you working.* That is the plain name for it.')
-t = rep(t, '- *Your own caution.* People may not want', '- *A caution.* People may not want')
+t = rep(t, '(old wording about the person, shortened after the run) [5]', '- *A caution.* People may not want')
 
 # ---------------------------------------------------------------- the family murmur's entry in Part 1
 FAMILY = '''### Nearest to a fourth place, not counted: The family still up
@@ -129,7 +132,7 @@ t = rep(t, 'first for all six judges of the fifth and sixth panels. The new idea
         'first for all six judges of the fifth and sixth panels. The new ideas nearest to it, a route drawn as a small sketch and a room thermometer that measures by sound, are described in Part 11.')
 
 # ---------------------------------------------------------------- Part 6
-t = rep(t, ' and it kept its place on their reading alone. What I knew, and when I learnt it, is in the thread and not here.',
+t = rep(t, '(old wording about the person, shortened after the run) [6]',
         ' and it kept its place on their reading alone.')
 t = rep(t, 'Nothing in their instructions goes back to you, except that the search went on because you asked for it.',
         'What goes back to you in their instructions is what you asked for: your brief and your later rule on camera glasses, which the judges read in your own words, and the fact that the search went on because you asked. Nothing else in them goes back to you.')
@@ -141,7 +144,7 @@ t = rep(t, '**Is the search finished?** In my judgment, yes, and now for both ki
         '**Is the search finished?** *(Withdrawn on 27 December. I was wrong to call the search finished, and this paragraph is kept only as a record. See the end of Part 11.)* In my judgment, yes, and now for both kinds of search.')
 
 # ---------------------------------------------------------------- Part 11
-t = rep(t, 'and I asked you to choose. You answered that you preferred an exhaustive search, and that I seemed to be steering you towards a decision. You were right on both counts. "Finished" held only for one kind of search, the reading of lists of what already exists. My own list of what had not been searched still had open rows. So three more waves ran in the night, inside the limit you set.',
+t = rep(t, '(old wording about the person, shortened after the run) [7]',
         'and I asked you to choose. Both were wrong. "Finished" held only for one kind of search, the reading of lists of what already exists, and my own list of what had not been searched still had open rows. You wanted the search to go on. So three more waves ran in the night, inside the limit you set.')
 
 t = between(t, '- **The fifth wave: invention where no inventor had been sent.**', '- **An auditor.**',

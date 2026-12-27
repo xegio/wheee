@@ -1,0 +1,86 @@
+{
+ "recheck": {
+  "notes_file": "/home/user/wheee/round-two/research/wave67-check/after-corrections.md",
+  "checked": "I went through all 66 remarks and every added line of the diff in both files, and compared the new facts with the wave and test records, the tester notes and the auditor's answer. These counts hold: 148 ideas, 44 tests, 32 tested entries with the family murmur twice, 30 ideas in 29 rows, 12 offered as \"tried but failed\" (in 11 rows, because the two route forms share one), 25 of 32, six found by nobody, 28 and about 77 of 105, and 218 for \"more than 200\". So do 13 plus 4 added researchers, 22 and 22 as the lists divide them, and \"Passed\" at 18, 17, 13 and 18, taking the older counts of 12, 11, 9 and 12 as given. All 17 untested ideas and the judges' five requests for a test match the records.",
+  "remarks_not_answered": [
+   {
+    "remark": "facts_counts 1 and facts_ideas 1 (both must fix): one maker does name a cause, and it has since changed",
+    "what": "Part 11 now says of the twelve: \"For none of them was a cause of the earlier failure found that has since gone away.\" The same paragraph then describes the alarm app, whose cause was found and has gone away. In wave5-test-results.json, t04-y1, the maker of Next Up names alarms that no longer ring in the background, and Apple's alarm interface of iOS 26 repairs that. The closing words \"here that question has no honest answer\" are wrong for that idea too. It fell because Lull Player already does the whole thing, and because Next Up never joined the night to the morning.",
+    "fix": "\"For eleven of them no cause of the earlier failure was found that has since gone away. The twelfth is the alarm that wakes you with your story. Its maker says why it broke, and Apple has since repaired that, but another app already does the whole idea.\" End with: \"Your rule asks what is different now, and for the other eleven that question has no honest answer.\""
+   },
+   {
+    "remark": "reader 18 (should fix): two bullets of Part 6 that speak about the person",
+    "what": "Only \"What you said after the pick was made\" was changed, by dropping its last sentence. The other bullet the remark names, \"Does any candidate resemble any of that?\", is not in the diff. The report says \"Two remarks I did not follow\" and does not name this one. The brief asks for a statement on resemblance, so keeping the bullet can be defended, but then the report should say so.",
+    "fix": "Either shorten the bullet, or write \"Three remarks I did not follow\" and add: \"One asked to change the bullet in Part 6 on whether a candidate resembles anything I could see. I kept it because your brief asks for that statement.\""
+   }
+  ],
+  "new_problems": [
+   {
+    "where": "Part 11, \"Why they fell\", second bullet",
+    "quote": "Others have already used the repair, and they have a handful of ratings.",
+    "kind": "wrong",
+    "what": "The app that used the repair is Podcast Alarm, rebuilt on Apple's system alarm. It has 82 ratings in the US, 30 in the UK, 13 in Australia, 6 in Japan and 2 in Germany (wave5-tests/t04-y1.md, line 22). The app with about four ratings is Lull Player, which does not need the repair: it runs on iOS 17 (t04-y1, second test, claimed_change).",
+    "fix": "\"Another podcast alarm has already used the repair and has 82 ratings in the United States. The app that does the whole idea did not need it, and has about four.\"",
+    "severity": "must fix"
+   },
+   {
+    "where": "Part 11, table, row The runner outside the real window",
+    "quote": "Reached by two researchers of the fifth wave and one of the seventh. Offered as tried but failed by one of them.",
+    "kind": "wrong",
+    "what": "Two of the three offered it so: Y8 (wave5-results.json, ideas) and Z2 of the seventh wave (wave7-results.json, ideas, contests-devpost-early). Only Y32 was offered as never done.",
+    "fix": "\"Offered as tried but failed by two of them.\"",
+    "severity": "should fix"
+   },
+   {
+    "where": "Part 11, \"Why they fell\", second bullet; also the first item under \"What I corrected\"",
+    "quote": "In two cases the owner does say why. [...] The route sketch was dropped when its owner moved everyone to live maps, and that has not been reversed.",
+    "kind": "unsupported",
+    "what": "The owner's posts of January and March 2006 explain why the map site was closed. The tester writes that LineDrive \"is not named in either post\" and marks the link as an inference (wave67-test-results.json, t03-v31, history). Two judges of the sixth panel do say it as the report does. The later line \"one owner does, for the route map\" has the same fault.",
+    "fix": "\"In one case the maker says why, and in another the owner says why the site that carried the idea was closed. [...] The route sketch most likely went down with the old map site when its owner moved everyone to live maps (*inference*), and that has not been reversed.\" In the list: \"and one owner says why the site that carried the route map was closed.\"",
+    "severity": "should fix"
+   },
+   {
+    "where": "\"Where the notes are\", the check of the update of 27 December",
+    "quote": "I looked up in the records each remark that changes a fact, and all of those held.",
+    "kind": "wrong",
+    "what": "They cannot all have held. One checker said the number offered as \"tried but failed\" is exactly ten (facts_counts 1), the other said twelve (facts_ideas 15). The report rightly took twelve.",
+    "fix": "\"I looked up in the records each remark that changes a fact. They held, except that the two checkers counted the ideas offered as 'tried but failed' differently, ten and twelve. Twelve is right by the group that each researcher gave.\"",
+    "severity": "should fix"
+   },
+   {
+    "where": "round-two/workflows/tools/wave-67/corrections.py, lines 84, 86, 98, 101, 132, 144 and 225 (not yet committed)",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "The report says that sentences repeating what the person had said were made general. This script holds the old wording of those sentences as search text, and the report points readers to its folder (\"how this update and its corrections were written into the report\"). Committing it puts the removed wording into the public repository again. part11.md in the same folder, lines 3 and 68, holds two of them as well.",
+    "fix": "Leave the script out of the commit, or shorten the old wording in those lines as was done in wave67-check-results.json, and bring part11.md into line with the corrected text.",
+    "severity": "should fix",
+    "shortened": true
+   },
+   {
+    "where": "Part 6, \"The fifth, sixth and seventh waves\"",
+    "quote": "your brief and your later rule on camera glasses, which the judges read in your own words",
+    "kind": "misleading",
+    "what": "The researchers and testers also read parts of the brief in the person's words: the shared project text gives both groups \"in these words\" (wave-five.js, lines 13 to 16, and the same text in the other scripts). The ability researchers got one more quoted request (line 75). The camera glasses rule is given to the judges in the project's words and is not quoted.",
+    "fix": "\"your brief, parts of which the researchers, testers and judges read in your own words, your later rule on camera glasses, which the judges read, and the fact that the search went on because you asked.\"",
+    "severity": "small"
+   },
+   {
+    "where": "One-page summary, \"How to read the verdicts\"",
+    "quote": "After each wave three judges, called a panel, say of every tested idea that it passes",
+    "kind": "inconsistent",
+    "what": "Seven waves had six panels. Part 9 says the third wave had two panels, and Part 11 says the sixth and seventh waves shared one.",
+    "fix": "\"After each round of tests three judges, called a panel, say of every tested idea that it passes\"",
+    "severity": "small"
+   },
+   {
+    "where": "Part 11, \"One thing that was new\"",
+    "quote": "People ask their phone how warm the room is, in six languages and about fifty wordings",
+    "kind": "misleading",
+    "what": "The 50 wordings are search-box suggestions that ask for a temperature from the phone. Only 32 of them say room, house, inside or the like (wave7/search-demand.md, line 192).",
+    "fix": "\"People ask search engines for an app that tells the temperature, in six languages and about fifty wordings, 32 of which name the room or the house\"",
+    "severity": "small"
+   }
+  ],
+  "verdict": "The corrections answer nearly all the serious remarks, the arithmetic holds, and nothing in the corrected text pushes the person to choose or to stop. Before the commit, the paragraph in Part 11 on causes that have gone away must be repaired, because it contradicts itself and gives wrong ratings, and the row on the runner, the claim that all remarks held and the old wording in the correction script should be fixed."
+ }
+}
