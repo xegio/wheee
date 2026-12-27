@@ -1,0 +1,787 @@
+{
+ "tests": {
+  "t01-x1": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t01-x1.md",
+    "idea": "X1 / X36: Your own life between the songs; the radio in your videos",
+    "verdict": "falls",
+    "claimed_change": "Claimed: recording on purpose and sorting by hand were the makers' obstacles, and both are gone. Only partly true. (1) The sentence about manual classification and scaling comes from a different team (Surrey, 2018), writing about someone else's prototype to motivate its own project. (2) The radio's own makers named two other remaining challenges in 2012: a better understanding of what physical mementos do for people, and the difficulty of building engaging augmented objects. A phone app touches neither. (3) What really changed is newer: since 17 December 2026 Spotify lets people import their own audio (voice notes are an example given), stream it on all their devices and put it in any playlist. Free accounts get 10 hours, Premium 100 hours, 18 and over, in unnamed 'select markets' (TechCrunch). It does not find moments in videos. (4) On an iPhone, two Apple forum threads say that switching from Apple Music inside an app to the app's own sound fails in the background, while the reverse works. No Apple engineer answered. A 2026 app, AITUNE, does speak between songs and reports fixing lock-screen faults. So insertion looks possible but fragile, and it is not proved.",
+    "nearest": [
+     {
+      "name": "Spotify imported audio (Local Files upgrade)",
+      "does": "Your own recordings, voice notes included, stream across devices and sit in any playlist among normal songs. Done by hand; it does not pick moments from videos.",
+      "use": "Feature of the largest music service, announced 17 December 2026, free and Premium, select markets; no usage figures yet",
+      "address": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/"
+     },
+     {
+      "name": "Emetica Background Video Play",
+      "does": "Plays the videos in your camera roll as sound only, 'just like music', in the background, with shuffle and albums. No choosing of moments and no mixing with a streaming service. Its Japanese reviews are about songs, concert clips and screen recordings, not memories.",
+      "use": "Ratings on 27 December 2026: Japan 446 (average 3.47), United States 18, Taiwan 13, Britain 4, Germany 2, South Korea 2; first version 20 July 2017, latest 9 October 2026",
+      "address": "https://apps.apple.com/us/app/background-player-emetica/id1260197500"
+     },
+     {
+      "name": "Span: Live Photo Memories",
+      "does": "Picks a few Live Photos at random from your library so you hear 'the wind, a laugh, a half-finished sentence'; kept ones can be browsed by sound, date or place; on the phone, free. On screen, by hand, no music.",
+      "use": "Ratings: Japan 1; United States, Britain, South Korea, Taiwan 0; first version 2 December 2026, latest 19 December 2026",
+      "address": "https://apps.apple.com/us/app/id6829818746"
+     },
+     {
+      "name": "Meta patent US 12,495,268 B1, Generating audio-based memories within a networking system",
+      "does": "Finds a person in stored videos by voice recognition and machine learning, takes out that person's audio and surfaces it as an 'audio memory' by date, place or activity. In the parts read, it plays when selected, not between songs.",
+      "use": "No product found. Filed 24 April 2023, granted 9 December 2025; presumably in force, fee status not checked",
+      "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12495268"
+     },
+     {
+      "name": "Playio",
+      "does": "Imports your videos into playlists and keeps the audio playing in the background",
+      "use": "Ratings: Britain 1, United States 0, Germany 0, Japan 0; 30 April 2026 to 3 May 2026",
+      "address": "https://apps.apple.com/us/app/playio/id6763614745"
+     },
+     {
+      "name": "AITUNE - AI Radio + DJ",
+      "does": "An artificial host speaks between songs; shows that an outside app can put a voice between songs, with lock-screen faults reported and said to be fixed",
+      "use": "Ratings: China 8, United States 2, Britain 0; 17 June to 6 July 2026",
+      "address": "https://apps.apple.com/app/id6776602808"
+     }
+    ],
+    "missing_part": "No product found picks out the short moments worth hearing in your own videos by itself and drops them, unasked and rarely, between the songs you play. Spotify has the mixing but not the finding. Emetica has the sound of all your videos but not the choosing or the streamed songs. Span has the surprise and the sorting by sound, but on a screen.",
+    "history": "Petrelli, Villar, Kalnikaite, Dib and Whittaker (University of Sheffield and Microsoft Research Cambridge) made the Family Memory Radio in 2009 and showed it to six families in one visit each. It was never offered to the public, so nothing failed with users; it is an unfinished research line. The makers' own words on what remained, 2012: 'two major challenges remain. First we need better empirical understanding of the functions of physical memorabilia ... Second, there are significant design challenges in building engaging augmented objects'. Surrey (Duel, Frohlich and others) built a ten-second recorder and self-sorting player in 2018: 'we cannot present a tested solution'. Its family trial was funded from 1 May 2020 to 12 March 2021; no result was found. The group also turned to dementia care. No spin-off or app was found. Nobody states why the radio itself was dropped.",
+    "origin_check": "I read all three origin papers in full: FM Radio (CHI 2010), Sonic Souvenirs (CSCW 2010) and Audio Memories (2018). The numbers are right: 10 families, 654 sounds, then 6 families and 23 people for one 60 to 90 minute visit, with about 30 minutes of free use; only families with more than 50 sounds were asked. Families did ask for shuffle and for their sounds mixed with music. Sonic Souvenirs itself proposes playing souvenirs 'shuffled or intermingled among music tracks', so the idea has been public since 2010.\n\nThe idea's researchers left out several points:\n- 'Participation seems crucial: if one wasn't actively engaged (or focused) in the act of recording, its value as a memory cue seems to diminish'. This speaks directly against stray sound from videos.\n- Parents rejected automatic solutions: 'something that plays when you walk in would be really irritating'.\n- Only one person, a child, saw the radio as a private device.\n- Clips ran 30 seconds to 12 minutes, not ten seconds.\n- The 'good dozen times between my chores' quote is one woman speaking of devices that show photos with audio, not of sound alone.\n\nThe authors ask for longer studies.",
+    "studies": [
+     {
+      "citation": "Petrelli, Villar, Kalnikaite, Dib, Whittaker. FM Radio: Family Interplay with Sonic Mementos. CHI 2010",
+      "read_in_full": true,
+      "who_and_how_many": "6 British families, 23 people, chosen from those with more than 50 sounds",
+      "measured": "Observation and ten open questions in one home visit of 60 to 90 minutes",
+      "result": "Laughter and shared reminiscing; shuffle and mixing with their own music were wanted; imagined uses included washing up",
+      "limits": "One visit, nobody kept the radio, no scores, no count of who wanted the music mix, a social setting"
+     },
+     {
+      "citation": "Dib, Petrelli, Whittaker. Sonic Souvenirs. CSCW 2010",
+      "read_in_full": true,
+      "who_and_how_many": "10 middle-class British families with a child aged 7 to 15",
+      "measured": "654 holiday sounds recorded on purpose; interviews of 2 to 4 hours",
+      "result": "Everyone enjoyed listening again; sounds are evocative but cryptic, and seem to lose value as a memory cue for people who took no part in recording them",
+      "limits": "Short; the authors ask for longer-term explorations"
+     },
+     {
+      "citation": "Duel, Frohlich, Kroos, Xu, Jackson, Plumbley. Supporting audiography. HCI International 2018",
+      "read_in_full": true,
+      "who_and_how_many": "No participants; a design report",
+      "measured": "Nothing",
+      "result": "A working prototype with four automatic sound tags; a trial promised for a later paper",
+      "limits": "'We cannot present a tested solution'"
+     },
+     {
+      "citation": "Whittaker, Kalnikaite, Petrelli, Sellen, Villar and others. Socio-technical lifelogging. Human-Computer Interaction 27, 2012",
+      "read_in_full": false,
+      "result": "The makers' own later statement of what remained unsolved: understanding physical mementos and building engaging objects",
+      "limits": "Only the radio section and the conclusions were read"
+     },
+     {
+      "citation": "Meerkat and Tuba: Design Alternatives for Randomness, Surprise and Serendipity in Reminiscing. 2011",
+      "read_in_full": false,
+      "who_and_how_many": "4 families, two weeks each",
+      "measured": "Diaries and interviews",
+      "result": "Ignored in the television room, used in one kitchen; sudden noises made one couple with a baby switch a device off",
+      "limits": "Devices show photos with audio, so this is not evidence for sound alone; only the findings section was read"
+     }
+    ],
+    "need_evidence": "For: some of six families asked for the mix with music (2010). People do it by hand: a 2022 AppleVis post explains putting your own voice between Spotify songs, and a TikTok search page is titled 'How to upload voice memo to Spotify' (title only). Forevermore, about keeping one loved voice, has 819 United States, 41 Canadian and 32 British ratings since February 2026. Against: Apple support threads 'Voice memo auto play' (at least five pages) and 'Prevent Voice Memos from playing in Music shuffle' (titles only). Nobody was found asking for automatic clips from their videos. About twenty 2025 and 2026 apps for sounds or children's voices as memories mostly have 0 to 7 ratings. No figure was found for the share of automatically chosen clips that owners are glad to hear; that question is still open.",
+    "strongest_form": "Not a player but a finder. It goes once through the videos on your phone and offers about thirty ten-second sounds. You keep the few that move you, and it hands them over as audio files for any playlist (Spotify now takes them) or plays them by itself with 'Denmark, 2019' spoken first. Because each one was chosen, nobody is ambushed and no fragile mixing with a streaming service is needed. That is a pleasant small tool, mostly for parents and the bereaved. It is not something for the vast majority, and it does not belong in 'tried but failed'.",
+    "argument_against": "The story does not fit the group. Nothing was ever released and failed, and the obstacle said to be gone is not the one the makers named. Their own finding is that a sound seems to work as a memory mainly for those who took part in recording it, which weakens clips lifted by machine from videos. Shuffling the sound of your own videos has been possible since 2017 (Emetica), and its reviewers use it for songs. Spotify took over the 'between the songs' half ten days ago. What is left is an automatic picker nobody was found asking for, which can play a dead parent's voice without warning.",
+    "confidence_new_or_different": 5,
+    "confidence_people_would_use": 3,
+    "where_looked": "Apple's store search and lookup (United States, Britain, Germany, Japan, France, Spain, South Korea, China, Brazil, Canada, Taiwan) in about 40 wordings, several of them refused even on retry (including 'memory sounds from your videos', 'audio memories camera roll' and the Brazilian query). Web searches in English, German, French and Japanese, one of them aimed at Google Play. Sixteen GitHub searches, nine Hacker News searches, US patents by web search, OpenAlex including the papers since 2016 that cite the origins, University of Surrey and Health Research Authority pages, and the Apple Developer Forums. No browser add-on stores were searched and no assistant was tested. A very new small copy may have been missed.",
+    "could_not_open": [
+     "Apple support threads 8548784 and 256222682 (redirected away)",
+     "KidKeeper paper, CSCW 2017, doi 10.1145/2998181.2998348 (no open copy found)",
+     "Jasmine Jones thesis, University of Michigan (403)",
+     "Houben and others, CHI 2022 (403)",
+     "Ryokai and others on laughter, CHI 2018 (empty reply)",
+     "Lina Dib thesis, Rice University (empty reply)",
+     "Petrelli's Digital Materiality Lab page on the radio (private)",
+     "Google Patents page of the Meta patent (503); the patent was read only in part as page images: front page, columns 1 to 4, claims 1 to 9"
+    ],
+    "leads_not_opened": [
+     "Spotify's own newsroom text and its list of markets",
+     "Remembering through Sound, CHI 2024, doi 10.1145/3613904.3641940",
+     "Sentimental Audio Memories: Exploring the Emotion and Meaning of Everyday Sounds, 2019, doi 10.1007/978-3-030-33540-3_7",
+     "Campbell, Frohlich and Alm chapter in Design for People Living with Dementia, 2022",
+     "From Memory to Meaning: A Systematic Review of Reminiscence Technologies in HCI, 2026, doi 10.1145/3772318.3791453",
+     "MemoryReel, 2019, doi 10.1145/3294109.3295649",
+     "SAUDADE: reviving travel experiences through sound, Keio University, 2018",
+     "Yoodio, YEYE and SUB/WAVE as further proof of voices between songs",
+     "TikTok search page 'How to upload voice memo to Spotify'",
+     "Slacker Studio"
+    ],
+    "searches_used": 22
+   },
+   "second": null
+  },
+  "t02-x45": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t02-x45.md",
+    "idea": "X45. When she rings: a different picture of the two of you at every call",
+    "verdict": "falls",
+    "nearest": [
+     {
+      "name": "Multi Photos Contact (HD), Droid Experiment, Android",
+      "does": "The same mechanism from the person's own pictures, with no social network: several photos per contact, and the picture 'changes automatically' after an incoming call, twice a day, daily or weekly, in every app that shows the contact. The person adds the photos by hand; there is no choosing by face and no place or year shown (verified on the maker's page).",
+      "use": "Installs and ratings not found in any country. Versions 1.1.3 (20 Aug 2015) to 1.1.5 (17 Nov 2015). Google Play now answers 404, and AppGoblin says it was removed from the US store. Reason unknown.",
+      "address": "https://droidexp.com/multi-photos-contact/"
+     },
+     {
+      "name": "Apple patent US8331916B2, 'Image selection for an incoming call'",
+      "does": "Describes and claims the idea. Claim 11: find pictures of the caller, keep those showing 'the identified caller together with an owner' of the phone, show a randomly chosen one. Claims 12 and 13: skip pictures shown recently or often. Faces may be matched from the contact picture.",
+      "use": "No sign found that it shipped. Filed 31 Aug 2010, granted 11 Dec 2012. Google Patents shows it active until 21 Apr 2031 in the US; the continuation US8880046B2 has lapsed and the international application ceased.",
+      "address": "https://patents.google.com/patent/US8331916B2/en"
+     },
+     {
+      "name": "Facetones, Vringo",
+      "does": "Slideshow of the friend's newest Facebook pictures at calls and texts. Not old pictures of the two people, and not from the phone's own library.",
+      "use": "More than 2,000,000 downloads by 21 Mar 2013, mainly North America. 3.7 million ad requests a week (Mar 2012); 2.5 million ad impressions a week (Mar 2013). No active-user figure. Sale to Infomedia announced 2 Jan 2014, closed Feb 2014.",
+      "address": "https://www.sec.gov/Archives/edgar/data/0001410428/000114420413016671/v333989_10k.htm"
+     },
+     {
+      "name": "google-contact-photo-rotation (GitHub, mckel5)",
+      "does": "Script that 'sets a random photo for a chosen contact on the user's Google account' (search record only; read-me not opened)",
+      "use": "0 stars; 29 Sep to 4 Oct 2021",
+      "address": "https://github.com/mckel5/google-contact-photo-rotation"
+     },
+     {
+      "name": "Google Phone calling cards",
+      "does": "One full-screen photo per contact, picked and changed by hand. Google's help page mentions no rotation (verified).",
+      "use": "Built into Google's Phone app on Android since August 2025; no user figure found",
+      "address": "https://support.google.com/phoneapp/answer/16539485?hl=en"
+     },
+     {
+      "name": "Photo Caller Screen Dialer; Set Contact photo (SaryElgmal)",
+      "does": "One fixed photo per contact, set by hand; no automatic change described",
+      "use": "Google Play, 27 Dec 2026. First app: 10M+ installs, 18.5K reviews, 4.0 stars in the US and 3.5 in Brazil. Second app: 1M+ installs, 14.2K reviews, 4.3 stars in the US.",
+      "address": "https://play.google.com/store/apps/details?id=com.custom.call.receiving.block.contacts.manager&hl=en"
+     }
+    ],
+    "missing_part": "In the dead app: pictures were added by hand, not found by face; nothing limited them to pictures of both people; no place and year underneath. In today's large products (Google calling cards, caller-photo apps): any automatic change at all.",
+    "history": "Vringo launched Facetones in 2011 and passed 2 million downloads by March 2013. On 2 January 2014 it announced the sale of its mobile business, Facetones included, to Infomedia. TechCrunch's reason: to sharpen its focus on patent suits. The sale closed in February 2014, with a $7,253,000 write-down booked in late 2013. Dependence on Facebook's photos was one listed risk in the 2011 annual report, not a stated cause. Facebook closed friends' data only on 30 April 2015 (date from the first researcher, not rechecked), about 16 months after the sale was announced. No filing text I read says whether users kept or removed the app; about 20,000 characters of each of the three reports went unread. I found two user comments: 'garbage app... does nothing but eats your bandwidth' (25 Jan 2012) and 'Android already does this' for people with Facebook connected (6 Oct 2011). What Infomedia did with Facetones was not found. In 2015 a one-person maker released Multi Photos Contact, which used the person's own pictures and changed them after each call. It is gone from the store and no reason is given. So the claimed cause is not established, and a version free of that dependency was already tried and disappeared.",
+    "claimed_change": "The claimed change is that pictures now sit on the phone, so Facebook is not needed. That is true but was already true in 2015, when Multi Photos Contact did it without Facebook. What is really newer is grouping faces on the phone, which removes the hand-picking. No source names hand-picking as the reason anything failed. I did not test the Android route, but the 2015 app's description says rewriting the contact picture after a call worked.",
+    "origin_check": "The origin is a company product, not a study. The 2011, 2012 and 2013 annual reports were opened through a page reader that covered about 100,000 of 120,000 characters each. They confirm the download and advertising figures, the under-5% revenue share, the 96% Android share, the Facebook risk and the write-down. They give no retention figure and no Facebook-related reason for the end. The idea's researcher missed the closest origin, Apple's 2010 patent. I read its description in full and its claims 1 to 24 of 31; it contains the idea almost word for word.",
+    "need_evidence": "There is a real market for one fixed caller photo: 10M+ and 1M+ installs on Google Play, checked 27 December 2026. For a changing picture the evidence is thin: one overlay built by hand in 2022 (reported by the first researcher), one script with 0 stars (2021), one dead app (2015), and an Apple forum title 'Can I automate Contact photo changes on my iPhone?' that could not be opened. A similar Apple question of 20 September 2025 turned out to be about something else and had no replies. Facetones' 2 million downloads were for friends' newest Facebook pictures, so they are weak evidence for old pictures of two people.",
+    "studies": [
+     {
+      "citation": "Zhang, Kim, Brooks, Gino, Norton, 'The Unexpected Value of Rediscovery', chapter 1 of Zhang's Harvard thesis, 2015",
+      "read_in_full": true,
+      "who_and_how_many": "106 students; 48 online workers; 130 alumni in relationships; 64 online workers. All in the US or recruited online, over 1 to 7 months.",
+      "measured": "Gap between expected and later felt curiosity and interest on rereading one's own records, nearly all of them written",
+      "result": "People underestimated both: d 0.27 and 0.29 (study 1), 0.91 and 0.81 (study 2). In study 4, 27% chose to write a conversation down, but a month later 58% chose to read it over a video.",
+      "limits": "No calls, no caller pictures, no repeated exposure, no measure of closeness. A photo was only one of nine prompts in one study. It does not show that people want a new picture at each call."
+     },
+     {
+      "citation": "Conroy and Fraley 2026, 'Security priming in everyday life', doi 10.1037/pspp0000590",
+      "read_in_full": false,
+      "who_and_how_many": "Study 1: 4,741; study 2: 306; study 3: 249",
+      "measured": "Attachment security with a partner's photo on the lock screen",
+      "result": "Abstract only: adding the photo had no effect; removing it lowered security over time. The idea's researcher did not mention the second finding.",
+      "limits": "Full text closed and the thesis archive refused access, so it is not relied on. It tests a fixed picture, not a changing one."
+     },
+     {
+      "citation": "Chen 2023, 'Exploring temporality for digital photo wayfaring', Simon Fraser University thesis",
+      "read_in_full": false,
+      "who_and_how_many": "Small group in North America using iPhones, mostly women and Asian (authors' own words on limits)",
+      "measured": "Living with PhotoClock, which shows old photos by time of day",
+      "result": "Only the conclusion of that chapter was read: it reports curiosity, anticipation, nostalgia and reflection.",
+      "limits": "Not about calls; not relied on."
+     }
+    ],
+    "strongest_form": "A small Android extra, not a new phone app. The person taps five faces once; after each call the contact's ordinary picture is replaced by another picture of the two of them, with the year written into it. Finding pictures by face and limiting them to both people is what the 2015 app lacked. The honest label is 'done once by hand and forgotten, now possible without effort', which fits neither of the two groups. In the United States it needs a patent lawyer's view of Apple's claims 11 to 13 first; outside the US no patent in force was found on the page read. It is a pleasant feature, not a broadly valuable product.",
+    "argument_against": "It has been built with the person's own pictures and no Facebook, and it vanished. The cause given for Facetones' end is contradicted by the dates: the company sold it to pursue patent suits about 16 months before Facebook closed access. Apple holds a US patent, shown as active until 2031, on showing a random picture of caller and owner together. I found no one clearly asking for a changing picture. Google could add it to its own calling cards. One wrong face at the start of a call would get it removed.",
+    "confidence_new_or_different": 2,
+    "confidence_people_would_use": 3,
+    "where_looked": "22 web searches in English, Japanese, Chinese, German and Spanish, covering dialers, caller-screen apps, Google calling cards, Samsung call backgrounds, iPhone contact photos, forums, patents, Tasker recipes and 2026 launches. Also Google Play pages (US, plus India and Brazil for one app), AppGoblin, APKPure, GitHub search (8 queries), Hacker News search (4 queries), OpenAlex, SEC filings, and Google's and Apple's pages. I found no product today that rotates a caller's picture by itself (about 7 in 10 sure). Not tested: Chinese phone makers' own software, Truecaller, older HTC and Samsung software. Apple's store search refused every query, so the App Store was seen only through web search.",
+    "could_not_open": [
+     "https://discussions.apple.com/thread/255745363 (redirected away)",
+     "GitHub read-me of mckel5/google-contact-photo-rotation (access not enabled)",
+     "Wayback Machine copies of the old Google Play pages for Multi Photos Contact and Facetones (429)",
+     "Apple's store search interface (403)",
+     "https://www.ideals.illinois.edu/items/139709, thesis version of the lock-screen trial (403)",
+     "https://patents.google.com/patent/US8731534B2/en (503)",
+     "issuetracker.google.com issues 36909256, 36905960, 35826354 (page text not served)",
+     "Last 20,000 or so characters of each of the three Vringo annual reports (cut off by the page reader)"
+    ],
+    "leads_not_opened": [
+     "US10402914B2 (Nokia, contact-related content) and US20140331166A1 (Samsung), seen listed on the Apple patent page",
+     "US8731534B2, 'Mobile terminal and method for displaying image according to call therein'",
+     "Vringo quarterly report of August 2013: https://sec.gov/Archives/edgar/data/1410428/000114420413043978/v350333_10q.htm",
+     "Vringo exhibit 99.3 of 2014: https://sec.gov/Archives/edgar/data/1410428/000114420414014547/v371148_ex99-3.htm",
+     "PCWorld, 'The most annoying Android apps' (came up in a Facetones search; not known whether it names it): https://www.pcworld.com/article/470033/the_most_annoying_android_apps.html",
+     "zurbb/FaceTones on GitHub (5 stars, 2024, no description)",
+     "Phone Scoop comments: https://www.phonescoop.com/articles/discuss.php?ff=9750",
+     "WhatsApp Contact Photo Sync by the same maker as Multi Photos Contact (com.rm.android.wcps, also gone from Google Play)"
+    ],
+    "searches_used": 22
+   },
+   "second": null
+  },
+  "t03-x6": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t03-x6.md",
+    "idea": "X6. This hour, before (PhotoClock revived): a passive photo widget that always shows a picture you took at this hour of the day in another year",
+    "verdict": "falls",
+    "nearest": [
+     {
+      "name": "PhotoClock App (Amy Yo Sue Chen, Simon Fraser University)",
+      "does": "The same thing: free iPhone app with an hourly widget showing a picture taken in the current hour of the day, plus minute and second modes and a date filter",
+      "use": "Gone: Apple's lookup finds nothing in the US, Canada, Britain, Japan and Taiwan (27 Dec 2026). No rating shown on either stored store page (versions 7.2 and 10.3)",
+      "address": "https://apps.apple.com/ua/app/photoclock-app/id1616571090"
+     },
+     {
+      "name": "US 9,594,475 B1, Time-based image display (M. Z. Ali)",
+      "does": "Patent text from 2013 describes showing a picture at or near the time of day at which it was taken. The claims read are narrower: a wall calendar with date boxes",
+      "use": "No product found (one search only). Granted 14 Mar 2017; status today not checked",
+      "address": "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9594475"
+     },
+     {
+      "name": "Apple Shortcuts, Find Photos action",
+      "does": "Can filter pictures by 'Time Taken', so an owner can build 'a random picture taken between 8 and 9 pm' for free. An hourly wallpaper version is an inference, not tested",
+      "use": "Built into every iPhone; no count of people who use it this way",
+      "address": "https://matthewcassinelli.com/actions/find-photos/"
+     },
+     {
+      "name": "Photos On This Day: Widget",
+      "does": "Home-screen widget by date, not hour. Owner chooses how often it changes, or shuffles to a new picture with one tap",
+      "use": "Ratings 27 Dec 2026: US 16, Britain 3, Germany 0, Japan 0; June 2022 to Nov 2026",
+      "address": "https://apps.apple.com/us/app/id1620659723"
+     },
+     {
+      "name": "Timehop",
+      "does": "Old pictures and posts by date, not hour",
+      "use": "Ratings 27 Dec 2026: US 188,728, Britain 37,173, Germany 298, Japan 217; Google Play 10M+ downloads",
+      "address": "https://apps.apple.com/us/app/id569077959"
+     },
+     {
+      "name": "Photo Widget. (Impala Studios)",
+      "does": "Passive widget of pictures the owner has chosen, with a refresh interval the owner sets; no hour rule",
+      "use": "31,830 US ratings; Sept 2020 to Dec 2026",
+      "address": "https://apps.apple.com/us/app/-/id1074246199"
+     }
+    ],
+    "missing_part": "Large date apps and passive photo widgets do everything except choose pictures by the hour of the day at which they were taken. None was found that does this today, but Google's and Samsung's own help pages were not opened, and Apple does not describe how its widget chooses.",
+    "history": "Amy Yo Sue Chen, with William Odom, Sol Kang and Carman Neustaedter (Simon Fraser University), built PhotoClock and tried it with 12 people for 8 weeks; published 2023. The app was public and was maintained after the study: stored store pages show version 7.2 ('Fixed the widget functionality in iOS 17+') and later 10.3 ('fixed bug to rate on app store', 'removed a ad image related to a removed function'). It has since been withdrawn; the date is unknown. No words from the makers on why were found in thesis chapter 6, sections 7.7.8 and 8.2, on the store pages, or by web search. A later SFU thesis that cites it (Potret, 2025) says nothing about it either. The limitation they do name, no control over how long a picture stays, is a design wish and not a cause of ending.",
+    "claimed_change": "Apple's developer page confirms that widgets can carry buttons, with a check for iOS 17, and that a daily budget 'typically includes from 40 to 70 refreshes'. So one picture an hour and a tap for another are possible. But the maker was still shipping versions once iOS 17 was out (7.2 names it, 10.3 came later), so the button was within reach while the app was alive. The app was still withdrawn. A date widget with the same one-tap shuffle has 16 US ratings. The change does not touch any known cause.",
+    "origin_check": "Thesis chapter 6, 7.7.8 and 8.2 read in full; the DIS 2023 paper itself was refused (403). The described facts are right: 12 people in North America, 8 weeks, nine using the app several times a day, eight adding the widget. Four things were left out or blurred. (1) The use figures are self-reported and cover the whole app with three speeds, not the hourly widget. (2) The eight added the widget 'at the start of the study'; how many kept it is not said. (3) The app had a date filter, and 'dates of the year were much more appreciated' than weekdays. Keith, quoted in favour of the hourly widget, said 'the same date had the strongest effect'. That is date against weekday, not a clean test against the hour, but it is the only comparison and it leans to the date. (4) Not everyone liked the hour best: Ashley preferred minute mode and called hour 'too slow'. The authors name the small, iPhone-only, North American, mostly female and Asian sample as limits, and time zones as an open problem. No successor or spin-off was found.",
+    "studies": [
+     {
+      "citation": "Chen, A.Y.S. Exploring temporality for digital photo wayfaring. PhD thesis, Simon Fraser University, 2023, chapter 6 (PhotoClock; also DIS 2023, doi 10.1145/3563657.3596020)",
+      "read_in_full": true,
+      "who_and_how_many": "12 people in North America, aged 18 to 44, recruited by word of mouth and snowball sampling; libraries of 1,000 to 54,477 photos",
+      "measured": "Interviews at the start, every two weeks and at the end over 8 weeks; self-reported use; themes coded by two researchers",
+      "result": "9 said they used the app several times every day, 3 two or three times a week; 8 added the widget at the start. Varied reflective experiences; date filter preferred to weekday filter; favourite speeds differed",
+      "limits": "No comparison with a date or random widget, no use logs reported, no outcome measure, small and similar sample. Chapter 6 and the related sections were read in full, not the whole thesis. Nothing said about the app's later life"
+     }
+    ],
+    "need_evidence": "Looking back by date is widely wanted: Timehop has 188,728 US and 37,173 British ratings and 10M+ Google Play downloads (27 Dec 2026). Passive picture widgets are too: Photo Widget has 31,830 US ratings. For the hour, almost nothing was found: one forum script title ('Find all Photos Taken at a Certain Hour', page no longer opens), no feature request, nothing on Hacker News. Feature requests seen by title at PhotoPrism, QNAP, Nextcloud, PhotoStructure and Emby all concern the day. The one real product showed no rating on its stored pages. Newer date apps are themselves hardly used (29, 16, 7 and 2 US ratings).",
+    "strongest_form": "Not a product but one setting, 'from this hour', inside a passive photo widget, with screenshots filtered out and each picture's own local time used. It would be cheap, private and pleasant. Before anyone claims that the hour matters, it needs a comparison with a random picture and with a picture from this date. It could be offered as an open gap (no living product found) with thin demand, but not as 'tried but failed', because no cause is documented.",
+    "argument_against": "The exact thing was in the shop, free, and maintained past iOS 17. No rating shows on its stored pages, and it was withdrawn without a stated reason. The supposed new ability was within reach while it was alive. The study's only comparison leans to the date, which big free apps already serve. Nobody was found asking for the hour. An iPhone owner can already filter photos by time taken in Shortcuts.",
+    "confidence_new_or_different": 4,
+    "confidence_people_would_use": 3,
+    "where_looked": "Web search in English, Japanese, German, Chinese, French and Spanish (22 searches). Apple store search with 29 wordings in seven languages, run twice, about half refused each time. Apple lookup in the US, Britain, Germany and Japan. Google Play through web search and seven app pages. GitHub search with 18 wordings, plus READMEs of self-hosted photo frames. Hacker News search, OpenAlex citations of the paper, a US patent document, Apple developer pages, Product Hunt. Browser add-on stores were not searched and no assistant was tried. About 7 in 10 sure that no living product goes by the hour.",
+    "could_not_open": [
+     "DIS 2023 paper at ACM, doi 10.1145/3563657.3596020 (403; thesis chapter read instead)",
+     "Google Patents pages for US 9,594,475 and US 9,459,774 (refused; legal status not checked)",
+     "Apple forum script DOC-250003447 (redirects to the support home page)",
+     "Wayback Machine records of the app page (refused; date of withdrawal unknown)",
+     "About half of the Apple store searches (403)",
+     "Technology Redux (2026), which cites PhotoClock, doi 10.1145/3800645.3812993 (403)"
+    ],
+    "leads_not_opened": [
+     "US 12,572,266 and US 10,739,971, Accessing and displaying information corresponding to past times and future times",
+     "Google Photos and Samsung Gallery help pages on how their widgets choose pictures",
+     "Dust Off Kindle Highlights With Quologue (2026, Chen is a co-author), doi 10.1145/3772318.3790664, may mention PhotoClock's later life",
+     "GitHub repositories tlswodud/Photoclock and vanuvanu9051-hash/photoclock, no description or README found",
+     "Asking the maker directly why the app was withdrawn"
+    ],
+    "searches_used": 22
+   },
+   "second": null
+  },
+  "t04-x5": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t04-x5.md",
+    "idea": "X5 / X24: a map that bends around where you stand, so that near means quick (the map in minutes)",
+    "verdict": "falls",
+    "claimed_change": "The claimed change is that the computing cost of 'time from here to everywhere' has gone. It is much cheaper now, but this does not touch a documented cause of failure. The thesis says version 3.0 already presented 'accurate, live travel time information' before the 2017 trial, and Mapbox ran a public live time map in 2017. Google's Isochrones service (preview, page dated 16 Dec 2026) returns areas for car, two-wheeler, foot and bicycle. It has no transit and no ferries, and stops at 60 minutes for driving and 120 for walking or cycling. What is really new is ease of building: at least eight bending maps for one city or country appeared in 2026.",
+    "origin_check": "I read the thesis chapters that matter (introduction, field study, conclusion), most of the PacificVis 2017 paper and part of the CHI 2014 paper. The CHI 2018 paper is closed and I did not read it; the thesis reports the same study. The quoted figures are correct: 26 recruited, 20 analysed, Seattle, four weeks, 125 dollars each, and 57 per cent of map time on the time map.\n\nWhat the notes leave out:\n- The 57 per cent is a share of time inside the app. How often people opened it is not given, and there was no comparison with their usual map app.\n- Users were trained, had to pass a quiz, and were emailed a survey every evening. Half had the time map as their default.\n- The '71 against 16 per cent' comes from 15 people judging static maps in three invented scenarios.\n- In the second laboratory test (16 people), choosing a place took 45 seconds against 95, but the ordinary map showed the minutes only after a tap.\n\nThe makers called it 'a useful additional layer on top of the existing map applications' and planned to fix crashes and add search and more cities. No text I read says why it was never released. I found no spin-off product, and none of the nine papers citing the CHI paper looks by title like a release or a repeat trial.\n\nPatent US 9,773,321: active, 8th-year fee paid late on 13 Aug 2025, expected to end 6 June 2036, US only as listed. Both independent claims require moving road-crossing nodes step by step until the topology breaks, stepping back, and drawing a line to the true position. A map that bends smoothly, or draws no such lines, appears to fall outside it (my reading, not legal advice).",
+    "nearest": [
+     {
+      "name": "Mapbox time map (2017)",
+      "address": "https://www.mapbox.com/blog/a-new-kind-of-map-its-about-time",
+      "does": "Public live web page with the user at the centre and real places set on rings by minutes on foot, by bicycle or by car. No streets drawn. Commenters used it from Toronto, Los Angeles, New York and St. Louis.",
+      "use": "968 points and 201 comments on Hacker News, 20 Sept 2017. No user count found. Stored copies run to Aug 2020; today the address returns a page with only a title."
+     },
+     {
+      "name": "NYC Commute POV",
+      "address": "https://castrio.me/nyc/",
+      "does": "Live web map that bends New York around any point, address or the user's own location. Subway and walking only.",
+      "use": "US, April 2026: 47 GitHub stars, 1 point on Hacker News (May 2026). A London copy has 0 stars. No visitor numbers found."
+     },
+     {
+      "name": "San Francisco, redrawn by travel time",
+      "address": "https://github.com/alexgaoth/sf_weighted_map",
+      "does": "Bends the city around any chosen point, on foot, by bicycle or by car, for any hour of the week, routed in the browser.",
+      "use": "October 2026, 0 stars. The sister US map with 253 origins (August 2026) also has 0."
+     },
+     {
+      "name": "Time-distance cartogram of Japan",
+      "address": "https://natsukiyoneda.com/cartogram/cartogram_general.html",
+      "does": "Bends all of Japan around any station, municipality or coordinates, by public transport or by car.",
+      "use": "December 2026, 1 star. No visitor numbers found."
+     },
+     {
+      "name": "Elastic Hyderabad",
+      "address": "https://lsuryatej.github.io/elastic-hyderabad/",
+      "does": "Tap anywhere and the city stretches around that spot by bus and metro or by car, at any hour.",
+      "use": "24 December 2026, 0 stars."
+     },
+     {
+      "name": "Mapion (Japanese map app)",
+      "address": "https://apps.apple.com/jp/app/id531032350",
+      "does": "Since March 2021, one tap on any place shades what is 10, 20 and 30 minutes away on foot, by bicycle or by car along real roads. It does not bend the map.",
+      "use": "34,158 ratings in Japan (4.47); not in the US, British or German stores. Checked 27 Dec 2026. Use of this one layer is unknown."
+     }
+    ],
+    "missing_part": "What the well-used apps lack is the bending itself. Mapion shades the 10, 20 and 30 minute areas. Google's Ask Maps answers questions in a chat, and I did not test it. None of the bending maps I found covers every city, is a store app, or shows shops and opening hours.",
+    "need_evidence": "People are attracted at first sight. Hacker News gave Mapbox's time map 968 points (Sept 2017), a New York subway version 183 (Dec 2017), and Spacetime maps 148 (March 2024) and 165 (Feb 2025). In 2017 several commenters asked for exactly the bent street map. The same thread repeatedly says a list sorted by minutes, minutes printed beside each place, or a shaded area would serve better. I found nothing showing unpaid return use. The 2026 maps got 0 or 1 star, except New York with 47. Shading apps are hardly used: Reachable has 2 US ratings and 0 in Britain, Japan and Germany; the Japanese reach map has 0 in the US, Britain and Japan.",
+    "history": "University of Washington, 2013 to 2018: three versions of Traffigram, ending in a four-week paid trial in Seattle. The thesis promises to 'resolve these issues and build a system that robustly works in broader geographic areas'. No reason for not releasing it is given in what I read.\n\nMapbox, September 2017: a public live page with real places in several cities and a large splash. I found no user figures and no stated reason for stopping, so the cause is not known.\n\n2017 to 2024: New York subway and preset-city demos.\n\n2026: at least eight new single-city or single-country maps that bend around a chosen point, all hobby projects with almost no measurable use.",
+    "studies": [
+     {
+      "citation": "Hong, S. (2018), Construction of Interactive and Intelligible Distance Cartograms, doctoral thesis, University of Washington (reports the CHI 2018 field study)",
+      "read_in_full": false,
+      "who_and_how_many": "26 recruited by university mail lists in Seattle, 20 analysed, aged 20 to 48, four weeks, 125 dollars each; 9 interviewed",
+      "measured": "Share of map time on the time map against the ordinary map, 171 surveys, ratings of confusion, interviews",
+      "result": "57 per cent of map time on the time map (57, 51, 62 and 58 by week); confusion from distortion 2.15 of 5, from anchor lines 3.47",
+      "limits": "Paid, trained and prompted every evening; half had the time map as default; no frequency of use, no comparison with people's own map app, one city. I read the introduction, field study, conclusion and part of the laboratory chapter, not the technical chapters."
+     },
+     {
+      "citation": "Hong et al. (2017), Designing Interactive Distance Cartograms to Support Urban Travelers, IEEE PacificVis, doi 10.1109/pacificvis.2017.8031582",
+      "read_in_full": false,
+      "who_and_how_many": "Interviews with 15 people; phone test with 16 people, 87 per cent with a graduate or professional degree",
+      "measured": "Preference over three invented scenarios; task time, accuracy and effort",
+      "result": "Time map preferred in 32 of 45 choices (71 per cent) against 7 (16 per cent). Task time 45 against 95 seconds, same accuracy, less effort.",
+      "limits": "Static maps in the preference study. The ordinary map showed minutes only as text on request, so the gain may largely come from hidden minutes (my inference). I skipped the related-work section."
+     },
+     {
+      "citation": "Hong et al. (2014), Traffigram: Distortion for Clarification via Isochronal Cartography, CHI 2014",
+      "read_in_full": false,
+      "who_and_how_many": "25 university students, 12 in the US and 13 in South Korea",
+      "measured": "Four tasks with static images, including sorting deliveries by travel time",
+      "result": "Sorting took 21.9 seconds with the time map against 36.7 with an address list; accuracy 96 against 92 per cent",
+      "limits": "Students, static images, and the list gave addresses without travel times. Task results were taken from the thesis."
+     },
+     {
+      "citation": "Hong et al. (2018), To Distort or Not to Distort: Distance Cartograms in the Wild, CHI 2018, doi 10.1145/3173574.3174202",
+      "read_in_full": false,
+      "result": "Not opened: no open copy exists. The same study is reported in the thesis.",
+      "limits": "Relied on the thesis version only."
+     }
+    ],
+    "strongest_form": "Not a product of its own, but one view inside a 'what is within N minutes' tool. It would be an ordinary map with the minutes on every place and a slider that stretches it into the time map and back. It would show real places and opening hours and work in any city, starting with foot and bicycle. The stretch would draw people in once; the places and minutes would have to bring them back, and that is where the large map apps are strong.",
+    "argument_against": "The claimed obstacle was gone before the idea died. The thesis reports solving the computing problem before the trial, and Mapbox had a public live version with real places in 2017. That version drew 968 points, then stopped with no stated reason. In 2026 at least eight people built the bending map for a city or country, one of them using the user's own location, and almost nobody noticed. The need is met more plainly by minutes printed beside places, by a sorted list, or by shaded areas, which a Japanese app with 34,158 ratings has offered since 2021. A programmer can now build one for a city with a coding assistant, so nothing protects a newcomer.",
+    "confidence_new_or_different": 3,
+    "confidence_people_would_use": 3,
+    "where_looked": "22 web searches in English, Japanese, German, Chinese, Korean and French. About 35 GitHub searches. Apple's store search in nine countries, where about half the requests were refused and none succeeded for Taiwan, mainland China or Spain, so that part is thin. Ratings lookups for the nearest apps in the US, Britain, Japan and Germany. Google Play only through web search. Hacker News search and full threads. OpenAlex for citing papers, Google Patents, and the makers' own pages (Google, Mapbox, Mapion). Browser add-on stores were not searched, and no assistant was tested.",
+    "could_not_open": [
+     "CHI 2018 paper, doi 10.1145/3173574.3174202 (closed, no open copy)",
+     "https://traffigram.com (no answer); stored copies from 2018 and 20 January 2026 blocked from this machine",
+     "Stored copies of https://www.mapbox.com/labs/timemap/search/ (2017 to 2020), blocked from this machine; the live address returned only a title",
+     "https://link.springer.com/content/pdf/10.1007/s42489-024-00167-9.pdf (returned a web page, not the paper)"
+    ],
+    "leads_not_opened": [
+     "A-Map, time map of Chinese railways, PacificVis 2024: https://vis.pku.edu.cn/research/publication/pacificvis24-note-a-map.pdf",
+     "The 'China by driving time' map on Amap data, named in the alexgaoth/weighted_map read-me; possibly widely shared in China",
+     "Wu et al. 2026, centred time cartograms across transport modes, doi 10.1016/j.jtrangeo.2026.104806",
+     "Augsburg thesis on travel-time cartograms: https://opus.bibliothek.uni-augsburg.de/opus4/50170",
+     "TimeMaps, 2011: https://siliconangle.com/2011/11/14/a-gorgeous-time-map-unconcerned-about-distance/",
+     "https://time-distortion.vercel.app (2024, 0 stars): not checked whether it works for any place",
+     "https://ilmonteux.github.io/chronomaps"
+    ],
+    "searches_used": 22
+   },
+   "second": null
+  },
+  "t05-x47": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t05-x47.md",
+    "idea": "X47. The road becomes the sea",
+    "verdict": "falls",
+    "nearest": [
+     {
+      "name": "US patent 5,781,640, Adaptive noise transformation system (Sam J. Nicolino Jr., filed 1995, granted 1998)",
+      "does": "A microphone picks up freeway noise and loudspeakers add ocean surf, so that the house seems 'located at the beach, rather than along a freeway'. A fast tracker reacts to a sudden rise 'such as that caused by a large truck going by' and switches on an extra sound that fits the surf. Claim 13 names a freeway as the noise and ocean surf as the sound. It warns that sudden changes 'destroy the resemblance to the sound of the surf'.",
+      "use": "Expired (Google Patents expects 14 July 2015). Assigned in 2008 to Adaptive Sound Technologies, which the inventor founded and which sells the machines below.",
+      "address": "https://patents.google.com/patent/US5781640"
+     },
+     {
+      "name": "'Seaside', one of the noise transformations by RMIT University for Transurban, 2017",
+      "does": "Took live motorway sound from microphones in a park and filtered it, in real time, into 'a roaring surf in the mid-distance', played on four loudspeakers. The filter settings drifted at random; no separate wave was fired for each car.",
+      "use": "Public trial in Melbourne, 20 to 26 February 2017, with 23 people interviewed. At the Sydney site it 'was not successful' because it clashed with existing water sounds. No product or permanent installation found.",
+      "address": "https://www.transurban.com/content/dam/transurban-pdfs/02/news/RMIT-Managing-Motorway-Noise-Report.pdf"
+     },
+     {
+      "name": "Sound+Sleep and Sound+Sleep SE (Adaptive Sound Technologies)",
+      "does": "A bedside machine with ocean programmes. In Adaptive Mode its microphone listens for disruptive noises and 'raises the volume and/or adds enhancing sounds'. It is not shown to give one wave per car; one reviewer noticed only volume changes.",
+      "use": "The maker was founded in 2008 and the machine is still on sale (109.95 USD). US, December 2026: 4.6 from 11 ratings on shop.com; 28 reviews at Best Buy, one naming a busy road. No sales figure found.",
+      "address": "https://www.soundofsleep.com/wp-content/uploads/2020/05/sound-and-sleep-user-guide.pdf"
+     },
+     {
+      "name": "Sonic Surfer (iPhone game)",
+      "does": "The picture half of the idea: 'Loud sounds will create big waves while quiet sound will create small waves', offered for bus rides so that 'loud noises will no longer bother you'.",
+      "use": "First version June 2017, last October 2018. Ratings on 27 December 2026: US 4, UK 48, Germany 34, Japan 0, Australia 1.",
+      "address": "https://apps.apple.com/app/id1116187827"
+     },
+     {
+      "name": "Drown: AI Snore & Noise Shield (iPhone)",
+      "does": "Stays silent until a noise event comes, fades in rain or brown noise, then fades out. It works event by event and by type of sound, but it covers the noise and does not disguise it.",
+      "use": "First version 14 April 2026, latest 28 April 2026. Ratings on 27 December 2026: US 15, UK 5, Germany 3, Japan 0.",
+      "address": "https://apps.apple.com/app/id6761343065"
+     },
+     {
+      "name": "adaptive-white-noise (open code, browser)",
+      "does": "Plays rain, ocean or stream at three strengths that follow the room's loudness.",
+      "use": "4 stars on GitHub; created November 2025, last change November 2025.",
+      "address": "https://github.com/evilegi/adaptive-white-noise"
+     }
+    ],
+    "missing_part": "Not found in any product: one shaped wave with backwash for each single car, timed to that car, with a beach on the screen breaking in time. The aim, the surf, the microphone, the extra sound when a truck passes and the idea of transforming rather than covering all exist already.",
+    "need_evidence": "The need for relief from road noise is real, but it is met by plain sea and noise sounds. US App Store ratings confirmed on 27 December 2026: ColorSleep 18,020, Nature Soundscapes 8,217, Ocean Wave Sounds for Sleep 6,529. Those counts show demand for a plain sea, not for a sea tied to the road. I found nobody asking for the disguise, and the idea's researcher found nobody either. The adaptive App Store app I could count has 15 US ratings, and the open-code ones have 0 to 4 stars. In the 2017 Melbourne trial, passers-by generally found 'Seaside' pleasant, but some found it less interesting or too like the traffic.",
+    "studies": [
+     {
+      "citation": "Haga, Halin, Holmgren, Sörqvist 2016, 10.3389/fpsyg.2016.01831",
+      "read_in_full": true,
+      "who_and_how_many": "90 students in Sweden, 30 per group",
+      "measured": "Ratings of a 3-minute synthetic noise, tiredness, and an attention test",
+      "result": "The waterfall label rated 2.24 of 9 points better than the machinery label. Tiredness fell by 1.01 with waterfall and did not change with machinery. No effect on attention.",
+      "limits": "The sound was not traffic. Listeners were given a false source. The authors say the ambiguous sound limits how far the result applies and that people may have answered as expected."
+     },
+     {
+      "citation": "Tuisku 2024, master's thesis, Tampere University",
+      "read_in_full": true,
+      "who_and_how_many": "290 people online, mostly students",
+      "measured": "Reaction time in a colour-word task and restfulness ratings, with a 4-minute mix of motorway and beach",
+      "result": "Restfulness was 0.255 higher on a scale from -1 to 1. Reactions were 21 ms faster overall: 32 ms in those who heard two different sounds, and no significant gain in those who noticed the likeness.",
+      "limits": "Engine sounds had been masked by hand. Ratings came from memory at the end and may be 'rationalization'. No group without a label. The author calls generalizability low."
+     },
+     {
+      "citation": "Suko and Korpela 2026, 10.1016/j.jenvp.2026.103091",
+      "read_in_full": false,
+      "who_and_how_many": "168 people online, in three label groups",
+      "measured": "Restoration before and after 10 minutes of a clear river sound, following 5 minutes of street noise",
+      "result": "The label (live from a park, synthesized, or none) made no difference. Restoration rose in all three groups.",
+      "limits": "I read the abstract and parts of the method, results and discussion. It suggests that a plain water sound works without any story about its source."
+     },
+     {
+      "citation": "Heller, Oszczapinska, Smith, Julien 2025, 10.1371/journal.pone.0321594",
+      "read_in_full": false,
+      "who_and_how_many": "Nine experiments with young adults, including people who cannot bear certain sounds (group sizes not checked)",
+      "measured": "Pleasantness from -5 to +5 of short unpleasant sounds with matching films or texts",
+      "result": "A plausible other source makes the sound more pleasant, and a better match works better.",
+      "limits": "I read the general discussion and limits and skimmed the results. The authors do not know whether the effect lasts beyond a few seconds or works outside the lab."
+     },
+     {
+      "citation": "Lam and others 2024, Singapore, arXiv 2407.05744",
+      "read_in_full": false,
+      "who_and_how_many": "68 people in the final data, at a pavilion beside an expressway",
+      "measured": "Ratings after 10 minutes with or without added sounds",
+      "result": "Pleasantness and restoration were rated higher. Two bird tracks made up 93% of the sounds chosen.",
+      "limits": "I read the method and discussion. It played birdsong and not sea, changed every 30 seconds and did not follow cars. One short sitting."
+     },
+     {
+      "citation": "Lacey, Pink, Harvey and others 2017, RMIT University for Transurban, motorway noise report",
+      "read_in_full": false,
+      "who_and_how_many": "23 people in a Melbourne park, four of them also at home; three emails from Sydney",
+      "measured": "Conversations during live transformation of motorway noise",
+      "result": "'Seaside' was generally found pleasant and natural. One person called it 'too similar to the traffic noise'.",
+      "limits": "I read the summary, sound design, community findings and recommendations. No scores, no comparison group, single visits. Most people did not realise at first that the sound was made from the live road."
+     }
+    ],
+    "claimed_change": "No new ability or law decides this idea. The researcher's reason for now is that a phone can recognise a passing car and draw a beach in time with it. The 1995 patent already did the sound part without recognition, with a filter tuned to tyres and engines and a fast tracker for sudden rises. The author of NightMasker (July 2026) reports that an iPhone speaker makes almost nothing below 250 Hz, where road rumble lies, and that sound which falls quickly after a noise gives a pumping effect 'more irritating at 3 a.m. than the noise itself'.",
+    "history": "Sam Nicolino patented surf over freeway noise (filed 1995, granted 1998) and founded Adaptive Sound Technologies in 2008. It still sells adaptive machines, so that line did not die. In 2017 RMIT University turned live motorway noise into 'Seaside' and three other programmes in parks in Melbourne and Sydney, paid for by the road company Transurban. Papers followed in 2017 to 2019. I found no product, no permanent installation and no statement by the makers of why it went no further. The report only asks for more research, including on backyards and balconies and with people over time. The cause is therefore not known, and the idea cannot move to 'tried but failed'.",
+    "origin_check": "The numbers the idea quotes from Haga 2016 and Tuisku 2024 are correct; I read both nearly in full, apart from the last lines of Haga. Heller's quoted limit is correct. Two things are understated. In Tuisku the gain in reaction time was absent among those who noticed that the two sounds were alike, and a user of this app knows the source from the start. The researcher's own fifth source (Suko and Korpela 2026) found that the label made no difference at all with a clear water sound over 10 minutes. The statement that existing products only follow loudness is wrong: the Sound+Sleep manual says the machine also adds sounds. No study was found in which relief lasts beyond about ten minutes for people who know the sound is traffic.",
+    "strongest_form": "A small free feature inside an existing sea-sound app: let the road drive the waves, with a beach on the screen, offered as play and not as relief. It should first be tested against a plain sea at the same loudness, over several evenings, with people who know what they are hearing. As a product of its own I see no honest strong form.",
+    "argument_against": "The idea was patented in 1995, down to the freeway, the surf, the house that seems to be on the beach and the passing truck that triggers an extra sound. A company founded by the inventor has sold adaptive machines since 2008, and a public trial with a seaside version of live motorway noise ran in 2017. The benefit rests on people who were told a false source. With a clear water sound the story made no difference, so a free sea recording probably does the same job. Following each car closely may spoil the effect: the patent says sudden changes destroy the likeness to surf, and a 2026 builder found that the pumping irritates. A phone speaker cannot reach the low rumble. A later patent of the same company (US 8,379,870) is listed as in force until February 2031.",
+    "confidence_new_or_different": 3,
+    "confidence_people_would_use": 3,
+    "where_looked": "Apple's store search in the US, UK, Germany, Japan, France, Korea, China and Spain (about two in three queries refused, so weak), with lookups in up to five countries. GitHub search in 20 wordings. OpenAlex in 19 queries plus the works citing Haga 2016. Hacker News. US patent files. Web search in English, German, Japanese and French. Google Play, browser add-on stores and Chinese stores were hardly covered, and no large assistant was tested.",
+    "searches_used": 20,
+    "could_not_open": [
+     "US 7,352,874 (Raptopoulos, Royal College of Art) on Google Patents: refused",
+     "INTER-NOISE 2019 paper 1281: the address gave no PDF",
+     "Claims of US 8,379,870 and 8,280,068: the page was cut off before them, and the patent office PDFs are scans I did not read",
+     "About two in three Apple store searches: refused",
+     "Journal PDF of Suko and Korpela at ScienceDirect: refused; read instead from Tampere University's repository"
+    ],
+    "leads_not_opened": [
+     "US 8,243,937 and 8,280,067 (Adaptive Sound Technologies)",
+     "US 12,211,478, Noise masking apparatus and method",
+     "Koivisto and others 2022, 10.1177/00139165221107535 (abstract only)",
+     "Lacey and others 2017, 10.1108/QRJ-D-17-00018, and 2019, 10.1080/17450101.2018.1548882 (at most the abstract seen)",
+     "MaskSound 2024, 10.1145/3663548.3675656",
+     "SoundShade, Aalto University thesis 2021 (contents page only)",
+     "Google Play app com.soundscope",
+     "iPhone app that converts noise to music, LS:N Global article 501"
+    ]
+   },
+   "second": null
+  },
+  "t06-x46": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t06-x46.md",
+    "idea": "X46. The alarm you beat",
+    "verdict": "few users",
+    "nearest": [
+     {
+      "name": "Already Up (iPhone)",
+      "address": "https://apps.apple.com/us/app/already-up/id6835896237",
+      "does": "Alarm labelled 'Skips if I'm up': 'Up before your alarm and already on your phone? Already Up skips today's ring and tells you.' Rings if you are not up. Keeps a log of why each alarm rang or was skipped, plus a weekly count. Lacks only the bedtime invitation to wake by yourself.",
+      "use": "US 2 ratings; GB, JP, CA, AU 0 (2026-12-27). Released 2026-11-22, updated 2026-12-17."
+     },
+     {
+      "name": "Wake Up! Alarm (iPhone)",
+      "address": "https://apps.apple.com/us/app/wake-up-alarm/id1659454944",
+      "does": "Uses location and motion to notify you, if already awake and moving, of an upcoming alarm so you can turn it off before it rings. Strong motion turns it off by itself.",
+      "use": "US 1 rating; GB, JP, DE 0 (2026-12-27). Released 2022-12-15, last updated 2024-01-04."
+     },
+     {
+      "name": "WakeUpDude (iPhone)",
+      "address": "https://apps.apple.com/de/app/wakeupdude-wecker-ohne-snooze/id6825215663",
+      "does": "Mission alarm that also says, in German: 'Already awake? Beat the alarm before it rings. The morning still counts.'",
+      "use": "US, GB, DE, JP 0 ratings (2026-12-27). Released 2026-11-12, updated 2026-12-23."
+     },
+     {
+      "name": "Dawnly and Wakely (Android, open code)",
+      "address": "https://github.com/AryanLanke/Dawnly",
+      "does": "Dawnly: 'detects when you're already up and turns off your alarm automatically'. Wakely (github.com/Gamso/wakely): an issue and a pull request titled 'Notify when an alarm is skipped because the user is already up'. Only the descriptions and titles were read.",
+      "use": "0 stars each (2026-12-27). Created November 2026."
+     },
+     {
+      "name": "Apple Watch and iPhone sleep alarm",
+      "address": "https://forums.macrumors.com/threads/is-there-a-way-to-disable-the-alarm-if-i-wake-up-early-and-manually-disable-sleep-mode.2259847",
+      "does": "Forum users in 2020 report that when they wake before the alarm the watch asks whether to disable it for today. Others never saw the prompt, and whether it still appears is unsettled. Apple's current guide mentions only skipping by hand.",
+      "use": "Part of the system since 2020; number of people using it unknown"
+     },
+     {
+      "name": "Erly: Wake Up Early",
+      "address": "https://apps.apple.com/us/app/erly-wake-up-early/id6751428380",
+      "does": "You record your wake-up before a target time to keep a streak. Works by pressure and missions, not by a silent net.",
+      "use": "16,268 ratings US, 1,032 GB, 31 JP (2026-12-27). Released 2025-09-03."
+     }
+    ],
+    "missing_part": "Against the small copies: only the bedtime invitation ('wake by yourself at this minute, I am the net') and the morning sentence '6:52, by yourself'. Against the Apple Watch: it reportedly asks whether to cancel the alarm after you wake early, for some users only. It never invites you to try and does not confirm that you managed it.",
+    "history": "No failed attempt with a documented cause was found. The oldest copy, Wake Up! Alarm (December 2022), stopped updating in January 2024 with 1 US rating; its maker gives no reason. The other copies date from November 2026. AutoWake, a light-sleep watch alarm and not the same thing, was withdrawn because it would not work as built on watchOS 10, in its maker's words.",
+    "claimed_change": "The idea's claim that newer iPhone alarm apps ring through silent mode agrees with Already Up's description ('Real iPhone alarms that ring even in silent mode'). Apple's developer page was not opened. The change has already been used by the copies, so it gives no head start.",
+    "origin_check": "Ikeda and Hayashi 2012 was read in full in Japanese. The researcher's figures are right: 11 students without the habit, at home, one week each way, 63.6 per cent success on day 1 and 81.8 on day 7, mean miss 16.9 then 13.1 minutes, individuals 28.6 to 100 per cent. Three points are missing from the idea's account.\n\n1. Success meant within 30 minutes on either side. By my count of Table 1, only 24 of 77 mornings (31 per cent) were successes at or before the named minute. An alarm set for that minute would have rung on 48 of 77.\n2. The wrist monitor showed no significant harm to sleep, but time to fall asleep was 10.2 against 21.8 minutes (not significant), and deep sleep could not be examined. The authors say their own 2010 laboratory study showed tendencies to later deep sleep and less REM, and conclude that sleep is thought to worsen when training is insufficient.\n3. Only daytime fatigue improved, not sleepiness or performance.\n\nAfterwards the lead author published a 2014 study of 15 men (abstract only read). No direct repetition of the home trial was found. A Milan study of 40 people is registered (NCT06685380), due to end in 2027, with no results. No product from the makers was found.",
+    "studies": [
+     {
+      "citation": "Ikeda and Hayashi 2012, Japanese Journal of Psychology 83(1), https://doi.org/10.4992/jjpsy.83.1",
+      "read_in_full": true,
+      "who_and_how_many": "11 students without the habit (9 women), Japan, at home, one week per condition",
+      "measured": "Self-awakening within 30 minutes either side; wrist-monitor sleep; daytime sleepiness, fatigue and performance",
+      "result": "64 per cent success on day 1, 82 per cent on day 7. Fatigue lower; sleepiness and performance no better. Only 24 of 77 mornings were successes at or before the named minute (my count from Table 1).",
+      "limits": "Tiny; deep sleep not measured; authors say a week may be too short to form a habit; large differences between people"
+     },
+     {
+      "citation": "Ikeda and Hayashi 2012, Nature and Science of Sleep, https://doi.org/10.2147/NSS.S33861",
+      "read_in_full": true,
+      "who_and_how_many": "362 Japanese students aged 15 at the start, five yearly questionnaires",
+      "measured": "Waking habit, rated sleep, daytime dozing",
+      "result": "Only 17 (5 per cent) woke by themselves every year. They woke more in the night (0.66 against 0.18 times) but felt better on waking, slept longer and dozed less.",
+      "limits": "Self-report; cannot show cause; only 17 in the key group"
+     },
+     {
+      "citation": "Aritake et al. 2012, BMC Neuroscience, https://doi.org/10.1186/1471-2202-13-153",
+      "read_in_full": true,
+      "who_and_how_many": "15 men, laboratory, two nights",
+      "measured": "Waking at 03:00 on request, sleep stages, frontal blood flow",
+      "result": "7 of 15 succeeded within 30 minutes; no significant change in sleep stages",
+      "limits": "Unusual hour, small sample"
+     },
+     {
+      "citation": "Verga et al. 2023, PLoS ONE, https://doi.org/10.1371/journal.pone.0283221",
+      "read_in_full": false,
+      "who_and_how_many": "Review of 17 studies with 715 people, plus 153 students scored on a questionnaire",
+      "measured": "Definitions, success criteria and how common self-awakening is",
+      "result": "125 of 715 (17 per cent) counted as self-awakeners, 'a relatively rare phenomenon'. 9 of 153 students met the strict test. 42 per cent said they wake more than once on such nights.",
+      "limits": "Main text read, supplements not. Authors call the conclusions preliminary; its definition excludes habitual waking at the usual hour."
+     },
+     {
+      "citation": "Ikeda, Kubo, Kuriyama and Takahashi 2014, Journal of Sleep Research, https://doi.org/10.1111/jsr.12176",
+      "read_in_full": false,
+      "who_and_how_many": "15 healthy men without the habit, five-hour nights at home for four days per condition",
+      "measured": "Reaction speed in the morning and through the day",
+      "result": "Faster responses after self-awakening (abstract only)",
+      "limits": "Full text refused; same lead author as the 2012 trial"
+     },
+     {
+      "citation": "Malloggi et al. 2022, Chronobiology International, https://doi.org/10.1080/07420528.2021.2003375",
+      "read_in_full": false,
+      "who_and_how_many": "Survey; sample size not given in the abstract",
+      "measured": "Sleep habits, rated sleep quality, personality",
+      "result": "15.1 per cent were habitual self-awakeners, with better rated sleep (abstract only)",
+      "limits": "Survey; cannot show that trying to self-awaken helps"
+     }
+    ],
+    "need_evidence": "Thin. The wish that shows up is narrower: do not ring if I am already up. Three people on one Fitbit forum thread (2016, 2017, 2020) and one Garmin owner expected or wanted that; no vote counts were shown. In the 2020 Hacker News thread (119 points, 81 comments) many people wake just before the alarm and simply switch it off. One says that without an alarm set he wakes a dozen times. No request for such an app was seen there. The two iPhone apps built for that wish have 3 US ratings between them. What sells is the reverse: Wayk has 22,369 US ratings since February 2026, and PushClock 6,986.",
+    "strongest_form": "A switch inside an ordinary alarm called something like 'give me the first chance'. At night you name the minute you hope for and the later minute at which it must ring. Any touch in between ends it and shows the time you managed. It would have to say honestly that in the one home trial about a third of mornings were made by the named minute and about two thirds within half an hour of it. That is a pleasant setting for a clock app, not a product of its own and not a 'never done'.",
+    "argument_against": "It is an alarm set late, and the version that notices you are up already exists and is almost unused. People who can wake themselves already switch the alarm off before it rings. People who cannot would, on the trial's figures, still be rung on most mornings at the named minute, or must accept being up to half an hour late. The claim that they lose no sleep is not established, and the benefit rests on trials of 10 to 15 people.",
+    "confidence_new_or_different": 2,
+    "confidence_people_would_use": 2,
+    "where_looked": "Web: 25 searches in English, Japanese and one mixed Korean and Chinese, some limited to Google Play, the App Store and wearable forums. Apple's store interface: about 28 wordings answered, mostly US and Japan plus one in German, with 378 app descriptions scanned by pattern. Apple then refused, so French, Spanish, Korean and Chinese store wordings were not answered. Also GitHub repository search, Hacker News, PubMed, OpenAlex, ClinicalTrials.gov, and one patent search that returned only alarm-dismissal patents, none opened. Google Play was seen only through web search, so installs could not be counted. No assistant was tested. Sure that the mechanism exists: 9 of 10. Sure that nobody has the exact invitation: 6 of 10.",
+    "could_not_open": [
+     "Ikeda and Hayashi 2010, https://doi.org/10.1016/j.biopsycho.2009.09.008 (abstract only)",
+     "Ikeda et al. 2014, https://doi.org/10.1111/jsr.12176 (publisher's file refused)",
+     "Moorcroft et al. 1997, https://doi.org/10.1093/sleep/20.1.40",
+     "Malloggi et al. 2022 full text",
+     "Ikeda's doctoral thesis summary, Japanese body (fonts did not render; English abstract read)",
+     "Apple forum thread 255852403, 'Apple Watch no longer asks if I'm awake if getting up before sleep schedule'",
+     "https://sfnlab.com/alreadyup",
+     "https://github.com/Gamso/wakely/issues/51"
+    ],
+    "leads_not_opened": [
+     "Psychological factors associated with self-awakening ability (2019), https://doi.org/10.1016/j.sleep.2019.11.021",
+     "A Method for Reducing Sleep Inertia by Assisting Self-Awakening Using Temperature Presentation (2022), https://doi.org/10.1299/jsmermd.2022.2p2-i04",
+     "Irradiation of the Ear with Light of LED for Self-awakening (2018), https://doi.org/10.1007/978-3-319-92028-3_22",
+     "Hawkins, Sleep disturbance in intentional self-awakenings (cited in Verga 2023)",
+     "Sunrise: Gentle Wake Alarm, App Store 6822654125 ('Up early? Skip the alarm from 4 hours before it')",
+     "Fitbit Community, Smart wake when I'm considered awake?, https://community.fitbit.com/t5/Charge-6/Smart-wake-when-I-m-considered-awake/td-p/5566224",
+     "https://github.com/Gamso/wakely/pull/53",
+     "https://github.com/AryanLanke/dawnly-firstlight (download site with a download counter)"
+    ],
+    "searches_used": 25
+   },
+   "second": null
+  },
+  "t07-x8": {
+   "first": {
+    "notes_file": "/home/user/wheee/round-two/research/wave4-tests/t07-x8.md",
+    "idea": "X8. The room that laughs when you do",
+    "verdict": "falls",
+    "nearest": [
+     {
+      "name": "lolup (lollol Inc., Okinawa)",
+      "does": "The phone or computer camera reads the viewer's smile, turns its size into laughter sound at once and shares it among real viewers and performers of the same show. Patent US 12,489,946 B2, granted 2 December 2025, plus a Japanese one. It differs because the laughs belong to other real viewers of that show, so nothing answers a person alone with an ordinary series.",
+      "use": "Announced, not found on sale. A limited start was planned within fiscal 2026 (to March 2027), per Ryukyu Shimpo, 28 November 2025. No app of that name in Apple's store in Japan on 27 December 2026.",
+      "address": "https://ryukyushimpo.jp/news/entry-4718569.html"
+     },
+     {
+      "name": "ILHAIRE responsive companion (Hofmann et al. 2015)",
+      "does": "A figure on a second screen hears the viewer laugh through a microphone and laughs too, and also laughs at ten fixed moments of the film.",
+      "use": "Laboratory only: 90 people in total, 19 of them with the responsive version. No product found.",
+      "address": "https://doi.org/10.1007/s11031-014-9461-y"
+     },
+     {
+      "name": "LOLLY (master's thesis, Keio University, 2015)",
+      "does": "A web player for people watching comedy alone. It shows other viewers' faces, and the thesis says it plays laughter at the moment a laugh is sensed, though its outlook lists sensing as still to be added.",
+      "use": "Prototype tested with 4 people on 15 December 2015. No release found.",
+      "address": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/detail.php?koara_id=KO40001001-00002015-0468"
+     },
+     {
+      "name": "ABC News Social Soundtracker (2013)",
+      "does": "A second-screen web app: viewers tap laugh, clap or boo, and the crowd's mood comes back as sound. It needs tapping and many people at once.",
+      "use": "Launched April 2013. No user numbers or closing statement found.",
+      "address": "https://techcrunch.com/2013/04/25/abc-news-social-soundtracker/"
+     },
+     {
+      "name": "A Personal, Portable Laugh Track (Adam Dunkels)",
+      "does": "A web page that hears any sound, waits for quiet and plays a laugh. It does not recognise laughter and is meant for your own jokes.",
+      "use": "Hobby demo, August 2024. No user numbers.",
+      "address": "https://dunkels.com/adam/personal-portable-laughtrack/"
+     },
+     {
+      "name": "Laughter soundboards: Audiencer, Laugh at Me, Audience AI",
+      "does": "Laughter by button, after you finish a joke, or laid over your own video. None follows a viewer's laugh.",
+      "use": "Apple ratings on 27 December 2026. Audiencer: US 226, Japan 41, Britain 13, Germany 9 (last version 2021). Laugh at Me: US 2, Britain 1, Japan 0. Audience AI: US 5, Britain 0, Japan 0.",
+      "address": "https://apps.apple.com/us/app/id1488787374"
+     }
+    ],
+    "history": "Tokyo 2010 (read in full): 10 people, two never laughed and were dropped, four with the dolls and four without. No significant effect. The makers name one kind of laugh, poor detection and too few subjects, and add that many participants found the video funny but did not reach laughing, so the device could not turn amusement into laughter. The idea's description leaves that last obstacle out, and a microphone does not touch it.\n\nThe named faults were then removed one after another by others.\n- ILHAIRE 2015: microphone detection and 22 laughs, 90 people. \"Unexpectedly, the responsive companion did not elicit more amusement than the pre-scripted companion.\"\n- Fukuoka 2016 (abstract only): breathing sensor instead of electrodes and more laughing voices, 10 people, no significant difference.\n- Tokyo 2024 and 2025: 18 people, more sense of company, no more enjoyment.\n- Tokyo 2026 (abstract only): being in step with the viewer, 24 people. Neither dimension tested \"amplified humor perception\".\n\nNo product or spin-off was found from any of these. lollol in Okinawa is trying a version that shares laughs among real viewers.",
+    "missing_part": "Nothing with many users does this job. What no released product was found to do is answer one lone viewer's own laugh, during any film, with a simulated audience.",
+    "claimed_change": "The parts named as new (sound classifiers for laughter, face tracking, a large set of recorded laughs) remove electrodes, poor detection and the single laugh. I did not re-check Apple's and Google's developer pages. The change does not touch the result: the project that already used a microphone and 22 laughs found no gain from answering the viewer, and the 2026 study found none for humour from synchrony. Nor does it touch the obstacle that people alone often feel amused without laughing.",
+    "origin_check": "The 2010 journal paper (Human Interface Society 12(3), 199-207) was read in full, and its numbers are as the idea's researcher gives them: 0.615 to 0.657 s with the dolls, 0.549 to 0.547 s without, neither significant. The 2013 thesis file was refused to this machine, so page 90 was not checked; the 2010 paper itself names the single laugh and the poor detection.\n\nThe ILHAIRE 2013 evaluation was read in full. It says what is claimed (21 people, amusement higher at p < .05, one-tailed), but two things were left out. The responsive figure also used a funniness curve of the film rated by 14 people, so it does not test 'follows only you'. The authors also say the results need replicating.\n\nThe same makers did repeat it in 2015 with 90 people, read in full, and the effect was gone: laughs p = .889, smiles p = .168, no difference in reported experience or mood. The idea's description does not mention this trial.",
+    "studies": [
+     {
+      "citation": "Hofmann, Platt, Ruch, Niewiadomski, Urbain (2015), The influence of a virtual companion on amusement when watching funny films, Motivation and Emotion 39(3), 434-447, doi 10.1007/s11031-014-9461-y",
+      "read_in_full": true,
+      "who_and_how_many": "90 adults, 71 women, mean age 23: alone 30, figure speaking at fixed moments 20, laughing at fixed moments 21, responsive 19",
+      "measured": "Laughs counted from recordings, smiles coded by certified coders, positive experience and cheerful mood, over 15 min 54 s of funny clips",
+      "result": "The responsive figure was no better than the fixed ones (laughs p = .889, smiles p = .168, no self-report difference). Any company against alone gave more laughs (p = .005), mainly in people low in cheerfulness, but no more felt cheerfulness. Alone, low-cheerful people laughed 1.56 times and smiled fully 10.6 times; high-cheerful people 13.8 and 19.2 times.",
+      "limits": "Laboratory, one session, one synthetic female figure. The responsive version also laughed at ten fixed moments. People may have laughed at the figure."
+     },
+     {
+      "citation": "Ohara, Yang, Narumi, Kuzuoka (2026), When the Audience Laughs with You, ACM Transactions on Applied Perception 23(4), doi 10.1145/3841189",
+      "read_in_full": false,
+      "who_and_how_many": "Study 1: 18 people; study 2: 24 people",
+      "measured": "Per the abstract: social presence, perceived exchange and humour in a headset, by laughter seen or heard and by being in step with the viewer's laughter",
+      "result": "Being in step gave a feeling of two-way exchange, and people alone felt they were 'not laughing alone', but 'neither dimension amplified humor perception'.",
+      "limits": "Abstract only; the publisher refused this machine. Wish to use it again, comments and variety of laughs are not known."
+     },
+     {
+      "citation": "Fukushima, Hashimoto, Nozawa, Kajimoto (2010), Laugh Enhancer System: Verification of Laugh Enhancement Effect, Journal of the Human Interface Society 12(3), 199-207",
+      "read_in_full": true,
+      "who_and_how_many": "10 people in their twenties, 2 dropped because they never laughed, 4 with the dolls and 4 without",
+      "measured": "Number and length of laughs by muscle signal, and funniness ratings, over six five-minute episodes",
+      "result": "62 to 64 laughs with the dolls and 109 to 107 without. Length 0.615 to 0.657 s against 0.549 to 0.547 s, not significant. Funniness hardly influenced.",
+      "limits": "Very small. One laugh recording. Muscle signal counts laughs that may be silent."
+     },
+     {
+      "citation": "Niewiadomski et al. (2013), Laugh-aware virtual agent and its impact on user amusement, AAMAS 2013",
+      "read_in_full": true,
+      "who_and_how_many": "21 volunteers, compared as 9 fixed against 11 interactive",
+      "measured": "Questionnaire on amusement, contagion and social presence after eight minutes of silent pranks",
+      "result": "Amusement higher with the interactive figure (p < .05, one-tailed) and laughter more contagious. Social presence not significant (p = .119).",
+      "limits": "The evaluation, results and discussion were read, not every technical section. The figure also used pre-rated funniness of the film. The authors ask for replication; their own in 2015 failed."
+     },
+     {
+      "citation": "Hikiba (2015), LOLLY, master's thesis, Keio University",
+      "read_in_full": true,
+      "who_and_how_many": "4 people aged 23 to 27, two alone and two with friends, on one day",
+      "measured": "Points for face, movement and voice coded by three friends over six clips",
+      "result": "311 points with LOLLY against 233 with YouTube",
+      "limits": "No significance test. The faces shown were other people's. Complaints about being on camera and missing parts of the video."
+     },
+     {
+      "citation": "Feedback of Laughter by Detecting Variation in Respiration Amplitude for Augmenting Laughter (2016), doi 10.1109/imis.2016.122",
+      "read_in_full": false,
+      "who_and_how_many": "10 people",
+      "measured": "Number of laughs, concentration and interest, with and without laughing voices",
+      "result": "More laughs on average with the voices, no significant difference",
+      "limits": "Abstract only"
+     }
+    ],
+    "need_evidence": "Thin. Two searches made for it found nobody asking for this. What supports a need is a wish for company. In the 2026 abstract, people alone felt they were not laughing alone. In 2015, people low in cheerfulness laughed about seven times as often with a figure as alone, without feeling more cheerful. Laughter put on a button or laid over a film draws few people: Audiencer has 226 US ratings since 2019, and the Firefox add-on Laugh Tracks has 1 daily user.\n\nHow often people laugh alone, by measurement: the 2015 laboratory counts scale to about 6 laughs and 40 full smiles an hour for people low in cheerfulness, and about 52 and 72 for people high in it, with picked clips seen for the first time (scaling is my inference). In Tokyo 2010 the muscle signal gave about 62 and 109 an hour in the two groups, after dropping two of ten who never laughed. No measured rate for a person alone at home with a series was found. ManzaiSet (241 people, 191.8 hours recorded at home) could answer it, but the text I searched gives no count.",
+    "strongest_form": "Quiet company that laughs first and softly at the film's funny moments, joins in when you laugh, and falls silent when you stay silent. It would be offered as company, not as more fun, to people who rarely laugh when alone. The 2015 trial supports the part that laughs first and not the part that answers. So the honest form is mostly the project's other idea, which follows the film, with this one as a small detail inside it. As a stand-alone idea there is no strong form.",
+    "argument_against": "Its central claim, that laughter answering your own is better, was tested by the very project it leans on and failed: 90 people, 2015, p = .889. The Tokyo team tested being in step again in 2026 and found company but no more humour. The faults blamed in 2010 were already removed in those tests. A device that only answers is silent exactly for the people who would gain most: those low in cheerfulness laughed 1.56 times in 16 minutes alone. Smiles are more frequent, but using them needs a camera pointed at the viewer all evening.",
+    "confidence_new_or_different": 6,
+    "confidence_people_would_use": 2,
+    "where_looked": "Web search in English, Japanese, German, Korean and Chinese (19 searches). Apple's store search in the US, Britain and Japan in about 15 wordings that answered; the requests for Germany, Spain, France, Korea and China were refused with 403. Ratings looked up in the US, Japan, Britain and, for some apps, Germany. GitHub in 17 wordings, Mozilla's add-on interface in 4, Hacker News in 4. OpenAlex, Crossref, arXiv and Europe PMC, including papers that cite the 2010 and 2015 studies. USPTO gazette page for one patent, J-STAGE, and the Keio and Wolverhampton repositories. Google Play and the large assistants were not tested directly. Fairly sure that no well-used product exists; less sure about tiny ones.",
+    "could_not_open": [
+     "Full text of the 2026 paper, doi 10.1145/3841189 (publisher answered 403), so whether anyone wanted to use it again is not known",
+     "Fukushima's 2013 thesis, page 90, https://uec.repo.nii.ac.jp/records/964 (file refused)",
+     "Apple patent US 12,262,082: no readable text from three addresses, so its claims and status were not checked",
+     "Two Chrome add-ons named Laughtrack and Laugh Track: store pages gave no content",
+     "Apple store searches for Germany, Spain, France, Korea and China (403)"
+    ],
+    "leads_not_opened": [
+     "Zero to 60 Laughs per Hour (2022), doi 10.1007/s10919-022-00407-4: observed laughter of people aged 67 to 95",
+     "Full text of the 2016 breathing-sensor paper, doi 10.1109/imis.2016.122",
+     "Full text of Embodied Laugh Track, CHI Extended Abstracts 2025, doi 10.1145/3706599.3719755 (interviews)",
+     "ISMAR 2024 pilot on co-viewing comedy with agents, doi 10.1109/ismar-adjunct64951.2024.00088",
+     "Examining the Factors that Make Co-Watching with Agents Effective (2021), doi 10.1145/3472307.3484654",
+     "NHK's television-watching robot, https://dempa-digital.com/article/140960",
+     "Laughter Research: A Review of the ILHAIRE Project (2016), doi 10.1007/978-3-319-31056-5_9"
+    ],
+    "searches_used": 19
+   },
+   "second": null
+  }
+ },
+ "note": "first tests only"
+}
