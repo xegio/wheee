@@ -1,0 +1,557 @@
+{
+ "facts_ideas": {
+  "notes_file": "/home/user/wheee/round-two/research/wave67-check/facts-ideas.md",
+  "checked": "I compared all 29 rows of the table (30 ideas, one row joining Y74 and V31) with the idea texts, the first and second tests and the three judges' verdicts of each idea's own panel. No idea is missing or listed twice, every row is in the right group, and all five split votes are right. For the family murmur I checked the four origins, the three tests, the six votes, the score ranges, the reasons of all six judges, and about 20 figures (views, survey, ratings, searches, wordings); the figures agree with the records. The count of nine near misses and the sums I redid (225 ideas, 66 tested, 44 tests, 18/17/13 passes) are right. The faults are two flat errors, both must fix, and a group of sentences that say more or less than the record does. I worked only from repository files, and opened the testers' notes for selected points, not for every row.",
+  "problems": [
+   {
+    "where": "Part 11, table, row The runner outside the real window",
+    "quote": "A Japanese app offered from December 2021 did this.",
+    "kind": "wrong",
+    "what": "It was not an app. The test (t14-y8, nearest: Ninja WINDOW) says 'It ran in the browser with no app', and the tester's notes wave5-tests/t14-y8.md say the same.",
+    "severity": "must fix",
+    "fix": "A free Japanese web page, Ninja WINDOW, offered from December 2021, did this."
+   },
+   {
+    "where": "One-page summary, 'What you should know', bullet 'Why the new ideas fell' (outside the assigned passages; same claim in Part 11, 'Nobody says why the earlier attempt ended')",
+    "quote": "For every idea offered as \"tried but failed\", no maker says why the earlier attempt ended.",
+    "kind": "wrong",
+    "what": "The record has a maker's own words for The next sentence (Y1, offered as 'tried but failed'). The maker of Next Up says that on recent iOS 'alarms firing reliably in the background' no longer works, and Apple has since added a system alarm (idea text; t04-y1 first test, history and claimed_change). The tester's objection was different: this explains why the app broke, not why it stayed small, and others already use the repair. For the route sketch (V31), Microsoft's blog of January and March 2006 also says why the map site that carried it was closed. The milder sentence in Part 11, 'For none of them did a maker say why the attempt stopped, in words that point to something that has since changed', is contradicted by Y1 too.",
+    "severity": "must fix",
+    "fix": "For almost every idea offered as \"tried but failed\", no maker says why the earlier attempt ended. In the one clear exception, an alarm that wakes you with a podcast, the cause was known, but others had already repaired it without drawing users."
+   },
+   {
+    "where": "One-page summary, paragraph 'No second passes'",
+    "quote": "and it fell because its maker never said why the earlier attempt ended.",
+    "kind": "misleading",
+    "what": "Two of the three judges call the thermometer a near miss and only one says it falls, as the table itself says. All three also give further reasons: the one-phone method rests on one laboratory, and a known temperature still seems to be needed (sixth panel, Z16). 'Its maker' also reads as the maker of the new idea, not of Ondo.",
+    "severity": "should fix",
+    "fix": "It did not pass (two judges: near miss, one: falls). The makers of the earlier app never said why it ended, and the claim that one phone can now do it rests on one laboratory."
+   },
+   {
+    "where": "One-page summary, paragraph 'No second passes'",
+    "quote": "The nearest of the new waves is a whole route drawn as one small sketch.",
+    "kind": "misleading",
+    "what": "By votes this holds: three near misses for V31 against two for the thermometer. But both judges who called the thermometer a near miss ranked it above the sketch (sixth panel, tried_but_failed_ranking: S5, Z16, V31). Also, the spoken form Y74 was a near miss for all three judges of the fifth panel.",
+    "severity": "small",
+    "fix": "The nearest by votes is a whole route told in one sentence or drawn as one small sketch: all its judges call it a near miss. Two judges put the room thermometer above the sketch."
+   },
+   {
+    "where": "Part 1, 'The family still up', point 2; the same claim is in the note under Talk that melts and in Part 11, 'The one that came closest'",
+    "quote": "the three testers found one person who states the wish in a plain sentence",
+    "kind": "misleading",
+    "what": "The person is a Reddit writer, quoted by Happiness Archive, who loves the sound of loved people talking in another room and recalls family talking as he or she fell asleep (wave67-tests/t08-z10.md, line 9). That is a fond memory, not a wish for such a sound at night. The tester adds that nobody there plays a recording or asks for a product, and the second tester calls it 'a wish that nobody was found stating'. The line was found by the seventh wave's researcher and confirmed by the third tester.",
+    "severity": "should fix",
+    "fix": "one person was found who says in a plain sentence that he or she loves falling asleep to family talking in another room, and nobody who asks for a recording of it"
+   },
+   {
+    "where": "Part 1, 'The family still up', point 2",
+    "quote": "found that unfamiliar voices disturb sleep slightly more than familiar ones",
+    "kind": "misleading",
+    "what": "The study measured tiny awakenings and brain responses to single spoken first names. Its authors say the slight increase 'should not be viewed as a disruption to normal sleep' (t01-y60 first test, studies), and over whole periods with and without voices the small awakenings did not differ significantly (second test, p = 0.31).",
+    "severity": "should fix",
+    "fix": "found that a first name spoken by an unfamiliar voice set off slightly more tiny awakenings than one in a familiar voice, which its authors do not count as disturbed sleep"
+   },
+   {
+    "where": "Part 1, 'The family still up', point 2",
+    "quote": "A Japanese one of grown-ups talking far off had 712,382 views in two months",
+    "kind": "misleading",
+    "what": "The figure is right, but the idea's own text says the recording is by a known comedy pair, 'so part of this is fame' (Y60, record of real people). The report calls these recordings 'made by strangers' and leaves the fame out.",
+    "severity": "should fix",
+    "fix": "A Japanese one of grown-ups talking far off, by a known comedy pair, so partly fame, had 712,382 views in two months"
+   },
+   {
+    "where": "Part 11, 'One thing that was new' (outside the assigned passages; the same fact is missing in the table row The phone that listens for the temperature)",
+    "quote": "install by the million apps that cannot tell them",
+    "kind": "misleading",
+    "what": "The tester found that the most installed of these apps give a slow, rough room figure from the phone's battery heat (t02-z13, nearest and argument_against: 'free apps with millions of installs already give a rough room figure from battery heat'). That was one of the main arguments against the idea.",
+    "severity": "should fix",
+    "fix": "install by the million apps that can only estimate it, from the phone's own warmth or from the weather outside"
+   },
+   {
+    "where": "Part 11, table, row The phone that listens for the temperature",
+    "quote": "thermometer apps for the room have at least 38 million installs in Google's store",
+    "kind": "misleading",
+    "what": "The figure is the researcher's (Z16) and carries two limits the report drops: 'with some people counted more than once', and many come for the outside weather. The tester did not confirm the total; the five store pages the tester lists add up to at least 22 million.",
+    "severity": "small",
+    "fix": "by one researcher's count, thermometer apps have about 38 million installs or more in Google's store, with some people counted more than once and many of them after the outside weather"
+   },
+   {
+    "where": "Part 11, table, row The clock made of your own numbers",
+    "quote": "whose phone app already let people build a clock from their own pictures of numbers",
+    "kind": "misleading",
+    "what": "The app let people compose a clock from a shared collection and add their own pictures to it. The tester writes that no source says it could be limited to one's own pictures; that is an inference from the tag filter (t10-z22 second test, nearest). One judge states it as the report does.",
+    "severity": "small",
+    "fix": "whose phone app already let people add their own pictures of numbers to a shared collection and compose a clock from it"
+   },
+   {
+    "where": "Part 11, table, row The singer who makes room",
+    "quote": "sold exactly this for years as a knob called Auto Voice Control",
+    "kind": "misleading",
+    "what": "The behaviour is the same, but the machines did it only with special karaoke discs that hold the voice on its own track, while the idea works with any song (t04-z1, missing_part). A form for any song is sold to businesses by Gaudio Lab in Korea.",
+    "severity": "small",
+    "fix": "sold this for years, for special karaoke discs only, as a knob called Auto Voice Control; a Korean firm sells a form for any song to businesses; and no failure is on record"
+   },
+   {
+    "where": "Part 1, 'The family still up', point 5",
+    "quote": "Neither was checked (*inference*).",
+    "kind": "wrong",
+    "what": "The third tester did check the second half on the makers' pages: the phone can find speech, no Apple module seen tells speakers apart, an open library does, 'so it is buildable, with third-party code' (t08-z10, origin_check). What nobody checked is how many people hold ten years of videos, and nobody tried it on real videos.",
+    "severity": "small",
+    "fix": "A tester read the makers' pages and holds that it can be built with an open library. How many people hold enough videos was not checked, and nobody has tried it."
+   },
+   {
+    "where": "Part 1, 'The family still up', point 4",
+    "quote": "Three small iPhone apps of 2026 loop your own recordings for sleep, and have 0 to 11 ratings.",
+    "kind": "wrong",
+    "what": "The tests name at least four: Sleep Mix (0), Somnideck (11), myLoop (0), and LullaLoop of February 2026 (1 US rating), which loops a parent's own voice for a baby (t08-z10, nearest).",
+    "severity": "small",
+    "fix": "At least four small iPhone apps of 2026 loop your own recordings for sleep, and have 0 to 11 ratings."
+   },
+   {
+    "where": "Part 1, 'The family still up', point 3",
+    "quote": "After that there is nothing to choose or keep up.",
+    "kind": "inconsistent",
+    "what": "The note under Talk that melts says 'You would say once whose voices may be in it and whose never', which is the form both testers of the fifth wave call the strongest. Point 3 repeats the researcher's older form without that choice.",
+    "severity": "small",
+    "fix": "You say once whose voices may be in it and whose never. After that there is nothing to choose or keep up."
+   },
+   {
+    "where": "Part 11, 'The one that came closest'",
+    "quote": "The sixth panel read the same tests and gave it one vote of three.",
+    "kind": "wrong",
+    "what": "The sixth panel also had the third test (Z10, 'part only'), and its judges cite it: one clear sentence from one person, a well-used noise app that loops own recordings.",
+    "severity": "small",
+    "fix": "The sixth panel read the same two tests and the third one, and gave it one vote of three."
+   },
+   {
+    "where": "Part 11, 'Nobody says why the earlier attempt ended' (outside the assigned passages)",
+    "quote": "About ten of the 32 were offered as \"tried but failed\".",
+    "kind": "wrong",
+    "what": "By 'Group claimed' in the idea texts it is twelve: Y50, Y1, Y46, Y12, Y31, Y74, Y8 (its twin Y32 was offered as never done), Z13, V31, Z1, Z24 and Y36.",
+    "severity": "small",
+    "fix": "Twelve of the 32 were offered as \"tried but failed\"."
+   }
+  ],
+  "verdict": "Yes: once the two \"must fix\" items are corrected, the parts I checked can go out, because the table's groups, votes and numbers match the records. I would also correct the five \"should fix\" sentences first, since each makes the evidence look stronger or simpler than it is."
+ },
+ "facts_counts": {
+  "notes_file": "/home/user/wheee/round-two/research/wave67-check/facts-counts.md",
+  "checked": "I recounted every number in scope from the five result files and the workflow scripts: 84 researchers in three waves, 2,106 + 937 + 3,920 rows, 148 ideas, 146 runs, 44 tests of 32 ideas standing for 41 ids, and 15 judges. These hold, and so do the 17 ranked but untested ideas (all names right), the 90 others, the 13 against 21 researchers, and the sums 225, 66, 313, about 13,000, about 400 and 153. The passes of the four candidates (18, 18, 17, 13), the picks, the order of the rankings, the listening test, the glasses statement, the figures under The room that dings, and the eleven things for a person also hold. I read the verdict, nearest product and missing part of all 44 tests, the history of the ten ideas offered as \"tried but failed\", and the findings of the wave six and seven jobs you named. I did not check the usage figures or the counts from before the fifth wave.",
+  "problems": [
+   {
+    "where": "One-page summary, \"Why the new ideas fell\"",
+    "quote": "For every idea offered as \"tried but failed\", no maker says why the earlier attempt ended.",
+    "kind": "wrong",
+    "severity": "must fix",
+    "what": "The maker of Next Up does say why, for The next sentence (Y1). Both tests in wave5-test-results.json (t04-y1, history) quote him: 'alarms firing reliably in the background' stopped working on newer iOS, and he says a rebuild on Apple's newer alarm interfaces fixes the cause. The 'brief' judge of the fifth panel writes 'Next Up broke for a known reason'. The idea fell because Lull Player already does exactly this, and because Next Up never tried to join the night to the morning.",
+    "fix": "Of the ten ideas offered as \"tried but failed\", only one had an earlier attempt whose maker says why it broke, and that idea fell because an app already does it."
+   },
+   {
+    "where": "Part 11, \"Why they fell\", second bullet",
+    "quote": "For none of them did a maker say why the attempt stopped, in words that point to something that has since changed.",
+    "kind": "wrong",
+    "severity": "must fix",
+    "what": "Same fact as above. Next Up's maker names alarms that no longer ring in the background, and Apple's alarm interface of iOS 26 has since changed that (t04-y1, first and second, history, claimed_change and origin_check). The count itself is right and can be exact: ten (Y50, Y1, Y12, Y31, Y8, Y36, Z13, V31, Z1, Z24).",
+    "fix": "Ten of the 32 were offered as \"tried but failed\". For nine of them no maker says why the attempt stopped in words that point to something since changed. For the tenth, The next sentence, one maker does, but another app already does the whole idea."
+   },
+   {
+    "where": "Part 11, \"What was not covered\", third bullet",
+    "quote": "the largest American crowdfunding site before 2019",
+    "kind": "wrong",
+    "severity": "must fix",
+    "what": "The site that refused is Indiegogo before March 2019 (wave7-results.json, crowdfunding-missed, could_not_open). The job text in wave-seven.js calls it 'the second-largest American site before March 2019'. The largest, Kickstarter, was read in the first wave's census (audit notes, gap 20: 1,441 rows judged).",
+    "fix": "the second-largest American crowdfunding site before March 2019"
+   },
+   {
+    "where": "Part 11, \"What was done\", An auditor; and 04-what-was-not-searched.md, \"What waves six and seven then did\"",
+    "quote": "The sixth and seventh waves were built from its answer.",
+    "kind": "wrong",
+    "severity": "must fix",
+    "what": "The auditor's own instructions (AUDIT in wave-five.js) say 'Two more waves are planned' and describe both: crossing materials with moments and feelings, joining, widening and defending; and contests, grants, helplines, advice columns, video, low-star reviews and search boxes. Its still_open list also marks gaps as covered by wave six or seven. What its answer added is the 13 jobs for the ten kinds of search, and work on gaps it said no wave covered, such as the needs that vanished and complaint registers. File 04 says the same: 'They were built from the auditor's answer.'",
+    "fix": "Both waves were already planned in outline. Thirteen researchers were added for the ten kinds of search it named, and a few more for gaps it found uncovered."
+   },
+   {
+    "where": "Part 6, bullet \"The fifth, sixth and seventh waves\"",
+    "quote": "Nothing in their instructions goes back to you, except that the search went on because you asked for it.",
+    "kind": "wrong",
+    "severity": "must fix",
+    "what": "All five scripts hold a block QUOTES headed 'WHAT THE PERSON ASKED FOR, IN THEIR WORDS', which the judges read. It includes the later rule on camera glasses. The researchers' PROJECT text also quotes the brief, and the ability jobs quote another request ('The person asked for \"things that only became possible in the last year or two\"', wave-five.js line 75).",
+    "fix": "What goes back to you in their instructions is your brief and your rule on camera glasses, quoted in your words, and the fact that you asked for the search to go on."
+   },
+   {
+    "where": "One-page summary, \"Is the search finished?\"",
+    "quote": "Every gap that was still open on my list of what had not been searched has now had at least one researcher. Still open are 17 ideas that judges ranked and nobody tested, sources that refuse programs such as these researchers, and everything that only a person can do.",
+    "kind": "misleading",
+    "severity": "must fix",
+    "what": "This holds only for the six gaps marked 'open'. The auditor also listed 20 as filled in part, several covered by no wave. File 04 itself names more that is still open: catalogues of old platforms, the Japanese and Korean patent offices, Google's store for two of the four candidates, about 76 handed-back ideas and the 51 of the first report. A reader of the summary would think only three things are left.",
+    "fix": "The six gaps that were wholly open have each had at least one researcher. Twenty more were filled only in part. Still open are, among others, 17 ranked but untested ideas, about 125 older ideas never tested, old phone platforms, Japanese and Korean patents, sources that refuse programs, and everything only a person can do."
+   },
+   {
+    "where": "Part 11, \"Is the search finished?\"",
+    "quote": "the auditor guessed that everything still unsearched would add one or two candidates",
+    "kind": "misleading",
+    "severity": "should fix",
+    "what": "The auditor said this only of its own list: 'all ten extra searches together would add one or two candidates, not necessarily stronger ones' (wave5-results.json, audit, summary). File 04 quotes it correctly.",
+    "fix": "the auditor guessed that the ten extra kinds of search together would add one or two candidates"
+   },
+   {
+    "where": "One-page summary, \"Why the new ideas fell\", and Part 11, \"Why they fell\", first bullet",
+    "quote": "For about two thirds of the 32",
+    "kind": "wrong",
+    "severity": "should fix",
+    "what": "By my count from the 44 tests it is 25 of 32, or more than three quarters. Same thing or an older or near form: Y9, Y1, Y65, Y72, Y46, Y31, Y74, Y8, Y12, Y36, Y48, V31, Z1, V10, Z22, Z24, Z13, V19. Patent: Y50, Y29. A part: V5, Z10, V35, V17, Y20. The other seven are the six found by nobody and Put it back (Z17), which fell because a saved page cannot do the job. Even leaving out the doubtful Which way? (Y12) and Birds on the wire (Y36), it is 23, or 72%.",
+    "fix": "For about three quarters of the 32 (25 by the test records)"
+   },
+   {
+    "where": "One-page summary, \"Why the new ideas fell\"",
+    "quote": "Six were found by nobody, but nothing shows that people want them or that they can be made to work.",
+    "kind": "misleading",
+    "severity": "should fix",
+    "what": "Stronger than the records and than Part 11, which says 'almost nobody was found wanting it, or that nothing shows it can be made to work'. The panels give Everyone you know (Y5) 7 out of 10 for 'can be built', and the family murmur and The call that leaves slowly 6 or 7. One person states the wish for the murmur, and three people on a Zoom forum asked for a softer ending (t13-v40, origin_check).",
+    "fix": "Six were found by nobody, but for each of them either almost nobody was found wanting it or nothing shows that it can be made to work."
+   },
+   {
+    "where": "Part 11, \"What was not covered\", third bullet; and 04-what-was-not-searched.md, \"Store searches\"",
+    "quote": "Apple's store search refused between a half and two thirds of the wordings put to it",
+    "kind": "wrong",
+    "severity": "should fix",
+    "what": "The researchers' own figures run wider. About a third: join-pairs (10 of about 30), video-shown-not-written, both store-snapshots jobs, life-turning-points. About nine in ten: shelf-a. Nearly all: craft-of-attention, low-stars-pictures-sound, life-grief-years-on. All but one: cross-heard-watched-read. A half to two thirds is only the commonest range.",
+    "fix": "Apple's store search refused about half to two thirds of the wordings for most researchers, a third for some and nearly all for a few"
+   },
+   {
+    "where": "Part 11, \"Why they fell\", first bullet",
+    "quote": "As in every wave, the researcher who had the idea had usually searched and not found it.",
+    "kind": "inconsistent",
+    "severity": "should fix",
+    "what": "The report's own list of corrections says of the fourth wave: 'For about half of the ideas that already exist, the first researcher had named the older version itself.' For these three waves the sentence holds: in most cases the deciding product is not in the idea's text. Exceptions include Ondo, LineDrive, the karaoke machines and InfoCanvas.",
+    "fix": "In most cases the researcher who had the idea had searched and not found it."
+   },
+   {
+    "where": "One-page summary, below the table \"Tried but failed\"",
+    "quote": "The nearest of the new waves is a whole route drawn as one small sketch.",
+    "kind": "inconsistent",
+    "severity": "should fix",
+    "what": "The records point two ways. The route sketch (V31) is a near miss for all three judges, and the thermometer for two of three. But in tried_but_failed_ranking two of the three judges put the thermometer above the sketch ('person' and 'doubter': S5, Z16, V31). Part 11 then calls the thermometer 'the nearest the whole search has come to a \"tried but failed\" idea with wanting on record', which no judge says.",
+    "fix": "Two come nearest: a whole route drawn as one small sketch, a near miss for all three judges, and a room thermometer that measures by sound, which two of the three ranked above it. In Part 11: \"It has the strongest signs of wanting of all the new ideas, by the judges' words.\""
+   },
+   {
+    "where": "One-page summary, below the table \"Tried but failed\"",
+    "quote": "it fell because its maker never said why the earlier attempt ended",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "All three judges give at least two more reasons: the claimed change rests on one laboratory that nobody was found to have repeated, and a known temperature still seems to be needed (sixth panel, reasons for Z16).",
+    "fix": "it fell because its maker never said why the earlier attempt ended, and because only one laboratory has shown that one phone can do it alone"
+   },
+   {
+    "where": "04-what-was-not-searched.md, gap 30 and item 2 of the ten; also Part 11, \"The sixth wave\"",
+    "quote": "Three researchers of wave six gave a short test to the 29 handed-back ideas that their own inventors had scored 5 or 6 out of 10",
+    "kind": "wrong",
+    "severity": "should fix",
+    "what": "One of the 29, The book that waits (W27), had already been tested in wave three and judged to fall three times. The shelf-c researcher says so and spent no new search on it, and judged-so-far.md shows 'Tested 1 time: part only'. So 28 untested ideas got a test. The text in Part 11, '29 ideas of earlier waves that had been set aside untested', has the same error, and 105 minus 28 leaves 77.",
+    "fix": "gave a short test to 28 untested ideas (a 29th on their list turned out to have been tested in wave three). About 77 of the 105 are still untested."
+   },
+   {
+    "where": "04-what-was-not-searched.md, gap 54",
+    "quote": "two registers of grants",
+    "kind": "wrong",
+    "severity": "small",
+    "what": "Two researchers read at least six: the American small-business award list, the American science foundation and health institutes, the European Union's CORDIS, Britain's Gateway to Research and Japan's KAKEN, besides the Mitou programme (wave7-results.json, grants-america and grants-europe-asia).",
+    "fix": "public grant registers of the United States, the European Union, Britain and Japan (two researchers)"
+   },
+   {
+    "where": "04-what-was-not-searched.md, \"What is still open and could be searched\"",
+    "quote": "What is still open and could be searched.",
+    "kind": "missing",
+    "severity": "should fix",
+    "what": "The auditor's still_open list has items that this section leaves out and that no job of waves six or seven names: health records as a personal archive (gap 29), older fallen ideas that never had a transfer hearing (gap 3), e-readers and games consoles as the main home of an idea (gap 7), and the keyboard and things two people share (gap 28).",
+    "fix": "Add one line: \"Also left by the auditor's list: health records (gap 29), older fallen ideas never heard for the other group (gap 3), e-readers and games consoles (gap 7), and the keyboard and shared things (gap 28).\""
+   },
+   {
+    "where": "04-what-was-not-searched.md, \"What came of it\"",
+    "quote": "A second panel judged it on the same two tests and gave it one vote of three.",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "The sixth panel also had the third test, of the seventh wave's version (t08-z10, 'part only'), and all three judges treat Z10 as the same idea or a relative of it. Part 11 has the same slip: 'The sixth panel read the same tests'.",
+    "fix": "A second panel judged it on the same two tests and a third one, and gave it one vote of three."
+   },
+   {
+    "where": "One-page summary, first paragraph; also \"the 66 best\"",
+    "quote": "fresh researchers tested the 32 best",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "Three of the 32 were not among the best by the first judges' scores: Y5 scored 7, Y36 scored 3 and Y20 scored 1. They were added because the fifth panel said they deserved a test. Untested ideas such as The second after (12), This room, before (12) and Like the evening on the pier (11) scored higher in their own wave.",
+    "fix": "fresh researchers tested 32 of them, those the judges ranked highest or asked to have tested"
+   },
+   {
+    "where": "Part 3 heading note on The room that dings (\"After the seventh wave\")",
+    "quote": "In an open list of 282,333 short videos with 300,000 views or more",
+    "kind": "misleading",
+    "severity": "small",
+    "what": "The list is said to hold 5.6 billion videos. The researcher drew a random sample of 46.2 million, and 282,333 of those had 300,000 views or more (video-shown-not-written.md, 'The source'). The figures 936, 1.5 and 3.2 are right.",
+    "fix": "In a sample of 46.2 million short videos from an open list, 282,333 had 300,000 views or more. Among these, the 936 cleaning films had ..."
+   },
+   {
+    "where": "Part 11, \"What was not covered\", first bullet",
+    "quote": "The sixth panel says that four of them deserve a test.",
+    "kind": "missing",
+    "severity": "small",
+    "what": "The fifth panel named one more that is still untested: What she is about to sing (Y69), by one judge (wave5-test-results.json, panel, brief, untested_worth_a_test).",
+    "fix": "Add: \"One judge of the fifth panel also asked for a test of 'What she is about to sing', which was not made.\""
+   }
+  ],
+  "verdict": "Yes, the report can go out once the six \"must fix\" items are corrected: almost all the counts hold, and none of the errors changes which ideas stand, their votes or the pick. The \"should fix\" items should be corrected in the same pass, above all the \"two thirds\" that is really 25 of 32 and the shelf idea that had already been tested."
+ },
+ "reader": {
+  "notes_file": "/home/user/wheee/round-two/research/wave67-check/reader.md",
+  "checked": "I read the whole report once from top to bottom and the new section of the other file, and compared the repeated numbers in today's layer with each other and, where needed, with the JSON records. The totals agree: 148 ideas, 146 runs, 44 tests, 225 and 66, 313, 56 gaps, 13 researchers for the ten extra searches, and the panel votes 18, 18, 17, 13 and 2 plus 1 for the family murmur. The exception is how the 32 tested ideas are counted. The summary has 1,038 words without table marks, which is about two pages; it names all four counted candidates, both rankings and the pick. The entry 'The family still up' has all seven points, says why it does not count, and is never presented as a fourth candidate. Every sentence of Part 6's new bullet stays general, no design or building plan was started, and a script found no punctuation dashes or arrows in today's layer.",
+  "problems": [
+   {
+    "where": "Part 10, last paragraph, and Part 9, last paragraph, together with the head of the report (line 3)",
+    "quote": "**Is the search finished?** In my judgment, yes, and now for both kinds of search. [...] More reading would most likely find more near misses of the same kinds. What the four candidates lack is a trial with real people, and that is a step for after you have chosen. / Part 9: **Is the search finished?** In my judgment, yes, for this kind of search. [...] The next useful step is a small test with people. / Head: Everything else stands as it was written on 26 December.",
+    "kind": "pressing",
+    "what": "Part 11 and the summary withdraw this, but the two older passages carry no note of it, and the head says that everything else 'stands'. A reader who opens Part 9 or 10 still finds the advice to stop and choose, which is exactly what the person objected to.",
+    "severity": "must fix",
+    "fix": "Add under both passages: 'Withdrawn on 27 December: this was wrong. See the end of Part 11.' In the head, write 'Everything else is left as it was written on 26 December, apart from two passages in Parts 9 and 10 that are now marked as withdrawn.'"
+   },
+   {
+    "where": "One-page summary, 'Is the search finished?'",
+    "quote": "Every gap that was still open on my list of what had not been searched has now had at least one researcher. Still open are 17 ideas that judges ranked and nobody tested, sources that refuse programs such as these researchers, and everything that only a person can do.",
+    "kind": "misleading",
+    "what": "This makes the remaining search sound smaller than it is. Part 11 says that 20 of the 56 gaps were only 'filled in part'. The other file also lists as still open: old phone platforms, the Japanese and Korean patent offices, no direct search of Google's store for two of the four counted candidates (The room that dings, Get back the pictures you are not in), no Chinese Android store for any candidate, and about 127 older ideas that nobody tested or searched. Part 11's 'What was not covered' leaves these out too.",
+    "severity": "must fix",
+    "fix": "'The six gaps that were wholly open have each had at least one researcher. Twenty more are filled only in part. Still open, among other things: Google's store for two of the four candidates, Chinese Android stores, Japanese and Korean patents, old phone platforms, 17 ranked ideas and over 200 unranked ones that nobody tested, sources that refuse programs, and what only a person can do.'"
+   },
+   {
+    "where": "One-page summary as a whole",
+    "quote": "## One-page summary",
+    "kind": "misleading",
+    "what": "It has 1,038 words without table marks, which is about two pages. The person asked for one page. The bullets 'Why the new ideas fell', 'The simple form of Talk that melts', 'The first step' and the paragraph 'How the search was done' repeat Parts 1, 3 and 11.",
+    "severity": "should fix",
+    "fix": "Cut to about 600 words: keep the count, the pick, both tables, the nearest miss in two sentences, 'Use is low everywhere' and 'Is the search finished?'. Move the rest to Part 11."
+   },
+   {
+    "where": "Head of the report, lines 3 and 5, before the summary",
+    "quote": "New in the evening update: the one-page summary, points 5 and 7 of Talk that melts, a note at the top of The room that dings, a line above each ranking and above the pick, one reason in Part 3 [...]",
+    "kind": "hard to read",
+    "what": "The person asked for the summary at the top. Some 350 words of version history come first, with two lists of what is new, eight clock times and the phrase 'at 22:00 MST' twice in one sentence. The 'New in this update' sentence of today's layer alone has 59 words.",
+    "severity": "should fix",
+    "fix": "At the top keep: 'Latest update: 27 December 2026, after seven waves of search. Notes marked with an earlier date are older; where they differ, the latest note counts.' Move the history to 'Where the notes are'."
+   },
+   {
+    "where": "Part 11, 'What they found' and 'The other 30 ideas'; also the summary",
+    "quote": "Thirty-two ideas were tested, in 44 tests. / **The other 30 ideas.** They are grouped by how far they got.",
+    "kind": "inconsistent",
+    "what": "32 less the family murmur is 31, not 30, and the table has only 29 rows. The reason is in the records but not in the report: the family murmur was tested in both runs and counts twice among the 32, and the route idea was tested in two forms and shares one row.",
+    "severity": "should fix",
+    "fix": "'Thirty-two entries were tested, in 44 tests. The family murmur is two of them, because it came back in the seventh wave. The other 30 stand in 29 rows, because the two forms of the route idea share a row.'"
+   },
+   {
+    "where": "One-page summary, below the first table, against Part 11, table, group 'Near misses for all three judges of their panel'",
+    "quote": "After it come nine ideas of the new waves that every judge of their panel calls a near miss. Part 11 lists them.",
+    "kind": "inconsistent",
+    "what": "Part 11 lists ten rows under that heading. The tenth, the route drawn as a sketch, belongs to the other group, 'tried but failed', and the table does not say so.",
+    "severity": "should fix",
+    "fix": "In the summary: 'nine ideas of the new waves in this group'. In the table, add 'Offered as tried but failed' to the row The whole way on a napkin."
+   },
+   {
+    "where": "Part 11, table of the other 30 ideas",
+    "quote": "The new ideas nearest to it are described in Part 11. (Part 2, Ranking of this group)",
+    "kind": "missing",
+    "what": "The person asked for two groups. The table never says which of the 30 ideas were offered as 'never done' and which as 'tried but failed', although the text says that about ten were the latter. A reader sent here from Part 2 cannot find them.",
+    "severity": "should fix",
+    "fix": "Mark the ten rows or parts of rows with 'Offered as tried but failed': the temperature, the napkin, the singer who makes room, every voice its own colour, birds on the wire, Called it, the next sentence, Which way?, the best bit, the runner."
+   },
+   {
+    "where": "Part 1, 'The family still up', points 1 and 3, against the note of 27 December under Talk that melts",
+    "quote": "with never a word you can make out [...] After that there is nothing to choose or keep up. / The talk would stay clear for about a minute, so that you know who is behind the door, and then lose its words. You would say once whose voices may be in it and whose never.",
+    "kind": "inconsistent",
+    "what": "One text says that no word can ever be made out and that nothing has to be chosen. The other says that the words are clear for a minute and that you choose the voices. The second is the changed form inside Talk that melts, but neither text says that the two forms differ.",
+    "severity": "should fix",
+    "fix": "In the note under Talk that melts: 'In this form, unlike the one described in Part 1, the talk would stay clear for about a minute [...]'"
+   },
+   {
+    "where": "Part 1, 'The family still up', point 7",
+    "quote": "7. **Confidence.** The judges' range is 5 to 6 that it is new, 3 to 4 that people would use it, and 6 to 7 that it can be built.",
+    "kind": "missing",
+    "what": "The person asked for the writer's own confidence ('Your confidence'). Every other entry gives it and then the judges' figures. Here only the judges' range is given.",
+    "severity": "small",
+    "fix": "Add the writer's own three numbers first, then the judges' range."
+   },
+   {
+    "where": "One-page summary, 'Why the new ideas fell', against Part 11, 'Nobody says why the earlier attempt ended'",
+    "quote": "For every idea offered as \"tried but failed\", no maker says why the earlier attempt ended. / For none of them did a maker say why the attempt stopped, in words that point to something that has since changed.",
+    "kind": "inconsistent",
+    "what": "The summary makes the stronger claim. Part 11 says only that no maker gave a reason that points to something that has changed since.",
+    "severity": "should fix",
+    "fix": "Summary: 'For none of the ideas offered as \"tried but failed\" did a maker give a reason for the end that has since gone away.'"
+   },
+   {
+    "where": "One-page summary, 'What you should know', first bullet",
+    "quote": "Seven waves of search have not cured that.",
+    "kind": "pressing",
+    "what": "This goes beyond reporting the low scores. It suggests that further search cannot help.",
+    "severity": "should fix",
+    "fix": "Delete it, or write: 'This is as true of the ideas of the last three waves as of the four that stand.'"
+   },
+   {
+    "where": "Part 11, 'Is the search finished?'",
+    "quote": "Before the sixth and seventh waves the auditor guessed that everything still unsearched would add one or two candidates, not necessarily stronger ones, and that the largest gap was that no idea has met a real person. All six panels say the same of the four that stand.",
+    "kind": "pressing",
+    "what": "A guess made before the last two waves is placed just before 'Whether to search further is your decision' and argues for stopping and testing. The guess was also narrower: by the auditor's record and the other file it concerned the ten extra kinds of search together, not 'everything still unsearched'.",
+    "severity": "must fix",
+    "fix": "'Before the sixth and seventh waves the auditor guessed that the ten extra kinds of search would add one or two candidates. They added none. That says nothing certain about what is still unsearched.' Leave out the sentence on real people here; it stands in Part 3."
+   },
+   {
+    "where": "Part 11, 'Is the search finished?', last sentence",
+    "quote": "I will not ask you again to choose.",
+    "kind": "pressing",
+    "what": "It is meant well, but it brings up the pressure again and can sound hurt. The closing section already says that nothing needs an answer.",
+    "severity": "small",
+    "fix": "Delete it. 'Whether to search further is your decision' is enough."
+   },
+   {
+    "where": "04-what-was-not-searched.md, 'What is still open and could be searched', first bullet",
+    "quote": "from wave seven The set for the story in your head, The small story you catch in glimpses, Goodnight from your own station, The next picture was already in this one, You have stood here [...]",
+    "kind": "hard to read",
+    "what": "One sentence of 113 words with seventeen bare titles and no word on what any of them is. The person cannot judge from this whether more testing is worth it. The number of ideas read but never ranked (90, in Part 11) is also missing here.",
+    "severity": "should fix",
+    "fix": "Make it a list, one line per idea with half a sentence on what it is, or add: 'Each is described in `research/judged-so-far.md`.' Add: 'Ninety more were read by three judges and ranked by none.'"
+   },
+   {
+    "where": "Part 11, 'Why they were run'",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "small",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "Head of the report, notes added at 22:00, and the new section of 04-what-was-not-searched.md",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "should fix",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "Part 1, notes of 26 December under Talk that melts and The room that dings (older layer)",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "should fix",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "Part 1, 2. Since when?, point 6 (older layer)",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "small",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "Part 6, bullets 'Does any candidate resemble any of that?' and 'What you said after the pick was made' (older layer)",
+    "quote": "(shortened)",
+    "kind": "personal",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "should fix",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "Part 11, 'What it cost'",
+    "quote": "(shortened)",
+    "kind": "hard to read",
+    "what": "A sentence in a public file that repeats or points to something the person said or to their circumstances. Shortened here for the same reason.",
+    "severity": "should fix",
+    "fix": "(shortened)",
+    "shortened": true
+   },
+   {
+    "where": "One-page summary",
+    "quote": "Three of the six judges who read it let it pass with a reservation, and three called it a near miss. / every judge of their panel calls a near miss / A pass with a reservation counts as a pass.",
+    "kind": "hard to read",
+    "what": "'Panel', 'near miss', 'pass with a reservation' and 'wave' are used from the first lines and not explained there. 'Near miss' is explained only in Part 11, and 'panel' only in a later bullet of the summary.",
+    "severity": "should fix",
+    "fix": "Add one sentence before the pick: 'A wave is one round of search. After each round three judges, called a panel, say of every idea that it passes, passes with a reservation, is a near miss (it came close) or falls.'"
+   },
+   {
+    "where": "One-page summary, 'How the search was done'",
+    "quote": "written down about 13,000 research prototypes, patents, moments of life, new abilities and rows of sources, and brought 313 new ideas.",
+    "kind": "hard to read",
+    "what": "'Rows of sources' and 'new abilities' mean nothing to a new reader. The figure also cannot be rebuilt from the report: Parts 10 and 11 give 6,042, 2,106 and 3,920, which make 12,068. The missing 937 rows of the sixth wave are in the records only.",
+    "severity": "small",
+    "fix": "'and written down about 13,000 notes on research projects, patents, habits and new abilities of phones'. In Part 11, add to the sixth wave: 'They wrote down 937 rows.'"
+   },
+   {
+    "where": "One-page summary, 'Is the search finished?'",
+    "quote": "sources that refuse programs such as these researchers",
+    "kind": "hard to read",
+    "what": "A reader who has forgotten that the researchers are programs will stumble.",
+    "severity": "small",
+    "fix": "'websites that block automatic readers, such as Reddit'"
+   },
+   {
+    "where": "Part 1, 'The family still up', points 2 and 4",
+    "quote": "2. **Who needs it, and the evidence.** It is meant for people who sleep alone, have moved away or have lost someone [...] A tester read both in full.",
+    "kind": "hard to read",
+    "what": "Point 2 is one unbroken block of well over 200 words with a dozen facts, and point 4 is almost as dense. All other entries break these points into bullets.",
+    "severity": "should fix",
+    "fix": "Break point 2 into four bullets: who it is for; what people play today; who asked for it; what the two studies say. Break point 4 into 'Nearest things', 'Where they looked' and 'Why nobody has done it'."
+   },
+   {
+    "where": "Part 11, 'What was done', fifth and seventh waves",
+    "quote": "One each read the records of helplines and library desks, advice columns, video, catalogues of camera effects, what people type into search boxes, software that people made for one person, large collections of people's own words, the crafts of people who shape attention [...]",
+    "kind": "hard to read",
+    "what": "This sentence has 66 words. Others in the same list have 54, 50 and 40. 'The crafts of people who shape attention' is not clear without an example.",
+    "severity": "small",
+    "fix": "Turn each list into short sentences or sub-bullets, and write 'the crafts of people who hold an audience, such as' followed by two examples from the researcher's notes."
+   },
+   {
+    "where": "Part 11, 'What was not covered', first bullet",
+    "quote": "Two were named by all three judges: \"Like the evening on the pier\", in which the forecast says that today will feel like one of your own days and shows your picture from that day, and \"The dub that steps aside\", in which a video in a language you half know keeps the real speaker and says in your own language only the sentence where you would lose the thread.",
+    "kind": "hard to read",
+    "what": "One sentence of 63 words that carries two ideas.",
+    "severity": "small",
+    "fix": "Give each of the four ideas its own bullet: name, what it is, how many judges named it."
+   },
+   {
+    "where": "Part 11, 'What these waves did to the list of what was not searched'",
+    "quote": "The six gaps that were still open each got at least one researcher, and so did the ten kinds of search that the auditor named. They got 13 researchers where the auditor had asked for 21, to stay inside the usage you had allowed.",
+    "kind": "hard to read",
+    "what": "'They' can mean the six gaps, the ten kinds of search or both. The other file shows that only the ten kinds are meant.",
+    "severity": "small",
+    "fix": "'The ten kinds of search got 13 researchers where the auditor had asked for 21, [...]'"
+   },
+   {
+    "where": "Part 11, 'One thing that was new'",
+    "quote": "turned up a wish that is very large and plain: people ask their phone how warm the room is, and install by the million apps that cannot tell them. [...] It is the nearest the whole search has come to a \"tried but failed\" idea with wanting on record.",
+    "kind": "misleading",
+    "what": "Both statements are the writer's judgment and are not marked. Installs of thermometer apps are not a count of people who want to measure the room by sound. The last sentence also clashes at first reading with the summary, which calls the drawn route the nearest of this group.",
+    "severity": "should fix",
+    "fix": "'In my judgment this is the strongest sign of wanting that the search has found, though an install shows only that people looked for a thermometer. The judges still placed the drawn route closer, because [...]'"
+   },
+   {
+    "where": "Part 1, note of 27 December at the top of The room that dings",
+    "quote": "Calm films of that kind are watched in passing and seldom kept, so watching people clean is weak evidence of wanting to clean.",
+    "kind": "misleading",
+    "what": "The figures show fewer saves. 'Watched in passing', and what it means for wanting, are the writer's reading, stated as fact.",
+    "severity": "small",
+    "fix": "'I read this as a sign that such films are watched in passing, which makes them weak evidence of wanting to clean.'"
+   },
+   {
+    "where": "04-what-was-not-searched.md, new section, 'The six gaps that were open'",
+    "quote": "It found no shelf of lost ideas. / One researcher of wave seven collected about 6,800 completions in eleven languages. / The reason for dropping the need holds for 25, holds in part for 13, does not hold for 5 and was never shown for 1.",
+    "kind": "hard to read",
+    "what": "'Shelf' and 'completions' are working jargon, and the third sentence does not say what is being counted.",
+    "severity": "small",
+    "fix": "'It found no store of good ideas that had been overlooked.' / 'about 6,800 of the suggestions that a search box offers while you type' / 'Of the needs it read, the reason for dropping them holds for 25, [...]'"
+   }
+  ],
+  "verdict": "Yes, once the three 'must fix' items are corrected: the unmarked 'yes, finished' passages in Parts 9 and 10, the summary's too small account of what is still unsearched, and the auditor's guess that is widened and placed so that it argues for stopping. The report is honest about its count of three and one and keeps the fourth idea clearly outside it, but the summary is about twice the asked length, and a few older sentences repeat private remarks in a public file."
+ }
+}
