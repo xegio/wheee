@@ -1,0 +1,138 @@
+{
+ "result": {
+  "recheck": {
+   "notes_file": "/home/user/wheee/round-two/research/wave8-check/after-corrections.md",
+   "checked": "I held all 32 remarks marked \"must fix\" (9) or \"should fix\" (23) against the corrected text. I read every added line of the report, the list of what was not searched, the list of judged ideas, STATUS.md and DECISIONS.md. I looked up the new statements in the workflow scripts, the seven panels' verdicts on \"Since when?\" (21 judges), the 17 tests, the follow-up on Last orders and the five place records. I compared all nine changed instruction files with their old versions, and searched the repository for the old sentence and for wording that the corrections withdrew.",
+   "remarks_not_answered": [
+    {
+     "remark": "facts_ideas, \"should fix\", on Part 1 point 6 and Part 6: later panels read the person's opinion, so \"told nothing\" is wrong for them",
+     "what": "Answered only in part. Two places still say it with no dated correction beside them. Part 9 (line 447, the third wave): \"In all 49 researchers and judges worked on the wave, and two more wrote the outcome files, which makes 51. None was told anything about you.\" Part 10 (line 477, the fourth wave): \"In all 62 researchers and judges worked on the wave, and one more wrote the outcome file, which makes 63. None was told anything about you.\" The scripts wave-three.js, wave-three-confirm.js and wave-four-test.js gave the view to the six judges and two writers of the third wave, and to the three judges and one writer of the fourth. The same sentence in Part 11 (line 551) did get a correction.",
+     "fix": "Part 9, add: \"(Corrected on 29 December: the six judges of the two panels and the two writers read your view of 'Since when?'. See Part 6.)\" Part 10, add: \"(Corrected on 29 December: the three judges of the panel and the writer read your view of 'Since when?'. See Part 6.)\""
+    }
+   ],
+   "new_problems": [
+    {
+     "where": "Report, Part 12, \"A fault in my instructions, wider than I first wrote\"; also \"Where the notes are\" (\"It goes back to the third wave\") and 04-what-was-not-searched.md, \"A caution for any later round\"",
+     "quote": "The instructions for second tests have said \"Search where the first researcher did not: Google Play itself\" since the third wave. [...] Testers of the third to the seventh wave were given the same words about Google's store and may have done the same.",
+     "kind": "wrong",
+     "what": "The quoted words do begin with the third wave, but the fault is older. round-two/workflows/test-finalists.js, the second tests before the first panel, told four testers to search \"Google Play searched directly\" (lines 560, 565, 570, 580). It also gave the job b86-play Google's store as its place. round-two/research/finalists-results.json records that they did it: \"final b86-play\" has \"Google Play searched directly: 22 searches\", and \"final b72-leads\" (Talk that melts) has \"Google Play directly: 16 searches\". So \"It goes back to the third wave\" and \"the third to the seventh wave\" are too narrow, in the paragraph that promises the whole account.",
+     "fix": "\"The fault is older than the third wave. Some second testers before the first panel were already told to search Google's store directly, and by their records two of them did, with 22 and 16 searches. Since the third wave every second tester has been told so.\" Change \"It goes back to the third wave\" and the sentence in the list of what was not searched to match.",
+     "severity": "should fix"
+    },
+    {
+     "where": "Report, \"Where the notes are\", the check of the update of 29 December; also STATUS.md, the bullet \"Latest (03:58 MST on 29 December\"",
+     "quote": "None says that a verdict, a score, a vote, a total, a patent number or a count is wrong.",
+     "kind": "wrong",
+     "what": "Several remarks say that a count is wrong. In wave8-check-results.json: facts_ideas and reader both say that \"Most already exist\" is false, because it is eight of 17. facts_ideas says that \"The two people who tried the prototype of 2007\" is wrong, because two women tried the kitchen part and 120 people saw the table part. facts_places says that \"four rows from the list\" should be three. The account also leaves out the change from four rows to three. STATUS.md repeats it: \"none says that a verdict, score, vote or count is wrong\".",
+     "fix": "Report: \"None says that a judge's verdict, a score, a vote, a total or a patent number is wrong. Three counts in my own sentences were wrong and are corrected: 'most' of the 17, the number of people who tried the prototype of 2007, and the number of rows taken from the list.\" STATUS.md: \"none says that a verdict, score or vote is wrong\".",
+     "severity": "should fix"
+    },
+    {
+     "where": "Report, Part 6, \"What it may have done\"",
+     "quote": "The one judge of all twenty-one who did not let the idea pass gave it as the reason.",
+     "kind": "misleading",
+     "what": "That judge gave three reasons. wave3-confirm-results.json, panel, doubter, S2, near miss: \"The need is real but comes a few times in a life, and the answer will often be 'cannot tell'. It is one more question for the companies that already hold the photo library [...], so it is a feature and not something people would go looking for.\" \"The reason\" makes the one lost vote look as if it rested on the person's view alone.",
+     "fix": "\"The one judge of all twenty-one who did not let the idea pass gave it as one of three reasons, beside the rare need and the frequent 'cannot tell'.\"",
+     "severity": "should fix"
+    },
+    {
+     "where": "Report, Part 6, \"What stays true\"",
+     "quote": "No researcher, tester, judge or writer was told who you are, and none was given anything from your memory, your chats or your other projects.",
+     "kind": "inconsistent",
+     "what": "The same part says that the opinion of \"Since when?\" and the rule on camera glasses came from what was said \"on calls in this thread\", and that a phrase for one researcher on sleep trials \"goes back to you\". Those things were given to judges, writers and a researcher. So \"none was given anything from your chats\" is not true as written.",
+     "fix": "\"None was told who you are, and none was given anything from your memory, your past chats or your other projects. What came from this thread is named in this part: your view of 'Since when?', the rule on camera glasses, your wish for a small round, and one phrase about a steady beat.\"",
+     "severity": "should fix"
+    },
+    {
+     "where": "Report, Part 6, \"A second thing\", and the stored scripts wave-four-check.js (line 93), wave-67-check.js (line 124) and wave-eight-check.js (line 131)",
+     "quote": "In the stored instructions they are now reworded, with a note in each file.",
+     "kind": "personal",
+     "what": "This is true of the nine writers' files. But the instructions of the three checkers who read the report as its reader still describe that reader in the same sense, in slightly different words, in the item on the one-page summary. Part 6 names only the writers, so its account is incomplete, and the description is still in the public files.",
+     "fix": "Reword that phrase in the three check scripts as a standard of plain writing, with the same note. In Part 6 write: \"The writers of the outcomes since the third wave, and the checkers who read the report as you would, were given a few words of mine that describe their reader.\"",
+     "severity": "should fix"
+    },
+    {
+     "where": "Report, one-page summary, \"What you should know\"",
+     "quote": "**Two faults of mine,** found by a checker.",
+     "kind": "wrong",
+     "what": "Only the first was found by a checker. The fault about the search pages was already in Part 12 before the check (commit e323d76, \"A fault in my instructions\"), because the researchers had reported it. Another checker found that it was wider.",
+     "fix": "\"**Two faults of mine.** A checker found the first and showed that the second was wider than I had written.\"",
+     "severity": "small"
+    },
+    {
+     "where": "Report, Part 6, \"What it may have done\"",
+     "quote": "The point was not yours alone: the entry already said in my words that Apple and Google hold the library and could add it",
+     "kind": "misleading",
+     "what": "The text the judges read also held the project's agreement with the view, directly after it: \"I think that is right\" (STANDING, S2, in all eight run scripts). The account of what may have moved the judges leaves that out.",
+     "fix": "Add: \"Beside your view the papers also held my own words that I think it is right, which may have added weight to it.\"",
+     "severity": "small"
+    },
+    {
+     "where": "Report, Part 12, end of \"A fault in my instructions\"",
+     "quote": "Little is lost by it: in this wave the web searches limited to the store found the nearest small apps, which the store's own search had missed.",
+     "kind": "unsupported",
+     "what": "The second half is right for Stazly, Sweepr, TIDY UP!, CameraLink, Prism and Fottow. But the record does not support \"little is lost\": Room Cleaning AI, one of the near things, did come up in the store's own search, and the researcher writes that there may be more small apps that neither way showed (wave8-places/google-play.md).",
+     "fix": "\"How much is lost by it I cannot say. In this wave the web searches limited to the store found the nearest small apps, which the store's own search had missed.\"",
+     "severity": "small"
+    },
+    {
+     "where": "DECISIONS.md, the line \"2026-12-29 03:57 MST\"",
+     "quote": "No more search without the pe…",
+     "kind": "hard to read",
+     "what": "The line is cut off in the middle of a word in the file itself.",
+     "fix": "\"No more search without the person's word.\"",
+     "severity": "small"
+    },
+    {
+     "where": "STATUS.md, the bullet \"Latest (03:58 MST on 29 December\"",
+     "quote": "Usage read at 03:56 MST: session 42%, weekly 7%, Fable weekly 8% (these figures include any other use on the account).",
+     "kind": "personal",
+     "what": "This prints figures about the person's account, including use outside this work, in a public file. The report says of the same figures: \"The figures are in the thread.\" Earlier status bullets did the same.",
+     "fix": "\"The round stayed inside the size named beforehand. The figures are in the thread.\"",
+     "severity": "small"
+    }
+   ],
+   "confirmed": [
+    "2a: eight stored run scripts hold the sentence on \"Since when?\": wave-three, wave-three-confirm, wave-four-test-first, wave-four-test, wave-five-test, wave-67-test, wave-eight and wave-eight-y24. test-finalists.js (first panel) does not. The only other script that contains the words is this check's own.",
+    "2a: the text went to six panels with 18 judges and to the writer of each outcome: two in the third wave, one in the fourth, two in the fifth to seventh, one in the eighth.",
+    "2a: in the eighth wave it went to three of the five place researchers (china-s1-s2, japan-patents, korea-patents) and to the three extra judges of Last orders. The testers and the first judges of new ideas did not get it.",
+    "2a: twelve of the 18 judges name the point in a reservation: third wave doubter; confirming panel brief; all three of the fourth, fifth and sixth panels; eighth wave doubter. The near-miss judge comes on top. One more (confirming panel, person: \"most likely inside my photo app\") only touches it.",
+    "2a: seven of the twelve use nearly the same words as the sentence: confirming panel brief, the three of the fourth panel, person of the fifth, person and brief of the sixth.",
+    "2a: the doubter of the first panel, whose papers did not hold the view, wrote \"a large photo library could add it\". All three judges of that panel passed the idea with a reservation.",
+    "2a: 17 of the 18 let the idea pass, all with a reservation, and one (confirming panel, doubter) called it a near miss.",
+    "2b: five of the eight second testers of the main round searched the store's own search: V8 with 4 wordings, V2 with 9 (its notes say 12), V13 with 8, V33 with 10, V37 with about 47. V29, Z19 and Z18 used web searches only.",
+    "2b: Last orders: the first tester used 6 wordings in Google's store, the second 33 wordings in 7 languages. wave-eight-y24.js line 177 still said \"Google Play itself\".",
+    "2b: the researcher in Google's store used 86 wordings (44 and 42, each in 10 languages), one page each, three seconds apart, noticed after the first request and went on because the task named the page.",
+    "2b: Google's patent search: the Japanese researcher sent 3 queries and stopped; the second tester of V2 sent 4, of which 1 was refused; the second tester of V8 names Google Patents without details; the Korean researcher was refused and could not use the Korean office's search.",
+    "2b: the instructions of the eighth wave named the store's search address, Google's patent search and KIPRIS. The words \"Google Play itself\" stand in every second-test instruction from wave-three.js on, but see the new problem about earlier tests.",
+    "2b: the instructions forbade disguised requests and signing in (wave-eight.js, house rules), and no record of the wave reports either.",
+    "2c: passes 21, 20, 14 and 21 of 21; all 21 judges put Talk that melts first (the first 18 taken as given); in the newest panel only Talk that melts passes without a reservation.",
+    "2c: twelve ideas fall and five came close, with the same verdict from all three judges on each of the 17; all six judges who read Last orders call it a near miss.",
+    "2c: 13 of 18 earlier votes would still be a majority of 21, so the newest panel could not have taken The room that dings off the list. Both near-miss judges name the film made by Stazly, the thin wanting and the marking beforehand.",
+    "2c: the summary agrees with Parts 1, 2, 3 and 12 on ranks, scores and counts. It has about 590 words without its tables, and none of the four or the 17 needs camera glasses.",
+    "2d: each correction listed under \"Where the notes are\" was really made: Part 6, Part 12, how small apps are found, BodyBook, eight of 17, the laboratory with three toys, the summary, the judges' reasons, the smaller things, three more open rows, and the leaning sentences and title. Only the sentence about counts is untrue.",
+    "2e: BodyBook: first version 14 October 2026, 0 ratings in Japan, accepts pictures picked from the library, compares two with a slider, does not find the spot itself.",
+    "2e: SkinTrace: first version 10 December 2026, 0 ratings in Apple's Chinese store. The acromegaly study: 110 of 582 people.",
+    "2e: Yamaha patent: filed in 2007 by its application number (2007-75281), shown as run out for unpaid fees. WO2009145596A2: filed 29 May 2009, points marked on one face picture, distances and angles measured, listed as ceased.",
+    "2e: Japanese patents for the pictures: two of five would not open and three were not tried. Four are unread for \"Since when?\" in Japan and three in Korea, which makes seven.",
+    "2e: This room, before: 75.9% and 42.9% in a simulated flat, 49.8% in ten real rooms scanned again weeks later, with a full scan of the room to work from.",
+    "2e: the last verdicts give four that exist with few users (V8, V2, Z18, Z14), four done in part (Y69, Z25, V37, V33), five that fall (Z9, Z21, Z23, Z27, V23) and four not found (V29, Z19, V13, Y24). Eight of 17 is right.",
+    "2e: search allowances: 25 for a full first test, 12 for a short one, 20 for a second test.",
+    "2e: two would drop the pick and the third (brief) would drop it from first place. The trials have about 30, about 20 and about 30 people. The four other near misses stand in three different orders.",
+    "2e: all three judges ranked Last orders first among the 17. One put it above The room that dings, and the three fresh judges all put it below the four, nearest to The room that dings.",
+    "2e: the two women who tried the kitchen part of the 2007 prototype found loading dishes more enjoyable and said that unchanging sounds may become boring.",
+    "2e: the new rows in the list of what was not searched agree with the section of 27 December: gaps 29, 3, 7, 28, 43, 11, 16, 34, 36, 49, 55 and 56, the two galleries and the two crowdfunding sites.",
+    "2e: the six additions \"The second test's nearest\" (V29, V2, Z19, V37, V33, Y24) match the first entry under nearest of each second test. For V8, Z18 and V13 both tests name the same thing.",
+    "2f: STATUS.md: 34 runs and four, twelve fall and five near misses, 14 of 21, two of three judges call The room that dings a near miss, and 62 remarks. Clock times and usage were not checked.",
+    "3: \"three and one\" and \"on the line\" no longer stand in the report. \"Where this leaves you\", Part 3 and both rankings agree with the corrections and do not press for a choice or for stopping.",
+    "5: in each of the nine instruction files only one sentence and one added note changed. The old sentence is in no file of the repository.",
+    "5: wave8-check-results.json holds 16 + 16 + 30 = 62 remarks, and the two shortened places in one remark are marked."
+   ],
+   "verdict": "The corrections are nearly all true to the records: 31 of the 32 weighty remarks are answered, and the counts in Part 6 and Part 12 hold. Before it counts as finished, Parts 9 and 10 need the dated correction on what the judges were told, the account of the search pages must reach back before the third wave, and four other sentences need a small repair."
+  }
+ },
+ "run": "wf_d19594aa-e8d",
+ "launched": "2026-12-29 11:22 UTC",
+ "ended": "2026-12-29 11:27 UTC",
+ "note": "Saved on 29 December 2026 from the run of round-two/workflows/wave-eight-recheck.js. Nothing in it was shortened."
+}

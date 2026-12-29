@@ -90,7 +90,7 @@ THE REPORT
 round-two/03-candidates_round-two.md. Read it once from top to bottom. It has layers, and says so: text written in the morning of 26 December, notes added in the afternoon ("After the third wave"), and notes added in the evening ("After the fourth wave", the one-page summary, Part 10). Older layers speak of four and three candidates and are marked as older. Today it counts three "never done" and one "tried but failed".
 
 WHAT TO CHECK
-1. The one-page summary. Count its words. Is it about one page (up to roughly 900 words)? Is it plain language that a clever person who is not a programmer would follow at first reading? Does it name every candidate that counts, the ranking of each group and the pick? Quote every term or sentence that such a reader would stumble over.
+1. The one-page summary. Count its words. Is it about one page (up to roughly 900 words)? Is it plain language that a clever person without technical knowledge would follow at first reading? Does it name every candidate that counts, the ranking of each group and the pick? Quote every term or sentence that such a reader would stumble over.
 2. Consistency. Take every number that appears more than once (panels, judges, how many times each candidate passed, counts of ideas, tests, researchers, the scores of the four candidates, the order of the rankings, the size and length of the listening test) and compare. Report a contradiction only where a reader could not tell which statement is the current one. Give both quotes.
 3. The seven points. For each of the four candidates that count (Talk that melts, Since when?, The room that dings, Get back the pictures you are not in), are all seven points there? For "tried but failed": does it name who tried, when, what happened and why it failed, and what is different now? For "never done": does it say where the search looked, how sure the writer is, and why nobody has done it?
 4. The person's privacy. The repository is public. Quote every sentence that tells a stranger something personal about the person who asked for the report: their job or field, their health, family or friends, what they watch or listen to, which devices, apps or services they use, where they live, or what they said in private. Part 6 is meant to say what the writer could see about the person in general terms only: say for each sentence there whether it stays general or gives something away, alone or together with the rest of the report.
@@ -108,3 +108,5 @@ const out = await parallel([
   () => agent(READER, { label: 'check reader', phase: 'Check', schema: SCHEMA, effort: 'high', model: 'opus' }),
 ])
 return { facts: out[0], reader: out[1] }
+
+// Note added on 29 December 2026: after the run, a few words of the instructions that pictured the reader were reworded as a standard of plain writing. See Part 6 of round-two/03-candidates_round-two.md.

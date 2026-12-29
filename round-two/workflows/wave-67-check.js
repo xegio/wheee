@@ -121,7 +121,7 @@ THE REPORT
 round-two/03-candidates_round-two.md. Read it once from top to bottom. It has layers, and says so: text written in the morning of 26 December, notes added that afternoon ("After the third wave") and evening ("After the fourth wave", Part 10), and today's layer of 27 December ("After the seventh wave", the one-page summary, a note under Talk that melts, a note under The room that dings, the entry "Nearest to a fourth place, not counted: The family still up", Part 11, the closing section "Where this leaves you"). Older layers are marked as older. Today it counts three "never done" and one "tried but failed". Read also the new section at the top of round-two/04-what-was-not-searched.md, "Where this list stands on 27 December 2026, after seven waves".
 
 WHAT TO CHECK
-1. The one-page summary. Count its words. Is it about one page? Is it plain language that a clever person who is not a programmer would follow at first reading? Does it name every candidate that counts, the ranking of each group and the pick? Quote every term or sentence that such a reader would stumble over.
+1. The one-page summary. Count its words. Is it about one page? Is it plain language that a clever person without technical knowledge would follow at first reading? Does it name every candidate that counts, the ranking of each group and the pick? Quote every term or sentence that such a reader would stumble over.
 2. Pressing. Quote every sentence in today's layer, and in the new section of the other file, that pushes the person towards choosing now, that suggests the search is finished or not worth continuing in a way that goes beyond reporting what came back, or that makes more searching sound like a mistake. The writer may report results and say what is still unsearched. The writer may not steer. Say also whether the report makes clear what could still be searched if the person wants that.
 3. Consistency. Take every number that appears more than once in today's layer (panels, judges, how many times each candidate passed, counts of ideas, tests, researchers and runs, the votes on the family murmur) and compare. Compare today's layer with the older layers only where a reader could not tell which statement is the current one. Give both quotes.
 4. The new entry "Nearest to a fourth place, not counted: The family still up": are all seven points there, and does it say plainly why it does not count? Is it clear everywhere that it is not a fourth candidate?
@@ -141,3 +141,5 @@ const out = await parallel([
   () => agent(READER, { label: 'check reader', phase: 'Check', schema: SCHEMA, effort: 'high', model: 'opus' }),
 ])
 return { facts_ideas: out[0], facts_counts: out[1], reader: out[2] }
+
+// Note added on 29 December 2026: after the run, a few words of the instructions that pictured the reader were reworded as a standard of plain writing. See Part 6 of round-two/03-candidates_round-two.md.
