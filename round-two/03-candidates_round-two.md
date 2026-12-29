@@ -1,44 +1,47 @@
-# Round two: the candidates (after the exhaustive search and seven waves)
+# Round two: the candidates (after the exhaustive search and eight waves)
 
-**Latest update: 27 December 2026, after a fifth, sixth and seventh wave of search.** This report has grown in layers. Notes marked with an earlier date are older, and where an older note differs from a later one, the later one counts. What each update changed is at the end, under "How this report grew".
+**Latest update: 29 December 2026, after an eighth wave of search.** This report has grown in layers. Notes marked with an earlier date are older, and where an older note differs from a later one, the later one counts. What each update changed is at the end, under "How this report grew".
 
 Every score is out of 10 and is a judgment, not a measurement. Claims are marked where it matters: *verified* means the researcher or I opened the source, *reported* means a secondary source says so, *inference* means reasoning. None of the four candidates has been tried on real people in the form described here.
 
-**Who the researchers and judges are.** "Researchers" and "judges" in this report are separate runs of an AI program, each working alone with its own instructions. They are not people. Judges of the same kind may share the same blind spots, so eighteen of them are worth less than eighteen independent people.
+**Who the researchers and judges are.** "Researchers" and "judges" in this report are separate runs of an AI program, each working alone with its own instructions. They are not people. Judges of the same kind may share the same blind spots, so twenty-one of them are worth less than twenty-one independent people.
 
 ## One-page summary
 
-**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you three and one.** That is the same count as on the evening of 26 December. Since then three more rounds of search, which I call waves, have run. They brought 148 new ideas, and fresh researchers tested 32 of them. **No new idea passes.**
+**You asked for five ideas that were never done and five that were tried and failed. I can honestly give you three and one, and the third of the three is now on the line.** On 29 December one more round of search ran, kept small on purpose, which I call the eighth wave. It looked for the four ideas in places where nobody had searched, and it tested the 17 ideas that earlier judges had ranked and nobody had tested. **No new idea passes: twelve fall and five came close. The room that dings lost ground.**
 
-**How to read the verdicts.** After each round of tests three judges, called a panel, say of every tested idea that it passes, passes with a reservation, is a near miss (it came close) or falls. I count an idea only if most of its judges let it pass. Eighteen judges in six panels have read the four that count, and "Passed" in the tables is how many of them let each one pass.
+**How to read the verdicts.** After each round of tests three judges, called a panel, say of every tested idea that it passes, passes with a reservation, is a near miss (it came close) or falls. I count an idea only if most of its judges let it pass. "Passed" in the tables is how many of the twenty-one judges of seven panels let each idea pass.
 
-**My pick is unchanged: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Its simple form depends on no other app. Three researchers tried to prove that it exists, and none found it. All eighteen judges put it first. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
+**My pick is unchanged: Talk that melts.** You put on the podcast, audiobook or radio show you already fall asleep to. After a while the same voices go on talking, but their words slowly come apart until there is nothing left to follow, like grown-ups talking in the next room. One press brings the words back. Its simple form depends on no other app. Three researchers tried to prove that it exists, and none found it. All twenty-one judges put it first. Its weak point: nobody was found asking for it, and nobody has tested whether it beats a plain fade.
 
 **Never done (ranked).** The numbers are my confidence, from 1 to 10, that it is new, that people would use it, and that it can be built.
 
 | # | Name | What it is | New | Use | Build | Passed |
 |---|------|------------|-----|-----|-------|--------|
-| 1 | Talk that melts | The show you fall asleep to keeps its voices and slowly loses its words. | 7 | 4 | 7 | 18 |
-| 2 | Since when? | You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates. | 5 | 3 | 5 | 17 |
-| 3 | The room that dings | A phone on the shelf watches you tidy. Each thing you put away flashes clean with a note, and the hour ends as a ten-second film. | 6 | 3 | 5 | 13 |
+| 1 | Talk that melts | The show you fall asleep to keeps its voices and slowly loses its words. | 7 | 4 | 7 | 21 of 21 |
+| 2 | Since when? | You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates. | 5 | 3 | 5 | 20 of 21 |
+| 3 | The room that dings (on the line) | A phone on the shelf watches you tidy. Each thing you put away flashes clean with a note, and the hour ends as a ten-second film. | 5 | 3 | 5 | 14 of 21 |
 
-No fourth passes. The nearest is a murmur of your own family behind a nearly closed door, which the phone makes from the talk in your own old videos, to fall asleep to. Three of its six judges let it pass with a reservation and three call it a near miss, so it does not count. All six say that it may work best as a second kind of sound inside Talk that melts. It is described in Part 1.
+**Why the third is on the line.** By my counting rule it still counts. But the newest panel is the only one that knew what a direct search of Google's store found, and two of its three judges call the idea a near miss. Nothing was found that watches a room and answers each thing put away, but the film from a propped phone now exists, and so do live rewards for vacuuming. Counted by the newest panel alone, you would have two and one.
+
+No fourth passes. The nearest is still a murmur of your own family behind a nearly closed door (Part 1). The best of the 17 ideas tested now is Last orders, in which your own washing-up becomes the sounds of an inn that you are closing. Two researchers did not find it, and all three judges call it a near miss, because nothing shows that people want it.
 
 **Tried but failed (ranked).** Here the first number is my confidence that something has truly changed since the earlier attempts.
 
 | # | Name | What it is | Who tried | Changed | Use | Build | Passed |
 |---|------|------------|-----------|---------|-----|-------|--------|
-| 1 | Get back the pictures you are not in | The family's photographer is hardly in any picture. It finds the days you were surely there and writes one ordinary message to the people who were with you. | Facebook Moments, 2015 to 2019. PicSee, 2025 to 2026. | 6 | 4 | 6 | 18 |
+| 1 | Get back the pictures you are not in | The family's photographer is hardly in any picture. It finds the days you were surely there and writes one ordinary message to the people who were with you. | Facebook Moments, 2015 to 2019. PicSee, 2025 to 2026. | 6 | 4 | 6 | 21 of 21 |
 
-No second passes. Nearest came a whole route drawn as one small sketch and a room thermometer that measures the air by sound. Both are in Part 11.
+No second passes, and none of the ideas tested now came near in this group.
 
 **What you should know**
 
-- **"Use" is low everywhere, 3 or 4 out of 10.** Nobody was found asking for any of the four, and none has been tried on real people.
-- **Camera glasses:** none of the 148 new ideas needs them.
-- **Is the search finished?** No, and I was wrong to say so on 26 December. Of the 56 gaps on my list of what was not searched, the six that were wholly open have each had at least one researcher, and twenty more are filled only in part. Still open, among other things: 17 ideas that judges ranked and more than 200 that were set aside, none of them tested; Google's store for two of the four candidates; Chinese Android stores; Japanese and Korean patents; old phone platforms; websites that block automatic readers, such as Reddit; and everything that only a person can do. The list is at the top of `04-what-was-not-searched.md`.
+- **The new places.** Google's store, searched directly for two of the ideas, and two Android stores of mainland China hold near things and no copy. Five other Chinese stores could not be searched, and Japanese and Korean patents hardly at all.
+- **"Use" is low everywhere, 3 or 4 out of 10.** Nobody was found asking for any of the four, and none has been tried on real people. One small sign for the pick: in China, videos of talk that cannot be followed are played for falling asleep, the clearest about 505,000 times. That is a taste for such talk, not a wish to have your own show melt.
+- **Camera glasses:** none of the 17 ideas needs them.
+- **Is the search finished?** No, and a search of this kind has no natural end. Since the four were found, six waves have brought no new idea that passes. Still open, among other things: more than 200 set-aside ideas that were never tested, five Chinese stores, Japanese and Korean patents, old phone platforms, websites that block automatic readers, and everything that only a person can do. Whether to search further is your decision. The list is at the top of `04-what-was-not-searched.md`.
 
-Why the new ideas fell, and the whole search in numbers, is in Part 11.
+The eighth wave is in Part 12, with the whole search in numbers at its end.
 
 ---
 
@@ -87,6 +90,8 @@ Why the new ideas fell, and the whole search in numbers, is in Part 11.
 
 **7. My confidence.** New 7. People would use it 4. Can be built 7. The three final judges gave 7 for new, 4 to 5 for use and 6 to 7 for build. The panel of the fourth wave, in the evening, gave 7 for new, 4 to 5 for use and 6 for build.
 
+**After the eighth wave (29 December): it stands, and one more place was searched.** A researcher searched Tencent's Android store, the one large store of mainland China that could be searched properly, with 39 wordings in Chinese. No app there melts your own programme. What the researcher did find are videos on the Chinese video site Bilibili under the name "fish-tank effect": ready-made human talk that cannot be made out, played for falling asleep. The clearest has 504,869 plays (read by the researcher on 29 December 2026). They show that some people like talk they cannot follow at bedtime, which eases the best argument against this idea a little. They do not show that anyone wants their own show to melt, and they mean that talk without words for sleep is not itself new. In the Japanese patent records, which could be searched only poorly, the nearest thing is a Yamaha patent of 2007 that cuts speech into short pieces and reorders them so that it cannot be understood, for privacy in meeting rooms. Making a voice meaningless is therefore an old technique. Four Japanese patents and four Korean ones that look near by their titles are unread, and Part 12 lists them. All three judges of the eighth wave let the idea pass and put it first. My confidence is unchanged.
+
 **Added after the report, on 26 December 2026: two endings you suggested.** These came from you after you had read the report. They are ideas and not findings, they did not come from the research, and neither has been searched or tested.
 
 - *Pink noise, then nothing.* The words melt into a murmur, the murmur melts into pink noise, and the pink noise fades to silence. The report had only a fade at the end. This gives the night a soft landing.
@@ -125,11 +130,15 @@ This is the leading idea of the first report. Nothing in the new search changed 
 
 **7. My confidence.** New 5. Use 3. Build 5, for the face only. The final judges gave 6, 4 and 5. Why only 5 for new: the parts exist. What I could not find is the use shaped as a question, with its honest "cannot tell".
 
+**After the eighth wave (29 December): it stands, and its lead is fragile.** In Tencent's Android store, searched with 32 wordings in Chinese, everything that follows one spot on the skin starts from today, and everything that searches old photos stops at the person. The nearest thing is SkinTrace, an iPhone app first released on 10 December 2026, with 0 ratings in Apple's Chinese store. You choose one small area of your face and see that spot by date, but its description names only photos taken from now on. If it let people bring in their old photos, it would come close. The same search turned up a study of acromegaly, an illness that changes the face slowly, in which only 110 of 582 people gave usable photos of their face (European Journal of Endocrinology, reported in China on 17 October 2026; the researcher read a Chinese summary and not the paper). The researcher and all three judges take that as support for the fear that the answer will often be "cannot tell". All three judges of the eighth wave let the idea pass with a reservation. The patent records of Japan and Korea could not really be searched for it, and seven patents that look near by their titles are unread (Part 12).
+
 ### 3. The room that dings
 
 **After the fourth wave: still counted, by the smallest margin of the four.** Nine of twelve judges have let it pass. One judge of the fourth panel calls it a near miss, for two reasons that this entry already gives: its heart, a note for each thing put away, was tried in a laboratory with three toys and 11 adults, and marking twenty things before you start is work that few would repeat the next week.
 
 **After the seventh wave: still counted, and weaker.** Thirteen of eighteen judges have let it pass. One judge of each of the last three panels calls it a near miss. A researcher of the seventh wave also found a fact against the wanting behind it. The researcher drew a sample of 46.2 million short videos from an open list that others had compiled, and 282,333 of them had 300,000 views or more. Among these, the 936 cleaning films had a middle value of 1.5 saves per 1,000 views, against 3.2 for all 282,333. I read this as a sign that such films are watched in passing and seldom kept, which would make watching people clean weak evidence of wanting to clean. A save is a rough sign.
+
+**After the eighth wave (29 December): on the line.** Fourteen of twenty-one judges have let it pass, so by my counting rule it still counts. But two of the three judges of the eighth wave call it a near miss, and theirs is the only panel that knew what follows. A researcher searched Google's store directly, with 44 wordings in 10 languages. This entry names that store among the places that had been covered poorly. Nothing there watches a room with a still camera and answers each thing put away, and nothing in the two Chinese stores that could be searched does. But two parts of the idea can no longer be called new. Stazly, first released on 4 December 2026 (10+ installs), makes a short film with music from a propped phone while you do a job, and it does not look at the room. AR Cleaning, a Japanese app by Hitachi (1,000+ installs; a press report dates its announcement to August 2024), rewards vacuuming live in the camera picture, for floors only. What is left as new is the answer to each thing put away, and that is the part whose technique is least proven. The two judges give reasons that this entry already holds: the wanting is thin, things must be marked before you start, and the phone cannot tell "put away" from "moved to the bed". The third judge lets it pass narrowly, because the heart of the idea was looked for well and not found. I have lowered my confidence that it is new from 6 to 5. It stays in the table, marked, and I would not lean on it. The patent records of Japan and Korea could not be searched for it.
 
 **1. What it is.** You prop your phone on a shelf facing the messy room and press start. Each time you put one thing away, that spot on the screen flashes clean with a small note and the count climbs, and at the end you get the whole hour as a ten-second film.
 
@@ -156,7 +165,7 @@ This is the leading idea of the first report. Nothing in the new search changed 
 
 **6. The best argument against it.** "Changed" is not "put right": moving a pile to the bed would score. The person blocks the camera, so the note comes late. One false note spoils the pleasure. Marking twenty things adds work before starting, and starting is the hard part. A free time-lapse and some music already give much of the feeling.
 
-**7. My confidence.** New 6. Use 3. Build 5. The final judges gave 6 to 7, 3 to 4, and 4 to 5.
+**7. My confidence.** New 6. Use 3. Build 5. The final judges gave 6 to 7, 3 to 4, and 4 to 5. *(29 December: New is now 5, for the reason in the note at the top of this entry. The judges of the eighth wave gave 5 to 6, 3 and 4.)*
 
 **Added after the final report, at 22:00 MST on 26 December 2026 (05:00 UTC on 27 December): a place to show the films, which you suggested.** These thoughts came from you. They are ideas and not findings, they did not come from the research, and none has been searched or tested.
 
@@ -227,6 +236,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### Ranking of this group
 
+**After the eighth wave** the order is unchanged, and third place is no longer firm: 1 Talk that melts, 2 Since when?, 3 The room that dings, on the line. All three judges of the eighth wave put the first two in that order. Two of them put The room that dings third, and one first put Last orders, the best of the newly tested ideas, above it. After Last orders had its second test, all three put it just below The room that dings.
+
 **After the seventh wave** the ranking is unchanged: 1 Talk that melts, 2 Since when?, 3 The room that dings. All six judges of the fifth and sixth panels put the three in that order. They placed the family murmur between second and fourth, and it does not count.
 
 **After the fourth wave** the ranking is unchanged. All three judges of the fourth panel gave it as 1 Talk that melts, 2 Since when?, 3 The room that dings, and no idea of the fourth wave joins the group.
@@ -264,6 +275,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 **6. The best argument against it.** The two things that decide it are unmeasured: whether the pictures exist on other people's phones, and whether people will press send. In the nearest study about a third of people sent a message to an old friend, and a ready-made draft did not raise that. The surveys suggest that many of the pictures were never taken. It is mostly a one-time job, and anyone can type the message today.
 
 **7. My confidence.** Something is truly different 6. Use 4. Build 6.
+
+**After the eighth wave (29 December): it stands, and the need turns out to be noticed.** Google's store was searched directly with 42 wordings in 10 languages, and two Chinese stores with 39 and 12 words. The need is named there almost word for word. CameraLink is made for people who are always behind the camera, and offers a shared album and reminders for pictures still to be taken (100+ installs, 20 months after its first release). Xiangtu, a Chinese app, names the photographer as the one who lacks pictures, and answers with a shared album that the others must fill (1,352 downloads in Tencent's store, 30,000 in vivo's, 634 ratings in Apple's Chinese store). Every maker found answers the need with sharing that other people must join. The form that needs one person and one ordinary message was not found. That supports the account of why the earlier products failed. It also means that nobody should call the need unnoticed, and the low use of CameraLink is a weak sign against strong demand. All three judges of the eighth wave let the idea pass with a reservation. The Japanese patent records could not be searched for it, and two Korean patents with the nearest titles refused to open (Part 12).
 
 ### 2. A radio station of real voices, made for one listener
 
@@ -317,6 +330,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 
 ### Ranking of this group
 
+**After the eighth wave** there is still one candidate in this group, Get back the pictures you are not in. It is the only one that the three judges of the eighth wave ranked here. They say that the group has no near miss this time, because none of the newly tested ideas offered for it has a documented cause of failure that has since changed.
+
 **After the seventh wave** there is still one candidate in this group, Get back the pictures you are not in, first for all six judges of the fifth and sixth panels. The new ideas nearest to it, a route drawn as a small sketch and a room thermometer that measures by sound, are described in Part 11.
 
 **After the fourth wave** there is still one candidate in this group, Get back the pictures you are not in, first for all three judges of the fourth panel. The new ideas nearest to it are near misses and are described in Part 10.
@@ -328,6 +343,8 @@ Put in your earphones for a walk and a dog comes along, made only of sound: paws
 ---
 
 ## Part 3. Which one I would pick, and why
+
+**After the eighth wave the pick stands.** All three judges of the eighth wave chose Talk that melts, as the eighteen before them did. Each again named a listening test as the thing that would change their mind. Their versions have twenty to thirty people, and each would drop the idea if fewer than about half still chose the melt over a plain fade at the end. What they hold against it is unchanged: the habit is shown, and the wish for melting words is not.
 
 **After the seventh wave the pick stands.** All six judges of the fifth and sixth panels chose Talk that melts as the best of everything. Each named the listening test described below as the one thing that would change their mind. What they hold against it has not changed either: nobody has asked for it, and a plain fade may do as well.
 
@@ -350,7 +367,7 @@ If you would rather have a "tried but failed" idea, I would take the pictures yo
 
 ## Part 4. Camera glasses
 
-You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses. Only three of the 88 ideas need glasses. None came near the top, so the lists above are unchanged by the rule. None of the 28 ideas of the third wave and none of the 49 of the fourth needs glasses. None of the 148 ideas of the fifth, sixth and seventh waves needs them either.
+You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses. Only three of the 88 ideas need glasses. None came near the top, so the lists above are unchanged by the rule. None of the 28 ideas of the third wave and none of the 49 of the fourth needs glasses. None of the 148 ideas of the fifth, sixth and seventh waves needs them either, and so none of the 17 that the eighth wave tested does.
 
 | Idea | What it is | Where it ended |
 |------|------------|----------------|
@@ -387,6 +404,8 @@ The other 69 new ideas were judged by three judges and not tested. Every idea, v
 - **What you said after the pick was made.** On the evening of 26 December you reminded me that candidates must not be weighted towards you. I do not believe they were, and this is the trail. By the record, three researchers of the second wave wrote down much the same idea, and two of them handed it in. None of the three was told anything about you. Three judges who knew nothing about you put it first of 88 ideas, and twelve judges in four panels have let it pass. I did not raise it because of anything I know about you, and I have not lowered it since. The fourth panel judged it again by the same standard as the new ideas, and it kept its place on their reading alone.
 - **The fifth, sixth and seventh waves.** Their 146 researchers, judges and writers were told nothing about you, like all the others. Where they were sent was decided by the list of what had not been searched (`04-what-was-not-searched.md`) and by an auditor who read that list against the records. What goes back to you in their instructions is what you asked for: your brief, parts of which the researchers, testers and judges read in your own words, your later rule on camera glasses, which the judges were given, and the fact that the search went on because you asked. Nothing else in them goes back to you. One thing may have steered them, and it comes from the project and not from you: every researcher was told what the four standing candidates are, so as not to hand them back. The idea that came closest is a relative of the pick, and that may be part of the reason.
 
+- **The eighth wave.** Its 34 researchers, testers, judges and writer, and the four of its follow-up, were told nothing about you, like all the others. Which places were searched and which ideas were tested was decided by the list of what had not been searched (`04-what-was-not-searched.md`). What goes back to you in their instructions is your brief, parts of which they read in your own words, and your rule on camera glasses. The writer of the outcome was also told that the round had been kept small on purpose, and you had asked for that. Nothing else in them goes back to you. The five researchers of the places and the judges were given the four standing candidates, because their work was about them. Each tester was given only the idea to be tested.
+
 ## Part 7. What I could not do, and what you can check in ten minutes each
 
 No researcher could install a phone app, sign in to an assistant or show an idea to a real person. The shared tool for opening web pages allowed about 100 pages an hour for all researchers together and ran dry in every round, so many pages were judged from search results. Each record lists what its researcher could not open. Google Play and the Chinese stores were covered worse than Apple's.
@@ -400,6 +419,8 @@ Things you can check yourself:
 5. **The pictures.** Send one relative: "Have you any pictures of me from that day? I took all the ones I have."
 6. **Your own programme.** Look in any podcast app for the programme you would fall asleep to. If it is there, the simple form of Talk that melts covers it without depending on another app.
 7. **The family murmur.** Scroll through the videos on your phone and look for calm grown-up talk without shouting, wind or music. If you cannot find about ten minutes in all, the idea fails for you before it begins. Then put one such video through the free web page Arsaze, with its muffled sound, and listen in the dark. Notice whether you can still tell who is speaking, and whether you relax or strain to follow. One tester opened that page, and none tried it.
+8. **The room that dings.** Look up Stazly in Google's store, the app that the eighth wave found, or film yourself tidying with any time-lapse camera and add music. If the film alone gives you the pleasure, what is left of the idea is the note for each thing.
+9. **Talk that cannot be followed.** On Bilibili, search for 鱼缸效应, the "fish-tank effect" that the eighth wave found, and listen to one of the videos for a minute.
 
 ## Part 8. How the five lessons of round one were used
 
@@ -582,6 +603,8 @@ In all, 146 runs worked on the three waves: 84 researchers, one auditor, 44 test
 
 **What was not covered.**
 
+*(Note of 29 December: the eighth wave has since tested these seventeen ideas and searched some of the places named below. See Part 12.)*
+
 - **Seventeen ideas were ranked by their first judges and not tested,** for lack of budget. The judges say that five of them deserve a test:
   - "Like the evening on the pier": the forecast says that today will feel like one of your own days, and shows your picture from that day. Named by all three judges of the sixth panel.
   - "The dub that steps aside": a video in a language you half know keeps the real speaker, and says in your own language only the sentence where you would lose the thread. Named by all three.
@@ -597,11 +620,134 @@ In all, 146 runs worked on the three waves: 84 researchers, one auditor, 44 test
 
 **The whole search in numbers.** Seven waves have listed 35,886 dead products and wishes, written down about 13,000 notes on research projects, patents, habits, new abilities of phones and other sources, and brought 313 new ideas. About 400 researchers and judges worked on this, 153 of them to prove that the best ideas already exist, or to read their history and their studies.
 
+## Part 12. The eighth wave (29 December)
+
+**Why it was run, and why it was small.** On 28 December you agreed to one more round of search and asked me to keep it small. It ran in the night of 29 December. To keep it small I left out two things that I had first planned, and both stay open: a second look at the ideas that were set aside, and a hunt for new ideas in the parts of life that the auditor of the fifth wave had named as thinly covered.
+
+**What was done.**
+
+- **Five researchers looked for the four candidates in places where nobody had searched.** One searched Google's store for Android apps directly, for The room that dings and for the pictures you are not in. Two searched the Android stores of mainland China, one for Talk that melts and Since when?, the other for the remaining two. One searched the patent records of Japan and one those of Korea, each in the language of the country and for all four.
+- **Seventeen fresh researchers each tried to break one of the 17 ideas** that the first judges of the fifth, sixth and seventh waves had ranked and that nobody had tested. Five tests had the full ration of searches, because judges of earlier panels had named those five ideas as deserving a test. Twelve were short, with about half the ration.
+- **A second researcher followed for nine of the ten ideas that survived their first test**, each with the full ration. Eight followed in the main round. I had allowed no more than eight, to keep the round small, and that left out two. One of the two, Last orders, was then called the best of the new ideas by the judges, so it had its second test in a follow-up the same night. The other, See the Air, has none, and the reason is given below.
+- **Three judges**, the seventh panel, read the four candidates with what the five researchers had found, and the 17 ideas with their tests. After the follow-up, three judges of the same three kinds read the same papers with the second test of Last orders added, and judged that one idea again.
+
+In all, 34 runs worked on the main round: five researchers for the places, 25 testers, three judges and one writer. The follow-up added four: one tester and three judges. None was told anything about you.
+
+**What the searches in the new places found: near things, and no copy.** The number after each verdict is how sure the researcher is, out of 10, that the place holds nothing that does the same job. It is a judgment. Counts of installs, downloads and ratings were read by the researchers in the stores on 29 December 2026.
+
+| Place | Idea | Verdict | Nearest thing found, and how much it is used | How well the place could be searched |
+|---|---|---|---|---|
+| Google's store for Android apps | The room that dings | Near thing only, 7 | Stazly makes a short film with music from a propped phone while you do a job, and does not look at the room (10+ installs). AR Cleaning, a Japanese app by Hitachi, rewards vacuuming live in the camera picture, for floors only (1,000+ installs). | Well: 44 wordings in 10 languages |
+| Google's store for Android apps | The pictures you are not in | Near thing only, 7 | CameraLink is made for people who are always behind the camera, and offers a shared album and reminders for pictures still to be taken (100+ installs after 20 months). | Well: 42 wordings in 10 languages. The old store pages of PicSee and Facebook Moments could not be opened. |
+| Android stores of mainland China | Talk that melts | Near thing only, 6 | "Fish-tank effect" videos on the video site Bilibili: ready-made human talk that cannot be made out, for falling asleep (504,869 plays for the clearest one). They do not use your own programme. | One store properly (Tencent's), with 39 wordings. The others could not be searched. |
+| Android stores of mainland China | Since when? | Near thing only, 7 | SkinTrace, an iPhone app less than three weeks old, follows one spot on the face by date, and its description names only photos taken from now on (0 ratings in China). | One store properly (Tencent's), with 32 wordings |
+| Android stores of mainland China | The room that dings | Near thing only, 7 | "Who does the chores" turns household chores into points, with no camera (93 downloads in Tencent's store). | Two stores (Tencent's with 43 words, vivo's with 18). Five others could not be searched. |
+| Android stores of mainland China | The pictures you are not in | Near thing only, 6 | Xiangtu names the same need, with the photographer as the one who lacks pictures, and answers it with a shared album that others must fill (1,352 downloads in Tencent's store, 30,000 in vivo's, 634 ratings in Apple's Chinese store). | Two stores (Tencent's with 39 words, vivo's with 12). Five others could not be searched. |
+| Patent records of Japan | Talk that melts | Near thing only, 5 | A Yamaha patent of 2007 on sound masking. It cuts speech into short pieces and reorders them so that it cannot be understood, for privacy in meeting rooms. Whether Yamaha sold a product built on it is not known. | Poorly: 10 wordings through a general web search |
+| Patent records of Japan | Since when? | Could not search, 4 | Apps met on the way, not patents. HOKUTORU, a Japanese mole album, starts from today (1 rating in Japan). | Not really: 6 wordings. The nearest patents by title could not be opened. |
+| Patent records of Japan | The room that dings | Could not search, 5 | An app met on the way, not a patent. NeatPin marks one easy thing to put away on a photo of your room, and does not watch (0 ratings in Japan). | Not really: 8 wordings. The search missed even a Panasonic patent that this report already names. |
+| Patent records of Japan | The pictures you are not in | Could not search, 4 | Totte, an app that by its title is about getting a partner to take pictures of you. It was seen only as a search result, and its use is not known. | Not really: 6 wordings. The nearest patents by title could not be opened. |
+| Patent records of Korea | Talk that melts | Near thing only, 5 | A patent on sleep content that is made from your sleep measurements. It does not change a programme of your own. Its use is not stated. | Poorly: 9 wordings, about ten titles for each |
+| Patent records of Korea | Since when? | Could not search, 4 | A patent filed in 2009 on a service in which you point at a spot on a picture of your own face, with no old photos and no dates. It is listed as ceased. Three patents that look nearer by their titles are unread. | Not really: 5 wordings |
+| Patent records of Korea | The room that dings | Could not search, 3 | An app met on the way, not a patent. Clean Your Room marks the things to put away on a photo, and does not watch (0 ratings in Korea). | Not really: 7 wordings, which returned robots and marker games |
+| Patent records of Korea | The pictures you are not in | Near thing only, 3 | A function of the Galaxy S3 phone, described in 2012, that recognised a friend's face and could send the picture to that friend. It only gives pictures and cannot ask for them. How much it was used and how it ended are not known. | Partly: 9 wordings. Two Korean patents with the nearest titles refused to open. |
+
+What this means for each of the four is written as a note in its own entry, in Parts 1 and 2. In short:
+
+- **Talk that melts stands.** One large Chinese store holds no copy. The Chinese videos are a small sign that some people like talk they cannot follow at bedtime. They also show that such talk for sleep is not itself new, and the Yamaha patent shows that making a voice meaningless is an old technique.
+- **Since when? stands, and its lead is fragile.** Everything found that follows one spot starts from today. SkinTrace would come close if it let people bring in their old photos.
+- **The room that dings is on the line.** Its heart, a camera that answers each thing put away, was looked for well in Google's store and not found. But the film from a propped phone now exists, and so do live rewards for vacuuming.
+- **The pictures you are not in stands.** The need is named almost word for word by living apps, and every maker found answers it with sharing that other people must join. That supports the account of why the earlier products failed, and it means that the need is noticed.
+
+**What the tests of the 17 ideas found: no new idea passes.** All three judges gave the same verdict on every one of the 17: twelve fall, and five are near misses. Six of the 17 were offered by their inventors as "tried but failed", and the table marks them. The others were offered as never done.
+
+| Idea | What the tests found | The three judges |
+|---|---|---|
+| **Like the evening on the pier.** The forecast says that today will feel like one of your own days, and shows your picture from that day. | Tested twice. Geuttae, an iPhone app first released on 5 December 2026, already matches today's weather to your own old photos (4 ratings in Korea and none in seven other countries). An open web page made in October 2026 does the same. | Falls, falls, falls |
+| **The dub that steps aside.** A video in a language you half know keeps the real speaker, and a voice says in your own language only the sentence where you would lose the thread. | Tested twice, and no product was found. Nobody was found asking for such a mix. A study with 24 people, published in May 2026, tried a near form, a player that switches to a dubbed voice when you look away from the subtitles, and its result was lukewarm. | Near miss, near miss, near miss |
+| **Goodnight from your own station.** At the hour you chose, the television closes down for the night as stations once did. Offered as tried but failed. | Tested once. The closedowns ended because stations went over to broadcasting through the night, so no product for viewers failed. The nearest small apps went unused, and nobody says why. Telling from outside that an episode has ended is the part that nobody does reliably. | Falls, falls, falls |
+| **The second after.** It goes through your library and shows the second and a half that an iPhone kept after each posed picture. | Tested twice. Inbetween, first released on 22 October 2026, offers "the laugh after the pose" for pictures that you pick, and had 0 ratings in the seven countries checked. | Falls, falls, falls |
+| **What she is about to sing.** Before a song in a language you do not know, a low voice tells you in two or three lines what the singer is about to say. | Tested once, with the full ration. Products do part of it. The wish to know what foreign songs mean is well shown, but those people ask to read it, and a tiny app called YEYE already claims to say what a song is about as it plays. | Near miss, near miss, near miss |
+| **The set for the story in your head.** You whisper one line of the story you send yourself to sleep with, and its place sounds in your ears. | Short test. Only 58 of 4,934 described bedtime fantasies mention sound, and a program for game tables already turns spoken story into fitting sound. | Falls, falls, falls |
+| **The small story you catch in glimpses.** A tiny island on your home screen, where a man's story goes on for months whether you look or not. Offered as tried but failed. | Short test. Its model, the screen saver Johnny Castaway of 1992, was a success by the words of its maker and of its publisher, so nothing failed. | Falls, falls, falls |
+| **The next picture was already in this one.** Your photographs run on the television, and each turns into the next because a shape in it lines up. | A short test and a full second test, and no product was found. A Hewlett-Packard patent filed in 2001 and an Adobe patent filed in 2008 describe ordering pictures by likeness and moving from one to the next through the parts that match. Nobody was found asking for it. | Near miss, near miss, near miss |
+| **You have stood here.** It finds the films that were shot where your own photographs were taken. | A short test and a full second test. Venture already asks "Have you stood where it was filmed?" and answers from the places in your photos, with 2 ratings in the United States. | Falls, falls, falls |
+| **The floor that sparkles.** After a glass breaks, you sweep the phone's lamp over the dark floor, and every splinter stays on the screen as a star. | Short test. Products do part of it. The bare lamp already does the job, free and probably better (the tester's judgment). | Falls, falls, falls |
+| **Sit in with the song.** You tap on your phone, and every touch comes out as a note that fits the song playing in the room. Offered as tried but failed. | Short test. Casio has given away an app that does the core of it since 2013. It has 5 ratings in the United States, and Casio does not say why so few came. | Falls, falls, falls |
+| **See the Air.** Your phone, facing a screen with a fine pattern, shows the warm and cold air that moves in between. Offered as tried but failed. | Short test, and no second one. At least three phone apps already do it, the first since July 2022, with hardly any use, and no maker says why. | Falls, falls, falls |
+| **This room, before.** You hold up your phone in your own room, and the people from your old photos stand where they stood. Offered as tried but failed. | A short test and a full second test, and no released product was found. A university prototype did it at four spots on a campus, with ten prepared pictures. In a study of September 2026, a standard method found its place in a simulated flat for 76% of the camera pictures while the furniture stood as before, and for 43% after it had been moved. | Near miss, near miss, near miss. The judges count it as never done. |
+| **The bird table.** Birds that were really recorded near you this month turn up on a small table on your home screen. | The short test found nothing. The full second test found that Merlin, with 114,541 ratings in the United States, already shows the birds recently reported near you, inside the app and not on the home screen. | Falls, falls, falls |
+| **Never together.** Each day you look for two everyday words that nobody has ever written side by side. Offered as tried but failed. | Short test. Ten of twelve word pairs that the main collection showed at zero turned up in other collections of the same service, so "never written" cannot be shown. | Falls, falls, falls |
+| **The passenger who takes your side.** Alone in the car you swear at another driver, and a voice joins in on your side with one absurd line. | A short test and a full second test. CarVent already plays the same joke through the car's speakers at a tap. Only the shout as the trigger is new. | Falls, falls, falls |
+| **Last orders.** Your own washing-up becomes the clatter of an inn that you are closing, and a made-up visitor is due in twenty-five minutes. | A short test and a full second test, and no product was found that hears the work and moves a story along because of it. Prototypes of 2007, 2013 and 2018 answered real housework with sound and told no story. People do pretend to close an inn while they clean, with free tavern music, and nobody was found asking for sound that answers. | Near miss, near miss, near miss, both before and after its second test |
+
+**Why they fell: the same walls as before.** By the last test of each idea, four of the 17 already exist with hardly any users, for four more a product already does part of the job, five fall because the claim made for them does not hold, and four were not found as products.
+
+- **Most already exist, at least in part.** Several of the copies are very young. The app that tells the weather as one of your own days is from 5 December 2026, the one that keeps the second after the pose from 22 October 2026, and the film from a propped phone, which touches The room that dings, from 4 December 2026. I read this as a sign that small makers now fill such gaps within months, which also bears on how long any of the four candidates would stay new.
+- **No documented cause of failure.** For none of the six ideas offered as "tried but failed" did a tester find a documented cause of the earlier failure that has since gone away. In most cases either nothing had failed, or no maker says why so few people came. All three judges say that the group has no near miss this time.
+- **Where nothing exists, nothing shows the wanting.** The four that were not found are the dub that steps aside, the next picture was already in this one, this room, before, and Last orders. For these the judges' objection is not that the thing exists. It is that hardly anyone was found wanting it, or that nothing shows it can be made to work.
+
+**The five near misses.** All three judges called these near misses, and none passes.
+
+- **Last orders, the best of the new ideas.** Two researchers found nothing that hears your housework and moves a story along because of it, so it holds as never done, though narrowly: prototypes of 2007, 2013 and 2018 already answered real dishes or appliances with sound, without a story. What it lacks is wanting. People who like to pretend already do so for nothing, with tavern music or in their heads. By the count of the researcher who proposed it, a tavern video made for cleaning to a deadline drew 12,424 views in 22 months, against 415,805 for the tavern music alone. Neither tester could confirm those counts. The two people who tried the prototype of 2007 expected its unchanging sounds to become boring. In a study of 2018, a program that recognises household sounds was right about four times in five, which is enough to tell that dishes are being washed and not enough to answer each plate. After the second test all three judges still call it a near miss, and all three put it below the four candidates, just behind The room that dings.
+- **The dub that steps aside.** Two full tests found no product. Nobody was found asking for such a mix, and the one trial of something near it was lukewarm.
+- **This room, before.** No released product was found. A university prototype did it on a campus, and a standard method for recognising a room fell from 76% to 43% in a simulated flat once the furniture had been moved.
+- **What she is about to sing.** The wish to know what foreign songs mean is well shown, but those people ask to read it. It had one test.
+- **The next picture was already in this one.** No product was found. Two old patents describe the method, and nobody was found asking for it.
+
+**What the judges said about the four that stand.** Counting all seven panels, twenty-one judges: Talk that melts and the pictures you are not in passed twenty-one times of twenty-one, Since when? twenty times, The room that dings fourteen. The scores of this panel, in the order new, use and build:
+
+| Candidate | First judge | Second judge | Third judge |
+|---|---|---|---|
+| Talk that melts | Passes: 7, 4, 6 | Passes: 7, 4, 6 | Passes: 7, 4, 6 |
+| Since when? | Passes with a reservation: 6, 3, 5 | Passes with a reservation: 6, 3, 5 | Passes with a reservation: 6, 3, 5 |
+| The room that dings | Near miss: 5, 3, 4 | Near miss: 6, 3, 4 | Passes with a reservation: 6, 3, 4 |
+| The pictures you are not in | Passes with a reservation: 6, 4, 6 | Passes with a reservation: 6, 4, 6 | Passes with a reservation: 6, 4, 6 |
+
+All three chose Talk that melts as the best of everything, because it sits inside something that very many people already do every night, alone, with material they already have. All three also say that the wish for melting words has not been shown, and that a plain fade of the volume is what it must beat. Each named a listening trial of the kind described in Part 3 as the thing that would change their mind. Their versions have twenty to thirty people, and each judge would drop it if fewer than about half still chose the melt at the end. That bar is the judges' own.
+
+**Where the judges disagree.**
+
+- **Whether The room that dings passes.** One judge lets it pass narrowly, because no camera was found that answers each thing put away. The other two call it a near miss, because the wanting is thin, things must be marked before you start, and the phone cannot tell "put away" from "moved to the bed".
+- **Whether Last orders stands above The room that dings.** In the main round one judge put it above and called it the best of the new ideas, and the other two put it below. After its second test all three put it just below.
+- **The order of the other four near misses.** The judges put them in three different orders.
+
+**What was not covered.**
+
+- **Short tests.** Twelve first tests were short. Five of those ideas then had a full second test, and Last orders had one in the follow-up. Six have only the short test: the set for the story in your head, the small story you catch in glimpses, the floor that sparkles, sit in with the song, See the Air, and never together. All six fall for a reason that a longer search is unlikely to change, which is my judgment.
+- **See the Air had no second test.** It survived its short first test, because the tester found that it exists with hardly any users. I left it at that: at least three apps already do it, no maker says why they went unused, and all three judges let it fall.
+- **What she is about to sing had one test**, though a full one.
+- **Chinese stores.** The stores of Huawei, OPPO and Xiaomi and the stores called Wandoujia and Coolapk could not be searched. The vivo store was searched for two of the four candidates and not for Talk that melts or Since when?. The two stores that worked match mostly on names and opening lines, so a small app with an odd name could have been missed.
+- **Japanese and Korean patents.** The Japanese patent office's own search showed only a maintenance notice, and the Korean one could not be used. What was read came through a general web search, which gives about ten titles for a question and not a search of the records. These patents look near by their titles, and nobody has read them:
+
+| Candidate | Japan | Korea |
+|---|---|---|
+| Talk that melts | JP6878137B2, JP2007512086A, JP6230993B2, JP5075967B2 | KR20070040653A (the nearest by its title), KR19990042397A, KR100456730B1, KR20040036489A |
+| Since when? | JP2008167059A, JP2007281680A, JP2012234566A, JP2010074787A | KR101661588B1, KR20210136092A, KR102317199B1 |
+| The room that dings | JP5924081B2 | KR101492338B1, KR101700120B1 (neither names tidying in its title) |
+| The pictures you are not in | JP7581558B1, JP2012256089A, JP5090828B2, JP4283760B2, JP2014102715A | KR20240062195A (the first one to read), KR20150007403A, KR20220015875A |
+
+- **Apple's store** refused a large share of the searches made for the new ideas, often half or more. A verdict of "not found" is weaker for that reason.
+- **Old store pages.** The old pages of PicSee and Facebook Moments in Google's store could not be opened, so how many people installed them there is not known.
+- **Nothing was tried on real people.** Whether melting words beat a plain fade, whether other people hold the pictures you are not in, and whether you would press send are still not known.
+
+**A fault in my instructions.** I told the researchers to use the search page of Google's store and Google's search for patents. Both sites publish rules that ask automatic readers to stay off those pages, and I had not checked. The researcher in Google's store noticed after the first request and went on slowly, with one page for each wording. The researcher of the Japanese patents sent three searches before noticing, and then stopped. Nobody disguised a request or signed in anywhere. Later rounds should not be told to use those pages, and I have written that into the list of what was not searched. It also means that the direct search of Google's store is not something I would repeat for other ideas in the same way.
+
+**What this wave did to the list of what was not searched.** It closed the 17 ranked ideas, Google's store for the two candidates that had not been searched there, and one large Chinese store for all four. It left open the other Chinese stores and the patent records of Japan and Korea. What is still open is at the top of `04-what-was-not-searched.md`.
+
+**Is the search finished?** No. A search of this kind has no natural end. What I can report is what came back. Since the four candidates were found, six waves have brought no new idea that passes. Of the 225 ideas brought since then, fresh researchers have now tested 83. This wave also took something away: The room that dings is weaker than it was. That says nothing certain about what is still unsearched. Whether to search further is your decision.
+
+**The whole search in numbers.** Eight waves have listed 35,886 dead products and wishes, written down about 13,000 notes on research projects, patents, habits, new abilities of phones and other sources, and brought 313 new ideas. The eighth wave brought no new ideas of its own, because it only tested ideas and searched places. About 440 researchers, judges and writers have worked on this, 184 of them to prove that the best ideas already exist, or to read their history and their studies.
+
+**What it cost.** The round stayed inside the size that I had named to you beforehand. The figures are in the thread.
+
 ## Where this leaves you
 
-Nothing here needs an answer by any date. I have designed and built nothing, and I will start nothing, not even the listening test, until you say so. Three things are open to you whenever you like: to take one of the four, to take none, or to have more searched. What is still unsearched is listed at the top of `04-what-was-not-searched.md`.
+Nothing here needs an answer by any date. I have designed and built nothing, and I will start nothing, not even the listening test, until you say so. I will also search no further unless you say so, because the eighth wave was the one round you had agreed to. Three things are open to you whenever you like: to take one of the four, to take none, or to have more searched. What is still unsearched is listed at the top of `04-what-was-not-searched.md`.
 
 ## Where the notes are
+
+Eighth wave: `research/wave8-outcome.md` (the outcome of the main round, written by a researcher from the records before Last orders had its second test; I compared its verdicts, scores and rankings with the records and looked up the deciding fact for each idea in the tester's own record, and I did not open the testers' sources again), `research/wave8-results.json` and `research/wave8-y24-results.json` (everything the researchers and judges returned), `research/wave8-picks.json` (the 17 ideas and the five places as they were given out), `research/wave8-places/` and `research/wave8-tests/` (their notes), `research/judged-so-far.md` (every idea of all eight waves with its verdicts), `workflows/wave-eight.js` and `workflows/wave-eight-y24.js` (their instructions), and `workflows/tools/wave-eight/` (how those were built and rehearsed, and how this update was written into the report).
 
 Fifth, sixth and seventh waves: `research/wave5-outcome.md` and `research/wave67-outcome.md` (the outcomes, each written by a researcher from the records; I compared their verdicts, scores and rankings with the records), `research/wave5-results.json`, `research/wave5-test-results.json`, `research/wave6-results.json`, `research/wave7-results.json`, `research/wave67-picks.json` and `research/wave67-test-results.json` (everything the researchers and judges returned), `research/wave5/`, `research/wave6/` and `research/wave7/` (their notes), `research/wave5-tests/` and `research/wave67-tests/` (the testers' notes), `research/wave5/gaps-after-four-waves.md` (the auditor), `research/judged-so-far.md` (every idea of all seven waves with its verdicts), `workflows/wave-five.js`, `workflows/wave-five-test.js`, `workflows/wave-six.js`, `workflows/wave-seven.js` and `workflows/wave-67-test.js` (their instructions), and `workflows/tools/` (how those were built and rehearsed, and how this update and its corrections were written into the report).
 
@@ -658,3 +804,5 @@ Third wave: `research/wave3-outcome.md` (the outcome, written by a researcher fr
 Written by Claude on 26 December 2026, 09:12 MST (16:12 UTC). **Updated the same day at 14:45 MST (21:45 UTC) after a third wave of search, and again at 20:39 MST (03:39 UTC on 27 December) after a fourth wave. Corrected at 20:57 MST (03:57 UTC on 27 December) after two fresh checkers had read the evening's text against the records. What they found is listed at the end.** Two notes of ideas that you suggested were added after the report was finished: one under Talk that melts, on a box on the shelf, at 22:00 MST, and one under The room that dings, on a place to show the films, at 22:00 MST. New in the evening update: the one-page summary, points 5 and 7 of Talk that melts, a note at the top of The room that dings, a line above each ranking and above the pick, one reason in Part 3, additions to Parts 4, 6 and 7, Part 10 and the closing section. New since the morning: the one-page summary, a note at the top of three entries, a line above each ranking and above the pick, and Part 9. Everything else stands as written in the morning, apart from the corrections listed at the end. This replaces the first report of 25 December, which is kept as `03-candidates_round-two_first-report.md` (unchanged, apart from two sentences in its Part 8 that were shortened on 27 December). After the first report you asked for an exhaustive search ("go big or go home"). This is what it found.
 
 **The update of 27 December 2026, after a fifth, sixth and seventh wave.** New in it: the one-page summary, a note under Talk that melts on a second kind of sound, a note under The room that dings, an entry in Part 1 for the idea that came closest, a line above each ranking and above the pick, additions to Parts 4, 6 and 7, Part 11, and the closing section. Two paragraphs in Parts 9 and 10 that called the search finished are marked as withdrawn. The same day three fresh checkers read the update, and the corrections listed under "Where the notes are" were made.
+
+**The update of 29 December 2026, after an eighth wave.** New in it: the one-page summary, a note under each of the four candidates, a line above each ranking and above the pick, additions to Parts 4, 6 and 7, a pointer in Part 11, Part 12, and the closing section.

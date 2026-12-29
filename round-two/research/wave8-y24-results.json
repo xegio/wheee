@@ -1,0 +1,147 @@
+{
+ "result": {
+  "second": {
+   "notes_file": "/home/user/wheee/round-two/research/wave8-tests/y24-second.md",
+   "idea": "Y24. Last orders",
+   "verdict": "stands as never done",
+   "confidence_new_or_different": 5,
+   "confidence_people_would_use": 2,
+   "nearest": [
+    {
+     "name": "Jingle Kitchen and Table (Ochanomizu University, 2007)",
+     "does": "Sensors on a cutting board, frying pan, dishwasher, table and sugar pot answer real kitchen work with sound. Each dish put into the dishwasher plays a clink and a counting tone. No story.",
+     "use": "Research prototype. Kitchen part tried by two women in their twenties; table part shown to 120 people over five days in a cafe, Japan, 2007.",
+     "address": "https://teapot.lib.ocha.ac.jp/record/3910/files/siio_97.pdf"
+    },
+    {
+     "name": "DISKA (denkwerk, 2018)",
+     "does": "A plate with movement sensors and a loudspeaker inside: 'Each tilt, turn, or shake is coupled with a short sound'. Made to turn hand-washing dishes from 'a drab chore into a fab experience'. No story.",
+     "use": "One prototype by three interns in six weeks, August 2018. The makers' article mentions no release and no results.",
+     "address": "https://medium.com/denkwerk-stories/delightful-design-with-diska-32e04137a96a"
+    },
+    {
+     "name": "conteXinger (Ochanomizu University, 2013)",
+     "does": "A synthetic voice sings lines about the appliance in use, to entertain people bored by housework. Vacuum cleaner, refrigerator and microwave oven were built, found by sensors and not by sound; the dishwasher was only planned.",
+     "use": "Research prototype, no test with people, Japan, 2013.",
+     "address": "https://teapot.lib.ocha.ac.jp/record/3852/files/siio_85.pdf"
+    },
+    {
+     "name": "RjDj, Inception: The App, Dimensions and Hear (Reality Jockey, 2008 to 2016)",
+     "does": "Microphone and headphones turn the sounds around you into another world; no recognition of chores. Taken from the first test, not re-checked.",
+     "use": "Inception: 4 million downloads by November 2011 (trade press, reported by the first test). Withdrawn or ended."
+    },
+    {
+     "name": "Free 'close down the tavern' videos",
+     "does": "Tavern sound and a countdown to clean by. They do not respond to the work.",
+     "use": "Both videos confirmed to exist. Counts of 415,805 and 12,424 views are the idea's researcher's; YouTube refused this check too.",
+     "address": "https://www.youtube.com/watch?v=jwUn8qXCUqw"
+    },
+    {
+     "name": "Choremon (github.com/pfarell/choremon)",
+     "does": "The camera scans the mess, coins appear on the floor and a raccoon with a voice comments while you clean. Does not listen and tells no story.",
+     "use": "1 star on GitHub; hackathon prize-winner; repository created 29 March 2026, US.",
+     "address": "https://github.com/pfarell/choremon"
+    }
+   ],
+   "missing_part": "The 2007 and 2018 prototypes answer real dishes with sound but tell no story and need special hardware. The videos and podcasts give the setting but cannot hear the work. The chore games found use a checklist, a camera or a headset, not the sound of the work. Nothing found joins hearing the work with a story that moves because of it.",
+   "claimed_change": "Verified on the makers' developer pages. Apple: an audio stream analyser can 'recognize sounds, such as human speech, music, and singing, by processing an audio stream, such as from a microphone'. Android: 'you cannot create a microphone foreground service while your app is in the background', but a service started from the open app may 'Continue microphone capture from the background'. So an outside developer may do it once the person presses a button. The limit is quality: a 2018 study of plug-and-play sound recognition (Ubicoustics, 30 sound classes) reached 80.4% accuracy across rooms, about one sound in five wrong. That is enough for 'water is running, dishes are moving' and not for answering each plate. Inference: a loudspeaker's inn clatter would also reach the phone's own microphone, so open earphones are likely needed.",
+   "origin_check": "Both BuzzFeed rows are real. Entry 4 (highwayman) reads as quoted. Entry 31 of the other list says 'I turn on ambiance music for a tavern... and I clean my house and kitchen like I am the last bar wench closing down the bar'. Simply Psychology, item 5, 'Tavern Time Cleaning', also says to put on medieval tavern music and 'pretend you're tidying a bustling inn'. All three show people already doing it free with music or in the head; none asks for an app or for sound that answers. Both videos exist with the titles given, but the view counts could not be confirmed. The two polls were not opened.",
+   "need_evidence": "The pretending is real: three published lists carry it. The wish for this product is not shown anywhere. By the researcher's own counts, tavern music (415,805 views) far outdraws tavern cleaning to a countdown (12,424 in 22 months). The nearest audio-fiction coach of 2026, Narrafit (home workouts as story chapters, released 3 February 2026), had 0 US ratings on 29 December 2026. Vacuume, a cleaning game for Apple's headset (February 2025), also has 0. A 2026 headset study of 15 people found wiping more engaging (3.13 to 4.42) but not significantly faster, in one session.",
+   "history": "Real housework answered with sound was tried at least three times, always as a prototype: Ochanomizu University in 2007 and 2013, and denkwerk in 2018. No source says why none became a product, so the cause is not known. In 2007 the testers enjoyed it but said unchanging sounds may become boring. None told a story, so none is a documented failure of this idea. Why nobody has done the whole thing (inference): partly a missing idea, partly a good reason, since the pretending is free and the sound effect is a novelty that fades.",
+   "studies": [
+    {
+     "citation": "Jingle Kitchen and Table for enjoying daily houseworks, Entertainment Computing 2007, Ochanomizu University",
+     "read_in_full": true,
+     "who_and_how_many": "Kitchen: two women in their twenties living alone. Table: 120 cafe visitors in their twenties to forties, five days",
+     "measured": "Informal comments only",
+     "result": "Loading dishes, usually a chore, felt more enjoyable; people wanted to choose their own sounds",
+     "limits": "No control, no numbers, no repeated or home use; testers expected fixed sounds to bore. Read through a page reader's detailed report of the whole Japanese paper, not line by line"
+    },
+    {
+     "citation": "Motivating Mundane Tasks Through AR Gamification, TechRxiv preprint, 2026",
+     "read_in_full": false,
+     "who_and_how_many": "15 people, each doing the same wiping task with and without the headset",
+     "measured": "Completion time, rating scales, open comments",
+     "result": "Engagement rose from 3.13 to 4.42; no significant gain in cleaning time; rewards 'may distract from task goals'",
+     "limits": "Abstract only, full text refused. One session, a headset and coins, not sound or story"
+    },
+    {
+     "citation": "conteXinger, IPSJ SIG technical report, May 2013, and ACM 2013 abstract",
+     "read_in_full": true,
+     "who_and_how_many": "Nobody",
+     "measured": "Nothing",
+     "result": "A prototype that sings about the appliance in use",
+     "limits": "No evaluation; few fixed lyrics; dishwasher not built. Read through a page reader's report"
+    },
+    {
+     "citation": "Ubicoustics: Plug-and-Play Acoustic Activity Recognition, 2018",
+     "read_in_full": false,
+     "who_and_how_many": "30 sound classes, 12.3 hours of recordings in real rooms",
+     "measured": "Recognition accuracy",
+     "result": "80.4% across contexts, close to human listeners in the same test",
+     "limits": "Evaluation section read, not the whole paper. Does not test an app that plays clatter while listening"
+    }
+   ],
+   "strongest_form": "A ten-minute nightly serial for the sink, heard in open earphones, whose story moves on only while water and dishes are heard and pauses when they stop. It should drop the promise that every plate lands on the bar, because recognition is not that good, and drop the made-up deadline as the main draw. The quality of the serial, not the listening, would decide whether anybody returns. 'Never done' holds only for this joining of hearing the work with a story, with the 2007 and 2018 prototypes and Reality Jockey named as ancestors.",
+   "argument_against": "Take the listening away and it is a podcast or a free tavern video; keep it and the gain is a novelty that the 2007 testers already expected to wear off. People who like pretending do it for nothing, and nobody was found asking for sound that answers. The invented visitor has no force once you know nothing happens. It needs earphones and a phone near water. It is a pleasure for a minority, not something for the vast majority of people, so it is new only in a narrow sense and weak on usefulness.",
+   "where_looked": "20 web searches in English, German, Japanese, Chinese, Korean, Spanish and French. Google Play in 33 wordings and 7 languages (result names read). GitHub in 24 wordings. Apple's store in 27 attempts, of which 9 answered (US, Japan, Korea, Germany). OpenAlex in 21 wordings, Hacker News in 8, and one web search for patents. Developer pages of Apple and Android. The first test's leads: Choremon and Quest Log were read; most of the others stayed shut or were not tried. Weak spots: Apple's store in China, Chinese stores and forums, itch.io, and apps of the last months that no search shows.",
+   "could_not_open": [
+    "Malmo University thesis 'Re-enchanting domestic labour' (403 twice)",
+    "Full text of the 2026 headset study on TechRxiv (403)",
+    "YouTube pages of both tavern videos, so view counts are unconfirmed",
+    "Haunted Housework on Podbean (asks for a login)",
+    "Carnegie Mellon project page of Team Echoes; that it is the Twitch sound-collecting game Rolling Rhapsody is an inference",
+    "Four itch.io forum posts (403)",
+    "Most of Apple's store search (403), including China",
+    "Springer chapter 10.1007/978-3-030-23522-2_48 (503)"
+   ],
+   "leads_not_opened": [
+    "Re-enchanting domestic labour: exploring bodily engagement, materiality... (Malmo University, diva2:2101711), the most relevant unread item",
+    "SoundKitchen (NIME 2003)",
+    "CleaXR, vacuuming game for Quest",
+    "The Unheard, a game that listens outdoors (dev.to, 2026)",
+    "The two cleaning polls",
+    "Podcasts 'Cleaning Buddies' and 'Clean With Me'",
+    "'How I gamified dish-washing without knowing' (alexgekker.com, 2013)",
+    "Vacuum Warrior (Benzoft, Google Play)",
+    "evolver.fm, 'RIP RjDj'"
+   ],
+   "searches_used": 20
+  },
+  "panel": {
+   "person": {
+    "id": "Y24",
+    "group": "never done",
+    "passes": "near miss",
+    "score_new_or_different": 6,
+    "score_people_would_use": 2,
+    "score_can_be_built": 5,
+    "reason": "Two researchers found no product that hears real housework and moves a story along because of it, so \"never done\" holds, though narrowly: prototypes of 2007, 2013 and 2018 already answered chores with sound. It misses on broad and lasting use. The pretending is already done free in the head or with a tavern video. The version closest to this idea, a cleaning countdown, drew only 12,424 reported views in 22 months, and the 2007 testers already expected unchanging sounds to become boring. For an ordinary person it is a delight for one evening at the sink, and what would bring them back is a well-written serial, which a podcast can give without the listening.",
+    "beside_the_standing_candidates": "It stands below all four: clearly behind S1, which rests on a large nightly habit, and behind S2 and S5, which answer a real if rare need; it is closest to S3, about as new and just as thinly wanted, but S3 at least gives visible progress and a film from the work itself, while Y24 asks people to enjoy pretending and to wear earphones near water."
+   },
+   "doubter": {
+    "id": "Y24",
+    "group": "never done",
+    "passes": "near miss",
+    "score_new_or_different": 6,
+    "score_people_would_use": 3,
+    "score_can_be_built": 6,
+    "reason": "Two researchers found no product that hears real housework and moves a story on because of it, so it holds as never done, though only as a joining of old parts (prototypes of 2007, 2013 and 2018 that answer chores with sound, and Reality Jockey's apps). It misses on broad usefulness: people who like to pretend already do so free with tavern music, by the first researcher's count the cleaning countdown drew 12,424 views against 415,805 for the plain music, the 2007 testers already said unchanging sounds may become boring, and the one part a video cannot give, each plate landing on the bar, is what sound recognition at a noisy sink is least sure to deliver.",
+    "beside_the_standing_candidates": "It stands below all four: well behind S1, which rests on a large nightly habit, behind S5 and S2, which answer a real if infrequent need, and just behind its nearest relative S3, which has equally thin evidence of wanting but leaves a visible result and a film and does not depend on pretending or on a steady supply of new episodes."
+   },
+   "brief": {
+    "id": "Y24",
+    "group": "never done",
+    "passes": "near miss",
+    "score_new_or_different": 6,
+    "score_people_would_use": 3,
+    "score_can_be_built": 5,
+    "reason": "It meets the \"never done\" half: two researchers, the second with a full search in seven languages, found no product that hears the housework and moves a story because of it, only prototypes of 2007, 2013 and 2018 that answered chores with sound or song but told no story. It misses on \"broadly useful\" for the vast majority: the pretending is already free and appeals to a minority, the tavern cleaning countdown drew a reported 12,424 views in 22 months against 415,805 for the music alone, testers in 2007 already expected fixed sounds to bore, and sound recognition of about 80% cannot keep the promise that every plate lands on the bar.",
+    "beside_the_standing_candidates": "It stands below all four: clearly behind S1, S2 and S5, which rest on a large habit or a documented need, and just behind S3, its nearest relative, which is about as new and as thinly wanted but gives a visible result from real tidying and does not depend on a taste for make-believe."
+   }
+  }
+ },
+ "run": "wf_1b1efc1b-a10",
+ "launched": "2026-12-29 10:13 UTC",
+ "ended": "2026-12-29 10:28 UTC"
+}
