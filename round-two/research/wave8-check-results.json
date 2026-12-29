@@ -1,0 +1,525 @@
+{
+ "result": {
+  "facts_places": {
+   "notes_file": "/home/user/wheee/round-two/research/wave8-check/facts-places.md",
+   "checked": "I compared all 14 rows of the table of places, cell by cell, with the \"places\" records and the five researchers' notes: every verdict, confidence number, wording count, install, download, rating and play count is copied correctly. All 26 unread patent numbers (14 Japanese, 12 Korean) match in both files and stand with the right candidate. I checked the four notes, the four \"In short\" bullets, the four bullets on what was not covered, the paragraph on the fault, items 8 and 9 of Part 7, the three summary passages and the whole new section of file 04. For the judges I compared all 12 verdicts on the four candidates with their scores and closing remarks, and the additions (21, 21, 20 and 14 of 21), and all are right. I also read the instructions in wave-eight.js and what the testers wrote about Google's store and Google's patent search.",
+   "problems": [
+    {
+     "where": "Part 12, \"A fault in my instructions\"",
+     "quote": "The researcher in Google's store noticed after the first request and went on slowly, with one page for each wording. The researcher of the Japanese patents sent three searches before noticing, and then stopped.",
+     "kind": "misleading",
+     "severity": "must fix",
+     "what": "The paragraph reads as if only two researchers used the closed search pages. The testers' own records show more. In wave8-results.json (tests, second, where_looked), v2 used \"Google Play's own search in 9 wordings\" and Google Patents with \"three usable queries, one refused\"; v8 made four direct store searches; v13 made 8; v37 used \"Google Play's own search pages with about 47 wordings in 15 languages\"; v33 made ten by script. The follow-up on Last orders used Google Play in 33 wordings (wave8-y24-results.json), with \"package names read\" in its notes. The Korean researcher also tried Google's patent search page and was refused (korea-patents, could_not_open). The second-test instruction itself says \"Google Play itself\" (wave-eight.js line 179), and it was repeated in the follow-up (wave-eight-y24.js line 177), which ran after the store researcher had written the warning.",
+     "fix": "\"At least five of the second testers also searched Google's store directly, one of them with about 47 wordings, and so, by its record, did the tester of the follow-up. One tester sent four queries to Google's patent search. The Korean researcher tried that page too and was refused.\""
+    },
+    {
+     "where": "04-what-was-not-searched.md, new section, \"A caution for any later round\"",
+     "quote": "The researcher in Google's store noticed after the first request and went on, with one page for each wording and three seconds between them. The researcher of the Japanese patents sent three queries before noticing, and then stopped.",
+     "kind": "misleading",
+     "severity": "must fix",
+     "what": "Same gap as in Part 12: the second testers of v2, v8, v13, v37 and v33, the follow-up tester of y24 and the Korean researcher also used or tried these search pages, by their own records. A planner of a later round would also not learn that the general test instructions (\"Google Play itself\") must change.",
+     "fix": "Add: \"Several second testers also searched Google's store directly, because their instructions said 'Google Play itself', and one used Google's patent search. The test instructions must be changed too.\""
+    },
+    {
+     "where": "04-what-was-not-searched.md, new section, end of \"A caution for any later round\"",
+     "quote": "What is left for Google's store is a general web search limited to the store, which finds small apps badly.",
+     "kind": "wrong",
+     "severity": "must fix",
+     "what": "The record says the reverse. google-play, how_well_searched: \"The store's own search is poor for small apps. Stazly, Sweepr, TIDY UP!, CameraLink, Prism and Fottow appeared in none of the 86 store searches and came only from the web searches.\" The web search limited to the store found the nearest small apps, and the store's own search missed them.",
+     "fix": "\"What is left for Google's store is a general web search limited to the store. In this wave that search found the nearest small apps, which the store's own search had missed.\""
+    },
+    {
+     "where": "Part 2, entry 2 and Part 12: \"In short\", bullet on Since when?",
+     "quote": "Everything found that follows one spot starts from today. SkinTrace would come close if it let people bring in their old photos.",
+     "kind": "wrong",
+     "severity": "must fix",
+     "what": "The Japanese record contradicts this. BodyBook (japan-patents, S2, found) is a health notebook that \"keeps dated mole photos and compares two of them with a slider\", and \"it accepts pictures you pick from your library\". What it lacks is \"finding the spot by itself in old pictures\". It has 0 ratings in Japan (14 October to 2 November 2026). It appears nowhere in the report or in file 04, although it already has the step that the report says SkinTrace lacks.",
+     "fix": "\"Almost everything found that follows one spot starts from today. BodyBook, a mole notebook (0 ratings in Japan), accepts old photos that you pick yourself, but does not find the spot in them.\" Add the same to the note under Since when?"
+    },
+    {
+     "where": "Part 12, table of places, both rows of Google's store, last column",
+     "quote": "Well: 44 wordings in 10 languages",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "The researcher adds a caution that the report leaves out everywhere: the store's own search is poor for small apps. The two nearest finds, Stazly and CameraLink, appeared in none of the 86 store searches and came only from 22 web searches, 20 of them limited to the store. \"More small apps may be hidden, so absence here is not proof.\" The same omission is in the row for the pictures (\"Well: 42 wordings in 10 languages\") and in \"In short\" (\"was looked for well in Google's store and not found\").",
+     "fix": "\"Well by number (44 wordings in 10 languages, and web searches limited to the store), but the store's own search misses small apps: Stazly came only from the web searches.\" Likewise for CameraLink."
+    },
+    {
+     "where": "Part 1, The room that dings, note after the eighth wave, and one-page summary, \"Why the third is on the line\"",
+     "quote": "But the newest panel is the only one that knew what a direct search of Google's store found",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "Stazly, the find that weakened the idea most, was not found by the direct search. It came only from a web search limited to the store (google-play, how_well_searched and notes). The note under The room that dings (\"A researcher searched Google's store directly, with 44 wordings in 10 languages\") and the one under the pictures (\"Google's store was searched directly with 42 wordings\") give the same impression.",
+     "fix": "\"the only one that knew what this wave found in Google's store\". In the notes add: \"and with web searches limited to the store, which alone brought up Stazly\" (or \"CameraLink\")."
+    },
+    {
+     "where": "Part 1, Since when?, note after the eighth wave",
+     "quote": "In Tencent's Android store, searched with 32 wordings in Chinese, everything that follows one spot on the skin starts from today, and everything that searches old photos stops at the person.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "The things that follow one spot were not found in Tencent's store. SkinTrace and Mole Journal are iPhone apps read in Apple's Chinese store, Mole Journal was \"not returned by\" Tencent's store, and the third is a small program inside WeChat known only from an article (china-s1-s2, S2, found; notes, S2 items 1 to 4). The researcher's sentence is about everything found, not about that store.",
+     "fix": "\"Tencent's Android store was searched with 32 wordings in Chinese, and Apple's Chinese store beside it. Among what was found, the things that follow one spot start from today, and those that search old photos stop at the person.\""
+    },
+    {
+     "where": "One-page summary, \"Why the third is on the line\"",
+     "quote": "Nothing was found that watches a room and answers each thing put away",
+     "kind": "inconsistent",
+     "severity": "should fix",
+     "what": "The report's own entry 3, point 4, names a laboratory prototype at Tokyo Metropolitan University (February 2024) that \"played a note when each was put away\", for three toys and 11 adults. The note after the fourth wave says that this heart of the idea \"was tried in a laboratory\". The sentence is true of products and of this wave's search. The note's \"What is left as new is the answer to each thing put away\" has the same fault.",
+     "fix": "\"No product was found that watches a room and answers each thing put away (one laboratory did it with three toys)\". In the note: \"What no product was found to do is answer each thing put away\"."
+    },
+    {
+     "where": "Part 12, \"A fault in my instructions\", and 04-what-was-not-searched.md, \"A caution for any later round\"",
+     "quote": "Nobody disguised a request or signed in anywhere.",
+     "kind": "unsupported",
+     "severity": "should fix",
+     "what": "This is more than the records show. Only the researcher of Google's store writes \"plain, undisguised requests and no sign-in\". The two researchers of China write that searches opened without signing in. The Japanese and Korean researchers, and the testers who asked Google's store by script, say nothing on disguise. The instructions forbade both (wave-eight.js line 40). File 04 has the same sentence without \"anywhere\".",
+     "fix": "\"The instructions forbade disguised requests and signing in, and no record mentions either.\""
+    },
+    {
+     "where": "Part 12, \"A fault in my instructions\"",
+     "quote": "I told the researchers to use the search page of Google's store and Google's search for patents. Both sites publish rules that ask automatic readers to stay off those pages",
+     "kind": "missing",
+     "severity": "small",
+     "what": "The instructions also named the Korean patent office's search, KIPRIS. Its rules forbid all programs except a few search engines (korea-patents, how_well_searched). File 04 mentions that rule under Korean patents, but neither text says that the instructions had named the page.",
+     "fix": "Add: \"I also named the search of the Korean patent office, whose rules bar programs as well.\""
+    },
+    {
+     "where": "Part 12, table of places, row Patent records of Korea, Since when?",
+     "quote": "A patent filed in 2009 on a service in which you point at a spot on a picture of your own face, with no old photos and no dates.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "WO2009145596A2: \"The person marks points on one face picture and the server measures distances and angles between them.\" It measures the face from several points and does not look at one spot. The cell makes it sound nearer to the idea than it is.",
+     "fix": "\"A patent application of 2009 on a service in which you mark points on one picture of your face and it measures the distances and angles between them, with no old photos and no dates.\""
+    },
+    {
+     "where": "Part 12, table of places, row Patent records of Japan, The pictures you are not in",
+     "quote": "The nearest patents by title could not be opened.",
+     "kind": "wrong",
+     "severity": "small",
+     "what": "Only two of the five were tried and failed: JP7581558B1 (error) and JP2012256089A (twice). The note says \"Not tried: JP5090828B2, JP4283760B2, JP2014102715A\".",
+     "fix": "\"Two of the five nearest patents by title would not open, and three were not tried.\""
+    },
+    {
+     "where": "Part 1, Talk that melts, note after the eighth wave, and Part 12, table, row Japan, Talk that melts",
+     "quote": "a Yamaha patent of 2007",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "2007 is the year of filing, and the researcher inferred it from the application number because the date field was blank (japan-patents, S1). The number is JP2008233670A. The patent has run out for unpaid fees, and only the description was read, not the claims.",
+     "fix": "\"a Yamaha patent filed in 2007, now run out\""
+    },
+    {
+     "where": "Part 1, Talk that melts, note after the eighth wave",
+     "quote": "Tencent's Android store, the one large store of mainland China that could be searched properly",
+     "kind": "inconsistent",
+     "severity": "small",
+     "what": "The other researcher of the Chinese stores writes \"Two of the seven stores could be searched properly\", Tencent's and vivo's, and the table in Part 12 says two. For this idea only Tencent's was searched, because its researcher found no working search in vivo's store.",
+     "fix": "\"Tencent's Android store, the one large store of mainland China that this researcher could search properly\""
+    },
+    {
+     "where": "04-what-was-not-searched.md, new section, \"What the eighth wave was\"",
+     "quote": "It took four rows from the list of open things in the section after this one",
+     "kind": "wrong",
+     "severity": "small",
+     "what": "In that list they are three rows: the ideas that were ranked and not tested, \"Patents\", and \"Android\". The last covers Google's store and the Chinese stores together.",
+     "fix": "\"It took three rows from the list of open things in the section after this one\", with Google's store and the Chinese stores named as one row on Android."
+    },
+    {
+     "where": "04-what-was-not-searched.md, new section, \"Still open, and could be searched\"",
+     "quote": "**Japanese and Korean patents** (gap 43).",
+     "kind": "missing",
+     "severity": "small",
+     "what": "Two open items of the list of 27 December have dropped out without being closed. One is the other half of gap 43: the reader of the large makers' patents reached only about one patent in five or six. The other is the small gaps in the bookkeeping (gaps 11, 16, 34, 36, 49, 55 and 56).",
+     "fix": "Add: \"Unchanged: the patents of the large makers, of which about one in five or six was reached (gap 43), and the small gaps in the bookkeeping (gaps 11, 16, 34, 36, 49, 55 and 56).\""
+    }
+   ],
+   "verdict": "Yes, it can go out once the four \"must fix\" items are corrected: the figures, patent numbers and judges' verdicts are copied faithfully. The serious faults are the incomplete account of who used the closed search pages (in both files), the reversed statement about how small apps in Google's store are found, and BodyBook being left out while the report says that everything starts from today."
+  },
+  "facts_ideas": {
+   "notes_file": "/home/user/wheee/round-two/research/wave8-check/facts-ideas.md",
+   "checked": "I compared all 17 rows of the table in Part 12, the bullets around it and the 17 lines in judged-so-far.md with the picks, the 25 tests of the main round and the follow-up test of Last orders. I checked the three main judges' 21 verdicts each, their twelve scores for the four standing candidates, their rankings, picks and listening trials, and the three follow-up verdicts. I read the instructions in both workflow scripts, including the text on the four candidates that was pasted into them, and redid every sum that adds the eighth wave to earlier counts. The verdicts, scores, rations, 'tried but failed' marks, dates of the young copies, totals (21, 20, 14, 21), run counts (34 and 4), 83 of 225, 184, about 440, the six waves and the camera-glasses statement all agree with the records. Two statements fail: that nobody was told anything about the person, and who tried the 2007 prototype. The rest are smaller.",
+   "problems": [
+    {
+     "where": "Part 6, bullet \"The eighth wave.\" (first sentence, and the sentence before the last two)",
+     "quote": "were told nothing about you, like all the others. [...] Nothing else in them goes back to you.",
+     "kind": "wrong",
+     "severity": "must fix",
+     "what": "The text on Since when? that was pasted into both scripts (constant STANDING in workflows/wave-eight.js and wave-eight-y24.js) contains the person's own opinion: \"You told me after the first report that you see it as a feature for a large photo service more than as an app. I think that is right, and the judges, who did not know your view, ranked it second all the same.\" It went to three of the five researchers of the places (china-s1-s2, japan-patents, korea-patents), to all three judges, to the writer, and to the three judges of the follow-up. The writer was also told two things about the reader (wave-eight.js, line 354). [Shortened on 29 December 2026.] The reasons these judges gave for Since when? do not mention the opinion.",
+     "fix": "One thing should not have been there. The text on Since when? that three of the five researchers, the judges and the writer read was copied from this report and still held your opinion of that idea. None of the judges' reasons mentions it, but they had read it. The writer was also told two things about the reader. [Shortened on 29 December 2026.]"
+    },
+    {
+     "where": "Part 12, last sentence of the paragraph \"In all, 34 runs worked on the main round\"",
+     "quote": "None was told anything about you.",
+     "kind": "wrong",
+     "severity": "must fix",
+     "what": "Same fault as in Part 6. Three researchers of the places, the writer and all six judges (main round and follow-up) read the person's opinion of Since when? in the pasted text on that candidate.",
+     "fix": "None was told who you are. By my mistake, the text on Since when? that some of them read still held your opinion of it (see Part 6)."
+    },
+    {
+     "where": "Part 1, entry 2, point 6; also Part 6 (\"No researcher or judge was told anything about you\" and the bullet on the fifth, sixth and seventh waves) and \"Where the notes are\" (\"which needs it to show that the judges did not know that view\")",
+     "quote": "the judges, who did not know your view, ranked it second all the same",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "This holds only for the judges before the third wave. The same passage is in the text on the standing candidates in the panel scripts of the third to the eighth wave (wave-three.js, wave-three-confirm.js, wave-four-test-first.js, wave-four-test.js, wave-five-test.js, wave-67-test.js, wave-eight.js, wave-eight-y24.js). So every later panel read the opinion, and the sentence in the bullet on waves five to seven, \"Nothing else in them goes back to you\", is wrong for the same reason.",
+     "fix": "The judges of the second wave did not know your view and ranked it second all the same. Later panels did read it, because this paragraph was copied into their papers."
+    },
+    {
+     "where": "Part 6, bullet \"The eighth wave.\"",
+     "quote": "What goes back to you in their instructions is your brief, parts of which they read in your own words, and your rule on camera glasses.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "\"Their\" covers all 34 runs, but the rule on camera glasses stands only in the block QUOTES, which was given to the judges and the writer. The instructions of the researchers and testers (AHEAD, THEAD, T1, T2) do not contain it.",
+     "fix": "What goes back to you in their instructions is your brief, parts of which all of them read in your own words, and your rule on camera glasses, which only the judges and the writer were given."
+    },
+    {
+     "where": "Part 6, bullet \"The eighth wave.\", last two sentences",
+     "quote": "The five researchers of the places and the judges were given the four standing candidates, because their work was about them. Each tester was given only the idea to be tested.",
+     "kind": "wrong",
+     "severity": "small",
+     "what": "The researcher of Google's store and the two of the Chinese stores were given two candidates each; only the two patent researchers had all four (\"cands\" in wave8-picks.json). First testers were also given the earlier judges' questions, and the nine second testers were given what the first test had found (T1 and T2 in the scripts). The writer also had the four candidates.",
+     "fix": "The five researchers of the places were given the standing candidates they had to look for, and the judges and the writer all four. Each tester was given only the idea to be tested, with the judges' questions or, for a second test, what the first test had found."
+    },
+    {
+     "where": "Part 12, \"The five near misses\", bullet Last orders",
+     "quote": "The two people who tried the prototype of 2007 expected its unchanging sounds to become boring.",
+     "kind": "wrong",
+     "severity": "should fix",
+     "what": "More than two people tried it. The second test of Y24 says: \"Kitchen part tried by two women in their twenties; table part shown to 120 people over five days in a cafe.\" By the tester's notes it was the two who tried the kitchen part who said that unchanging sounds may become boring. They also found loading dishes more enjoyable, which the report leaves out.",
+     "fix": "The two women who tried the kitchen part of the 2007 prototype enjoyed it, but said that unchanging sounds may become boring."
+    },
+    {
+     "where": "Part 12, \"Why they fell: the same walls as before\", first bullet",
+     "quote": "Most already exist, at least in part.",
+     "kind": "inconsistent",
+     "severity": "should fix",
+     "what": "The sentence just above counts four that exist with hardly any users and four of which a product does part. That is eight of 17, which is not most. The verdicts in wave8-results.json give the same eight.",
+     "fix": "Eight of the 17 already exist, at least in part."
+    },
+    {
+     "where": "Part 12, \"Why they fell: the same walls as before\", first sentence",
+     "quote": "five fall because the claim made for them does not hold",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "This fits Z9, Z23, Z27 and V23. It does not fit The set for the story in your head (Z21): its tester gives as reasons that spoken story turned into fitting sound already exists for game tables and that no wish for sound was shown. The testers' definition of \"falls\" was \"the story or the change does not hold, or the need is thin\".",
+     "fix": "five fall because the claim made for them does not hold or because the need is thin"
+    },
+    {
+     "where": "Part 12, \"Where the judges disagree\", first bullet",
+     "quote": "The other two call it a near miss, because the wanting is thin, things must be marked before you start, and the phone cannot tell \"put away\" from \"moved to the bed\".",
+     "kind": "missing",
+     "severity": "should fix",
+     "what": "Both judges also name what the new search found, and the report leaves it out here. One writes \"the film part is now sold by Stazly\", the other \"the film from a propped phone now exists (Stazly)\". In standing_after_new_searches one says that the searches contribute to the near miss, the other that they \"help move it to near miss\". The first adds that the deciding weakness is still the wanting and the marking work.",
+     "fix": "The other two call it a near miss, because the film is now made by Stazly, the wanting is thin, things must be marked before you start, and the phone cannot tell \"put away\" from \"moved to the bed\"."
+    },
+    {
+     "where": "Part 12, \"Where the judges disagree\", second bullet",
+     "quote": "In the main round one judge put it above and called it the best of the new ideas, and the other two put it below.",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "It reads as if only one judge thought it the best of the new ideas. All three ranked Y24 first among the 17: S1, S2, Y24, S3 for one judge, and S1, S2, S3, Y24 for the other two (never_done_ranking).",
+     "fix": "In the main round all three ranked it first among the new ideas. One put it above The room that dings, and the other two put it below."
+    },
+    {
+     "where": "Part 12, \"Where the judges disagree\", second bullet; also \"The five near misses\" (\"all three judges still call it a near miss\") and the paragraph above the first ranking (\"After Last orders had its second test, all three put it just below The room that dings\")",
+     "quote": "After its second test all three put it just below.",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "The three judges of the follow-up were three fresh runs (wave-eight-y24.js: \"Three judges read this dossier a short while ago\"), not the judges of the main round. \"Still\" and \"all three\" read as if the same judge had changed his mind. Only \"What was done\" says that they were others.",
+     "fix": "After its second test three fresh judges of the same kinds all put it just below."
+    },
+    {
+     "where": "Part 12, \"What the judges said about the four that stand\", last lines; the same words are in Part 3, \"After the eighth wave the pick stands\"",
+     "quote": "each judge would drop it if fewer than about half still chose the melt at the end",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "The third judge writes \"I would drop S1 from first place and pick S5\", which is not dropping the idea. All three also name a second reason for dropping it: people lying awake straining to follow, or words that kept them listening.",
+     "fix": "each judge would drop it, or at least drop it from first place, if fewer than about half still chose the melt at the end or if people lay awake straining to follow"
+    },
+    {
+     "where": "Part 12, table of the 17 ideas, row This room, before; also its bullet under \"The five near misses\"",
+     "quote": "a standard method found its place in a simulated flat for 76% of the camera pictures while the furniture stood as before, and for 43% after it had been moved",
+     "kind": "missing",
+     "severity": "small",
+     "what": "The figures are right (75.9 and 42.9). But the same study's figure for real rooms, in the first test's record of V13, is left out: the method placed only 49.8% of the pictures in ten real rooms scanned again weeks later. The method also had a full scan of the room and not single family snapshots. Without this the 76% looks better than it is.",
+     "fix": "Add: In ten real rooms scanned again weeks later it managed about half, and it had a full scan of each room to work from."
+    },
+    {
+     "where": "Part 12, \"What was done\", third bullet",
+     "quote": "each with the full ration",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "The scripts gave a second test 20 web searches and a full first test 25 (RATION in wave-eight.js). Pages and tool calls were the same. The instructions themselves call it a full ration.",
+     "fix": "each with nearly the full ration (20 searches in place of 25)"
+    },
+    {
+     "where": "round-two/research/judged-so-far.md, section \"Ideas tested in the eighth wave\", line V37 The bird table",
+     "quote": "second test: part only.** Nearest: Meltemi Birds (0 ratings in US, GB, DE, JP, KR, CA, AU; released 24 Dec 2026).",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "The lines give the nearest thing of the first test only. For V37 the verdict \"part only\" of the second test rests on Merlin (114,541 US ratings), which the line does not name, and an app with 0 ratings cannot explain that verdict. The report itself names Merlin.",
+     "fix": "Nearest: Merlin Bird ID (114,541 US ratings on 29 Dec 2026; shows birds recently reported near you, inside the app), found by the second test. The first test had Meltemi Birds."
+    },
+    {
+     "where": "round-two/research/judged-so-far.md, same section, line V2 The second after",
+     "quote": "Nearest: Span: Live Photo Memories",
+     "kind": "inconsistent",
+     "severity": "small",
+     "what": "The second test names Photo Booth Strips: Inbetween (first version 22 October 2026, 0 ratings in seven countries) as the nearest thing, and the report's table uses that. The line gives only the first test's answer. The lines for V29, Z19, V33 and Y24 also give the first test's nearest thing, although the second test put another one first.",
+     "fix": "Nearest: Photo Booth Strips: Inbetween (first version 22 Oct 2026, 0 ratings in seven countries). Or say in the opening paragraph that the nearest thing is the one named by the first test."
+    }
+   ],
+   "verdict": "Yes, once the \"must fix\" items are corrected: no verdict, score, vote or total about the 17 ideas or the four candidates is wrong. The statements that nobody was told anything about the person must be corrected first, because the judges, the writer and some researchers read the person's own opinion of Since when? in their papers."
+  },
+  "reader": {
+   "notes_file": "/home/user/wheee/round-two/research/wave8-check/reader.md",
+   "checked": "I read all of the report and the new section of the other file, and held today's layer against the brief in all eight points. The summary has 707 words without its two tables and 929 with them. I compared about 40 repeated numbers (panels, judges, votes, ideas, tests, runs, wordings, installs) within today's layer, and spot-checked the verdicts of all 17 tested ideas and of the newest panel in the JSON records. Every repeated count agrees except those listed below. I found no dashes used as punctuation, no arrows, no sentence that tells the person to choose, and no design or building work. All seven sentences of the new bullet in Part 6 stay general, and \"Why it was run, and why it was small\" gives away nothing personal.",
+   "problems": [
+    {
+     "where": "Part 1, The room that dings, note 'After the eighth wave (29 December)'; also the one-page summary, 'Why the third is on the line'",
+     "quote": "What is left as new is the answer to each thing put away, and that is the part whose technique is least proven.",
+     "kind": "inconsistent",
+     "severity": "must fix",
+     "what": "The same entry says that a laboratory at Tokyo Metropolitan University in 2024 'played a note when each was put away', and its note after the fourth wave says that this heart 'was tried in a laboratory with three toys and 11 adults'. So the answer to each thing is new as a product, not new as such. The summary has the same slip: 'Nothing was found that watches a room and answers each thing put away'.",
+     "fix": "What no product was found to do is answer each thing put away. A laboratory tried it once in 2024, with three toys, and it is the part whose technique is least proven. In the summary: 'No product was found that ...'"
+    },
+    {
+     "where": "Part 12, 'Why they fell: the same walls as before', first bullet",
+     "quote": "**Most already exist, at least in part.**",
+     "kind": "inconsistent",
+     "severity": "must fix",
+     "what": "The paragraph just above gives four of the 17 that exist with hardly any users and four more where a product does part of the job. That is eight of 17, which is less than half. The verdicts in research/wave8-results.json give the same eight. The heading was carried over from Part 11, where it was true (25 of 32).",
+     "fix": "**About half already exist, at least in part.** Eight of the 17 do."
+    },
+    {
+     "where": "One-page summary, 'How to read the verdicts' and 'Why the third is on the line'",
+     "quote": "By my counting rule it still counts.",
+     "kind": "misleading",
+     "severity": "must fix",
+     "what": "Thirteen of the first eighteen judges had let the idea pass. If all three new judges had refused it, thirteen of twenty-one would still be a majority. The newest panel, the only one that knew the newest findings, therefore could not have changed the count. A reader will take 'still counts' as having survived a test, and it makes the result look firmer than it is.",
+     "fix": "Add: 'The rule adds up all panels, and the earlier votes were enough: even three refusals now would not have taken it off the list. So the count says little about the newest findings.'"
+    },
+    {
+     "where": "One-page summary, first sentence",
+     "quote": "I can honestly give you three and one, and the third of the three is now on the line.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "The headline calls three the honest number, while the entry says 'I would not lean on it', and 'two and one' comes only at the end of a later paragraph. The three judges' own totals are three, three and four ideas in all (panel records in wave8-results.json). A reader who stops after the first paragraph does not learn that the firm number is three in all.",
+     "fix": "I can give you two and one that stand firmly, and one more never-done idea that counts by my rule but is in doubt."
+    },
+    {
+     "where": "One-page summary, column 'Passed' in both tables",
+     "quote": "20 of 21",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "The column joins 'passes' and 'passes with a reservation'. In the newest panel only Talk that melts passes outright. Since when? and the pictures pass with a reservation from all three judges (score table in Part 12). In the summary, 20 of 21 and 21 of 21 look like clean approval, and the pictures look as strong as the pick.",
+     "fix": "Add under the tables: 'Passed includes passing with a reservation. In the newest panel only Talk that melts passed without one.'"
+    },
+    {
+     "where": "One-page summary, 'Why the third is on the line'",
+     "quote": "But the newest panel is the only one that knew what a direct search of Google's store found, and two of its three judges call the idea a near miss.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "It reads as if the new finds in the store alone caused the near misses. The judges' main reasons are left out: thin wanting, things that must be marked first, and a phone that cannot tell 'put away' from 'moved'. research/wave8-outcome.md reports of one of the two judges that the deciding weakness is 'still the wanting and the work of marking things first, not a rival'.",
+     "fix": "Add: 'Their main reasons are older: hardly any sign that people want it, and things must be marked before you start.'"
+    },
+    {
+     "where": "One-page summary as a whole",
+     "quote": "## One-page summary",
+     "kind": "hard to read",
+     "severity": "should fix",
+     "what": "It has 707 words without the two tables and 929 with them, which is about one and a half to two pages. The person asked for one page. What can go: most of the bullet on the new places, the detail on Last orders, and the paragraph on the third place once it is said in the first lines.",
+     "fix": "Cut to about 500 words without the tables, and leave the details to Part 12."
+    },
+    {
+     "where": "One-page summary, 'Is the search finished?'",
+     "quote": "Since the four were found, six waves have brought no new idea that passes.",
+     "kind": "pressing",
+     "severity": "should fix",
+     "what": "Part 12 and the other file follow this sentence with 'That says nothing certain about what is still unsearched'. The summary leaves the caution out, so on the page most likely to be read the sentence works as a quiet argument for stopping.",
+     "fix": "Add after it: 'That says nothing certain about what is still unsearched.'"
+    },
+    {
+     "where": "04-what-was-not-searched.md, 'Still open, and could be searched', held against the one-page summary",
+     "quote": "The list is at the top of `04-what-was-not-searched.md`.",
+     "kind": "missing",
+     "severity": "should fix",
+     "what": "The summary names 'websites that block automatic readers' among the open things and sends the reader to the list. The new section at the top of that file has no such row. The blocked sites stand only in Part 11 and in older sections. The large makers' patents, of which one in five or six was reached, are also open in the section of 27 December and missing from the new one.",
+     "fix": "Add a row: 'Websites that block automatic readers. Unchanged: Reddit, the counts of the large video sites, two crowdfunding sites and two sites of small games.' Add another for the large makers' patents."
+    },
+    {
+     "where": "Part 12, table of places, row Android stores of mainland China, Talk that melts, last column",
+     "quote": "One store properly (Tencent's), with 39 wordings. The others could not be searched.",
+     "kind": "inconsistent",
+     "severity": "should fix",
+     "what": "The same Part says 'The vivo store was searched for two of the four candidates and not for Talk that melts or Since when?', and the rows below show that it could be searched. For this idea the vivo store was not searched, which differs from could not be searched. It is a gap that could still be closed. The entry of Talk that melts also says 'the one large store of mainland China that could be searched properly'.",
+     "fix": "One store properly (Tencent's), with 39 wordings. The vivo store was not searched for this idea, and five others could not be."
+    },
+    {
+     "where": "Part 12, bold heading above the table of places",
+     "quote": "**What the searches in the new places found: near things, and no copy.**",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "Five of the fourteen rows below it say 'Could not search'. The heading claims a result for places where there was none.",
+     "fix": "What the searches in the new places found: near things and no copy in the stores, and too little could be read of the Japanese and Korean patents to say."
+    },
+    {
+     "where": "Part 1, Talk that melts, note 'After the eighth wave'; also Part 12, 'What this means for each of the four'",
+     "quote": "They show that some people like talk they cannot follow at bedtime, which eases the best argument against this idea a little.",
+     "kind": "misleading",
+     "severity": "should fix",
+     "what": "A judgment stated as a fact. A play count shows that a video was started. It does not show that the person was in bed, liked it or fell asleep. The report itself says of the family murmur 'A view is not a night slept'. The summary's 'are played for falling asleep' and 'That is a taste for such talk' have the same fault.",
+     "fix": "I read this as a small sign that some people like such talk at bedtime. A play is not a night slept."
+    },
+    {
+     "where": "One-page summary, both tables and the paragraph on the pick",
+     "quote": "You ask how long a mark on your face has been there, and your phone shows that spot across your own old photos, with dates.",
+     "kind": "personal",
+     "severity": "should fix",
+     "what": "In this summary 'you' is both the person who asked ('You asked for five ideas') and any user of a product. In a public file a stranger can read 'a mark on your face' and 'The show you fall asleep to' as facts about that person's health and habits.",
+     "fix": "Add one line above the tables: 'In the descriptions, you means anyone who would use the thing.' Or write 'Someone asks how long a mark on their face has been there'."
+    },
+    {
+     "where": "Part 1, The room that dings, end of point 4, against point 7 and the summary table",
+     "quote": "*How sure I am that it is new:* 6 out of 10. Google Play and several Asian stores were covered poorly.",
+     "kind": "inconsistent",
+     "severity": "should fix",
+     "what": "Point 7, the note at the top and the summary say 5, and Google's store has since been searched with 44 wordings. Point 7 carries a dated correction and this line does not, so the entry shows two present numbers.",
+     "fix": "Add: '(29 December: now 5, and Google's store has since been searched directly. See the note at the top.)'"
+    },
+    {
+     "where": "Part 1, Since when?, first paragraph",
+     "quote": "Nothing in the new search changed the facts about it.",
+     "kind": "inconsistent",
+     "severity": "small",
+     "what": "The sentence is undated and stands at the head of the entry. The note at the end of the entry says 'its lead is fragile' and names SkinTrace. 'The new search' now sounds like the eighth wave.",
+     "fix": "As written on 26 December: nothing in that day's search changed the facts about it. For what has been found since, see the note at the end."
+    },
+    {
+     "where": "One-page summary, 'What you should know', first bullet",
+     "quote": "Google's store, searched directly for two of the ideas, and two Android stores of mainland China hold near things and no copy.",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "Only one Chinese store was searched for Talk that melts and Since when?. The second was searched for the other two only. The reader will think that the pick was looked for in both.",
+     "fix": "Google's store was searched for two of the ideas, one large Chinese store for all four and a second for two. All hold near things and no copy."
+    },
+    {
+     "where": "Part 12, table of places, column 'Verdict'",
+     "quote": "Could not search, 4",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The number is said to be how sure the researcher is that the place holds nothing. A sureness of 4 about a place that could not be searched makes no sense to a reader, and the bare number does not say 'out of 10'.",
+     "fix": "Leave the number out where the verdict is 'Could not search', and write '7 of 10' in the other rows."
+    },
+    {
+     "where": "Part 12, table of the 17 ideas, last column",
+     "quote": "Falls, falls, falls",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The text above says that all three judges gave the same verdict on every idea, so the triple words carry nothing and look like votes to be compared.",
+     "fix": "Name the column 'Verdict of all three judges' and write 'Falls' or 'Near miss' once."
+    },
+    {
+     "where": "Part 12, table of the 17 ideas, row 'This room, before'",
+     "quote": "The judges count it as never done.",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "It stands after 'Near miss' and can be read as if the idea counts in the never-done list. What is meant is that the judges moved it from one group to the other.",
+     "fix": "It was offered as tried but failed, and the judges moved it to the never-done group, where it is a near miss."
+    },
+    {
+     "where": "Part 12, 'What was done', second bullet",
+     "quote": "Five tests had the full ration of searches, because judges of earlier panels had named those five ideas as deserving a test.",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "'Ration' is the project's own word, and the report never says how large it is. The instructions in workflows/wave-eight.js give up to 25 web searches for a full test and 12 for a short one.",
+     "fix": "Five tests were full, with up to 25 web searches each. Twelve were short, with up to 12."
+    },
+    {
+     "where": "Part 12, 'What was done', fourth bullet",
+     "quote": "After the follow-up, three judges of the same three kinds read the same papers with the second test of Last orders added, and judged that one idea again.",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "'The same three kinds' is not explained anywhere in today's layer. A reader also cannot tell whether these are the same judges, and so whether 21 or 24 judges have worked.",
+     "fix": "After the follow-up, three fresh judges with the same instructions read the same papers and judged Last orders again. They are not counted among the twenty-one."
+    },
+    {
+     "where": "Part 12, 'Why it was run, and why it was small'",
+     "quote": "To keep it small I left out two things that I had first planned, and both stay open: a second look at the ideas that were set aside, and a hunt for new ideas in the parts of life that the auditor of the fifth wave had named as thinly covered.",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The sentence has 51 words.",
+     "fix": "To keep it small I left out two things that I had planned, and both stay open. One is a second look at the ideas that were set aside. The other is a hunt for new ideas in parts of life that were thinly covered."
+    },
+    {
+     "where": "Part 12, 'Why they fell', opening paragraph and first bullet",
+     "quote": "By the last test of each idea, four of the 17 already exist with hardly any users, for four more a product already does part of the job, five fall because the claim made for them does not hold, and four were not found as products.",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The sentence has 46 words and four counts. The one in the first bullet that begins 'The app that tells the weather as one of your own days' has 47.",
+     "fix": "By the last test of each idea, four of the 17 already exist with hardly any users. For four more a product does part of the job. Five fall because their claim does not hold. Four were not found as products."
+    },
+    {
+     "where": "Part 1, Since when?, note 'After the eighth wave'",
+     "quote": "The same search turned up a study of acromegaly, an illness that changes the face slowly, in which only 110 of 582 people gave usable photos of their face (European Journal of Endocrinology, reported in China on 17 October 2026; the researcher read a Chinese summary and not the paper).",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The sentence has 50 words, with the source packed into the middle of the thought.",
+     "fix": "The same search turned up a study of acromegaly, an illness that changes the face slowly. Only 110 of its 582 people gave usable photos of their face. (European Journal of Endocrinology, reported in China on 17 October 2026. The researcher read a Chinese summary and not the paper.)"
+    },
+    {
+     "where": "04-what-was-not-searched.md, new section, row on the parts of life thinly covered",
+     "quote": "The rows the auditor left open are health records as a personal archive (gap 29), older fallen ideas that never had a hearing for the other group (gap 3), e-readers and games consoles as the main home of an idea (gap 7), and the keyboard and things that two people share (gap 28).",
+     "kind": "hard to read",
+     "severity": "small",
+     "what": "The sentence has 53 words, and 'a hearing for the other group' is not understandable without the older list.",
+     "fix": "Break it into a short list, and write 'older ideas that fell in one group and were never considered for the other (gap 3)'."
+    },
+    {
+     "where": "Part 12, 'Why they fell', first bullet",
+     "quote": "I read this as a sign that small makers now fill such gaps within months, which also bears on how long any of the four candidates would stay new.",
+     "kind": "pressing",
+     "severity": "small",
+     "what": "It is marked as a reading, but the second half hints that time is running out, which leans on a person who must not be hurried.",
+     "fix": "I read this as a sign that small makers now fill such gaps within months. End the sentence there."
+    },
+    {
+     "where": "Part 12, 'What was not covered', first bullet",
+     "quote": "All six fall for a reason that a longer search is unlikely to change, which is my judgment.",
+     "kind": "pressing",
+     "severity": "small",
+     "what": "It is marked as judgment, but it argues against searching further inside the very list that should tell the person what is open.",
+     "fix": "Leave it out, or write: 'The reason each one fell is in the table above.'"
+    },
+    {
+     "where": "Title of the report",
+     "quote": "# Round two: the candidates (after the exhaustive search and eight waves)",
+     "kind": "misleading",
+     "severity": "small",
+     "what": "'Exhaustive' says that everything was searched. The summary says that the search is not finished and names open places.",
+     "fix": "# Round two: the candidates (after eight waves of search)"
+    },
+    {
+     "where": "One-page summary, bullet on camera glasses",
+     "quote": "**Camera glasses:** none of the 17 ideas needs them.",
+     "kind": "missing",
+     "severity": "small",
+     "what": "The person asked that ideas needing camera glasses still be ranked and shown. The summary does not say that three such ideas exist or where they are.",
+     "fix": "Camera glasses: none of the four candidates and none of the 17 ideas needs them. The three ideas that do are shown in Part 4."
+    },
+    {
+     "where": "Part 6, bullet 'The eighth wave', last sentence",
+     "quote": "Each tester was given only the idea to be tested.",
+     "kind": "inconsistent",
+     "severity": "small",
+     "what": "Three sentences earlier the bullet says that parts of the brief and the rule on camera glasses were in the instructions. What is meant is that testers were not told the four candidates. The sentence stays general and gives away nothing personal.",
+     "fix": "The testers were not told what the four candidates are."
+    }
+   ],
+   "verdict": "Yes, the report can go out once the three \"must fix\" items are corrected: what is still new in The room that dings, the heading \"Most already exist\", and the fact that the newest panel could not have changed the count. The summary should also be cut to about one page and state the firm count of two and one in its first lines; nothing private is given away and nobody is told to choose."
+  }
+ },
+ "run": "wf_b148175a-1cc",
+ "launched": "2026-12-29 10:35 UTC",
+ "ended": "2026-12-29 10:38 UTC",
+ "note": "Saved on 29 December 2026 from the run of round-two/workflows/wave-eight-check.js. One remark that repeated words about the reader is shortened in two places, and both places are marked."
+}

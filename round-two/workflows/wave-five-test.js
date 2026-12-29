@@ -268,7 +268,7 @@ const WHEAD = `You are the writer for a small research project. Its repository i
 
 ` + QUOTES + `
 WHAT TO WRITE
-One new file, round-two/research/wave5-outcome.md, and touch no other file. Do not open build-requirements.md. Do not commit or push. The reader is the person quoted above, who is clever and is not a programmer. Write plain English in full sentences. No dashes used as punctuation, no arrows, no jargon, headings in sentence case. Say "the researcher" and "the judges". Begin, under the title, with one paragraph that says in plain words what this wave looked at and what it found.
+One new file, round-two/research/wave5-outcome.md, and touch no other file. Do not open build-requirements.md. Do not commit or push. The reader is the person quoted above. Write so that a clever reader without technical knowledge follows at first reading. Write plain English in full sentences. No dashes used as punctuation, no arrows, no jargon, headings in sentence case. Say "the researcher" and "the judges". Begin, under the title, with one paragraph that says in plain words what this wave looked at and what it found.
 1. A table of every tested new idea: its id, name, group, where it comes from in a few words, the verdict of each test, and each of the three judges' verdict and three scores.
 2. For each new idea that at least two of the three judges let pass ("passes" or "passes with a reservation"), a full entry with these seven points, in this order and with these names: 1. What it is, in two sentences a friend would understand. 2. Who needs it, and the evidence. 3. What a person would actually do with it on an ordinary day. 4. What exists or was tried, and where the researchers looked. 5. Why it could work now. 6. The best argument against it. 7. Confidence from 1 to 10 that it is new (or, for tried but failed, that something is truly different now), that people would use it, and that it can be built, giving the judges' range. Under point 2 give the record of real people exactly as the dossier has it: who, how many, where, for how long, what was measured, what came out, what it does not show, and whether a researcher read the study in full. For a "tried but failed" idea point 4 must name who tried, when, what happened and what held it back, in whose words. For a "never done" idea add why nobody has done it. Mark every factual claim as read by a researcher at its source, reported second-hand, or a judgment, as the dossier marks it. Where the dossier does not say, write that it is not known.
 3. The ranking of each group, standing candidates and new ideas together, as each judge gave it, and where they disagree.
@@ -292,3 +292,5 @@ return {
   tests: testOut,
   panel: panelOut,
 }
+
+// Note added on 29 December 2026: after the run, one sentence of the writer's instructions that described the reader was reworded as a standard of plain writing. See Part 6 of round-two/03-candidates_round-two.md.
