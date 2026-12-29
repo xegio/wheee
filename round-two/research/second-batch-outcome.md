@@ -78,4 +78,4 @@ The inventor of "turn the tool around" had two ideas that looked new after about
 - **Never done, still standing after a hard search:** "Since when?" (face only), weak. "You used to" (activities and places only), weak.
 - **Never done, not yet searched hard:** "What Was That?", "Does this match what I already said?", "Straight Answer", "Nine Seconds of Dad", "What You Told Sam", "Five Minutes Away", "It Was Fine", "Did You Miss It?", "You keep saying that".
 - **Tried but failed:** no candidate has passed yet. Every one searched so far either ships from a large company or has a "different now" version that is already on sale and unused. A deliberate hunt for this group is the next step, together with the hard searches above.
-- Session usage reached 90% at 08:12 MST, so the next batch waits for the window to reset at 11:00 MST.
+- Session usage came close to Beast's pause mark at 08:12 MST, so the next batch waits for the window to reset at 11:00 MST.

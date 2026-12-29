@@ -785,7 +785,7 @@ A fourth checker then read my corrections against the remarks and the records. I
 - The judge who did not let "Since when?" pass gave three reasons, and your view was one of them and not the only one. The judges' papers also held my own agreement with your view. Part 6 now says both.
 - Part 6 said that nobody was given anything from your chats. It now names what was given from this thread.
 - The instructions of the checkers who read the report as you would held the same picture of the reader as the writers' did. They are reworded as well.
-- Smaller things: who found which of the two faults, the words "little is lost" about leaving the store's own search alone, a line of the decisions file that was cut off in the middle of a word, and usage figures in today's entries of the status file, which do not belong in a public file. Older entries of that file still hold such figures.
+- Smaller things: who found which of the two faults, the words "little is lost" about leaving the store's own search alone, a line of the decisions file that was cut off in the middle of a word, and usage figures in today's entries of the status file, which do not belong in a public file. Older entries of that file held such figures too. Later the same day, at your wish, they were taken out of that file and of the other files of this repository.
 
 No further checker has read these last corrections. I compared each of them with the records myself.
 

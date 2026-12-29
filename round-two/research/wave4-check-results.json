@@ -221,7 +221,7 @@
    },
    {
     "where": "Part 10, What it cost",
-    "quote": "From your reset at 14:52 MST to the end of the last run at 20:31 MST the wave took about 95 points of the session figure, 80 in one window and 15 in the next, and 17 of the weekly figure, my own work included.",
+    "quote": "From your reset at 14:52 MST to the end of the last run at 20:31 MST the wave took [usage figures left out of this file on 29 December 2026] of the session figure [...] and [...] of the weekly figure, my own work included.",
     "kind": "personal",
     "severity": "should fix",
     "what": "It shows a stranger how much of a private account was used and when the person acted, and \"MST\" (also in line 3) points to where the person lives. It is also 45 words long and full of terms that are explained nowhere: \"points\", \"session figure\", \"window\", \"the thread's own model\".",

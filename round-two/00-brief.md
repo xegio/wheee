@@ -1,6 +1,6 @@
 # Round two: Beast's brief
 
-Beast wrote this in the project chat on 2026-12-25 at 03:19 MST (10:19 UTC), after the review of packet 00 said "do not build it". It is copied here word for word. It adds to `model-prompt.md` and wins wherever the two differ.
+Beast wrote this in the project chat on 2026-12-25 at 03:19 MST (10:19 UTC), after the review of packet 00 said "do not build it". It is copied here word for word, with one exception: on 29 December 2026 the one usage figure in it was left out of this public copy at Beast's wish, and the place is marked. It adds to `model-prompt.md` and wins wherever the two differ.
 
 ---
 
@@ -44,6 +44,6 @@ Rank each group of five, and tell me which one you would pick overall and why.
 THEN STOP
 Commit and push the report, post the one-page summary here, and wait for me to choose. Until I do, do not write a concept, a design, a review packet or any code, do not start the Opus review, and leave build-requirements.md closed.
 
-My usage rule still stands: pause at 95%, and resume by yourself only when it was session usage and it has reset. Keep the dashboard, STATUS.md and reading-log.md current.
+My usage rule still stands: pause at [figure left out of this public copy], and resume by yourself only when it was session usage and it has reset. Keep the dashboard, STATUS.md and reading-log.md current.
 
 Put all round two notes, research and the report in a new round-two folder on GitHub, and leave the round one files where they are. STATUS.md, DECISIONS.md and reading-log.md stay in the root and cover both rounds. Commit and push your notes as you go, not only at the end.

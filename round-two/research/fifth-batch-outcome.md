@@ -28,8 +28,8 @@ Seven research agents, on the other model. Script `round-two/workflows/deepen-e.
 1. **Tried but failed stays empty.** Seven hunters, four judges and one full second reading have now gone through about 450 dead or unused products and procedures. Nothing passes the brief's own sentences.
 2. **What You Told Sam stays**, narrow, with 5 out of 10 that it is new.
 3. **Walk me back mostly falls.** I will show it in the report as third, say plainly that its main use has been done, and not count it.
-4. **No sixth batch.** Each further hunter has cost about two and a half points of the session figure and returned nothing that survives a fresh check. The honest report is fewer than five in each group.
+4. **No sixth batch.** Each further hunter has cost its share of a session window and returned nothing that survives a fresh check. The honest report is fewer than five in each group.
 
 ## Cost
 
-About 20 points of the five-hour session figure (49% at 03:43 UTC, 68% at 04:42 UTC). The thread's own weekly figure went from 77% to 78%.
+A modest share of one five-hour session window. (The usage figures were taken out of this note on 29 December 2026, at the wish of the person who asked for the work.)

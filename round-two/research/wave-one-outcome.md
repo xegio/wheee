@@ -6,7 +6,7 @@ Written by Claude on 26 December 2026 at 02:18 MST (09:18 UTC). The judgment in 
 
 The audit of the search (`../04-what-was-not-searched.md`) found that the earlier hunt for "tried but failed" judged about 340 products that researchers happened to remember. Wave one replaced that with a census. 32 researchers each took one register and went through it row by row: 26 registers of dead products and 6 registers of wishes and of things never built. Together they coded **35,886 rows**. They kept a few hundred for a closer look, dug into about eight each, and handed back **34 possible candidates**, 33 of them "tried but failed". Nine registers returned no candidate at all, among them everything Google closed (419 rows), the old Firefox add-ons and shareware (3,754 rows), Product Hunt (2,306 rows) and both groups of old phone platforms (3,846 rows).
 
-It ran from 00:32 to 02:14 MST in two runs of 16 researchers. It used about half of one five-hour session figure.
+It ran from 00:32 to 02:14 MST in two runs of 16 researchers. It fitted inside one five-hour session window.
 
 ## What I make of it
 

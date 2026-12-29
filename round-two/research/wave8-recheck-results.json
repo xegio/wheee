@@ -85,7 +85,7 @@
     },
     {
      "where": "STATUS.md, the bullet \"Latest (03:58 MST on 29 December\"",
-     "quote": "Usage read at 03:56 MST: session 42%, weekly 7%, Fable weekly 8% (these figures include any other use on the account).",
+     "quote": "Usage read at 03:56 MST: [usage figures left out of this file on 29 December 2026] (these figures include any other use on the account).",
      "kind": "personal",
      "what": "This prints figures about the person's account, including use outside this work, in a public file. The report says of the same figures: \"The figures are in the thread.\" Earlier status bullets did the same.",
      "fix": "\"The round stayed inside the size named beforehand. The figures are in the thread.\"",

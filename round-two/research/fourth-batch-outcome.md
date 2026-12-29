@@ -47,7 +47,7 @@ The second hunter ("works in one place only", 51 products and practices) handed 
 
 ## Cost
 
-About 49 points of the five-hour session figure (0% at 02:32 UTC, 49% at 03:43 UTC), of which roughly 40 were the agents and the rest my own turns. The weekly figure went from 45% to 53%. The thread's own weekly figure went from 74% to 77%, all of it my reading and writing.
+A large share of one five-hour session window, most of it the agents and the rest my own turns. (The usage figures were taken out of this note on 29 December 2026, at the wish of the person who asked for the work.)
 
 ## Next
 

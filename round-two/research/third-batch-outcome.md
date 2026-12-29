@@ -76,7 +76,7 @@ The first hunter also corrected eight statements in the project's notes (section
 
 ## Cost
 
-On the thread's model at the highest effort settings, one agent used about 0.3 points of the five-hour session figure per minute, so a 35-minute hard search cost about 10 points, against about 2.5 points for the earlier agents on the other model. The batch took the session figure from 8% to 85% and the weekly figure for this model from 50% to 74%. That is why ten agents were stopped. A decision card in the thread asks Beast how the remaining agents should run.
+On the thread's model at the highest effort settings, a 35-minute hard search cost about four times as much as the earlier agents had cost on the other model. The batch took most of one session window and a large share of the week's figure for this model. That is why ten agents were stopped. (The usage figures were taken out of this note on 29 December 2026, at the wish of the person who asked for the work.) A decision card in the thread asks Beast how the remaining agents should run.
 
 ## Next
 

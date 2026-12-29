@@ -77,4 +77,4 @@ A fresh agent on a different model is given only a description of the candidate 
 
 ## Usage
 
-Session usage was at 90% when round two began, and the window resets at 06:00 MST (13:00 UTC). I set round two up, pause, and start the research by myself after the reset. The research is about thirty agents in batches of nine or fewer, and I expect it to take about three usage windows. I read the usage figures before and after each batch and pause at 95%.
+Session usage was close to Beast's pause mark when round two began, and the window resets at 06:00 MST (13:00 UTC). I set round two up, pause, and start the research by myself after the reset. The research is about thirty agents in batches of nine or fewer, and I expect it to take about three usage windows. I read the usage figures before and after each batch and pause at the mark that Beast set.
