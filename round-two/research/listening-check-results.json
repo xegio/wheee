@@ -1,0 +1,824 @@
+{
+ "what_this_is": "The answers of three fresh checkers who read the first version of round-two/06-the-whole-search_for-listening.md on 29 December 2026, as they came back. Their instructions are in round-two/workflows/listening-check.js. Five places are shortened because their wording did not belong in a public file: three remarks, which are marked, one sentence in the summary of the listener, and one sentence in a list of things not checked. Quotes are from the first version, which was rewritten afterwards.",
+ "checkers": [
+  {
+   "checker": "facts, from the opening to part six",
+   "confirmed_count": 195,
+   "summary": "The share is sound on the whole. Nearly every number, date, time and order of events in parts one, two, three, five and six agrees with the records, and I found no event in the wrong wave or on the wrong day. The weak part is part four, where words like \"every\" and \"exactly\" claim more than the records allow: about the instructions, about results being kept unchanged, and about the reading log. Two passages need correcting on facts: the 450 \"products\", for none of which anything was supposedly different now, and the trial that made \"nobody's\" plans more accurate. Two omissions change the picture: the listener is never told that the third firm idea came out of wave one, nor what became of What You Told Sam. The statement that the person noticed the cheaper model is in no file I could find, and should be checked against the thread.",
+   "not_checked": "The count of confirmed statements is my own tally and approximate. (1) That a run works \"from a few minutes to about an hour\": I found no list of running times, only single examples (a 35-minute hard search, a 39-minute review, a quick check stopped after 42 minutes). (2) What was said only in the thread, such as who raised the question of the model: the thread is not among the files. \"You reminded me that nothing may be weighted towards you\", \"keep searching\", \"go big or go home\" and the rule on camera glasses were confirmed from STATUS.md, the report and the gap list. (3) The research sources behind the facts (studies, store pages, rating counts) were not opened. I compared the text only with the project's own records. (4) The instructions given to the researchers of round one are not on file here, so I could not check their wording. (5) I read parts seven to eleven once and used them only to test the consistency of my share.",
+   "remarks": [
+    {
+     "part": "Part four. How the work is done",
+     "quote": "Every set of instructions said that its reader knows nothing about the person who commissioned the work, and must not try to find out.",
+     "kind": "wrong fact",
+     "problem": "The nine researchers who widened the search on Christmas Day had no such sentence. Their stored instructions only say not to use a memory tool and not to look for anything about the people who run the project. All the later stored instructions do carry the sentence. The report makes the same claim, so it has the same small fault.",
+     "record": "round-two/workflows/widen.js, prompt: \"Do not use any memory tool, and do not look for anything about the people who run this project.\" Compare round-two/workflows/census.js: \"know nothing about the person who commissioned this and must not try to find out\". Report 03-candidates_round-two.md, Part 6, second bullet, says \"Every prompt said\".",
+     "suggestion": "The instructions told each of them not to look for anything about the person behind the project. From the first batch of hard searches on, they also said that the reader knows nothing about that person, and must not try to find out."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "I keep every result exactly as it came back.",
+     "kind": "wrong fact",
+     "problem": "This is not true of the checkers' answers. Several of their remarks were shortened because they quoted words about the person, and usage figures were later cut out of two checkers' answer files. Some stored instructions were reworded as well.",
+     "record": "Report 03-candidates_round-two.md, \"Where the notes are\": \"A few remarks that quoted wording about you are shortened there, and so is one sentence of the instructions.\" research/wave67-check-results.json holds six remarks marked \"shortened\": true. STATUS.md line 11: figures were removed from \"two checkers' answer files\".",
+     "suggestion": "I keep every result as it came back. The only changes were made later, to take out words about you and your usage figures, and the files say where."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "and a reading log with the title and link of every source. That log now holds more than twelve thousand entries.",
+     "kind": "wrong fact",
+     "problem": "The number is right (12,183 entries). \"Every source\" is not. The project's own audit found that the log is not complete, that opened lists were missing from it, and that searches are not logged. Two researchers also reported logging a page that they had not been able to read.",
+     "record": "round-two/04-what-was-not-searched.md, line 218: \"The reading log is not complete, and search queries are not logged.\" round-two/research/audit/sources.md: \"None of these is in the reading log, which is meant to hold every source read.\"",
+     "suggestion": "And nearly everything is on file. The researchers' notes, the results, the instructions, and a reading log with titles and links. That log now holds more than twelve thousand entries. It is not quite complete. My own audit found sources that were read and never logged."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "Two things slipped through all the same, and they are in part ten.",
+     "kind": "left out and needed",
+     "problem": "The report names a third thing. A phrase in the instructions for the researcher on sleep trials in wave four came from the person's own suggestion of a heartbeat ending. This passage is about how well the person was kept out, so the count should not be lower than the report's.",
+     "record": "Report 03-candidates_round-two.md, Part 6, \"The fourth wave\": \"One phrase in the instructions for the researcher who read sleep trials goes back to you: 'a slow steady beat that is felt or heard'\"; and \"What stays true\", which lists it beside the view of \"Since when?\".",
+     "suggestion": "Two things slipped through all the same, and they are in part ten. There was also a smaller one. In wave four, the researcher who read sleep trials was given a phrase about a slow steady beat, which came from something you had suggested. Nothing that came back from it passed."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "There are six kinds of run.",
+     "kind": "inconsistent inside the text",
+     "problem": "There were more kinds. A writer drafted the outcome file of each wave from the third on, and separate runs audited the search (five after the first report, one more in wave five). The text itself brings in an auditor in part seven and \"the writers\" in part ten without having explained either. The introduction promises that part four says who everybody is.",
+     "record": "Report 03-candidates_round-two.md, Part 9: \"two more wrote the outcome files, which makes 51\"; Part 6: \"so did the writer of each outcome\". round-two/04-what-was-not-searched.md: \"Five readers, each with a different question and no web access\".",
+     "suggestion": "There are six main kinds of run. Two smaller ones come up later: an auditor, who looks for holes in the search itself, and a writer, who drafts the account of a wave for me to check."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "Before the waves, a few minutes on the method, because every wave uses it.",
+     "kind": "inconsistent inside the text",
+     "problem": "Not every wave used all of it. The first wave had two judges and not three, the leads tested first were picked by me before the judges had answered, and no panel sat until the second wave. The eighth wave had no first judges, because it brought no new ideas. The sentence \"Their ranking decides which ideas are worth a test\" has the same trouble with wave one.",
+     "record": "round-two/research/tests-outcome.md: \"Two independent judges read all 34 census candidates\" and \"Fourteen researchers tested the seven leads I had picked.\" Report Part 12: \"The eighth wave brought no new ideas of its own\".",
+     "suggestion": "Before the waves, a few minutes on the method. This is its full form. The first wave and the last used only parts of it."
+    },
+    {
+     "part": "Part four. How the work is done",
+     "quote": "Before I call an update of the report finished, fresh checkers read it against the records.",
+     "kind": "misleading",
+     "problem": "This sounds like a standing practice for every version. The records show it for three updates only: after wave four, after waves five to seven, and after wave eight. No such check is recorded for the second report on the morning of 26 December, or for the update after wave three that afternoon. Part ten says \"three times\", which is right.",
+     "record": "Report 03-candidates_round-two.md, \"Where the notes are\": the checks of \"the evening's text\", of \"the update of 27 December\" and of \"the update of 29 December\". For wave three it says only: \"I checked its verdicts and the facts quoted in this report against the records, and not every line\".",
+     "suggestion": "Since the fourth wave, fresh checkers have read each update of the report against the records before I called it finished."
+    },
+    {
+     "part": "Before we start",
+     "quote": "Third, none of the ideas has been tried on a real person.",
+     "kind": "misleading",
+     "problem": "The report says this only of the four candidates, in the form described there. Wave four was all about ideas taken from things that had been tried with real people, and part six of the text says so. The laboratory test of the tidying idea, with eleven adults, is mentioned in part nine.",
+     "record": "Report 03-candidates_round-two.md, line 5: \"None of the four candidates has been tried on real people in the form described here.\"",
+     "suggestion": "Third, none of the four ideas that are still standing has been tried on a real person in the form I describe."
+    },
+    {
+     "part": "Part two. The task, and the first round",
+     "quote": "in which four weeks of logging time by hand made nobody's plans more accurate",
+     "kind": "wrong fact",
+     "problem": "The study reports no reliable improvement for the group. It does not say that not one person improved.",
+     "record": "08-review-response_00.md, \"What I checked myself\": \"Neither intervention produced reliable group-level improvements in minute-level estimation accuracy.\" Also \"Four weeks of logging time by hand did not make plans more accurate.\"",
+     "suggestion": "in which four weeks of logging time by hand did not make people's plans more accurate"
+    },
+    {
+     "part": "Part two. The task, and the first round",
+     "quote": "One in Japan has done it for years, and a handful of small apps were less than six months old.",
+     "kind": "misleading",
+     "problem": "\"A handful\" is too few. The reviewer found at least thirty apps from 2026 that claim to do this, and my answer accepted that. Six is only the number I looked up myself. The size of that crowd is part of why the idea fell.",
+     "record": "07-peer-review_00.md, line 54: \"I found at least 30 apps released in 2026 whose store text claims to record or learn how long personal tasks really take.\" 08-review-response_00.md: \"thirty with almost no ratings is weak evidence because they are so young\".",
+     "suggestion": "One in Japan has done it for years. And the reviewer found at least thirty small apps from that same year that claim to do it, with almost no users."
+    },
+    {
+     "part": "Part two. The task, and the first round",
+     "quote": "It was right. I went back to the sources, and its claims were there.",
+     "kind": "misleading",
+     "problem": "I checked the claims that carried the verdict, and not all of them. The answer to the review lists several that I did not check.",
+     "record": "08-review-response_00.md: \"I went back to the sources for the claims that carry the verdict, and they hold.\" and \"I did not check the studies on memory straight after a task, the calendar study, the surgeons...\"",
+     "suggestion": "It was right. I went back to the sources for the claims that carried the verdict, and they held."
+    },
+    {
+     "part": "Part two. The task, and the first round",
+     "quote": "So round one ended with no candidate, and with five lessons.",
+     "kind": "minor",
+     "problem": "Four ranked candidates were left. They were not rejected by a review. The run stopped, and I advised against simply taking the next one.",
+     "record": "08-review-response_00.md, \"What happens next\": \"do not simply take candidate 2 as it was ranked. Candidates 2 to 5 share weaknesses this review exposed.\"",
+     "suggestion": "So round one ended with its first choice gone, four weaker ones that I did not trust, and five lessons."
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it",
+     "quote": "About 450 dead or unused products had been gone through, and for not one of them could I say what is different now.",
+     "kind": "wrong fact",
+     "problem": "There are two faults. First, the audit found that 118 of these were practices, local services or methods, so fewer than about 340 were products. Part five then says 340 without explaining the drop. Second, for several near misses the first report does say what is different now, for example a new iPhone ability from September 2026. They fell because the change had already been used, or did not remove the cause.",
+     "record": "round-two/04-what-was-not-searched.md, \"In short\", point 1: \"Two hunters listed practices and services, so fewer than about 340 real products were judged.\" First report, Part 2: \"Or the one thing that changed has already been used, by a large company for free or by a handful of tiny apps\" and \"What is different now: since iOS 27...\"",
+     "suggestion": "About 450 products, services and methods had been gone through, and none passed. Either nothing had changed since they failed, or somebody had already used the one thing that had."
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it",
+     "quote": "on a cheaper model than this thread, without asking you. You noticed. For one batch they then ran on the same model",
+     "kind": "not supported by any record found",
+     "problem": "The cheaper model, the first two batches and the factor of four are all in the records. That I did it without asking, and that the person noticed it, are in none of the files I was given or could find. The listener will know whether it is true, but it is a statement about what \"you\" did.",
+     "record": "DECISIONS.md, 14:53 MST on 25 December: \"From the third batch on, research agents run on the same model as the thread, not on a cheaper one.\" research/third-batch-outcome.md: \"The batch ran on the thread's own model, as agreed with Beast at 14:41 MST.\" Neither says who raised it.",
+     "suggestion": "Check this against the thread. If it cannot be confirmed there, say: \"on a cheaper model than this thread. That afternoon we agreed to change it. For one batch they then ran on the same model\""
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it",
+     "quote": "The work paused three times, when usage came near the limit you had set.",
+     "kind": "minor",
+     "problem": "The second and longest pause, from 08:15 to 14:41, was in large part the person's own request to wait. The planned restart at 11:00 was cancelled for that reason.",
+     "record": "STATUS.md, \"Pauses for session usage\": \"the second became a hold at Beast's request, lifted at 14:38 MST\". DECISIONS.md, 08:19 MST: \"Beast asked at 08:18 MST on 2026-12-25 that round two not resume until they say so.\"",
+     "suggestion": "The work paused three times, when usage came near the limit you had set. The second pause lasted longer, because you asked me to wait."
+    },
+    {
+     "part": "Part five. Go big or go home: the first two waves",
+     "quote": "Together they went through nearly thirty-six thousand rows. They handed back thirty-four possible candidates.",
+     "kind": "left out and needed",
+     "problem": "The text never says that the third firm idea, the pictures you are not in, came out of this first wave. The listener hears only that leads fell, so the wave sounds fruitless, and the idea then appears from nowhere in the second report. The radio of real voices came from here too, and both judges of the wave put it first.",
+     "record": "Report 03-candidates_round-two.md, Part 5: \"The census of dead products gave 34 candidates, of which two stand above (the pictures and the radio)\". research/tests-outcome.md: \"Get back the pictures you are not in (it began as 'who is missing from your photos')\".",
+     "suggestion": "After the sentence \"A guide that explains any song as you listen.\" add: \"But two leads from this wave held up. One was a radio station of real voices, made for one listener. The other was the pictures you are not in, and that one is still standing today.\""
+    },
+    {
+     "part": "Part five. Go big or go home: the first two waves",
+     "quote": "It listed four ideas that were never done, and three that were tried and failed.",
+     "kind": "left out and needed",
+     "problem": "Part three gives What You Told Sam as one of the two ideas of the first report. It then vanishes from the account without a word. The final panel that morning judged it again, and all three judges called it a near miss.",
+     "record": "round-two/research/finalists-outcome.md, lines 25, 61 and 97: \"A2 What You Told Sam | never done | near miss\", with the reason \"the nearest experiments found no gain and a chat must be exported first\".",
+     "suggestion": "Add after the lists: \"What You Told Sam, from the first report, was gone. All three judges of the final panel called it a near miss. You would first have to export a chat, only to be told advice that you already know.\""
+    },
+    {
+     "part": "Part six. Waves three and four",
+     "quote": "The clearest case was a museum that sent one real work of art to anyone who texted it a word.",
+     "kind": "hard to follow by ear",
+     "problem": "A listener may picture the museum posting real paintings. What came back was a picture by text message.",
+     "record": "Report 03-candidates_round-two.md, Part 10 table, \"Send me rain\": \"You text a word and one real work of art comes back\"; \"6.4 million works sent by text message\".",
+     "suggestion": "The clearest case was a museum. You texted it a word, and it texted back a picture of one work from its collection. More than six million pictures went out."
+    }
+   ]
+  },
+  {
+   "checker": "facts, part one and parts seven to eleven",
+   "confirmed_count": 200,
+   "summary": "The text is sound on its numbers. The votes (21, 20, 14 and 21 of 21), the scores that are given, the counts of waves five to eight, the 26 unread patents and the totals of Part eleven all agree with the report. The faults lie in what is claimed around the numbers. Most important, Part eleven says that the same three walls came back in every wave and that all four ideas got through them on being new, and the report supports neither. Second, the pick, the pictures and the room that dings are told with only part of the case against them: for the pick the text leaves out the free volume fade and that no study shows it works. Third, the list of faults is not in the order they happened, and fault eight leaves out that a further test was sent to a closed search page after a researcher had written a warning.",
+   "not_checked": "The confirmed count is a careful estimate and not a tally kept line by line. One sentence of the first version could not be checked from the files that I was allowed to read. That the author did not ask before using the cheaper model, and that a request to choose was made only once, could not be settled from the files, because the thread is not in them. The entries of DECISIONS.md are cut off in the middle of sentences. I compared mostly against the report and the outcome files, and did not reopen the testers' own notes or any source on the web. For the parts outside my share I looked only at whether they clash with my share.",
+   "remarks": [
+    {
+     "part": "Part eleven",
+     "quote": "The three walls came back in every wave. It already exists. The study behind it shows less than was claimed.",
+     "kind": "wrong fact",
+     "problem": "The report names the study wall only for wave four. For waves five to eight its walls are: it exists already, no known cause of failure has gone away, and where nothing exists nothing shows the wanting. That last wall, which stopped the best near misses, is missing here. Part six has the same fault when it says that every later wave met the same three walls.",
+     "record": "round-two/03-candidates_round-two.md, Part 11 \"Why they fell: the same walls as before\" (lines 594-598), Part 12 lines 688-692, Part 10 lines 503-507; line 461 speaks of \"the same two walls as before\" for wave three",
+     "suggestion": "The same walls came back again and again. The thing already exists. Or it died, and nobody wrote down why. Or nobody has made it, and nothing shows that anyone wants it. In the fourth wave there was one more. The studies showed less than was claimed. In Part six, say: two of these walls came back in every later wave."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "It found four ideas that got through those walls, three firmly and one in doubt.",
+     "kind": "misleading",
+     "problem": "One of the walls just named is that the study shows less than was claimed. The report says of the pick itself that the studies offered as the reason do not show that it works. So the pick did not get through that wall, and the listener is told that it did.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 1 point 2: \"The studies offered as the reason do not show that it works\"; Part 8 item 1: \"the brain studies do not support the melt\"",
+     "suggestion": "It left four ideas standing, three firmly and one in doubt."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Every one of them got through on being new. Not one got through on being wanted.",
+     "kind": "wrong fact",
+     "problem": "The pictures idea is in the group \"tried but failed\". It was judged on whether something has truly changed since the earlier attempts, and not on being new. Part nine of this text says so itself.",
+     "record": "round-two/03-candidates_round-two.md, line 29: \"Here the first number is my confidence that something has truly changed since the earlier attempts\"",
+     "suggestion": "Three of them got through on being new, and the fourth because something has changed since it was last tried. Not one got through on being wanted."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "The same study carries the best argument against the idea.",
+     "kind": "left out and needed",
+     "problem": "The report's best argument begins with \"Nobody asked for it\", and goes on: a volume fade is free and everywhere, the best part happens when the listener is already asleep, and every small sleep player found has a handful of ratings. The entry gives only the worry argument. It also never says that the studies behind the idea do not show that it works. This makes the pick look stronger than in the report.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 1 point 6 (\"Nobody asked for it ... A volume fade is free and everywhere\"), point 2 (\"The studies offered as the reason do not show that it works\"), Part 3 line 347 (\"the wish for melting words is not\")",
+     "suggestion": "The best argument against the idea has several parts. Nobody was found asking for it. An ordinary fade of the volume is free, and may do as well. The best part happens when you are already asleep. The small sleep players that exist have hardly any users. And no study shows that melting words help anyone fall asleep. The Swedish study adds one more. Nearly half of those listeners use the story to hold worry away."
+    },
+    {
+     "part": "Part nine, Get back the pictures",
+     "quote": "What is different now? The other person installs nothing. It is one ordinary message.",
+     "kind": "misleading",
+     "problem": "The report admits that this change touches a cause that is reported only for PicSee, the small app. For Facebook Moments, the large attempt, it is only inferred, because Facebook said no more than that people were not using it. The text leaves this out, so the claim of a real change sounds firmer than it is.",
+     "record": "round-two/03-candidates_round-two.md, Part 2 entry 1 point 5: \"the difference touches a cause that is reported for one of the two and inferred for the other\"",
+     "suggestion": "What is different now? The other person installs nothing. It is one ordinary message. That answers the reported cause for the small app. For Facebook's app I only believe that the cause was the same. Facebook never said so."
+    },
+    {
+     "part": "Part nine, Get back the pictures",
+     "quote": "The best argument against it is that the two things which decide it have never been measured.",
+     "kind": "left out and needed",
+     "problem": "The report's argument has three more parts: many of the pictures were probably never taken, it is mostly a one-time job, and anyone can type the message today. The last is the plainest objection a listener would raise.",
+     "record": "round-two/03-candidates_round-two.md, Part 2 entry 1 point 6: \"The surveys suggest that many of the pictures were never taken. It is mostly a one-time job, and anyone can type the message today.\"",
+     "suggestion": "Add after the sentence about the ready-made draft: And there is more. Many of those pictures were probably never taken. It is mostly a job for one evening. And anyone can type that message today, without an app."
+    },
+    {
+     "part": "Part nine, The room that dings",
+     "quote": "It is in doubt because of what the eighth wave found in Google's store.",
+     "kind": "misleading",
+     "problem": "The new app is only one of the reasons. Both judges who call it a near miss also name the thin wanting, the work of marking things before you start, and that the phone cannot tell \"put away\" from \"moved\". The marking is never named as an objection in this text. One wave outcome says that the deciding weakness is the wanting and the marking, and not a rival.",
+     "record": "round-two/03-candidates_round-two.md, line 25 and lines 141 and 715; round-two/research/wave8-outcome.md line 52: \"The deciding weakness is still the wanting and the work of marking things first, not a rival\"",
+     "suggestion": "It is in doubt for two reasons. The first is an old one. Few signs were found that people want it, and you must mark the things before you can start, which is work that few would repeat. The second is what the eighth wave found in Google's store."
+    },
+    {
+     "part": "Part nine, The room that dings",
+     "quote": "So I have marked it \"in doubt\" and lowered my score for \"new\" from six to five.",
+     "kind": "left out and needed",
+     "problem": "For the other three ideas all three scores are spoken. For this one only \"new\" is given. The listener does not hear three for use and five for build.",
+     "record": "round-two/03-candidates_round-two.md, table at line 23: New 5, Use 3, Build 5",
+     "suggestion": "So I have marked it as in doubt, and lowered my score for new from six to five. My other two scores stay as they were. Three that people would use it, and five that it can be built."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Here are the faults, in the order they happened.",
+     "kind": "wrong fact",
+     "problem": "They are not in that order. Fault six happened when the papers for the third wave were prepared, around midday on 26 December. That is before the afternoon and evening of faults four and five. Fault eight began on the first day of round two.",
+     "record": "STATUS.md line 27 (wave three and its panels, 12:28 to 14:42 MST on 26 December) and line 21; round-two/03-candidates_round-two.md Part 6 line 401 and Part 12 line 738 (\"since the first day of round two\")",
+     "suggestion": "Here are the faults, roughly in the order in which they came to light."
+    },
+    {
+     "part": "Part ten, fault eight",
+     "quote": "More than twenty runs did so before the eighth wave. How much is lost by leaving those pages alone I cannot say.",
+     "kind": "misleading",
+     "problem": "This is softer than the report. In the eighth wave itself the researcher in Google's store noticed the rule after the first request and went on, for 86 searches. Five second testers and both testers of Last orders used the page too. The follow-up went out with the same instruction after the researcher had written the warning, and the author had not acted on it. The words \"I never checked\" hide that last point.",
+     "record": "round-two/03-candidates_round-two.md, Part 12 lines 738-742: \"The follow-up went out with the same instruction after the researcher in Google's store had written the warning, and I had not acted on it\"",
+     "suggestion": "More than twenty runs did so before the eighth wave, and at least eight more in it. In that wave one researcher noticed the rule, wrote a warning, and went on, because the task named that page. I then sent out one more test with the same instruction, and had not acted on the warning. How much is lost by leaving those pages alone I cannot say."
+    },
+    {
+     "part": "Part ten, fault nine",
+     "quote": "and the status file printed your usage figures. Both are corrected in the current files.",
+     "kind": "misleading",
+     "problem": "The figures did not stand only in the status file. They stood in fourteen files, among them the decisions file, the public copy of the brief, two plans and several outcome notes.",
+     "record": "STATUS.md line 11: \"They stood in fourteen files, most of them in this file and in `DECISIONS.md`\"",
+     "suggestion": "And fourteen of the files, the status file first among them, printed your usage figures. Both are corrected in the current files."
+    },
+    {
+     "part": "Part ten, fault four",
+     "quote": "Twice I wrote that the search was finished, and once I asked you to choose.",
+     "kind": "not supported by any record found",
+     "problem": "\"Once\" is doubtful. The status file says that the run stopped \"waiting for Beast to choose\" after the first report, the second report, the third wave and the fourth wave. The report itself speaks only of the evening of 26 December. Which of the other stops was put to the person as a request could not be seen in the files.",
+     "record": "STATUS.md lines 33, 30, 27 and 21 (\"waiting for Beast to choose\"), line 19 (\"I withdrew the card that asked for a choice\"); report line 528",
+     "suggestion": "Twice I wrote that the search was finished, and the second time I also pressed you to choose."
+    },
+    {
+     "part": "Part eight",
+     "quote": "First, five researchers looked for the four candidates in places where nobody had looked. Google's store for Android apps.",
+     "kind": "inconsistent inside the text",
+     "problem": "Part ten says that researchers have used that store's search page since the first day of round two. The store had also been searched directly for Talk that melts before. It was new only for two of the four ideas.",
+     "record": "round-two/03-candidates_round-two.md, line 78 (third researcher: \"Google Play directly: 16 searches\"), line 619 (\"Google's store was not searched directly for The room that dings or for Get back the pictures you are not in\")",
+     "suggestion": "First, five researchers looked for the four candidates in places where those ideas had not yet been searched for. Google's store for Android apps, for two of them."
+    },
+    {
+     "part": "Part eight",
+     "quote": "hold nothing that does the whole job of any of them",
+     "kind": "misleading",
+     "problem": "\"Hold nothing\" is stronger than the record. The researchers found nothing, and were only six or seven out of ten sure that nothing is there. The report also says that Google's store search misses small apps. A second Chinese store, vivo's, was searched for two of the ideas and is left out.",
+     "record": "round-two/03-candidates_round-two.md, Part 12 table lines 644-649 (\"Near thing only, 7 of 10\", \"6 of 10\"; \"The store's own search misses small apps\"; \"Two stores (Tencent's with 43 words, vivo's with 18)\")",
+     "suggestion": "In Google's store, searched for two of the ideas, and in two Chinese stores, one searched for all four and one for two, the researchers found nothing that does the whole job of any of them. They were six or seven out of ten sure."
+    },
+    {
+     "part": "Part eight",
+     "quote": "Nine of the ten survivors then met a second tester. A seventh panel of three judged it all.",
+     "kind": "minor",
+     "problem": "The order is not exact. Eight met a second tester before the panel. Last orders had its second test only after the panel had judged, and three other judges then judged it again. Without this the listener cannot tell where the \"six judges\" of Last orders come from.",
+     "record": "round-two/03-candidates_round-two.md, Part 12 lines 635-636",
+     "suggestion": "Eight of the ten survivors then met a second tester, and a seventh panel of three judged it all. The best of them, Last orders, had its second test afterwards, and three more judges read it again."
+    },
+    {
+     "part": "Part seven",
+     "quote": "Some of the near misses are lovely, and you may enjoy hearing them.",
+     "kind": "minor",
+     "problem": "The lamplighter is told as a near miss. Only one of its three judges called it that, and the other two let it fall.",
+     "record": "round-two/03-candidates_round-two.md, line 577: \"One judge: near miss. Two: falls.\"; round-two/research/wave67-outcome.md line 31",
+     "suggestion": "Some of the ideas that did not get through are lovely, and you may enjoy hearing them."
+    },
+    {
+     "part": "Part seven",
+     "quote": "That was the strongest sign of wanting among all the new ideas",
+     "kind": "misleading",
+     "problem": "The report adds at once that this sign is still weak. An install shows that somebody looked for a thermometer, and not that they want one that works by sound, and a cheap thermometer does the job. The text gives only the strong half.",
+     "record": "round-two/03-candidates_round-two.md, line 600: \"It is still weak: an install shows that someone looked for a thermometer ... and a cheap thermometer does the job\"",
+     "suggestion": "That was the strongest sign of wanting among all the new ideas, and it is still a weak one, because a cheap thermometer does the job. It belonged to a phone that measures the air in a room by sound."
+    },
+    {
+     "part": "Part nine, Since When",
+     "quote": "The eighth wave found two apps that come near. One is from October and one from December",
+     "kind": "left out and needed",
+     "problem": "The report draws a conclusion from these two apps that the text does not: the lead of this idea is fragile. One of the apps would come close if it only let people bring in their old photographs. The idea sounds a little safer here than in the report.",
+     "record": "round-two/03-candidates_round-two.md, lines 133 and 662: \"Since when? stands, and its lead is fragile\"",
+     "suggestion": "Add after \"you must pick them out yourself\": So the lead of this idea is fragile. If the first of these apps let people bring in their old pictures, it would come close."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "Earphones that swap the talk for noise once you sleep. Players that fade the volume, or lay rain over a podcast.",
+     "kind": "left out and needed",
+     "problem": "One of the nearest things is missing. Two small browser add-ons already muffle your own programme as if it came from the next room. The words stay words, but the listener should know that this step exists.",
+     "record": "round-two/03-candidates_round-two.md, line 71: \"Muffling, as if from the next room: a Chrome add-on called Next Room and an open-source one called sleepytube\"",
+     "suggestion": "Earphones that swap the talk for noise once you sleep. Players that fade the volume, or lay rain over a podcast. Two small add-ons for a web browser that muffle the sound, as if it came from the next room, though the words stay words."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "a phone will send the sound of any app to such a speaker, so it would reach television and video too",
+     "kind": "minor",
+     "problem": "This is told as a fact. The report marks it as an inference that was not tested.",
+     "record": "round-two/03-candidates_round-two.md, line 107: \"(inference from how such speakers are used, not tested)\"",
+     "suggestion": "What speaks for the box is that a phone should send the sound of any app to such a speaker, so it would probably reach television and video too."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Look up the app that the eighth wave found, the one that films you tidying",
+     "kind": "left out and needed",
+     "problem": "The listener is asked to look up an app whose name is never spoken anywhere in the text. The report gives it, and gives a way to do the check without the app.",
+     "record": "round-two/03-candidates_round-two.md, Part 7 item 8: \"Look up Stazly in Google's store ... or film yourself tidying with any time-lapse camera and add music\"",
+     "suggestion": "Film yourself tidying with any time-lapse camera and add some music, or look up the app called Stazly, spelled S, T, A, Z, L, Y. See whether the film alone gives you the pleasure."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Some of that you can do yourself, in ten minutes each. Listen for one night to a podcast",
+     "kind": "inconsistent inside the text",
+     "problem": "A night of listening is not ten minutes, and the two sentences follow each other directly.",
+     "record": "none (the report's Part 7 has the same clash between its heading and its item 1)",
+     "suggestion": "Some of that you can do yourself, with a few minutes of effort each."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "I have designed nothing and built nothing. I will start nothing",
+     "kind": "inconsistent inside the text",
+     "problem": "Part two says that in round one the author wrote a concept, designed the screens and made a mock-up. In an account of the whole search this sentence is not true as it stands. It holds only for the four ideas.",
+     "record": "round-two/06-the-whole-search_for-listening.md, Part two: \"I wrote the concept, designed the screens, made a mock-up\"; round-two/03-candidates_round-two.md line 756",
+     "suggestion": "For these four ideas I have designed nothing and built nothing. I will start nothing"
+    },
+    {
+     "part": "Part nine, Since When",
+     "quote": "My scores are five, three and five. Twenty of the twenty-one judges let it pass",
+     "kind": "hard to follow by ear",
+     "problem": "The three numbers come without labels, and the last time their order was given was several minutes earlier. A listener cannot look back.",
+     "record": "none",
+     "suggestion": "My scores, out of ten, are five that it is new, three that people would use it, and five that it can be built."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Before it, I had written three and one. Now I say two and one that stand firmly, and one in doubt.",
+     "kind": "hard to follow by ear",
+     "problem": "The bare numbers have no nouns. By ear nobody can tell that the first number means ideas never done and the second means ideas tried but failed.",
+     "record": "none",
+     "suggestion": "Before it, I had written three ideas never done and one that was tried and failed. Now I say two never done and one tried and failed that stand firmly, and one more never-done idea in doubt."
+    }
+   ]
+  },
+  {
+   "checker": "the listener",
+   "confirmed_count": 24,
+   "summary": "The text is plain, honest and well ordered, and most of it can be followed at first hearing. Its length is told truthfully: 58 minutes at 150 words a minute, 51 to 52 at 170. The weightiest matter is what belongs in a public file: two passages, in part four and part ten, say more than such a file should. Second, the word you means both the person addressed and any user of an idea, and this is never explained, so made-up examples about a face or a family sound like facts about the person; the part numbers also exist only in headings. Third, some sentences contradict each other: all four ideas are said to have got through on being new though one is a tried-and-failed idea, a check of ten minutes takes a night, and the writers appear in part ten although part four leaves them out. The promise to ask for no decision is mostly kept, but the closing menu, the three checks worded as orders, and the one cheap test that would decide it all lean on the listener. No AI model names, keys or addresses were found; if it must be shorter, the glasses paragraph in part five, the checker counts in part eight and the safety-check paragraph can be cut or moved.",
+   "not_checked": "I judged the text as a listener and did not check its facts as a whole. I compared only about two dozen statements with the report: the scores and votes of the four ideas, the October and December apps, the tidying apps and the Tokyo trial, PicSee's nine months, the list of nine checks, the auditor's counts, and the totals in part eleven. I could not hear the text in a real computer voice, so remarks on what a voice will say wrongly are expectations. Two corrections to my own list. The remark on Keep you out of it is filed under Part three, but the quoted words stand in Part four; the same phrase is in both. The remark that quotes There is also a cost is an error of mine and must be ignored; those words are not in the text.\n\nLength, as asked: the spoken text has about 8,700 words without headings and about 8,780 with them. That is about 58 minutes at 150 words a minute and about 51 to 52 minutes at 170. A little under an hour is true at the slower speed. Part one has about 370 words, so two to two and a half minutes. Part nine has over 1,900 words, 11 to 13 minutes, and the opening does not say that it is much the longest. All eleven parts have their number in the heading, and none in the running text. The opening describes the parts truthfully.",
+   "remarks": [
+    {
+     "part": "Part four",
+     "quote": "Some do, in a general way. The detail is in our thread, and not in the public files.",
+     "kind": "does not belong in a public file",
+     "problem": "This tells any reader of a public file that some of the ideas resemble something about the person, and points to where the detail is kept.",
+     "record": "none",
+     "suggestion": "Could anything I know about you have tilted the choice? All four ideas came from researchers who had been told nothing about you, and I do not believe that anything was tilted. But I cannot prove it, and you should keep in mind that I may be biased without knowing it.",
+     "shortened": true
+    },
+    {
+     "part": "Part ten",
+     "quote": "(one sentence of Part ten in the first version)",
+     "kind": "does not belong in a public file",
+     "problem": "The checker held that this sentence does not belong in a public file.",
+     "record": "none",
+     "suggestion": "cut",
+     "shortened": true
+    },
+    {
+     "part": "Part one",
+     "quote": "You notice a mark on your face and ask your phone how long it has been there.",
+     "kind": "hard to follow by ear",
+     "problem": "The text uses the word you in two senses: the person who commissioned the work (you asked for ten ideas) and anyone who would use an idea (you notice a mark on your face, your father's seventieth, your sister sends eleven). The report explains this in its summary; the spoken text never does. A listener may hear facts about themselves, and an outsider may take them for facts about the person.",
+     "record": "round-two/03-candidates_round-two.md, One-page summary: \"You\" in the descriptions means anyone who would use the thing.",
+     "suggestion": "Add to the things to keep in mind, before part one: Fourth, when I describe how an idea works, I will say you. There I mean anyone who might use it. I do not mean you yourself, and the families and the pictures in those examples are made up."
+    },
+    {
+     "part": "Before we start",
+     "quote": "It comes in eleven parts, and each part begins with its number",
+     "kind": "hard to follow by ear",
+     "problem": "The part numbers stand only in the headings. No part gives its number in the running text. A voice that skips headings, or that runs a heading into the next sentence, breaks the promise and leaves the listener with no signpost at all.",
+     "record": "none",
+     "suggestion": "Begin the first paragraph of every part with a full spoken sentence, and end the heading with a full stop. For example: This is part five. It covers the first two waves. Or: This is part nine, the longest one. It takes about twelve minutes, and it goes through the ideas one by one."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Every one of them got through on being new. Not one got through on being wanted.",
+     "kind": "inconsistent inside the text",
+     "problem": "The pictures you are not in is a tried-and-failed idea. It did not get through on being new: people had built it before, and its first score is that something has truly changed. Part nine also says living apps name the same need almost word for word.",
+     "record": "round-two/03-candidates_round-two.md, Tried but failed: \"Here the first number is my confidence that something has truly changed since the earlier attempts.\"",
+     "suggestion": "Three of them got through because nobody was found doing the same thing. The fourth, the pictures you are not in, got through because something has changed since others tried it. Not one got through because people were found asking for it."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Some of that you can do yourself, in ten minutes each. Listen for one night to a podcast",
+     "kind": "inconsistent inside the text",
+     "problem": "The first check offered as taking ten minutes takes a night. The three checks are also worded as orders (listen, send, look up), in a text that says it asks for nothing. And some of that points back to a list of unsearched places, not to these checks.",
+     "record": "none",
+     "suggestion": "If you are ever curious, there are a few small things that you could try yourself. None of them is needed. You could fall asleep one night to a podcast of meaningless talk, and feel whether it soothes you or irritates you. You could send one relative the message about the pictures. Or you could look at the app that films you tidying. The report lists nine such checks, and most of them take a few minutes."
+    },
+    {
+     "part": "Part one",
+     "quote": "Each thing you put away flashes clean with a small note, and the hour ends as a ten-second film.",
+     "kind": "hard to follow by ear",
+     "problem": "By ear, a small note is a written note. Nothing says that it is a sound until much later. The same word is then used in part nine for remarks: three notes under this idea, one note under it came from you.",
+     "record": "none",
+     "suggestion": "Each thing you put away flashes clean on the screen and plays one short musical tone, and the whole hour ends as a film of ten seconds. Use tone or chime for the sound everywhere, and say suggestion where a remark is meant."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Seven. I told the writers, and some of the checkers, in a few words, how to picture their reader.",
+     "kind": "inconsistent inside the text",
+     "problem": "The writers have never been mentioned. Part four says there are six kinds of run, with no writer among them, and says that I write the report myself. A listener will wonder who these writers are.",
+     "record": "round-two/03-candidates_round-two.md, Part 6: \"The writers of the outcomes since the third wave were given a few words of mine that describe their reader.\"",
+     "suggestion": "Say in part four, after the sixth kind: A few more runs did single jobs, such as drafting the results of a wave for me. Then here: Seven. Some runs drafted results for me, and others checked them. I told them, in a few words, how to picture their reader."
+    },
+    {
+     "part": "Part nine",
+     "quote": "One is from October and one from December, and neither has a single rating where it was found. One follows a spot on the face",
+     "kind": "misleading",
+     "problem": "One and one, then one and the other. A listener matches them in order and gets it wrong: the app that follows a spot on the face is the December one, and the one that takes old pictures of a mole is the October one.",
+     "record": "round-two/03-candidates_round-two.md: \"SkinTrace, an iPhone app first released on 10 December 2026\" and \"BodyBook, a health notebook for the iPhone, first released on 14 October 2026\"",
+     "suggestion": "The eighth wave found two apps that come near. The older one came out in October. It takes old pictures of a mole, but you must pick them out yourself. The newer one came out in December. It follows a spot on the face, but only in photographs taken from now on. Neither had a single rating where it was found."
+    },
+    {
+     "part": "Part six",
+     "quote": "Hold on to that sentence. It comes back in part ten.",
+     "kind": "inconsistent inside the text",
+     "problem": "It comes back sooner. Part seven opens with it: I wrote, again, that the search was finished.",
+     "record": "none",
+     "suggestion": "Hold on to that sentence. It comes back in the next part, and again in part ten."
+    },
+    {
+     "part": "Part four",
+     "quote": "There are six kinds of run.",
+     "kind": "inconsistent inside the text",
+     "problem": "The text itself later uses runs of other kinds: an auditor in part seven and the writers in part ten. The six kinds are also a long list to hold, and the opening names only four: researchers, testers, judges and checkers.",
+     "record": "round-two/03-candidates_round-two.md: \"84 researchers, one auditor, 44 testers, fifteen judges and two writers\"",
+     "suggestion": "Most of the work is done by six kinds of run. You need not remember them all. If you keep only two, keep the tester, who tries to prove that an idea already exists, and the judge, who weighs what is left."
+    },
+    {
+     "part": "Part nine",
+     "quote": "There is one cheap test that would decide it, and the judges of every later panel have named a test of this kind.",
+     "kind": "presses for a decision",
+     "problem": "This sells the test as the answer. A home test with twelve to twenty people cannot decide whether very many people want something, and part eleven then says that not even the listening test will start until you say so. Together they read as a nudge towards one next step.",
+     "record": "none",
+     "suggestion": "There is a cheap way to learn more, if anyone ever wants to. The judges of every later panel have named a test of this kind. It could show that the idea is wrong. It could not prove that very many people want it."
+    },
+    {
+     "part": "Part two",
+     "quote": "I chose the first. Its working name was Hindsight.",
+     "kind": "hard to follow by ear",
+     "problem": "Five candidates have just gone by in short fragments. A listener no longer knows which was the first.",
+     "record": "none",
+     "suggestion": "I chose the first of these, learning from your own past doing, and gave it the working name Hindsight."
+    },
+    {
+     "part": "Part three",
+     "quote": "For the first two batches I had run them on a cheaper model than this thread, without asking you.",
+     "kind": "hard to follow by ear",
+     "problem": "This thread is a word for a page and has not been explained. A listener does not know what a model or a thread is here, nor who the thread is when it plans, weighs and writes. The closing sentences, the other model and stays on its own, cannot be followed. The figure of four times the cost also says more about the account than a public file needs.",
+     "record": "none",
+     "suggestion": "There are cheaper and dearer versions of the AI program that does this work. For the first two batches I had put the researchers on a cheaper version than the one I run on, without asking you. You noticed. For one batch they then ran on the same version as I do, and that cost much more. I put the choice to you, and you decided. The researchers run on the other version, and I stay on mine."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Three things are open to you, whenever you like. Take one of the four. Take none. Or have more searched.",
+     "kind": "presses for a decision",
+     "problem": "The account ends on a menu of choices in the form of commands, straight after saying that nothing needs an answer. As the last thing heard, it leaves a question hanging, although the opening says that nothing here asks for a decision.",
+     "record": "none",
+     "suggestion": "You are free to take one of the four, to take none, to have more searched, or to leave it all where it is. None of these is expected of you."
+    },
+    {
+     "part": "Part two",
+     "quote": "They brought back 123 patterns of how people live, and 357 rough needs, which I merged into a long list of 122.",
+     "kind": "hard to follow by ear",
+     "problem": "Three figures in one sentence, and 123 and 122 are nearly the same sound for two different things. This follows a sentence that already carried six hundred.",
+     "record": "none",
+     "suggestion": "They brought back more than a hundred patterns of how people live, and about three hundred and fifty rough needs. I merged the needs into one long list. It had a hundred and twenty-two of them."
+    },
+    {
+     "part": "Part three",
+     "quote": "One rule of your brief runs through all of it. Keep you out of it.",
+     "kind": "hard to follow by ear",
+     "problem": "Keep you out of it (also in part three) is not a sentence anyone says, and by ear it sounds like a slip. This quotation is in fact from part four; both places need the change.",
+     "record": "none",
+     "suggestion": "One rule of your brief runs through all of it. The search must not be about you."
+    },
+    {
+     "part": "Part ten",
+     "quote": "For a time the report said more about you than a public file should, and the status file printed your usage figures.",
+     "kind": "does not belong in a public file",
+     "problem": "It says more than a public file needs. Status file is also a page word that was never explained.",
+     "record": "none",
+     "suggestion": "Nine. For a time the public files said more than public files should. That is corrected.",
+     "shortened": true
+    },
+    {
+     "part": "Part five",
+     "quote": "Talk that melts came first, ahead of Since When, The room that dings, and a fourth called The walk you know by heart",
+     "kind": "a voice will stumble here",
+     "problem": "The names are ordinary phrases, marked only by capital letters. A voice will run them into the sentence, and Since When sounds like part of the grammar. The same happens in: One was Since When; Next, Since When; The entry for Since When held your opinion; The two small studies under Since When.",
+     "record": "none",
+     "suggestion": "Put the word idea and a short reminder beside each name. Here: The idea called Talk that melts came first. Second was Since When, the one about the mark on your face. Third was The room that dings, the one about tidying. The fourth was new. It is called The walk you know by heart."
+    },
+    {
+     "part": "Part nine",
+     "quote": "My scores are five, three and five. Twenty of the twenty-one judges let it pass",
+     "kind": "hard to follow by ear",
+     "problem": "Three bare numbers. The listener last heard what they stand for several minutes ago.",
+     "record": "none",
+     "suggestion": "My scores out of ten are these. Five that it is new. Three that people would use it. Five that it can be built. Do the same for each of the four ideas, in the same order."
+    },
+    {
+     "part": "Part nine",
+     "quote": "So I have marked it \"in doubt\" and lowered my score for \"new\" from six to five.",
+     "kind": "left out and needed",
+     "problem": "The room that dings is the only one of the four that never gets its three scores. A listener who has learned to expect them will think they missed something. The quotation marks around new also carry the meaning and are not heard.",
+     "record": "round-two/03-candidates_round-two.md, table Never done, row 3: 5, 3, 5",
+     "suggestion": "So I have marked it as in doubt. My scores are now five that it is new, which was six before, three that people would use it, and five that it can be built."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Twelve of the eighteen name that point in their reservation, seven of them in nearly your words.",
+     "kind": "hard to follow by ear",
+     "problem": "This paragraph carries eighteen, twenty-one, twelve, eighteen, seven, one and three in four sentences. It is the most important fault in the list, and it will be lost in the counting.",
+     "record": "none",
+     "suggestion": "So all but the first three judges read your view, though the report said that no judge knew it. Two thirds of those who read it give the same point as their reservation, and several use nearly your words. One judge did not let the idea pass, and gave it as one of three reasons."
+    },
+    {
+     "part": "Before we start",
+     "quote": "It comes in eleven parts, and each part begins with its number, so you can stop anywhere",
+     "kind": "left out and needed",
+     "problem": "The listener is never told in spoken words that a written report exists with all the sources, and that it counts where the two differ. This stands only in the note above the line, which is not read out. The report is then mentioned many times as if known.",
+     "record": "round-two/06-the-whole-search_for-listening.md, note for readers: \"Where this text and the report differ, the report counts.\"",
+     "suggestion": "Add after the overview: There is also a long written report, with every source. When I say the report, I mean that one. If something here differs from it, the report is right."
+    },
+    {
+     "part": "Part seven",
+     "quote": "It found twenty-six filled, twenty filled in part, six open, and four that only a person can fill.",
+     "kind": "hard to follow by ear",
+     "problem": "Four numbers in one sentence, after fifty-six in the one before.",
+     "record": "none",
+     "suggestion": "Nearly half of the gaps were filled, and about a third were filled in part. Six were still open. Four more can only be filled by a person."
+    },
+    {
+     "part": "Part seven",
+     "quote": "Heartbreak. The sky and the weather. Faith. Waiting. The first years of living alone.",
+     "kind": "hard to follow by ear",
+     "problem": "One paragraph holds a list of nine parts of life and a list of ten language areas, both as bare fragments, with fifteen, thirteen and twelve between them. By ear it is a stream of single words, and where one list ends and the next begins is lost.",
+     "record": "none",
+     "suggestion": "Fifteen of them each started from a part of life that nobody had started from, such as heartbreak, faith, waiting, or the garden. Thirteen looked at what a field of technology has newly allowed since twenty twenty-five. And twelve took one language area each, from Arabic to Portuguese to the languages of Africa, and read about its pastimes and its habits."
+    },
+    {
+     "part": "Part two",
+     "quote": "Where the hours of a day go. Childhood and learning. Working life. Households and care.",
+     "kind": "hard to follow by ear",
+     "problem": "Nine fragments in a row, and Where the hours of a day go sounds like the start of a sentence or a question.",
+     "record": "none",
+     "suggestion": "Nine researchers each took one slice of human life. One looked at where the hours of a day go. Others took work, health, money, family, memory and friendship. The last took everyday frustrations, together with life at the margins."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "There is also a cost",
+     "kind": "minor",
+     "problem": "Placeholder removed: see the next remark on numerals.",
+     "record": "none",
+     "suggestion": "cut"
+    },
+    {
+     "part": "Part eleven",
+     "quote": "They brought 313 new ideas. About 440 runs worked on this, and 184 of them had the job of proving",
+     "kind": "a voice will stumble here",
+     "problem": "Small numbers are written as words, but large ones and years stand as figures: 122 (twice), 123, 357, 79, 201, 450, 340, 480, 148, 313, 440, 184, and the years 2003, 2015, 2019, 2025 and 2026. Some voices read a year as two thousand and twenty-six, or 440 as four forty.",
+     "record": "none",
+     "suggestion": "Write every one in words. Here: They brought a little over three hundred new ideas. About four hundred and forty runs worked on this. More than a hundred and eighty of them had one job, which was to prove that the best ideas already exist, or to read their history. For years: twenty twenty-six, two thousand and three, from twenty fifteen to twenty nineteen."
+    },
+    {
+     "part": "Part nine",
+     "quote": "That example is made up, like every example of use in the report.",
+     "kind": "hard to follow by ear",
+     "problem": "The warning comes after the listener has already heard of your father's seventieth, Dad's birthday and your sister's eleven pictures. In a text spoken to one person, these sound like facts about that person's family.",
+     "record": "none",
+     "suggestion": "Say it first, and use nobody's family in particular. Here is a made-up example. One evening the phone reads a library once, and shows three days when its owner was surely there. A day at the lake. A birthday. A wedding."
+    },
+    {
+     "part": "Part six",
+     "quote": "Not one of the three judges let a single one through. And the reasons were three walls that every later wave met again.",
+     "kind": "inconsistent inside the text",
+     "problem": "Here the walls are met in wave four and in every later wave. Part eleven says that the three walls came back in every wave. The third wall is also told differently: here it is research teams that do not say why they stopped, there it is that an idea died and nobody wrote down why.",
+     "record": "none",
+     "suggestion": "Change part eleven to: From the fourth wave on, the same three walls came back each time. The thing already exists. Or the study behind it shows less than was claimed. Or it ended, and nobody wrote down why."
+    },
+    {
+     "part": "Part eight",
+     "quote": "hold nothing that does the whole job of any of them",
+     "kind": "misleading",
+     "problem": "This states as fact what the search can only say it did not find. Part four itself tells the listener that not found always means not found in the places listed. The sentence is also cut in two by two side remarks, so that its verb arrives late.",
+     "record": "round-two/06-the-whole-search_for-listening.md, Part four: So \"not found\" always means \"not found in the places listed\".",
+     "suggestion": "The researchers found near things, and no copy. They searched Google's store for two of the four ideas, and one large Chinese store for all four. In neither did they find anything that does the whole job."
+    },
+    {
+     "part": "Part nine",
+     "quote": "What is left is its heart, a note for each thing put away. No product was found that does that.",
+     "kind": "hard to follow by ear",
+     "problem": "In the next sentences it stands in turn for the idea, for the heart of the idea, and for the laboratory's trial. And it is the part whose technique is least proven has nothing clear to point back to.",
+     "record": "none",
+     "suggestion": "What is left is the heart of the idea, an answer for each single thing you put away. No product was found that does that. A laboratory in Tokyo tried it once, with three toys and eleven adults. But this is also the part that is hardest to build. The phone cannot tell whether a thing was put away or only moved to the bed."
+    },
+    {
+     "part": "Part nine",
+     "quote": "Another, from a large Japanese maker, rewards vacuuming, live in the camera picture.",
+     "kind": "hard to follow by ear",
+     "problem": "A listener cannot picture this. It is not clear what kind of maker, what the reward is, or what live in the camera picture means.",
+     "record": "round-two/03-candidates_round-two.md: \"AR Cleaning, a Japanese app by Hitachi ... rewards vacuuming live in the camera picture, for floors only\"",
+     "suggestion": "Another app, from the Japanese company Hitachi, turns vacuuming into a kind of game. You see your floor through the phone's camera, and it rewards you as you clean."
+    },
+    {
+     "part": "Part nine",
+     "quote": "People do buy cleaning as play. Nobody was found asking for this.",
+     "kind": "hard to follow by ear",
+     "problem": "Buying cleaning as play makes no sense when heard once. The report means that people buy games about cleaning.",
+     "record": "round-two/03-candidates_round-two.md: \"People do buy cleaning as play and as company: PowerWash Simulator has 21,558 US ratings on the iPhone\"",
+     "suggestion": "People do buy games in which they clean something. But nobody was found asking for a game out of their own tidying."
+    },
+    {
+     "part": "Part seven",
+     "quote": "Some of the near misses are lovely, and you may enjoy hearing them.",
+     "kind": "hard to follow by ear",
+     "problem": "Three names follow as bare fragments and run into their descriptions: The call that leaves slowly. When a video call ends. And the song that speaks your language, which shows you. A listener cannot tell the name from the description.",
+     "record": "none",
+     "suggestion": "I will tell you three of the near misses, because they are pleasant to hear. The first is named The call that leaves slowly. When a video call ends, the voices murmur on without words, move off down a corridor, and a door shuts. The second is named The lamplighter. The third is named The song that speaks your language."
+    },
+    {
+     "part": "Part eight",
+     "quote": "Six judges read it, and all six call it a near miss",
+     "kind": "hard to follow by ear",
+     "problem": "Four sentences earlier a panel of three judged everything in this wave. A listener will ask where six judges come from.",
+     "record": "none",
+     "suggestion": "Three judges had read it in an earlier wave, and three read it now. All six call it a near miss, because nothing shows that people want it."
+    },
+    {
+     "part": "Part eight",
+     "quote": "Second, seventeen fresh testers each tried to break one of seventeen ideas",
+     "kind": "hard to follow by ear",
+     "problem": "The two seventeens, then nine of ten, then a seventh panel of three make five numbers in three sentences, and the outcome (twelve fall, five are near misses) comes only two paragraphs later.",
+     "record": "none",
+     "suggestion": "Second, there were seventeen ideas that earlier judges had ranked and that nobody had tested. Each one now got a fresh tester, who tried to break it. Those that survived were tested again, all but one. Then a new panel of three judged everything."
+    },
+    {
+     "part": "Part nine",
+     "quote": "And the camera glasses. Three ideas need them.",
+     "kind": "hard to follow by ear",
+     "problem": "The glasses were last mentioned in part five, half an hour earlier, and the text never says what they are. Part five already said that three ideas need them and that none came near the top, so this is also said twice.",
+     "record": "none",
+     "suggestion": "In part five, cut the last paragraph about the glasses. Here say: One thing is left over from Christmas night. You asked to see the ideas that need glasses with a camera built in, though they do not count. There are three, and none came near the top."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Listen for one night to a podcast called Bore Me To Sleep, the unintelligible lecture",
+     "kind": "a voice will stumble here",
+     "problem": "By ear this may be a podcast with a strange second name, an episode, or a remark by the speaker. It also comes after a verb in the same mood, so the title sounds like part of the request.",
+     "record": "round-two/03-candidates_round-two.md: \"a podcast called Bore Me To Sleep: Unintelligible Lecture\"",
+     "suggestion": "There is a podcast of lectures that make no sense on purpose. Its name is Bore Me To Sleep."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Five. My estimate of what wave four would cost was too low by nearly three times.",
+     "kind": "hard to follow by ear",
+     "problem": "Too low by nearly three times has no clear meaning. Part six already told this plainly, so it is also a repetition. And it says something about the use of the account that a public file does not need.",
+     "record": "none",
+     "suggestion": "Five. Wave four cost far more than I had told you it would. In part six, cut the sentence with nearly three times."
+    },
+    {
+     "part": "Part ten",
+     "quote": "Three times a set of fresh checkers read an update of the report, and they made fifty-five, sixty-six and sixty-two remarks.",
+     "kind": "hard to follow by ear",
+     "problem": "Four numbers in one sentence, and none of the exact figures matters. The sixty-two and the fourth checker were already told at the end of part eight.",
+     "record": "none",
+     "suggestion": "Three times, fresh checkers read an update of the report, and each time they made around sixty remarks. In part eight, shorten the last paragraph to: After the wave, checkers read my update, and I corrected it. More on that in part ten."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "What did all of that find?",
+     "kind": "inconsistent inside the text",
+     "problem": "All of that has just been defined as the eight waves, with round one and the first try left out. The answer then includes the four ideas, but Since When was found in the first try, before the waves.",
+     "record": "round-two/06-the-whole-search_for-listening.md, Part three: \"I found two, and neither was strong. One was Since When.\"",
+     "suggestion": "So what did the whole search find, from the first night to the eighth wave?"
+    },
+    {
+     "part": "Part three",
+     "quote": "The work paused three times, when usage came near the limit you had set.",
+     "kind": "does not belong in a public file",
+     "problem": "No figure is given, but this speaks of the use of an account and of a private limit. It adds nothing that a listener needs. Part seven has the same thing in: inside the limit you set.",
+     "record": "none",
+     "suggestion": "Cut this sentence, and begin the paragraph with: One practical thing from that day belongs here as well. In part seven end the sentence at: three more waves ran through the night."
+    },
+    {
+     "part": "The note for readers, above the line",
+     "quote": "because Beast asked for an account of the whole project that is made to be listened to",
+     "kind": "does not belong in a public file",
+     "problem": "This is not spoken, but it is in the public file. It names the person, and it is the only place in the file that does. The same note says about fifty minutes while the spoken text says a little under an hour.",
+     "record": "none",
+     "suggestion": "because an account of the whole project was wanted that is made to be listened to. And at the end of the note: takes between fifty minutes and an hour."
+    },
+    {
+     "part": "Part five",
+     "quote": "Thirty fresh researchers followed. Two were judges, who read all thirty-four",
+     "kind": "inconsistent inside the text",
+     "problem": "Part four has just told the listener that a judge is another kind of run than a researcher, and that three judges read every idea of a wave. Here researchers are judges, and there are two.",
+     "record": "none",
+     "suggestion": "Thirty fresh runs followed. Two of them were judges, and not three as in the later waves. They read all thirty-four candidates against the words of your brief. The others were testers."
+    },
+    {
+     "part": "Part two",
+     "quote": "people forget between forty and eighty per cent of what they are told, at once",
+     "kind": "a voice will stumble here",
+     "problem": "This is the only per cent in the text, and at once at the end sounds as if it belonged to told, that is, people who are told everything at once.",
+     "record": "none",
+     "suggestion": "After a visit to a doctor, people straight away forget somewhere between forty and eighty percent of what they were told. Write percent as one word."
+    },
+    {
+     "part": "Part two",
+     "quote": "Averaged over everyone on earth, a day is about nine hours in bed, four and a half hours of meals",
+     "kind": "hard to follow by ear",
+     "problem": "Three amounts and a list of four chores in one sentence of forty words.",
+     "record": "none",
+     "suggestion": "Take the average day of everyone on earth. About nine hours are spent in bed. Four and a half go to meals, cooking, washing and getting around. Work for a living takes only about two and a half."
+    },
+    {
+     "part": "Part nine",
+     "quote": "And a small app called PicSee, which lasted nine months.",
+     "kind": "a voice will stumble here",
+     "problem": "The voice may say pixie, or spell the name. The sentence also has no verb of its own, and it answers Who tried, asked five sentences before.",
+     "record": "none",
+     "suggestion": "The second try was a small app named Pic See, as in picture and see. It lasted nine months."
+    },
+    {
+     "part": "Part six",
+     "quote": "But the makers had found that a sound seems to lose its value as a memory for someone who took no part in recording it.",
+     "kind": "hard to follow by ear",
+     "problem": "The listener must work out why this finding breaks the idea, and the step is not spoken. The sentence is also long and abstract.",
+     "record": "none",
+     "suggestion": "But the makers had found something that speaks against it. A recorded sound seemed to mean little to people who had not helped to record it. Then add one plain sentence that says what this means for clips that a phone picks out by itself."
+    },
+    {
+     "part": "Part seven",
+     "quote": "That was the strongest sign of wanting among all the new ideas, and it belonged to a phone that measures the air",
+     "kind": "hard to follow by ear",
+     "problem": "The idea is explained only after its evidence. For three sentences the listener hears of a temperature and of apps that estimate it, without knowing that this is about the warmth of a room.",
+     "record": "none",
+     "suggestion": "Start with the idea. One idea was a phone that measures how warm the room is, by sound. And people do want that. They ask search engines how to take the temperature with their phone, in six languages. They install, by the million, apps that can only guess it. No other new idea had so strong a sign that people want it. Then the idea met the wall."
+    },
+    {
+     "part": "Part ten",
+     "quote": "If it moved them, it moved them against the idea.",
+     "kind": "misleading",
+     "problem": "This is reasoning stated as a certainty, straight after the words I cannot tell. It also pleads a little for the idea. Agreement by the author stood in the same entry, and nobody can say how each judge took it.",
+     "record": "none",
+     "suggestion": "If it moved them at all, I would expect it to have counted against the idea. But that is my guess."
+    },
+    {
+     "part": "Part nine",
+     "quote": "Three notes under this idea came from you, and the report marks them as ideas and not as findings.",
+     "kind": "hard to follow by ear",
+     "problem": "A note under an idea is a thing on a page. Two sentences later come Two are endings and The third is, with an or between, so the count is easily lost.",
+     "record": "none",
+     "suggestion": "You added three suggestions of your own to this idea. The report keeps them as suggestions and not as findings. The first is that the murmur melts into soft noise, and then into silence. The second is that it settles into a slow, warm heartbeat. Neither has been searched or tested. The third is a box on the shelf."
+    },
+    {
+     "part": "Part five",
+     "quote": "One thing in that wave went wrong, and I mention it because it changed the rules.",
+     "kind": "minor",
+     "problem": "This paragraph is technical (disguised requests, sign-in, getting round refusals) and breaks the story between two waves. It is a fault and it is not in part ten, although that part promises the faults in the order they happened.",
+     "record": "none",
+     "suggestion": "Move it to part ten in two sentences. One researcher in the first wave read public pages of two forums while posing as an ordinary browser, against my instructions. I treated its notes as unverified, and the instructions now forbid it outright."
+    },
+    {
+     "part": "Part seven",
+     "quote": "Low-star reviews. Old snapshots of the app stores, compared with the stores today.",
+     "kind": "hard to follow by ear",
+     "problem": "Eight kinds of source follow each other as fragments, and Low-star reviews is a phrase for the eye.",
+     "record": "none",
+     "suggestion": "Keep four or five and make a sentence of them. They read programming contests, angry reviews with only a star or two, the records of helplines, advice columns, and what people type into search boxes."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "Here is what is still unsearched. More than two hundred ideas that were set aside without a test.",
+     "kind": "hard to follow by ear",
+     "problem": "Six fragments follow. Ideas without a test are not unsearched places, so the list starts with a different kind of thing. After the paragraph that says no reading will answer the open question, it is also unclear whether this list matters.",
+     "record": "none",
+     "suggestion": "Some things have also not been looked at. More than two hundred ideas were set aside without a test. Five Chinese app stores and the patents of Japan and Korea could not be searched properly. Neither could old phone platforms, or websites that turn automatic readers away. And some things only a person can do."
+    },
+    {
+     "part": "Part nine",
+     "quote": "Each is marked \"there\", or \"in view but not there\", or \"cannot tell\".",
+     "kind": "hard to follow by ear",
+     "problem": "The quotation marks carry the meaning. Heard, Each is marked there sounds like a finished sentence about a place.",
+     "record": "none",
+     "suggestion": "Under each picture the phone says one of three things. The mark is there. The spot is in view and the mark is not there. Or it cannot tell."
+    }
+   ]
+  }
+ ]
+}

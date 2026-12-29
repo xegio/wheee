@@ -1,0 +1,61 @@
+{
+ "what_this_is": "The answer of one fresh checker who read, on 29 December 2026, the passages of round-two/06-the-whole-search_for-listening.md that were changed after the second check, as it came back. Its instructions are in round-two/workflows/listening-lastcheck.js. Quotes are from the text as it stood before the last changes. Those last changes, six sentences, were read by nobody else.",
+ "checkers": [
+  {
+   "checker": "last check, the changed passages",
+   "confirmed_count": 90,
+   "passages_checked": 31,
+   "earlier_remarks_counted": 26,
+   "summary": "The corrections are sound. I found no wrong number, name, date or count in the changed passages, and all 26 remarks of the second check are answered, one of them with wording that is slightly too weak. Five small things should still be changed. Three are hard to follow by ear: 'the reader' in Part four, 'its makers' in Part six, and 'put away from moved' in Part nine. One makes the finding against the pick sound smaller than the report does, and one sentence in Part ten does not fit what Part three says about the cheaper model. The note for readers, the last paragraph of Part ten and the stated lengths are true by the given facts, and the dated note in the report's Part 6 is true by the stored instructions and was indeed found by a checker of the first version. I found nothing in the changed passages that does not belong in a public file, and nothing that presses for a choice or argues for stopping or going on.",
+   "not_checked": "The count of confirmed statements is an estimate and not a tally. The 31 passages are my own count and leave out the two sentences on length, which I compared only with the measured figures you gave; they agree. I took as given the person's wish to hear about the glasses ideas and that the person noticed the model. That the session allowance was 'nearly used up' at each of the three stops cannot be confirmed from the public files. STATUS.md records three pauses for session usage and a mark for pausing, but the figure is left out. That a run took only 'a few minutes' is in no list of running times that I found; 'more than half an hour' fits the thirty-nine minutes of the outside reviewer in Part two. I read the original papers and web pages only through the records. I searched the stored instructions for the relevant sentences and did not read them whole. I heard no recording. I read the unchanged passages only for contradictions with the changed ones.",
+   "remarks": [
+    {
+     "part": "Part four. How the work is done.",
+     "quote": "they also said that the reader knows nothing about that person, and must not try to find out",
+     "kind": "hard to follow by ear",
+     "problem": "The fact is right. But a listener cannot tell who 'the reader' is. It is meant as the run that reads its instructions. A few paragraphs earlier 'the researcher who reads' is a kind of run, and in Part ten 'how to picture their reader' means the person addressed.",
+     "record": "round-two/workflows/deepen-a.js line 24 and all later stored instructions: 'You know nothing about the person who commissioned this and must not try to find out.' Listening text, Part ten, fault seven: 'I told them, in a few words, how to picture their reader.'",
+     "suggestion": "From the first batch of hard searches on, they also said this to each of them: you know nothing about that person, and you must not try to find out."
+    },
+    {
+     "part": "Part nine, The room that dings",
+     "quote": "And the phone cannot tell put away from moved.",
+     "kind": "hard to follow by ear",
+     "problem": "The report has quotation marks around 'put away' and 'moved to the bed', and a voice cannot speak them. By ear the words run together as 'put away from moved', which makes no sense on one hearing. The same fact is said clearly two paragraphs earlier.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 3, note 'After the eighth wave (29 December): in doubt': 'the phone cannot tell \"put away\" from \"moved to the bed\"'",
+     "suggestion": "And the phone cannot tell whether a thing was put away or only moved."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "They took a little longer to fall asleep than in silence, though the difference was too small to be sure of.",
+     "kind": "misleading",
+     "problem": "The report gives 13.2 minutes against 9.8. That is more than three minutes, or about a third longer, so 'a little' makes the finding against the pick sound smaller than it is. That the difference was not significant is right, and it should stay.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 1, bullet 'The studies offered as the reason': 'they took 13.2 minutes to fall asleep against 9.8 in silence, a difference that was not significant'",
+     "suggestion": "They took about thirteen minutes to fall asleep, against about ten in silence. With so few people, that difference may be chance."
+    },
+    {
+     "part": "Part six. Waves three and four.",
+     "quote": "But its makers had found two things that speak against the idea.",
+     "kind": "hard to follow by ear",
+     "problem": "The sentence before is about the idea ('The idea drawn from it was ten seconds of sound from your own old videos'). By ear, 'its makers' are therefore the makers of the idea. The makers of the family radio are meant.",
+     "record": "round-two/research/wave4-test-first-results.json, study record on the family radio, origin_check: 'Participation seems crucial' and 'Parents rejected automatic solutions'. Both come from the radio team's own papers.",
+     "suggestion": "But the makers of the radio had found two things that speak against the idea."
+    },
+    {
+     "part": "Part ten, fault two (against the changed passage in Part three)",
+     "quote": "On Christmas Day I ran the first researchers of round two on a cheaper model, without asking you first.",
+     "kind": "inconsistent inside the text",
+     "problem": "Part three says that this was so for the first two batches. It also tells that nine other researchers came before those batches, so 'the first researchers of round two' are those nine. Their stored instructions set no other model, while those of the first two batches do. By the records the fault concerns the first two batches only.",
+     "record": "DECISIONS.md, 2026-12-25 16:12 MST: 'the one used in the first two batches'. round-two/workflows/widen.js line 91: the call names no model. round-two/workflows/deepen-a.js lines 253 to 255 and deepen-b.js lines 218 to 220: the calls name one.",
+     "suggestion": "Two. On Christmas Day I ran the first two batches of deeper work on a cheaper model, without asking you first."
+    }
+   ],
+   "earlier_remarks_not_answered": [
+    {
+     "earlier_quote": "No study has measured falling asleep to melted speech.",
+     "still_wrong": "Answered in the main. The claim is now limited to the studies that were read, and the text says that the melt may keep people awake. Only the new words 'a little longer' are too weak for 13.2 minutes against 9.8. See the remark on that sentence."
+    }
+   ]
+  }
+ ]
+}

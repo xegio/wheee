@@ -1,0 +1,45 @@
+# Spellings for the voice only. The written text is not changed.
+# Each line: words as they stand in the text => the same words spelled so that
+# the voice program says them rightly. Every line must be found in the text.
+#
+# "read" in the past, which the voice says as "reed"
+judges who read it let it pass => judges who red it let it pass
+Some studies I read in full => Some studies I red in full
+You read the first report => You red the first report
+They read all thirty-four => They red all thirty-four
+a third read the history => a third red the history
+You read the second report => You red the second report
+Five read places => Five red places
+each read one long list => each red one long list
+Twenty-seven read research => Twenty-seven red research
+Five read trials => Five red trials
+Three read patents => Three red patents
+Read in full, the studies => Red in full, the studies
+Thirteen each read what => Thirteen each red what
+and read about its pastimes => and red about its pastimes
+Wave seven read sources => Wave seven red sources
+They read archives => They red archives
+One read the crafts => One red the crafts
+three more judges read it => three more judges red it
+fresh checkers read my update => fresh checkers red my update
+I read two short papers => I red two short papers
+first three judges read your view => first three judges red your view
+those who read it name => those who red it name
+researcher who read sleep trials => researcher who red sleep trials
+fresh checkers read an update => fresh checkers red an update
+further checker then read my corrections => further checker then red my corrections
+fresh checkers read a first version => fresh checkers red a first version
+checkers then read the new version => checkers then red the new version
+last checker read the corrected passages => last checker red the corrected passages
+# "to read", which the voice says as "red" in this one place
+was to read my list => was to reed my list
+# "live" as in to live, which the voice says as in "live radio"
+how people live, => how people liv,
+# "use" as a verb, which the voice says like the noun
+how people use computers => how people yooz computers
+listeners use the story => listeners yooz the story
+seven of them use nearly => seven of them yooz nearly
+hardly anyone uses it => hardly anyone yoozes it
+almost nobody uses it => almost nobody yoozes it
+# a name
+company Hitachi => company Hitahchi

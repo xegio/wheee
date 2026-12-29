@@ -1,0 +1,268 @@
+{
+ "what_this_is": "The answers of two fresh checkers who read the rewritten version of round-two/06-the-whole-search_for-listening.md on 29 December 2026, as they came back. Their instructions are in round-two/workflows/listening-recheck.js. Two entries are shortened, and marked, because their wording did not belong in a public file. Quotes are from the rewritten version as it stood before the corrections that answer these remarks.",
+ "checkers": [
+  {
+   "checker": "recheck, from the opening to part six",
+   "confirmed_count": 185,
+   "earlier_remarks_counted": 39,
+   "summary": "The share is sound. Nearly every number, date, name, count and order of events agrees with the records, and the counts agree across the two halves (450 and 340 things, 21 judges in seven panels, 32, 39, 18 and 35 researchers, 34, 88, 28 and 49 ideas). Most of the earlier remarks are answered, and the corrected facts in parts two, four and five hold. The rewriting brought in new faults. The most important is the length: the text grew from about 8,700 to about 10,090 words, so 'a little under an hour' and 'about twelve minutes' for part nine are no longer true. Three sentences now say something other than what is meant: usage that 'had run low', writing 'on my own', and the museum as the clearest case of makers who give no reason. One request put in your mouth, to be shown the glasses ideas, is in no record I found, and the reason why the four hundred and fifty things fell is still told too absolutely.",
+   "not_checked": "The count of confirmed statements is my own estimate, not a line-by-line tally. The 39 earlier remarks are the 18 of the first fact checker and 21 of the listener that fall in this share, one of them on the note above the line. I could not check what was said only in the thread. That covers three things: that I used the cheaper model without asking and that you noticed it (the first checker asked for this to be checked against the thread, and the wording is unchanged), what you said in person about glasses beyond the report's summary, and the wording of 'keep searching'. The instructions of round one's researchers are not on file here, so 'the instructions told each of them' is confirmed only for round two. I found no list of running times for 'a few minutes to about an hour'. I did not open the web sources behind the research facts. I did not hear a recording, so the lengths are worked out from word counts. I read parts seven to eleven only for consistency with my share.",
+   "remarks": [
+    {
+     "part": "Before we start.",
+     "quote": "It takes a little under an hour. It comes in eleven parts, and each part is announced by its number",
+     "kind": "wrong fact",
+     "problem": "The rewriting made the text longer, and the stated length was not brought up to date. The spoken text now has about 10,090 words. The listener counted about 8,700 in the first version. That is about 67 minutes at 150 words a minute and about 59 at 170, before the pauses. The recording program adds about 0.3 seconds after each of some 900 sentences and 0.7 seconds after each paragraph, which is about seven minutes more.",
+     "record": "round-two/research/listening-check-results.json, summary of 'the listener': 'about 8,700 words without headings ... about 58 minutes at 150 words a minute'. round-two/workflows/tools/listening/make_recording.py: PAUSE_SENTENCE = 0.32, PAUSE_PARAGRAPH = 0.70, --speed default 1.12, 'above 1 is slower'. Words of the present text counted by me.",
+     "suggestion": "It takes a little over an hour. (Better still, take the length from the finished recording.)"
+    },
+    {
+     "part": "Before we start.",
+     "quote": "It is the longest part, about twelve minutes.",
+     "kind": "wrong fact",
+     "problem": "Part nine now has about 2,370 words. The listener counted a little over 1,900 before, which gave 11 to 13 minutes. At 170 words a minute it now takes 14 minutes, and at 150 almost 16, before the pauses. Twelve minutes would need nearly 200 words a minute. 'Two or three minutes' for part one, with 379 words, is still right.",
+     "record": "round-two/research/listening-check-results.json, summary of 'the listener': 'Part nine has over 1,900 words, 11 to 13 minutes'. Words of the present text counted by me.",
+     "suggestion": "It is the longest part, about a quarter of an hour."
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it.",
+     "quote": "each time because the usage for the session had run low",
+     "kind": "misleading",
+     "problem": "This says the opposite of what happened. The work stopped because usage had run high. What had run low was the amount still allowed. The mistake came in with the rewriting. The first version said that usage came near the limit.",
+     "record": "STATUS.md, line that begins '- **Pauses for session usage:**': 'one mark for taking a hard look and a higher one for a hard pause'. round-two/00-brief.md: 'My usage rule still stands: pause at [figure left out ...], and resume by yourself only when it was session usage and it has reset.'",
+     "suggestion": "The first is that the work stopped three times, each time because the allowance for the session was nearly used up."
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it.",
+     "quote": "Since then the researchers have run on the cheaper model, and I plan, weigh and write on my own.",
+     "kind": "hard to follow by ear",
+     "problem": "'On my own' is meant as 'on my own model', but by ear it means 'alone'. Heard that way it is also wrong. The text has a writer who drafts the account of a wave, and judges who weigh.",
+     "record": "DECISIONS.md, 2026-12-25 16:12 MST: 'the thread stays on its own model'. round-two/03-candidates_round-two.md, Part 9: 'two more wrote the outcome files'.",
+     "suggestion": "Since then the researchers have run on the cheaper model. I have stayed on the dearer one, for the planning, the weighing and the writing that I do myself."
+    },
+    {
+     "part": "Part three. A new brief, and the first try at it.",
+     "quote": "Either nothing had changed since they failed, or somebody had already used the one thing that had.",
+     "kind": "misleading",
+     "problem": "This is too strong as an 'either, or' for all four hundred and fifty. For at least four of the eight nearest misses the first report names something that had changed and that nobody had used up. It simply did not cure the failure: the lost words as text ('removes one of five causes'), the different price, the dream sounds, and the reviews (only the running cost). The report's first reason is that the cause is still there, not that nothing changed.",
+     "record": "round-two/03-candidates_round-two_first-report.md, Part 2: 'The thing that failed still fails for the same cause. Or the one thing that changed has already been used'. Near miss 5: 'That removes one of five causes.' Near miss 6: 'new laws in several US states and in China ... none of that removes the cause.'",
+     "suggestion": "Mostly for one of two reasons. What made them fail was still there. Or somebody had already used the one thing that had changed."
+    },
+    {
+     "part": "Part six. Waves three and four.",
+     "quote": "A paper names the limits of a prototype, and that is not the same thing. The clearest case was a museum.",
+     "kind": "misleading",
+     "problem": "By ear, the museum becomes the clearest case of makers who do not say why they stopped. Four sentences later the museum gives two reasons for stopping. In the report it is the opposite: the clearest of the few cases where a reason was given, and the reason did not help. The linking sentence was lost.",
+     "record": "round-two/03-candidates_round-two.md, Part 10, 'Research teams do not say why they stopped': 'For hardly any of the nineteen did the makers say why the work ended. The clearest case is the museum's text message service. It closed, in the museum's own words, because ...'",
+     "suggestion": "A paper names the limits of a prototype, and that is not the same thing. Hardly any of the nineteen came with a stated reason. And where one was given, it did not help. The clearest case was a museum."
+    },
+    {
+     "part": "Part five. Go big or go home: the first two waves.",
+     "quote": "Rank them all the same, you said, and show them to me.",
+     "kind": "not supported by any record found",
+     "problem": "The first half is on record. That you asked to be shown them is in no file I found, and it is put as your own words. What the report does record as the third part of the rule is left out: the lists must still hold their number of ideas that work without glasses. Part nine repeats the claim ('You asked to see the ideas that need glasses').",
+     "record": "round-two/03-candidates_round-two.md, Part 4: 'You said that camera glasses are not broadly useful, that glasses ideas should be ranked by the same standard, and that the lists must still hold their number of ideas that work without glasses.' STATUS.md, entry of 03:45 MST on 26 December, says the same.",
+     "suggestion": "Rank them by the same standard, you said, but the five in each list must work without glasses. (Keep the present wording only if the thread shows that you asked to see them, and then keep part nine too.)"
+    },
+    {
+     "part": "Part six. Waves three and four.",
+     "quote": "a recorded sound seemed to mean little to anyone who had taken no part in recording it",
+     "kind": "hard to follow by ear",
+     "problem": "The listener has just heard that the sounds come from 'your own old videos', and will think: but I recorded those. As told, the finding does not seem to touch the idea. The step that makes it count is missing. In the makers' trial the sounds had been recorded on purpose, while here a phone would pick clips out by itself and play them.",
+     "record": "round-two/research/wave4-test-first-results.json, study record on the family radio: '654 holiday sounds recorded on purpose', 'seem to lose value as a memory cue for people who took no part in recording them'. STATUS.md, 17:39 MST on 26 December: 'parents rejected sound that plays by itself'.",
+     "suggestion": "But its makers had found that a recorded sound seemed to mean little to anyone who had taken no part in recording it. And those sounds had been recorded on purpose. Here a phone would pick them out of old videos by itself."
+    },
+    {
+     "part": "Part two. The task, and the first round.",
+     "quote": "Two of those beliefs had been examined by none of the nine.",
+     "kind": "minor",
+     "problem": "The research file names three such beliefs. The one left out is how people handle tasks that come round rarely. It was studied by one of the two extra researchers, and it is half of the idea that was then chosen (how a job went last time).",
+     "record": "02-human-research.md, line 326: 'how well people judge time, how rare tasks are handled, and dependence on one person's knowledge. Two further strands were run on these'. DECISIONS.md, 2026-12-25 01:24 MST: 'judging time and rarely done tasks'.",
+     "suggestion": "Three of those beliefs had been examined by none of the nine. How well people judge time. How they manage a job that comes round only rarely. And how much a household depends on the one person who knows."
+    }
+   ],
+   "earlier_remarks_not_answered": [
+    {
+     "earlier_quote": "The work paused three times, when usage came near the limit you had set.",
+     "still_wrong": "The second pause is now told rightly. But the new wording says that usage 'had run low', which is the reverse of the reason. What was nearly used up was the allowance."
+    },
+    {
+     "earlier_quote": "For the first two batches I had run them on a cheaper model than this thread, without asking you.",
+     "still_wrong": "The listener said that the closing words, 'stays on its own', could not be followed. The new closing words, 'I plan, weigh and write on my own', have the same fault, because by ear they mean 'alone'. The rest of the passage is now clear."
+    },
+    {
+     "earlier_quote": "The clearest case was a museum that sent one real work of art to anyone who texted it a word.",
+     "still_wrong": "What came back is now clear (a picture by text message). But the passage still offers the museum as the clearest case of makers who do not say why they stopped, and then gives the museum's two reasons."
+    },
+    {
+     "earlier_quote": "But the makers had found that a sound seems to lose its value as a memory for someone who took no part in recording it.",
+     "still_wrong": "The sentence is plainer, but the step that the listener asked for is still missing: why this counts against clips that a phone picks from your own old videos."
+    },
+    {
+     "earlier_quote": "About 450 dead or unused products had been gone through, and for not one of them could I say what is different now.",
+     "still_wrong": "The products are now rightly called products, services and methods. The reason is still too absolute: 'either nothing had changed'. For several near misses something had changed and did not remove the cause of the failure."
+    }
+   ]
+  },
+  {
+   "checker": "recheck, part one and parts seven to eleven, and the whole text",
+   "confirmed_count": 170,
+   "earlier_remarks_counted": 65,
+   "summary": "The share is sound on the whole: apart from the points below, the dates, votes, scores, counts and who-found-what in Part one and Parts seven to eleven agree with the records. The clearest errors are the two lengths. The spoken text runs about 61 minutes at 165 words a minute, not a little under an hour, and Part nine runs about 14 minutes, not 12. Part ten and the note for readers speak of one checker of the corrections where there were two, and the note is also wrong that every finding was corrected and that every fact comes from the four sources it lists. In Part nine the case against The room that dings lacks three of the report's points, the small app's third reported reason for closing is missing, a single patient's case is called a study, and one sentence about sleep studies is too strong. In the whole text I found one contradiction heard by ear (the museum in Part six), one sentence that leans towards stopping the search, and one clock time that the spoken text does not need. Of the 65 earlier remarks I went through, all but three are answered or were declined on purpose, and those three are answered in part or with wording that is too strong.",
+   "not_checked": "The confirmed count is an estimate and not a tally. I compared mainly with the report, and with the wave outcomes, wave-one-outcome.md, STATUS.md, DECISIONS.md and the gap list where needed. I opened hardly any of the single testers' notes and no outside source. I did not check file by file that the usage figures are gone from all fourteen files; a rough search found none. I did not check that every stored instruction with words about the reader is reworded. research/listening-recheck-results.json, which the note for readers names, did not exist yet when I read. For Parts two to six I looked only at the points that concern the whole text. The minutes are worked out from a word count, and no recording was heard.",
+   "remarks": [
+    {
+     "part": "Before we start (length of the whole text)",
+     "quote": "It takes a little under an hour. It comes in eleven parts, and each part is announced by its number",
+     "kind": "wrong fact",
+     "problem": "The spoken text has 10,081 words with its headings (about 10,170 if hyphenated number words are counted as two). At 165 words a minute that is 61 to 62 minutes, before any pauses. So it is a little over an hour, not a little under. The rewriting made the text longer and the figure was not updated.",
+     "record": "Own count of round-two/06-the-whole-search_for-listening.md below the line of three dashes: 10,081 words / 165 = 61.1 minutes",
+     "suggestion": "It takes a little over an hour. It comes in eleven parts, and each part is announced by its number, so you can stop anywhere and pick it up again later."
+    },
+    {
+     "part": "Before we start (length of Part nine)",
+     "quote": "It is the longest part, about twelve minutes. Part ten is about what I got wrong.",
+     "kind": "wrong fact",
+     "problem": "Part nine now has 2,376 words. At 165 words a minute that is 14.4 minutes. Twelve minutes would need about 1,980 words. (Part one has 379 words, 2.3 minutes, so \"two or three minutes\" is right.)",
+     "record": "Own count of round-two/06-the-whole-search_for-listening.md, from the heading of Part nine to the heading of Part ten: 2,376 words",
+     "suggestion": "It is the longest part, about a quarter of an hour. Part ten is about what I got wrong."
+    },
+    {
+     "part": "Part ten",
+     "quote": "I corrected it, and a fourth then read the corrections.",
+     "kind": "wrong fact",
+     "problem": "Two checkers read the corrected text, each alone and each taking a share. The sentence says one. It was also written before their work was done, so it can only stand if their remarks have been dealt with.",
+     "record": "round-two/workflows/listening-recheck.js: \"two checkers, each alone, one half of the text each\"",
+     "suggestion": "This account was checked in the same way. Three fresh checkers read a first version and made nearly a hundred remarks. I rewrote it, and two more checkers then read the new text, each taking about half. They found mistakes in it too, and I corrected those."
+    },
+    {
+     "part": "The note for readers above the line",
+     "quote": "and a fourth then read the corrections. What they found is corrected.",
+     "kind": "wrong fact",
+     "problem": "Two clauses are not true. Two further checkers read the rewritten text, and not one. And not everything that was found is corrected: the author declined five remarks on purpose, and one was withdrawn by its own checker.",
+     "record": "round-two/workflows/listening-recheck.js: \"two checkers, each alone, one half of the text each\" and \"The author decided NOT to follow these remarks in full\", five items",
+     "suggestion": "Three fresh checkers compared a first version with the records and judged it as something heard, and two more then read the rewritten text. What they found is corrected, except for a few remarks that I did not follow in full."
+    },
+    {
+     "part": "The note for readers above the line",
+     "quote": "Every fact in it is taken from the report (`03-candidates_round-two.md`), the first report, the files of round one in the root of this repository, and `STATUS.md`.",
+     "kind": "wrong fact",
+     "problem": "\"Every\" does not hold. At least two passages have their source elsewhere. \"About four times as much\" stands only in DECISIONS.md. The researcher flagged by a safety check, with its eighty-two actions, stands in round-two/research/wave-one-outcome.md and in neither report nor in STATUS.md.",
+     "record": "DECISIONS.md, entry of 2026-12-25 16:12 MST; round-two/research/wave-one-outcome.md line 25; a search of STATUS.md and both reports for \"safety check\", \"flagged\" and \"four times as much\" finds nothing",
+     "suggestion": "Its facts are taken from the report (`03-candidates_round-two.md`), the first report, the files of round one in the root of this repository, `STATUS.md`, `DECISIONS.md`, and the outcome notes in `research/`."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "No study has measured falling asleep to melted speech.",
+     "kind": "misleading",
+     "problem": "Too strong. The report says this only of the studies that were read. The text also leaves out what the nearest one found: fourteen nappers who heard muffled speech took a little longer to fall asleep than in silence, a difference too small to count. And the report's best argument says plainly that the melt may keep people awake. Here that stands only further up, as a possible reason why nobody has made it.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 1 point 2: \"they took 13.2 minutes to fall asleep against 9.8 in silence, a difference that was not significant\" and \"None measured falling asleep to melted speech\"; point 6: \"The melt may keep people awake\"",
+     "suggestion": "And the studies offered as the reason do not show that it works. None of them measured falling asleep to melted speech. In the nearest one, fourteen people napped to speech heard as if through a wall. They fell asleep no faster than in silence. So the melt may even keep people awake."
+    },
+    {
+     "part": "Part nine, The room that dings",
+     "quote": "And the phone cannot tell whether a thing was put away or only moved to the bed.",
+     "kind": "left out and needed",
+     "problem": "The opening of Part nine promises the best argument against each idea, but here no argument is announced, and it is shorter than the report's. Three points of the report are missing: the person blocks the camera, so the chime comes late; one false chime spoils the pleasure; and a free time-lapse with some music already gives much of the feeling. The last one is the plainest objection, and Part eleven builds on it. Without them the idea looks a little stronger than in the report.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 3 point 6: \"The person blocks the camera, so the note comes late. One false note spoils the pleasure ... A free time-lapse and some music already give much of the feeling.\"",
+     "suggestion": "Add after this sentence: The best argument against it goes on from there. You stand in the way of the camera, so the chime comes late. One false chime spoils the pleasure. And a free time-lapse film with some music already gives much of the feeling."
+    },
+    {
+     "part": "Part nine, Get back the pictures",
+     "quote": "The reported reason there was that one user got nothing alone. Whole groups of friends had to join.",
+     "kind": "misleading",
+     "problem": "The report gives three reported reasons for PicSee, and the text calls the first two \"the reported reason\". The third is that it could not find a way to spread. The single ordinary message does not answer that one, so \"That answers the cause that was reported for the small app\" sounds firmer than the record allows.",
+     "record": "round-two/03-candidates_round-two.md, Part 2 entry 1 point 4: \"The reported reasons: one user got nothing alone, whole groups of friends had to join, and it \\\"couldn't crack the distribution\\\"\"",
+     "suggestion": "Three reasons were reported. One user got nothing alone. Whole groups of friends had to join. And it never found a way to spread. Then, under what is different now: That answers the first two reasons reported for the small app, and not the third."
+    },
+    {
+     "part": "Part nine, Since When",
+     "quote": "In the other, eight profile pictures showed that a woman's drooping eyelid was new",
+     "kind": "misleading",
+     "problem": "This follows \"I read two small studies in full myself\". The second is not a study. It is a published report of one patient. Calling it a study makes the evidence sound stronger.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 2 point 2: \"In one published case, eight profile pictures showed that a woman's drooping eyelid was new\"",
+     "suggestion": "I read two short papers in full myself. One is a small study. Parents' ordinary photographs dated the start of a child's cataract in nine of eleven children. The other is the report of a single case. Eight profile pictures showed that a woman's drooping eyelid was new, which pointed her doctors to a torn artery. (In Part four, say \"the two short papers under Since When\".)"
+    },
+    {
+     "part": "Part nine, the glasses",
+     "quote": "In the whole search there were only three, and none came near the top.",
+     "kind": "not supported by any record found",
+     "problem": "The report counts three among the eighty-eight ideas of the second wave, and none in the later waves. It does not say this of the whole search. An idea of the first try had been set aside earlier just because it needed glasses, and the census rows hold others.",
+     "record": "round-two/03-candidates_round-two.md, Part 4: \"Only three of the 88 ideas need glasses\"; round-two/research/invent-ideas.md line 242: \"The old kill was \\\"never done, but needs glasses\\\"\"; round-two/research/wave-one-outcome.md lines 803 and 807",
+     "suggestion": "Among all the new ideas of the eight waves there were only three, and none came near the top."
+    },
+    {
+     "part": "Part ten, fault six",
+     "quote": "Two thirds of those who read it give the same point as their reservation",
+     "kind": "misleading",
+     "problem": "By the report, twelve of the eighteen name this point in their reservation. Their reservations also hold other points, such as the rare need. \"As their reservation\" says that it was the whole of it, which makes the influence sound larger than the record shows.",
+     "record": "round-two/03-candidates_round-two.md, Part 6: \"Twelve of those eighteen judges name this point in their reservation about the idea, seven of them in nearly your words\"",
+     "suggestion": "Two thirds of those who read it name the same point in their reservation, and seven of them use nearly your words."
+    },
+    {
+     "part": "Part ten, the flagged researcher",
+     "quote": "An automatic safety check flagged it. I went through all eighty-two of its actions.",
+     "kind": "misleading",
+     "problem": "By ear this says that the check flagged the disguise. The record says that the check gave no reason. The disguised requests were found when the author went through the actions.",
+     "record": "round-two/research/wave-one-outcome.md line 25: \"One researcher's work was flagged by an automatic safety check, with no reason given\"",
+     "suggestion": "One more thing went wrong that I did not do myself, though I answer for it. In the first wave, an automatic safety check flagged one researcher, and gave no reason. I went through all eighty-two of its actions. It had read public pages of two forums while presenting itself as an ordinary browser, against my instruction not to get round refusals. I found no sign-in, and nothing that touched a key or a private file."
+    },
+    {
+     "part": "Part eleven",
+     "quote": "No amount of reading will answer those.",
+     "kind": "presses for a decision",
+     "problem": "The report says only that these things are still not known. This sentence goes further and argues that more searching is pointless. It repeats a thought from a paragraph that the report has withdrawn, and the last correction of the report took out sentences that leaned towards stopping.",
+     "record": "round-two/03-candidates_round-two.md, Part 12: \"are still not known\"; the withdrawn paragraph at line 461: \"no search of this kind can supply it\"; line 774: \"Three sentences that leaned towards stopping the search are gone or shortened\"",
+     "suggestion": "This search has not answered those."
+    },
+    {
+     "part": "Part six (contradiction, whole text)",
+     "quote": "A paper names the limits of a prototype, and that is not the same thing. The clearest case was a museum.",
+     "kind": "inconsistent inside the text",
+     "problem": "The wall is that teams do not say why they stopped. The clearest case of it is then a museum that gave two reasons for stopping. By ear the example contradicts the rule. The report bridges this with a sentence that is missing here: for hardly any of the nineteen did the makers say why.",
+     "record": "round-two/03-candidates_round-two.md, Part 10: \"For hardly any of the nineteen did the makers say why the work ended. The clearest case is the museum's text message service.\"",
+     "suggestion": "A paper names the limits of a prototype, and that is not the same thing. Hardly any of the makers said why the work ended. The clearest exception was a museum."
+    },
+    {
+     "part": "Part three (public file, whole text)",
+     "quote": "(one sentence of Part three in the rewritten version)",
+     "kind": "does not belong in a public file",
+     "problem": "The checker held that a clock time in this sentence does nothing for the listener and need not stand in the spoken text. In the rest of the spoken text the checker found no description of the person, no usage figure of the account, no key or address, and no name of an AI model.",
+     "record": "round-two/00-brief.md line 3 and STATUS.md line 9 give the same time",
+     "suggestion": "Leave the clock time out.",
+     "shortened": true
+    },
+    {
+     "part": "Part seven",
+     "quote": "Each wrote an idea for every pairing of eight moments of the day with six feelings. That is four hundred and eighty cells",
+     "kind": "hard to follow by ear",
+     "problem": "Eight times six is forty-eight. A listener who does the sum hears a mistake, because nothing says that the number is for all ten researchers together. \"Cells\" is also a word from a table.",
+     "record": "round-two/03-candidates_round-two.md, Part 11, the sixth wave: ten researchers, \"eight moments of the day with six feelings. That is 480 cells\"",
+     "suggestion": "Each wrote an idea for every pairing of eight moments of the day with six feelings. For all ten together that makes four hundred and eighty pairings, and every one was filled, so that nothing would be missed only because nobody happened to think of it."
+    },
+    {
+     "part": "Part nine, Talk that melts",
+     "quote": "Its limit, in its authors' own words, is that these people chose to take part.",
+     "kind": "minor",
+     "problem": "What follows is a paraphrase and not the authors' words. They write of a self-selected sample.",
+     "record": "round-two/03-candidates_round-two.md, Part 1 entry 1 point 2: \"these figures come from a self-selected sample and are not figures for the public\"",
+     "suggestion": "Its authors name the limit themselves. These people chose to take part."
+    }
+   ],
+   "earlier_remarks_not_answered": [
+    {
+     "earlier_quote": "Twelve of the eighteen name that point in their reservation, seven of them in nearly your words.",
+     "still_wrong": "The counting is easier to follow now, but the new wording \"give the same point as their reservation\" is too strong. They name the point in their reservation, among others."
+    },
+    {
+     "earlier_quote": "The same study carries the best argument against the idea.",
+     "still_wrong": "Mostly answered. The new sentence \"No study has measured falling asleep to melted speech\" claims more than the report, which says this only of the studies that were read. That the melt may keep people awake is still not named as part of the argument against."
+    },
+    {
+     "earlier_quote": "because Beast asked for an account of the whole project that is made to be listened to",
+     "still_wrong": "This remark also said that the length was given in two different ways. The note no longer gives a length, but the one left in the spoken text, \"a little under an hour\", is now wrong: at 165 words a minute the text takes about 61 minutes."
+    }
+   ]
+  }
+ ]
+}
